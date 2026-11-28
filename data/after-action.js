@@ -370,22 +370,25 @@ function daBattleStory(combat,leftName,rightName,seed=''){
     `Neither side has room for error as ${esc(names[0])} faces ${esc(names[1])}.`,
     `The fight is on: ${esc(names[0])} against ${esc(names[1])}.`
   ],'opening'):`${esc(names[0])} faced ${esc(names[1])}.`;
-  const prose=beats.map((e,i)=>{
+  const lines=beats.map((e,i)=>{
     const a=esc(e.attacker),t=esc(e.target),move=esc(e.move),named=e.move&&e.move!=='Standard attack';
     const attack=named?pick([`${a} unleashes ${move} against ${t}`,`${t} comes under fire from ${a}'s ${move}`,`${a} strikes ${t} with ${move}`],e.seq):
       pick([`${a} lands a punishing blow on ${t}`,`${a} presses the attack against ${t}`,`${t} takes a hit from ${a}`],e.seq);
-    const guard=e.targeting==='intercept'?`${t} steps in to protect an ally. `:'';
+    const guard=e.targeting==='intercept'?`${t} steps in to protect an ally. `:i>0&&beats[i-1].side!==e.side?'The other side answers. ':'';
     const finish=e.ko?pick([` ${t} falls out of the fight.`,` ${t} is eliminated.`,` That is the finishing blow: ${t} is down.`],`ko:${e.seq}`):
       e.hp>0&&e.prevented>e.absorbed?` ${t} withstands the assault, blocking ${e.prevented} damage.`:'';
-    return `<p><b>Round ${e.round}.</b> ${guard}${attack}, dealing ${e.incoming} damage.${finish}</p>`;
+    return {round:e.round,text:`${guard}${attack}, dealing ${e.incoming} damage.${finish}`};
   });
+  const groups=new Map();
+  for(const line of lines){if(!groups.has(line.round))groups.set(line.round,[]);groups.get(line.round).push(line.text);}
+  const prose=[...groups].map(([round,parts])=>`<p><b>Round ${round}.</b> ${parts.join(' ')}</p>`);
   if(!beats.length){
     // Earlier saves include KO round and finisher but no ordered individual hits.
     const falls=sides.flatMap(s=>s.fighters||[]).filter(x=>x.koRound>0).sort((a,b)=>a.koRound-b.koRound);
     for(const x of falls)prose.push(`<p><b>Round ${x.koRound}.</b> ${x.koBy?`${esc(x.koBy)} knocks ${esc(x.name)} out of the fight.`:`${esc(x.name)} is eliminated.`}</p>`);
   }
-  const survivors=(winning.fighters||[]).filter(x=>x.hp>0).map(x=>esc(x.name));
-  const mvp=[...(winning.fighters||[])].sort((a,b)=>b.dmg-a.dmg)[0];
+  const survivors=(winning.fighters||[]).filter(x=>x.hp>0&&x.name).map(x=>esc(x.name));
+  const mvp=[...(winning.fighters||[])].filter(x=>x.name).sort((a,b)=>b.dmg-a.dmg)[0];
   const ending=`${team} stands victorious after ${combat.rounds} rounds, eliminating ${rival}'s remaining fighters. ${survivors.length===1?`${survivors[0]} is the last fighter standing.`:survivors.length?`${survivors.join(', ')} survive the battle.`:''}${mvp?` ${esc(mvp.name)} led the winning offense with ${mvp.dmg} damage.`:''}`;
   return `<div class="da-story"><p>${opening}</p>${!beats.length?'<p class="note">Archived fight: only knockout records are available; individual attacks were not saved.</p>':''}${prose.join('')}<p><b>${ending}</b></p></div>`;
 }
@@ -393,28 +396,30 @@ function daBattleStatistics(combat,leftScore,rightScore,leftName,rightName){
   const sides=combat.sides||[];
   if(sides.length!==2)return '';
   const [a,b]=sides,all=sides.flatMap(s=>s.fighters||[]);
+  const hasHealth=all.length>0&&all.every(f=>Number.isFinite(f.hp)&&Number.isFinite(f.maxHp));
   const scoreMaps=[leftScore,rightScore].map(s=>new Map((s.rows||[]).filter(r=>r.cand).map(r=>[r.cand.id,r.cand])));
   const teamNames=[leftName,rightName];
   const portrait=(f,i)=>{
     const c=scoreMaps[i].get(f.id);
     return c&&typeof avatar==='function'?avatar(c):'';
   };
-  const name=(f,i)=>`<div class="da-battle-name">${portrait(f,i)}<span>${esc(f.name)}</span></div>`;
+  const fighterName=(f,i)=>f.name||scoreMaps[i].get(f.id)?.n||f.id;
+  const name=(f,i)=>`<div class="da-battle-name">${portrait(f,i)}<span>${esc(fighterName(f,i))}</span></div>`;
   const panel=(key,label,description)=>{
     const max=Math.max(1,...all.map(f=>Number(f[key])||0));
     const cell=(f,i)=>{
       if(!f)return '<div></div>';
       const value=Number(f[key])||0;
-      return `<div class="da-battle-cell">${name(f,i)}<b class="num">${value}</b><div class="da-battle-track" role="img" aria-label="${esc(f.name)}: ${value} ${esc(label)}"><span style="width:${100*value/max}%"></span></div></div>`;
+      return `<div class="da-battle-cell">${name(f,i)}<b class="num">${value}</b><div class="da-battle-track" role="img" aria-label="${esc(fighterName(f,i))}: ${value} ${esc(label)}"><span style="width:${100*value/max}%"></span></div></div>`;
     };
     const l=[...(a.fighters||[])].sort((x,y)=>y[key]-x[key]),r=[...(b.fighters||[])].sort((x,y)=>y[key]-x[key]);
     return `<section class="da-battle-metric"><h4>${label}</h4><div class="da-battle-grid">${Array.from({length:Math.max(l.length,r.length)},(_,i)=>cell(l[i],0)+cell(r[i],1)).join('')}</div><p class="note">${description}</p></section>`;
   };
-  const casualties=sides.map((s,i)=>{
+  const casualties=hasHealth?sides.map((s,i)=>{
     const fs=s.fighters||[],alive=fs.filter(f=>f.hp>0).length;
     return `<div class="da-battle-casualty"><b>${esc(teamNames[i])}</b><p><strong>${fs.length-alive}</strong> eliminated · <strong>${alive}</strong> survived</p>${fs.map(f=>`<div class="da-battle-status">${name(f,i)}<small>${f.hp>0?`Survived · ${f.hp}/${f.maxHp} HP`:`Eliminated${f.koRound?` · R${f.koRound}`:''}${f.koBy?` · by ${esc(f.koBy)}`:''}`}</small></div>`).join('')}</div>`;
-  }).join('');
-  return `<section class="da-battle-stats"><h4>Casualties &amp; survivors</h4><div class="da-battle-grid">${casualties}</div>${panel('dmg','Damage dealt','Damage after defense; includes excess damage on finishing blows.')}${panel('abs','Damage taken','Actual HP lost from enemy attacks, excluding excess damage and self-inflicted strain.')}${panel('mit','Damage blocked','Damage prevented by defenses, including shields.')}${panel('kos','Eliminations','Final blows credited to each fighter.')}</section>`;
+  }).join(''):'';
+  return `<section class="da-battle-stats">${hasHealth?`<h4>Casualties &amp; survivors</h4><div class="da-battle-grid">${casualties}</div>`:'<p class="note">Individual survivor data was not saved for this result.</p>'}${panel('dmg','Damage dealt','Damage after defense; includes excess damage on finishing blows.')}${panel('abs','Damage taken','Actual HP lost from enemy attacks, excluding excess damage and self-inflicted strain.')}${panel('mit','Damage blocked','Damage prevented by defenses, including shields.')}${panel('kos','Eliminations','Final blows credited to each fighter.')}</section>`;
 }
 function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName='Your team',rightName='Opponent',seed='',options={}) {
   if(!leftScore?.rows||!rightScore?.rows)return '';
@@ -500,8 +505,8 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
       <div><span class="da-team-name">${esc(rightName)}</span><strong class="num">${rightPoints}</strong><small>${esc(primary)}: <b class="num">${rightTotal}</b></small></div>
     </div>
     <div class="da-sharebar" role="img" aria-label="${esc(primary)} estimate: ${leftTotal} for ${esc(leftName)} and ${rightTotal} for ${esc(rightName)}"><span style="width:${lPct}%"></span></div>
-    <p class="da-estimate">${sport==='brawl'?(options.combat?'Damage, absorption, mitigation and KOs come from simulated attacks; DMG includes any excess on a finishing blow. These are gameplay values, not canonical feats.':'Legacy match: no combat exchange log was recorded. KOs are estimated; damage statistics are unavailable.'):'Player contributions are simulated estimates.'}</p>
-    ${sport==='brawl'&&options.combat?`<details class="da-toggle da-summary-toggle" open><summary>Battle Story</summary>${daBattleStory(options.combat,leftName,rightName,seed)}</details><details class="da-toggle" open><summary>Battle Statistics</summary>${daBattleStatistics(options.combat,leftScore,rightScore,leftName,rightName)}</details>${story?`<details class="da-toggle"><summary>Match Context &amp; Variant Surges</summary><div class="da-story">${story}</div></details>`:''}`:`<details class="da-toggle da-summary-toggle"><summary>Read Summary</summary><div class="da-story"><p>${narrative}</p>${story}</div></details>`}
+    <p class="da-estimate">${sport==='brawl'?(options.combat?'Damage, absorption, mitigation and KOs come from simulated combat exchanges; DMG includes any excess on a finishing blow. These are gameplay values, not canonical feats.':'Legacy match: no combat exchange log was recorded. KOs are estimated; damage statistics are unavailable.'):'Player contributions are simulated estimates.'}</p>
+    ${sport==='brawl'&&options.combat?`<details class="da-toggle da-summary-toggle" open><summary>Battle Story</summary>${daBattleStory(options.combat,leftName,rightName,seed)}</details><details class="da-toggle" open><summary>Battle Statistics</summary>${daBattleStatistics(options.combat,leftScore,rightScore,leftName,rightName)}</details>${story?`<details class="da-toggle"><summary>Match Context &amp; Variant Surges</summary><div class="da-battle-stats">${story}</div></details>`:''}`:`<details class="da-toggle da-summary-toggle"><summary>Read Summary</summary><div class="da-story"><p>${narrative}</p>${story}</div></details>`}
     <details class="da-toggle da-detail-toggle">
       <summary>${sport==='brawl'&&options.combat?'Combat Analysis &amp; Fighter Breakdown':'View Detailed Stats'}</summary>
       <div class="tbl-wrap"><table class="t da-player-table"><thead><tr><th scope="col">${esc(leftName)}</th><th scope="col">Role</th><th scope="col">${esc(rightName)}</th></tr></thead><tbody>${pairs}</tbody></table></div>
