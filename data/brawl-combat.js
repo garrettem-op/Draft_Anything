@@ -277,7 +277,23 @@
     });
     // Event log is opt-in to avoid retaining hundreds of events per game in seasons.
     const events=options.trace?[]:null;
-    const log=event=>{if(events&&events.length<1500)events.push(event);};
+    // Keep only consequential, real exchanges for the story. Full debug traces
+    // remain opt-in, and season storage is bounded independently of fight length.
+    const storyFirst=[null,null],storyBig=[null,null],storyPower=[null,null],storyKOs=[];
+    let storyGuard=null,storySeq=0;
+    const names=fighters.map(team=>new Map(team.map(f=>[f.id,f.name])));
+    const log=event=>{
+      if(events&&events.length<1500)events.push(event);
+      if(event.type!=='hit')return;
+      const {side,round,move,domain,incoming,absorbed,prevented,hp,ko,targeting}=event;
+      const beat={seq:storySeq++,round,side,attacker:names[side].get(event.attacker),
+        target:names[1-side].get(event.target),move,domain,incoming,absorbed,prevented,hp,ko,targeting};
+      if(!storyFirst[side])storyFirst[side]=beat;
+      if(!storyBig[side]||incoming>storyBig[side].incoming)storyBig[side]=beat;
+      if(move!=='Standard attack'&&(!storyPower[side]||incoming>storyPower[side].incoming))storyPower[side]=beat;
+      if(targeting==='intercept'&&!storyGuard)storyGuard=beat;
+      if(ko)storyKOs.push(beat);
+    };
     let round=0,attacks=0;
     for(round=1;round<=90;round++) {
       const alive=fighters.flatMap(team=>team.filter(f=>f.hp>0).sort(byIdentity));
@@ -457,6 +473,8 @@
         sides[loser].kos===0?'flawless':sides[winner].survivors===1?'last one standing':''],
       sides
     };
+    result.storyEvents=[...new Map([...storyFirst,...storyBig,...storyPower,storyGuard,...storyKOs]
+      .filter(Boolean).map(e=>[e.seq,e])).values()].sort((a,b)=>a.seq-b.seq);
     if(events)result.events=events;
     return result;
   }
