@@ -91,7 +91,9 @@ test('new brawl comparison uses combat damage, not KOs converted to damage',()=>
  assert.match(html,/400/);
  assert.match(html,/620/);
  assert.match(html,/da-sharebar/);
- assert.match(html,/How the match was calculated|Read Summary/);
+ assert.match(html,/Battle Story/);
+ assert.match(html,/Battle Statistics/);
+ assert.match(html,/Individual survivor data was not saved/);
  const b=daBoxScore('brawl',A,3,'fixture-brawl:left',{combatSide:combat.sides[0]});
  assert.equal(daLineupMetric(b[2],'brawl')[0],'DMG');
  assert.equal(count(b,'DMG'),400);

@@ -1047,6 +1047,25 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .da-fighter-why>div { line-height:1.5;color:var(--muted);padding:5px 0;overflow-wrap:anywhere; }
 .da-story { padding:6px 8px 14px; font-size:14px; }
 .da-story>p:first-child { margin-top:0; }
+.da-battle-stats {padding:8px 6px 14px; min-width:0}
+.da-battle-stats h4 {font-size:14px;text-align:center;margin:12px 0 8px}
+.da-battle-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start}
+.da-battle-cell,.da-battle-casualty {min-width:0;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--you) 8%,transparent)}
+.da-battle-cell:nth-child(even),.da-battle-casualty:nth-child(even) {background:color-mix(in srgb,var(--opp) 8%,transparent)}
+.da-battle-name {display:flex;align-items:center;gap:5px;font-size:12px;overflow-wrap:anywhere;line-height:1.2}
+.da-battle-name .av {flex-shrink:0}
+.da-battle-cell>b {display:block;text-align:right;margin:4px 0;font-size:14px}
+.da-battle-cell:nth-child(even)>b {text-align:left}
+.da-battle-track {height:9px;border-radius:6px;overflow:hidden;background:rgba(128,128,128,.2);display:flex}
+.da-battle-track>span {display:block;background:var(--you);border-radius:6px}
+.da-battle-cell:nth-child(even) .da-battle-track {justify-content:flex-end}
+.da-battle-cell:nth-child(even) .da-battle-track>span {background:var(--opp)}
+.da-battle-status {padding:7px 0;border-top:1px solid rgba(128,128,128,.24)}
+.da-battle-status small {display:block;font-size:11px;margin-top:3px;overflow-wrap:anywhere}
+.da-battle-casualty p {font-size:12px;margin:6px 0}
+.da-battle-metric {margin-top:16px}
+.da-battle-metric .note {font-size:11px;margin:6px 0 0}
+
 .da-inner-details { border-top:1px solid var(--line); padding:8px 0; }
 .da-inner-details>summary { cursor:pointer; font-weight:650; padding:10px 6px; }
 .da-inner-details .panel { border:0; margin-top:6px!important; padding:8px 0!important; }
@@ -1204,7 +1223,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-exceptional-power.js"></script>
 <script src="data/brawl-attack-profiles.js?v=20261127-casters-shields"></script>
 <script src="data/brawl-combat-transfer.js?v=20261127-command-transfer"></script>
-<script src="data/brawl-combat.js?v=20261127-casters-shields"></script>
+<script src="data/brawl-combat.js?v=20261128-battle-story"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
 <script src="data/campaign.js?v=20261127-active-forms"></script>
@@ -1216,7 +1235,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
 <script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
-<script src="data/after-action.js?v=20261127-casters-shields"></script>
+<script src="data/after-action.js?v=20261128-battle-story"></script>
 <script>
 const POOLS = {};
 Object.assign(POOLS, window.DA_ADDED_POOLS || {});
