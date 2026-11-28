@@ -465,7 +465,7 @@ const server=http.createServer((req,res)=>{
   await page.locator('.da-inner-details > summary').click();
   assert.ok(await page.locator('text=Effective match rating').count(),'Match calculation hidden or missing');
   assert.ok(await page.locator('text=Match-day variation').count(),'Match variation detail missing');
-  await page.locator('.da-summary-toggle > summary').click();
+  if(!await page.locator('.da-summary-toggle[open]').count())await page.locator('.da-summary-toggle > summary').click();
   assert.equal(await page.locator('.da-summary-toggle[open]').count(),1,'Read Summary did not open');
   assert.ok(await page.locator('.da-story').isVisible(),'Summary did not become visible');
   // Retrying an unchanged lineup keeps the opponent, tactics, Variant Surge rolls and ratings fixed;
