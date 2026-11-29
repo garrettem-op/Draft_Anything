@@ -669,13 +669,11 @@
       "offense": {
         "domains": [
           "tech",
-          "energy",
           "control"
         ],
         "techniques": [
           "Techno-organic assimilation",
           "Hive mind integration",
-          "Planetary energy shielding",
           "Assimilating beings into the Phalanx network",
           "Turning assimilated heroes against their allies"
         ],
@@ -820,8 +818,7 @@
       "offense": {
         "domains": [
           "tech",
-          "physical",
-          "energy"
+          "physical"
         ],
         "techniques": [
           "Pym particle size manipulation",
