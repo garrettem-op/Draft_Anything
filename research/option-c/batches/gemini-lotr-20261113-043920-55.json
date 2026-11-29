@@ -527,14 +527,17 @@
     },
     {
       "id": "lotr:Arien",
-      "continuity": "The Silmarillion / Tolkien Legendarium",
-      "summary": "Arien was a Maia of Valinor chosen to guide the Sun across the skies. She possesses immense fiery power and radiant heat that even Morgoth's servants fear.",
+      "continuity": "The Silmarillion / Tolkien Legendarium, including subsequent published writings and Tolkien's legendarium-related texts",
+      "summary": "Arien is a powerful Maia spirit of fire who was chosen by the Valar to guide the vessel of the Sun across the sky. She possesses blinding radiance and immense fiery heat that caused even Morgoth and his servants to flee from her presence.",
       "offense": {
         "domains": [
+          "fire",
           "energy",
           "magic"
         ],
         "techniques": [
+          "Guiding the vessel of the Sun with blinding heat and light",
+          "Incinerating or driving off enemies with fiery splendor",
           "Maia spirit of fire who steers the vessel of the Sun",
           "Uncorrupted by Melkor"
         ],
@@ -542,15 +545,36 @@
       },
       "defense": {
         "mechanisms": [
+          "Immense divine Maia constitution",
+          "Blinding brilliance and heat that serves as a deterrent against attackers",
           "Not established by the cited source"
         ]
       },
       "weaknesses": [
         "No combat described in the cited sources"
       ],
-      "mobility": [],
-      "limitations": [],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Celestial flight across the heavens"
+      ],
+      "limitations": [
+        "Bound to the governance and task assigned by the Valar regarding the celestial vessels"
+      ],
       "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arien",
+          "supports": "Arien's role as a Maia spirit of fire, her selection by the Valar to guide the Sun, and her encounter with Morgoth's servants."
+        },
         {
           "url": "https://en.wikipedia.org/wiki/Maia_(Middle-earth)",
           "supports": "Arien guides the Sun; a spirit of fire uncorrupted by Melkor."
@@ -564,16 +588,41 @@
           "supports": "In the days of the Trees the Maia Arien tended the golden flowers in the gardens of Vána."
         }
       ],
-      "feats": [],
-      "campaignTags": [],
+      "feats": [
+        {
+          "claim": "Guided the vessel of the Sun across the sky after the destruction of the Two Trees of Valinor.",
+          "citation": "The Silmarillion, 'Of the Sun and Moon and the Hiding of Valinor'",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "claim": "Possessed a fiery radiance and heat so intense that Morgoth's servants fled from her approach.",
+          "citation": "The Silmarillion, 'Of the Sun and Moon and the Hiding of Valinor'",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "fire",
+          "claim": "Arien is a Maia spirit of fire who guides the vessel of the Sun with immense flame.",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Arien flies across the heavens guiding the Sun as a celestial spirit.",
+          "source": 0
+        }
+      ],
       "unknowns": [
+        "The full extent of her combat capabilities outside of her celestial duties remains unrecorded in detail.",
         "Direct combat encounters against major entities like Sauron are unrecorded.",
         "Removed by review (not supported by the cited source): technique: Solar radiance; technique: Fire projection; defense: Divine Maia spirit form; defense: Intense thermal barrier; weakness: Bound to her cosmic task of guiding the Sun vessel; limitation: Restrained by the mandates of the Valar regarding direct intervention in Middle-earth; mobility: Celestial flight; feat: Scorched dragons and Orcs who attempted to assail the Sun during its early journeys.; tag: Navigates the heavens guiding the vessel of the Sun; tag: Embodies primeval fire and solar energy",
-        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed."
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
-      "researchStatus": "reviewed",
-      "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "researchStatus": "provisional",
+      "earlierSummary": "Arien was a Maia of Valinor chosen to guide the Sun across the skies. She possesses immense fiery power and radiant heat that even Morgoth's servants fear."
     },
     {
       "id": "lotr:Arwen Undómiel",
