@@ -558,6 +558,34 @@ const server=http.createServer((req,res)=>{
   await page.locator('.modal [data-act="hand-info-close"]').first().waitFor();
   assert.equal(await page.evaluate(()=>S.champ.handSel),selectedBefore,'Opening Info selected the hand card');
   await page.locator('.modal [data-act="hand-info-close"]').first().click();
+  // Both single-player draft modes use the same mobile board interaction
+  // as Campaign, including before a lineup is complete.
+  for(const mode of ['deal','champ']){
+    const slot=await page.evaluate(mode=>{
+      S.mode=mode;const c=S.champ;
+      c.campaignMode=false;c.stage='draft';c.sel=null;c.surge=null;
+      c.surgeDialog=null;c.surgeReveal=null;
+      const thor=getCands('mashup').find(c=>c.pool==='mcu'&&c.n==='Thor');
+      const slot=SPORTS[c.sport].pos.find(p=>!p.coach).id;
+      c.roster={[slot]:thor};
+      if(mode==='deal')c.handSel=c.hand[0].id;
+      render();return slot;
+    },mode);
+    const node=page.locator('.field-wrap .variant-ready[data-slot="'+slot+'"]');
+    await node.click();
+    const dialog=page.getByRole('dialog',{name:'Variant Surge',exact:true});
+    assert.match(await dialog.textContent(),/new form is a surprise/);
+    assert.doesNotMatch(await dialog.textContent(),/Rune King Thor|%/);
+    assert.equal(await dialog.getByText('Change character',{exact:true}).count(),mode==='champ'?1:0);
+    await dialog.getByRole('button',{name:'Activate Surge'}).click();
+    const reveal=page.getByRole('dialog',{name:'Variant Surge revealed'});
+    const locked=await page.evaluate(()=>variantSurgeRecords(S.champ)[0]);
+    assert.ok(locked?.name,'Solo surge must lock a form before full roster');
+    assert.ok((await reveal.textContent()).includes(locked.name));
+    assert.equal(await page.locator('.field-wrap .campaign-surge-shake[data-slot="'+slot+'"]').count(),1);
+    await reveal.getByRole('button',{name:'Continue'}).click();
+    assert.equal(await node.count(),0,'Spent character must not glow again');
+  }
   // Full-roster regression for the reported Hellbat 79 vs Joker 510 outcome:
   // use the actual candidate catalog, variant transformations and scoring
   // pipeline, not manually supplied attributes from an isolated unit test.
