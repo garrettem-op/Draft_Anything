@@ -30,6 +30,7 @@
   // Version 2: guards, weaknesses, a power barrier and fighting proficiency from the research record
   // (data/option-c/research-moves.js researchCombatOf). Null on a page without it, so V1 is unchanged.
   const researchCombatFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchCombatOf==='function'?api.researchCombatOf(c):null;};
+  const researchRecordedFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return !!(api&&typeof api.researchRecordedOf==='function'&&api.researchRecordedOf(c));};
   const unionOf=(a,b)=>[...new Set([...(a||[]),...(b||[])])];
   // Version 2 fight rules (2026-11-27, docs/option-c/FIGHT_RULES.md) follow the research switch:
   // with ?researchPowers=0 every one of them is off and the engine is Version 1's.
@@ -236,7 +237,20 @@
     // Reviewed means an individual profile or a research move with a reviewed tier, never the generic attack.
     const meleeSig=rulesOn&&strikePower&&strikePower.domain==='melee'&&!strikePower.derived&&(strikePower.origin!=='research'||strikePower.tierReviewed)?strikePower:null;
     const meleeStrike=meleeSig?Math.min(99,55+10*meleeSig.tier):0;
-    const beyondHuman=a('str')>=90&&a('end')>=85&&!hasOrdinaryBody(row.cand);
+    // Version 2 fight rule 6 (2026-11-29): the body. Durability is the body's own toughness, read from the
+    // research record (hardy 1, superhuman 2, extreme 3), not from Size or Strength. For a researched
+    // character a beyond-human body tier needs documented durability; cartoons and Muppets keep their own
+    // resilience models, and an unresearched character keeps the Version 1 reading.
+    let toon=null,muppet=null;
+    if(typeof toonForceOf==='function')toon=toonForceOf(row.cand);
+    if(typeof muppetForceOf==='function')muppet=muppetForceOf(row.cand);
+    const ordinaryBody=hasOrdinaryBody(row.cand);
+    const formulaTier=a('str')>=90&&a('end')>=85&&!ordinaryBody?3:a('str')>=75&&a('end')>=70?2:1;
+    const bodyRule=rulesOn&&!toon&&!muppet&&researchRecordedFor(row.cand);
+    const durability=bodyRule?research?.durability||null:null;
+    const dur=durability?durability.rank:0;
+    const physicalTier=!bodyRule?formulaTier:dur===3?3:dur===2?Math.max(2,formulaTier):Math.min(2,formulaTier);
+    const beyondHuman=bodyRule?physicalTier===3&&a('str')>=90:a('str')>=90&&a('end')>=85&&!ordinaryBody;
     const overflow=meleeSig&&beyondHuman?8*Math.max(0,meleeSig.tier-2):0;
     const strikeStr=Math.max(a('str'),proficiency?proficiency.strike:0,powerStrike,meleeStrike)+overflow;
     const aim=rulesOn?Math.max(proficiency?proficiency.aim||0:0,meleeSig?Math.min(97,72+6*meleeSig.tier):0):0;
@@ -245,11 +259,18 @@
     const weights=row.pos&&(row.pos.w||row.pos.weights)||null;
     const weightSum=weights?Object.values(weights).reduce((s,v)=>s+(Number(v)||0),0):0;
     const fit=clamp(storedFit+(weightSum&&weights.acc?(acc-a('acc'))*weights.acc/weightSum:0),1,165);
-    const power=.44*strikeStr+.18*acc+.16*a('spd')+.12*a('ref')+.10*a('iq');
-    const armor=.34*a('end')+.21*a('siz')+.23*a('str')+.13*a('ref')+.09*a('agi');
+    // Fight rule 7 (2026-11-29): delivery. How fast a blow arrives is weapon or power skill, not footspeed:
+    // documented proficiency, a reviewed melee signature or a power sets the same floor under the speed and
+    // reflexes that go into striking power (never under initiative, evasion or the hit roll's footwork).
+    const deliver=rulesOn?Math.max(aim,powerStrike):0;
+    const dSpd=Math.max(a('spd'),deliver),dRef=Math.max(a('ref'),deliver);
+    const power=.44*strikeStr+.18*acc+.16*dSpd+.12*dRef+.10*a('iq');
+    // A tough body takes blows like a bigger one: documented durability sets a floor under Size here.
+    const frame=dur?Math.max(a('siz'),65+10*dur):a('siz');
+    const armor=.34*a('end')+.21*frame+.23*a('str')+.13*a('ref')+.09*a('agi');
     // Rating/fit already account for signature team support, selected variants,
     // ToonForce/MuppetForce and registered exceptional-power bonuses.
-    const attack=9+.31*power+.32*fit+.10*a('spd');
+    const attack=9+.31*power+.32*fit+.10*dSpd;
     const c=row.cand;
     const ability=abilityFor(c);
     const apexRank=apexRankOf(c,ability);
@@ -274,30 +295,31 @@
     // An individual V1 shield entry wins; otherwise the barrier named in the research record.
     const shield=shieldFor(c)||research?.shield||null;
     const maxHp=Math.round(130+1.30*a('end')+.62*a('str')+
-      .58*a('siz')+.24*fit+(tank?64:0)+wardHp+Math.max(apexHp,intrinsicHp)+armorHp+.62*overflow);
+      .58*frame+.24*fit+(tank?64:0)+wardHp+Math.max(apexHp,intrinsicHp)+armorHp+.62*overflow);
     // A physical combat tier is distinct from magic/reality technique tiers.
     // This reduces conventional blows against opponents with established
     // extreme bodies without accidentally ranking all cosmic spells as fists.
     // Tier 3 is an extreme, beyond-human body. A character the game classifies as having an
     // ordinary human body ('No Powers Allowed' trait) tops out at tier 2 however strong they
     // are for a human: an athlete's or warrior's 95 Strength is not invulnerable physiology.
-    const ordinaryBody=hasOrdinaryBody(row.cand);
-    const physicalTier=a('str')>=90&&a('end')>=85&&!ordinaryBody?3:
-      a('str')>=75&&a('end')>=70?2:1;
-    let toon=null,muppet=null;
-    if(typeof toonForceOf==='function')toon=toonForceOf(c);
-    if(typeof muppetForceOf==='function')muppet=muppetForceOf(c);
+    // (Version 2 reads the body tier from documented durability: see fight rule 6 above.)
+    // An extreme body guards one tier above the scale; a body that is both extreme (or strong above the
+    // scale) and super-strong also strikes there, so such bodies can still hurt each other.
+    const guardTier=dur===3?4:physicalTier;
+    const strikeTier=physicalTier+(bodyRule&&physicalTier===3&&a('str')>=90&&(dur===3||overflow>0)?1:0);
+    // Anticipation named in the record: a fighter who reads the blow before it lands is harder to hit.
+    const dodge=rulesOn&&research?.evasion?research.evasion.dodge:0;
     // Do not translate tank resilience / defensive ToonForce fit into strike
     // damage. Speed remains useful in initiative, accuracy and evasion.
     const credibility=offensiveCredibility(c);
     const attackFit=toon?Math.min(fit,99*credibility):fit;
-    const strike=toon?9+.31*power+.32*attackFit+.10*a('spd')*credibility:attack;
+    const strike=toon?9+.31*power+.32*attackFit+.10*dSpd*credibility:attack;
     const offenseScale=toon?.dimensions?(.65+.35*credibility):1;
     return {
       id:c.id,name:c.n,position:row.pos.id,side,tank,
       shield,shieldHp:shield?shield.pool:0,shieldAbsorbed:0,
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
-      ability,tactics:tacticsFor(c),physicalTier,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      ability,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),reflex:a('ref'),agility:a('agi'),
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
@@ -336,6 +358,8 @@
   // Log spread of an even fight's form draw, and the probe margin at which it fades to none.
   // Calibrated in docs/option-c/FIGHT_RULES.md.
   const FORM_SPREAD=.6,FORM_FADE=.6;
+  // Fight rule 6: what an extreme body turns of a lesser body's blow, beyond the ordinary step per tier.
+  const GAP_EXTREME=0,GAP_CAP_EXTREME=.45;
   const formSpread=()=>FORM_SPREAD,formFade=()=>FORM_FADE;
   function resolveBrawlCombat(A,B,effectiveRatings,rng,options={}) {
     const teams=[A,B];
@@ -461,10 +485,13 @@
         // A trained fighter parries and slips such blows, and worn armour turns a share of them, but
         // neither does much against a beyond-human body that outclasses the defender's.
         const bodily=signature?['melee','toxin','tech','physical'].includes(p.domain):!f.powerStrike;
-        const strikerTier=signature&&f.meleeSigTier?Math.max(f.physicalTier,Math.min(3,f.meleeSigTier-1)):f.physicalTier;
-        const outclass=strikerTier>=3?Math.max(0,strikerTier-target.physicalTier):0; // only an extreme body outclasses gear
+        const strikerTier=signature&&f.meleeSigTier?Math.max(f.strikeTier,Math.min(3,f.meleeSigTier-1)):f.strikeTier;
+        const outclass=strikerTier>=3?Math.max(0,strikerTier-target.guardTier):0; // only an extreme body outclasses gear
         const gearScale=!bodily||outclass>=2?0:outclass===1?.5:1;
         if(target.parry&&gearScale)hitChance=Math.max(.53,hitChance-target.parry*gearScale);
+        // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
+        const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
+        if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
         f.hitChanceSum+=hitChance;
         if(rng()>hitChance){
           log({round,type:'miss',attacker:f.id,side:f.side,target:target.id,
@@ -488,7 +515,9 @@
         // Only reviewed, cooldown-limited signature events receive this floor.
         // Form scales what gets through the defences, not the raw blow, so a flat defence (a cartoon's
         // resilience) keeps its weight. A good day does not make a bodily blow hurt a tougher body more.
-        const form=bodily&&target.physicalTier>strikerTier?Math.min(1,f.form||1):(f.form||1);
+        // (Since rule 6 this holds against an extreme or beyond-human body; skill has good days against a
+        // tougher human-range body.)
+        const form=bodily&&target.guardTier>=3&&target.guardTier>strikerTier?Math.min(1,f.form||1):(f.form||1);
         const rolled=f.attack*(f.tank?1.02:1.14)*support[f.side]*
           (.83+.34*rng())*fatigue*(action?.82:1)*(signature?(1+.19+.06*p.tier):1);
         const elevated=signature&&p.tier>=4&&
@@ -513,11 +542,11 @@
           block+=raw*Math.max(target.armorPhysicalGuard,target.wornArmor*gearScale);
           // A reviewed melee signature strikes above its owner's stored body. Skill works around a
           // tougher human-range body, not an extreme one.
-          const gap=Math.max(0,target.physicalTier-strikerTier)*(target.physicalTier<3?1-f.gapSkill:1);
+          const gap=Math.max(0,target.guardTier-strikerTier)*(target.guardTier<3?1-f.gapSkill:1);
           // Cartoon body manipulation mitigates a strength mismatch, but
           // merely surviving slapstick does not erase it.
           const bypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
-          block+=raw*Math.min(.32,.11*gap)*(1-bypass);
+          block+=raw*Math.min(target.guardTier>3?GAP_CAP_EXTREME:.32,.11*gap+(target.guardTier>3&&gap>0?GAP_EXTREME:0))*(1-bypass);
         }
         if(combatRank(target)&&!combatRank(f)&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
           // Standard weapons and punches struggle against empowered forms,
@@ -582,7 +611,7 @@
           shieldKind:f.shield?.kind||'',shieldMax:f.shield?.pool||0,shieldAbsorbed:f.shieldAbsorbed,shieldSource:f.shield?.source||'',
           // Version 2 fight-rule fields are reported only while the rules are on, so a switched-off
           // report is byte-identical to Version 1's.
-          ...(f.rulesOn?{finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
+          ...(f.rulesOn?{durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
           proficiency:f.proficiency?.level||'',proficiencyTechnique:f.proficiency?.technique||'',powerStrike:f.powerStrike||0,weakTo:f.weakTo.slice(),guard:f.guard.slice(),
           apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',

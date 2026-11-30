@@ -82,16 +82,21 @@
   const PARRY = Object.freeze({ trained: 0.05, expert: 0.06, master: 0.07 });
   const GAP = Object.freeze({ trained: 0.15, expert: 0.2, master: 0.3 });
   const ARMOR = Object.freeze({ light: 0.04, standard: 0.07, heavy: 0.10 });
+  /* Fight rule 6 (2026-11-29): durability grades, and how much harder an anticipating fighter is to hit. */
+  const DURABILITY = Object.freeze({ hardy: 1, superhuman: 2, extreme: 3 });
+  const DODGE = 0.07;
   let combatIndex = null;
   function combatLookup() {
     if (combatIndex) return combatIndex;
     combatIndex = Object.create(null);
     const d = data();
-    for (const [id, guard, weakTo, shield, prof, source, armor] of (d && d.combat) || []) {
+    for (const [id, guard, weakTo, shield, prof, source, armor, durability, evasion] of (d && d.combat) || []) {
       combatIndex[id] = Object.freeze({ guard: Object.freeze(guard.slice()), weakTo: Object.freeze(weakTo.slice()),
         shield: shield ? Object.freeze({ kind: shield[0], feat: shield[1] }) : null,
         proficiency: prof ? Object.freeze({ level: prof[0], technique: prof[1], reviewed: !!prof[2] }) : null,
-        armor: armor ? Object.freeze({ grade: armor[0], feat: armor[1] }) : null, source });
+        armor: armor ? Object.freeze({ grade: armor[0], feat: armor[1] }) : null,
+        durability: durability ? Object.freeze({ grade: durability[0], feat: durability[1], reviewed: !!durability[2] }) : null,
+        evasion: evasion ? Object.freeze({ feat: evasion[0], reviewed: !!evasion[1] }) : null, source });
     }
     return combatIndex;
   }
@@ -105,14 +110,25 @@
       for (const [id, basis] of holders) (heldIndex[id] || (heldIndex[id] = [])).push(Object.freeze({ name, chance, targets: Object.freeze(targets.slice()), basis }));
     return heldIndex;
   }
+  /* True when the identity has a usable research record, whether or not it documents any combat extra. */
+  let recordedSet = null;
+  function researchRecordedOf(c) {
+    if (!enabled || !c) return false;
+    if (!recordedSet) { const d = data(); recordedSet = new Set((d && d.recorded) || []); }
+    const id = researchIdOf(c);
+    return !!combatLookup()[id] || recordedSet.has(id);
+  }
   function researchCombatOf(c) {
     if (!enabled || !c) return null;
     const id = researchIdOf(c), held = countersHeld()[id] || null;
-    const m = combatLookup()[id] || (held ? { guard: [], weakTo: [], shield: null, proficiency: null, armor: null, source: '' } : null);
+    const m = combatLookup()[id] || (held ? { guard: [], weakTo: [], shield: null, proficiency: null, armor: null, durability: null, evasion: null, source: '' } : null);
     if (!m) return null;
     return {
       counters: held ? held.map((x) => ({ name: x.name, chance: x.chance, targets: x.targets.slice(), basis: x.basis })) : [],
       armor: m.armor ? { grade: m.armor.grade, feat: m.armor.feat, guard: ARMOR[m.armor.grade], source: m.source } : null,
+      /* Fight rule 6: the body's own durability (grade 1 hardy, 2 superhuman, 3 extreme) and anticipation. */
+      durability: m.durability ? { grade: m.durability.grade, rank: DURABILITY[m.durability.grade], feat: m.durability.feat, reviewed: m.durability.reviewed, source: m.source } : null,
+      evasion: m.evasion ? { feat: m.evasion.feat, reviewed: m.evasion.reviewed, dodge: DODGE, source: m.source } : null,
       guard: m.guard.slice(), weakTo: m.weakTo.slice(),
       shield: m.shield ? { kind: m.shield.kind, feat: m.shield.feat, source: m.source, origin: 'research', ...SHIELD } : null,
       proficiency: m.proficiency ? { level: m.proficiency.level, technique: m.proficiency.technique, reviewed: m.proficiency.reviewed, strike: STRIKE[m.proficiency.level],
@@ -131,7 +147,7 @@
     version: 'research-moves-v3', STRENGTH, LIMIT, pierceFor,
     enabled: () => enabled, setEnabled: (on) => { enabled = !!on; }, withEnabled,
     researchIdOf, researchMoveOf, count: () => Object.keys(lookup()).length,
-    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, researchCombatOf, combatCount: () => Object.keys(combatLookup()).length,
+    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, DURABILITY, DODGE, researchCombatOf, researchRecordedOf, combatCount: () => Object.keys(combatLookup()).length,
   };
   if (root) root.DA_RESEARCH_MOVES = api;
   if (isNode) module.exports = api;

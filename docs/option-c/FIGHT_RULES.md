@@ -1,4 +1,4 @@
-# Version 2 fight rules (2026-11-27, form on the day added 2026-11-28)
+# Version 2 fight rules (2026-11-27; form on the day 2026-11-28; the body and delivery 2026-11-29)
 
 The character review (`POWER_TIERS.md`) left four results that data could not fix. These rules fix them in the fight engine (`data/brawl-combat.js`). All of them follow the research switch: with `?researchPowers=0` none acts and the engine is Version 1's, which the golden fixtures prove byte for byte. Version 1 itself is not changed.
 
@@ -59,6 +59,44 @@ Fights are long, so luck evens out: a fighter 40% better per round won 95% of th
 
 **Limit found while calibrating.** A wider swing does not get Gimli much past 25%: it pulls every favourite toward a coin flip first (at double the size, Batman vs John Wick falls to 58% and Bugs Bunny vs Batman to 66%). Gimli's remaining gap is his stored attributes: Legolas is rated faster, more agile and more accurate on every score. Cassandra Cain vs Deathstroke stays near 15%, because Deathstroke's enhanced body is a tier above hers, so her good days do not help her blows.
 
+## 6. The body: durability is not Size or Strength
+Version 1 called a body beyond-human when its stored Strength was 90 and Endurance 85. That let template numbers stand in for toughness (every Elf-lord in the Middle-earth pool had Strength 92 and Endurance 98, and so the Hulk's body tier) and gave the Hulk nothing over a strong man except that tier.
+
+Now the body tier of a researched character follows **documented durability**, read from the defense wording of its own record (`data/option-c/research-profile.js`) and corrected by review in `research/option-c/bodies.json`. Every reviewed entry cites the record's own words, and the generator refuses one that does not.
+
+| Grade | Wording it is read from | In a fight |
+| --- | --- | --- |
+| extreme | invulnerable, indestructible, impervious, extreme or divine durability | body tier 3, and it guards one tier above the scale |
+| superhuman | superhuman or enhanced durability, a healing factor, a body of metal or stone | body tier 2, or 3 with Strength 90 and Endurance 85 |
+| hardy | a tough constitution, a thick hide, pain tolerance | body tier by Strength and Endurance, at most 2 |
+| none documented | | at most 2 |
+
+- **Not the body:** a suit, armour, a cowl, a shield, a ring or a vehicle is gear (rule 4), a conditional or one-off effect is not standing durability, and "no superhuman durability" is a negation. Cartoons and Muppets keep their own resilience models. NBA players and the three unresearched identities keep the Version 1 reading.
+- **Above the scale.** An extreme body turns 22% of a blow from a body two tiers below it and 11% from one tier below (up to 45%), and such a striker has no good days against it (rule 5). A body that is extreme, or strong above the scale (rule 3), and has Strength 90 also strikes one tier above the scale, so the Hulk, Thor and Superman still hurt each other, and gear counts for nothing against them.
+- **A tough body takes blows like a bigger one.** Documented durability sets a floor under Size where Size feeds health and armour (75 / 85 / 95), so a Dwarf's constitution is not penalised for his height.
+- **Skill has good days against a tougher human-range body.** Rule 5's "no good days" now applies only against a beyond-human or extreme body.
+- **Anticipation.** A record that names it (precognition, a danger sense, reading the opponent's body) makes the fighter 7 points harder to hit, by anything that has to be aimed. Powers that need no aim (mind, magic, reality, cosmic, control, time) ignore it. 14 identities, among them Cassandra Cain, Spider-Man, Daredevil, Yoda and Obi-Wan Kenobi.
+
+Counts: 104 extreme, 182 superhuman and 77 hardy identities; 85 grades set and 10 removed by review.
+
+## 7. Delivery: weapon and power skill, not footspeed
+Speed fed striking power three times, so a faster fighter hit harder. How fast a blow arrives is skill with the weapon or the power: documented proficiency, a reviewed melee signature or a power now sets the same floor (84 / 88 / 92, or the power's own) under the Speed and Reflexes that go into striking power. Initiative, evasion and the footwork in the hit roll still read the stored numbers.
+
+| Duel (600 seeded) | Before rules 6 and 7 | After |
+| --- | --- | --- |
+| Gimli vs Legolas | 19.2% | 37.0% |
+| Cassandra Cain vs Deathstroke | 15.0% | 42.7% |
+| Captain America vs Hulk | 22.5% | 2.5% |
+| John Wick vs Hulk | 14.3% | 0.8% |
+| Cassandra Cain vs Batman | 25.3% | 44.2% |
+| Boromir vs Gimli | 62.7% | 54.8% |
+| Hulk vs Thor | 46.5% | 46.8% |
+| Thor vs Thanos | 47.8% | 47.8% |
+| Cloud vs Sephiroth | 37.5% | 40.2% |
+| Batman vs John Wick | 60.8% | 61.5% |
+| Bane vs Batman | 76.0% | 75.5% |
+| Batman vs Superman | 2.0% | 0.2% |
+
 ## Measured (1,000 seeded duels, before to after)
 | Duel | Before | After |
 | --- | --- | --- |
@@ -78,9 +116,7 @@ Fights are long, so luck evens out: a fighter 40% better per round won 95% of th
 Earlier fixtures after the change: Batman vs John Wick 72.6% (60.7%; his armoured suit now counts), Bane vs Batman 80.1% (81.5%), Jean Grey vs Achilles 79.5% (unchanged), Thor vs Thanos 39.7% (49.9%; Thanos's strength above the scale), Legolas vs Aragorn 70.2% (67.6%).
 
 ## What is still not right
-- **Gimli vs Legolas (19.6% with form)** is a contest now, but Legolas is still rated faster, more agile and more accurate on every score. **Cassandra Cain vs Deathstroke (15%)**: his enhanced body outclasses hers.
-- **Captain America vs Hulk (19% with form)**: the engine already scores it as a close fight the Hulk wins with little health left; the Hulk's damage against a shielded super-soldier is the thing to look at.
-- **Proficiency levels are unreviewed** for all but four fighters. A full pass (as was done for power tiers) would let the steps between levels be larger.
+- **Resolved 2026-11-29 (rules 6 and 7):** Gimli vs Legolas, Cassandra Cain vs Deathstroke and Captain America vs Hulk.
 - **Prophecy** (the Witch-king and Éowyn) is not modelled.
 - **Only two named counters** exist. Kryptonite, sunlight and the like work through the ordinary weakness rule, which is mild.
-- **Cloud vs Sephiroth (28%)** is the stored attributes: Sephiroth is rated higher on almost every score.
+- **Cloud vs Sephiroth (40%)** is the stored attributes: Sephiroth is rated higher on almost every score.

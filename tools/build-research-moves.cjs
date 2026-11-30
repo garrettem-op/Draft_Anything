@@ -81,6 +81,7 @@ function buildCombat() {
      leaves Gimli "trained" beside Legolas "master". A review may set the level, citing one of the record's
      own techniques, exactly as a reviewed tier cites a feat. */
   const reviewed = (loadTiers().proficiency) || {};
+  const bodies = loadBodies(), seenBodies = new Set();
   for (const { batch } of pipe.loadBatches()) for (const r of batch.characters || []) {
     if (!ids.has(r.id) || EXCLUDED_POOLS.has(r.id.split(':')[0]) || !USABLE_STATUS.has(r.researchStatus)) continue;
     const d = deriveFromRecord(r);
@@ -92,12 +93,44 @@ function buildCombat() {
       if (!((r.offense && r.offense.techniques) || []).includes(rp.technique)) throw new Error(r.id + ': reviewed proficiency must cite a technique in the record: ' + rp.technique);
       prof = [rp.level, clip(rp.technique), 1];
     }
-    if (!(d.guards.length || d.weakTo.length || d.shield || prof || d.armor)) continue;
-    byId.set(r.id, [r.id, d.guards, d.weakTo, d.shield ? [d.shield.kind, clip(d.shield.mechanism)] : null,
-      prof, d.source || '', d.armor ? [d.armor.grade, clip(d.armor.mechanism)] : null]);
+    /* Durability and anticipation (2026-11-29, fight rule 6; research/option-c/bodies.json). Read from the
+       record's defense wording; a review may set or remove either, citing the record's own words. */
+    const mechanisms = ((r.defense && r.defense.mechanisms) || []).map(String), techniques = ((r.offense && r.offense.techniques) || []).map(String);
+    let dur = d.durability ? [d.durability.grade, clip(d.durability.mechanism)] : null;
+    const rd = bodies.durability[r.id];
+    if (rd) {
+      if (!['hardy', 'superhuman', 'extreme'].includes(rd.grade)) throw new Error(r.id + ': reviewed durability must be hardy, superhuman or extreme');
+      if (!mechanisms.includes(rd.mechanism) && !techniques.includes(rd.mechanism)) throw new Error(r.id + ': reviewed durability must cite the record\'s own defense or technique wording: ' + rd.mechanism);
+      dur = [rd.grade, clip(rd.mechanism), 1];
+    }
+    if (bodies.noDurability[r.id]) dur = null;
+    let eva = d.evasion ? [clip(d.evasion.mechanism)] : null;
+    const re = bodies.evasion[r.id];
+    if (re) {
+      if (!mechanisms.includes(re.mechanism) && !techniques.includes(re.mechanism)) throw new Error(r.id + ': reviewed anticipation must cite the record: ' + re.mechanism);
+      eva = [clip(re.mechanism), 1];
+    }
+    if (bodies.noEvasion[r.id]) eva = null;
+    seenBodies.add(r.id);
+    if (!(d.guards.length || d.weakTo.length || d.shield || prof || d.armor || dur || eva)) continue;
+    const row = [r.id, d.guards, d.weakTo, d.shield ? [d.shield.kind, clip(d.shield.mechanism)] : null,
+      prof, d.source || '', d.armor ? [d.armor.grade, clip(d.armor.mechanism)] : null];
+    if (dur || eva) row.push(dur, eva);
+    byId.set(r.id, row);
   }
+  for (const k of ['durability', 'noDurability', 'evasion', 'noEvasion']) for (const id of Object.keys(bodies[k])) if (!seenBodies.has(id)) throw new Error(id + ': bodies.json ' + k + ' entry for an identity with no usable record');
   for (const id of Object.keys(reviewed)) if (!byId.has(id)) throw new Error(id + ': reviewed proficiency for an identity with no usable record');
-  return [...byId.values()].sort((a, b) => a[0].localeCompare(b[0]));
+  const rows = [...byId.values()].sort((a, b) => a[0].localeCompare(b[0]));
+  /* Identities with a usable record but none of the extras above, so the fight engine can tell
+     "researched, nothing documented" from "not researched". */
+  rows.recorded = [...seenBodies].filter((id) => !byId.has(id)).sort();
+  return rows;
+}
+
+const BODIES_FILE = path.join(__dirname, '..', 'research/option-c/bodies.json');
+function loadBodies() {
+  const b = fs.existsSync(BODIES_FILE) ? JSON.parse(fs.readFileSync(BODIES_FILE, 'utf8')) : {};
+  return { durability: b.durability || {}, noDurability: b.noDurability || {}, evasion: b.evasion || {}, noEvasion: b.noEvasion || {} };
 }
 
 /* Reviewed power tiers (research/option-c/power-tiers.json, docs/option-c/POWER_TIERS.md). The overlay
@@ -171,7 +204,8 @@ function build() {
     if (!used.has(id)) throw new Error('power-tiers.json lists ' + id + ', which has no research move to tier (unknown identity, V1-profiled or physical-only)');
   }
   rows.sort((a, b) => a[0].localeCompare(b[0]));
-  return { rows, skipped, combat: buildCombat(), counters: buildCounters(), reviewedPools: (overlay.reviewedPools || []).slice() };
+  const combat = buildCombat();
+  return { rows, skipped, combat, recorded: combat.recorded, counters: buildCounters(), reviewedPools: (overlay.reviewedPools || []).slice() };
 }
 
 /* Named counters (research/option-c/counters.json, 2026-11-27). A counter is a specific thing that drives off
@@ -209,7 +243,7 @@ function buildCounters() {
   return out;
 }
 
-function render({ rows, combat = [], counters = [], reviewedPools = [] }) {
+function render({ rows, combat = [], counters = [], reviewedPools = [], recorded = [] }) {
   return [
     '/* GENERATED by tools/build-research-moves.cjs from research/option-c/batches. Do not edit by hand:',
     '   re-run the tool after research merges. One row per character:',
@@ -221,7 +255,8 @@ function render({ rows, combat = [], counters = [], reviewedPools = [] }) {
     ...rows.map((r) => '    ' + JSON.stringify(r) + ','),
     '  ];',
     '  /* Combat extras, one row per identity: [identity, guards, weaknesses, [shield kind, wording] | null,',
-    '     [proficiency level, technique, 1 if reviewed] | null, source, [armour grade, wording] | null]. */',
+    '     [proficiency level, technique, 1 if reviewed] | null, source, [armour grade, wording] | null,',
+    '     [durability grade, wording, 1 if reviewed] | null, [anticipation wording, 1 if reviewed] | null]. */',
     '  const COMBAT = [',
     ...combat.map((r) => '    ' + JSON.stringify(r) + ','),
     '  ];',
@@ -230,7 +265,9 @@ function render({ rows, combat = [], counters = [], reviewedPools = [] }) {
     ...counters.map((r) => '    ' + JSON.stringify(r) + ','),
     '  ];',
     '  const REVIEWED_POOLS = ' + JSON.stringify(reviewedPools) + ';',
-    "  const api = { version: 'research-moves-v3', rows: ROWS, combat: COMBAT, counters: COUNTERS, reviewedPools: REVIEWED_POOLS };",
+    '  /* Researched identities with no combat extras (so "nothing documented" differs from "not researched"). */',
+    '  const RECORDED = ' + JSON.stringify(recorded) + ';',
+    "  const api = { version: 'research-moves-v3', rows: ROWS, combat: COMBAT, counters: COUNTERS, reviewedPools: REVIEWED_POOLS, recorded: RECORDED };",
     '  if (root) root.DA_RESEARCH_MOVES_DATA = api;',
     "  if (typeof module !== 'undefined' && module.exports) module.exports = api;",
     "})(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);",

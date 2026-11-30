@@ -1,0 +1,376 @@
+{
+ "schema": 1,
+ "note": "Reviewed durability and anticipation for Version 2 fights (fight rule 6, docs/option-c/FIGHT_RULES.md). Durability is the body's own toughness, separate from Size and Strength: it is read from the defense wording of each research record (data/option-c/research-profile.js), and this file holds the project lead's corrections. Every entry cites the record's own words; tools/build-research-moves.cjs refuses one that does not. noDurability and noEvasion remove a reading the wording alone got wrong.",
+ "durability": {
+  "actionmovies:Rama": {
+   "grade": "hardy",
+   "mechanism": "Extreme pain tolerance and durability"
+  },
+  "actionmovies:Xenomorph Queen": {
+   "grade": "superhuman",
+   "mechanism": "Extremely tough exoskeleton"
+  },
+  "dc:Ares (DC)": {
+   "grade": "extreme",
+   "mechanism": "reported to be harmable only by magical weapons"
+  },
+  "dc:Brainiac": {
+   "grade": "superhuman",
+   "mechanism": "Resilient cybernetic/organic bodies"
+  },
+  "dc:Gorilla Grodd": {
+   "grade": "superhuman",
+   "mechanism": "Durable enough to resist supersonic punches from the Flash"
+  },
+  "dc:Killer Croc": {
+   "grade": "superhuman",
+   "mechanism": "Hardened, nearly impenetrable skin"
+  },
+  "dc:Lobo": {
+   "grade": "extreme",
+   "mechanism": "Absolute cellular regeneration and healing factor"
+  },
+  "dc:Mister Mxyzptlk": {
+   "grade": "extreme",
+   "mechanism": "Immune to physical harm"
+  },
+  "dc:Superman|Superman Doomed": {
+   "grade": "extreme",
+   "mechanism": "Extremely dense rock-like skin"
+  },
+  "games:Alduin": {
+   "grade": "extreme",
+   "mechanism": "Immunity to ordinary physical weapons"
+  },
+  "games:Arthas Menethil": {
+   "grade": "superhuman",
+   "mechanism": "Undead resilience"
+  },
+  "games:Bowser": {
+   "grade": "superhuman",
+   "mechanism": "Impenetrable spiked shell"
+  },
+  "games:Charizard": {
+   "grade": "hardy",
+   "mechanism": "Tough scaled hide"
+  },
+  "games:Doomguy": {
+   "grade": "superhuman",
+   "mechanism": "Divinity Machine physical enhancement"
+  },
+  "games:Ganondorf": {
+   "grade": "superhuman",
+   "mechanism": "Triforce of Power invulnerability/regeneration"
+  },
+  "games:Knuckles": {
+   "grade": "hardy",
+   "mechanism": "Durability against high-speed impacts"
+  },
+  "games:Raiden (MK)": {
+   "grade": "superhuman",
+   "mechanism": "Divine resilience (though not indestructible)"
+  },
+  "games:Sephiroth": {
+   "grade": "superhuman",
+   "mechanism": "Superhuman strength and speed from Jenova cells"
+  },
+  "harrypotter:Aragog": {
+   "grade": "hardy",
+   "mechanism": "Thick chitinous exoskeleton"
+  },
+  "harrypotter:Basilisk": {
+   "grade": "superhuman",
+   "mechanism": "Impenetrable thick reptilian scales"
+  },
+  "harrypotter:Fluffy": {
+   "grade": "hardy",
+   "mechanism": "Enormous physical mass and durability"
+  },
+  "harrypotter:Hungarian Horntail": {
+   "grade": "superhuman",
+   "mechanism": "Thick impenetrable reptilian scales"
+  },
+  "harrypotter:Norbert (Norberta)": {
+   "grade": "superhuman",
+   "mechanism": "thick scaled hide"
+  },
+  "harrypotter:Obscurus": {
+   "grade": "superhuman",
+   "mechanism": "intangible energy form"
+  },
+  "harrypotter:Rubeus Hagrid": {
+   "grade": "superhuman",
+   "mechanism": "Stunning Spells bounce off him; resists jinxes and curses"
+  },
+  "harrypotter:Thunderbird (Frank)": {
+   "grade": "superhuman",
+   "mechanism": "Immense physical durability against magical and environmental forces"
+  },
+  "harrypotter:Zouwu": {
+   "grade": "superhuman",
+   "mechanism": "Thick magical hide"
+  },
+  "lotr:Ancalagon the Black": {
+   "grade": "extreme",
+   "mechanism": "Impenetrable-grade dragon scales"
+  },
+  "lotr:Arien": {
+   "grade": "superhuman",
+   "mechanism": "Immense divine Maia constitution"
+  },
+  "lotr:Beorn": {
+   "grade": "superhuman",
+   "mechanism": "Thick hide (especially in bear form)"
+  },
+  "lotr:Carcharoth": {
+   "grade": "superhuman",
+   "mechanism": "Thick supernatural hide"
+  },
+  "lotr:Gandalf": {
+   "grade": "superhuman",
+   "mechanism": "Maiar divine resilience"
+  },
+  "lotr:Gil-galad": {
+   "grade": "hardy",
+   "mechanism": "Exceptional martial skill and resilience"
+  },
+  "lotr:Glaurung": {
+   "grade": "extreme",
+   "mechanism": "Impenetrable dragon scales"
+  },
+  "lotr:Glorfindel": {
+   "grade": "hardy",
+   "mechanism": "Elven resilience"
+  },
+  "lotr:Gothmog (Lord of Balrogs)": {
+   "grade": "extreme",
+   "mechanism": "Demonic resilience"
+  },
+  "lotr:Gwaihir": {
+   "grade": "hardy",
+   "mechanism": "Massive natural size and tough avian hide"
+  },
+  "lotr:Huan the Hound": {
+   "grade": "superhuman",
+   "mechanism": "Divine vigor and resilience"
+  },
+  "lotr:Irmo (Lórien)": {
+   "grade": "extreme",
+   "mechanism": "Divine incorporeal nature"
+  },
+  "lotr:Manwë": {
+   "grade": "extreme",
+   "mechanism": "Impenetrable angelic authority and incorporeal/divine status"
+  },
+  "lotr:Námo (Mandos)": {
+   "grade": "extreme",
+   "mechanism": "Incorporeal or mighty angelic nature as one of the Valar"
+  },
+  "lotr:Nessa": {
+   "grade": "extreme",
+   "mechanism": "Divine resilience as a Valië"
+  },
+  "lotr:Nienna": {
+   "grade": "extreme",
+   "mechanism": "Divine resilience and spiritual endurance as one of the Aratar"
+  },
+  "lotr:Oromë": {
+   "grade": "extreme",
+   "mechanism": "Divine Vala constitution and immense armor"
+  },
+  "lotr:Ossë": {
+   "grade": "superhuman",
+   "mechanism": "Maia spiritual resilience"
+  },
+  "lotr:Saruman": {
+   "grade": "superhuman",
+   "mechanism": "Maiar spirit durability"
+  },
+  "lotr:Sauron": {
+   "grade": "extreme",
+   "mechanism": "Near-immortal Maiar spirit"
+  },
+  "lotr:Shelob": {
+   "grade": "superhuman",
+   "mechanism": "Hide that turns sword-strokes"
+  },
+  "lotr:Smaug": {
+   "grade": "extreme",
+   "mechanism": "Dragon hide resistant to normal weapons"
+  },
+  "lotr:Thorondor": {
+   "grade": "hardy",
+   "mechanism": "Vast size and physical durability"
+  },
+  "lotr:Tilion": {
+   "grade": "superhuman",
+   "mechanism": "Maian incorporeal nature/spirit form"
+  },
+  "lotr:Treebeard": {
+   "grade": "superhuman",
+   "mechanism": "Immense mass and durability"
+  },
+  "lotr:Troll Chieftain": {
+   "grade": "superhuman",
+   "mechanism": "Hide harder than stone"
+  },
+  "lotr:Uinen": {
+   "grade": "superhuman",
+   "mechanism": "Maiar spiritual resilience"
+  },
+  "lotr:Ulmo": {
+   "grade": "extreme",
+   "mechanism": "Immunity to conventional physical damage"
+  },
+  "lotr:Ungoliant": {
+   "grade": "extreme",
+   "mechanism": "Monstrous divine resistance"
+  },
+  "lotr:Vairë": {
+   "grade": "extreme",
+   "mechanism": "Immortal divine nature within Valinor"
+  },
+  "lotr:Vána": {
+   "grade": "extreme",
+   "mechanism": "Divine immortal resilience"
+  },
+  "lotr:Varda (Elbereth)": {
+   "grade": "extreme",
+   "mechanism": "Immortal Vala constitution"
+  },
+  "lotr:Witch-king of Angmar": {
+   "grade": "extreme",
+   "mechanism": "Undead wraith physiology immune to normal physical weapons"
+  },
+  "lotr:Yavanna": {
+   "grade": "extreme",
+   "mechanism": "Divine resilience as one of the Valar"
+  },
+  "mcu:Attuma": {
+   "grade": "superhuman",
+   "mechanism": "Talokanil dermal durability"
+  },
+  "mcu:Doctor Doom": {
+   "grade": "superhuman",
+   "mechanism": "Powered armor plating"
+  },
+  "mcu:Iron Man": {
+   "grade": "superhuman",
+   "mechanism": "Powered armor plating"
+  },
+  "mcu:Sprite": {
+   "grade": "superhuman",
+   "mechanism": "Cosmic energy durability"
+  },
+  "mcu:Thanos": {
+   "grade": "extreme",
+   "mechanism": "Titan durability (withstood the Hulk's full-force assault and Iron Man's energy blasts)"
+  },
+  "mcu:Ultron": {
+   "grade": "superhuman",
+   "mechanism": "Vibranium chassis plating"
+  },
+  "mcu:War Machine": {
+   "grade": "superhuman",
+   "mechanism": "High-durability titanium and alloy plating"
+  },
+  "mcu:Wolverine": {
+   "grade": "superhuman",
+   "mechanism": "Indestructible Adamantium skeleton and skull plating"
+  },
+  "mcu:Wolverine|Weapon X Wolverine": {
+   "grade": "superhuman",
+   "mechanism": "Indestructible adamantium skeleton and claw casing"
+  },
+  "pokemon:Gengar|Gigantamax Gengar": {
+   "grade": "superhuman",
+   "mechanism": "Immense durability and gargantuan size"
+  },
+  "pokemon:Gyarados": {
+   "grade": "superhuman",
+   "mechanism": "Impenetrable heavy scales"
+  },
+  "pokemon:Kangaskhan": {
+   "grade": "hardy",
+   "mechanism": "Thick hide armor"
+  },
+  "pokemon:Machamp": {
+   "grade": "hardy",
+   "mechanism": "Tough muscular physique"
+  },
+  "pokemon:Rhydon": {
+   "grade": "superhuman",
+   "mechanism": "Thick hide capable of withstanding direct cannon fire or lava immersion"
+  },
+  "pokemon:Snorlax": {
+   "grade": "hardy",
+   "mechanism": "Massive HP pool"
+  },
+  "starwars:Anakin Skywalker": {
+   "grade": "hardy",
+   "mechanism": "Cybernetic enhanced resilience"
+  },
+  "starwars:Chewbacca": {
+   "grade": "hardy",
+   "mechanism": "Thick Wookiee fur and high natural durability"
+  },
+  "starwars:K-2SO": {
+   "grade": "superhuman",
+   "mechanism": "Durable durasteel chassis"
+  },
+  "starwars:Rancor": {
+   "grade": "superhuman",
+   "mechanism": "Thick natural hide resistant to standard blasters"
+  },
+  "starwars:Wampa": {
+   "grade": "hardy",
+   "mechanism": "Thick fur hide insulating against extreme cold"
+  },
+  "toons:Megatron": {
+   "grade": "superhuman",
+   "mechanism": "Heavy Cybertronian armor plating"
+  },
+  "toons:Mr. Incredible": {
+   "grade": "superhuman",
+   "mechanism": "Extreme blunt force durability"
+  },
+  "toons:Optimus Prime": {
+   "grade": "superhuman",
+   "mechanism": "Cybernetic titanium-alloy armor"
+  },
+  "toons:Sulley": {
+   "grade": "hardy",
+   "mechanism": "Thick furry hide absorbing minor blows"
+  }
+ },
+ "noDurability": {
+  "actionmovies:Neo": "Conditional or one-off; not the body's standing durability.",
+  "dc:Doctor Fate": "Worn or carried protection is armour, not the body.",
+  "dc:Vixen": "Stamina, not durability.",
+  "harrypotter:Neville Longbottom": "A human body; the wording does not describe beyond-human durability.",
+  "mcu:Elektra": "A human body; the wording does not describe beyond-human durability.",
+  "mcu:Phil Coulson": "Conditional or one-off; not the body's standing durability.",
+  "pokemon:Ivysaur": "Conditional or one-off; not the body's standing durability.",
+  "toons:Anna": "A human body; the wording does not describe beyond-human durability.",
+  "toons:Fred Flintstone": "A human body; the wording does not describe beyond-human durability.",
+  "toons:Marge Simpson": "Household slapstick is not combat durability (combat audit 2026-11-27)."
+ },
+ "evasion": {
+  "mcu:Daredevil": {
+   "mechanism": "Radar sense pre-cognition/anticipation"
+  },
+  "pokemon:Alakazam": {
+   "mechanism": "Precognition and instant mental evaluation of threats"
+  },
+  "starwars:Emperor Palpatine": {
+   "mechanism": "Precognition"
+  },
+  "starwars:Luke Skywalker|Grand Master Luke Skywalker": {
+   "mechanism": "Precognition"
+  },
+  "starwars:Plo Koon": {
+   "mechanism": "The Force precognition and barrier"
+  }
+ },
+ "noEvasion": {}
+}
