@@ -391,10 +391,19 @@
         "Exact upper limit of its power when fully enraged",
         "Full genetic relationship to other Pokémon species",
         "Unsupported by cited source (term check, 1/4 key terms found): natural-flight: Floats and flies freely through the air without wings.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Mew is a legendary psychic Pokémon capable of learning any move, turning invisible, and traveling freely through the air."
+      "earlierSummary": "Mew is a legendary psychic Pokémon capable of learning any move, turning invisible, and traveling freely through the air.",
+      "feats": [
+        {
+          "claim": "Matched Mewtwo blow for blow on New Island, neither able to overcome the other.",
+          "citation": "Pokémon: The First Movie (1998)",
+          "source": 0,
+          "depiction": "Pokémon: The First Movie"
+        }
+      ]
     },
     {
       "id": "pokemon:Mewtwo",

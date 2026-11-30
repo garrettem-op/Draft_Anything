@@ -71,16 +71,17 @@
    * proficiency only lets a documented weapon or technique carry the blow instead of raw strength.
    * A form uses its own record, never its base's. Same switch as research moves. Never mutates `c`. */
   const SHIELD = Object.freeze({ level: 1, pool: 30, share: 0.6, blocks: 'all' });
-  const STRIKE = Object.freeze({ trained: 70, expert: 80, master: 88 });
+  const STRIKE = Object.freeze({ trained: 70, expert: 80, master: 90 });
   /* Fight rules of 2026-11-27 (docs/option-c/FIGHT_RULES.md). Landing a blow is fighting skill, not ball
    * skill: documented proficiency sets a floor under Accuracy (AIM), makes the fighter harder to hit with
    * physical blows (PARRY) and lets an expert or master work around a tougher body (GAP). Worn armour named
    * in the record turns a share of physical blows (ARMOR). */
-  /* The level word comes from the record's wording and has not been reviewed fighter by fighter, so the
-   * steps between levels are kept small: having documented fighting skill matters more than its label. */
-  const AIM = Object.freeze({ trained: 84, expert: 88, master: 92 });
-  const PARRY = Object.freeze({ trained: 0.05, expert: 0.06, master: 0.07 });
-  const GAP = Object.freeze({ trained: 0.15, expert: 0.2, master: 0.3 });
+  /* Until 2026-11-29 the level word came from the record's wording alone, so the steps between levels were
+   * kept small (aim 84/88/92, parry 5/6/7 points, gap 15/20/30%). The levels have now been reviewed fighter
+   * by fighter (research/option-c/power-tiers.json, proficiency), so the steps are wider. */
+  const AIM = Object.freeze({ trained: 82, expert: 88, master: 94 });
+  const PARRY = Object.freeze({ trained: 0.04, expert: 0.07, master: 0.10 });
+  const GAP = Object.freeze({ trained: 0.15, expert: 0.25, master: 0.35 });
   const ARMOR = Object.freeze({ light: 0.04, standard: 0.07, heavy: 0.10 });
   /* Fight rule 6 (2026-11-29): durability grades, and how much harder an anticipating fighter is to hit. */
   const DURABILITY = Object.freeze({ hardy: 1, superhuman: 2, extreme: 3 });
@@ -118,6 +119,14 @@
     const id = researchIdOf(c);
     return !!combatLookup()[id] || recordedSet.has(id);
   }
+  /* Reviewed leadership domain (2026-11-29): what the stored Leadership was earned leading, and the share
+   * of it that carries into commanding fighters. Null when not listed (full rating) or switched off. */
+  let leadIndex = null;
+  function leadershipOf(c) {
+    if (!enabled || !c) return null;
+    if (!leadIndex) { leadIndex = Object.create(null); const d = data(); for (const [id, domain, share, reason] of (d && d.leadership) || []) leadIndex[id] = Object.freeze({ domain, share, reason }); }
+    return leadIndex[c.pool + ':' + (c.variantBase || c.n)] || null;
+  }
   function researchCombatOf(c) {
     if (!enabled || !c) return null;
     const id = researchIdOf(c), held = countersHeld()[id] || null;
@@ -147,7 +156,7 @@
     version: 'research-moves-v3', STRENGTH, LIMIT, pierceFor,
     enabled: () => enabled, setEnabled: (on) => { enabled = !!on; }, withEnabled,
     researchIdOf, researchMoveOf, count: () => Object.keys(lookup()).length,
-    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, DURABILITY, DODGE, researchCombatOf, researchRecordedOf, combatCount: () => Object.keys(combatLookup()).length,
+    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, DURABILITY, DODGE, researchCombatOf, researchRecordedOf, leadershipOf, combatCount: () => Object.keys(combatLookup()).length,
   };
   if (root) root.DA_RESEARCH_MOVES = api;
   if (isNode) module.exports = api;

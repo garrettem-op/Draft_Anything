@@ -546,6 +546,18 @@
           "citation": "Avatar: The Last Airbender",
           "source": 0,
           "depiction": "Avatar: The Last Airbender (Animated Series)"
+        },
+        {
+          "claim": "Redirected his father Ozai's lightning during the eclipse.",
+          "citation": "Avatar: The Last Airbender, The Day of Black Sun, Part 2 (2007)",
+          "source": 0,
+          "depiction": "Avatar: The Last Airbender (Animated Series, 2005-2008)"
+        },
+        {
+          "claim": "Held the upper hand over Azula in their Agni Kai under Sozin's Comet.",
+          "citation": "Avatar: The Last Airbender, Sozin's Comet, Part 3 (2008)",
+          "source": 0,
+          "depiction": "Avatar: The Last Airbender (Animated Series, 2005-2008)"
         }
       ],
       "notableResults": [
@@ -581,7 +593,8 @@
       "unknowns": [
         "Whether he ever fully mastered lightning redirection",
         "Exact proficiency with lightning generation before final training",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Zuko is a skilled Fire Nation master of firebending who utilizes aggressive martial arts forms, acrobatic agility, and later dual broadswords in combat."

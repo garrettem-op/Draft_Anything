@@ -57,7 +57,7 @@ test('generated combat extras: real identities, no NBA, closed vocabularies, in 
   const stale = built.filter((r) => !have.has(key(r))).length;
   if (stale) console.log('# combat extras differ from current research in ' + stale + ' row(s); run node tools/build-research-moves.cjs');
   // Documented examples the rules were written for.
-  assert.equal(row('starwars:Yoda')[4][0], 'expert'); assert.equal(row('starwars:Yoda')[3][0], 'force');
+  assert.equal(row('starwars:Yoda')[4][0], 'master', 'reviewed 2026-11-29: the wording alone read expert'); assert.equal(row('starwars:Yoda')[3][0], 'force');
   assert.ok(row('starwars:Darth Vader')[2].includes('energy'), 'Vader: documented weakness to electrical discharge');
   assert.equal(row('dc:Batman')[4][0], 'master');
   assert.ok(row('dc:Black Adam')[2].includes('magic'));
@@ -66,7 +66,7 @@ test('generated combat extras: real identities, no NBA, closed vocabularies, in 
 test('lookup: one fixed standard, fresh objects, a form uses its own record, the switch turns it off', () => {
   const yoda = { pool: 'starwars', n: 'Yoda', a: Array(12).fill(70) };
   const x = RM.researchCombatOf(yoda);
-  assert.equal(x.proficiency.strike, RM.STRIKE.expert); assert.equal(x.shield.pool, 30); assert.equal(x.shield.level, 1); assert.equal(x.shield.blocks, 'all');
+  assert.equal(x.proficiency.strike, RM.STRIKE.master); assert.equal(x.shield.pool, 30); assert.equal(x.shield.level, 1); assert.equal(x.shield.blocks, 'all');
   x.guard.push('x'); assert.ok(!RM.researchCombatOf(yoda).guard.includes('x'), 'callers cannot change the shared table');
   assert.deepEqual(Object.keys(yoda), ['pool', 'n', 'a'], 'candidate not mutated');
   assert.ok(RM.STRIKE.trained < RM.STRIKE.expert && RM.STRIKE.expert < RM.STRIKE.master && RM.STRIKE.master < 99);
@@ -113,7 +113,7 @@ test('the evaluator reads the same extras the fight uses', () => {
     return { yoda: { s: yoda.shield, p: yoda.proficiency }, jean: jean.shield, batman: batman.proficiency, vaderWeak: vader.weakTo, off: { s: off.shield, p: off.proficiency } };
   })())`));
   assert.equal(r.yoda.s.origin, 'brawl-shield-entry', 'an individual V1 shield entry wins'); assert.equal(r.yoda.s.evidenceStatus, 'reviewed');
-  assert.equal(r.yoda.p.level, 'expert'); assert.equal(r.yoda.p.evidenceStatus, 'provisional');
+  assert.equal(r.yoda.p.level, 'master'); assert.equal(r.yoda.p.evidenceStatus, 'provisional');
   assert.equal(r.jean.kind, 'telekinetic');
   assert.equal(r.batman.level, 'master'); assert.match(r.batman.technique, /martial arts/i);
   assert.ok(r.vaderWeak.includes('energy'));
@@ -126,7 +126,7 @@ test('the battle report states proficiency and documented weaknesses', () => {
     const g = playGame('brawl', A, B, 2.5, rngFrom('report'), true);
     return daComparison('brawl', A, B, g.combat.sides[0].kos, g.combat.sides[1].kos, 'A', 'B', 'report', { combat: g.combat });
   })()`);
-  assert.match(html, /Documented expert fighting proficiency \(Lightsaber combat \(Form V Djem So\)\)/);
+  assert.match(html, /Documented master fighting proficiency \(Lightsaber combat \(Form V Djem So\)\)/);
   assert.match(html, /Documented master fighting proficiency \(Master martial arts\)/);
   assert.match(html, /Documented weakness to energy attacks\./);
 });

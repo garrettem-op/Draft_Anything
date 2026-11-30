@@ -258,6 +258,10 @@
    "grade": "superhuman",
    "mechanism": "Powered armor plating"
   },
+  "mcu:Sentry": {
+   "grade": "extreme",
+   "mechanism": "Invulnerable bodily charges"
+  },
   "mcu:Sprite": {
    "grade": "superhuman",
    "mechanism": "Cosmic energy durability"

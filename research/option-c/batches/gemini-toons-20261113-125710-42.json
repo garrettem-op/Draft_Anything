@@ -94,6 +94,12 @@
           "citation": "Avatar: The Last Airbender Season 1 Episode 1",
           "depiction": "Avatar: The Last Airbender (2005 animated series)",
           "source": 1
+        },
+        {
+          "claim": "Fought Fire Lord Ozai at the height of Sozin's Comet and redirected his lightning before ending the war.",
+          "citation": "Avatar: The Last Airbender, Sozin's Comet, Parts 3 and 4 (2008)",
+          "source": 0,
+          "depiction": "Avatar: The Last Airbender (2005 animated series)"
         }
       ],
       "notableResults": [
@@ -148,7 +154,8 @@
         "Exact limits of energybending strain on Aang's physical body across differing continuities.",
         "Exact limits of elemental stamina without rest",
         "Unsupported by cited source (term check, 1/3 key terms found): Flight using glider staff depends on Glider staff",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Aang is an Air Nomad monk and the Avatar, capable of bending all four elements: air, water, earth, and fire. He prefers evasive, agile combat maneuvers based on redirection and non-lethal defense rather than direct aggression."

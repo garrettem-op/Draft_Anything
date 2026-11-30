@@ -5421,11 +5421,11 @@ function renderH2HPowers(d){
 }
 function renderH2HResult(d) {
   const sp = SPORTS[d.sport], me = mySide(d) || 'host', opp = me === 'host' ? 'guest' : 'host';
-  const A = teamScore(d.sport, h2hRoster(d, 'host')), B = teamScore(d.sport, h2hRoster(d, 'guest'));
-  // Both players replay the fight with the host's research-powers setting (V2), whatever their own device says.
-  const g = typeof DA_RESEARCH_MOVES !== 'undefined'
-    ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, () => simH2H(d.sport, A, B, d.rules.upsets, d.id))
-    : simH2H(d.sport, A, B, d.rules.upsets, d.id);
+  // Both players score the teams and replay the fight with the host's research-powers setting (V2), whatever
+  // their own device says. The Commander's rating reads reviewed leadership domains, which follow that switch.
+  const hostRules = fn => typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, fn) : fn();
+  const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
+  const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
   const winSide = g.winner === 0 ? 'host' : 'guest', loseSide = winSide === 'host' ? 'guest' : 'host';
   const sc = { host: A, guest: B };
   const iWon = winSide === me, spectator = !mySide(d);

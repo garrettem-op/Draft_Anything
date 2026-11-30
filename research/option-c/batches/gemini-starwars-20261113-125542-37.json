@@ -1288,10 +1288,19 @@
       "unknowns": [
         "Exact limits of power scaling when combining standard Jedi training with prime dark side augmentation in various comic issues.",
         "Whether he could maintain complete stability while wielding Palpatine's teachings indefinitely.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Dark Empire Luke is a formidable iteration of Luke Skywalker who temporarily fell to the dark side under Emperor Palpatine, wielding devastating dark side force techniques including Force lightning."
+      "earlierSummary": "Dark Empire Luke is a formidable iteration of Luke Skywalker who temporarily fell to the dark side under Emperor Palpatine, wielding devastating dark side force techniques including Force lightning.",
+      "feats": [
+        {
+          "claim": "Brought down an Imperial walker with the Force during the fighting on Coruscant.",
+          "citation": "Star Wars: Dark Empire #1 (1991)",
+          "source": 0,
+          "depiction": "Star Wars: Dark Empire (Dark Horse Comics, 1991-1992)"
+        }
+      ]
     }
   ]
 }

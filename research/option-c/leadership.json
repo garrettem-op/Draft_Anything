@@ -1,0 +1,364 @@
+{
+ "schema": 1,
+ "note": "Reviewed leadership domains for Version 2 (project lead, 2026-11-29). Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so Leadership earned elsewhere carries over in part: political 60%, armed organisation 80%, civic 50%, sporting 50% of the rating above an untrained 50. Battlefield commanders, and anyone not listed, keep the full rating. NBA players are covered by data/brawl-combat-transfer.js.",
+ "shares": {
+  "political": 0.6,
+  "armed": 0.8,
+  "civic": 0.5,
+  "sporting": 0.5
+ },
+ "domains": {
+  "actionmovies:Alexander Conklin": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Gorgo": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "actionmovies:Han": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Hans Gruber": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Imhotep": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "actionmovies:O-Ren Ishii": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Solomon Lane": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Tama Riyadi": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Thulsa Doom": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "actionmovies:Viggo Tarasov": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "dc:Amanda Waller": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "dc:Commissioner James Gordon": {
+   "domain": "armed",
+   "reason": "Police commissioner: commands officers, not a fighting force in battle."
+  },
+  "dc:Lex Luthor": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "dc:Penguin": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "games:Ash Ketchum": {
+   "domain": "sporting",
+   "reason": "A coach, trainer or team captain in sport."
+  },
+  "games:Heihachi Mishima": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "games:Princess Peach": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "games:Zelda": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "harrypotter:Aberforth Dumbledore": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "harrypotter:Bloody Baron": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Filius Flitwick": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Helga Hufflepuff": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Horace Slughorn": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Karkaroff": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Lee Jordan": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Lucius Malfoy": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "harrypotter:Madame Maxime": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Nearly Headless Nick": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Newt Scamander": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Oliver Wood": {
+   "domain": "sporting",
+   "reason": "A coach, trainer or team captain in sport."
+  },
+  "harrypotter:Ollivander": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Peeves": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Quirinus Quirrell": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Rowena Ravenclaw": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Rufus Scrimgeour": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "harrypotter:Salazar Slytherin": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "harrypotter:Seraphina Picquery": {
+   "domain": "political",
+   "reason": "President of MACUSA: a head of government, with no battlefield command on record."
+  },
+  "harrypotter:The Grey Lady (Helena Ravenclaw)": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Amandil": {
+   "domain": "political",
+   "reason": "Lord of Andúnië and counsellor to the King: a statesman and ship-captain, with no battle command on record."
+  },
+  "lotr:Aredhel": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Arwen Undómiel": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Celeborn": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "lotr:Celebrimbor": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Círdan the Shipwright": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "lotr:Denethor II": {
+   "domain": "political",
+   "reason": "Steward of Gondor: ruled the city and its councils, sent others to command in the field, and broke in despair during the siege."
+  },
+  "lotr:Elwing": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Finwë": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "lotr:Idril Celebrindal": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Melian": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "lotr:Samwise Gamgee": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "lotr:Tar-Míriel": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "lotr:Tar-Palantir": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "mcu:Aunt May": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "mcu:Howard Stark": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "mcu:Kingpin": {
+   "domain": "armed",
+   "reason": "Leads an armed organisation (police, intelligence, a crime family or a cult), not a force in battle."
+  },
+  "mcu:Pepper Potts": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "mcu:Valentina Allegra de Fontaine": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "mcu:Zeus": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "muppets:Cantus": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "muppets:Dr. Teeth": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "muppets:Kermit the Frog": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "muppets:Marjory the Trash Heap": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "starwars:Bail Organa": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "starwars:Maz Kanata": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "starwars:Mon Mothma": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "starwars:Padmé Amidala": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "toons:Bandit": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Edna Mode": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Fred Jones": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Hank Hill": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:King Triton": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "toons:Lisa Simpson": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Lumière": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Maleficent": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "toons:Marge Simpson": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Master Shifu": {
+   "domain": "armed",
+   "reason": "A kung fu master who trains the Furious Five; the fighting is led by his students."
+  },
+  "toons:Master Splinter": {
+   "domain": "armed",
+   "reason": "A martial arts master who trains and guides four fighters; he does not command a force in battle."
+  },
+  "toons:Mickey Mouse": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Minnie Mouse": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Moana": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Mufasa": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "toons:Peppermint Patty": {
+   "domain": "sporting",
+   "reason": "A coach, trainer or team captain in sport."
+  },
+  "toons:Phil": {
+   "domain": "sporting",
+   "reason": "A coach, trainer or team captain in sport."
+  },
+  "toons:Professor Utonium": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Sebastian": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Simba": {
+   "domain": "political",
+   "reason": "Head of a state, house or institution; no battlefield command on record."
+  },
+  "toons:Sulley": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "toons:Woody": {
+   "domain": "civic",
+   "reason": "Leads a household, school, company or troupe, not fighters."
+  }
+ }
+}

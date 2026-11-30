@@ -157,3 +157,6 @@ Both V1 merges made after the 2026-11-27 parity merge are now on `develop/v2-opt
 | --- | --- |
 | [#707](https://github.com/garrettem-op/Draft_Anything/pull/707) | Skyborne eligibility for Jean Grey, Sam Eagle and Hoots the Owl. Audit snapshots regenerated. |
 | [#709](https://github.com/garrettem-op/Draft_Anything/pull/709) | Cinematic Battle Story and combat statistics in the Battle Royale report (`storyEvents`). Report-only: with that field removed the 17 fixed results are unchanged. V2's private probe fights (form on the day) return before story beats are built. |
+
+## Combat audit acceptance rules: Version 2 status, 2026-11-29
+The seven acceptance rules of the 2026-11-27 combat audit carry-forward are implemented on `develop/v2-option-c`: see [option-c/COMBAT_PROFILES.md](option-c/COMBAT_PROFILES.md) for the mapping, [option-c/FIGHT_RULES.md](option-c/FIGHT_RULES.md) rules 4 and 6 to 8, and the release gate in [V2_RELEASE_GATE.md](V2_RELEASE_GATE.md). The owner's open ruling on sporting leadership was taken in Version 1 (#690, counts in part) and Version 2 extends the same idea to political, civic and armed-organisation leadership.

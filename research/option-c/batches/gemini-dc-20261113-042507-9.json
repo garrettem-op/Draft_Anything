@@ -163,7 +163,8 @@
         "Exact limits of physical strength compared to Superman across different reboots.",
         "Extent of telepathic resistance in various cosmic entities.",
         "Removed by review (not supported by the cited source): technique: Super-strength physical strikes; defense: Near-invulnerability; defense: Advanced regeneration and molecular restructuring; defense: Extreme durability; mobility: Intangible phasing",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
       "limitations": [
@@ -179,7 +180,15 @@
           "depiction": "DC Comics (Post-Crisis / Modern)"
         }
       ],
-      "earlierSummary": "J'onn J'onzz is a powerhouse alien refugee possessing superhuman strength, speed, durability, flight, invisibility, intangibility, shape-shifting, and profound telepathic and telekinetic abilities. He is one of the most versatile and powerful members of the Justice League, though historically vulnerable to fire."
+      "earlierSummary": "J'onn J'onzz is a powerhouse alien refugee possessing superhuman strength, speed, durability, flight, invisibility, intangibility, shape-shifting, and profound telepathic and telekinetic abilities. He is one of the most versatile and powerful members of the Justice League, though historically vulnerable to fire.",
+      "feats": [
+        {
+          "claim": "Infiltrated the Hyperclan disguised as one of them and freed the captured Justice League, turning the fight against the White Martians.",
+          "citation": "JLA #1-4 (1997)",
+          "source": 0,
+          "depiction": "Justice League of America (Comic series)"
+        }
+      ]
     },
     {
       "id": "dc:Martian Manhunter|Fernus the Burning",
@@ -238,7 +247,8 @@
         "Exact threshold required to re-suppress the Fernus personality once fully awakened.",
         "Long-term stability without external intervention.",
         "Removed by review (not supported by the cited source): technique: Psychic incineration; technique: Hellfire projection; defense: Immunity to fire; defense: Massive regenerative capabilities; defense: Extreme physical durability; limitation: Prone to extreme arrogance and sadistic bloodlust.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
       "mobility": [
@@ -278,7 +288,15 @@
         }
       ],
       "earlierSummary": "Fernus is the primal, genocidal personality of the Martian race unleashed when J'onn J'onzz overcomes his ancestral fear of fire. Fernus possesses all of Martian Manhunter's vast physical and mental powers, amplified significantly, alongside the terrifying ability to project and control hellfire.",
-      "limitations": []
+      "limitations": [],
+      "feats": [
+        {
+          "claim": "As Fernus, fought the whole Justice League at once and was stopped only when Plastic Man, immune to his telepathy, wore him down.",
+          "citation": "JLA #84-89, Trial by Fire (2003)",
+          "source": 0,
+          "depiction": "JLA: Trial by Fire (Comic series)"
+        }
+      ]
     },
     {
       "id": "dc:Mister Miracle",

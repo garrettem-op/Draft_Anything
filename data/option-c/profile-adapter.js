@@ -338,13 +338,34 @@
     if (continuity.status === EVIDENCE.NEEDS_REVIEW) gaps.push('Continuity is not adjudicated for this entry.');
 
     const researchProfile = !isVariant ? MCU_BATCH_01.profileFor(id) : null;
+    /* Fight rule 6 (2026-11-29): the body tier of a researched character follows documented durability,
+     * exactly as data/brawl-combat.js reads it. Cartoons, Muppets and unresearched identities keep the
+     * attribute reading. Fight rule 8 and the reviewed leadership domain are reported for the team roles. */
+    const bodyRule = rulesOn && !toon && !muppet && RMX && typeof RMX.researchRecordedOf === 'function' && RMX.researchRecordedOf(candidate);
+    const durability = bodyRule && researchCombat && researchCombat.durability ? {
+      grade: researchCombat.durability.grade, rank: researchCombat.durability.rank, feat: researchCombat.durability.feat,
+      reviewed: !!researchCombat.durability.reviewed, origin: 'research-record', evidenceStatus: EVIDENCE.PROVISIONAL,
+    } : null;
+    const durRank = durability ? durability.rank : 0;
+    let bodyTier = physicalTier;
+    if (bodyRule && physicalTier != null) {
+      const ordinary = typeof campaignTraitAllowed === 'function' ? !!campaignTraitAllowed(candidate, 'mortal') : false;
+      const formula = physicalTier === 3 && ordinary ? 2 : physicalTier;
+      bodyTier = durRank === 3 ? 3 : durRank === 2 ? Math.max(2, formula) : Math.min(2, formula);
+    }
+    const guardTier = bodyTier == null ? null : durRank === 3 ? 4 : bodyTier;
+    const strikeTier = bodyTier == null ? null : bodyTier + (bodyRule && bodyTier === 3 && attributes.str >= 90 && (durRank === 3 || meleeTier > 2) ? 1 : 0);
+    const evasion = rulesOn && researchCombat && researchCombat.evasion ? { feat: researchCombat.evasion.feat, dodge: researchCombat.evasion.dodge, origin: 'research-record', evidenceStatus: EVIDENCE.PROVISIONAL } : null;
+    const leadership = RMX && typeof RMX.leadershipOf === 'function' ? RMX.leadershipOf(candidate) : null;
+    const healer = rulesOn && Array.isArray(tagList) && tagList.includes('heals-others');
     return {
       researchProfile,
       ...(researchDerived ? { researchDerived } : {}),
       schemaVersion: RT.SCHEMA_VERSION, profileVersion: PROFILE_VERSION,
       id, formId, key: formId || id, pool, baseName, formName,
       displayName: String(candidate.n), isVariant, variantReviewed,
-      continuity, attributes, physicalTier,
+      continuity, attributes, physicalTier: bodyTier, guardTier, strikeTier, durability, evasion,
+      leadership: leadership ? { domain: leadership.domain, share: leadership.share, reason: leadership.reason } : null, healer,
       signature, guards, weakTo, ward, apexRank, shield, proficiency,
       intrinsicRank, meleeTier, armor, counters, machine, will, researchId: RMX && typeof RMX.researchIdOf === 'function' ? RMX.researchIdOf(candidate) : id,
       apexLabel: apexRank === 2 ? 'Apex' : apexRank === 1 ? 'Empowered' : null,
