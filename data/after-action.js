@@ -395,31 +395,25 @@ function daBattleStory(combat,leftName,rightName,seed=''){
 function daBattleStatistics(combat,leftScore,rightScore,leftName,rightName){
   const sides=combat.sides||[];
   if(sides.length!==2)return '';
-  const [a,b]=sides,all=sides.flatMap(s=>s.fighters||[]);
+  const all=sides.flatMap(s=>s.fighters||[]);
   const hasHealth=all.length>0&&all.every(f=>Number.isFinite(f.hp)&&Number.isFinite(f.maxHp));
   const scoreMaps=[leftScore,rightScore].map(s=>new Map((s.rows||[]).filter(r=>r.cand).map(r=>[r.cand.id,r.cand])));
   const teamNames=[leftName,rightName];
-  const portrait=(f,i)=>{
-    const c=scoreMaps[i].get(f.id);
-    return c&&typeof avatar==='function'?avatar(c):'';
+  const metrics=[['dmg','Damage dealt'],['abs','Damage taken'],['mit','Damage blocked'],['kos','Eliminations']];
+  const value=(f,key)=>Math.max(0,Number(f[key])||0);
+  const maxima=Object.fromEntries(metrics.map(([key])=>[key,Math.max(1,...all.map(f=>value(f,key)))]));
+  const bar=(key,label,amount,max,display=amount)=>`<div class="da-fighter-metric" data-metric="${key}"><div class="da-fighter-metric-label"><span>${label}</span><b class="num">${display}</b></div><div class="da-battle-track" role="img" aria-label="${label}: ${display}"><span style="width:${Math.min(100,Math.max(0,100*amount/max))}%"></span></div></div>`;
+  const card=(f,i)=>{
+    const c=scoreMaps[i].get(f.id),portrait=c&&typeof avatar==='function'?avatar(c):'';
+    const name=f.name||c?.n||f.id;
+    const status=hasHealth?`<small class="da-fighter-status ${f.hp>0?'is-alive':'is-eliminated'}">${f.hp>0?'Survived':`Eliminated${f.koRound?` · R${f.koRound}`:''}${f.koBy?` · by ${esc(f.koBy)}`:''}`}</small>`:'';
+    return `<article class="da-battle-cell da-fighter-card" data-fighter="${esc(f.id)}"><div class="da-battle-name">${portrait}<span>${esc(name)}</span></div>${status}${metrics.map(([key,label])=>bar(key,label,value(f,key),maxima[key])).join('')}${hasHealth?bar('hp','Remaining HP',Math.max(0,f.hp),Math.max(1,f.maxHp),`${Math.max(0,f.hp)}/${f.maxHp}`):''}</article>`;
   };
-  const fighterName=(f,i)=>f.name||scoreMaps[i].get(f.id)?.n||f.id;
-  const name=(f,i)=>`<div class="da-battle-name">${portrait(f,i)}<span>${esc(fighterName(f,i))}</span></div>`;
-  const panel=(key,label,description)=>{
-    const max=Math.max(1,...all.map(f=>Number(f[key])||0));
-    const cell=(f,i)=>{
-      if(!f)return '<div></div>';
-      const value=Number(f[key])||0;
-      return `<div class="da-battle-cell">${name(f,i)}<b class="num">${value}</b><div class="da-battle-track" role="img" aria-label="${esc(fighterName(f,i))}: ${value} ${esc(label)}"><span style="width:${100*value/max}%"></span></div></div>`;
-    };
-    const l=[...(a.fighters||[])].sort((x,y)=>y[key]-x[key]),r=[...(b.fighters||[])].sort((x,y)=>y[key]-x[key]);
-    return `<section class="da-battle-metric"><h4>${label}</h4><div class="da-battle-grid">${Array.from({length:Math.max(l.length,r.length)},(_,i)=>cell(l[i],0)+cell(r[i],1)).join('')}</div><p class="note">${description}</p></section>`;
-  };
-  const casualties=hasHealth?sides.map((s,i)=>{
+  const teams=sides.map((s,i)=>{
     const fs=s.fighters||[],alive=fs.filter(f=>f.hp>0).length;
-    return `<div class="da-battle-casualty"><b>${esc(teamNames[i])}</b><p><strong>${fs.length-alive}</strong> eliminated · <strong>${alive}</strong> survived</p>${fs.map(f=>`<div class="da-battle-status">${name(f,i)}<small>${f.hp>0?`Survived · ${f.hp}/${f.maxHp} HP`:`Eliminated${f.koRound?` · R${f.koRound}`:''}${f.koBy?` · by ${esc(f.koBy)}`:''}`}</small></div>`).join('')}</div>`;
-  }).join(''):'';
-  return `<section class="da-battle-stats">${hasHealth?`<h4>Casualties &amp; survivors</h4><div class="da-battle-grid">${casualties}</div>`:'<p class="note">Individual survivor data was not saved for this result.</p>'}${panel('dmg','Damage dealt','Damage after defense; includes excess damage on finishing blows.')}${panel('abs','Damage taken','Actual HP lost from enemy attacks, excluding excess damage and self-inflicted strain.')}${panel('mit','Damage blocked','Damage prevented by defenses, including shields.')}${panel('kos','Eliminations','Final blows credited to each fighter.')}</section>`;
+    return `<div class="da-battle-team ${i?'is-opponent':'is-your-team'}"><div class="da-battle-team-heading"><b>${esc(teamNames[i])}</b>${hasHealth?`<small>${fs.length-alive} eliminated · ${alive} survived</small>`:''}</div>${fs.map(f=>card(f,i)).join('')}</div>`;
+  }).join('');
+  return `<section class="da-battle-stats da-fighter-stats">${hasHealth?'<h4>Casualties &amp; survivors</h4>':'<p class="note">Individual survivor data was not saved for this result.</p>'}<div class="da-battle-grid">${teams}</div><p class="note da-fighter-stats-note">Each statistic uses the same scale across both teams; HP is relative to each fighter's maximum. Damage dealt includes excess on finishing blows. Damage taken is actual HP lost to enemy attacks. Damage blocked includes shields. Eliminations credit the final blow.</p></section>`;
 }
 function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName='Your team',rightName='Opponent',seed='',options={}) {
   if(!leftScore?.rows||!rightScore?.rows)return '';
