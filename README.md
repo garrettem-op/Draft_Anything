@@ -7,6 +7,9 @@ Draft anyone into any sport: all-time NBA legends, Marvel, cartoons, Muppets, vi
 - **Head-to-Head**: create a draft, send a friend the invite link, and draft live.
 - **Daily Grid**: solve a new 3×3 character trivia puzzle every day at midnight Eastern. Every intersection combines a talent pool and an attribute threshold. Nine guesses maximum, one per cell, no repeated characters. Browse and play historical grids and share your results.
 
+- **Gauntlet**: vote on head-to-head character matchups and build a ranking ladder.
+- **Tap One**: choose one character from each set of four cards across eight rounds.
+
 Live at https://garrettem-op.github.io/Draft_Anything/
 
 ## Version 2
