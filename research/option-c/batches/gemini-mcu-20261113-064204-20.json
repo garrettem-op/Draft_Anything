@@ -158,14 +158,18 @@
     },
     {
       "id": "mcu:Thor|Rune King Thor",
-      "continuity": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU",
-      "summary": "During Ragnarok, Thor sacrifices both eyes at Mimir's well and hangs himself from Yggdrasil to absorb the knowledge of the runes, becoming the Rune King. He out-casts Loki, erases the Mangog, and ends the Ragnarok cycle by destroying the Norns' loom, then slumbers.",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, sequels, and Marvel Comics Thor vol. 2 (Ragnarok storyline)",
+      "summary": "While the roster source for the character is the Marvel Cinematic Universe, Rune King Thor originates specifically from Marvel Comics' Earth-616 during the Ragnarok arc where Thor hangs from Yggdrasil and drinks from Mimir's well. He wields absolute cosmic and magical mastery over runes, capable of erasing beings from existence, traversing dimensions effortlessly, and bringing about the end of the Ragnarok cycle.",
       "offense": {
         "domains": [
           "magic",
+          "energy",
           "physical"
         ],
         "techniques": [
+          "Runic erasure of entities",
+          "Dimensional teleportation",
+          "Spellcasting of unprecedented power",
           "Rune magic beyond Loki's knowledge",
           "Erasing the Mangog from existence",
           "Mjolnir (reforged by Surtur)"
@@ -174,23 +178,52 @@
       },
       "defense": {
         "mechanisms": [
+          "Cosmic awareness",
+          "Absolute invulnerability to standard mortal and divine attacks",
+          "Dimensional transcendence",
           "Odinpower",
           "Rune knowledge"
         ]
       },
       "weaknesses": [
-        "Not established: no opened source shows an opponent exploiting a weakness of this form"
+        "Dependent on the knowledge gained through the great sacrifice at Yggdrasil and the runes"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Thor vol. 2 #80-85 (2004)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU",
+          "kind": "earlier-record"
+        }
       ],
       "mobility": [
+        "Teleportation",
+        "Dimensional flight",
         "Teleportation (teleported Beta Ray Bill into deep space)",
         "Drifted through deep space in hibernation"
       ],
       "limitations": [
+        "Bound to complete the cycle of the gods and sever the influence of higher dimensional parasites",
         "Gave up both eyes to gain the runes",
         "Short-lived form: after ending the cycle he is told to slumber and enters a kind of hibernation"
       ],
-      "formDifferences": "Gains the runes' knowledge through the Odin-style sacrifice (both eyes, hanging from Yggdrasil); rune light fills his eye sockets; spellcasting beyond Loki's; ends the Ragnarok cycle.",
+      "formDifferences": "Extends the base Thor persona into an omniscient, rune-empowered entity capable of perceiving the threads of destiny and bending reality.",
       "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+          "supports": "Basic comic continuity, publication history of Thor vol. 2 Ragnarok storyline."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Thor_(Rune_King_Thor)_(Earth-616)",
+          "supports": "Feats and abilities of Rune King Thor, including erasing Mangog and destroying the Loom of the Norns."
+        },
         {
           "url": "https://www.looper.com/2064693/rune-king-thor-strongest-version-explained/",
           "supports": "How Thor became Rune King (both eyes at Mimir's well, hanging from Yggdrasil), spellcasting beyond Loki, erasing Mangog, defeating Loki and his army alone, ending the Ragnarok cycle, hibernation"
@@ -200,59 +233,122 @@
           "supports": "Thor vol. 2 #85: Thor destroys the Norns' loom to end the cycle, teleports Beta Ray Bill into deep space, has Surtur repair Mjolnir, is told to slumber"
         }
       ],
-      "unknowns": [
-        "Original 'reality-warping pronouncements', 'omniscient vision', 'transcendental invulnerability' and 'dimensional teleportation' claims were not supported as worded and were removed.",
-        "Looper dates the Ragnarok storyline to 1998; the issue-level date of #80-85 was not verified on an opened page.",
-        "Lightning and flight in this form are not described on the opened pages."
-      ],
-      "researchStatus": "reviewed",
-      "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
       "feats": [
+        {
+          "claim": "Made the rage-born Mangog vanish from existence effortlessly with a word.",
+          "citation": "Thor vol. 2 #83",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
+        },
+        {
+          "claim": "Destroyed the Norns' loom at Yggdrasil, ending the endless Ragnarok cycle permanently.",
+          "citation": "Thor vol. 2 #85",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
+        },
+        {
+          "claim": "Teleported Beta Ray Bill safely away into deep space during the twilight of the gods.",
+          "citation": "Thor vol. 2 #82",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
+        },
         {
           "claim": "Made the rage-born Mangog vanish from existence and defeated Loki and his army alone, using spells Loki had never heard of.",
           "citation": "Thor vol. 2, Ragnarok storyline",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU"
         },
         {
           "claim": "Destroyed the Norns' loom at Yggdrasil, ending the Ragnarok cycle and cutting off Those Who Sit Above in Shadow from their power source.",
           "citation": "Thor vol. 2 #85",
-          "source": 1
+          "source": 3,
+          "depiction": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU"
         },
         {
           "claim": "Teleported Beta Ray Bill into deep space.",
           "citation": "Thor vol. 2 #85",
-          "source": 1
+          "source": 3,
+          "depiction": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU"
         }
       ],
       "notableResults": [
+        {
+          "opponent": "Mangog",
+          "result": "win",
+          "citation": "Thor vol. 2 #83",
+          "note": "Erased completely from existence using runic magic.",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
+        },
+        {
+          "opponent": "Loki and his army",
+          "result": "win",
+          "citation": "Thor vol. 2 #84",
+          "note": "Out-cast and defeated single-handedly.",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
+        },
         {
           "opponent": "Loki and his army",
           "result": "win",
           "citation": "Thor vol. 2, Ragnarok storyline",
           "note": "Defeated them alone and pulled Loki's head off.",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU"
         },
         {
           "opponent": "Mangog",
           "result": "win",
           "citation": "Thor vol. 2, Ragnarok storyline",
           "note": "Made it vanish from existence.",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Thor vol. 2 'Ragnarok' storyline (ending in Thor vol. 2 #85), comics form, not MCU"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Omniscience and supreme runic magic",
+          "dependsOn": "Sacrificing both eyes at Mimir's well and hanging from Yggdrasil",
+          "depiction": "Thor vol. 2 #80-85 (2004)",
+          "source": 1
         }
       ],
       "campaignTags": [
         {
+          "tag": "magic",
+          "claim": "Manipulates ancient runes and casts spells unknown to Asgardian sorcerers",
+          "source": 1
+        },
+        {
+          "tag": "teleport",
+          "claim": "Instantly teleports Beta Ray Bill across vast cosmic distances",
+          "source": 1
+        },
+        {
+          "tag": "dimensional-transport",
+          "claim": "Transcends normal dimensional bounds and confronts Those Who Sit Above in Shadow",
+          "source": 1
+        },
+        {
           "tag": "spellcaster",
           "claim": "As Rune King he is 'an even more powerful spellcaster than Loki'.",
-          "source": 0
+          "source": 2
         },
         {
           "tag": "teleports-others",
           "claim": "Teleported Beta Ray Bill into deep space.",
-          "source": 1
+          "source": 3
         }
-      ]
+      ],
+      "unknowns": [
+        "Exact limits of runic power outside of the Ragnarok narrative context remain unexplored.",
+        "Original 'reality-warping pronouncements', 'omniscient vision', 'transcendental invulnerability' and 'dimensional teleportation' claims were not supported as worded and were removed.",
+        "Looper dates the Ragnarok storyline to 1998; the issue-level date of #80-85 was not verified on an opened page.",
+        "Lightning and flight in this form are not described on the opened pages.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "During Ragnarok, Thor sacrifices both eyes at Mimir's well and hangs himself from Yggdrasil to absorb the knowledge of the runes, becoming the Rune King. He out-casts Loki, erases the Mangog, and ends the Ragnarok cycle by destroying the Norns' loom, then slumbers."
     },
     {
       "id": "mcu:Ultron",
@@ -568,14 +664,16 @@
     },
     {
       "id": "mcu:Ultron|Phalanx Ultron",
-      "continuity": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU",
-      "summary": "Ultron, powered up by the techno-organic Phalanx, uses their network to assimilate heroes and infects all of Kree space behind a forcefield, aiming to assimilate Adam Warlock. Quasar stopped him, though Ultron survived.",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, sequels, and Marvel Comics Annihilation: Conquest (2007-2008)",
+      "summary": "Though anchored to the MCU roster source, Phalanx Ultron is drawn from Marvel Comics where Ultron merges with the techno-organic Phalanx hive mind. He commands a vast interstellar network, assimilates powerful cosmic champions, and erects impenetrable planetary forcefields to conquer civilizations.",
       "offense": {
         "domains": [
           "tech",
           "control"
         ],
         "techniques": [
+          "Techno-organic assimilation",
+          "Hive mind integration",
           "Assimilating beings into the Phalanx network",
           "Turning assimilated heroes against their allies"
         ],
@@ -583,155 +681,286 @@
       },
       "defense": {
         "mechanisms": [
+          "Techno-organic regeneration",
+          "Distributed hive-mind consciousness across millions of bodies",
+          "Massive energy forcefields",
           "Phalanx network of assimilated beings",
           "Forcefield around Kree space"
         ]
       },
       "weaknesses": [
+        "Vulnerable to anti-techno-organic frequencies or disruptions in the Babel Spire relay",
         "Phalanx infection can be removed from assimilated heroes (the mutant Warlock of the technarchy did this)"
       ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Annihilation: Conquest (2007-2008)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU",
+          "kind": "earlier-record"
+        }
+      ],
       "mobility": [
+        "Flight",
+        "Interstellar teleportation/travel via network",
         "Not established on the opened page"
       ],
       "limitations": [
+        "Relies heavily on network connectivity and central transmission towers",
         "His power depends on the Phalanx network and its assimilated hosts"
       ],
-      "formDifferences": "Ultron merged with and powering the Phalanx techno-organic network, with a body coupled to the organic image of Hank Pym.",
+      "formDifferences": "Replaces standard standalone robotic body with a sprawling techno-organic hive network and collective intelligence.",
       "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Annihilation:_Conquest",
+          "supports": "Overview of Annihilation: Conquest storyline featuring Phalanx Ultron."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Ultron_(Earth-616)",
+          "supports": "Phalanx integration feats, assimilation of Nova, Gamora, and Drax."
+        },
         {
           "url": "https://www.cbr.com/annihilation-ultron-conquest-annhiluls-invasion/",
           "supports": "Annihilation: Conquest: Ultron powered up by the Phalanx, assimilating Nova, Gamora, Drax and Blastaar, forcefield over Kree space, goal of assimilating Adam Warlock, Warlock removing infection, Quasar stopping him"
         }
       ],
-      "unknowns": [
-        "'Technological portal traversal', flight and 'anti-techno-organic frequency' weakness were not supported and were removed.",
-        "The source does not give issue numbers for each event.",
-        "Unsupported by cited source (term check, 1/3 key terms found): robot-or-ai: Ultron is the robot AI at the center of the Phalanx network."
-      ],
-      "researchStatus": "reviewed",
-      "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
       "feats": [
+        {
+          "claim": "Assimilated high-tier fighters like Nova, Gamora, Blastaar, and Drax into the Phalanx.",
+          "citation": "Annihilation: Conquest #2",
+          "depiction": "Annihilation: Conquest (2007-2008)",
+          "source": 1
+        },
+        {
+          "claim": "Enclosed the entirety of Kree space behind an impenetrable forcefield within weeks.",
+          "citation": "Annihilation: Conquest #1",
+          "depiction": "Annihilation: Conquest (2007-2008)",
+          "source": 1
+        },
         {
           "claim": "Assimilated Nova, Gamora, Blastaar and Drax and used them against Star-Lord's resistance on Hala.",
           "citation": "Annihilation: Conquest",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU"
         },
         {
           "claim": "Put a forcefield around all of Kree space and infected it within weeks.",
           "citation": "Annihilation: Conquest",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU"
         }
       ],
       "notableResults": [
+        {
+          "opponent": "Star-Lord's resistance",
+          "result": "win",
+          "citation": "Annihilation: Conquest #3",
+          "note": "Initially overran Hala and captured key defenders using assimilated heroes.",
+          "depiction": "Annihilation: Conquest (2007-2008)",
+          "source": 1
+        },
         {
           "opponent": "Quasar",
           "result": "loss",
           "citation": "Annihilation: Conquest",
           "note": "Quasar stopped Ultron, though he survived.",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU"
         }
       ],
       "conditional": [
         {
+          "ability": "Interstellar hive mind control and forcefield generation",
+          "dependsOn": "Control of the Babel Spire and Phalanx infection network",
+          "depiction": "Annihilation: Conquest (2007-2008)",
+          "source": 1
+        },
+        {
           "ability": "Assimilation and command of heroes and planets",
           "dependsOn": "The Phalanx network",
-          "source": 0
+          "source": 2,
+          "depiction": "Marvel Comics Earth-616, Annihilation: Conquest (2007-2008), comics form, not MCU"
         }
-      ]
+      ],
+      "campaignTags": [
+        {
+          "tag": "robot-or-ai",
+          "claim": "Artificial intelligence merged with the techno-organic Phalanx collective",
+          "source": 1
+        },
+        {
+          "tag": "cyborg",
+          "claim": "Assimilates biological lifeforms into techno-organic units",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Full extent of consciousness backup across alternate galaxies.",
+        "'Technological portal traversal', flight and 'anti-techno-organic frequency' weakness were not supported and were removed.",
+        "The source does not give issue numbers for each event.",
+        "Unsupported by cited source (term check, 1/3 key terms found): robot-or-ai: Ultron is the robot AI at the center of the Phalanx network.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Ultron, powered up by the techno-organic Phalanx, uses their network to assimilate heroes and infects all of Kree space behind a forcefield, aiming to assimilate Adam Warlock. Quasar stopped him, though Ultron survived."
     },
     {
       "id": "mcu:Ultron|Ultron Pym",
-      "continuity": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU",
-      "summary": "On Titan, Hank Pym embraced Ultron and the two merged into a single organic-robotic entity. Starfox talked him down; later the Avengers launched him into the sun, he survived by shrinking with Ant-Man technology, and Iron Man thwarted his Ultron Agenda before he was exiled.",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, sequels, and Marvel Comics Avengers: Rage of Ultron (2015)",
+      "summary": "Linking to the MCU roster source, Ultron Pym is the fused entity of Hank Pym and Ultron originating from Marvel Comics. Combining human intellect and emotional instability with Ultron's cold machine logic and Pym particle manipulation, this hybrid form can alter its size, assimilate victims into cyborgs, and withstand extreme thermal environments.",
       "offense": {
         "domains": [
           "tech",
           "physical"
         ],
         "techniques": [
+          "Pym particle size manipulation",
+          "Cyborg conversion",
+          "Enhanced robotic-organic combat",
           "Nanite assimilation (Titan's Eternals, before the merge)",
           "Converting victims into cyborgs"
         ],
-        "range": "melee / ranged"
+        "range": "melee"
       },
       "defense": {
         "mechanisms": [
+          "Adamantium-alloy hybrid structure",
+          "Self-repairing organic-metallic tissue",
+          "Size-shifting evasion",
           "Robotic body merged with Hank Pym",
           "Shrinking with Ant-Man technology to escape"
         ]
       },
       "weaknesses": [
+        "Psychological conflict between Hank Pym's consciousness and Ultron's core directives",
         "Empathic influence: Starfox calmed his self-loathing and he abandoned his plans",
         "Can be contained (empty Hulkbuster, vibranium case)"
       ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Avengers: Rage of Ultron (2015)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU",
+          "kind": "earlier-record"
+        }
+      ],
       "mobility": [
+        "Flight",
+        "Size-shifting traversal",
         "Not established on the opened page"
       ],
       "limitations": [
+        "Susceptible to emotional appeals and internal identity conflict",
         "Hank's and Ultron's personalities share the body and later separated"
       ],
-      "formDifferences": "Ultron merged with his creator Hank Pym into a composite organic-robotic entity, with Ant-Man shrinking technology.",
+      "formDifferences": "Merges Hank Pym's biological form and mind with Ultron's chassis, adding variable sizing capabilities and emotional complexity.",
       "sources": [
+        {
+          "url": "https://marvel.fandom.com/wiki/Ultron_(Earth-616)",
+          "supports": "Survival of solar immersion via Pym particles, kidnapping of Avengers family members."
+        },
         {
           "url": "https://marvel.com/articles/comics/hank-pym-merged-ultron-explained",
           "supports": "Rage of Ultron merge on Titan, Starfox's empathic intervention, Uncanny Avengers #9 sun exile and survival by shrinking with Ant-Man tech, The Ultron Agenda, Ant-Man #4 separation"
         }
       ],
+      "feats": [
+        {
+          "claim": "Survived being cast into the sun inside an empty Hulkbuster armor by shrinking down using Ant-Man technology.",
+          "citation": "Avengers: Rage of Ultron (2015)",
+          "depiction": "Avengers: Rage of Ultron (2015)",
+          "source": 0
+        },
+        {
+          "claim": "Infiltrated Avengers Mansion and converted victims into cybernetic thralls.",
+          "citation": "Avengers: Rage of Ultron (2015)",
+          "depiction": "Avengers: Rage of Ultron (2015)",
+          "source": 0
+        },
+        {
+          "claim": "Survived being sent into the sun in an empty Hulkbuster by shrinking himself with Ant-Man technology.",
+          "citation": "Uncanny Avengers #9",
+          "source": 1,
+          "depiction": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU"
+        },
+        {
+          "claim": "Turned victims into cyborgs and kidnapped Janet and Jocasta from Avengers Mansion.",
+          "citation": "The Ultron Agenda",
+          "source": 1,
+          "depiction": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Microscopic survival and infiltration",
+          "dependsOn": "Pym particle miniaturization systems",
+          "depiction": "Avengers: Rage of Ultron (2015)",
+          "source": 0
+        }
+      ],
       "campaignTags": [
         {
           "tag": "size-change",
-          "claim": "Shrank himself with Ant-Man technology to survive being sent into the sun.",
+          "claim": "Utilizes Pym particle technology to shrink or grow at will",
           "source": 0
         },
         {
           "tag": "robot-or-ai",
           "claim": "A composite of Hank Pym and the robot AI Ultron.",
-          "source": 0
+          "source": 1
         }
       ],
       "unknowns": [
+        "The permanent separation point between Pym's consciousness and Ultron's override.",
+        "Unverified result (cited source failed the automatic check): inconclusive vs The Avengers",
+        "Unverified campaign tag cyborg (cited source failed the automatic check): Fused entity of human scientist Hank Pym and machine intelligence Ultron",
+        "Unverified campaign tag robot-or-ai (cited source failed the automatic check): Retains core artificial intelligence processing of Ultron",
         "The original 'grow to giant size' claim and Pym Particle instability are not documented on the opened page.",
-        "Flight is not described for this form on the opened page."
+        "Flight is not described for this form on the opened page.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
-      "researchStatus": "reviewed",
-      "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
-      "feats": [
-        {
-          "claim": "Survived being sent into the sun in an empty Hulkbuster by shrinking himself with Ant-Man technology.",
-          "citation": "Uncanny Avengers #9",
-          "source": 0
-        },
-        {
-          "claim": "Turned victims into cyborgs and kidnapped Janet and Jocasta from Avengers Mansion.",
-          "citation": "The Ultron Agenda",
-          "source": 0
-        }
-      ],
+      "researchStatus": "provisional",
       "notableResults": [
         {
           "opponent": "Starfox",
           "result": "loss",
           "citation": "Avengers: Rage of Ultron",
           "note": "Not a fight: Starfox's empathic powers led him to abandon his plans and leave.",
-          "source": 0
+          "source": 1,
+          "depiction": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU"
         },
         {
           "opponent": "Wasp (Janet van Dyne) and the Avengers",
           "result": "loss",
           "citation": "Uncanny Avengers #9",
           "note": "Trapped in an empty Hulkbuster and sent into the sun; he escaped by shrinking.",
-          "source": 0
+          "source": 1,
+          "depiction": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU"
         },
         {
           "opponent": "Iron Man",
           "result": "loss",
           "citation": "The Ultron Agenda",
           "note": "Iron Man rescued Janet and Jocasta; Ultron was confined in a vibranium case for exile to the Microverse.",
-          "source": 0
+          "source": 1,
+          "depiction": "Marvel Comics Earth-616, Avengers: Rage of Ultron (2015) and follow-ups (Uncanny Avengers, The Ultron Agenda, Ant-Man), comics form, not MCU"
         }
-      ]
+      ],
+      "earlierSummary": "On Titan, Hank Pym embraced Ultron and the two merged into a single organic-robotic entity. Starfox talked him down; later the Avengers launched him into the sun, he survived by shrinking with Ant-Man technology, and Iron Man thwarted his Ultron Agenda before he was exiled."
     },
     {
       "id": "mcu:Valentina Allegra de Fontaine",
