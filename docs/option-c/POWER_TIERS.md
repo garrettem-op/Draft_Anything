@@ -119,8 +119,31 @@ Measured (1,000 seeded duels, before to after): Bayonetta vs Dante 38.6% to 78.0
 
 **What the full review shows:** in a duel, stored attributes outweigh the tier. Sonic and Shadow are tiered together and Sonic still wins only 16%; Cloud beat Sephiroth and wins 24%. The next calibration step is attributes for the hand-authored pools' top characters (problem 4), not more tiers.
 
-## Left at the standard because the record has no feat that supports more
-Sentry, Martian Manhunter, Fernus the Burning, King Shazam, Apex Lex, Ikaris, Sersi, Wong, Human Torch, Rey, Lobo (tier 2 only), and the Star Wars forms without feats (Dark Empire Luke, Vader of Mustafar, Ahsoka the White). They need a feats pass before they can be tiered higher.
+## Feats pass (2026-11-29)
+The characters the review left at the standard for lack of a feat have been read again. Where a well-known feat was missing, it was added to the record with its citation (11 records; each carries a note that the feat is not independently verified), and the tier is tied to it like any other.
+
+| Character | Tier | Basis |
+| --- | --- | --- |
+| Sentry | 4, melee signature | Easily overpowered the assembled Thunderbolts (Thunderbolts*, 2025). Durability: extreme. |
+| Martian Manhunter | 3, psychic | Infiltrated the Hyperclan and freed the captured League (JLA #1-4, 1997). |
+| Fernus the Burning | 4, psychic | Fought the whole Justice League at once (JLA #84-89, 2003). |
+| Apex Lex | 3 | Defeated the Batman Who Laughs (Year of the Villain: Hell Arisen #4, 2020). |
+| Ikaris | 3 | Fought four Eternals together at the Emergence (Eternals, 2021). |
+| Sersi | 3 | Turned the Celestial Tiamut to stone through the Uni-Mind (already in the record). |
+| Human Torch | 3 | Supernova blast (technique on record). |
+| Rey | 3 | Turned Palpatine's lightning back on him (The Rise of Skywalker, 2019). |
+| Dark Empire Luke | 3 | Brought down an Imperial walker with the Force (Dark Empire #1, 1991). |
+| Aang | 3 | Fought Fire Lord Ozai under Sozin's Comet and redirected his lightning. |
+| Zuko | 3 | Redirected Ozai's lightning; held the upper hand over Azula in their Agni Kai. Tiered with Katara and Toph. |
+| Mew | 3 | Matched Mewtwo blow for blow (Pokémon: The First Movie, 1998). |
+| Thrall | 3 | Struck down Deathwing with the Dragon Soul (World of Warcraft: Cataclysm). |
+| Death Knight Arthas | 3 | Defeated Illidan before the Frozen Throne (Warcraft III: The Frozen Throne). |
+| Darkspine Sonic, Excalibur Sonic | 3 | Defeated Alf Layla wa-Layla; defeated Merlina (techniques on record). |
+| Liu Kang | 3 | Won the Mortal Kombat tournament and defeated Shang Tsung (already in the record). |
+
+**No move on the same pass** (ordinary sidearms and stun gadgets are weapons, per the rubric, and are covered by the character's fighting proficiency): Black Widow, Yelena Belova, Star-Lord, Tracer, Nebula. They were briefly tier 1 on 2026-11-29; as a power, Widow's Bite skipped Captain America's body and made her his equal.
+
+**Read again and left at the standard:** Wong, Lobo, Mega Man, Commander Shepard, Master Shifu, Elastigirl, Frozone, Violet, Plankton and SpongeBob (the standard fits what their records show); King Shazam, Vader of Mustafar, Ahsoka the White and Evil Ryu (no feat that can be cited with confidence for that exact form).
 
 ## Problems this review exposed (not fixed here)
 **Update, 2026-11-27:** problems 2, 4, 6 and 7 now have fight rules in `docs/option-c/FIGHT_RULES.md` (powers that overcome, strength above the scale and a brawler's aim for reviewed melee signatures, skill and armour, named counters). Professor X vs John Wick 3% to 73%; Hulk vs Thor 15% to 39%; Harry Potter vs a Dementor 6% to 76%; Gimli vs Legolas 5% to 14% (better, not fixed: the rest is stored attributes). Problems 3 and 8 are open. Problem 5 (the evaluator) was brought level and refitted on 2026-11-28 (`CALIBRATION.md`).

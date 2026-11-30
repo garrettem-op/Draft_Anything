@@ -1,4 +1,4 @@
-# Version 2 fight rules (2026-11-27, form on the day added 2026-11-28)
+# Version 2 fight rules (2026-11-27; form on the day 2026-11-28; the body, delivery and support 2026-11-29; prophecy and documented duels 2026-11-30)
 
 The character review (`POWER_TIERS.md`) left four results that data could not fix. These rules fix them in the fight engine (`data/brawl-combat.js`). All of them follow the research switch: with `?researchPowers=0` none acts and the engine is Version 1's, which the golden fixtures prove byte for byte. Version 1 itself is not changed.
 
@@ -19,6 +19,9 @@ Marked so far: Professor X, Cassandra Nova, Druig, Gorilla Grodd (take control o
 `research/option-c/counters.json` lists a specific thing that drives off specific creatures. The generator refuses a counter unless each target's own record names it among its weaknesses, and it finds the holders itself: every identity in the listed pools whose own record names the counter. On the holder's first attack of every third round, a hit on that creature has the listed chance to drive it off.
 - **Patronus Charm** against the Dementor (65%): 16 holders found in the Harry Potter records, from Harry to Umbridge. Draco Malfoy's record has none, so he has no counter.
 - **Phial of Galadriel** against Shelob (40%): Frodo and Sam.
+- **Black Arrow** against Smaug (50%, slays): Bard. **Gurthang** against Glaurung (40%, slays): Túrin. **Mud camouflage** against the Jungle Hunter Predator (30%, a trap): Dutch.
+
+**Counters that break a protection (2026-11-30).** A counter of kind `break` does not end the fight: it strips, for the rest of the fight, whatever puts its target's body beyond reach (its durability tier drops to 2 and its ward is gone). **Barrow-blade** against the Witch-king (Merry, 60%), **Dragonrend** against Alduin (the Dragonborn, 60%), **Book of Amun-Ra** against Imhotep (Evelyn, 50%). Each target's own record names the counter as the way it was beaten.
 
 ## 3. Reviewed melee signatures: strength above the scale, and a brawler's aim
 A reviewed melee signature (an individual profile, or a research move with a reviewed tier) is tied to a feat.
@@ -28,8 +31,9 @@ A reviewed melee signature (an individual profile, or a research move with a rev
 - **It strikes above its owner's stored body** when judged against a tougher opponent's body.
 
 ## 4. Skill and armour
-- **Documented proficiency** (trained, expert, master, from the record's techniques) now also sets a floor under Accuracy in a fight (84 / 88 / 92), makes the fighter harder to hit with bodily blows (5 / 6 / 7 points), and lets skill work around part of a tougher human-range body (15 / 20 / 30% of the gap). The steps between levels are deliberately small, because the level word comes from the record's wording and has not been reviewed fighter by fighter.
-- **Reviewed proficiency.** A review may set the level, citing one of the record's own techniques: Gimli ("killed 42 Orcs at Helm's Deep, one more than Legolas"), Aragorn, Cassandra Cain and Deathstroke are masters.
+- **Skill and strength combine (2026-11-30).** A documented weapon or technique carries the blow (the floor of 70 / 80 / 90 under Strength), and a strong fighter also puts 40% of the Strength above an average build (70) behind it. Before this, a master spy struck as hard as a master super-soldier.
+- **Documented proficiency** (trained, expert, master, from the record's techniques) sets a floor under Accuracy in a fight (82 / 88 / 94), makes the fighter harder to hit with bodily blows (4 / 7 / 10 points), lets skill work around part of a stronger human body (15 / 25 / 35% of the gap), and lets the weapon carry the blow (a floor of 70 / 80 / 90 under Strength). Until 2026-11-29 the steps were smaller (84 / 88 / 92, 5 / 6 / 7 points, 15 / 20 / 30%), because the level word came from the record's wording alone.
+- **Reviewed proficiency (complete 2026-11-29).** Every pool has been read fighter by fighter: 340 levels are set by review, each citing one of the record's own techniques (141 masters, 198 experts, 1 trained), and 52 false readings are removed (a Squirtle's Water Gun is not marksmanship). A form of the same person keeps the person's level, citing the form's own record. The other 199 fighters stay "trained" as their wording reads. `research/option-c/power-tiers.json` holds the list (`proficiency`, `noProficiency`).
 - **Worn armour** named in the record's defence wording (mail, plate, kevlar, body armour, a carried shield; not hides or power barriers) turns a share of bodily blows: 4% light, 7% standard, 10% heavy. 149 identities have it.
 - **Limits.** Parrying and armour count half against a beyond-human body one tier above the defender's and not at all two tiers above, and skill does not work around an extreme body. A power user's strikes are not bodily blows.
 
@@ -38,7 +42,7 @@ Fights are long, so luck evens out: a fighter 40% better per round won 95% of th
 - **The swing follows how close the fight is.** Before the fight, two private probe fights with no form, on their own fixed random stream (never the game's dice), measure the margin: the difference in the share of health each side has left. An even fight gets the full swing; it fades to none once one side would finish with 60% more of its health left. Hedwig against Harry Potter, or Batman against Superman, get none or almost none.
 - **Size:** about ±28% damage for a typical fighter in an even fight (a log spread of 0.6 on a three-dice draw).
 - **Form scales the damage that gets through the defences**, not the raw blow, so a flat defence (a cartoon's resilience) keeps its weight.
-- **A good day does not make a bodily blow hurt a tougher body more.** Against a body tier above the striker's, form can only cost damage, never add it. Captain America's best day does not make his punches hurt the Hulk more.
+- **A good day does not make a bodily blow hurt a tougher body more.** Against a beyond-human or extreme body above the striker's (rule 6), form can only cost damage, never add it. Captain America's best day does not make his punches hurt the Hulk more.
 - The same seed always gives the same fight, and the teams passed in are not changed.
 
 | Duel (1,000 seeded) | No form | With form |
@@ -59,6 +63,120 @@ Fights are long, so luck evens out: a fighter 40% better per round won 95% of th
 
 **Limit found while calibrating.** A wider swing does not get Gimli much past 25%: it pulls every favourite toward a coin flip first (at double the size, Batman vs John Wick falls to 58% and Bugs Bunny vs Batman to 66%). Gimli's remaining gap is his stored attributes: Legolas is rated faster, more agile and more accurate on every score. Cassandra Cain vs Deathstroke stays near 15%, because Deathstroke's enhanced body is a tier above hers, so her good days do not help her blows.
 
+## 6. The body: durability is not Size or Strength
+Version 1 called a body beyond-human when its stored Strength was 90 and Endurance 85. That let template numbers stand in for toughness (every Elf-lord in the Middle-earth pool had Strength 92 and Endurance 98, and so the Hulk's body tier) and gave the Hulk nothing over a strong man except that tier.
+
+Now the body tier of a researched character follows **documented durability**, read from the defense wording of its own record (`data/option-c/research-profile.js`) and corrected by review in `research/option-c/bodies.json`. Every reviewed entry cites the record's own words, and the generator refuses one that does not.
+
+| Grade | Wording it is read from | In a fight |
+| --- | --- | --- |
+| extreme | invulnerable, indestructible, impervious, extreme or divine durability | body tier 3, and it guards one tier above the scale |
+| superhuman | superhuman or enhanced durability, a healing factor, a body of metal or stone | body tier 2, or 3 with Strength 90 and Endurance 85 |
+| hardy | a tough constitution, a thick hide, pain tolerance | body tier by Strength and Endurance, at most 2 |
+| none documented | | at most 2 |
+
+- **Not the body:** a suit, armour, a cowl, a shield, a ring or a vehicle is gear (rule 4), a conditional or one-off effect is not standing durability, and "no superhuman durability" is a negation. Cartoons and Muppets keep their own resilience models. NBA players and the three unresearched identities keep the Version 1 reading.
+- **Above the scale.** An extreme body turns 22% of a blow from a body two tiers below it and 11% from one tier below (up to 45%), and such a striker has no good days against it (rule 5). A body that is extreme, or strong above the scale (rule 3), and has Strength 90 also strikes one tier above the scale, so the Hulk, Thor and Superman still hurt each other, and gear counts for nothing against them.
+- **A tough body takes blows like a bigger one.** Documented durability sets a floor under Size where Size feeds health and armour (75 / 85 / 95), so a Dwarf's constitution is not penalised for his height.
+- **Skill has good days against a tougher human-range body.** Rule 5's "no good days" now applies only against a beyond-human or extreme body.
+- **Skill works around a stronger human body, not superhuman durability.** The share of the tier gap that an expert or master works around (rule 4) applies only where the tougher body has no documented superhuman durability.
+- **Size is mass, not toughness.** Where a character's ratings were earned outside combat (`data/brawl-combat-transfer.js`: the NBA pool, with individual records for players with fight training), Size above an average build (70) counts 50% toward health and armour (70% with documented fight training), and a Tank slot's fit is adjusted the same way. This is the owner's deferred ruling on NBA players as Tanks (2026-11-27): Version 2 separates durability from size.
+- **A minor gadget does not replace how its owner fights.** A tier-1 research move (a stun gauntlet, a sidearm, a trainee's trick) is used on its cadence, but between uses its owner strikes with the body. Black Widow's and Yelena Belova's Widow's Bite, Star-Lord's blasters, Tracer's pistols and Nebula's wrist blasters are tier 1.
+- **Anticipation.** A record that names it (precognition, a danger sense, reading the opponent's body) makes the fighter 7 points harder to hit, by anything that has to be aimed. Powers that need no aim (mind, magic, reality, cosmic, control, time) ignore it. 14 identities, among them Cassandra Cain, Spider-Man, Daredevil, Yoda and Obi-Wan Kenobi.
+
+Counts: 105 extreme, 181 superhuman and 77 hardy identities; 86 grades set and 10 removed by review.
+
+## 7. Delivery: weapon and power skill, not footspeed
+Speed fed striking power three times, so a faster fighter hit harder, and lowering Speed for a limp or an old man's body cost a duellist tens of points. How fast a blow arrives is skill with the weapon or the power: documented proficiency, a reviewed melee signature or a power now sets the same floor (82 / 88 / 94, or the power's own) under the Speed and Reflexes that go into striking power, under the Speed that decides who acts first, and under the Speed that decides whether the blow outpaces its target. Being hit still reads the stored Agility and Reflexes.
+
+**Cartoon physics is a power too.** A profiled cartoon's gags land, arrive and carry the blow by that power (90% of the floor for striking power: an anvil does not need a strong arm): the same floor, scaled by how much of the ToonForce profile is combat-relevant (93 for Bugs Bunny, 65 for Marge Simpson), and a master's parry counts for less against cartoon body manipulation, as the tier gap already does. Without this, rules 3, 4 and 7 left cartoon physics behind skill (Bugs Bunny vs Batman is 72%, as before the rules).
+
+That lets stored attributes be honest. Gandalf (Speed 94 to 70, Agility 94 to 72, Strength 93 to 74), Saruman (94 / 94 / 93 to 64 / 66 / 70) and Alastor Moody (Speed 83 to 58, Agility 84 to 60, for the wooden leg) lose the template bodies they never had (`docs/middle-earth-attribute-review.md`, `docs/harry-potter-attribute-review.md`).
+
+## 8. Support from the Reinforcement
+The Reinforcement does one thing for the side, read from reviewed evidence only (the reviewed ability index in `data/character-abilities.js`, the research record's barriers and its own `support` lines). One kind per Reinforcement, in this order, and no kind uses dice:
+
+| Kind | Who | What it does |
+| --- | --- | --- |
+| Healing (28) | `heals-others`, or field medicine in the record | From round 4, every fourth round: the most wounded ally recovers 8% of full health. Katara, Elrond, Grogu, Madam Pomfrey, Alfred |
+| Shielding (133) | A cast barrier in the record: telekinetic, magical, the Force or a Lantern construct (a suit's or armour's energy shield stays personal) | From round 2, every fourth round: a 30-point barrier on the most wounded ally, up to 60. Invisible Woman, Doctor Strange, Green Lantern, Zatanna, the Jedi, the Hogwarts duellists |
+| Extraction (16) | `teleports-others` or `portals` | Once a fight: an ally who falls is pulled out and back with 15% of full health. America Chavez, Heimdall, Wong, Dobby |
+| Control (15) | `mind-control` | From round 3, every fourth round: the most dangerous enemy loses its next action, unless it is a machine, guards its mind or holds a combat rank. Mantis, Scarlet Witch, Gorilla Grodd, Druig |
+| Telepathic link (13) | `telepathy` | Every ally is 3 points more likely to land a blow. Professor X, Martian Manhunter, Galadriel, Zelda |
+| Analysis (24) | `inventor` with Game IQ 90, or coordination in the record | Every ally's blows do 5% more after defences. Batman, Barbara Gordon as Oracle, Shuri, Iron Man, Hank Pym |
+
+Measured: a fixed three-fighter team wins 55% of 300 seeded fights with no Reinforcement, and 58% to 64% with each kind. Tactics and morale beyond these remain with the Commander's rating. The result reports the kind and what it did (`support` on each side).
+
+## 9. Prophecy and protection
+`research/option-c/prophecies.json`. Each entry is tied to the holder's own record, and the generator refuses one that is not.
+
+- **Glorfindel's prophecy** ("not by the hand of man will he fall"). The Witch-king's record names the woman and the hobbit who brought him down. A woman (the Campaign trait) or a hobbit strikes past the protection that puts his body beyond reach, and he falters before them ("as if in sudden doubt": his blows on them do 75%). Every man still faces his wraith body. Éowyn alone wins 33% (was 0%); with Merry's Barrow-blade (rule 2), more; Aragorn under 1%.
+- **Lily Potter's protection.** Harry's record names his mother's sacrifice and Voldemort's names Lily's protection. 15% of Voldemort's curses on Harry rebound on Voldemort (the 1981 and 1998 curses). Harry wins 39% (was 7%); Voldemort is still the stronger duellist.
+
+## 10. Documented duels
+`research/option-c/duels.json`, reviewed in [HEAD_TO_HEAD_REVIEW.md](HEAD_TO_HEAD_REVIEW.md). A one-on-one result that the characters' own records document, which the engine otherwise got wrong. The generator refuses an entry whose basis is not a notable result in the cited record. In a fight between those two exact identities, the favoured side's damage is multiplied by the entry's edge and the other side's is divided by it; nothing else changes. Edges are editorial calibration to a stated band (300 seeded duels) so the documented result shows without becoming certain. `kind: even` marks a mutual kill, a draw, or wins documented both ways.
+
+Where the record shows a mind or magic power working on that exact opponent (Lúthien enchanting Morgoth), `proven` stops his rank and ward from cutting that power.
+
+| Favoured | Over | Kind | Edge | Band |
+| --- | --- | --- | ---: | --- |
+| Mario | Bowser | win | 1.5 | 55 to 85% |
+| Kirby | Meta Knight | win | 1.3 | 55 to 85% |
+| Luke Skywalker | Darth Vader | win | 1.1 | 50 to 75% |
+| Rey | Kylo Ren | win | 1.1 | 50 to 75% |
+| Chell | GLaDOS | win | 1.1 | 50 to 85% |
+| Molly Weasley | Bellatrix Lestrange | win | 1.1 | 50 to 75% |
+| Road Runner | Wile E. Coyote | win | 2.1 | 60 to 95% |
+| Tweety | Sylvester | win | 1.6 | 55 to 90% |
+| Speedy Gonzales | Sylvester | win | 1.1 | 55 to 90% |
+| Sandy Cheeks | SpongeBob SquarePants | win | 1.6 | 55 to 85% |
+| Hercules | Hades | win | 1.1 | 45 to 75% |
+| Arthas Menethil | Illidan Stormrage | win | 1.15 | 45 to 75% |
+| Supreme Leader Snoke | Rey | win | 1.15 | 50 to 80% |
+| Dobby | Lucius Malfoy | win | 1.1 | 45 to 70% |
+| Eärendil | Ancalagon the Black | win | 1.15 | 45 to 75% |
+| Princess Peach | Bowser | win | 1.3 | 35 to 60% |
+| Doomsday | Darkseid | win | 1.4 | 35 to 60% |
+| Lúthien Tinúviel | Morgoth (Melkor) | win, proven | 1.05 | 20 to 40% |
+| Gamora | Nebula | win | 1.1 | 50 to 80% |
+| Black Widow | Taskmaster | win | 1.15 | 50 to 75% |
+| Neville Longbottom | Nagini | win | 1.05 | 45 to 70% |
+| Ecthelion of the Fountain | Gothmog (Lord of Balrogs) | even | 1.3 | 40 to 60% |
+| Doomsday | Superman | even | 1.05 | 40 to 60% |
+| Jessica Jones | Luke Cage | even | 1.4 | 35 to 60% |
+| Patrick Star | SpongeBob SquarePants | even | 1.3 | 40 to 60% |
+| Knuckles | Sonic the Hedgehog | even | 1.1 | 35 to 55% |
+| Sub-Zero | Scorpion | even | 1.1 | 40 to 60% |
+| Batman | Bane | even | 1.15 | 40 to 60% |
+| Superman | Darkseid | even | 1.2 | 35 to 60% |
+
+## Commanders: what the Leadership was earned leading
+Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
+
+Template commanders corrected at the same time: Amandil, Théoden, Denethor II and Seraphina Picquery (the attribute reviews).
+
+| Duel (600 seeded) | Before rules 6 to 8 | After |
+| --- | --- | --- |
+| Gimli vs Legolas | 19.2% | 45.7% |
+| Cassandra Cain vs Deathstroke | 15.0% | 38.7% |
+| Captain America vs Hulk | 22.5% | 5.3% |
+| John Wick vs Hulk | 14.3% | 1.5% |
+| Captain America vs Thor | 3.7% | 1.7% |
+| Cassandra Cain vs Batman | 25.3% | 47.7% |
+| Boromir vs Gimli | 62.7% | 56.5% |
+| Hulk vs Thor | 46.5% | 49.5% |
+| Thor vs Thanos | 47.8% | 41.2% |
+| Cloud vs Sephiroth | 37.5% | 40.3% |
+| Batman vs John Wick | 60.8% | 61.2% |
+| Bane vs Batman | 76.0% | 75.2% |
+| Leonidas vs Achilles | 41.7% | 49.7% |
+| Maximus vs LeBron James | 62.7% | 88.2% |
+| Conan vs Shaquille O'Neal | 93.2% | 99.2% |
+| Captain America vs Black Widow | 51.0% | 57.7% |
+| Alastor Moody vs Bellatrix Lestrange | 49.0% | 46.8% |
+| Gandalf vs Saruman | 56.2% | 56.8% |
+| Batman vs Superman | 2.0% | 0.0% |
+
 ## Measured (1,000 seeded duels, before to after)
 | Duel | Before | After |
 | --- | --- | --- |
@@ -78,9 +196,6 @@ Fights are long, so luck evens out: a fighter 40% better per round won 95% of th
 Earlier fixtures after the change: Batman vs John Wick 72.6% (60.7%; his armoured suit now counts), Bane vs Batman 80.1% (81.5%), Jean Grey vs Achilles 79.5% (unchanged), Thor vs Thanos 39.7% (49.9%; Thanos's strength above the scale), Legolas vs Aragorn 70.2% (67.6%).
 
 ## What is still not right
-- **Gimli vs Legolas (19.6% with form)** is a contest now, but Legolas is still rated faster, more agile and more accurate on every score. **Cassandra Cain vs Deathstroke (15%)**: his enhanced body outclasses hers.
-- **Captain America vs Hulk (19% with form)**: the engine already scores it as a close fight the Hulk wins with little health left; the Hulk's damage against a shielded super-soldier is the thing to look at.
-- **Proficiency levels are unreviewed** for all but four fighters. A full pass (as was done for power tiers) would let the steps between levels be larger.
-- **Prophecy** (the Witch-king and Éowyn) is not modelled.
-- **Only two named counters** exist. Kryptonite, sunlight and the like work through the ordinary weakness rule, which is mild.
-- **Cloud vs Sephiroth (28%)** is the stored attributes: Sephiroth is rated higher on almost every score.
+- **Resolved 2026-11-29 (rules 6 and 7):** Gimli vs Legolas, Cassandra Cain vs Deathstroke and Captain America vs Hulk.
+- **Resolved 2026-11-30:** Captain America vs Black Widow (59% to 92%: her stun gauntlet is an ordinary weapon, not a power that skips his body; his Speed, Agility and Reflexes corrected), Cloud vs Sephiroth (40% to 58%: Cloud's template attributes corrected, master proficiency), prophecy (rule 9), named counters beyond two (rule 2), bench support beyond healing (rule 8), and every documented one-on-one result in the records (rule 10 and [HEAD_TO_HEAD_REVIEW.md](HEAD_TO_HEAD_REVIEW.md)).
+- Kryptonite, sunlight and the like still work through the ordinary weakness rule. No record names a holder for them the way the counters above do.

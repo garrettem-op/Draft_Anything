@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "note": "Named counters for Version 2 fights (docs/option-c/FIGHT_RULES.md). A counter drives off specific creatures. The generator refuses a counter unless each target's own research record names it among its weaknesses, and it finds the holders itself: every identity in the listed pools whose own record names the counter.",
+ "note": "Named counters for Version 2 fights (docs/option-c/FIGHT_RULES.md). A counter is a specific thing that works against specific creatures. kind 'finish' (the default) can end the target's fight; kind 'break' strips the protection that makes its body beyond reach (the Barrow-blade, Dragonrend, the Book of Amun-Ra). The generator refuses a counter unless each target's own research record names it among its weaknesses, and it finds the holders itself: every identity in the listed pools whose own record names the counter.",
  "counters": [
   {
    "name": "Patronus Charm",
@@ -11,7 +11,8 @@
    ],
    "targets": [
     "harrypotter:Dementor"
-   ]
+   ],
+   "verb": "driven off by"
   },
   {
    "name": "Phial of Galadriel",
@@ -22,6 +23,85 @@
    ],
    "targets": [
     "lotr:Shelob"
+   ],
+   "verb": "driven off by"
+  },
+  {
+   "name": "Black Arrow",
+   "term": "Black Arrow",
+   "chance": 0.5,
+   "kind": "finish",
+   "verb": "slain by",
+   "pools": [
+    "lotr"
+   ],
+   "targets": [
+    "lotr:Smaug"
+   ]
+  },
+  {
+   "name": "Gurthang",
+   "term": "Gurthang",
+   "chance": 0.4,
+   "kind": "finish",
+   "verb": "slain by",
+   "pools": [
+    "lotr"
+   ],
+   "targets": [
+    "lotr:Glaurung"
+   ]
+  },
+  {
+   "name": "Barrow-blade",
+   "term": "Barrow-blade",
+   "chance": 0.6,
+   "kind": "break",
+   "verb": "spell broken by",
+   "pools": [
+    "lotr"
+   ],
+   "targets": [
+    "lotr:Witch-king of Angmar"
+   ]
+  },
+  {
+   "name": "Dragonrend",
+   "term": "Dragonrend",
+   "chance": 0.6,
+   "kind": "break",
+   "verb": "grounded by",
+   "pools": [
+    "games"
+   ],
+   "targets": [
+    "games:Alduin"
+   ]
+  },
+  {
+   "name": "Book of Amun-Ra",
+   "term": "Book of Amun-Ra",
+   "chance": 0.5,
+   "kind": "break",
+   "verb": "stripped of immortality by",
+   "pools": [
+    "actionmovies"
+   ],
+   "targets": [
+    "actionmovies:Imhotep"
+   ]
+  },
+  {
+   "name": "mud camouflage",
+   "term": "mud",
+   "chance": 0.3,
+   "kind": "finish",
+   "verb": "caught by a trap laid under",
+   "pools": [
+    "actionmovies"
+   ],
+   "targets": [
+    "actionmovies:Jungle Hunter Predator"
    ]
   }
  ]

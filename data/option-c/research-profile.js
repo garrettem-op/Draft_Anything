@@ -101,6 +101,29 @@
     for (const m of mechanisms) if (/\bshield\b/i.test(m) && !SHIELD_PATTERNS.some((p) => p.re.test(m)) && !/charm|spell|magic|energy|force|psychic|telepath|mental|ward|aura|barrier|field|generator|deflector|kinetic/i.test(m)) return { grade: 'standard', mechanism: m };
     return null;
   }
+  /* Durability named in the record's own defense wording (2026-11-29, fight rule 6). Durability is the
+   * body's own toughness, separate from Size and Strength. Worn or carried protection (a suit, armour, a
+   * cowl, a shield, a vehicle) is armour, not the body, and cartoon physics has its own model, so neither
+   * counts. Grades: extreme (invulnerable, indestructible), superhuman (superhuman or enhanced durability,
+   * a healing factor, a body of metal or stone), hardy (a tough constitution, a thick hide, pain tolerance). */
+  const NOT_BODY = /\b(no|not|suits?|armou?r\w*|cowl|vests?|shield\w*|ring|plating|system|bracelet\w*|fabric|mask|helmet|cloak|cape|vehicle\w*|enclosure\w*|safehouse\w*|cover|glass|generator|apples?|mushroom|vats?|gel|implant|tech|frames?|temporar\w*|while |when |until |aura|barrier|field|cartoon\w*|toon\w*|looney|slapstick|incorporeal|ghost\w*|digestive|planned)\b/i;
+  const DURABILITY_PATTERNS = Object.freeze([
+    { grade: 'extreme', re: /\b(invulnerab\w*|indestructib\w*|impervious|impenetrable skin|(?:extreme(?:ly)?|immense|god-?like|divine|cosmic)(?: \w+){0,4} durability)\b/i },
+    { grade: 'superhuman', re: /\b((?:superhuman|supernatural|enhanced|super-soldier)(?: \w+){0,3} (?:durability|resilience)|healing factor|regenerat\w*|(?:vibranium|metal\w*|steel|stone|rock|rocky|wooden|adamantium)(?:-like)? (?:body|skin|hide|shell|skeleton|endoskeleton)|bulletproof)\b/i },
+    { grade: 'hardy', re: /\b(constitution|pain tolerance|thick(?: \w+){0,2} (?:hide|hides|scales|shell|carapace|skin)|(?:high|heavy|massive|exceptional)(?: \w+){0,2} durability)\b/i },
+  ]);
+  const DURABILITY_GRADES = Object.freeze(['hardy', 'superhuman', 'extreme']);
+  function durabilityOf(mechanisms) {
+    for (const p of DURABILITY_PATTERNS) for (const m of mechanisms) if (p.re.test(m) && !NOT_BODY.test(m)) return { grade: p.grade, mechanism: m };
+    return null;
+  }
+  /* Anticipation named in the record (2026-11-29): a fighter who reads a blow before it lands (precognition,
+   * a danger sense, reading an opponent's body) is harder to hit. Prophecy and general wisdom are not this. */
+  const EVASION_PATTERN = /\b(precogniti\w*(?: \w+){0,2} (?:dodg\w*|evasion|reflex\w*|danger|spider-sense|warning)|precognitive|danger sense|spider-sense|movement prediction|body-reading|read(?:s|ing)? body language|(?:anticipat\w*|predict\w*)(?: \w+){0,3} (?:attacks?|moves?|movements?|strikes?|blows?))\b/i;
+  function evasionOf(mechanisms, techniques) {
+    for (const m of [...mechanisms, ...techniques]) if (EVASION_PATTERN.test(m) && !/\b(asleep|prophe\w*|visor|helmet|tracking)\b/i.test(m)) return { mechanism: m };
+    return null;
+  }
   function shieldOf(mechanisms) {
     for (const m of mechanisms) for (const p of SHIELD_PATTERNS) if (p.re.test(m)) return { kind: p.kind, mechanism: m };
     return null;
@@ -129,6 +152,7 @@
     const src = Array.isArray(record.sources) && record.sources[0] ? record.sources[0] : null;
     return {
       shield: shieldOf(clean(def.mechanisms)), proficiency: proficiencyOf(techniques), armor: armorOf(clean(def.mechanisms)),
+      durability: durabilityOf(clean(def.mechanisms)), evasion: evasionOf(clean(def.mechanisms), techniques),
       version: DERIVATION_VERSION, id: record.id, declaredStatus: String(record.researchStatus || 'unknown'),
       domains: lines, primaryDomain: lines.length ? lines[0] : null,
       techniques: techniques.slice(0, 3), range: typeof off.range === 'string' ? off.range : null,
@@ -139,7 +163,7 @@
     };
   }
 
-  const api = { DERIVATION_VERSION, DOMAIN_MAP, CONVENTIONAL, GUARD_PATTERNS, WEAK_PATTERNS, SHIELD_PATTERNS, PROFICIENCY_LEVELS, ARMOR_PATTERNS, proficiencyOf, shieldOf, armorOf, deriveFromRecord };
+  const api = { DERIVATION_VERSION, DOMAIN_MAP, CONVENTIONAL, GUARD_PATTERNS, WEAK_PATTERNS, SHIELD_PATTERNS, PROFICIENCY_LEVELS, ARMOR_PATTERNS, DURABILITY_PATTERNS, DURABILITY_GRADES, EVASION_PATTERN, proficiencyOf, shieldOf, armorOf, durabilityOf, evasionOf, deriveFromRecord };
   NS.researchProfile = api;
   if (isNode) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

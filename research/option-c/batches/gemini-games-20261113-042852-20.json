@@ -91,6 +91,12 @@
           "citation": "World of Warcraft short story: Invincible",
           "depiction": "World of Warcraft (2004 video game)",
           "source": 0
+        },
+        {
+          "claim": "Defeated Illidan Stormrage in single combat before the Frozen Throne.",
+          "citation": "Warcraft III: The Frozen Throne (2003)",
+          "source": 0,
+          "depiction": "Warcraft III: The Frozen Throne (2003 video game)"
         }
       ],
       "notableResults": [
@@ -159,7 +165,8 @@
         "Exact limits of Frostmourne's soul retention capacity outside of established lore",
         "Named Warcraft III death knight abilities (Death Coil, Death Pact, Animate Dead) are not on the cited page; not claimed",
         "Reviewed by Claude (2026-11-13): Gemini's Stratholme feat belongs to his paladin era and was removed. The 'urn' detail in the Uther result is not in the source. `magic` and `spellcaster` were removed because the page names no death knight spells; `magic-item` and `mount` were added.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Death knight Arthas fights with the soul-stealing runeblade Frostmourne and necromantic power drawn from the Lich King. In this era he killed Uther and his father Terenas and defeated Illidan at Icecrown."

@@ -71,27 +71,33 @@
    * proficiency only lets a documented weapon or technique carry the blow instead of raw strength.
    * A form uses its own record, never its base's. Same switch as research moves. Never mutates `c`. */
   const SHIELD = Object.freeze({ level: 1, pool: 30, share: 0.6, blocks: 'all' });
-  const STRIKE = Object.freeze({ trained: 70, expert: 80, master: 88 });
+  const STRIKE = Object.freeze({ trained: 70, expert: 80, master: 90 });
   /* Fight rules of 2026-11-27 (docs/option-c/FIGHT_RULES.md). Landing a blow is fighting skill, not ball
    * skill: documented proficiency sets a floor under Accuracy (AIM), makes the fighter harder to hit with
    * physical blows (PARRY) and lets an expert or master work around a tougher body (GAP). Worn armour named
    * in the record turns a share of physical blows (ARMOR). */
-  /* The level word comes from the record's wording and has not been reviewed fighter by fighter, so the
-   * steps between levels are kept small: having documented fighting skill matters more than its label. */
-  const AIM = Object.freeze({ trained: 84, expert: 88, master: 92 });
-  const PARRY = Object.freeze({ trained: 0.05, expert: 0.06, master: 0.07 });
-  const GAP = Object.freeze({ trained: 0.15, expert: 0.2, master: 0.3 });
+  /* Until 2026-11-29 the level word came from the record's wording alone, so the steps between levels were
+   * kept small (aim 84/88/92, parry 5/6/7 points, gap 15/20/30%). The levels have now been reviewed fighter
+   * by fighter (research/option-c/power-tiers.json, proficiency), so the steps are wider. */
+  const AIM = Object.freeze({ trained: 82, expert: 88, master: 94 });
+  const PARRY = Object.freeze({ trained: 0.04, expert: 0.07, master: 0.10 });
+  const GAP = Object.freeze({ trained: 0.15, expert: 0.25, master: 0.35 });
   const ARMOR = Object.freeze({ light: 0.04, standard: 0.07, heavy: 0.10 });
+  /* Fight rule 6 (2026-11-29): durability grades, and how much harder an anticipating fighter is to hit. */
+  const DURABILITY = Object.freeze({ hardy: 1, superhuman: 2, extreme: 3 });
+  const DODGE = 0.07;
   let combatIndex = null;
   function combatLookup() {
     if (combatIndex) return combatIndex;
     combatIndex = Object.create(null);
     const d = data();
-    for (const [id, guard, weakTo, shield, prof, source, armor] of (d && d.combat) || []) {
+    for (const [id, guard, weakTo, shield, prof, source, armor, durability, evasion] of (d && d.combat) || []) {
       combatIndex[id] = Object.freeze({ guard: Object.freeze(guard.slice()), weakTo: Object.freeze(weakTo.slice()),
         shield: shield ? Object.freeze({ kind: shield[0], feat: shield[1] }) : null,
         proficiency: prof ? Object.freeze({ level: prof[0], technique: prof[1], reviewed: !!prof[2] }) : null,
-        armor: armor ? Object.freeze({ grade: armor[0], feat: armor[1] }) : null, source });
+        armor: armor ? Object.freeze({ grade: armor[0], feat: armor[1] }) : null,
+        durability: durability ? Object.freeze({ grade: durability[0], feat: durability[1], reviewed: !!durability[2] }) : null,
+        evasion: evasion ? Object.freeze({ feat: evasion[0], reviewed: !!evasion[1] }) : null, source });
     }
     return combatIndex;
   }
@@ -101,18 +107,62 @@
     if (heldIndex) return heldIndex;
     heldIndex = Object.create(null);
     const d = data();
-    for (const [name, chance, targets, holders] of (d && d.counters) || [])
-      for (const [id, basis] of holders) (heldIndex[id] || (heldIndex[id] = [])).push(Object.freeze({ name, chance, targets: Object.freeze(targets.slice()), basis }));
+    for (const [name, chance, targets, holders, kind, verb] of (d && d.counters) || [])
+      for (const [id, basis] of holders) (heldIndex[id] || (heldIndex[id] = [])).push(Object.freeze({ name, chance, targets: Object.freeze(targets.slice()), basis, kind: kind || 'finish', verb: verb || 'driven off by' }));
     return heldIndex;
   }
+  /* True when the identity has a usable research record, whether or not it documents any combat extra. */
+  let recordedSet = null;
+  function researchRecordedOf(c) {
+    if (!enabled || !c) return false;
+    if (!recordedSet) { const d = data(); recordedSet = new Set((d && d.recorded) || []); }
+    const id = researchIdOf(c);
+    return !!combatLookup()[id] || recordedSet.has(id);
+  }
+  /* Reviewed leadership domain (2026-11-29): what the stored Leadership was earned leading, and the share
+   * of it that carries into commanding fighters. Null when not listed (full rating) or switched off. */
+  let leadIndex = null;
+  function leadershipOf(c) {
+    if (!enabled || !c) return null;
+    if (!leadIndex) { leadIndex = Object.create(null); const d = data(); for (const [id, domain, share, reason] of (d && d.leadership) || []) leadIndex[id] = Object.freeze({ domain, share, reason }); }
+    return leadIndex[c.pool + ':' + (c.variantBase || c.n)] || null;
+  }
+  /* Fight rules 9 and 10 (2026-11-30): prophecies, protections and documented duels, by research identity. */
+  let fateIndex = null;
+  function fates() {
+    if (fateIndex) return fateIndex;
+    const d = data() || {};
+    fateIndex = { prophecy: Object.create(null), protection: Object.create(null), duel: Object.create(null) };
+    for (const [holder, name, traits, archetypes, text] of d.prophecies || []) fateIndex.prophecy[holder] = Object.freeze({ name, traits: Object.freeze(traits.slice()), archetypes: Object.freeze(archetypes.slice()), text });
+    for (const [holder, name, against, share, text] of d.protections || []) fateIndex.protection[holder] = Object.freeze({ name, against: Object.freeze(against.slice()), share, text });
+    for (const [favours, over, edge, kind, basis, proven] of d.duels || []) {
+      fateIndex.duel[favours + '>' + over] = Object.freeze({ edge, kind, basis, proven: !!proven, favoured: true });
+      fateIndex.duel[over + '>' + favours] = Object.freeze({ edge: 1 / edge, kind, basis, proven: false, favoured: false });
+    }
+    return fateIndex;
+  }
+  /* The record's own 'support' lines (what the character does for a team), for fight rule 8. */
+  let supportIndex = null;
+  function researchSupportOf(c) {
+    if (!enabled || !c) return [];
+    if (!supportIndex) { supportIndex = Object.create(null); const d = data(); for (const [id, lines] of (d && d.support) || []) supportIndex[id] = lines; }
+    return (supportIndex[researchIdOf(c)] || []).slice();
+  }
+  function prophecyOf(c) { return enabled && c ? fates().prophecy[researchIdOf(c)] || null : null; }
+  function protectionOf(c) { return enabled && c ? fates().protection[researchIdOf(c)] || null : null; }
+  /* The documented result between two research identities, seen from the first: edge > 1 favours it. */
+  function duelOf(aId, bId) { return enabled && aId && bId ? fates().duel[aId + '>' + bId] || null : null; }
   function researchCombatOf(c) {
     if (!enabled || !c) return null;
     const id = researchIdOf(c), held = countersHeld()[id] || null;
-    const m = combatLookup()[id] || (held ? { guard: [], weakTo: [], shield: null, proficiency: null, armor: null, source: '' } : null);
+    const m = combatLookup()[id] || (held ? { guard: [], weakTo: [], shield: null, proficiency: null, armor: null, durability: null, evasion: null, source: '' } : null);
     if (!m) return null;
     return {
-      counters: held ? held.map((x) => ({ name: x.name, chance: x.chance, targets: x.targets.slice(), basis: x.basis })) : [],
+      counters: held ? held.map((x) => ({ name: x.name, chance: x.chance, targets: x.targets.slice(), basis: x.basis, kind: x.kind, verb: x.verb })) : [],
       armor: m.armor ? { grade: m.armor.grade, feat: m.armor.feat, guard: ARMOR[m.armor.grade], source: m.source } : null,
+      /* Fight rule 6: the body's own durability (grade 1 hardy, 2 superhuman, 3 extreme) and anticipation. */
+      durability: m.durability ? { grade: m.durability.grade, rank: DURABILITY[m.durability.grade], feat: m.durability.feat, reviewed: m.durability.reviewed, source: m.source } : null,
+      evasion: m.evasion ? { feat: m.evasion.feat, reviewed: m.evasion.reviewed, dodge: DODGE, source: m.source } : null,
       guard: m.guard.slice(), weakTo: m.weakTo.slice(),
       shield: m.shield ? { kind: m.shield.kind, feat: m.shield.feat, source: m.source, origin: 'research', ...SHIELD } : null,
       proficiency: m.proficiency ? { level: m.proficiency.level, technique: m.proficiency.technique, reviewed: m.proficiency.reviewed, strike: STRIKE[m.proficiency.level],
@@ -131,7 +181,7 @@
     version: 'research-moves-v3', STRENGTH, LIMIT, pierceFor,
     enabled: () => enabled, setEnabled: (on) => { enabled = !!on; }, withEnabled,
     researchIdOf, researchMoveOf, count: () => Object.keys(lookup()).length,
-    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, researchCombatOf, combatCount: () => Object.keys(combatLookup()).length,
+    SHIELD, STRIKE, AIM, PARRY, GAP, ARMOR, DURABILITY, DODGE, researchCombatOf, researchRecordedOf, leadershipOf, prophecyOf, protectionOf, duelOf, researchSupportOf, combatCount: () => Object.keys(combatLookup()).length,
   };
   if (root) root.DA_RESEARCH_MOVES = api;
   if (isNode) module.exports = api;

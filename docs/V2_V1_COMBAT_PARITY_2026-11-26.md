@@ -149,3 +149,14 @@ Rule 5 in `docs/option-c/FIGHT_RULES.md`: one damage-form draw per fighter per f
 
 ## Evaluator brought level, 2026-11-28
 The shadow evaluator reads the fight rules from the same sources as the engine (overcome powers, named counters, melee signatures, intrinsic ranks; armour and proficiency as context) and its Battle Royale constants were refitted to 72,000 seeded fights (`docs/option-c/CALIBRATION.md`). Held-out log loss 0.440 to 0.420. It is still shadow-only: no game result changes, golden baseline unchanged (17/17). Known weakness: lopsided one-on-one fights are estimated too cautiously.
+
+## V1 carry-forward, 2026-11-29 (#707, #709)
+Both V1 merges made after the 2026-11-27 parity merge are now on `develop/v2-option-c`, cherry-picked from `main` (`7bf672e`, `b38c02a`):
+
+| PR | Requirement to preserve |
+| --- | --- |
+| [#707](https://github.com/garrettem-op/Draft_Anything/pull/707) | Skyborne eligibility for Jean Grey, Sam Eagle and Hoots the Owl. Audit snapshots regenerated. |
+| [#709](https://github.com/garrettem-op/Draft_Anything/pull/709) | Cinematic Battle Story and combat statistics in the Battle Royale report (`storyEvents`). Report-only: with that field removed the 17 fixed results are unchanged. V2's private probe fights (form on the day) return before story beats are built. |
+
+## Combat audit acceptance rules: Version 2 status, 2026-11-29
+The seven acceptance rules of the 2026-11-27 combat audit carry-forward are implemented on `develop/v2-option-c`: see [option-c/COMBAT_PROFILES.md](option-c/COMBAT_PROFILES.md) for the mapping, [option-c/FIGHT_RULES.md](option-c/FIGHT_RULES.md) rules 4 and 6 to 8, and the release gate in [V2_RELEASE_GATE.md](V2_RELEASE_GATE.md). The owner's open ruling on sporting leadership was taken in Version 1 (#690, counts in part) and Version 2 extends the same idea to political, civic and armed-organisation leadership.
