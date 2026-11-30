@@ -11,7 +11,7 @@ Live at https://garrettem-op.github.io/Draft_Anything/
 
 ## Version 2
 
-Version 2 is the game on `main`. It is Version 1 plus researched character profiles in Battle Royale (powers, proficiency, durability, armour, counters), eight fight rules that read them, attribute reviews of the template-built pools, the bench rework and shared chemistry groups. `?researchPowers=0` plays Battle Royale by Version 1's rules on that device.
+Version 2 is the game on `main`. It is Version 1 plus researched character profiles in Battle Royale (powers, proficiency, durability, armour, counters), ten fight rules that read them (including prophecy, documented duels and bench support), attribute reviews of the template-built pools, the bench rework and shared chemistry groups. `?researchPowers=0` plays Battle Royale by Version 1's rules on that device.
 
 - [Release gate: what was checked before release](docs/V2_RELEASE_GATE.md)
 - [Combat profiles](docs/option-c/COMBAT_PROFILES.md) and [fight rules](docs/option-c/FIGHT_RULES.md)
