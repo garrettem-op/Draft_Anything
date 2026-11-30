@@ -34,14 +34,17 @@ test('all modes use the same documented character form catalog',()=>{
   assert.ok(forms.some(form=>form.name==='Rune King Thor'));
   assert.ok(forms.length>=2);
   assert.equal(powers.variantSurgeCandidates(newDraft()).length,1);
-  assert.match(html,/renderVariantSurgePanel\(c,'c-variant','c-variant-target',full,/,
-    'Perfect Season and Dealt Hand must share the Surge UI');
+  assert.doesNotMatch(html,/function renderVariantSurgePanel/,'Legacy dropdown panel must not return');
+  assert.match(html,/variantSlots:boardSurgeSlots\(c\),variantAction:'slot',variantShakeSlot:c.surgeReveal\?\.slot/,'Solo boards must glow and shake');
+  assert.match(html,/renderSoloSurgeDialog\(c\)/,'Perfect Season and Dealt Hand must share the Surge UI');
+  assert.match(campaign,/return renderBoardSurgeDialog\(\{reveal:v.surgeReveal/,'Campaign uses common dialog');
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:c.surgeReveal/,'Solo modes use common dialog');
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:S.h2h.surgeReveal/,'H2H uses common dialog');
   assert.match(campaign,/variantSurgeCandidates\(v\)/,
     'Campaign board must use the shared eligibility engine');
   assert.match(html,/campaignUseVariantSurge\(v,base\.id\)/,
     'Campaign must use the shared transformation engine');
-  // H2H intentionally uses the newer on-character Surge prompt, not the
-  // older dropdown panel, but must still use the shared form catalog/engine.
+  // H2H preserves its ability-lock phase and uses the same mystery dialogue.
   assert.match(html,/function renderH2HPowers\(d\)/,
     'Head-to-Head must present its Surge phase');
   assert.match(html,/variantSurgeCandidates\(\{sport:d.sport,roster:rosterOf\(d,me\)/,
@@ -53,6 +56,26 @@ test('all modes use the same documented character form catalog',()=>{
   assert.match(html,/case 'c-variant':/);
   assert.match(html,/case 'h-variant':/);
   assert.match(html,/case 'camp-variant':/);
+});
+test('the shared dialog hides outcomes until activation and respects immutable picks',()=>{
+  const src=campaign.match(/^function renderBoardSurgeDialog\([\s\S]*?^\}/m)?.[0];
+  assert.ok(src);
+  const ui={esc:String};
+  vm.runInNewContext(src+';this.render=renderBoardSurgeDialog;',ui);
+  const base=makeThor();
+  const options={base,scope:'challenge',closeAct:'close',confirmAct:'confirm',editAct:'edit'};
+  const prompt=ui.render(options);
+  assert.match(prompt,/Thor/);
+  assert.match(prompt,/new form is a surprise/);
+  assert.match(prompt,/Change character/);
+  assert.doesNotMatch(prompt,/Rune King Thor|%/);
+  assert.doesNotMatch(ui.render({...options,editAct:null}),/Change character/);
+  assert.match(ui.render({...options,busy:true}),/disabled/);
+  const reveal=ui.render({...options,reveal:{base:'Thor',name:'Rune King Thor'}});
+  assert.match(reveal,/campaign-surge-reveal/);
+  assert.match(reveal,/Rune King Thor/);
+  assert.match(reveal,/Continue/);
+  assert.doesNotMatch(reveal,/Activate Surge/);
 });
 test('every draft has exactly one targeted deterministic Surge that preserves identity and signature',()=>{
   const a=newDraft('same'),b=newDraft('same');

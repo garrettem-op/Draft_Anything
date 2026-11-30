@@ -1226,7 +1226,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-combat.js?v=20261130-v2"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
-<script src="data/campaign.js?v=20261127-active-forms"></script>
+<script src="data/campaign.js?v=20261130-shared-surge"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
@@ -4241,20 +4241,12 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDaily
 // ----- Shared render bits -----
 function avatar(c, cls = 'av') { return `<span class="${cls}">${tokenSVG(c)}</span>`; }
 function sigLine(c) { return c.sig ? `<small class="sig">Signature move · ${esc(c.sig.name)}</small>` : ''; }
-// One shared controls component for Perfect Season, Campaign, Dealt Hand and H2H.
-function renderVariantSurgePanel(v,action,input,ready,label='draft') {
-  const choices=variantSurgeCandidates(v),selected=choices.find(c=>c.id===v.variantTarget)||choices[0];
-  if(selected)v.variantTarget=selected.id;
-  const active=variantForms(v),spent=variantSurgeRecords(v);
-  return `<div class="panel" style="padding:14px 16px;margin-bottom:14px">
-    <div class="row" style="justify-content:space-between">
-      <div><b>Variant Surge</b><p class="note" style="margin:5px 0 0">One weighted roll per character per ${esc(label)}. Surge as many different characters as you want; stronger forms are rarer. Rolls are permanent even if you remove a character.</p></div>
-      <button type="button" class="btn ${choices.length?'primary':''}" data-act="${action}" ${!choices.length||!ready?'disabled':''}>${choices.length?'Activate surge':'No surges available'}</button>
-    </div>
-    ${choices.length?`<label class="field-label" style="margin-top:10px"><span>Select character to transform</span><select data-input="${input}" id="${input}">${choices.map(c=>`<option value="${esc(c.id)}" ${selected?.id===c.id?'selected':''}>${esc(c.n)} · Surge available</option>`).join('')}</select></label>`:''}
-    <p class="note" style="margin:8px 0 0">${spent.length} locked surge(s) · ${choices.length} remaining eligible character(s).${ready?'':' Complete the lineup to activate.'}</p>
-    ${active.map(({base,form})=>{const ability=window.DA_VARIANT_ABILITY_API?.variantAbilityProfile(base,form);return `<div class="note" style="margin-top:10px"><b>${esc(base.n)} → ${esc(form.name)}</b> · ${esc(form.origin)}${ability?`<div>Unique move: ${esc(ability.move)} · ${esc(ability.domains.join(', '))}</div><div>Defenses: ${esc(ability.guards.join(', ')||'none documented')}${ability.weakTo.length?' · Vulnerable to: '+esc(ability.weakTo.join(', ')):''}.</div><div>Limit: ${esc(ability.limit)}</div>`:'<div>Attribute changes only; special ability profile awaits review.</div>'}</div>`;}).join('')}
-  </div>`;
+function boardSurgeSlots(v) {
+  const eligible=new Set(variantSurgeCandidates(v).map(c=>c.id));
+  return new Set(Object.entries(v.roster).filter(([,c])=>eligible.has(c?.id)).map(([slot])=>slot));
+}
+function renderSoloSurgeDialog(c) {
+  return renderBoardSurgeDialog({reveal:c.surgeReveal,base:boardSurgeSlots(c).has(c.surgeDialog)?c.roster[c.surgeDialog]:null,scope:handMode()?'draft':'season',closeAct:'c-surge-close',confirmAct:'c-variant',editAct:handMode()?null:'c-surge-edit'});
 }
 function shortName(n) { if (n.length <= 12) return n; const w = n.split(' '); return w[w.length - 1].length > 2 ? w[w.length - 1] : w.slice(-2).join(' '); }
 function needsText(pos) { if (pos.tank) return ['Physical resilience', 'Reflexes']; if (pos.styles) return pos.styles.map(st => st.name); const t = pos.keys.map(i => ATTRS[i].n); return pos.dh ? ['Contact', 'Power'] : pos.bats ? [...t, '+ bats'] : t; }
@@ -4505,7 +4497,7 @@ function dealHand() {
 }
 // A redeal is allowed only if enough unseen candidates remain for every later hand.
 function canRedeal() { const c = S.champ; return c.redeals > 0 && freshCands().length >= HAND_SIZE * userRoundsLeft(); }
-function resetDraft() { const c = S.champ; c.roster = {}; c.hand = []; c.seen = []; c.handSel = null; c.sel = null; c.redeals = REDEALS; c.result = null; c.queue = null; c.ai = null; c.pickIdx = 0; c.draftOpps = null; c.surge=null; c.variantTarget=null; c.variantSeed=Date.now().toString(36)+':'+Math.random().toString(36).slice(2); }
+function resetDraft() { const c = S.champ; c.roster = {}; c.hand = []; c.seen = []; c.handSel = null; c.sel = null; c.redeals = REDEALS; c.result = null; c.queue = null; c.ai = null; c.pickIdx = 0; c.draftOpps = null; c.surge=null; c.variantTarget=null; c.surgeDialog=null; c.surgeReveal=null; c.variantSeed=Date.now().toString(36)+':'+Math.random().toString(36).slice(2); }
 // Live snake draft: you and the rival teams take turns, each pick from a dealt hand. Queue entry 0 = you, k = rival k.
 function initHandDraft() {
   const c = S.champ, T = c.opps + 1, P = SPORTS[c.sport].pos.length;
@@ -4640,7 +4632,7 @@ function handPanelHTML() {
 /* A new hand opens as a three-card dialog; position placement stays on the field. */
 function renderDealPopup() {
   const c = S.champ;
-  if (!handMode() || c.stage !== 'draft' || c.handSel || !c.hand?.length ||
+  if (!handMode() || c.stage !== 'draft' || c.handSel || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
       rosterFull(c.sport, c.roster)) return '';
   const sp = SPORTS[c.sport];
   const filled = sp.pos.filter(p => c.roster[p.id]).length;
@@ -4715,8 +4707,8 @@ function renderChampDraft() {
       <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}` : ""}
       <button class="btn" data-act="c-setup">Change setup</button>
       ${handMode() ? `<button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Simulate championship</button>` : `<button class="btn" data-act="c-share" ${full ? '' : 'disabled'}>Share lineup</button><button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Play the season</button>`}</div>
-    ${renderVariantSurgePanel(c,'c-variant','c-variant-target',full,handMode()?'draft':'season')}
-    <div class="board ${handMode() ? 'hand' : ''}"><div>${renderField(c.sport, variantRoster(c), { sel: c.sel, interactive: true, lockFilled: handMode(), targets: handMode() && !!c.handSel })}</div><div class="board-side">${panel}</div></div>`;
+    ${boardSurgeSlots(c).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
+    <div class="board ${handMode() ? 'hand' : ''}"><div>${renderField(c.sport, variantRoster(c), { sel: c.sel, interactive: true, lockFilled: handMode(), targets: handMode() && !!c.handSel, variantSlots:boardSurgeSlots(c),variantAction:'slot',variantShakeSlot:c.surgeReveal?.slot })}</div><div class="board-side">${panel}</div></div>${renderSoloSurgeDialog(c)}`;
 }
 
 // ----- Championship: simulate + results -----
@@ -5155,7 +5147,7 @@ function subscribePools() {
 }
 function openRoom(id) {
   if (unsubRoom) { unsubRoom(); unsubRoom = null; }
-  S.h2h.cid = id; S.h2h.stage = 'room'; S.h2h.sel = null; S.h2h.query = ''; S.h2h.handPick=null; S.h2h.handInfoId=null; S.h2h.variantTarget=null; S.h2h.contest = S.h2h.contests.find(c => c.id === id) || null;
+  S.h2h.cid = id; S.h2h.stage = 'room'; S.h2h.sel = null; S.h2h.query = ''; S.h2h.handPick=null; S.h2h.handInfoId=null; S.h2h.variantTarget=null; S.h2h.surgeReveal=null;S.h2h.surgeBusy=false; S.h2h.contest = S.h2h.contests.find(c => c.id === id) || null;
   unsubRoom = S.cap.db.doc('contests/' + id).onSnapshot(snap => {
     const prev = S.h2h.contest;
     S.h2h.contest = snap.exists ? { id: snap.id, ...snap.data() } : null;
@@ -5270,20 +5262,26 @@ async function makePick(slot, cid, auto = false, expectK = null) {
 // Both H2H players can roll one documented alternate form per character and lock abilities
 // before scoring. This prevents a final pick from bypassing the Surge option.
 async function useH2HVariant() {
-  const side=mySide(S.h2h.contest),id=S.h2h.cid;
-  if(!side||!id)return;
+  const side=mySide(S.h2h.contest),id=S.h2h.cid,target=S.h2h.variantTarget;
+  if(!side||!id||!target||S.h2h.surgeBusy)return;
+  S.h2h.surgeBusy=true;
+  let reveal=null;
+  render();
   const ref=S.cap.db.doc('contests/'+id);
   try{
     await withLease(ref,async()=>{
       const d=(await ref.get()).data();
       if(!d||d.status!=='powers'||d.powerReady?.[side])throw {code:'stale'};
       const v={sport:d.sport,roster:rosterOf(d,side),surge:d.surges?.[side]||null};
-      const target=S.h2h.variantTarget||variantSurgeCandidates(v)[0]?.id;
+      const entry=Object.entries(v.roster).find(([,c])=>c.id===target);
       const surge=useVariantSurge(v,target,'h2h|'+id+'|'+side);
       if(!surge)throw {code:'no_variant'};
       await ref.update({surges:{...(d.surges||{}),[side]:v.surge},updatedAt:Date.now()});
+      reveal={slot:entry[0],base:entry[1].n,name:surge.name};
+      if(S.h2h.cid===id&&S.h2h.contest?.status==='powers')S.h2h.contest={...S.h2h.contest,surges:{...S.h2h.contest.surges,[side]:v.surge}};
     });
   }catch(e){toast(e.code==='no_variant'?'Variant Surge already used or no eligible character selected.':dbErr(e));}
+  finally{if(S.h2h.cid===id){S.h2h.surgeBusy=false;S.h2h.variantTarget=null;S.h2h.surgeReveal=reveal;render();}}
 }
 async function lockH2HAbilities(){
   const side=mySide(S.h2h.contest),id=S.h2h.cid;
@@ -5399,7 +5397,7 @@ function renderH2HCourt(d,side,powers=false,sel=null,forced=null){
   const picks=Object.entries(showOpp?myR:oppR);
   return `<div class="h2h-court-layout">
     <div class="h2h-main-court"><div class="mini-head"><b>${showOpp?esc(contestName(d,opp)): 'Your team'}</b><span class="num muted">${Object.keys(roster).length}/${sp.pos.length}</span></div>
-      ${renderField(d.sport,roster,{sel:showOpp?null:sel,interactive:!powers&&!showOpp,forced:!showOpp?forced:null,lockFilled:!powers,team:showOpp?'opp':undefined,variantSlots:eligibleSlots,coachFirst:d.sport==='volleyball'})}</div>
+      ${renderField(d.sport,roster,{sel:showOpp?null:sel,interactive:!powers&&!showOpp,forced:!showOpp?forced:null,lockFilled:!powers,team:showOpp?'opp':undefined,variantSlots:eligibleSlots,variantShakeSlot:!showOpp&&powers?S.h2h.surgeReveal?.slot:null,coachFirst:d.sport==='volleyball'})}</div>
     <aside class="h2h-opponent-rail">
       <button class="h2h-rail-toggle" type="button" data-act="h-toggle-court" aria-pressed="${showOpp}">
         <b>${showOpp?'Your picks':esc(contestName(d,opp))}</b><span>${showOpp?'View your court':'View opponent court'} ↔</span>
@@ -5415,8 +5413,9 @@ function renderH2HPowers(d){
   const target=S.h2h.variantTarget,selected=slots.find(c=>c.id===target);
   return `<section class="h2h-ability-phase">
     ${mySide(d)?`<div class="h2h-ready-actions"><span class="note">${ready?'Ready · waiting for opponent':variantSurgeRecords({surge:d.surges?.[me]}).length?'Variants locked · continue or confirm':'Optional Variant Surge'}</span>${!ready?`<button class="btn primary" data-act="h-ready">${variantSurgeRecords({surge:d.surges?.[me]}).length?'Finalize & view results':'Skip Surge · Finalize'}</button>`:''}</div>`:''}
+    ${canChoose&&slots.length&&!S.h2h.viewOpp?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
     ${renderH2HCourt(d,me,true)}
-    ${canChoose&&selected?`<div class="h2h-variant-shade" data-act="h-variant-cancel"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p>Use Variant Surge on <b>${esc(selected.n)}</b>?</p><div class="row"><button class="btn" data-act="h-variant-cancel">Cancel</button><button class="btn primary" data-act="h-variant-confirm">Use Variant Surge</button></div></div></div>`:''}
+    ${canChoose?renderBoardSurgeDialog({reveal:S.h2h.surgeReveal,base:selected,scope:'match',closeAct:'h-variant-cancel',confirmAct:'h-variant-confirm',busy:S.h2h.surgeBusy}):''}
   </section>`;
 }
 function renderH2HResult(d) {
@@ -6159,12 +6158,13 @@ document.addEventListener('click', e => {
       if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) dealHand(); }
       else { c.sel = nextEmpty(c.sport, c.roster); if (window.innerWidth < 900) c.sel = null; }
       window.scrollTo(0, 0); break;
-    case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; break;
+    case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; c.surgeDialog=null;c.surgeReveal=null;break;
     case 'slot':
       if (S.mode === 'champ' && c.campaignMode) {
         if (campaignSlots(S.campaign.sport,campaignStage().rule).some(p=>p.id===t.dataset.slot)) {const v=S.campaign;if(campaignSurgeSlots(v).has(t.dataset.slot)){v.surgeDialog=t.dataset.slot;v.selected=null;}else{v.selected=t.dataset.slot;v.validationOpen=false;}}
         break;
       }
+      if ((S.mode==='champ'||handMode())&&c.stage==='draft'&&boardSurgeSlots(c).has(t.dataset.slot)) {c.surgeDialog=t.dataset.slot;c.sel=null;break;}
       if (handMode()) {
         const slot = t.dataset.slot;
         if (c.roster[slot] || !c.handSel) break;
@@ -6182,10 +6182,14 @@ document.addEventListener('click', e => {
     case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = window.innerWidth < 900 ? null : nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
     case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = getCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
+    case 'c-surge-close': c.surgeDialog=null;c.surgeReveal=null;break;
+    case 'c-surge-edit': if(!handMode()&&c.surgeDialog){c.sel=c.surgeDialog;c.query='';}c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-variant': {
-      if(!rosterFull(c.sport,c.roster)) {toast('Complete the lineup before activating Variant Surge.');break;}
-      const surge=useVariantSurge(c,c.variantTarget,'board|'+c.variantSeed);
-      if(surge)toast('Variant Surge: '+surge.name+'! Transformation locked for this draft.');
+      const slot=c.surgeDialog,base=c.roster[slot];
+      if(c.stage!=='draft'||!base||!boardSurgeSlots(c).has(slot)){c.surgeDialog=null;break;}
+      const surge=useVariantSurge(c,base.id,'board|'+c.variantSeed);
+      c.surgeDialog=null;
+      if(surge)c.surgeReveal={slot,base:base.n,name:surge.name};
       else toast('Variant Surge unavailable for the selected character.');
       break;
     }
@@ -6229,8 +6233,8 @@ document.addEventListener('click', e => {
       if(c&&variantSurgeCandidates({sport:d.sport,roster:rosterOf(d,side),surge:d.surges?.[side]||null}).some(v=>v.id===c.id))h.variantTarget=c.id;
       break;
     }
-    case 'h-variant-cancel': h.variantTarget=null; break;
-    case 'h-variant-confirm': h.variantTarget&&void useH2HVariant().then(()=>{h.variantTarget=null;render();}); return;
+    case 'h-variant-cancel': if(!h.surgeBusy){h.variantTarget=null;h.surgeReveal=null;}break;
+    case 'h-variant-confirm': h.variantTarget&&void useH2HVariant(); return;
     case 'h-variant': void useH2HVariant(); return;
     case 'h-ready': void lockH2HAbilities(); return;
     case 'h-rematch': rematch(); return;
@@ -6269,6 +6273,8 @@ document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && S.mode==='grid' && S.daily.target!==null) {S.daily.target=null;S.daily.query='';render();return;}
   if(e.key === 'Escape' && S.handInfoId){S.handInfoId=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.disputeSlot&&!S.campaign.disputeBusy) {S.campaign.disputeSlot=null;S.campaign.disputeResult=null;render();return;}
+  if(e.key==='Escape'&&(S.mode==='deal'||(S.mode==='champ'&&!S.champ.campaignMode))&&(S.champ.surgeDialog||S.champ.surgeReveal)){S.champ.surgeDialog=null;S.champ.surgeReveal=null;render();return;}
+  if(e.key==='Escape'&&S.mode==='h2h'&&!S.h2h.surgeBusy&&(S.h2h.variantTarget||S.h2h.surgeReveal)){S.h2h.variantTarget=null;S.h2h.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && (S.campaign?.surgeDialog||S.campaign?.surgeReveal)) {S.campaign.surgeDialog=null;S.campaign.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.infoId) { S.campaign.infoId=null; render(); return; }
   if (e.key === 'Escape') { if (S.modal) { S.modal = null; render(); } else if (S.champ.sel || S.h2h.sel || S.champ.handSel) { S.champ.sel = null; S.h2h.sel = null; S.champ.handSel = null; render(); } }
