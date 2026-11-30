@@ -360,6 +360,55 @@
         "playGame:brawl:x25": "c79ac0932ad87b57d9089588ab3cfa2cd7bf2fbb17c0d9448ad896fe749412cd",
         "teamScore:brawl": "9fe83e02bd8c67c26e7767b0efdb1322a161591c20c1c47fa77450dea4632e1e"
       }
+    },
+    {
+      "date": "2026-11-29",
+      "reason": "Version 1 battle story carried forward (main b38c02a, #709): each Battle Royale result gained storyEvents (report beats of actual hits and eliminations). No winner, score or random draw changed: proven beforehand that with that one field removed the checkout reproduces the previous digests exactly (17/17), with ?researchPowers=0, with data/option-c/ not loaded, and with the archetype file skipped.",
+      "mainCommit": "b38c02a",
+      "changed": [
+        "championship:brawl",
+        "season:brawl",
+        "h2h:brawl",
+        "playGame:brawl:x25"
+      ],
+      "previousDigests": {
+        "championship:basketball": "fd358049d9fb7db18a23485dab6191f32fbbbf9bb1c4bdca4d65f1c4c84ad025",
+        "championship:volleyball": "4107dc1499926b194677440c56071afba0da9c8b0bd7856d18e2c8bdb7bbe2ec",
+        "championship:football": "8434544a74e989ae60d910df96fdc0907b73c8412919d94a38b2048d08c70223",
+        "championship:soccer": "19f6615000a861e5c3725ad8fe2da9bca34c32f4c4863aaf2e7ffefa4b0eeb38",
+        "championship:baseball": "209d28edde4a1d4cbbc94c1ac8f2903c9c057b246122c98d46e837347cfa5cc8",
+        "championship:hockey": "64d6a0f370e51b1087d4e37bdd36cb0d98bd9d0d6e92b785878d81f7bb1a6418",
+        "championship:brawl": "788c728bef63bfc648e565e22f44b44ae782277d5de2ccc53fac4b7632ceacf9",
+        "season:brawl": "27bb32717f8f676a020d8cbc0e7fbbcbfc888a07bda65d0fa86e9eaf685b0b0a",
+        "season:basketball": "af065693b70b6efaae7cecb227e91b439b98c1d1d6a55fcc408d83db6be03272",
+        "season:hockey": "2e80cec6561615f4129aac0042cd8ad1334153084ec4c476e235457197f41012",
+        "season:soccer": "54e124a7d8d686e3a059baf8f5804611c395f4b0c1a33683f25221c98f1b845e",
+        "h2h:volleyball:host": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
+        "h2h:volleyball:guest": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
+        "h2h:volleyball:high": "caed1993828fc793978a2082d87e8eaf318eb9b70cf6586f9842ec5b7a9d72f7",
+        "h2h:brawl": "e7544842b721f8da1dacc0b2de227629bd7130153c868e2a1ba86b78005974fc",
+        "playGame:brawl:x25": "c79ac0932ad87b57d9089588ab3cfa2cd7bf2fbb17c0d9448ad896fe749412cd",
+        "teamScore:brawl": "9fe83e02bd8c67c26e7767b0efdb1322a161591c20c1c47fa77450dea4632e1e"
+      },
+      "previousNoArchetypeDigests": {
+        "championship:basketball": "1a02d5a786cd4948531d6c1978c0d8c732a39213845704069c0033003cea1dcf",
+        "championship:volleyball": "f6fb906363dfd675e5d905f2019320029244f143f97252f17dd0e568f8dd8836",
+        "championship:football": "8434544a74e989ae60d910df96fdc0907b73c8412919d94a38b2048d08c70223",
+        "championship:soccer": "19f6615000a861e5c3725ad8fe2da9bca34c32f4c4863aaf2e7ffefa4b0eeb38",
+        "championship:baseball": "209d28edde4a1d4cbbc94c1ac8f2903c9c057b246122c98d46e837347cfa5cc8",
+        "championship:hockey": "3820d50ccc03491eee50e8ba8951ac24ed7cef105577c4b9792deea010004e69",
+        "championship:brawl": "41a32dcffc12d9f2420cec2497902dd44b893356e9d63a2502158a2a71c5ba6e",
+        "season:brawl": "760b180c4f65ba8a7285ee018383ea888d9cec50950895e9a59cef28e723ba79",
+        "season:basketball": "570522166c122e5b767d1d2af532a04f0de0985976590bc3a967b73b3f599cfc",
+        "season:hockey": "3baaa0cbef9fcdcb0cf86f8e1d0bdf81a08ae78a322fb52cb6081c5d8912d25d",
+        "season:soccer": "54e124a7d8d686e3a059baf8f5804611c395f4b0c1a33683f25221c98f1b845e",
+        "h2h:volleyball:host": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
+        "h2h:volleyball:guest": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
+        "h2h:volleyball:high": "caed1993828fc793978a2082d87e8eaf318eb9b70cf6586f9842ec5b7a9d72f7",
+        "h2h:brawl": "e7544842b721f8da1dacc0b2de227629bd7130153c868e2a1ba86b78005974fc",
+        "playGame:brawl:x25": "c79ac0932ad87b57d9089588ab3cfa2cd7bf2fbb17c0d9448ad896fe749412cd",
+        "teamScore:brawl": "9fe83e02bd8c67c26e7767b0efdb1322a161591c20c1c47fa77450dea4632e1e"
+      }
     }
   ],
   "digests": {
@@ -369,16 +418,16 @@
     "championship:soccer": "19f6615000a861e5c3725ad8fe2da9bca34c32f4c4863aaf2e7ffefa4b0eeb38",
     "championship:baseball": "209d28edde4a1d4cbbc94c1ac8f2903c9c057b246122c98d46e837347cfa5cc8",
     "championship:hockey": "64d6a0f370e51b1087d4e37bdd36cb0d98bd9d0d6e92b785878d81f7bb1a6418",
-    "championship:brawl": "788c728bef63bfc648e565e22f44b44ae782277d5de2ccc53fac4b7632ceacf9",
-    "season:brawl": "27bb32717f8f676a020d8cbc0e7fbbcbfc888a07bda65d0fa86e9eaf685b0b0a",
+    "championship:brawl": "e16746510b0de6286d6973117a2d22b2ac4c7ed87494b64604341dec2825f2de",
+    "season:brawl": "565fb33dd55cc29aeae094fa8cf28928e92f07cd6bb003b3e18ab4b283ce3130",
     "season:basketball": "af065693b70b6efaae7cecb227e91b439b98c1d1d6a55fcc408d83db6be03272",
     "season:hockey": "2e80cec6561615f4129aac0042cd8ad1334153084ec4c476e235457197f41012",
     "season:soccer": "54e124a7d8d686e3a059baf8f5804611c395f4b0c1a33683f25221c98f1b845e",
     "h2h:volleyball:host": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
     "h2h:volleyball:guest": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
     "h2h:volleyball:high": "caed1993828fc793978a2082d87e8eaf318eb9b70cf6586f9842ec5b7a9d72f7",
-    "h2h:brawl": "e7544842b721f8da1dacc0b2de227629bd7130153c868e2a1ba86b78005974fc",
-    "playGame:brawl:x25": "c79ac0932ad87b57d9089588ab3cfa2cd7bf2fbb17c0d9448ad896fe749412cd",
+    "h2h:brawl": "1d6e95c51912865285966ed313986a0626d87590a12b20a459b182add43beb56",
+    "playGame:brawl:x25": "b0924585ac44925921a864a01fda439307ff1f0527f1ebf5783003aeb4983c7d",
     "teamScore:brawl": "9fe83e02bd8c67c26e7767b0efdb1322a161591c20c1c47fa77450dea4632e1e"
   },
   "noArchetypeDigests": {
@@ -388,16 +437,16 @@
     "championship:soccer": "19f6615000a861e5c3725ad8fe2da9bca34c32f4c4863aaf2e7ffefa4b0eeb38",
     "championship:baseball": "209d28edde4a1d4cbbc94c1ac8f2903c9c057b246122c98d46e837347cfa5cc8",
     "championship:hockey": "3820d50ccc03491eee50e8ba8951ac24ed7cef105577c4b9792deea010004e69",
-    "championship:brawl": "41a32dcffc12d9f2420cec2497902dd44b893356e9d63a2502158a2a71c5ba6e",
-    "season:brawl": "760b180c4f65ba8a7285ee018383ea888d9cec50950895e9a59cef28e723ba79",
+    "championship:brawl": "8d2e0be8ff2c36042fb943b7eb55988d482017f23a2d73cf1e7dbf6450cd00e8",
+    "season:brawl": "5b6ea01fdb14c69e1ed7bbee0e40f0b49d838f59584a7ede8530db836ff216f4",
     "season:basketball": "570522166c122e5b767d1d2af532a04f0de0985976590bc3a967b73b3f599cfc",
     "season:hockey": "3baaa0cbef9fcdcb0cf86f8e1d0bdf81a08ae78a322fb52cb6081c5d8912d25d",
     "season:soccer": "54e124a7d8d686e3a059baf8f5804611c395f4b0c1a33683f25221c98f1b845e",
     "h2h:volleyball:host": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
     "h2h:volleyball:guest": "9824c58ae2e7557dfb55f3e2a957d3c844e62cd3881fed8d8c01989de6e2604d",
     "h2h:volleyball:high": "caed1993828fc793978a2082d87e8eaf318eb9b70cf6586f9842ec5b7a9d72f7",
-    "h2h:brawl": "e7544842b721f8da1dacc0b2de227629bd7130153c868e2a1ba86b78005974fc",
-    "playGame:brawl:x25": "c79ac0932ad87b57d9089588ab3cfa2cd7bf2fbb17c0d9448ad896fe749412cd",
+    "h2h:brawl": "1d6e95c51912865285966ed313986a0626d87590a12b20a459b182add43beb56",
+    "playGame:brawl:x25": "b0924585ac44925921a864a01fda439307ff1f0527f1ebf5783003aeb4983c7d",
     "teamScore:brawl": "9fe83e02bd8c67c26e7767b0efdb1322a161591c20c1c47fa77450dea4632e1e"
   }
 }

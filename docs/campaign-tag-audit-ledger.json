@@ -777,8 +777,8 @@
   "totals": {
     "characters": 1204,
     "forms": 243,
-    "abilityGranted": 1250,
-    "abilityMissing": 13198,
+    "abilityGranted": 1253,
+    "abilityMissing": 13195,
     "traitGranted": 669,
     "traitRejected": 4,
     "traitUnreviewed": 4143,
@@ -10177,10 +10177,10 @@
       "Jean Grey": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
@@ -15940,9 +15940,10 @@
       },
       "Sam Eagle": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -18158,9 +18159,10 @@
       },
       "Hoots the Owl": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",

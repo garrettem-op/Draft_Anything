@@ -24,10 +24,10 @@
     "base": 1204,
     "forms": 243,
     "cells": 23152,
-    "yes": 2041,
+    "yes": 2044,
     "no": 3291,
-    "needsReview": 17820,
-    "existingSourceYes": 987,
+    "needsReview": 17817,
+    "existingSourceYes": 990,
     "existingCarryoverYes": 263,
     "existingTraitYes": 529,
     "individualFormYes": 94,
@@ -50,9 +50,9 @@
       "mcu": {
         "characters": 143,
         "forms": 64,
-        "yes": 266,
+        "yes": 267,
         "no": 302,
-        "needsReview": 2744
+        "needsReview": 2743
       },
       "toons": {
         "characters": 134,
@@ -64,9 +64,9 @@
       "muppets": {
         "characters": 101,
         "forms": 0,
-        "yes": 50,
+        "yes": 52,
         "no": 82,
-        "needsReview": 1484
+        "needsReview": 1482
       },
       "games": {
         "characters": 118,
