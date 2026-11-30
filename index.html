@@ -1050,21 +1050,32 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .da-battle-stats {padding:8px 6px 14px; min-width:0}
 .da-battle-stats h4 {font-size:14px;text-align:center;margin:12px 0 8px}
 .da-battle-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start}
-.da-battle-cell,.da-battle-casualty {min-width:0;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--you) 8%,transparent)}
-.da-battle-cell:nth-child(even),.da-battle-casualty:nth-child(even) {background:color-mix(in srgb,var(--opp) 8%,transparent)}
-.da-battle-name {display:flex;align-items:center;gap:5px;font-size:12px;overflow-wrap:anywhere;line-height:1.2}
+.da-battle-team {min-width:0;display:grid;gap:8px}
+.da-battle-team-heading {min-width:0;text-align:center;overflow-wrap:anywhere;font-size:14px}
+.da-battle-team-heading small {display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.da-battle-cell {min-width:0;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--you) 8%,transparent);display:grid;gap:7px}
+.da-battle-team.is-opponent .da-battle-cell {background:color-mix(in srgb,var(--opp) 8%,transparent)}
+.da-battle-name {display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.2}
 .da-battle-name .av {flex-shrink:0}
-.da-battle-cell>b {display:block;text-align:right;margin:4px 0;font-size:14px}
-.da-battle-cell:nth-child(even)>b {text-align:left}
-.da-battle-track {height:9px;border-radius:6px;overflow:hidden;background:rgba(128,128,128,.2);display:flex}
-.da-battle-track>span {display:block;background:var(--you);border-radius:6px}
-.da-battle-cell:nth-child(even) .da-battle-track {justify-content:flex-end}
-.da-battle-cell:nth-child(even) .da-battle-track>span {background:var(--opp)}
-.da-battle-status {padding:7px 0;border-top:1px solid rgba(128,128,128,.24)}
-.da-battle-status small {display:block;font-size:11px;margin-top:3px;overflow-wrap:anywhere}
-.da-battle-casualty p {font-size:12px;margin:6px 0}
-.da-battle-metric {margin-top:16px}
-.da-battle-metric .note {font-size:11px;margin:6px 0 0}
+.da-fighter-status {display:block;min-width:0;font-size:11px;overflow-wrap:anywhere;color:var(--muted)}
+.da-fighter-status.is-eliminated {font-weight:700}
+.da-fighter-metric {min-width:0;display:grid;gap:3px}
+.da-fighter-metric-label {display:flex;align-items:baseline;justify-content:space-between;gap:3px;font-size:10px;line-height:1.2}
+.da-fighter-metric-label span {min-width:0;overflow-wrap:anywhere}
+.da-fighter-metric-label b {font-size:11px;white-space:nowrap}
+.da-battle-track {height:7px;border-radius:5px;overflow:hidden;background:rgba(128,128,128,.2)}
+.da-battle-track>span {display:block;height:100%;background:var(--you);border-radius:5px}
+.da-fighter-metric[data-metric="dmg"] .da-battle-track>span {background:#d97706}
+.da-fighter-metric[data-metric="abs"] .da-battle-track>span {background:#dc5858}
+.da-fighter-metric[data-metric="mit"] .da-battle-track>span {background:#4385d1}
+.da-fighter-metric[data-metric="kos"] .da-battle-track>span {background:#9467bd}
+.da-fighter-metric[data-metric="hp"] .da-battle-track>span {background:#36945d}
+.da-fighter-stats-note {font-size:11px;margin:10px 0 0;line-height:1.4}
+@media(max-width:360px) {
+ .da-battle-grid {gap:6px}
+ .da-battle-cell {padding:5px}
+ .da-fighter-metric-label {flex-wrap:wrap}
+}
 
 .da-inner-details { border-top:1px solid var(--line); padding:8px 0; }
 .da-inner-details>summary { cursor:pointer; font-weight:650; padding:10px 6px; }
@@ -1236,7 +1247,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
 <script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
-<script src="data/after-action.js?v=20261130-v2"></script>
+<script src="data/after-action.js?v=20261130-fighter-stats"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
