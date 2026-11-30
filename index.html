@@ -836,7 +836,7 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .hand-info-back { z-index: 70; }
 
 
-/* Gauntlet (experimental, flag-gated): head-to-head voting and ranking ladder. */
+/* Gauntlet: head-to-head voting and ranking ladder. */
 .gt-shell { width:min(100%,860px); margin:0 auto; display:grid; gap:15px; }
 .gt-setup, .gt-ladder { padding:15px; display:grid; gap:12px; }
 .gt-field { display:grid; gap:6px; }
@@ -4197,15 +4197,6 @@ restoreBoard(S.boards.champ, BOARD_KEYS.champ);
 restoreBoard(S.boards.deal, BOARD_KEYS.deal);
 S.campaign = loadCampaign();
 S.daily = DailyGrid.newState();
-// Gauntlet is an experimental mode, OFF by default. Enable with ?gauntlet=1 (remembered on this device); ?gauntlet=0 turns it off.
-function gauntletEnabled() {
-  try { return localStorage.getItem('da.flag.gauntlet') === '1'; } catch { return false; }
-}
-try {
-  const q = new URLSearchParams(location.search).get('gauntlet');
-  if (q === '1') localStorage.setItem('da.flag.gauntlet', '1'); else if (q === '0') localStorage.removeItem('da.flag.gauntlet');
-} catch { }
-if (S.mode === 'gauntlet' && !gauntletEnabled()) { S.mode = 'champ'; lsSet('da.mode', S.mode); }
 // Version 2: research powers in Battle Royale are ON by default. ?researchPowers=0 turns them off on this
 // device (remembered) to compare with Version 1; ?researchPowers=1 turns them back on.
 try {
@@ -4214,15 +4205,6 @@ try {
 } catch { }
 function researchPowersOn() { try { return localStorage.getItem('da.flag.researchPowers') !== '0'; } catch { return true; } }
 if (typeof DA_RESEARCH_MOVES !== 'undefined') DA_RESEARCH_MOVES.setEnabled(researchPowersOn());
-// Tap One is an experimental mode, OFF by default. Enable with ?tapone=1 (remembered on this device); ?tapone=0 turns it off.
-function tapOneEnabled() {
-  try { return localStorage.getItem('da.flag.tapone') === '1'; } catch { return false; }
-}
-try {
-  const q = new URLSearchParams(location.search).get('tapone');
-  if (q === '1') localStorage.setItem('da.flag.tapone', '1'); else if (q === '0') localStorage.removeItem('da.flag.tapone');
-} catch { }
-if (S.mode === 'tapone' && !tapOneEnabled()) { S.mode = 'champ'; lsSet('da.mode', S.mode); }
 // Shared Gauntlet ladder endpoint (separate Supabase project). Voters must opt in before anything is sent.
 Gauntlet.configureSync('https://xijqendpphnclwthqtfy.supabase.co/functions/v1/submit-votes');
 document.addEventListener('visibilitychange', () => { if (document.hidden && S.gauntlet) Gauntlet.flush(S.gauntlet, { includeLatest: true }).catch(() => { }); });
@@ -4290,8 +4272,8 @@ function renderTop() {
       <button data-act="mode" data-mode="deal" aria-pressed="${S.mode === 'deal'}">Dealt Hand</button>
       <button data-act="mode" data-mode="h2h" aria-pressed="${S.mode === 'h2h'}">Head-to-Head</button>
        <button data-act="mode" data-mode="grid" aria-pressed="${S.mode === 'grid'}">Daily Grid</button>
-      ${gauntletEnabled() ? `<button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>` : ''}
-      ${tapOneEnabled() ? `<button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>` : ''}
+      <button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>
+      <button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>
     </div>
     <button class="linkish" data-act="open-guide">Character guide</button><button class="linkish" data-act="howto">How scoring works</button>
   </header>`;
@@ -5751,9 +5733,9 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (S.mode === 'gauntlet' && gauntletEnabled()) main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
+  if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
-  else if (S.mode === 'tapone' && tapOneEnabled()) main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
+  else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
   else if (S.mode === 'champ' && S.champ.campaignMode) main = renderCampaign();
   else if (S.mode !== 'h2h') main = S.champ.stage === 'setup' ? renderChampSetup() : S.champ.stage === 'draft' ? renderChampDraft() : S.champ.result && S.champ.result.cross ? renderPerfectResults() : renderChampResults();
   else main = renderH2H();
