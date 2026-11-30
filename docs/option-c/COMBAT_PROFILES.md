@@ -12,10 +12,12 @@ A profile is assembled at fight time from the character's own research record (`
 | Worn armour | The record's defense wording | derivation rules | 146 identities |
 | Durability (the body) | The record's defense wording | `research/option-c/bodies.json` | 105 extreme, 181 superhuman, 77 hardy; 86 set and 10 removed by review |
 | Anticipation | The record's defense or technique wording | `bodies.json` (`evasion`) | 14 identities |
-| Named counters | The target's own weaknesses and the holder's own record | `research/option-c/counters.json` | 2 counters, 18 holders |
+| Named counters | The target's own weaknesses and the holder's own record | `research/option-c/counters.json` | 8 counters (5 finish, 3 break), 24 holders |
 | Leadership domain | Review of every character with Leadership 84 or more | `research/option-c/leadership.json` | 88 characters whose Leadership was earned outside battle |
-| Support | The reviewed ability index (`data/character-abilities.js`) | owner-approved ability audit | 27 healers |
-| Stored attributes | Hand-authored pools; template pools corrected one by one | `docs/*-attribute-review.md` | Action Movies 59, DC 79, Middle-earth 25, Harry Potter 27 |
+| Support (rule 8) | The reviewed ability index (`data/character-abilities.js`), the record's barriers and support lines | owner-approved ability audit | six kinds: healing, shielding, extraction, control, telepathic link, analysis |
+| Prophecy and protection (rule 9) | The holder's and the enemy's own records | `research/option-c/prophecies.json` | Glorfindel's prophecy, Lily Potter's protection |
+| Documented duels (rule 10) | Notable results in both characters' records | `research/option-c/duels.json`, [HEAD_TO_HEAD_REVIEW.md](HEAD_TO_HEAD_REVIEW.md) | 29 pairs |
+| Stored attributes | Hand-authored pools; template pools corrected one by one; hand-authored rows corrected where a documented result showed them wrong | `docs/*-attribute-review.md` | Action Movies 59, DC 79, Middle-earth 25, Harry Potter 27, hand-authored 3 |
 
 The fight rules that read these parts are in [FIGHT_RULES.md](FIGHT_RULES.md); the tier rubric and ledger are in [POWER_TIERS.md](POWER_TIERS.md).
 
@@ -37,6 +39,5 @@ The fight rules that read these parts are in [FIGHT_RULES.md](FIGHT_RULES.md); t
 | Powers without a profile never fight as an ordinary fist fighter | Research moves for 605 identities, generic attack as the floor |
 
 ## Still open
-- Prophecy (the Witch-king and Éowyn) and most specific counters are not modelled.
-- Support other than healing has no effect of its own.
-- The hand-authored pools (Marvel, cartoons, games, Star Wars) have not had a line-by-line attribute review like the four template pools.
+- Every documented one-on-one result in the records has been checked against the engine (557 results, `tools/head-to-head-audit.cjs`). The 96 the engine still contradicts are team wins, ambushes, tricks, one-off devices, name mismatches, mixed records or the owner's cosmic rulings, each with its reason in `research/option-c/head-to-head-review.json`.
+- The hand-authored pools have been checked through those documented results, not row by row: three rows were wrong (Captain America, Black Widow, Cloud Strife) and are corrected in [../hand-authored-attribute-review.md](../hand-authored-attribute-review.md).

@@ -141,7 +141,7 @@ The characters the review left at the standard for lack of a feat have been read
 | Darkspine Sonic, Excalibur Sonic | 3 | Defeated Alf Layla wa-Layla; defeated Merlina (techniques on record). |
 | Liu Kang | 3 | Won the Mortal Kombat tournament and defeated Shang Tsung (already in the record). |
 
-**Tier 1 on the same pass** (ordinary sidearms and stun gadgets, per the rubric): Black Widow, Yelena Belova, Star-Lord, Tracer, Nebula.
+**No move on the same pass** (ordinary sidearms and stun gadgets are weapons, per the rubric, and are covered by the character's fighting proficiency): Black Widow, Yelena Belova, Star-Lord, Tracer, Nebula. They were briefly tier 1 on 2026-11-29; as a power, Widow's Bite skipped Captain America's body and made her his equal.
 
 **Read again and left at the standard:** Wong, Lobo, Mega Man, Commander Shepard, Master Shifu, Elastigirl, Frozone, Violet, Plankton and SpongeBob (the standard fits what their records show); King Shazam, Vader of Mustafar, Ahsoka the White and Evil Ryu (no feat that can be cited with confidence for that exact form).
 

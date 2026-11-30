@@ -56,6 +56,18 @@
       title: 'Skilled defender',
       text: 'Documented fighting proficiency makes a fighter harder to hit with bodily blows. Reported for context; its small effect is inside the numeric estimate.',
     },
+    'documented-duel': {
+      title: 'Documented result',
+      text: 'The two characters\' own research records document how this matchup goes (fight rule 10).',
+    },
+    'protection': {
+      title: 'Protection',
+      text: 'A protection named in both records turns part of this attacker\'s powers back on it (fight rule 9).',
+    },
+    'prophecy': {
+      title: 'Prophecy',
+      text: 'A prophecy names who alone can bring this character down; their blows strike past its protection (fight rule 9).',
+    },
     'anticipation': {
       title: 'Anticipation',
       text: 'A fighter whose record names precognition, a danger sense or body-reading is harder to hit with anything that must be aimed. Reported for context; its effect is inside the numeric estimate.',
@@ -199,6 +211,12 @@
     if (!att.apexRank && att.intrinsicRank && !rank(def)) add('intrinsic-pressure', att.intrinsicRank === 2 ? 2 : 1, att.displayName + ' holds an intrinsic cosmic rank.');
     // Informational: small live effects already inside the numeric fit of the estimate.
     if (o.domainClass === 'physical' && def.armor) add('worn-armour', 0, def.displayName + ' wears ' + def.armor.grade + ' armour (' + def.armor.feat + ').');
+    // Fight rules 9 and 10: a prophecy, a protection or a documented duel between these exact identities.
+    const RMX = typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES : (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./research-moves.js') : null);
+    const duel = RMX && typeof RMX.duelOf === 'function' ? RMX.duelOf(att.researchId, def.researchId) : null;
+    if (duel) add('documented-duel', duel.edge > 1 ? 1 : -1, 'The records document this matchup: ' + duel.basis + '.');
+    if (def.protection && def.protection.against.includes(att.researchId)) add('protection', -1, def.displayName + ' is protected: ' + def.protection.text);
+    if (def.prophecy) add('prophecy', 0, def.prophecy.name + ': ' + def.prophecy.text);
     if (def.evasion && !['psychic', 'magic', 'reality', 'cosmic', 'control', 'time'].includes(o.domain)) add('anticipation', 0, def.displayName + ' anticipates the blow (' + def.evasion.feat + ').');
     if (o.domainClass === 'physical' && def.proficiency) add('skilled-defender', 0, def.displayName + ' is a ' + def.proficiency.level + ' fighter and parries bodily blows.');
     if (o.signature && o.selfLimiting) add('self-limiting', 0, 'Cost begins in round ' + o.selfLimiting.fromRound + '.');

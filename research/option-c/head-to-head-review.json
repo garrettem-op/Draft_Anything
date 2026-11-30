@@ -1,0 +1,486 @@
+{
+ "schema": 1,
+ "note": "Every documented one-on-one result in the research records that the Version 2 engine contradicted after rules 1 to 10 (200 seeded duels: a win under 40%, a loss over 60%, a draw outside 20 to 80%), with the reason it is left or how it is handled. tools: the audit in docs/option-c/HEAD_TO_HEAD_REVIEW.md.",
+ "results": {
+  "actionmovies:Andi|win|actionmovies:Mad Dog": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Assisted Rama; the win was theirs together."
+  },
+  "actionmovies:Dwayne Hicks|win|actionmovies:Xenomorph Queen": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Firefights during the colony defence, not a duel with the Queen."
+  },
+  "actionmovies:Imhotep|loss|actionmovies:Rick O'Connell": {
+   "class": "counter",
+   "label": "Fixed by a named counter (rule 2)",
+   "reason": "Fixed by the Book of Amun-Ra counter (rule 2): Evelyn reads it, which strips the immortality; Rick alone does not hold it."
+  },
+  "actionmovies:Jade Fox|win|actionmovies:Li Mu Bai": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "A poisoned dart from hiding."
+  },
+  "actionmovies:Rick O'Connell|win|actionmovies:Imhotep": {
+   "class": "counter",
+   "label": "Fixed by a named counter (rule 2)",
+   "reason": "As above: the win needed Evelyn and the Book of Amun-Ra."
+  },
+  "actionmovies:Valeria|loss|actionmovies:Thulsa Doom": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Shot with a snake-arrow from a distance."
+  },
+  "actionmovies:Xenomorph Queen|loss|actionmovies:Ellen Ripley": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Fought in a power loader and blown out of an airlock: equipment and setting, not the two characters."
+  },
+  "dc:Batgirl (Barbara Gordon)|loss|dc:Joker": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Shot through the spine at her door, not a fight."
+  },
+  "dc:Batman|win|dc:Superman": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Kryptonite and prepared hazards after time to plan."
+  },
+  "dc:Batwoman|win|dc:Clayface": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A purpose-built rifle that destabilised his matter."
+  },
+  "dc:Black Manta|win|dc:Aquaman": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Surprise ambushes, not fair duels."
+  },
+  "dc:Captain Cold|win|dc:The Flash (Barry Allen)": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "An inertia field from one continuity."
+  },
+  "dc:Doomsday|win|dc:Darkseid": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10, calibrated band 35 to 60%."
+  },
+  "dc:Doomsday|win|dc:Superman": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10 (a mutual kill), calibrated band 40 to 60%."
+  },
+  "dc:Mister Mxyzptlk|loss|dc:Superman": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Tricked into saying his name backwards."
+  },
+  "dc:Poison Ivy|win|dc:Superman": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Purpose-made Kryptonian-plant spores."
+  },
+  "dc:Raven|win|dc:Trigon": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Sealed him with the Teen Titans; Trigon is under the owner's cosmic rulings."
+  },
+  "dc:Solomon Grundy|loss|dc:Batman": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Grundy was mind-controlled by Gorilla Grodd."
+  },
+  "dc:Solomon Grundy|loss|dc:Green Arrow": {
+   "class": "one-off",
+   "label": "Not representative (one episode or arcade ending)",
+   "reason": "Strangled with a bowstring in one story; he returned."
+  },
+  "dc:Superman|win|dc:Darkseid": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10: wins documented both ways, calibrated band 35 to 60%."
+  },
+  "dc:The Atom (Ray Palmer)|win|dc:Deathstroke": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Injured him from inside his body."
+  },
+  "dc:The Flash (Barry Allen)|win|dc:Anti-Monitor": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A self-sacrifice that destroyed the anti-matter cannon."
+  },
+  "dc:Trigon|loss|dc:Bizarro": {
+   "class": "cosmic",
+   "label": "Owner's cosmic rulings",
+   "reason": "Trigon's intrinsic rank is the owner's cosmic ruling."
+  },
+  "dc:Wonder Woman|win|dc:Darkseid": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Called her half-siblings' spirits out of him: a one-off."
+  },
+  "games:Dovahkiin|win|games:Alduin": {
+   "class": "counter",
+   "label": "Fixed by a named counter (rule 2)",
+   "reason": "Dragonrend counter (rule 2); the win also needed three ancient heroes."
+  },
+  "games:Guile|win|games:M. Bison": {
+   "class": "one-off",
+   "label": "Not representative (one episode or arcade ending)",
+   "reason": "An arcade ending: every Street Fighter has one."
+  },
+  "games:Link|win|games:Calamity Ganon": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "With Zelda and the Champions' spirits."
+  },
+  "games:Princess Peach|win|games:Bowser": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10, calibrated band 35 to 60%."
+  },
+  "games:Zelda|draw|games:Calamity Ganon": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A hundred-year sealing, not a fight."
+  },
+  "harrypotter:Basilisk|loss|harrypotter:Harry Potter": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Fawkes blinded it first; an assisted kill."
+  },
+  "harrypotter:Dementor|win|harrypotter:Harry Potter": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "One early encounter; the Patronus counter (rule 2) covers the rest."
+  },
+  "harrypotter:Fawkes|win|harrypotter:Basilisk": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Blinded it so Harry could kill it."
+  },
+  "harrypotter:Harry Potter|win|harrypotter:Lord Voldemort": {
+   "class": "protection",
+   "label": "Fixed by protection (rule 9)",
+   "reason": "Lily Potter's protection (rule 9): 39%, from 7%. Voldemort remains the stronger duellist."
+  },
+  "harrypotter:Lily Potter|win|harrypotter:Lord Voldemort": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A mother's sacrifice, not a duel."
+  },
+  "lotr:Ar-Pharazôn|win|lotr:Mouth of Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "The result is Sauron's surrender; the parser matched the Mouth of Sauron."
+  },
+  "lotr:Beleg Cúthalion|win|lotr:Morgoth (Melkor)": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Morgoth's patrols, not Morgoth."
+  },
+  "lotr:Bilbo Baggins|win|lotr:Gollum (Sméagol)": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "The riddle game and an escape."
+  },
+  "lotr:Elendil|loss|lotr:Mouth of Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Sauron, not his Mouth."
+  },
+  "lotr:Elrond|win|lotr:Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "The Ringwraiths at the Ford, not Sauron."
+  },
+  "lotr:Finrod Felagund|loss|lotr:Mouth of Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Sauron, not his Mouth."
+  },
+  "lotr:Finrod Felagund|win|lotr:Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "The werewolf in the dungeon, not Sauron."
+  },
+  "lotr:Gil-galad|loss|lotr:Mouth of Sauron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Sauron, not his Mouth."
+  },
+  "lotr:Glaurung|win|lotr:Túrin Turambar": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "Glaurung enspelled Túrin; Túrin later slew him (Gurthang counter, rule 2)."
+  },
+  "lotr:Gríma Wormtongue|win|lotr:Saruman": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "A knife in the back while fleeing."
+  },
+  "lotr:Lúthien Tinúviel|win|lotr:Morgoth (Melkor)": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10 with a proven enchantment, calibrated band 20 to 40%."
+  },
+  "lotr:Melian|win|lotr:Ungoliant": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Kept her out of Doriath with Thingol: a realm's defence."
+  },
+  "lotr:Meriadoc Brandybuck|win|lotr:Witch-king of Angmar": {
+   "class": "prophecy",
+   "label": "Fixed by prophecy (rule 9)",
+   "reason": "The Barrow-blade counter breaks his protection (rule 2); Éowyn struck the killing blow."
+  },
+  "lotr:Morgoth (Melkor)|loss|lotr:Tulkas": {
+   "class": "cosmic",
+   "label": "Owner's cosmic rulings",
+   "reason": "The Valar and Morgoth are under the owner's cosmic rulings."
+  },
+  "lotr:Saruman|win|lotr:Gandalf": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "Saruman imprisoned the Grey; the White broke his staff. Records go both ways."
+  },
+  "lotr:Thorondor|win|lotr:Morgoth (Melkor)": {
+   "class": "cosmic",
+   "label": "Owner's cosmic rulings",
+   "reason": "Marred his face; Morgoth is under the owner's cosmic rulings."
+  },
+  "lotr:Éowyn|win|lotr:Witch-king of Angmar": {
+   "class": "prophecy",
+   "label": "Fixed by prophecy (rule 9)",
+   "reason": "Glorfindel's prophecy (rule 9): 33% alone, from 0%; with Merry's Barrow-blade, more."
+  },
+  "mcu:Abomination|loss|mcu:Wong": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Portalled out of the cage."
+  },
+  "mcu:Ant-Man|win|mcu:Kang the Conqueror": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "With an army of ants in the Quantum Realm."
+  },
+  "mcu:Captain America|win|mcu:Iron Man": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "With Bucky in Siberia."
+  },
+  "mcu:Captain Marvel|win|mcu:Thanos": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "She held his gauntlet; he then knocked her aside with the Power Stone."
+  },
+  "mcu:Doc Ock|win|mcu:Spider-Man": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "A highway ambush, not a fair duel."
+  },
+  "mcu:Falcon|loss|mcu:Ant-Man": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Sabotaged from inside his wing controls."
+  },
+  "mcu:Green Goblin|win|mcu:Spider-Man": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "An ambush in the apartment; Peter beat him later. Records go both ways."
+  },
+  "mcu:Invisible Woman|win|mcu:Doctor Doom": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A force field expanded inside his armour."
+  },
+  "mcu:Kang the Conqueror|loss|mcu:Ant-Man": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "With an army of ants in the Quantum Realm."
+  },
+  "mcu:Korg|win|mcu:Thanos": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "One of the assembled armies in Endgame."
+  },
+  "mcu:Namor|loss|mcu:Shuri": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Trapped in a heated ship and dried out."
+  },
+  "mcu:Nebula|win|mcu:Gamora": {
+   "class": "duel",
+   "label": "Fixed by a documented duel (rule 10)",
+   "reason": "Rule 10 favours Gamora (two of their three decisive fights); band 50 to 80%."
+  },
+  "mcu:Okoye|win|mcu:Attuma": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "Neither won outright underwater."
+  },
+  "mcu:Shuri|win|mcu:Namor": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "After drying him out in the heated ship."
+  },
+  "mcu:Spider-Man|loss|mcu:Green Goblin": {
+   "class": "mixed",
+   "label": "Records go both ways",
+   "reason": "The first clash; Peter beat him later."
+  },
+  "mcu:Spider-Man|win|mcu:Doctor Strange": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Trapped him in the Mirror Dimension."
+  },
+  "mcu:Sprite|win|mcu:Sersi": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "An illusion ambush, not a fair duel."
+  },
+  "mcu:Star-Lord|win|mcu:Ego": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "The Guardians together, with Groot's bomb."
+  },
+  "mcu:Star-Lord|win|mcu:Ronan the Accuser": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "A dance-off distraction while the team used the Power Stone."
+  },
+  "mcu:Taserface|win|mcu:Yondu": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "A mutiny with numbers on his side."
+  },
+  "mcu:Taskmaster|loss|mcu:Ghost": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Shot early in the film."
+  },
+  "mcu:The Thing|win|mcu:Galactus": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "The Fantastic Four together."
+  },
+  "mcu:The Watcher|loss|mcu:Ultron": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Infinity Ultron, a different roster form."
+  },
+  "mcu:Thena|loss|mcu:Gilgamesh": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "He subdued her during a Mahd Wy'ry episode, holding back."
+  },
+  "mcu:Thor|win|mcu:Hela": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Ragnarök destroyed Asgard and Hela; Thor lost the duel and an eye."
+  },
+  "mcu:Valkyrie|win|mcu:Hela": {
+   "class": "name",
+   "label": "Parser matched the wrong roster identity",
+   "reason": "Hela's undead warriors, not Hela."
+  },
+  "mcu:War Machine|loss|mcu:Whiplash": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "His suit was hacked remotely by Vanko."
+  },
+  "mcu:Winter Soldier|win|mcu:Iron Man": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "With Captain America in Siberia."
+  },
+  "pokemon:Bellsprout|win|pokemon:Pikachu": {
+   "class": "one-off",
+   "label": "Not representative (one episode or arcade ending)",
+   "reason": "One anime episode, not representative."
+  },
+  "pokemon:Tauros|loss|pokemon:Pikachu": {
+   "class": "one-off",
+   "label": "Not representative (one episode or arcade ending)",
+   "reason": "One anime episode, not representative."
+  },
+  "starwars:Enfys Nest|win|starwars:Han Solo": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Her crew intercepted his."
+  },
+  "starwars:Ezra Bridger|win|starwars:Grand Inquisitor": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Fought alongside Kanan Jarrus."
+  },
+  "starwars:Grand Admiral Thrawn|win|starwars:Hera Syndulla": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "A fleet bombardment, not a duel."
+  },
+  "starwars:Han Solo|win|starwars:Boba Fett": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Knocked his jetpack on by accident."
+  },
+  "starwars:Jango Fett|win|starwars:Obi-Wan Kenobi": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "An escape from Kamino."
+  },
+  "starwars:Reva|win|starwars:Grand Inquisitor": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "An ambush, not a fair duel."
+  },
+  "starwars:Savage Opress|win|starwars:Darth Maul": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "They fought and became allies."
+  },
+  "starwars:Wampa|win|starwars:Luke Skywalker": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "An ambush, not a fair duel."
+  },
+  "starwars:Watto|win|starwars:Qui-Gon Jinn": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Resisted a mind trick; not a fight."
+  },
+  "toons:Ariel|win|toons:Ursula": {
+   "class": "team",
+   "label": "Team or assisted result",
+   "reason": "Eric rammed her with a ship."
+  },
+  "toons:King Triton|loss|toons:Ursula": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "Gave up his trident to free Ariel."
+  },
+  "toons:Mufasa|loss|toons:Scar": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Betrayed into a stampede."
+  },
+  "toons:Popeye|loss|toons:Bluto": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "Beaten early in a fight, before the spinach; owner ruling: power-ups count for the base character."
+  },
+  "toons:Scar|win|toons:Mufasa": {
+   "class": "ambush",
+   "label": "Ambush or betrayal",
+   "reason": "Betrayed into a stampede."
+  },
+  "toons:Ursula|win|toons:King Triton": {
+   "class": "trick",
+   "label": "Trick, escape or surrender",
+   "reason": "A contract trick, not a fight."
+  }
+ }
+}

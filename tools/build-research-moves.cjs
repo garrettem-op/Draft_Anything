@@ -208,7 +208,7 @@ function build() {
   }
   rows.sort((a, b) => a[0].localeCompare(b[0]));
   const combat = buildCombat();
-  return { rows, skipped, combat, recorded: combat.recorded, leadership: buildLeadership(), counters: buildCounters(), reviewedPools: (overlay.reviewedPools || []).slice() };
+  return { rows, skipped, combat, recorded: combat.recorded, leadership: buildLeadership(), support: buildSupport(), prophecies: buildProphecies(), duels: buildDuels(), counters: buildCounters(), reviewedPools: (overlay.reviewedPools || []).slice() };
 }
 
 /* Named counters (research/option-c/counters.json, 2026-11-27). A counter is a specific thing that drives off
@@ -224,6 +224,8 @@ function buildCounters() {
   for (const c of spec.counters || []) {
     const re = new RegExp(String(c.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
     if (!(c.chance > 0 && c.chance <= 0.75)) throw new Error(c.name + ': chance must be in (0, 0.75]');
+    const kind = c.kind || 'finish';
+    if (!['finish', 'break'].includes(kind)) throw new Error(c.name + ': kind must be finish or break');
     for (const t of c.targets) {
       const r = recs.get(t);
       if (!r || !(r.weaknesses || []).some((w) => re.test(String(w)))) throw new Error(c.name + ': ' + t + ' does not name it among its weaknesses');
@@ -241,7 +243,7 @@ function buildCounters() {
       }
     }
     if (!holders.length) throw new Error(c.name + ': no holder names it in its own record');
-    out.push([c.name, c.chance, c.targets.slice(), holders.sort((a, b) => a[0].localeCompare(b[0]))]);
+    out.push([c.name, c.chance, c.targets.slice(), holders.sort((a, b) => a[0].localeCompare(b[0])), kind, String(c.verb || 'driven off by')]);
   }
   return out;
 }
@@ -263,7 +265,65 @@ function buildLeadership() {
   return out.sort((a, b) => a[0].localeCompare(b[0]));
 }
 
-function render({ rows, combat = [], counters = [], reviewedPools = [], recorded = [], leadership = [] }) {
+/* Prophecies, protections and documented duels (2026-11-30, fight rules 9 and 10). Each is tied to the
+   records' own words; see research/option-c/prophecies.json and research/option-c/duels.json. */
+const PROPHECY_FILE = path.join(ROOT, 'research/option-c/prophecies.json');
+const DUELS_FILE = path.join(ROOT, 'research/option-c/duels.json');
+function usableRecords() {
+  const ids = new Set(pipe.rosterIds()), recs = new Map();
+  for (const { batch } of pipe.loadBatches()) for (const r of batch.characters || []) if (ids.has(r.id) && USABLE_STATUS.has(r.researchStatus)) recs.set(r.id, r);
+  return recs;
+}
+const recordText = (r) => [...(r.weaknesses || []), ...((r.defense && r.defense.mechanisms) || []), ...((r.offense && r.offense.techniques) || []), ...(r.limitations || []), ...((r.feats || []).map((f) => f.claim)), ...((r.notableResults || []).map((n) => n.note))].map(String);
+const hasTerm = (r, term) => recordText(r).some((x) => x.toLowerCase().includes(String(term).toLowerCase()));
+function buildProphecies() {
+  if (!fs.existsSync(PROPHECY_FILE)) return { prophecies: [], protections: [] };
+  const spec = JSON.parse(fs.readFileSync(PROPHECY_FILE, 'utf8')), recs = usableRecords();
+  const prophecies = (spec.prophecies || []).map((p) => {
+    const r = recs.get(p.holder);
+    if (!r || !hasTerm(r, p.term)) throw new Error('prophecies.json: ' + p.holder + ' does not name "' + p.term + '" in its own record');
+    const ex = p.exceptions || {};
+    if (!(ex.traits || []).length && !(ex.archetypes || []).length) throw new Error('prophecies.json: ' + p.name + ' needs exceptions');
+    return [p.holder, p.name, (ex.traits || []).slice(), (ex.archetypes || []).slice(), String(p.text)];
+  });
+  const protections = (spec.protections || []).map((p) => {
+    const r = recs.get(p.holder);
+    if (!r || !hasTerm(r, p.term)) throw new Error('prophecies.json: ' + p.holder + ' does not name "' + p.term + '" in its own record');
+    for (const a of p.against) { const o = recs.get(a); if (!o || !hasTerm(o, p.againstTerm)) throw new Error('prophecies.json: ' + a + ' does not name "' + p.againstTerm + '" in its own record'); }
+    if (!(p.share > 0 && p.share <= 0.6)) throw new Error('prophecies.json: ' + p.name + ' share must be in (0, 0.6]');
+    return [p.holder, p.name, p.against.slice(), p.share, String(p.text)];
+  });
+  return { prophecies, protections };
+}
+/* The records' own 'support' lines (rule 8): [identity, [line, ...]]. */
+function buildSupport() {
+  const out = [];
+  for (const [id, r] of usableRecords()) if (!id.startsWith('nba:') && Array.isArray(r.support) && r.support.length) out.push([id, r.support.map((x) => String(x).slice(0, 120))]);
+  return out.sort((a, b) => a[0].localeCompare(b[0]));
+}
+function buildDuels() {
+  if (!fs.existsSync(DUELS_FILE)) return [];
+  const spec = JSON.parse(fs.readFileSync(DUELS_FILE, 'utf8')), recs = usableRecords(), out = [], seen = new Set();
+  for (const d of spec.duels || []) {
+    for (const id of [d.favours, d.over]) if (!recs.has(id)) throw new Error('duels.json: ' + id + ' has no usable record');
+    if (!['win', 'even'].includes(d.kind)) throw new Error('duels.json: kind must be win or even');
+    if (!(d.edge >= 1.05 && d.edge <= 3)) throw new Error('duels.json: ' + d.favours + ' edge must be in [1.05, 3]');
+    const key = [d.favours, d.over].sort().join('~');
+    if (seen.has(key)) throw new Error('duels.json: ' + key + ' listed twice'); seen.add(key);
+    const basis = [];
+    for (const [id, words] of d.basis || []) {
+      const r = recs.get(id);
+      const hit = r && (r.notableResults || []).find((n) => String(n.note).toLowerCase().includes(String(words).toLowerCase()) || String(n.opponent).toLowerCase().includes(String(words).toLowerCase()));
+      if (!hit) throw new Error('duels.json: ' + id + ' has no notable result matching "' + words + '"');
+      basis.push(id.split(':')[1] + ': ' + hit.result + ' vs ' + hit.opponent + ' (' + String(hit.note).slice(0, 90) + ')');
+    }
+    if (!basis.length) throw new Error('duels.json: ' + key + ' needs a basis in the records');
+    out.push([d.favours, d.over, d.edge, d.kind, basis.join(' | '), d.proven ? 1 : 0]);
+  }
+  return out.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
+}
+
+function render({ rows, combat = [], counters = [], reviewedPools = [], recorded = [], leadership = [], prophecies = { prophecies: [], protections: [] }, duels = [], support = [] }) {
   return [
     '/* GENERATED by tools/build-research-moves.cjs from research/option-c/batches. Do not edit by hand:',
     '   re-run the tool after research merges. One row per character:',
@@ -288,10 +348,19 @@ function render({ rows, combat = [], counters = [], reviewedPools = [], recorded
     '  /* Researched identities with no combat extras (so "nothing documented" differs from "not researched"). */',
     '  const RECORDED = ' + JSON.stringify(recorded) + ';',
     '  /* Reviewed leadership domains: [identity, domain, share that carries into commanding fighters, reason]. */',
+    '  /* Prophecies [holder, name, exception traits, exception archetypes, text] and protections [holder, name, against, share, text]. */',
+    '  /* Support lines from the records (rule 8): [identity, [line, ...]]. */',
+    '  const SUPPORT = ' + JSON.stringify(support) + ';',
+    '  const PROPHECIES = ' + JSON.stringify(prophecies.prophecies) + ';',
+    '  const PROTECTIONS = ' + JSON.stringify(prophecies.protections) + ';',
+    '  /* Documented duels: [favours, over, edge, kind, basis from the records, 1 if a proven power]. */',
+    '  const DUELS = [',
+    ...duels.map((r) => '    ' + JSON.stringify(r) + ','),
+    '  ];',
     '  const LEADERSHIP = [',
     ...leadership.map((r) => '    ' + JSON.stringify(r) + ','),
     '  ];',
-    "  const api = { version: 'research-moves-v3', rows: ROWS, combat: COMBAT, counters: COUNTERS, reviewedPools: REVIEWED_POOLS, recorded: RECORDED, leadership: LEADERSHIP };",
+    "  const api = { version: 'research-moves-v3', rows: ROWS, combat: COMBAT, counters: COUNTERS, reviewedPools: REVIEWED_POOLS, recorded: RECORDED, leadership: LEADERSHIP, prophecies: PROPHECIES, protections: PROTECTIONS, duels: DUELS, support: SUPPORT };",
     '  if (root) root.DA_RESEARCH_MOVES_DATA = api;',
     "  if (typeof module !== 'undefined' && module.exports) module.exports = api;",
     "})(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);",

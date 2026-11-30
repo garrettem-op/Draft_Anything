@@ -115,7 +115,7 @@ test('feats pass: the characters left at the standard are tiered from feats now 
     const x = m(id); assert.ok(x && x.tier === tier && x.tierReviewed && x.basis.length > 20, id + ': tier ' + tier + ' with a basis from its record');
   }
   assert.equal(m('mcu:Sentry').domain, 'melee');
-  for (const id of ['mcu:Black Widow', 'mcu:Star-Lord', 'games:Tracer']) assert.equal(m(id).tier, 1, id + ': a sidearm or stun gauntlet is an ordinary weapon');
+  for (const id of ['mcu:Black Widow', 'mcu:Star-Lord', 'games:Tracer']) assert.equal(m(id), null, id + ': a sidearm or stun gauntlet is an ordinary weapon, not a power');
 });
 
 test('leadership domains: reviewed, on the roster, and only the Commander\'s Leadership is scaled', () => {

@@ -66,7 +66,8 @@ test('in the fight: the four problems the review found', () => {
   assert.ok(r.x_wick > 0.55, 'a tier-4 telepath overcomes a gunman with no mental defence: ' + r.x_wick);
   assert.ok(r.x_ultron < 0.1, 'a machine has no mind to take: ' + r.x_ultron);
   assert.ok(r.x_galactus < 0.15, 'a ranked cosmic entity is not overcome: ' + r.x_galactus);
-  assert.ok(r.luthien_morgoth < 0.15, 'an Apex rank resists enchantment: ' + r.luthien_morgoth);
+  // Fight rule 10: her record documents putting Morgoth to sleep, so his rank does not cut that one enchantment.
+  assert.ok(r.luthien_morgoth > 0.15 && r.luthien_morgoth < 0.45, 'Lúthien\'s documented enchantment of Morgoth: ' + r.luthien_morgoth);
   assert.ok(r.harry_dementor > 0.55 && r.harry_dementor_finishers > 100, 'a Patronus drives off a Dementor: ' + r.harry_dementor);
   assert.ok(r.draco_dementor < 0.25 && r.draco_dementor_finishers === 0, 'no Patronus on record, no counter: ' + r.draco_dementor);
   assert.ok(r.sam_shelob > 0.25 && r.pippin_shelob < 0.05, 'the Phial of Galadriel works for its bearer only: ' + r.sam_shelob + ' / ' + r.pippin_shelob);

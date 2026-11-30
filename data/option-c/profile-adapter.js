@@ -357,7 +357,11 @@
     const strikeTier = bodyTier == null ? null : bodyTier + (bodyRule && bodyTier === 3 && attributes.str >= 90 && (durRank === 3 || meleeTier > 2) ? 1 : 0);
     const evasion = rulesOn && researchCombat && researchCombat.evasion ? { feat: researchCombat.evasion.feat, dodge: researchCombat.evasion.dodge, origin: 'research-record', evidenceStatus: EVIDENCE.PROVISIONAL } : null;
     const leadership = RMX && typeof RMX.leadershipOf === 'function' ? RMX.leadershipOf(candidate) : null;
-    const healer = rulesOn && Array.isArray(tagList) && tagList.includes('heals-others');
+    const combatApi = RT.legacy().combat;
+    const supportKind = combatApi && typeof combatApi.supportKindOf === 'function' ? combatApi.supportKindOf(candidate) : null;
+    const healer = supportKind === 'healing';
+    const prophecy = RMX && typeof RMX.prophecyOf === 'function' ? RMX.prophecyOf(candidate) : null;
+    const protection = RMX && typeof RMX.protectionOf === 'function' ? RMX.protectionOf(candidate) : null;
     return {
       researchProfile,
       ...(researchDerived ? { researchDerived } : {}),
@@ -366,6 +370,8 @@
       displayName: String(candidate.n), isVariant, variantReviewed,
       continuity, attributes, physicalTier: bodyTier, guardTier, strikeTier, durability, evasion,
       leadership: leadership ? { domain: leadership.domain, share: leadership.share, reason: leadership.reason } : null, healer,
+      support: supportKind ? { kind: supportKind, origin: 'reviewed-ability-index' } : null,
+      prophecy: prophecy ? { name: prophecy.name, text: prophecy.text } : null, protection: protection ? { name: protection.name, against: protection.against.slice(), text: protection.text } : null,
       signature, guards, weakTo, ward, apexRank, shield, proficiency,
       intrinsicRank, meleeTier, armor, counters, machine, will, researchId: RMX && typeof RMX.researchIdOf === 'function' ? RMX.researchIdOf(candidate) : id,
       apexLabel: apexRank === 2 ? 'Apex' : apexRank === 1 ? 'Empowered' : null,

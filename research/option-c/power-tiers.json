@@ -480,10 +480,6 @@
    "tier": 3,
    "feat": 1
   },
-  "games:Tracer": {
-   "tier": 1,
-   "technique": "Pulse Pistols rapid fire"
-  },
   "games:Yennefer": {
    "tier": 3,
    "feat": 1
@@ -760,10 +756,6 @@
   "mcu:Agatha Harkness": {
    "tier": 3
   },
-  "mcu:Black Widow": {
-   "tier": 1,
-   "technique": "Widow's Bite electroshock gauntlets"
-  },
   "mcu:Captain America|Worthy Captain America": {
    "tier": 3
   },
@@ -834,10 +826,6 @@
    "domain": "melee",
    "move": "Vibranium spear strikes"
   },
-  "mcu:Nebula": {
-   "tier": 1,
-   "technique": "Built-in wrist energy blasters"
-  },
   "mcu:Professor X": {
    "tier": 4,
    "overcome": "takes control of the mind"
@@ -872,10 +860,6 @@
    "domain": "melee",
    "move": "Hulk-level physical strikes",
    "feat": 1
-  },
-  "mcu:Star-Lord": {
-   "tier": 1,
-   "technique": "Quad blaster rapid fire"
   },
   "mcu:Thanos": {
    "tier": 4,
@@ -919,10 +903,6 @@
   },
   "mcu:Xu Wenwu": {
    "tier": 3
-  },
-  "mcu:Yelena Belova": {
-   "tier": 1,
-   "technique": "Widow's Bite high-voltage electrical discharges"
   },
   "mcu:Zeus": {
    "tier": 4
@@ -1343,6 +1323,7 @@
   "games:Q*bert": "Jumping and dodging are not attacks.",
   "games:Steve": "A sword, a bow and thrown potions are ordinary weapons; plain attacks model them.",
   "games:Tails": "A tail sweep and gadgets are ordinary blows; plain attacks model them.",
+  "games:Tracer": "Pulse pistols are ordinary weapons (rubric); her blink and recall are movement, not attacks.",
   "games:Yoshi": "A ground pound and thrown eggs are ordinary blows; plain attacks model them.",
   "harrypotter:Bloody Baron": "Being feared by Peeves is not an arena attack; a ghost cannot touch the living.",
   "harrypotter:Cornelius Fudge": "Political authority as Minister is not an arena attack.",
@@ -1381,6 +1362,7 @@
   "lotr:Vairë": "Weaving the tapestries of history is not an attack.",
   "lotr:Vána": "Making flowers bloom is not an attack.",
   "lotr:Yavanna": "The song that made the Two Trees is creation, not an attack.",
+  "mcu:Black Widow": "Widow's Bite is a stun weapon: an ordinary weapon, covered by her fighting proficiency.",
   "mcu:Captain America|Hydra Supreme (Steve Rogers)": "A thrown shield is an ordinary weapon strike; plain attacks model it.",
   "mcu:Deadpool|Zenpool": "Non-violent mediation is not a way of hurting an opponent.",
   "mcu:Heimdall": "Sword combat is a physical skill; plain attacks and proficiency model it.",
@@ -1389,9 +1371,12 @@
   "mcu:Moon Knight": "A thrown blade is an ordinary weapon strike; plain attacks model it.",
   "mcu:Moon Knight|Jake Lockley (Moon Knight)": "Close-quarters combat is a physical skill; plain attacks model it.",
   "mcu:Moon Knight|Mr. Knight": "Truncheon strikes are physical blows; plain attacks model them.",
+  "mcu:Nebula": "Wrist blasters are ordinary weapons (rubric).",
   "mcu:Ned Leeds": "Opening a portal for positioning is not an attack.",
   "mcu:Obadiah Stane": "A machine gun is an ordinary weapon; plain attacks model it.",
+  "mcu:Star-Lord": "Blasters are ordinary weapons (rubric).",
   "mcu:Valentina Allegra de Fontaine": "Recruiting and directing operatives is not an arena attack.",
+  "mcu:Yelena Belova": "Widow's Bite is a stun weapon: an ordinary weapon, covered by her fighting proficiency.",
   "mcu:Zemo": "Psychological manipulation and framing is a scheme, not an arena attack.",
   "muppets:Annie Sue": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
   "muppets:Cantus": "Pipe music that makes flowers bloom is not an attack.",
@@ -1871,7 +1856,7 @@
    "technique": "Sword slash combos"
   },
   "games:Cloud Strife": {
-   "level": "expert",
+   "level": "master",
    "technique": "The Buster Sword, an enormous sword that can cut almost anything in two"
   },
   "games:Commander Shepard": {

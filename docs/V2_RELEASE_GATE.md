@@ -1,4 +1,4 @@
-# Version 2 release gate (2026-11-29)
+# Version 2 release gate (2026-11-29, updated 2026-11-30)
 
 The carry-forward contract ([V2_V1_COMBAT_PARITY_2026-11-26.md](V2_V1_COMBAT_PARITY_2026-11-26.md), item 7) asks for every Version 1 change to be mapped to its Version 2 implementation, its tests and a result before release. This is that map, for `develop/v2-option-c` against Version 1 `main` at `b38c02a`.
 
@@ -8,17 +8,17 @@ Version 2 is Version 1's code with documented additions, not a rewrite. `tests/v
 1. **Every Version 1 game file is byte-identical to `main`, except nine with a documented reason** (`tests/fixtures/v1-main-files.json` holds the SHA-256 of all 39 files in `data/` and `index.html`). A file that drifts without a reason fails the test.
 2. **All 68 Version 1 test files are present**, so they run in the Version 2 suite. Three differ: `bench-chemistry.test.cjs` (the owner-approved bench rework), `browser-smoke.cjs` (shadow-evaluator parity and form on the day) and `phase1-research-audit.test.cjs` (a count).
 3. **With the research switch off, Version 2 plays Version 1's results.** 17 fixed seeded results across seven sports are compared byte for byte (`tests/option-c-shadow.test.cjs`, `tests/fixtures/option-c-v1-golden.json`). Each time a Version 2 data change moved a digest, the revision log records the proof that undoing that one change reproduces the previous digests.
-4. **Changed scripts carry a cache token** (`?v=20261129-v2`), so a browser that cached Version 1 loads the Version 2 files.
+4. **Changed scripts carry a cache token** (`?v=20261130-v2`), so a browser that cached Version 1 loads the Version 2 files.
 
 | File that differs from Version 1 | Why |
 | --- | --- |
-| `data/brawl-combat.js` | Fight rules 1 to 8, all behind the research switch |
+| `data/brawl-combat.js` | Fight rules 1 to 10, all behind the research switch |
 | `data/brawl-combat-transfer.js` | Toughness share; reads reviewed leadership domains |
 | `data/brawl-attack-profiles.js` | Yoda and Palpatine at tier 4 |
 | `data/after-action.js` | Report states proficiency and documented weaknesses |
 | `data/bench-chemistry.js` | Owner-approved bench rework (2026-11-15) |
 | `data/pools-dc.js`, `data/pools-middle-earth.js`, `data/pools-harry-potter.js` | Attribute reviews |
-| `index.html` | Loads Option C and archetype groups; research switch; Head-to-Head host setting |
+| `index.html` | Loads Option C and archetype groups; research switch; Head-to-Head host setting; three hand-authored attribute rows |
 
 New in Version 2 only: `data/archetype-groups.js` and `data/option-c/*`.
 
@@ -66,10 +66,10 @@ The audit asked Version 2 to carry its before-and-after tables. The exact percen
 
 | Fixture | Version 1 before the audit | Version 1 after | Version 2 |
 | --- | ---: | ---: | ---: |
-| The reported battle (The Children of Chungus win) | 16.4% | 65.8% | 79% |
-| Swap Curry and Maximus | 24.0% | 34.7% | 36% |
-| Swap Leonidas and Bagley | 22.5% | 45.1% | 59% |
-| Swap Marge and Rambo | 17.5% | 31.6% | 45% |
+| The reported battle (The Children of Chungus win) | 16.4% | 65.8% | 78% |
+| Swap Curry and Maximus | 24.0% | 34.7% | 25% |
+| Swap Leonidas and Bagley | 22.5% | 45.1% | 57% |
+| Swap Marge and Rambo | 17.5% | 31.6% | 38% |
 | John Wick vs Stephen Curry | 76% | 95% | 99% |
 | Hawkeye vs Ray Allen | 31% | 66% | 86% |
 | Maximus vs LeBron James | 13% | 55% | 85% |
@@ -77,8 +77,8 @@ The audit asked Version 2 to carry its before-and-after tables. The exact percen
 | Bryan Mills vs Kobe Bryant | 52% | 73% | 81% |
 | Conan vs Shaquille O'Neal | 86% | 88% | 98% |
 | Scarlet Witch vs John Wick | 99% | 99% | 99% |
-| Jean Grey vs Achilles | 0% | 1% (63% after her profile) | 72% |
-| Elsa vs John Wick | 1% | 1% | 42% |
+| Jean Grey vs Achilles | 0% | 1% (63% after her profile) | 69% |
+| Elsa vs John Wick | 1% | 1% | 41% |
 | Tom vs Marge Simpson (Tank) | 99% | 100% | 100% |
 | Marge Simpson vs John Rambo (Tank) | 0% | 0% | 0% |
 
@@ -87,7 +87,8 @@ The audit's remaining anomaly, "elite athletes are still close to elite warriors
 ## Deliberate differences from Version 1 that change approved gameplay
 Each was an owner decision or falls under the owner's direction that Version 2 should cover the ground Version 1 left (2026-11-27).
 
-- Research moves and fight rules 1 to 8 are on by default; `?researchPowers=0` plays Version 1 fights.
+- Research moves and fight rules 1 to 10 are on by default; `?researchPowers=0` plays Version 1 fights. Rules 9 and 10 (prophecy, protection, documented duels) and the support kinds of rule 8 were added on 2026-11-30.
+- Attribute corrections in the hand-authored pools: Captain America, Black Widow and Cloud Strife (`docs/hand-authored-attribute-review.md`).
 - Bench rework (2026-11-15) and archetype and tag chemistry groups (2026-11-18 to 11-20).
 - Attribute reviews of the four template-built pools.
 - Form on the day (owner chose upsets over decisive fights, 2026-11-28).
@@ -96,13 +97,14 @@ Each was an owner decision or falls under the owner's direction that Version 2 s
 ## Checks run for this gate
 | Check | Result |
 | --- | --- |
-| `node --test tests/*.test.cjs` | 608 of 608 pass |
+| `node --test tests/*.test.cjs` | 614 of 614 pass |
 | `node tests/browser-smoke.cjs` | pass (mobile campaign draft, shadow-evaluator parity over 30 games) |
 | `tests/battle-royale-tank-regression.mjs`, `tests/dealt-hand-regression.mjs`, `tests/volleyball-score-audit.test.js` | pass |
 | `tests/action-movies-browser.cjs`, `tests/gauntlet-browser.cjs`, `tests/gauntlet-feed-browser.cjs` | pass |
 | `node tools/v2-research-pipeline.cjs --validate` | 172 batches valid |
 | `node tools/build-research-moves.cjs --check` | generated data in step with the research |
-| `node tools/option-c-calibrate.cjs` | held-out log loss 0.42; 93% of held-out matchups inside the reported range |
+| `node tools/option-c-calibrate.cjs` | held-out log loss 0.425; 92% of held-out matchups inside the reported range |
+| `node tools/head-to-head-audit.cjs` | 557 documented results; the 96 the engine still contradicts are each classified with a reason (`docs/option-c/HEAD_TO_HEAD_REVIEW.md`) |
 
 ## Not covered by this gate
 - The shadow evaluator stays a developer tool (default off). It does not decide results in Version 2.
