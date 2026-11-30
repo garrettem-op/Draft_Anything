@@ -114,7 +114,9 @@ test('Perfect Season, Dealt Hand, Campaign, and H2H use same matchup function',(
   assert.match(html,/const g = gameRatings\(A, B, playoff, rng, sportKey\)/);
   assert.match(camp,/const game=playGame\(v\.sport,score,oppScore/);
   assert.match(html,/return playGame\(sportKey, scoreA, scoreB, UPSET_SIGMA\[upsets\]/);
-  assert.match(html,/function renderVariantSurgePanel/);
+  assert.match(html,/function renderSoloSurgeDialog/);
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:c\.surgeReveal/);
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:S\.h2h\.surgeReveal/);
   assert.match(html,/Unique move:/);
 });
 
