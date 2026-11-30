@@ -9,17 +9,18 @@ Draft anyone into any sport: all-time NBA legends, Marvel, cartoons, Muppets, vi
 
 Live at https://garrettem-op.github.io/Draft_Anything/
 
-## Version 2 development (not published)
+## Version 2
 
-**Do not deploy this branch.** Version 1 is frozen at `releases/v1.0.0` and remains live on GitHub Pages through `main`. The Option C qualitative evaluator is being designed and implemented on `develop/v2-option-c`, with first changes limited to a **default-OFF shadow mode**.
+Version 2 is the game on `main`. It is Version 1 plus researched character profiles in Battle Royale (powers, proficiency, durability, armour, counters), eight fight rules that read them, attribute reviews of the template-built pools, the bench rework and shared chemistry groups. `?researchPowers=0` plays Battle Royale by Version 1's rules on that device.
 
-- [Version 2 evaluator build contract](docs/V2_OPTION_C_EVALUATOR_BUILD.md)
-- [Claude Fable implementation handoff](docs/V2_CLAUDE_FABLE_HANDOFF.md)
-- [Tracking issue #93](https://github.com/garrettem-op/Draft_Anything/issues/93)
+- [Release gate: what was checked before release](docs/V2_RELEASE_GATE.md)
+- [Combat profiles](docs/option-c/COMBAT_PROFILES.md) and [fight rules](docs/option-c/FIGHT_RULES.md)
+- Development continues on `develop/v2-option-c`; [tracking issue #93](https://github.com/garrettem-op/Draft_Anything/issues/93)
+- The last Version 1 build is kept at `releases/v1.1.0` (`main` at `b38c02a`); the original freeze is `releases/v1.0.0`.
 
 ## Version 1 baseline (November 12, 2026)
 
-The current pre–Option C playable build is the **Version 1 baseline**. See [release scope, merged-work reconciliation, live publication status and known deferred issues](docs/V1_BASELINE_2026-11-12.md). The approved Option C evaluator remains a Version 2 project, not a shipped game feature.
+The pre–Option C playable build was the **Version 1 baseline**. See [release scope, merged-work reconciliation, live publication status and known deferred issues](docs/V1_BASELINE_2026-11-12.md). The approved Option C evaluator remains a Version 2 project, not a shipped game feature.
 
 ## Home-screen app icon
 
