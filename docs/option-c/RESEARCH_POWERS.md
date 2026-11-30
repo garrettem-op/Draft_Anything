@@ -7,47 +7,50 @@ Before this, only 26 base characters and 88 reviewed forms used a real power in 
 
 | Part of the move | Where it comes from |
 |---|---|
-| Power type (energy, magic, elemental, psychic, control, sonic, time, shadow) | The record's own `offense.domains`, mapped by the closed table in `data/option-c/research-profile.js` |
+| Power type (energy, magic, elemental, psychic, control, cosmic, sonic, time, shadow; melee for reviewed weapon signatures) | The record's own `offense.domains`, mapped by the closed table in `data/option-c/research-profile.js` |
 | Guards and weaknesses | The record's defense and weakness wording, matched only where it names the type explicitly |
 | Move name | The record's own technique that matches the power type. When a technique matches another of the record's types instead, that type is used so name and type agree. If nothing matches: the first technique. With no techniques: a plain label ("Magic power"). Names longer than 42 characters are cut and end in "…". A gun skill never names a move: "fire" does not match inside "firearm" (fixed 2026-11-23; Black Widow, Yelena Belova, Penguin and Dante were renamed). |
-| Strength | **One fixed standard for every research move**: tier 2, pierces 17% of defense, used every third round. |
+| Strength | A **reviewed tier** (1–4) where the record has been reviewed and the tier is tied to one of its own feats or techniques: `research/option-c/power-tiers.json`, see [POWER_TIERS.md](POWER_TIERS.md). Otherwise the standard strength: tier 2, pierces 17% of defense, used every third round. |
 
-**Why a fixed strength.** The research records no power level on purpose. Tier 2 is the ordinary signature level. It never triggers the tier-4 and higher ward, damage floor or Apex/Empowered rules, so research alone never promotes a character into the cosmic class.
+**Why a standard strength for unreviewed moves.** The research records no power level on purpose. Tier 2 is the ordinary signature level. It never triggers the tier-4 and higher ward, damage floor or Apex/Empowered rules, so research alone never promotes a character into the cosmic class.
 
 **What does not get a move:**
 - Characters with a V1 profile or a reviewed form profile: the V1 kit always wins.
 - NBA players.
 - Records marked needs-review.
-- Records whose powers are only physical, tech or toxin (545 records, for example MCU Hulk). Plain attacks already model those from the attributes.
+- Records whose powers are only physical, tech or toxin (511 records, for example MCU Hulk). Plain attacks already model those from the attributes.
 
 The fight engine change is one line in `data/brawl-combat.js`: ask the V1 profiles first, then the research moves. A page without the two research-move files fights exactly as Version 1.
 
 ## Who gets a move
-751 research moves (634 base characters and 117 forms), last regenerated on 2026-11-27, when 1,376 of 1,413 non-NBA identities had their sequels-and-comics expansion. Earlier counts: 750 from the evening of 2026-11-22 to the morning of 2026-11-23, 747 on the morning of 2026-11-22, 651 on 2026-11-21, 617 on 2026-11-20.
+605 research moves (496 base characters and 109 forms), last regenerated on 2026-11-30, when 1,391 of 1,413 non-NBA identities had their sequels-and-comics expansion. The power-tier review (2026-11-28, #696 to #702) brought the count down from 751. It marked 152 records' techniques as not arena attacks (no move) and added reviewed melee signatures. Earlier counts: 604 on 2026-11-28, 751 on 2026-11-23 to 27, 750 on 2026-11-22 (evening), 747 that morning, 651 on 2026-11-21, 617 on 2026-11-20.
 
 | Pool | Moves | | Power type | Moves |
 |---|---|---|---|---|
-| Pokémon | 131 | | Energy | 315 |
-| Video Games | 125 | | Magic | 210 |
-| Harry Potter | 96 | | Control | 96 |
-| MCU | 87 | | Elemental | 90 |
-| DC | 79 | | Psychic | 32 |
-| Star Wars | 61 | | Sonic | 4 |
-| Toons | 59 | | Shadow | 3 |
-| Middle-earth | 58 | | Time | 1 |
-| Muppets | 43 | | | |
-| Action Movies | 12 | | | |
+| Pokémon | 128 | | Energy | 251 |
+| Video Games | 104 | | Magic | 156 |
+| Harry Potter | 85 | | Elemental | 93 |
+| MCU | 82 | | Melee (reviewed signatures) | 51 |
+| DC | 77 | | Control | 24 |
+| Middle-earth | 39 | | Psychic | 24 |
+| Toons | 39 | | Shadow | 3 |
+| Star Wars | 34 | | Cosmic | 2 |
+| Action Movies | 10 | | Time | 1 |
+| Muppets | 7 | | | |
 
-Most Action Movies characters fight physically (swords, guns, martial arts), so only 12 of its researched characters get a research move.
+Skipped by the builder: 142 characters with a V1 or reviewed form profile, 134 NBA players, 511 physical-only records and 152 whose techniques the review marked as not arena attacks.
 
-**Re-measured 2026-11-22, evening** (750 moves; table below): the winner changes in 5–16% of fights depending on the pool (mixed 9%). Research moves reach 12% (Action Movies) to 88% (Harry Potter) of fighters. The evaluator's calibration was rechecked on two seeds and holds, so it was not refitted:
+**Calibration rechecked 2026-11-30** (605 moves) against the constants fitted on 2026-11-28 (`data/option-c/probability.js`: 4.7 points per logit below the cap, 20 above, interaction weight 1.5). They hold, so there was no refit:
 
-| | Seed 1 | Seed 2 |
-|---|---|---|
-| Points per logit, below the cap | 3.72 | 3.63 |
-| Points per logit, above the cap | 10.33 | 10.95 |
-| Interaction weight | 0.91 | 1.05 |
-| Results inside the reported range | 88% | 90% |
+| | Seed 20261121 | Seed 777 | In use |
+|---|---|---|---|
+| Points per logit, below the cap | 4.82 | 4.52 | 4.7 |
+| Points per logit, above the cap | 12.47 | 12.57 | 20 (a weak signal) |
+| Interaction weight | 1.58 | 1.57 | 1.5 |
+| Held-out log loss: current constants / refitted | 0.416 / 0.415 | 0.436 / 0.438 | |
+| Results inside the reported range | 93% | 90% | |
+
+The impact table below is from 2026-11-22, before the tier review, and has not been re-measured.
 
 ## The switch
 - **On by default** on the V2 branch.
@@ -89,7 +92,8 @@ The moves are generated from the research: `node tools/build-research-moves.cjs`
 The research tick merges records without regenerating, so the file can lag a little behind the research. The test reports drift but does not fail on it. Expect regular regenerations while the sequels-and-comics expansion runs, because those expanded records will add power types (for example, comic Thanos).
 
 ## Known limits
-- **Every research move hits equally hard.** A strength rule (for example from attributes, or a reviewed tier) is a later decision.
+- **Unreviewed research moves hit equally hard.** Reviewed tiers (2026-11-28) cover the moves the power-tier review reached; the rest keep the standard strength.
+- **A tier entry without a pinned move follows the record.** If a later expansion reorders a record's types or techniques, an unpinned tier can land on a different move. Research review checks for this; for example, Phalanx Ultron in #711 was fixed in review.
 - **Evaluator (resolved 2026-11-21).** The evaluator now reads the same research moves and its Battle Royale odds are fitted to these fights. See `docs/option-c/CALIBRATION.md`.
 - **Some move names are descriptive.** For example "Herbology as a weapon" and "Banjo strike". They are the record's own words.
 - **Not separately reviewed.** The moves inherit each record's sourcing. No one has checked a move against its sources separately.
