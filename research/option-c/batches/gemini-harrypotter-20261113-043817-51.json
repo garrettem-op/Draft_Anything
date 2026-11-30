@@ -1,0 +1,807 @@
+{
+  "batchId": "Gemini V2 research harrypotter 20261113-043817 #51",
+  "schemaVersion": 1,
+  "pool": "harrypotter",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "harrypotter:Pansy Parkinson",
+      "continuity": "Harry Potter books and films (1997-2011)",
+      "summary": "Pansy Parkinson is a sharp-tongued Slytherin student in Harry Potter's year who aligns herself with Draco Malfoy and the Death Eater ideology. In combat contexts, she relies on standard Hogwarts-taught hexes and jinxes, though she primarily serves an antagonistic social role rather than participating in frontline magical duels.",
+      "offense": {
+        "domains": [
+          "magic"
+        ],
+        "techniques": [
+          "Standard wand hexes",
+          "Verbal taunts",
+          "No fighting skills documented"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Wand-based shields",
+          "Retreat behind Slytherin peers",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Lacks notable standalone combat feats against major opponents",
+        "Cowardly: proposed handing Harry to Voldemort and had wands drawn on her",
+        "Hit by jinxes and hexes from other students"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1997-2011)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_characters",
+          "supports": "Basic biographical details and house affiliation."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pansy_Parkinson",
+          "supports": "No abilities documented; cowardly; hit with jinxes; students drew wands on her at the Battle of Hogwarts."
+        },
+        {
+          "url": "https://harry-potter-compendium.fandom.com/wiki/Pansy_Parkinson?oldid=6344",
+          "supports": "Slytherin student and Inquisitorial Squad member."
+        }
+      ],
+      "unknowns": [
+        "Specific individual spell repertoire beyond standard fifth-year curriculum is unrecorded.",
+        "Exact repertoire of advanced combat spells is not detailed in the text.",
+        "Removed by review (not supported by the cited source): technique: Standard wand hexes and jinxes; defense: Standard magical shielding charms; defense: Retreat or reliance on allies; weakness: Lacks notable combat training outside standard Hogwarts curriculum; limitation: Standard human physical capabilities and wand-dependent magic; mobility: Walking; mobility: Broomstick flying as part of standard classes; tag: Uses a wand to cast standard magical spells taught at Hogwarts.",
+        "Review pass 2026-11-14 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Pansy Parkinson is a Slytherin student in Harry's year. The cited sources document no combat ability; she is known for urging the school to hand Harry over.",
+      "mobility": [],
+      "limitations": [],
+      "campaignTags": []
+    },
+    {
+      "id": "harrypotter:Parvati Patil",
+      "continuity": "Harry Potter books and films, and Harry Potter and the Deathly Hallows (comic/illustrated adaptations and related expanded universe media)",
+      "summary": "Parvati Patil is a Gryffindor student and member of Dumbledore's Army who fights alongside her sister Padma and classmates using standard defensive and offensive charms learned at Hogwarts, notably participating in the Battle of Hogwarts.",
+      "offense": {
+        "domains": [
+          "magic"
+        ],
+        "techniques": [
+          "Wand-based offensive charms and jinxes",
+          "Protective spellcasting",
+          "Dumbledore's Army training",
+          "Hit Antonin Dolohov with a Full Body-Bind in the Battle of Hogwarts"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Standard protective charms (Shield Charms)",
+          "Cover and evasive movement",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to conventional physical damage and high-level dark magic like any standard human witch",
+        "No other duel results described in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows",
+          "kind": "sequel"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot travel"
+      ],
+      "limitations": [
+        "Limited to standard witch capabilities and school-level magic without extraordinary unique power sources"
+      ],
+      "sources": [
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Parvati_Patil",
+          "supports": "Spells learned at Hogwarts, membership in Dumbledore's Army, and participation in the Battle of Hogwarts."
+        },
+        {
+          "url": "https://www.scribd.com/document/639650326/Antonin-dolohov-biography",
+          "supports": "Dolohov fought Dean Thomas and Parvati Patil at Hogwarts; Parvati hit him with a Full Body-Bind."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_supporting_Harry_Potter_characters",
+          "supports": "Gryffindor student, Padma's twin, and Dumbledore's Army member."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Joined Dumbledore's Army and practiced defensive magic under Harry Potter's instruction.",
+          "citation": "Harry Potter and the Order of the Phoenix",
+          "depiction": "Harry Potter books and films",
+          "source": 0
+        },
+        {
+          "claim": "Fought in the Battle of Hogwarts against Death Eaters.",
+          "citation": "Harry Potter and the Deathly Hallows",
+          "depiction": "Harry Potter and the Deathly Hallows",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Death Eaters",
+          "result": "inconclusive",
+          "citation": "Harry Potter and the Deathly Hallows",
+          "note": "Participated in the general defense of Hogwarts alongside other students and teachers.",
+          "depiction": "Harry Potter and the Deathly Hallows",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "spellcaster",
+          "claim": "Trained witch at Hogwarts casting standard magical spells and charms.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact tally of individual dueling victories against specific named Death Eaters is not detailed in primary texts.",
+        "Removed by review (not supported by the cited source): technique: Reductor Curse; technique: Standard school charms; defense: Shield charms; defense: Evader tactics; weakness: Vulnerable to surprise attacks and superior dark wizards; limitation: Relies on wand-based magic and human physical attributes; mobility: Walking; mobility: Broomstick flight; feat: Practices and casts the Reductor Curse and shielding charms during Dumbledore's Army training sessions.; result: Death Eaters; tag: Learns and casts defensive and offensive spells as a member of Dumbledore's Army.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Parvati Patil is a Gryffindor student and member of Dumbledore's Army who fights using standard defensive and offensive charms learned at Hogwarts."
+    },
+    {
+      "id": "harrypotter:Peeves",
+      "continuity": "Harry Potter books and films, and Harry Potter and the Deathly Hallows (associated media and illustrated editions)",
+      "summary": "Peeves is an indestructible Hogwarts poltergeist who thrives on chaos, utilizing his ability to turn invisible, fly, and manipulate objects telekinetically or physically to torment students and staff.",
+      "offense": {
+        "domains": [
+          "magic",
+          "physical"
+        ],
+        "techniques": [
+          "Dropping heavy objects on targets",
+          "Throwing projectiles",
+          "Pranks and psychological mockery",
+          "Not established by the cited source"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Incorporeal poltergeist nature making him immune to conventional physical harm",
+          "Invisibility",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Respects authority figures like the Bloody Baron and Albus Dumbledore",
+        "Can be subdued by magical items or specific spells like the Langlock jinx"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows",
+          "kind": "sequel"
+        },
+        {
+          "title": "Harry Potter novels",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Flight"
+      ],
+      "limitations": [
+        "Cannot be permanently destroyed as he is a manifestation of mischief and chaos"
+      ],
+      "sources": [
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Peeves",
+          "supports": "Poltergeist nature, invisibility, ability to fly, and chaotic pranks at Hogwarts."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Dropped a heavy walking stick on Neville Longbottom's head.",
+          "citation": "Harry Potter and the Sorcerer's Stone",
+          "depiction": "Harry Potter books and films",
+          "source": 0
+        },
+        {
+          "claim": "Fought against Voldemort's forces during the Battle of Hogwarts by dropping Snargaluff pods on them.",
+          "citation": "Harry Potter and the Deathly Hallows",
+          "depiction": "Harry Potter and the Deathly Hallows",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Umbridge's Inquisitorial Squad",
+          "result": "win",
+          "citation": "Harry Potter and the Order of the Phoenix",
+          "note": "Harassed and expelled them from the castle alongside fleeing students.",
+          "depiction": "Harry Potter books and films",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "invisibility",
+          "claim": "Can turn completely invisible at will.",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Inherent ability to levitate and fly freely around Hogwarts.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact origin of his creation beyond being a non-being poltergeist.",
+        "Exact origin and full range of poltergeist capabilities beyond mischief are not fully specified.",
+        "Removed by review (not supported by the cited source): technique: Throwing heavy objects; technique: Creating chaotic disturbances; defense: Incorporeal poltergeist physiology granting immunity to physical injury and standard spells; weakness: Respects certain authority figures such as the Bloody Baron or Albus Dumbledore; limitation: Bound to the grounds of Hogwarts; mobility: Flight via poltergeist levitation; feat: Wreaks havoc throughout Hogwarts, dropping heavy objects on people and defying staff members.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Peeves is a poltergeist residing at Hogwarts who cannot be permanently destroyed or physically harmed by conventional means, choosing instead to cause chaos with thrown objects, pranks, and mockery."
+    },
+    {
+      "id": "harrypotter:Percy Weasley",
+      "continuity": "Harry Potter books and films (1997-2011)",
+      "summary": "Percy Weasley is an ambitious Ministry of Magic official and Hogwarts alumnus who utilizes standard administrative and combat magic. After temporarily falling out with his family, he returns to fight alongside them during the Battle of Hogwarts.",
+      "offense": {
+        "domains": [
+          "magic"
+        ],
+        "techniques": [
+          "Standard wand combat",
+          "Transfiguration",
+          "Duelled Pius Thicknesse in the Battle of Hogwarts and jinxed him",
+          "With Arthur, brought Thicknesse down"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Protective charms",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Prone to rigid adherence to rules and initial bureaucratic denial of threats",
+        "No detailed fighting skills described in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1997-2011)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Weasley_family",
+          "supports": "Percy Weasley's role in the Ministry and return during the Battle of Hogwarts."
+        },
+        {
+          "url": "https://potterlex.com/percy_weasley",
+          "supports": "Fought beside Fred at the Battle of Hogwarts, confronted Thicknesse, and with Arthur brought him down."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pius_Thicknesse",
+          "supports": "Thicknesse was hit by Percy's jinx and later floored by Arthur and Percy."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_supporting_Harry_Potter_characters",
+          "supports": "Prefect and Head Boy who fights alongside his family in the Battle of Hogwarts."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "spellcaster",
+          "claim": "Proficient in standard Ministry-level magic and Hogwarts spells.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Advanced combat feats outside of standard Ministry duties.",
+        "Removed by review (not supported by the cited source): technique: Standard wand combat spells; defense: Magical shielding charms; weakness: Overly bureaucratic and slow to adapt to sudden combat scenarios; limitation: Standard human physical and magical limits; mobility: Walking; feat: Fights alongside family and Hogwarts defenders during the Battle of Hogwarts, duelling Ministry opponents.; result: Thicknesse, Pius; tag: Casts spells using a wand during magical confrontations.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Percy Weasley is a Ministry of Hogwarts alumnus and official who utilizes standard administrative magic and wand combat when pressed into battle.",
+      "mobility": [],
+      "limitations": [],
+      "feats": [],
+      "notableResults": []
+    },
+    {
+      "id": "harrypotter:Peter Pettigrew",
+      "continuity": "Harry Potter books and films (1993-2011)",
+      "summary": "Peter Pettigrew is a cunning wizard and Animagus who hides his cowardice behind strategic betrayals and dark alliances. He relies heavily on deception, ambush, and his rat transformation rather than honorable dueling.",
+      "offense": {
+        "domains": [
+          "magic"
+        ],
+        "techniques": [
+          "Dark curse execution",
+          "Surprise wand attacks",
+          "Killing Curse (killed Cedric Diggory)",
+          "Blasting curse that killed twelve Muggles",
+          "Rat Animagus"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Animagus transformation into a rat for escape",
+          "Subterfuge",
+          "Escapes and hides in rat form; faked his own death"
+        ]
+      },
+      "weaknesses": [
+        "Cowardly disposition; hesitant when facing equal combatants without backup",
+        "Cowardice",
+        "Described as hopeless at duelling",
+        "Strangled by his own silver hand when he hesitated"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1993-2011)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_supporting_Harry_Potter_characters#Peter_Pettigrew",
+          "supports": "Animagus ability and historical betrayals."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+          "supports": "Killing Curse on Cedric, blast that killed twelve Muggles, Animagus, silver hand; cowardice; killed by the hand."
+        },
+        {
+          "url": "https://www.hp-lexicon.org/character/peter-pettigrew/",
+          "supports": "Rat Animagus; always hopeless at duelling; killed Cedric and twelve Muggles; killed by his silver hand."
+        }
+      ],
+      "unknowns": [
+        "Exact strength in direct, unassisted magical combat.",
+        "Removed by review (not supported by the cited source): technique: Ambush tactics; technique: Dark spells using a silver hand; defense: Animagus transformation into a rat; defense: Cowardly avoidance; weakness: Cowardly disposition; his magical silver hand can turn on him if he shows mercy; limitation: Physically weak in direct confrontation without element of surprise; mobility: Walking; mobility: Animagus rat form for stealth and evasion; feat: Killed Cedric Diggory using the Killing Curse during the Triwizard Tournament climax.; result: Diggory, Cedric; conditional: Strangles user when hesitation occurs; tag: Wields a wand to cast complex spells including the Killing Curse.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Peter Pettigrew is an opportunistic wizard who relies on stealth, deception, and dark magical artifacts or transformations rather than direct fair duels.",
+      "mobility": [],
+      "limitations": [],
+      "feats": [],
+      "notableResults": [],
+      "conditional": [],
+      "campaignTags": []
+    },
+    {
+      "id": "harrypotter:Peter Pettigrew|Scabbers (Animagus Rat)",
+      "continuity": "Harry Potter books and films (1993-2011)",
+      "summary": "In his Animagus rat form, Peter Pettigrew possesses the physical attributes of an ordinary rodent, granting exceptional stealth and small-space infiltration capabilities at the cost of all human speech and offensive magic.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Biting",
+          "Scuttling into tight spaces",
+          "Rat-sized: slips through tight spaces and eavesdrops",
+          "Bite (bit Goyle's knuckle)"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Small rodent size allowing easy concealment and evasion",
+          "Hid as the Weasleys' pet rat for twelve years"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to ordinary animal hazards (cats, predators, traps)",
+        "Completely unable to cast spells or wield a wand in this form",
+        "Crookshanks saw through the disguise",
+        "A rat's physical frailty"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1993-2011)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "formDifferences": "Reduces the character to the physical form and capabilities of an ordinary rat, eliminating wand use and human speech in exchange for extreme stealth and small-space infiltration.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_supporting_Harry_Potter_characters#Peter_Pettigrew",
+          "supports": "Scabbers being Peter Pettigrew in rat Animagus form."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+          "supports": "As Scabbers: slipped through the Whomping Willow's branches, bit Goyle, could eavesdrop and enter tight spaces."
+        },
+        {
+          "url": "https://www.hp-lexicon.org/character/peter-pettigrew/",
+          "supports": "Weasley family pet for twelve years; Crookshanks saw through his disguise."
+        }
+      ],
+      "unknowns": [
+        "Duration limits of continuous Animagus transformation without rest.",
+        "Removed by review (not supported by the cited source): technique: Biting; technique: Hiding in small spaces; defense: Tiny target profile; defense: Ability to scurry into small gaps and tunnels; weakness: Vulnerable to physical hazards, predators, and traps affecting rats; mobility: Running; mobility: Scurrying",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "mobility": [
+        "Climbing"
+      ],
+      "earlierSummary": "In his Animagus rat form, Peter Pettigrew possesses the physical attributes of an ordinary rodent, granting exceptional stealth and small-space infiltration capabilities at the cost of all offensive magic."
+    },
+    {
+      "id": "harrypotter:Pius Thicknesse",
+      "continuity": "Harry Potter books and films, and Harry Potter and the Deathly Hallows (expanded novel and film adaptations)",
+      "summary": "Pius Thicknesse is a high-ranking Ministry official who, while controlled by the Imperius Curse, serves as puppet Minister for Magic under Voldemort's regime, utilizing advanced dark magic and standard Ministry combat spells.",
+      "offense": {
+        "domains": [
+          "magic"
+        ],
+        "techniques": [
+          "Ministry-level offensive and defensive spellcasting",
+          "Dark magic enforcement",
+          "Fought alongside the Death Eaters in the Battle of Hogwarts",
+          "Duelled Percy and Fred Weasley"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Standard magical shielding and dueling blocks",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Susceptible to mind-control curses like the Imperius Curse which initially bound him to Voldemort's service",
+        "Acting under the Imperius Curse",
+        "Hit by Percy's jinx and later floored by Arthur and Percy Weasley"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows",
+          "kind": "sequel"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Apparition",
+        "Standard foot travel"
+      ],
+      "limitations": [
+        "Operates under external influence while cursed by the Imperius Curse"
+      ],
+      "sources": [
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pius_Thicknesse",
+          "supports": "Role as Minister for Magic under the Imperius Curse, combat participation in the Battle of Hogwarts."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+          "supports": "Fred duelled Pius Thicknesse with Percy in the Battle of Hogwarts."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought alongside Death Eaters during the Battle of Hogwarts.",
+          "citation": "Harry Potter and the Deathly Hallows",
+          "depiction": "Harry Potter and the Deathly Hallows",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Arthur Weasley and Percy Weasley",
+          "result": "loss",
+          "citation": "Harry Potter and the Deathly Hallows",
+          "note": "Defeated during the Battle of Hogwarts after Percy turned him into a sea urchin or overpowered him.",
+          "depiction": "Harry Potter and the Deathly Hallows",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "spellcaster",
+          "claim": "High-ranking wizard capable of advanced Ministry-level spellcasting.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact fate after the fall of Voldemort, though he was freed from the Imperius Curse.",
+        "Removed by review (not supported by the cited source): technique: Advanced wand duelling spells; technique: Ministry dark arts enforcement; defense: Wand shielding charms; weakness: Subject to mind-control curses like the Imperius Curse; limitation: Dependent on wand magic and human physical limits; mobility: Walking; feat: Fought in the Battle of Hogwarts alongside Death Eaters against school defenders.; result: Weasley, Percy; tag: Casts advanced combat spells with a wand.; tag: Operates under the influence of the Imperius Curse.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Pius Thicknesse is a high-ranking Ministry official who, while under the Imperius Curse, serves Voldemort's regime, utilizing standard Ministry-level offensive and defensive magic."
+    },
+    {
+      "id": "harrypotter:Pomona Sprout",
+      "continuity": "Harry Potter books and films (1997-2011)",
+      "summary": "Pomona Sprout is the Head of Hufflepuff House and Professor of Herbology at Hogwarts. She engages in combat by utilizing specialized, dangerous magical plants, venomous fungi, and botanical tactical hazards against adversaries.",
+      "offense": {
+        "domains": [
+          "magic",
+          "tech"
+        ],
+        "techniques": [
+          "Deploying Mandrakes",
+          "Throwing Venomous Tentacula",
+          "Snargaluff pod deployment",
+          "Herbology as a weapon: hurled Devil's Snare, Venomous Tentacula, Snargaluff pods and Mandrakes at Death Eaters"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Earmuffs against Mandrakes",
+          "Greenhouse cover",
+          "Devil's Snare guarded the Philosopher's Stone"
+        ]
+      },
+      "weaknesses": [
+        "Relies on preparation and access to specialized botanical specimens",
+        "No weakness listed in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1997-2011)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogwarts_staff#Pomona_Sprout",
+          "supports": "Role as Herbology professor and use of magical plants in battle."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pomona_Sprout",
+          "supports": "Used dangerous plants against Death Eaters in the Battle of Hogwarts; Devil's Snare defence; survived the battle."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogwarts_staff",
+          "supports": "Herbology professor and Head of Hufflepuff House."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "spellcaster",
+          "claim": "Proficient Hogwarts professor with mastery over magical flora.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Performance in standard wand-to-wand duels without botanical assets.",
+        "Removed by review (not supported by the cited source): technique: Mandrake screeching; technique: Venomous Tentacula deployment; technique: Devil's Snare manipulation; defense: Earmuffs against Mandrakes; defense: Protective botanical enclosures; weakness: Relies on preparation time to cultivate and transport combat-effective flora; limitation: Requires access to specialized magical greenhouses and plants for maximum effectiveness; mobility: Walking; feat: Threw Mandrakes over the castle walls onto attacking Death Eaters during the Battle of Hogwarts, incapacitating them with their cries.; result: Death Eaters; tag: Casts standard wand charms in addition to her botanical expertise.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Pomona Sprout is the Head of Hufflepuff House and Professor of Herbology at Hogwarts, using specialized magical plants, poisonous fungi, and botanical combat tactics in battle.",
+      "mobility": [],
+      "limitations": [],
+      "feats": [],
+      "notableResults": []
+    },
+    {
+      "id": "harrypotter:Queenie Goldstein",
+      "continuity": "Fantastic Beasts film series (2016-2022)",
+      "summary": "Queenie Goldstein is a talented American witch possessing innate, highly developed natural Legilimency, allowing her to read and influence thoughts effortlessly without verbal incantations. She operates primarily as a telepathic operative.",
+      "offense": {
+        "domains": [
+          "magic",
+          "psychic"
+        ],
+        "techniques": [
+          "Innate Legilimency mind reading",
+          "Non-verbal spellcasting",
+          "Exceptional natural Legilimens",
+          "Wandless and nonverbal magic"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Anticipating enemy moves through thought reading",
+          "Umbrella charm"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to Occlumency shielding and emotional manipulation",
+        "Legilimency is overwhelmed in crowds and blocked by Occlumency",
+        "Her compassion was exploited by Grindelwald"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Fantastic Beasts film series (2016-2022)",
+          "kind": "source"
+        },
+        {
+          "title": "Fantastic Beasts film series",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fantastic_Beasts_(film_series)",
+          "supports": "Natural Legilimency and magical abilities in the Fantastic Beasts series."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Queenie_Goldstein",
+          "supports": "Legilimency with limits; wandless and nonverbal magic; umbrella charm; exploited by Grindelwald."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Fantastic_Beasts_characters",
+          "supports": "Skilled Legilimens who joined and later renounced Grindelwald."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "telepathy",
+          "claim": "Natural Legilimens who reads thoughts as easily as faces.",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Trained American witch capable of advanced non-verbal spells.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Limits of offensive combat spells against dedicated duelists.",
+        "Removed by review (not supported by the cited source): technique: Innate Legilimency; technique: Mind manipulation; technique: Wand casting; defense: Occlumency defenses; defense: Wand shielding; weakness: Emotionally vulnerable and susceptible to manipulation by powerful charismatic leaders like Grindelwald; limitation: Overwhelmed by intense, chaotic crowds with too many overlapping thoughts; mobility: Walking; mobility: Apparition; feat: Read the thoughts of numerous individuals concurrently without casting a spell.; tag: Proficient in casting complex spells and charms with a wand.; tag: Possesses natural, lifelong ability to read minds (Legilimency) of others without effort.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Queenie Goldstein is a powerful American witch possessing innate, highly developed natural Legilimency, allowing her to read and influence thoughts without verbal spells.",
+      "mobility": [],
+      "limitations": [],
+      "feats": []
+    },
+    {
+      "id": "harrypotter:Quirinus Quirrell",
+      "continuity": "Harry Potter books and films (1991-2001)",
+      "summary": "Quirinus Quirrell is a Hogwarts Defence Against the Dark Arts teacher secretly harboring Lord Voldemort on the back of his head. He utilizes dark arts, fire magic, and parasitic empowerment granted by Voldemort in direct confrontations.",
+      "offense": {
+        "domains": [
+          "magic",
+          "fire"
+        ],
+        "techniques": [
+          "Jinxes and curses",
+          "Binding magical ropes",
+          "Dark fire generation",
+          "Dark Arts spellwork while possessed by Voldemort: conjured ropes and jinxed Harry's broom",
+          "Particularly adept with trolls"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Turban concealing Voldemort",
+          "Wand-based shields",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Severe physical pain and skin blistering upon direct physical contact with Harry Potter due to protective blood magic",
+        "Weakened body sustained by unicorn blood",
+        "Burned fatally by contact with Harry's skin"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter books and films (1991-2001)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter novels and films",
+          "kind": "earlier-record"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quirinus_Quirrell",
+          "supports": "Teaching role, alliance with Voldemort, and vulnerability to Harry's touch."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+          "supports": "Wandless and nonverbal magic, conjured ropes, broom jinx; weakened body; burned by Harry's touch."
+        },
+        {
+          "url": "https://www.hp-lexicon.org/character/quirinus-quirrell/",
+          "supports": "Adept with trolls; blistered on contact with Harry; died when Voldemort's soul left him."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "spellcaster",
+          "claim": "Proficient dark wizard and Hogwarts professor.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact division of power between Quirrell's own magic and Voldemort's parasitic boost.",
+        "Removed by review (not supported by the cited source): technique: Firestorms; technique: Dark curses; technique: Binding spells; defense: Magical shields; defense: Turban protection; weakness: Severe physical pain and blistering skin when touched by someone protected by loving sacrifice (Harry Potter); limitation: Physically weakened and dependent on Voldemort's sustained presence; mobility: Walking; mobility: Apparition; feat: Conjured a wall of magical fire to trap Harry Potter in the underground chambers.; result: Potter, Harry; conditional: Enhanced dark magic and shared consciousness; tag: Casts advanced defensive and dark magic spells.",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Quirinus Quirrell is a Hogwarts professor harboring Lord Voldemort on the back of his head, granting him access to dark arts and powerful parasitic magic at the cost of physical vulnerability.",
+      "mobility": [],
+      "limitations": [],
+      "feats": [],
+      "notableResults": [],
+      "conditional": []
+    }
+  ]
+}

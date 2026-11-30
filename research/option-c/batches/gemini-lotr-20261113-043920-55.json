@@ -1,0 +1,735 @@
+{
+  "batchId": "Gemini V2 research lotr 20261113-043920 #55",
+  "schemaVersion": 1,
+  "pool": "lotr",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "lotr:Anárion",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The Lord of the Rings, and related legendarium texts)",
+      "summary": "Anárion was a Númenórean co-king of Gondor who fought valiantly alongside his brother Isildur against the forces of Sauron during the War of the Last Alliance, ultimately meeting his end at the siege of Barad-dûr.",
+      "offense": {
+        "domains": [
+          "physical",
+          "leadership"
+        ],
+        "techniques": [
+          "Melee combat with sword and shield",
+          "Command of Númenórean armies",
+          "Siege defense"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Heavy Númenórean armor",
+          "Shield defense",
+          "Númenórean steel armor",
+          "Great helm of Gondor"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to high-tier siege weaponry and direct physical trauma, as demonstrated by his death from a missile stone during the siege of Barad-dûr"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings (1954-1955)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Silmarillion / The Lord of the Rings / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Foot movement",
+        "Mounted cavalry"
+      ],
+      "limitations": [
+        "Mortal physical durability subject to conventional lethal battlefield trauma"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/An%C3%A1rion",
+          "supports": "Co-founder and king of Gondor, participation in the War of the Last Alliance, and death at Barad-dûr."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Defended Minas Anor and Osgiliath and fought in the siege of Barad-dûr alongside Isildur and the Last Alliance.",
+          "citation": "The Silmarillion, Of the Rings of Power and the Third Age",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "claim": "Defended Minas Anor and Osgiliath against the forces of Mordor during the War of the Last Alliance.",
+          "citation": "Wikipedia: Anárion",
+          "source": 0,
+          "depiction": "The Silmarillion / The Lord of the Rings / Tolkien Legendarium"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Sauron's forces",
+          "result": "win",
+          "citation": "The Silmarillion, Of the Rings of Power and the Third Age",
+          "note": "Fought successfully throughout the War of the Last Alliance before being killed by a stone from Barad-dûr.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Specific martial combat records outside of large-scale military engagements are not detailed in the source texts.",
+        "Exact details of his personal combat engagements during the Siege of Barad-dûr are sparse.",
+        "Removed by review (not supported by the cited source): technique: Swordplay; technique: Fortified defense command; weakness: Vulnerable to siege machinery and overwhelming physical force; limitation: Human mortality; mobility: Foot movement; mobility: Horseback riding; result: Sauron's forces",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Anárion was a prince of Númenor and co-founder of the Southern Kingdom of Gondor alongside his brother Isildur. He was a formidable warrior who defended Minas Anor and Osgiliath against Sauron."
+    },
+    {
+      "id": "lotr:Ancalagon the Black",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related legendarium texts)",
+      "summary": "Ancalagon the Black is the greatest of the winged dragons bred by Morgoth in Angband, possessing immense size, devastating fire, and a host of dragons that nearly overwhelmed the free peoples until slain by Eärendil.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "fire"
+        ],
+        "techniques": [
+          "Massive physical crushing and tail strikes",
+          "Devastating dragon-fire",
+          "Greatest of Morgoth's winged fire-drakes",
+          "Led the dragon assault in the War of Wrath that drove the host of the Valar back"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Impenetrable-grade dragon scales",
+          "Colossal mass",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to attacks directed at weak spots by divine or uniquely blessed champions like Eärendil and the Great Eagles",
+        "Slain by Eärendil after a day-long aerial fight, aided by Thorondor and the Eagles; his fall broke Thangorodrim"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Flight",
+        "Natural flight"
+      ],
+      "limitations": [
+        "Requires vast open airspace to maneuver due to immense physical size"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ancalagon_the_Black",
+          "supports": "Status as the greatest winged dragon of Morgoth, combat against the host of Valinor, and defeat by Eärendil."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragons_in_Middle-earth",
+          "supports": "Mightiest of all dragons; led the dragon flight in the War of Wrath; killed by Eärendil and cast onto Thangorodrim."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/E%C3%A4rendil_and_Elwing",
+          "supports": "Greatest of the winged dragons; killed by Eärendil in Vingilot with Thorondor's eagles; fell on Thangorodrim."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Burst forth from Angband and drove back the Host of the Valinor with fire and force before being slain.",
+          "citation": "The Silmarillion, Of the Voyage of Eärendil and the War of Wrath",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Eärendil (flying Vingilot with Thorondor and the Eagles)",
+          "result": "loss",
+          "citation": "The Silmarillion, Of the Voyage of Eärendil and the War of Wrath",
+          "note": "Slain after a day-long battle in the skies above Thangorodrim.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Winged dragon capable of sustained flight across the sky of Beleriand",
+          "source": 0
+        },
+        {
+          "tag": "fire",
+          "claim": "Breathes devastating fire",
+          "source": 0
+        },
+        {
+          "tag": "giant-sized",
+          "claim": "Colossal dragon whose wings blotted out the sun and crushed Thangorodrim upon falling",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact structural vulnerabilities of dragon scales apart from legendary piercing items or strikes.",
+        "Exact mechanics of how Eärendil bypassed his defenses in aerial combat.",
+        "Removed by review (not supported by the cited source): technique: Massive physical crushing; technique: Wing buffet; defense: Impenetrable dragon scales except for vulnerable underbelly; defense: Enormous physical mass and durability; weakness: Vulnerable underbelly and weak spots beneath armor plating; limitation: Massive size makes him a target for aerial combatants; feat: Drove back the Host of the Valar from Thangorodrim before being slain.; result: Eärendil (flying Vingilot); tag: Breathed devastating dragon-fire; tag: Exceeded the size of ordinary dragons and crushed mountains upon falling",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Ancalagon the Black was the greatest of the winged dragons created by Morgoth. He possessed immense physical size, devastating fire breath, and could blot out the sun with his wings."
+    },
+    {
+      "id": "lotr:Ar-Pharazôn",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The Akallabêth, and related legendarium texts)",
+      "summary": "Ar-Pharazôn the Golden was the most powerful and arrogant King of Númenor, whose military might cowed Sauron into submission, but who was ultimately manipulated into sailing an armada against Valar-ruled Aman, leading to the destruction of his island realm.",
+      "offense": {
+        "domains": [
+          "physical",
+          "leadership"
+        ],
+        "techniques": [
+          "Command of the greatest armada and military force of the Second Age",
+          "Not established by the cited source"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Royal Númenórean armor and weaponry",
+          "Vast military escorts",
+          "Royal Númenórean armor"
+        ]
+      },
+      "weaknesses": [
+        "Hubris and susceptibility to flattery and manipulation by Sauron; mortality"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The History of Middle-earth (1983-1996)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Silmarillion / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Royal ships",
+        "Mounted cavalry",
+        "Royal fleet"
+      ],
+      "limitations": [
+        "Subject to human mortality and psychological manipulation",
+        "Human mortality and physical vulnerability"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ar-Pharaz%C3%B4n",
+          "supports": "King of Númenor, subjugation of Sauron through military might, and sailing against Valinor."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Landed an armada at Umbar so vast that Sauron's armies deserted him and Sauron surrendered without a blow.",
+          "citation": "The Silmarillion, Akallabêth",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "claim": "Land an armada so vast that Sauron's armies surrendered without striking a blow.",
+          "citation": "Wikipedia: Ar-Pharazôn",
+          "source": 0,
+          "depiction": "The Silmarillion / Tolkien Legendarium"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Sauron",
+          "result": "win",
+          "citation": "The Silmarillion, Akallabêth",
+          "note": "Compelled Sauron's unconditional surrender and brought him to Númenor as a captive-turned-advisor.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "opponent": "The Valar",
+          "result": "loss",
+          "citation": "The Silmarillion, Akallabêth",
+          "note": "Armada destroyed and Númenor drowned when he set foot upon Aman.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Personal combat feats in single combat outside of commanding royal forces.",
+        "Exact fate beneath the falling mountains of Aman during the Downfall.",
+        "Removed by review (not supported by the cited source): technique: Imperial command; technique: Massed Númenórean warfare; technique: Intimidation; defense: Guard forces; weakness: Arrogance, fear of death, and susceptibility to psychological manipulation by Sauron; mobility: Horseback; result: Sauron",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Ar-Pharazôn the Golden was the last and most powerful King of Númenor. He humiliated Sauron through military might alone, but was ultimately seduced by Sauron's counsel and led his armada to Valinor, resulting in the drowning of Númenor."
+    },
+    {
+      "id": "lotr:Aragorn",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Lord of the Rings, The Silmarillion, and related legendarium texts)",
+      "summary": "Aragorn, son of Arathorn, is the heir of Isildur, a master Ranger of the North, tracker, and swordsman who wields the reforged blade Andúril to lead the free peoples against Sauron and reclaim the throne of Gondor.",
+      "offense": {
+        "domains": [
+          "physical",
+          "leadership"
+        ],
+        "techniques": [
+          "Swordsmanship with Andúril",
+          "Tracker and wilderness combat",
+          "Command of men and armies",
+          "Wields Andúril, the sword reforged from Narsil",
+          "Commands armies of Gondor and Rohan",
+          "Summoned the Dead Men of Dunharrow to take the Corsair fleet",
+          "Great stamina as a Ranger"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven and Númenórean armor",
+          "Exceptional physical stamina and evasion",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to standard physical and magical perils despite enhanced Dúnedain longevity and endurance",
+        "No specific weakness stated in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Lord of the Rings (1954-1955)",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings film trilogy (2001-2003)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Lord of the Rings: The War of the Rohirrim (2024 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Lord of the Rings / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Foot movement",
+        "Mounted riding",
+        "Running over long distances"
+      ],
+      "limitations": [
+        "Human physiological limits augmented by Dúnedain heritage"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aragorn",
+          "supports": "Lineage as heir of Isildur, role as Ranger, wielding of Andúril, and kingship of Gondor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pelennor_Fields",
+          "supports": "Arrived in the Corsair ships and pinned the enemy between his force and Éomer's, the turning point."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Helm%27s_Deep",
+          "supports": "Led a sortie with Éomer at the gate and rode out with Théoden at dawn."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought off five Ringwraiths at Weathertop using fire and sword.",
+          "citation": "The Fellowship of the Ring, Book 1, Chapter 11",
+          "depiction": "The Lord of the Rings (1954-1955)",
+          "source": 0
+        },
+        {
+          "claim": "Commanded the Army of the Dead at the Battle of the Pelennor Fields.",
+          "citation": "The Return of the King, Book 5, Chapter 9",
+          "depiction": "The Lord of the Rings (1954-1955)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Lurtz",
+          "result": "win",
+          "citation": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+          "note": "Slain after a brutal close-quarters duel.",
+          "depiction": "The Lord of the Rings film trilogy (2001-2003)",
+          "source": 0
+        },
+        {
+          "opponent": "The Mouth of Sauron / Sauron's forces",
+          "result": "win",
+          "citation": "The Return of the King, Book 5, Chapter 10",
+          "note": "Led victorious forces at the Black Gate.",
+          "depiction": "The Lord of the Rings (1954-1955)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Summoning and commanding the Army of the Dead",
+          "dependsOn": "Wielding the Paths of the Dead authority and the Narsil/Andúril lineage",
+          "depiction": "The Lord of the Rings (1954-1955)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "healing",
+          "claim": "Possesses the kingly healing hands using athelas",
+          "source": 0
+        },
+        {
+          "tag": "mount",
+          "claim": "Rides horses into battle across Rohan and Gondor",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact upper bounds of Dúnedain physical stats in extended combat durations.",
+        "Exact limits of his resistance to dark magic and sorcery.",
+        "Removed by review (not supported by the cited source): technique: Tracker stealth and ambushes; defense: Elven mail and rugged travel gear; defense: Exceptional physical resilience and willpower; weakness: Vulnerable to conventional physical damage and overwhelming numbers; limitation: Human physiological limits despite enhanced Dúnedain longevity and stamina; mobility: Horseback riding; feat: Fought off five Nazgûl at Weathertop using fire and a sword.; result: Lurtz; result: The Mouth of Sauron (Negotiation); tag: Possesses the King's Foil (athelas) healing arts; tag: Master tracker and ranger skilled in covert movement",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Aragorn, son of Arathorn, is the Chieftain of the Dúnedain and rightful King of Gondor and Arnor. He fights with exceptional skill using the sword Andúril, possesses extraordinary stamina, and excels in tracking and wilderness combat."
+    },
+    {
+      "id": "lotr:Aredhel",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related legendarium texts)",
+      "summary": "Aredhel, known as the White Lady of the Noldor, was a skilled and fearless horsewoman of royal elven blood who rode into the perilous forests of Nan Elmoth and was ensnared by Eöl before meeting a tragic end in Gondolin.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Mounted riding and spear combat among the Eldar",
+          "Noldorin princess, tall and strong, who rode and hunted with the sons of Fëanor",
+          "No combat feats described in the cited sources"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven agility and endurance",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to poisoned weaponry and dark enchantment/sorcery as practiced by Eöl",
+        "Killed by Eöl's poisoned javelin, which was meant for Maeglin"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Foot movement",
+        "Mounted riding"
+      ],
+      "limitations": [
+        "Standard elven physiological vulnerabilities to targeted lethal wounds"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aredhel",
+          "supports": "Lineage as daughter of Fingolfin, horsemanship, and residence in Gondolin and Nan Elmoth."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Aredhel_Ar-Feiniel",
+          "supports": "Daughter of Fingolfin, the White Lady of the Noldor, wife of Eöl; died in Gondolin in F.A. 400."
+        },
+        {
+          "url": "https://arda.glyphweb.com/a/aredhel.html",
+          "supports": "Sister of Fingon and Turgon, tall and strong; Eöl threw a poisoned dart at Maeglin in Gondolin."
+        },
+        {
+          "url": "https://www.encyclopedia-of-arda.com/a/aredhel.html",
+          "supports": "So ended the White Lady of the Noldor; Turgon had Eöl slain for the crime."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Rode fearlessly through the dark woods of Nan Elmoth and eluded her escort before encountering Eöl.",
+          "citation": "The Silmarillion, Of Maeglin",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Eöl",
+          "result": "loss",
+          "citation": "The Silmarillion, Of Maeglin",
+          "note": "Intercepted and fatally poisoned while taking a poisoned dart meant for her son Maeglin.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "mount",
+          "claim": "Expert rider famed for her skill on horseback across Beleriand",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Extensive direct martial engagement records in major wars.",
+        "Full extent of her combat record during the migration of the Noldor.",
+        "Removed by review (not supported by the cited source): technique: Hunting; technique: Equestrian combat; technique: Swordplay; defense: Elven agility; defense: Stealth in woodlands; weakness: Overconfidence when traveling alone through perilous domains; limitation: Vulnerable to poisoned steel; mobility: Expert horseback riding; mobility: Forest running; feat: Rode alongside the sons of Fëanor and hunted in the forests of Beleriand.; result: Eöl (Dark Elf); tag: Known as the White Lady of the Noldor, adept at moving unseen through forests",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Aredhel is Turgon's sister, the White Lady of the Noldor and mother of Maeglin. The cited sources describe her travels and death but no fighting."
+    },
+    {
+      "id": "lotr:Arien",
+      "continuity": "The Silmarillion / Tolkien Legendarium, including subsequent published writings and Tolkien's legendarium-related texts",
+      "summary": "Arien is a powerful Maia spirit of fire who was chosen by the Valar to guide the vessel of the Sun across the sky. She possesses blinding radiance and immense fiery heat that caused even Morgoth and his servants to flee from her presence.",
+      "offense": {
+        "domains": [
+          "fire",
+          "energy",
+          "magic"
+        ],
+        "techniques": [
+          "Guiding the vessel of the Sun with blinding heat and light",
+          "Incinerating or driving off enemies with fiery splendor",
+          "Maia spirit of fire who steers the vessel of the Sun",
+          "Uncorrupted by Melkor"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Immense divine Maia constitution",
+          "Blinding brilliance and heat that serves as a deterrent against attackers",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "No combat described in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Celestial flight across the heavens"
+      ],
+      "limitations": [
+        "Bound to the governance and task assigned by the Valar regarding the celestial vessels"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arien",
+          "supports": "Arien's role as a Maia spirit of fire, her selection by the Valar to guide the Sun, and her encounter with Morgoth's servants."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maia_(Middle-earth)",
+          "supports": "Arien guides the Sun; a spirit of fire uncorrupted by Melkor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Two_Trees_of_Valinor",
+          "supports": "Arien, the female spirit, steers the Sun, made from Laurelin's last fruit."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Vana",
+          "supports": "In the days of the Trees the Maia Arien tended the golden flowers in the gardens of Vána."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Guided the vessel of the Sun across the sky after the destruction of the Two Trees of Valinor.",
+          "citation": "The Silmarillion, 'Of the Sun and Moon and the Hiding of Valinor'",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "claim": "Possessed a fiery radiance and heat so intense that Morgoth's servants fled from her approach.",
+          "citation": "The Silmarillion, 'Of the Sun and Moon and the Hiding of Valinor'",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "fire",
+          "claim": "Arien is a Maia spirit of fire who guides the vessel of the Sun with immense flame.",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Arien flies across the heavens guiding the Sun as a celestial spirit.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "The full extent of her combat capabilities outside of her celestial duties remains unrecorded in detail.",
+        "Direct combat encounters against major entities like Sauron are unrecorded.",
+        "Removed by review (not supported by the cited source): technique: Solar radiance; technique: Fire projection; defense: Divine Maia spirit form; defense: Intense thermal barrier; weakness: Bound to her cosmic task of guiding the Sun vessel; limitation: Restrained by the mandates of the Valar regarding direct intervention in Middle-earth; mobility: Celestial flight; feat: Scorched dragons and Orcs who attempted to assail the Sun during its early journeys.; tag: Navigates the heavens guiding the vessel of the Sun; tag: Embodies primeval fire and solar energy",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Arien was a Maia of Valinor chosen to guide the Sun across the skies. She possesses immense fiery power and radiant heat that even Morgoth's servants fear."
+    },
+    {
+      "id": "lotr:Arwen Undómiel",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings and cinematic adaptations (The Lord of the Rings)",
+      "summary": "Arwen Undómiel is the half-elven daughter of Elrond who chose a mortal life with Aragorn, possessing elven grace, foresight, and in cinematic depictions, potent magical control over nature and river spirits.",
+      "offense": {
+        "domains": [
+          "magic",
+          "energy",
+          "physical"
+        ],
+        "techniques": [
+          "Invocation of river torrents and water phantoms",
+          "Elven blade combat",
+          "No combat role in the books; her influence is through counsel and gifts",
+          "Made the royal standard Aragorn unfurled at the Pelennor Fields"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven agility",
+          "Protective elven amulets and elven grace",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to mortal aging and fading once her choice of mortality is made",
+        "Gave up her immortality to marry Aragorn",
+        "Fighting scenes (sword Hadhafang, the Bruinen flood) are film-only"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Lord of the Rings (1954-1955)",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings film trilogy (2001-2003)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Lord of the Rings / Tolkien Legendarium",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Foot movement",
+        "Mounted riding"
+      ],
+      "limitations": [
+        "Powers and longevity tied to elven heritage, which wane upon choosing mortality"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arwen",
+          "supports": "Identity as daughter of Elrond, choice of mortality, and role in the legendarium and films."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tale_of_Aragorn_and_Arwen",
+          "supports": "Gives up immortality; made the standard unfurled at the Pelennor Fields."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Evaded the Nine Nazgûl on horseback and summoned a torrent of water shaped like white riders to sweep them away at the Ford of Bruinen.",
+          "citation": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+          "depiction": "The Lord of the Rings film trilogy (2001-2003)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Nazgûl (Ringwraiths)",
+          "result": "win",
+          "citation": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+          "note": "Swept the Ringwraiths away in the river Bruinen using spell-conjured floodwaters.",
+          "depiction": "The Lord of the Rings film trilogy (2001-2003)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Conjures magical river floods and defensive spells",
+          "source": 0
+        },
+        {
+          "tag": "water-control",
+          "claim": "Summons the rushing waters of the Bruinen to sweep away Nazgûl",
+          "source": 0
+        },
+        {
+          "tag": "mount",
+          "claim": "Rides swiftly on horseback while carrying Frodo to Rivendell",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Discrepancy between book Arwen (who does not engage in active combat) and film Arwen (who wields sword and spell).",
+        "Discrepancy between her passive role in Tolkien's novels and her active warrior portrayal in Peter Jackson's films.",
+        "Removed by review (not supported by the cited source): technique: Elven blade combat; defense: Elven grace; defense: Protective charms; weakness: Choosing mortality strips away her immortal Elven advantages; limitation: Physical endurance is subject to mortal limits after choosing mortality; mobility: Horseback riding (Asfaloth); mobility: Running; feat: Carried Frodo across the Bruinen to escape the Nine Riders.; result: The Nazgûl; tag: Summoned the Bruinen river torrent to wash away the Nazgûl in film adaptations",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Arwen is Elrond's daughter, who chooses mortality to marry Aragorn. In the books she does not fight; her combat scenes come from the films."
+    }
+  ]
+}

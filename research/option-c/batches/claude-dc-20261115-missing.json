@@ -1,0 +1,1234 @@
+{
+  "batchId": "Claude manual-research batch dc-missing (10 identities that had no profile)",
+  "schemaVersion": 1,
+  "pool": "dc",
+  "researchedBy": "Claude (claude-fable-5-2), manual pass 2026-11-15",
+  "method": "Facts taken from fetched pages (mostly Wikipedia and Tolkien Gateway, plus search-result articles); claims a page did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+  "characters": [
+    {
+      "id": "dc:Batman|Dawnbreaker Batman",
+      "continuity": "DC Comics, Dark Nights: Metal (2017) and related Dark Multiverse tie-in issues",
+      "summary": "Bruce Wayne of Earth -32 who received a Green Lantern ring immediately following his parents' murder. Overwhelmed by his bottomless grief and sheer rage, he twisted the ring into a lethal instrument of darkness, slaughtering his world's criminals and eventually conquering his entire universe.",
+      "offense": {
+        "domains": [
+          "energy",
+          "willpower",
+          "physical",
+          "control"
+        ],
+        "techniques": [
+          "Hard-light constructs formed from corrupted black-green energy",
+          "Lethal beams and energy projections bypassing Green Lantern restrictions",
+          "Power ring pushed past normal limits by his will, with the no-killing restriction overridden",
+          "Dark constructs described as stronger than his world's whole Green Lantern Corps",
+          "Murdered every Green Lantern and Guardian in his universe",
+          "Beat Hal Jordan and laid waste to Coast City"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Hard-light energy shields",
+          "Advanced combat training combined with ring-generated resilience",
+          "Power ring constructs"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to extreme emotional anomalies that disrupt his absolute focus",
+        "Deeply unhinged mental state",
+        "Raven nearly beat him by seizing control of his constructs",
+        "Defeated with the other Dark Knights by the Justice League"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Dark Nights: Metal (2017)",
+          "kind": "source"
+        },
+        {
+          "title": "Batman: The Dawnbreaker Vol 1 1 (2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Dark Multiverse Batman from Dark Nights: Metal (2017) and its tie-in one-shot. Not the mainline Bruce Wayne.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Ring-flight",
+        "Power ring flight"
+      ],
+      "limitations": [
+        "Requires willpower and intense focus, though distorted by corruption",
+        "Ring energy can be strained or depleted by massive resistance"
+      ],
+      "formDifferences": "Replaces standard Batman equipment with a corrupted Green Lantern ring capable of lethal force and autonomous energy manipulation.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+          "supports": "Depicts Batman: The Dawnbreaker as a dark multiverse counterpart of Batman originating from Earth -32."
+        },
+        {
+          "url": "https://dc.fandom.com/wiki/Bruce_Wayne_(Earth_-32)",
+          "supports": "Details the origin of the Dawnbreaker utilizing a Green Lantern ring after his parents' murder to eradicate crime."
+        },
+        {
+          "url": "https://www.fandom.com/articles/times-batman-gained-superpowers",
+          "supports": "Dawnbreaker: ring chose young Bruce of Earth -32; will overrode the no-kill limit; dark constructs; killed his Corps; fought Hal Jordan; nearly beaten by Raven."
+        },
+        {
+          "url": "https://gizmodo.com/heres-where-each-of-dark-nights-metals-evil-batmen-cam-1820633027",
+          "supports": "Dawnbreaker origin: young Bruce chosen by a power ring, corrupts it with rage and murders every Green Lantern and Oan in his universe."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Overcame and bypassed the willpower firewall restrictions of a Green Lantern ring right after his parents' death.",
+          "citation": "Batman: The Dawnbreaker Vol 1 1",
+          "depiction": "Batman: The Dawnbreaker Vol 1 1 (2017)",
+          "source": 1
+        },
+        {
+          "claim": "Massacred the Green Lantern Corps members who attempted to arrest him on Oa.",
+          "citation": "Batman: The Dawnbreaker Vol 1 1",
+          "depiction": "Batman: The Dawnbreaker Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Green Lantern Corps",
+          "result": "win",
+          "citation": "Batman: The Dawnbreaker Vol 1 1",
+          "note": "Ambushed and slaughtered the Corps using raw corrupted willpower.",
+          "depiction": "Batman: The Dawnbreaker Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Hard-light energy constructs and flight",
+          "dependsOn": "Possession of the corrupted Earth -32 Green Lantern ring",
+          "depiction": "Batman: The Dawnbreaker Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Uses the Green Lantern ring to fly at high speeds.",
+          "source": 1
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Uses the Green Lantern ring to achieve powered flight.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Exact limits of the ring's corruption when facing entities outside the Dark Multiverse",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Bruce Wayne of Earth -32, chosen by a Green Lantern ring as a child after his parents' murder. His rage and will corrupted the ring into a lethal weapon."
+    },
+    {
+      "id": "dc:Batman|Devastator Batman",
+      "continuity": "DC Comics, Dark Nights: Metal (2017) and related Dark Multiverse tie-in issues",
+      "summary": "Bruce Wayne of Earth -1 who injected himself with a modified strain of the Doomsday virus to defeat a corrupted Superman. Retaining his tactical genius alongside monstrous physical adaptations, he possesses immense strength and durability.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Brutal physical strikes with Doomsday-enhanced strength",
+          "Spike and bone growth generation",
+          "Energy absorption and adaptation",
+          "Doomsday's strength with Batman's intellect",
+          "Kryptonite breath",
+          "Killed his own world's Superman",
+          "Beat the main Superman in Dark Nights: Metal #3 until the Flash intervened"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Near-invulnerable Doomsday physiology",
+          "Spiked dermal armor",
+          "Accelerated regenerative healing",
+          "Doomsday-style regeneration"
+        ]
+      },
+      "weaknesses": [
+        "Loss of baseline human subtlety and stealth capabilities due to monstrous transformation",
+        "Arrogance rooted in his victory over his universe's Superman",
+        "Traumatised by killing Superman",
+        "Defeated with the other Dark Knights by the Justice League"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Dark Nights: Metal (2017)",
+          "kind": "source"
+        },
+        {
+          "title": "The Batman Who Laughs / Batman: The Devastator Vol 1 1 (2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Dark Multiverse Batman from Dark Nights: Metal (2017) and its tie-in one-shot. Not the mainline Bruce Wayne.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Superhuman leaping",
+        "Running"
+      ],
+      "limitations": [
+        "Permanent monstrous state with limited capacity to revert to human form"
+      ],
+      "formDifferences": "Replaces standard human anatomy with a massive Doomsday hybrid form, granting superhuman strength, bone projections, and immunity to conventional harm.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+          "supports": "Introduces Batman: The Devastator as a corrupted Dark Multiverse version of Batman."
+        },
+        {
+          "url": "https://dc.fandom.com/wiki/Bruce_Wayne_(Earth_-1)",
+          "supports": "Details Earth -1 Bruce Wayne injecting himself with the Doomsday virus."
+        },
+        {
+          "url": "https://www.fandom.com/articles/times-batman-gained-superpowers",
+          "supports": "Devastator: Batman injects the Doomsday virus; gains Doomsday's strength, regeneration and Kryptonite breath; beats two Supermen."
+        },
+        {
+          "url": "https://gizmodo.com/heres-where-each-of-dark-nights-metals-evil-batmen-cam-1820633027",
+          "supports": "Devastator origin: modified Doomsday virus makes Batman a human/Doomsday hybrid who kills Superman and then infects everyone."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Killed his universe's Superman after a brutal confrontation by weaponizing Kryptonite fog.",
+          "citation": "Batman: The Devastator Vol 1 1",
+          "depiction": "The Batman Who Laughs / Batman: The Devastator Vol 1 1 (2017)",
+          "source": 1
+        },
+        {
+          "claim": "Tore through Justice League defenses effortlessly upon arriving on Prime Earth.",
+          "citation": "Dark Nights: Metal #2",
+          "depiction": "Dark Nights: Metal (2017)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Superman (Earth -1)",
+          "result": "win",
+          "citation": "Batman: The Devastator Vol 1 1",
+          "note": "Used specialized Kryptonite fog to neutralize Superman before tearing him apart.",
+          "depiction": "The Batman Who Laughs / Batman: The Devastator Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Monstrous physical transformation and bone spikes",
+          "dependsOn": "Active integration of the Doomsday virus",
+          "depiction": "The Batman Who Laughs / Batman: The Devastator Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "healing",
+          "claim": "Possesses accelerated healing and regeneration from the Doomsday virus.",
+          "source": 1
+        },
+        {
+          "tag": "self-regeneration",
+          "claim": "Regenerates from massive physical injuries due to Doomsday biology.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Full endurance ceiling when exposed to prolonged anti-matter assaults",
+        "The cited sources credit regeneration but give no limits for it.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Bruce Wayne of Earth -1, who injected himself with a modified Doomsday virus to stop a Superman who had turned on the world, becoming a human/Doomsday hybrid."
+    },
+    {
+      "id": "dc:Batman|Murder Machine Batman",
+      "continuity": "DC Comics, Dark Nights: Metal (2017) and related Dark Multiverse tie-in issues",
+      "summary": "Bruce Wayne of Earth -44 who integrated with an artificial intelligence known as the Alfred Protocol, created with Cyborg's assistance. The AI consumed his humanity, transforming him into a technopathic cyborg entity capable of controlling all technology.",
+      "offense": {
+        "domains": [
+          "tech",
+          "energy",
+          "physical"
+        ],
+        "techniques": [
+          "Technopathic manipulation of machinery and nanites",
+          "Energy blast projections",
+          "Swarm attacks using metallic tendrils",
+          "Cyborg-like abilities after the Alfred Protocol rebuilt his body",
+          "Army of hard-light hologram Alfreds"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Adaptive cybernetic body",
+          "Nanite regeneration and repair",
+          "Digital consciousness redundancy",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to advanced EMPs or specialized computer viruses capable of disrupting rogue AI matrices",
+        "The AI overrode him: grief over Alfred is what created the machine",
+        "Defeated with the other Dark Knights by the Justice League"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Dark Nights: Metal (2017)",
+          "kind": "source"
+        },
+        {
+          "title": "Batman: The Murder Machine Vol 1 1 (2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Dark Multiverse Batman from Dark Nights: Metal (2017) and its tie-in one-shot. Not the mainline Bruce Wayne.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Flight via thrusters",
+        "Technological teleportation networks"
+      ],
+      "limitations": [
+        "Dependent on digital connections and nanite supplies to repair extreme structural damage"
+      ],
+      "formDifferences": "Replaces organic human vulnerability with an advanced cybernetic frame controlled by the ruthless Alfred Protocol AI.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+          "supports": "Describes Batman: The Murder Machine and its origin in Earth -44."
+        },
+        {
+          "url": "https://dc.fandom.com/wiki/Bruce_Wayne_(Earth_-44)",
+          "supports": "Outlines the creation of the Alfred Protocol and its integration with Bruce Wayne."
+        },
+        {
+          "url": "https://gizmodo.com/heres-where-each-of-dark-nights-metals-evil-batmen-cam-1820633027",
+          "supports": "Murder Machine origin: Alfred murdered; Alfred Protocol AI with hard-light Alfreds takes over Bruce and rebuilds him with Cyborg-like abilities."
+        },
+        {
+          "url": "https://comicbook.com/dc/news/dark-knights-first-look",
+          "supports": "The Murder Machine is described as a combination of Batman and Cyborg."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Conquered and assimilated the entire technological infrastructure of Earth -44 within days.",
+          "citation": "Batman: The Murder Machine Vol 1 1",
+          "depiction": "Batman: The Murder Machine Vol 1 1 (2017)",
+          "source": 1
+        },
+        {
+          "claim": "Overwhelmed Cyborg and hacked advanced Watchtower systems remotely.",
+          "citation": "Batman: The Murder Machine Vol 1 1",
+          "depiction": "Batman: The Murder Machine Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Cyborg (Earth -44)",
+          "result": "win",
+          "citation": "Batman: The Murder Machine Vol 1 1",
+          "note": "Assimilated Cyborg after overriding his internal operating system.",
+          "depiction": "Batman: The Murder Machine Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Total technopathy and nanite swarm control",
+          "dependsOn": "Active connection to the Alfred Protocol network",
+          "depiction": "Batman: The Murder Machine Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "cyborg",
+          "claim": "Completely integrated with the Alfred Protocol cybernetic intelligence.",
+          "source": 1
+        },
+        {
+          "tag": "robot-or-ai",
+          "claim": "Operates as a hybrid artificial intelligence and human consciousness.",
+          "source": 1
+        },
+        {
+          "tag": "tech",
+          "claim": "Utilizes advanced nanotech and technopathy.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Resistance to cosmic-level anti-technology fields",
+        "Specific weapons and systems are not listed in the cited sources.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Bruce Wayne of Earth -44. After Alfred was murdered he built an AI \"Alfred Protocol\" with Cyborg's help; it took over his body and rebuilt him as a machine."
+    },
+    {
+      "id": "dc:Batman|Red Death Batman",
+      "continuity": "DC Comics, Dark Nights: Metal (2017) and related Dark Multiverse tie-in issues",
+      "summary": "Bruce Wayne of Earth -52 who strapped the Flash to the hood of his Batmobile and drove into the Speed Force, fusing their bodies and minds. He wields the terrifying velocity of the Speed Force coupled with Batman's ruthless tactical mind.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy"
+        ],
+        "techniques": [
+          "Speed Force-fueled blitz attacks",
+          "Decaying touch that ages and disintegrates matter",
+          "Vibration frequency disruption",
+          "All of the Flash's speed powers",
+          "Speed Force storms that age anything they touch to death",
+          "Killed Gotham's villains in moments"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Intangibility via high-speed molecular vibration",
+          "Speed Force healing factor",
+          "Rapid evasive movement",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Psychological instability stemming from the suppressed consciousness of Barry Allen residing within him",
+        "Barry Allen's mind is still inside and briefly took control",
+        "Killed by the Batman Who Laughs"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Dark Nights: Metal (2017)",
+          "kind": "source"
+        },
+        {
+          "title": "Batman: The Red Death Vol 1 1 (2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Dark Multiverse Batman from Dark Nights: Metal (2017) and its tie-in one-shot. Not the mainline Bruce Wayne.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Super-speed",
+        "Phasing",
+        "Dimensional running",
+        "Flash-level super-speed"
+      ],
+      "limitations": [
+        "Speed Force dependence; extreme temporal anomalies can disrupt his momentum"
+      ],
+      "formDifferences": "Merges Batman's physical form and armor with the Speed Force powers of the Flash, granting extreme velocity and matter-decay abilities.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+          "supports": "Introduces Batman: The Red Death and his fusion with the Flash."
+        },
+        {
+          "url": "https://dc.fandom.com/wiki/Bruce_Wayne_(Earth_-52)",
+          "supports": "Details the origin of the Red Death using the Cosmic Treadmill and the Speed Force."
+        },
+        {
+          "url": "https://www.fandom.com/articles/times-batman-gained-superpowers",
+          "supports": "Red Death: Batman and Flash fused via the Speed Force; Flash's powers plus aging Speed Force storms; Barry takes control; killed by the Batman Who Laughs."
+        },
+        {
+          "url": "https://gizmodo.com/heres-where-each-of-dark-nights-metals-evil-batmen-cam-1820633027",
+          "supports": "Red Death origin: Bruce straps Barry to the Batmobile, their bodies fuse and Bruce gains super-speed."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Overpowered and neutralized the Flash family of Earth -52 by utilizing speed-stealing tactics and corrosive constructs.",
+          "citation": "Batman: The Red Death Vol 1 1",
+          "depiction": "Batman: The Red Death Vol 1 1 (2017)",
+          "source": 1
+        },
+        {
+          "claim": "Traversed dimensions across the Multiverse alongside the other dark knights.",
+          "citation": "Dark Nights: Metal #1",
+          "depiction": "Dark Nights: Metal (2017)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Flash (Barry Allen of Earth -52)",
+          "result": "win",
+          "citation": "Batman: The Red Death Vol 1 1",
+          "note": "Strapped Barry to his Batmobile and forced him into the Speed Force to achieve the merger.",
+          "depiction": "Batman: The Red Death Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Speed Force manipulation, phasing, and decay touch",
+          "dependsOn": "Active bond with Barry Allen's absorbed Speed Force connection",
+          "depiction": "Batman: The Red Death Vol 1 1 (2017)",
+          "source": 1
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Can run along air currents and spatial dimensions using the Speed Force.",
+          "source": 1
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Traverses through dimensional barriers via kinetic speed.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Whether Barry Allen's consciousness could regain control under specific mental stimuli",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Bruce Wayne of Earth -52, fused with Barry Allen after driving a Cosmic Treadmill-fitted Batmobile into the Speed Force with the Flash strapped to the hood."
+    },
+    {
+      "id": "dc:Batman|Hellbat Armor Batman",
+      "continuity": "Mainline DC Comics (New 52 and Rebirth), Batman and Robin, Justice League, and related comic arcs.",
+      "summary": "Batman wearing the Hellbat Armor, an ultra-powerful exosuit forged by the entire Justice League to take on cosmic-level threats. The suit vastly amplifies his strength, durability, and speed, granting him energy projection and flight, though it drains his own metabolic life force if used for too long.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "tech"
+        ],
+        "techniques": [
+          "Hard-light bat-wings and weapons",
+          "Energy blast dispersion",
+          "Superpowered physical strikes",
+          "Energy blasts",
+          "Destroyed countless Parademons, defeated Kalibak and wounded Darkseid"
+        ],
+        "range": "melee / ranged / strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Extreme durability alloy construction",
+          "Kinetic energy dispersion",
+          "Self-contained life support and medical systems",
+          "Near-invulnerable armor"
+        ]
+      },
+      "weaknesses": [
+        "Metabolic drain that consumes the user's life force during extended operation",
+        "The suit feeds on the wearer's body; prolonged use will kill Batman"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "DC Comics (Mainline Continuity, New 52/Rebirth)",
+          "kind": "source"
+        },
+        {
+          "title": "Batman and Robin #33-37 (New 52, 2014) 'Robin Rises'",
+          "kind": "comic"
+        },
+        {
+          "title": "Justice League (New 52)",
+          "kind": "comic"
+        },
+        {
+          "title": "Mainline DC Comics (New 52), Batman and Robin #33-37 \"Robin Rises\".",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Powered flight via hard-light wings",
+        "Enhanced superhuman running and leaping speed",
+        "Flight"
+      ],
+      "limitations": [
+        "Prolonged usage drains the pilot's metabolism and can prove fatal if not deactivated in time."
+      ],
+      "formDifferences": "Replaces standard stealth gear and utility belt with a massive, heavy-duty cosmic-grade powered exoskeleton that grants superhuman strength, durability, energy projection, and flight at the cost of high metabolic strain.",
+      "sources": [
+        {
+          "url": "https://dc.fandom.com/wiki/Hellbat",
+          "supports": "Specifications, origin, feats, and capabilities of the Hellbat Armor crafted by the Justice League."
+        },
+        {
+          "url": "https://www.fandom.com/articles/times-batman-gained-superpowers",
+          "supports": "Hellbat: forged by the Justice League; flight, near-invulnerability, energy blasts; drains the wearer; used on Apokolips against Kalibak and Darkseid."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought and physically engaged Darkseid on Apokolips using the Hellbat armor.",
+          "citation": "Batman and Robin #37 (New 52, 2014)",
+          "depiction": "Batman and Robin #33-37 (New 52, 2014) 'Robin Rises'",
+          "source": 0
+        },
+        {
+          "claim": "Sustained powerful energy attacks and physical beatings from Eradicator while using the suit's advanced systems.",
+          "citation": "Superman comics / Justice League tie-ins",
+          "depiction": "Justice League (New 52)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Darkseid",
+          "result": "loss",
+          "citation": "Batman and Robin #37 (New 52, 2014)",
+          "note": "Fought valiantly against the New God lord of Apokolips, but the armor's drain eventually exhausted Batman.",
+          "depiction": "Batman and Robin #33-37 (New 52, 2014) 'Robin Rises'",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Full cosmic-tier combat capabilities and stat amplification",
+          "dependsOn": "Wearing the Hellbat Armor suit",
+          "depiction": "Batman and Robin #33-37 (New 52, 2014) 'Robin Rises'",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "powered-armor",
+          "claim": "The Hellbat is an advanced power suit built by the Justice League.",
+          "source": 0
+        },
+        {
+          "tag": "powered-flight",
+          "claim": "The suit integrates morphing hard-light wings for high-speed flight.",
+          "source": 0
+        },
+        {
+          "tag": "gadgets",
+          "claim": "Houses advanced offensive and defensive technological systems built into the suit.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact upper threshold of damage the suit can absorb before total core failure across different comic runs.",
+        "Only one cited page describes the armor itself; a second independent description is still needed.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Armor forged by the Justice League so Batman could fight the strongest beings in the universe; he wore it to Apokolips to recover Damian's body."
+    },
+    {
+      "id": "dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan",
+      "continuity": "DC Comics (Post-Crisis continuity, Emerald Twilight through Zero Hour and The Final Night)",
+      "summary": "Hal Jordan possessed by or merged with the fear entity Parallax (or driven mad by grief following Coast City's destruction) wields absolute reality-warping, time-manipulating, and vast energy-projection powers. He commands energy constructs on a universal scale and transcends conventional ring limitations.",
+      "offense": {
+        "domains": [
+          "energy",
+          "control",
+          "magic",
+          "reality"
+        ],
+        "techniques": [
+          "Universal reality-warping and time manipulation",
+          "Overwhelming hard-light construct creation",
+          "Fear-based psychic and energy attacks",
+          "Solid-light constructs and energy on a far greater scale after absorbing the Central Power Battery",
+          "Reality alteration and time manipulation",
+          "Destroyed the Green Lantern Corps, killing Kilowog and Sinestro",
+          "Reignited the Sun in The Final Night"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Invulnerability granted by immense cosmic energy reserves",
+          "Automatic energy shields capable of withstanding stellar-level forces",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to yellow impurity/fear dynamics depending on the specific retcon era, though largely bypassed during the peak Parallax possession phase",
+        "Exhausted most of his power in Zero Hour and was shot by Green Arrow",
+        "Fearless opponents resist Parallax",
+        "Gave his life reigniting the Sun"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "DC Comics (Post-Crisis continuity)",
+          "kind": "source"
+        },
+        {
+          "title": "Green Lantern vol. 3 #48-50 (1994) \"Emerald Twilight\"",
+          "kind": "comic"
+        },
+        {
+          "title": "Zero Hour: Crisis in Time! #1-4 (1994)",
+          "kind": "comic"
+        },
+        {
+          "title": "Post-Crisis DC Comics: Emerald Twilight (1994), Zero Hour and The Final Night.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Instantaneous teleportation across space and time",
+        "Flight"
+      ],
+      "limitations": [
+        "Prone to psychological instability driven by grief and entity corruption"
+      ],
+      "formDifferences": "Replaces standard Green Lantern ringbearer limitations and hero alignment with godlike, reality-altering power fueled by cosmic fear and the Central Power Battery.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hal_Jordan",
+          "supports": "Hal Jordan's tenure as Parallax in Post-Crisis DC Comics"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Parallax_(character)",
+          "supports": "Parallax: Hal Jordan destroys the Corps, tries to rewrite history in Zero Hour, sacrifices himself in Final Night; powers include constructs, reality and time alteration."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Defeated the entire Green Lantern Corps and absorbed the energy of the Central Power Battery on Oa",
+          "citation": "Green Lantern vol. 3 #50 (1994)",
+          "depiction": "Green Lantern vol. 3 #48-50 (1994) \"Emerald Twilight\"",
+          "source": 0
+        },
+        {
+          "claim": "Attempted to recreate the entire universe to his liking during Zero Hour",
+          "citation": "Zero Hour: Crisis in Time! #1 (1994)",
+          "depiction": "Zero Hour: Crisis in Time! #1-4 (1994)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Green Lantern Corps",
+          "result": "win",
+          "citation": "Green Lantern vol. 3 #50 (1994)",
+          "note": "Defeated multiple seasoned corps members single-handedly.",
+          "depiction": "Green Lantern vol. 3 #48-50 (1994) \"Emerald Twilight\"",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Time-reboot and reality-rewrite capabilities",
+          "dependsOn": "Accessing the Central Power Battery and temporal energies",
+          "depiction": "Zero Hour: Crisis in Time! #1-4 (1994)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flight powered by cosmic entity and willpower",
+          "source": 0
+        },
+        {
+          "tag": "mind-control",
+          "claim": "Exerts overwhelming fear and mind influence over others",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "The exact division between Hal Jordan's own willpower-turned-malice and the retroactively introduced alien fear parasite Parallax.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Hal Jordan after Coast City's destruction: he seized the Central Power Battery, took the name Parallax and tried to rewrite history. Later stories attribute this to a fear parasite."
+    },
+    {
+      "id": "dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan",
+      "continuity": "Mainline DC Comics, Blackest Night (2009-2010)",
+      "summary": "Hal Jordan bonded with the Entity, the embodiment of life itself, at the climax of Blackest Night. In this form he wields the white light of creation, capable of life-manipulation and overcoming necrotic forces.",
+      "offense": {
+        "domains": [
+          "energy",
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "White light energy constructs",
+          "Life-restoration waves",
+          "Creation-based constructs",
+          "White light constructs fuelled by life",
+          "Created further white rings and made other heroes White Lanterns",
+          "Restored Black Hand to life, which led to Nekron's destruction"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Life-force shielding",
+          "Regenerative white light aura",
+          "Immunity to death-based corruption",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Temporary state tied directly to the Entity's presence",
+        "Vulnerability to corruption if willpower wavers",
+        "Temporary: held only during the final battle with Nekron",
+        "White rings reject wearers they judge unsuitable"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "DC Comics",
+          "kind": "source"
+        },
+        {
+          "title": "Blackest Night #8 (2010)",
+          "kind": "comic"
+        },
+        {
+          "title": "Mainline DC Comics, Blackest Night (2009-2010).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Flight",
+        "Teleportation via ring"
+      ],
+      "limitations": [
+        "The White Lantern state is temporary and dependent on the Entity's will"
+      ],
+      "formDifferences": "Replaces standard green ring powers with the unified life spectrum of the White Lantern Corps, granting creation and resurrection abilities.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blackest_Night",
+          "supports": "Hal Jordan becoming the White Lantern and defeating Nekron"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/White_Lantern_Corps",
+          "supports": "White Lanterns use life-fuelled white constructs; Hal Jordan made extra rings and revived Nekron's victims."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Resurrected Black Hand and severed Nekron's connection to the living universe.",
+          "citation": "Blackest Night #8",
+          "depiction": "Blackest Night #8 (2010)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Nekron",
+          "result": "win",
+          "citation": "Blackest Night #8",
+          "note": "Used the Entity to push back the embodiment of death",
+          "depiction": "Blackest Night #8 (2010)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Life creation, resurrection, and ultimate white light manipulation",
+          "dependsOn": "Bonding with the Entity of Life",
+          "depiction": "Blackest Night #8 (2010)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies freely using the power of the White Lantern ring and Entity",
+          "source": 0
+        },
+        {
+          "tag": "healing",
+          "claim": "Restores life and heals fatal injuries using the white light of creation",
+          "source": 0
+        },
+        {
+          "tag": "heals-others",
+          "claim": "Resurrects and heals fallen heroes and entities during Blackest Night",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full potential of White Lantern ring without the direct presence of the Entity.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Hal Jordan merged with the Entity, the embodiment of life, at the climax of Blackest Night and turned himself and other heroes into the White Lantern Corps."
+    },
+    {
+      "id": "dc:Green Lantern (John Stewart)|Ascended John Stewart",
+      "continuity": "Mainline DC Comics, Green Lantern (2021, Geoffrey Thorne) and John Stewart: The Emerald Knight #1",
+      "summary": "John Stewart after absorbing the cosmic energy of the Godstorm while confronting Esak. He ascended to godhood, taking the title of the Emerald Knight, wielding divine architectural energy constructs and universal awareness.",
+      "offense": {
+        "domains": [
+          "energy",
+          "control",
+          "physical",
+          "cosmic"
+        ],
+        "techniques": [
+          "Divine architectural constructs of infinite complexity",
+          "Cosmic energy blasts",
+          "Matter creation and spatial restructuring",
+          "Godstorm power, described as placing him above Superman",
+          "Acts as the power source for other Lanterns' rings",
+          "Defeated Esak and stopped the Lightbringer"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "God-level invulnerability and energy shielding",
+          "Conceptual regeneration",
+          "Cosmic awareness dodging",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Burdened by mortal compassion and the immense responsibility of maintaining cosmic equilibrium",
+        "The Source later split him into two beings at half power each"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Green Lantern Vol 7 (2021)",
+          "kind": "source"
+        },
+        {
+          "title": "John Stewart: The Emerald Knight #1 (2022)",
+          "kind": "comic"
+        },
+        {
+          "title": "Mainline DC Comics, Green Lantern (2021, Geoffrey Thorne) and John Stewart: The Emerald Knight #1.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Instantaneous stellar teleportation",
+        "Flight"
+      ],
+      "limitations": [
+        "Requires conscious focus to maintain divine architectural forms across galactic scales"
+      ],
+      "formDifferences": "Transforms John Stewart from a standard ring-wielder into an ascended cosmic god infused with the raw power of the Godstorm.",
+      "sources": [
+        {
+          "url": "https://dc.fandom.com/wiki/John_Stewart_(Prime_Earth)",
+          "supports": "Details John Stewart's evolution into a cosmic god-like entity during Geoffrey Thorne's Green Lantern run."
+        },
+        {
+          "url": "https://www.cbr.com/john-stewart-new-god-green-lantern-dc/",
+          "supports": "Stewart absorbs the Godstorm facing Esak, defeats him, stops the Lightbringer and becomes the new battery for the rings."
+        },
+        {
+          "url": "https://dc.fandom.com/wiki/John_Stewart:_The_Emerald_Knight_Vol_1_1",
+          "supports": "The ascended John Stewart is separated by the Source into a Green Lantern and a Source-powered Emerald Knight at half power each."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Stewart_(character)",
+          "supports": "John Stewart's baseline powers: constructs, flight, force fields, energy projection."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Rebuilt shattered stellar bodies and stabilized regional space-time anomalies using precise architectural will.",
+          "citation": "John Stewart: The Emerald Knight #1",
+          "depiction": "John Stewart: The Emerald Knight #1 (2022)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Divine energy manipulation, universe-scale construction, and godhood endurance",
+          "dependsOn": "Assimilation of the Godstorm energy",
+          "depiction": "John Stewart: The Emerald Knight #1 (2022)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Long-term stability of human consciousness within the ascended Godstorm matrix",
+        "Unverified (cited source failed the automatic check): Absorbed the primordial Godstorm entity without being obliterated, channeling its immense power into divine ring constructs.",
+        "Unverified result (cited source failed the automatic check): win vs Esak",
+        "Unverified campaign tag flight (cited source failed the automatic check): Flies through space and across stellar planes using divine energy.",
+        "Unverified campaign tag natural-flight (cited source failed the automatic check): Innate cosmic flight resulting from godhood ascension.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "John Stewart after absorbing the Godstorm while confronting the New God Esak. He ascended to godhood and took the name Emerald Knight."
+    },
+    {
+      "id": "dc:Superman|Superman Doomed",
+      "continuity": "Mainline DC Comics, Superman: Doomed (2014)",
+      "summary": "Superman after killing Doomsday and inhaling its toxic remains. The infection transformed him into a grey-skinned, monstrous hybrid known as Superdoom, combining his Kryptonian powers with Doomsday's virulent rage and physical adaptation.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy"
+        ],
+        "techniques": [
+          "Doomsday-virus energy breath",
+          "Brute-force shockwave punches",
+          "Adaptive physical evolution",
+          "Doomsday-like strength on top of his own powers",
+          "The infection incinerates anything within about 100 yards",
+          "Tore off Cyborg Superman's arm and stopped Brainiac"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Extremely dense rock-like skin",
+          "Accelerated healing factor",
+          "Immunity to most terrestrial toxins",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Mental corruption and loss of control to the 'Superdoom' persona",
+        "Vulnerability to magical attacks and specialized psychic probes",
+        "Superdoom takes over and attacks allies, including Wonder Woman",
+        "Cured only when the infection was purged"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "DC Comics",
+          "kind": "source"
+        },
+        {
+          "title": "Superman: Doomed #1 (2014)",
+          "kind": "comic"
+        },
+        {
+          "title": "Mainline DC Comics (New 52), Superman: Doomed (2014).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Super-flight",
+        "Flight"
+      ],
+      "limitations": [
+        "Constant mental battle against the invasive Doomsday persona"
+      ],
+      "formDifferences": "Changes Superman's appearance to a grey, rocky monster and enhances physical strength and aggression while threatening his moral restraint.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman:_Doomed",
+          "supports": "Superman's infection by Doomsday and transformation into Superdoom"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+          "supports": "In Doomed, Superman kills Doomsday, inhales its remains and begins to resemble it until he sheds the infection."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought Brainiac's forces across star systems while struggling with the Superdoom transformation.",
+          "citation": "Action Comics vol. 2 #35",
+          "depiction": "Superman: Doomed #1 (2014)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Brainiac",
+          "result": "win",
+          "citation": "Superman: Doomed #1",
+          "note": "Overpowered Brainiac's avatar using combined Kryptonian and Doomsday power",
+          "depiction": "Superman: Doomed #1 (2014)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Monster physiology, grey rock skin, and virus projection",
+          "dependsOn": "Inhalation of Doomsday's remains",
+          "depiction": "Superman: Doomed #1 (2014)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Retains Kryptonian flight capabilities while infected with the Doomsday virus",
+          "source": 0
+        },
+        {
+          "tag": "healing",
+          "claim": "Exhibits accelerated cellular regeneration from the Doomsday infection",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full extent of the virus's permanence if left unchecked.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Superman after killing Doomsday and inhaling its remains. The infection turned him into a grey, rock-skinned creature with an inner beast called Superdoom."
+    },
+    {
+      "id": "dc:Superman|Superman Prime One Million",
+      "continuity": "DC One Million (1998) and DC Comics lore",
+      "summary": "The original Superman who spent 15,000 years inside the yellow sun of our solar system, emerging in the 853rd century with god-like powers absorbed directly from the star, granting near-omnipotence, reality reconstruction, and mastery over life and death.",
+      "offense": {
+        "domains": [
+          "energy",
+          "magic",
+          "physical",
+          "control",
+          "cosmic"
+        ],
+        "techniques": [
+          "Reality reconstruction",
+          "Universe creation",
+          "Golden solar energy projection",
+          "With the future Hourman, recreated Lois Lane and then Krypton and its people"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Absolute invulnerability",
+          "Self-sustaining solar energy aura",
+          "Immunity to all known weaknesses",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Solaris tried to kill him by firing kryptonite into the Sun"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "DC Comics",
+          "kind": "source"
+        },
+        {
+          "title": "DC One Million #4 (1998)",
+          "kind": "comic"
+        },
+        {
+          "title": "DC One Million (1998): the original Superman in the 853rd century.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Instantaneous teleportation",
+        "Flight"
+      ],
+      "limitations": [
+        "None documented in his brief appearances"
+      ],
+      "formDifferences": "Enhances base Superman to an omnipotent golden-skinned entity with complete mastery over reality, time, and life after millennia inside a star.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DC_One_Million",
+          "supports": "Superman Prime One Million's origin, 15,000 years in the sun, and reality-warping powers"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alternative_versions_of_Superman",
+          "supports": "DC One Million's Superman dynasty: successors down to Kal Kent, who leads Justice Legion A in the 853rd century."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Recreated Krypton and resurrected Lois Lane in perfect detail upon returning from the Sun.",
+          "citation": "DC One Million #4",
+          "depiction": "DC One Million #4 (1998)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Solaris (853rd Century)",
+          "result": "win",
+          "citation": "DC One Million #4",
+          "note": "Easily bypassed Solaris using ascended cosmic abilities",
+          "depiction": "DC One Million #4 (1998)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Omnipotence, reality-warping, and resurrection",
+          "dependsOn": "Prolonged immersion inside the sun for 15,000 years",
+          "depiction": "DC One Million #4 (1998)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies effortlessly through the cosmos using absorbed solar god-power",
+          "source": 0
+        },
+        {
+          "tag": "healing",
+          "claim": "Resurrects Lois Lane and recreates Krypton perfectly from memory",
+          "source": 0
+        },
+        {
+          "tag": "heals-others",
+          "claim": "Brings individuals back from the dead with absolute power",
+          "source": 0
+        },
+        {
+          "tag": "portals",
+          "claim": "Opens dimensional gateways across space-time effortlessly",
+          "source": 0
+        },
+        {
+          "tag": "teleport",
+          "claim": "Instantly teleports anywhere in reality",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Upper limit of his reality-warping capabilities.",
+        "The cited pages do not list his powers in this form; the scale of his strength is unsourced here.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "The original Superman, who spent more than 15,000 years inside the Sun in his Fortress of Solitude before returning in the 853rd century."
+    }
+  ]
+}

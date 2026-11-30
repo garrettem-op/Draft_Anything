@@ -1206,9 +1206,9 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/toons-profiles.js"></script>
 <script src="data/games-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
-<script src="data/pools-dc.js"></script>
-<script src="data/pools-middle-earth.js"></script>
-<script src="data/pools-harry-potter.js"></script>
+<script src="data/pools-dc.js?v=20261130-v2"></script>
+<script src="data/pools-middle-earth.js?v=20261130-v2"></script>
+<script src="data/pools-harry-potter.js?v=20261130-v2"></script>
 <script src="data/pools-action-movies.js?v=20261127-combat-audit"></script>
 <script src="data/new-pool-traits.js"></script>
 <script src="data/new-pool-powers.js"></script>
@@ -1219,11 +1219,11 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/campaign-eligibility.js"></script>
 <script src="data/muppet-force.js"></script>
 <script src="data/toon-force.js?v=20261127-combat-audit"></script>
-<script src="data/bench-chemistry.js"></script>
+<script src="data/bench-chemistry.js?v=20261130-v2"></script>
 <script src="data/brawl-exceptional-power.js"></script>
-<script src="data/brawl-attack-profiles.js?v=20261127-casters-shields"></script>
-<script src="data/brawl-combat-transfer.js?v=20261127-command-transfer"></script>
-<script src="data/brawl-combat.js?v=20261128-battle-story"></script>
+<script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
+<script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
+<script src="data/brawl-combat.js?v=20261130-v2"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
 <script src="data/campaign.js?v=20261127-active-forms"></script>
@@ -1232,10 +1232,26 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/tap-one.js"></script>
 <script src="data/gauntlet.js"></script>
 <script src="data/gauntlet-feed.js"></script>
+<script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
 <script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
-<script src="data/after-action.js?v=20261128-battle-story"></script>
+<script src="data/after-action.js?v=20261130-v2"></script>
+<!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
+<script src="data/option-c/runtime.js?v=20261130-v2"></script>
+<script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
+<script src="data/option-c/mcu-research-batch-01.js?v=20261130-v2"></script>
+<script src="data/option-c/research-ledger.js?v=20261130-v2"></script>
+<script src="data/option-c/research-profile.js?v=20261130-v2"></script>
+<script src="data/option-c/research-moves-data.js?v=20261130-v2"></script>
+<script src="data/option-c/research-moves.js?v=20261130-v2"></script>
+<script src="data/option-c/profile-adapter.js?v=20261130-v2"></script>
+<script src="data/option-c/interaction-engine.js?v=20261130-v2"></script>
+<script src="data/option-c/sport-rules.js?v=20261130-v2"></script>
+<script src="data/option-c/team-ledger.js?v=20261130-v2"></script>
+<script src="data/option-c/probability.js?v=20261130-v2"></script>
+<script src="data/option-c/explain.js?v=20261130-v2"></script>
+<script src="data/option-c/evaluator.js?v=20261130-v2"></script>
 <script>
 const POOLS = {};
 Object.assign(POOLS, window.DA_ADDED_POOLS || {});
@@ -1691,12 +1707,12 @@ const NBA_STATS = {"Michael Jordan":[33.4,6.1,5.9,2.9,1.1,0.533,0.273,31.5,0.305
 // Marvel Cinematic Universe characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
 POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb: '143 heroes, villains and sidekicks from the films and series', entries: [
 ["Iron Man","🦾","Genius in a flying suit",[95,83,96,76,96,91,90,97,93,99,88,87]],
-["Captain America","🛡️","Super-soldier, shield thrower",[84,93,88,70,89,95,96,97,95,96,98,99]],
+["Captain America","🛡️","Super-soldier, shield thrower",[90,95,88,70,89,95,96,97,98,96,98,99]],
 ["Thor","⚡","God of Thunder",[97,83,99,85,99,99,87,92,88,84,89,88]],
 ["Hulk","💚","Rage Hulk (Banner is separate)",[82,65,99,98,99,99,42,45,80,38,65,40]],
 ["Bruce Banner","🧪","The Hulk's brain, minus the Hulk",[44,50,46,58,40,58,82,60,64,99,72,78]],
 ["Smart Hulk","🧠","Banner's mind in Hulk's body",[74,64,97,96,92,94,72,62,76,95,84,78]],
-["Black Widow","🕷️","Elite spy and acrobat",[77,96,65,50,85,88,96,95,96,94,97,89]],
+["Black Widow","🕷️","Elite spy and acrobat",[77,95,65,50,85,88,96,95,92,94,97,89]],
 ["Hawkeye","🏹","Never misses",[70,86,63,59,76,86,98,99,93,92,96,85]],
 ["Kate Bishop","🎯","Hawkeye's protégé",[76,90,58,56,76,84,90,97,90,84,70,70]],
 ["Spider-Man","🕸️","Spider-sense and web-slinging",[95,99,96,63,99,92,97,94,99,88,80,74]],
@@ -2170,7 +2186,7 @@ POOLS.games = { id: 'games', name: 'Video Game Characters', short: 'Video Games'
 ["Liu Kang","","Shaolin champion",[82,94,82,60,92,92,78,76,94,86,96,84],["Mortal Kombat","Fighters"]],
 ["Jin Kazama","","Devil-gene Tekken fighter",[80,90,84,64,84,90,72,72,92,76,90,70],["Tekken","Fighters"]],
 ["Heihachi Mishima","","Ruthless Tekken patriarch",[66,76,92,68,70,92,60,66,84,88,92,92],["Tekken","Fighters","Masterminds"]],
-["Cloud Strife","","Buster Sword ex-SOLDIER",[78,88,86,66,96,88,76,70,90,76,86,70],["Final Fantasy","Swordsmen","Soldiers"]],
+["Cloud Strife","","Buster Sword ex-SOLDIER",[88,92,91,66,96,90,90,84,94,80,94,74],["Final Fantasy","Swordsmen","Soldiers"]],
 ["Sephiroth","","One-winged angel",[88,95,92,74,97,94,82,84,96,92,94,86],["Final Fantasy","Swordsmen","Villains"]],
 ["Tifa Lockhart","","Martial artist bartender",[78,92,84,56,88,90,78,70,92,76,88,78],["Final Fantasy","Fighters"]],
 ["Aerith Gainsborough","","Flower girl and Ancient",[48,55,25,45,45,50,60,55,55,85,85,75],["Final Fantasy","Mages"]],
@@ -2917,6 +2933,7 @@ const STYLE_DEF = {
   },
 };
 
+
 const SYN_MEMBERS = {};   // pool id -> { name -> [group ids] }
 for (const pk of Object.keys(SYN_DEF)) {
   SYN_MEMBERS[pk] = {};
@@ -2939,6 +2956,15 @@ function registerCustomLinks(pool, list) {
     GROUPS[id] = { name: t.name, strength: 0.7 };
     for (const i of t.idx) list[i].g.push(id);
   }
+}
+
+// Archetype and tag groups (data/archetype-groups.js): one shared id per group across every pool, so the same group,
+// tier and cap machinery links members within a pool and across universes in Mashup. poolCandidates adds the ids.
+const ARCH_MEMBERS = {};   // pool id -> { name -> [archetype/tag group ids] }
+if (typeof ArchetypeGroups !== 'undefined') for (const g of ArchetypeGroups.groups) {
+  const id = (g.kind === 'tag' ? 'tag:' : 'arch:') + g.slug;
+  GROUPS[id] = { name: g.name, strength: g.strength };
+  for (const m of g.members) ((ARCH_MEMBERS[m.pool] = ARCH_MEMBERS[m.pool] || {})[m.name] = ARCH_MEMBERS[m.pool][m.name] || []).push(id);
 }
 
 // Commander system compatibility v2. Curated philosophical matches are
@@ -3037,8 +3063,8 @@ function benchChemPanel(score) {
   const list = a => a.map(esc).join(', ').replace(/, ([^,]*)$/, ' and $1');
   const bits = [];
   if (b.sidekick) bits.push(`${esc(b.bench)} is a born sidekick and thrives in the bench role`);
+  else if (b.specialist) bits.push(`${esc(b.bench)} is a proven reserve (${b.specialist.awards.length > 1 ? b.specialist.awards.length + ' Sixth Man of the Year awards' : 'Sixth Man of the Year'}) and lifts the team from the bench`);
   if (b.leads.length) bits.push(`backing ${list(b.leads)}`);
-  if (b.mesh.length) bits.push(`${b.sidekick ? 'and meshes' : `${esc(b.bench)} meshes`} with ${list(b.mesh)}`);
   return `<div class="panel" style="padding:12px 16px;margin:12px 0"><b>Bench Chemistry · +${b.percent.toFixed(2)}% team rating</b><p class="note">${bits.join(', ')}. That lifted the whole squad by ${b.points.toFixed(2)} rating points.</p></div>`;
 }
 
@@ -3064,6 +3090,8 @@ function poolCandidates(pool) {
     return c;
   });
   if (!mem && pool.entries.some(e => Array.isArray(e[4]))) registerCustomLinks(pool, list);
+  const arch = ARCH_MEMBERS[pool.id];
+  if (arch) for (const c of list) for (const id of arch[c.n] || []) if (!c.g.includes(id)) c.g.push(id);
   return list;
 }
 function initials(name) { const w = name.replace(/[^\p{L}\p{N} ]/gu, ' ').split(/\s+/).filter(Boolean); return ((w[0] || '?')[0] + (w.length > 1 ? w[w.length - 1][0] : (w[0] || '')[1] || '')).toUpperCase(); }
@@ -3271,10 +3299,15 @@ function playGame(sportKey, A, B, sigma, rng, playoff = false) {
       [g.ra+randomDelta/2,g.rb-randomDelta/2],rng)
     :null;
   const w=combat?combat.winner:(m>0?0:1);
-  return { winner:w,margin:Math.abs(m),
+  const result={ winner:w,margin:Math.abs(m),
     line:combat?combat.line:scoreline(sportKey,Math.abs(m),(g.ra+g.rb)/2,rng),
     combat,ev:g.ev,toonEvents:g.toonEvents,
     breakdown:matchRatingBreakdown(A,B,g,randomDelta) };
+  // Option C shadow mode (default OFF): a developer-only, read-only comparison made
+  // AFTER the result is final. It receives no rng and adds nothing to the result.
+  const shadow=window.DA_OPTION_C&&window.DA_OPTION_C.shadow;
+  if(shadow&&shadow.enabled)shadow.observe(sportKey,A,B,result,{playoff});
+  return result;
 }
 
 // Sport-flavored final score for a game won by `margin` rating points. Returns [winnerScore, loserScore, note]
@@ -4173,6 +4206,14 @@ try {
   if (q === '1') localStorage.setItem('da.flag.gauntlet', '1'); else if (q === '0') localStorage.removeItem('da.flag.gauntlet');
 } catch { }
 if (S.mode === 'gauntlet' && !gauntletEnabled()) { S.mode = 'champ'; lsSet('da.mode', S.mode); }
+// Version 2: research powers in Battle Royale are ON by default. ?researchPowers=0 turns them off on this
+// device (remembered) to compare with Version 1; ?researchPowers=1 turns them back on.
+try {
+  const q = new URLSearchParams(location.search).get('researchPowers');
+  if (q === '0') localStorage.setItem('da.flag.researchPowers', '0'); else if (q === '1') localStorage.removeItem('da.flag.researchPowers');
+} catch { }
+function researchPowersOn() { try { return localStorage.getItem('da.flag.researchPowers') !== '0'; } catch { return true; } }
+if (typeof DA_RESEARCH_MOVES !== 'undefined') DA_RESEARCH_MOVES.setEnabled(researchPowersOn());
 // Tap One is an experimental mode, OFF by default. Enable with ?tapone=1 (remembered on this device); ?tapone=0 turns it off.
 function tapOneEnabled() {
   try { return localStorage.getItem('da.flag.tapone') === '1'; } catch { return false; }
@@ -5148,7 +5189,7 @@ async function createContest() {
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
@@ -5380,8 +5421,11 @@ function renderH2HPowers(d){
 }
 function renderH2HResult(d) {
   const sp = SPORTS[d.sport], me = mySide(d) || 'host', opp = me === 'host' ? 'guest' : 'host';
-  const A = teamScore(d.sport, h2hRoster(d, 'host')), B = teamScore(d.sport, h2hRoster(d, 'guest'));
-  const g = simH2H(d.sport, A, B, d.rules.upsets, d.id);
+  // Both players score the teams and replay the fight with the host's research-powers setting (V2), whatever
+  // their own device says. The Commander's rating reads reviewed leadership domains, which follow that switch.
+  const hostRules = fn => typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, fn) : fn();
+  const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
+  const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
   const winSide = g.winner === 0 ? 'host' : 'guest', loseSide = winSide === 'host' ? 'guest' : 'host';
   const sc = { host: A, guest: B };
   const iWon = winSide === me, spectator = !mySide(d);

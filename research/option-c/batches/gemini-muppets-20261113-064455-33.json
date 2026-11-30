@@ -1,0 +1,93 @@
+{
+  "batchId": "Gemini V2 research muppets 20261113-064455 #33",
+  "schemaVersion": 1,
+  "pool": "muppets",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "muppets:Zoot",
+      "continuity": "The Muppet Show (1976-1981 television series), subsequent Muppet films, specials, and The Muppets (2015 television series), plus appearance in Muppet comic books published by Boom! Studios and Marvel Comics",
+      "summary": "Zoot is the laid-back, blue-haired saxophonist for the Electric Mayhem band. He generally functions as a musical performer and comedic ensemble player rather than a combatant, relying on his saxophone and eccentric personality.",
+      "offense": {
+        "domains": [
+          "physical",
+          "sonic"
+        ],
+        "techniques": [
+          "Saxophone playing",
+          "Random muttered comments"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Comedic durability",
+          "Casual evasion",
+          "Absurdist humor"
+        ]
+      },
+      "weaknesses": [
+        "not established"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Muppet Show (1976-1981 television series)",
+          "kind": "source"
+        },
+        {
+          "title": "The Muppets (2015 television series)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Muppet Comic Books (Boom! Studios, 2009-2012)",
+          "kind": "comic"
+        },
+        {
+          "title": "The Muppets (1976-present)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Walking"
+      ],
+      "limitations": [
+        "Lacks combat training or offensive capabilities beyond standard physical actions.",
+        "Relies entirely on musical instruments rather than combat capabilities"
+      ],
+      "sources": [
+        {
+          "url": "https://muppet.fandom.com/wiki/Zoot",
+          "supports": "Detailed biographical information, appearances across television, films, and comic books."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+          "supports": "Zoot's role as the saxophonist for The Electric Mayhem in The Muppets."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Participates in ensemble musical performances and comedic sketches alongside other Muppets.",
+          "citation": "The Muppets, Episode 1",
+          "depiction": "The Muppets (2015 television series)",
+          "source": 0
+        },
+        {
+          "claim": "Appears as a background and supporting character in comic book adventures featuring the Muppet cast.",
+          "citation": "Muppet Robin Hood #1",
+          "depiction": "Muppet Comic Books (Boom! Studios, 2009-2012)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact limits of physical durability in exaggerated slapstick scenarios are undefined.",
+        "Unverified (cited source failed the automatic check): Performs as the saxophonist for The Electric Mayhem band during musical numbers.",
+        "Whether Zoot possesses any actual combat abilities or feats outside of playing the saxophone.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Zoot is the laid-back, blue-haired saxophonist for the Electric Mayhem band. He typically engages in musical performance rather than combat, using his saxophone and casual demeanor as his primary expressions."
+    }
+  ]
+}

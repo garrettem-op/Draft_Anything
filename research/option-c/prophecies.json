@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "note": "Prophecies and protections for Version 2 fights (fight rule 9, docs/option-c/FIGHT_RULES.md). Each entry is tied to the holder's own research record: the generator refuses one whose term is not in that record. A prophecy names who alone can bring its holder down; their blows strike past the holder's beyond-human protection. A protection turns a share of one named enemy's blows back on that enemy; the enemy's own record must name it too.",
+ "prophecies": [
+  {
+   "name": "Glorfindel's prophecy",
+   "holder": "lotr:Witch-king of Angmar",
+   "term": "woman and a hobbit",
+   "text": "Not by the hand of man will he fall.",
+   "exceptions": {
+    "traits": [
+     "women"
+    ],
+    "archetypes": [
+     "hobbit"
+    ]
+   }
+  }
+ ],
+ "protections": [
+  {
+   "name": "Lily Potter's protection",
+   "holder": "harrypotter:Harry Potter",
+   "term": "mother's sacrifice",
+   "against": [
+    "harrypotter:Lord Voldemort"
+   ],
+   "againstTerm": "Lily's protection",
+   "share": 0.15,
+   "text": "His mother's sacrifice made Voldemort's curses rebound (1981 and 1998) and his touch burn (Quirrell, 1992)."
+  }
+ ]
+}

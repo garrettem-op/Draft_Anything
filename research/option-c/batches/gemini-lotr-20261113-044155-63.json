@@ -1,0 +1,872 @@
+{
+  "batchId": "Gemini V2 research lotr 20261113-044155 #63",
+  "schemaVersion": 1,
+  "pool": "lotr",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "lotr:Legolas",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Lord of the Rings, The Hobbit adaptations and related Legendarium texts)",
+      "summary": "Legolas is an Elven prince of Mirkwood and a member of the Fellowship of the Ring, serving as an exceptional archer, scout, and tracker. He combines peerless marksmanship with superhuman elven agility, balance, and endurance across varied terrain.",
+      "offense": {
+        "domains": [
+          "physical",
+          "ranged"
+        ],
+        "techniques": [
+          "Bow and arrow marksmanship",
+          "White knife close quarters combat",
+          "Master archer with the bow of Galadriel",
+          "Keen Elven sight and hearing; runs lightly over snow",
+          "Shot down a Nazgûl's flying steed with one arrow",
+          "Killed 41 Orcs at Helm's Deep"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Superhuman agility and reflexes",
+          "Light elven mail and swift evasive movement",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to conventional physical trauma if struck",
+        "Limited arrow supply without resupply",
+        "No specific weakness stated in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings (Books / Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Superhuman running speed and endurance",
+        "Ability to traverse difficult terrain like snow and rope effortlessly",
+        "Superhuman running speed over snow"
+      ],
+      "limitations": [
+        "Ammunition dependent for ranged attacks"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legolas",
+          "supports": "Legolas background, weapons, and feats in The Lord of the Rings."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Helm%27s_Deep",
+          "supports": "Killed 41 Orcs, one fewer than Gimli."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Shot down a Nazgûl's flying mount in the dark using a special great bow of Lórien.",
+          "citation": "The Lord of the Rings, The Two Towers",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Walked lightly atop deep snow without sinking, unlike companions.",
+          "citation": "The Lord of the Rings, The Fellowship of the Ring",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Orcs of Moria and Isengard",
+          "result": "win",
+          "citation": "The Lord of the Rings",
+          "note": "Fought successfully alongside the Fellowship and Rohirrim.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "opponent": "Orc warriors",
+          "result": "win",
+          "citation": "Wikipedia: Legolas",
+          "note": "Defeated numerous orcs during the War of the Ring.",
+          "source": 0,
+          "depiction": "The Lord of the Rings (Books / Legendarium)"
+        }
+      ],
+      "unknowns": [
+        "Exact tally of kills differs slightly between book texts and cinematic adaptations.",
+        "Exact number of kills in the Battle of Helm's Deep differs slightly between book and film versions.",
+        "Removed by review (not supported by the cited source): technique: Bow and arrow archery; technique: White-knife melee combat; defense: Elven agility and balance; defense: Light armor and elven cloak; weakness: Vulnerable to standard physical harm if struck; limitation: Limited supply of arrows; mobility: Elven agility; feat: Shot down a Nazgûl's fell beast from the sky at night with a great bow.; tag: Elven stealth and quiet movement in forests",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Legolas is an Elven prince from Mirkwood who fights primarily as a master archer and scout, possessing superhuman Elven agility, endurance, and senses.",
+      "campaignTags": []
+    },
+    {
+      "id": "lotr:Lúthien Tinúviel",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Lúthien Tinúviel is an Elf-maia princess possessing immense magical songs, enchantment, and shape-shifting capabilities. She can cast deep sleep over powerful entities and bypass formidable supernatural defenses.",
+      "offense": {
+        "domains": [
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "Song of enchantment and sleep",
+          "Cloak of shadows and illusions",
+          "Shapeshifting disguise"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Maid of Valar heritage and powerful protective spells",
+          "Evasion through disguise and glamour",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Physical vulnerability if caught without magical preparation"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard elven/maia movement and swift travel"
+      ],
+      "limitations": [
+        "Spells require sustained concentration and performance"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/L%C3%BAthien",
+          "supports": "Lúthien's heritage, songs, and confrontation with Morgoth."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Put Morgoth and his entire court into a deep magical slumber using her song and spellwork.",
+          "citation": "The Silmarillion, Chapter 19",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Strips the Silmaril from Morgoth's iron crown while he slept.",
+          "citation": "The Silmarillion, Chapter 19",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Put Morgoth and his court into a deep magical slumber using her song and spellwork.",
+          "citation": "Wikipedia: Lúthien",
+          "source": 0,
+          "depiction": "The Silmarillion (Legendarium)"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Morgoth",
+          "result": "win",
+          "citation": "The Silmarillion",
+          "note": "Overcame the Dark Lord through enchantment rather than direct physical combat.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "opponent": "Morgoth",
+          "result": "win",
+          "citation": "Wikipedia: Lúthien",
+          "note": "Put Morgoth to sleep to steal a Silmaril.",
+          "source": 0,
+          "depiction": "The Silmarillion (Legendarium)"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Possesses inherent Maia-derived magic and powerful enchantment songs.",
+          "source": 0
+        },
+        {
+          "tag": "invisibility",
+          "claim": "Uses cloaks and magic to shroud herself and bypass guards.",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Uses spells and songs of overwhelming power",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full extent of her combat capabilities outside of enchantment and stealth.",
+        "The exact limits of her magic against unembodied spirits are not fully detailed.",
+        "Removed by review (not supported by the cited source): defense: Magic sleep spells; defense: Awe-inspiring presence; weakness: Mortal physical body despite divine parentage; limitation: Spellcasting requires immense concentration and song; mobility: Standard Elven mobility, assisted by magic; tag: Possesses potent Elven and Maia-descended magic",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Lúthien is an Elf-maiden of immense power, utilizing sleep-inducing magic, songs of enchantment, and disguise to overcome formidable adversaries."
+    },
+    {
+      "id": "lotr:Mablung",
+      "continuity": "The Silmarillion and related Legendarium writings, including published Silmarillion, The Children of Húrin, and History of Middle-earth",
+      "summary": "Mablung of the Heavy Hand is a renowned Elven captain and chief captain of Doriath under King Thingol. He is a steadfast warrior, diplomat, and skilled tracker who participates in major events including the Hunt for the Wolf (Carcharoth) and the defense of Doriath.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Swordsmanship",
+          "Tracking and hunting",
+          "Not established by the cited source"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven armor and shield",
+          "Martial combat training",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Mortal vulnerabilities common to Elves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "source"
+        },
+        {
+          "title": "The Children of Húrin",
+          "kind": "sequel"
+        }
+      ],
+      "mobility": [
+        "Foot travel"
+      ],
+      "limitations": [
+        "Subject to mortal injury and physical death like other Elves"
+      ],
+      "sources": [
+        {
+          "url": "https://lotr.fandom.com/wiki/Mablung",
+          "supports": "Mablung's title as captain of Doriath, his role in the hunt for Carcharoth, and his fate."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Participated in the perilous Hunt of Carcharoth alongside Beleg Strongbow and Beren Erchamion.",
+          "citation": "The Silmarillion, Of the Ruin of Doriath",
+          "depiction": "The Silmarillion (Legendarium)",
+          "source": 0
+        },
+        {
+          "claim": "Served as a trusted chief captain and counselor to King Thingol of Doriath.",
+          "citation": "The Silmarillion, Chapter 22: Of the Ruin of Doriath",
+          "depiction": "The Silmarillion (Legendarium)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Carcharoth",
+          "result": "loss",
+          "citation": "The Silmarillion, Of the Ruin of Doriath",
+          "note": "Mablung was severely wounded when the great wolf broke through their guard.",
+          "depiction": "The Silmarillion (Legendarium)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Specific details of all personal combat encounters outside of major narrative events in the Legendarium",
+        "Exact circumstances of his final defeat are sparse in remaining texts.",
+        "Removed by review (not supported by the cited source): technique: Sword and shield combat; defense: Elven armor and shield; weakness: Vulnerable to superior numbers of armed foes; limitation: Mortal physical limitations common to Sindar Elves; mobility: Standard Elven foot movement; feat: Fought courageously in the defense of Doriath and guarded the Nauglafír.; result: Dwarves of Nogrod",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Mablung of the Heavy Hand is a renowned Elven captain of Doriath, fighting with sword and shield alongside King Thingol."
+    },
+    {
+      "id": "lotr:Maedhros",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Maedhros the Tall is the eldest son of Fëanor, a fierce Noldorin warlord who continued to fight with great skill and left-handed mastery after enduring horrific torture and the loss of his right hand.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Left-handed swordplay",
+          "Noldorin spear and blade combat",
+          "Eldest son of Fëanor and war-leader of his house",
+          "Led the attack on the Havens of Sirion with his brothers"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Noldorin plate and mail armor",
+          "Exceptional pain tolerance and willpower",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Loss of right hand limits grip strength and dual-weapon options",
+        "Sworn by oath to self-destructive courses",
+        "Bound by the Oath of Fëanor",
+        "The Silmaril burned his hand; he cast himself into a fiery chasm"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Mounted cavalry and standard elven agility"
+      ],
+      "limitations": [
+        "One-handed combat capability"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F%C3%ABanor#Sons_of_F%C3%A9anor",
+          "supports": "Maedhros's history, loss of hand, and military leadership."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Attacked the refugees at the Mouths of Sirion; killed himself at the end of the First Age."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Silmarillion",
+          "supports": "Seized a Silmaril with Maglor, was burned by it, and leapt into a fiery chasm."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Rescued from Thangorodrim after being suspended by his wrist by Morgoth.",
+          "citation": "The Silmarillion, Chapter 13",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Fought fiercely in the vanguard of the Noldor despite amputation of his right hand.",
+          "citation": "The Silmarillion",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Orcs of Angband",
+          "result": "win",
+          "citation": "The Silmarillion",
+          "note": "Led multiple successful campaigns against Morgoth's forces early in the First Age.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact details of his final defeat and death in the chasms of the earth.",
+        "Full extent of his combat capability after losing his hand is legendary rather than systematically measured.",
+        "Removed by review (not supported by the cited source): technique: Ambidextrous or left-handed swordplay; defense: Heavy Noldorin plate armor; weakness: Missing right hand (until he learned to fight left-handed); weakness: Despair and oath-bound obsession; limitation: Hampered initially by the loss of his right hand; mobility: Standard Elven movement and horseback riding; feat: Survived hanging from Thangorodrim by his wrist for years before rescue.; result: Orcs of Angband",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Maedhros the Tall was a Noldorin prince and master swordsman, known for fighting with a blade even after losing his right hand."
+    },
+    {
+      "id": "lotr:Maglor",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Maglor is a son of Fëanor, renowned as the mightiest singer and harpist among the Noldor, combining martial prowess with powerful artistic influence.",
+      "offense": {
+        "domains": [
+          "physical",
+          "magic"
+        ],
+        "techniques": [
+          "Noldorin swordplay",
+          "Battle-songs and voice projection",
+          "Son of Fëanor who fought in the Oath-driven assaults, including the Havens of Sirion",
+          "Great singer"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven armor and martial discipline",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Plagued by remorse and the binding oath",
+        "Bound by the Oath of Fëanor",
+        "The Silmaril burned him; he threw it into the sea and wandered the shores"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard elven movement and riding"
+      ],
+      "limitations": [
+        "Bound by the fatal Oath of Fëanor"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F%C3%ABanor#Maglor",
+          "supports": "Maglor's identity as minstrel and warrior of the house of Fëanor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Attacked the refugees at the Mouths of Sirion; survived the First Age and wandered the shores."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Silmarillion",
+          "supports": "Seized a Silmaril with Maedhros, threw it into the sea, and wandered singing his grief."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fostered Elrond after the sack of the Havens of Sirion.",
+          "citation": "The Silmarillion, Chapter 24",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Defenders of Sirion",
+          "result": "win",
+          "citation": "The Silmarillion",
+          "note": "Fought in the Kinslaying at Sirion.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Final fate after casting the Silmaril into the sea.",
+        "His ultimate fate after casting a Silmaril into the sea is unrecorded.",
+        "Removed by review (not supported by the cited source): technique: Sword combat; technique: Smiting and singing in battle; defense: Elven armor; defense: Martial training; weakness: Bound by the tragic Oath of Fëanor; limitation: Bound to the fate of the Silmarils; mobility: Standard Elven movement; feat: Fought in the major wars of Beleriand alongside his brothers.; result: The host of Morgoth",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Maglor is a Noldorin prince, warrior, and renowned minstrel, wielding a sword and the power of song in battle."
+    },
+    {
+      "id": "lotr:Melian",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Melian is a Maia of great power who serves as queen of Doriath, wielding profound illusion, protective wards, and deep foresight.",
+      "offense": {
+        "domains": [
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "Impenetrable defensive wards",
+          "Mind-reading and foresight",
+          "Not established by the cited source"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Maia spirit form",
+          "The Girdle of Melian (maze of shadow and bewilderment)",
+          "Impenetrable magical barriers"
+        ]
+      },
+      "weaknesses": [
+        "Power tied to physical incarnation and geographic warding"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Maia spirit movement and swift travel"
+      ],
+      "limitations": [
+        "Cannot intervene directly in distant military campaigns outside her realm",
+        "Bound within a physical raiment in Middle-earth"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Melian_(Middle-earth)",
+          "supports": "Melian's nature as a Maia, creation of the Girdle, and magic."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Created the Girdle of Melian, an impassable maze of shadow and bewilderment enclosing all of Doriath.",
+          "citation": "The Silmarillion, Chapter 10",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Taught Galadriel much lore and magic.",
+          "citation": "The Silmarillion",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Created the Girdle of Melian, a maze of shadow and bewilderment enclosing all of Doriath.",
+          "citation": "Wikipedia: Melian (Middle-earth)",
+          "source": 0,
+          "depiction": "The Silmarillion (Legendarium)"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Ungoliant",
+          "result": "win",
+          "citation": "The Silmarillion",
+          "note": "Repelled Ungoliant from Doriath using combined power with Thingol.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "opponent": "Ungoliant",
+          "result": "win",
+          "citation": "Wikipedia: Melian (Middle-earth)",
+          "note": "Drove away Ungoliant with the power of her presence and song.",
+          "source": 0,
+          "depiction": "The Silmarillion (Legendarium)"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Is a Maia possessing immense innate magical and protective power.",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Weaves permanent magical barriers and illusions",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact limits of her power if deployed in active offensive warfare.",
+        "Did not engage in direct physical frontline combat, relying on strategic wards and counsel.",
+        "Removed by review (not supported by the cited source): technique: Maian illusion; technique: Defensive warding spells; defense: Maian spirit form; weakness: Weakened and grieved after the death of Thingol and destruction of Doriath; mobility: Maian spirit travel / flight",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Melian is a Maia of immense power who creates impenetrable protective wards (the girdle of Melian) and commands illusions and deep magic."
+    },
+    {
+      "id": "lotr:Meriadoc Brandybuck",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Lord of the Rings)",
+      "summary": "Meriadoc Brandybuck is a resourceful hobbit of the Shire who serves as a knight of Rohan and wields a Barrow-blade capable of breaking supernatural protections.",
+      "offense": {
+        "domains": [
+          "physical",
+          "magic"
+        ],
+        "techniques": [
+          "Westernesse blade thrust",
+          "Stealth and guerrilla tactics",
+          "Barrow-blade forged in Arthedain",
+          "Stabbed the Witch-king behind the knee, letting Éowyn kill him",
+          "Killed the leader of the ruffians at the Battle of Bywater"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Small target profile",
+          "Rohan leather armor and helmet",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Mortal hobbit physical fragility against heavy impacts",
+        "Hobbit stature; struck down by the Black Breath after the blow"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings (Books)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Rohan warhorse riding and standard hobbit movement"
+      ],
+      "limitations": [
+        "Normal hobbit strength and physical stature"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Merry_Brandybuck",
+          "supports": "Merry's background, role in Rohan, and striking the Witch-king."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Meriadoc_Brandybuck",
+          "supports": "Knight of the Mark; dagger from the Barrow-downs; stabbed the Witch-king; killed the ruffians' leader at Bywater."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pelennor_Fields",
+          "supports": "Stabbed the Witch-king behind the knee with a Barrow-blade; sent to the Houses of Healing."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Stabbed the Witch-king of Angmar in the knee with a Barrow-blade, breaking his spell protection.",
+          "citation": "The Lord of the Rings, The Return of the King",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Witch-king of Angmar",
+          "result": "win",
+          "citation": "The Lord of the Rings, The Return of the King",
+          "note": "Assisted Eowyn by disrupting the Nazgûl lord's invulnerability.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "stealth",
+          "claim": "Utilizes hobbit stealth and concealment in dangerous territory.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Performance against standard hostile combatants without magical assistance.",
+        "Does not possess supernatural powers independently of his magical blade.",
+        "Removed by review (not supported by the cited source): technique: Stealth movement; defense: Hobbit stealth; defense: Small target profile; weakness: Physically weak compared to Men and Orcs; limitation: Prone to fatigue and physical injury due to small stature; mobility: Standard foot movement; result: Witch-king of Angmar; tag: Hobbit ability to move silently and unobserved",
+        "Unsupported by cited source (term check, 2/7 key terms found): magic-item: Wields a Barrow-blade forged with anti-sorcery properties",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Merry is a Hobbit of the Shire who fights with courage using a Westernesse blade and stealth tactics, famously contributing to the defeat of the Witch-king."
+    },
+    {
+      "id": "lotr:Morgoth (Melkor)",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Morgoth, formerly Melkor, is the original Dark Lord and mightiest of the Valar. He wields catastrophic elemental power, dark sorcery, and the giant hammer Grond, though his power has been largely dissipated into the matter of Arda.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "Grond (Hammer of the Underworld)",
+          "Elemental fire and crushing strikes",
+          "Mightiest of the Valar, the first Dark Lord",
+          "Destroyed the Two Lamps and, with Ungoliant, the Two Trees",
+          "Master of Balrogs, dragons and Orcs; corrupted Sauron"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Valian divine durability",
+          "Iron crown and heavy armor",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Permanent physical wounds and confinement to a physical form",
+        "Vulnerability to divine artifacts like Silmarils and divine champions",
+        "Overthrown and chained by Tulkas",
+        "Lulled by Lúthien's song while Beren cut a Silmaril from his crown",
+        "Utterly defeated in the War of Wrath and cast out of Arda"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Immense physical stride and teleportation/spirit movement within his domains"
+      ],
+      "limitations": [
+        "Power dissipated into the fabric of Arda, restricting his freedom of shape-shifting"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Morgoth",
+          "supports": "Morgoth's origins, powers, Grond, and defeat by Fingolfin."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vala_(Middle-earth)",
+          "supports": "Destroys the Two Lamps and, with Ungoliant, the Two Trees; steals the Silmarils; chained in Mandos."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Silmarillion",
+          "supports": "Destroyed the lamps and the Trees, stole the Silmarils, and was expelled from Arda."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought Fingolfin in single combat, ultimately killing him after receiving multiple wounds.",
+          "citation": "The Silmarillion, Chapter 18",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "claim": "Raised the volcanic mountains of Thangorodrim.",
+          "citation": "The Silmarillion",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Fingolfin",
+          "result": "win",
+          "citation": "The Silmarillion",
+          "note": "Won the duel but was permanently lamed in the foot by Fingolfin.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        },
+        {
+          "opponent": "Tulkas",
+          "result": "loss",
+          "citation": "The Silmarillion",
+          "note": "Overpowered by Tulkas during the war of the Valar.",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Possesses supreme primordial Valian magic and dark sorcery.",
+          "source": 0
+        },
+        {
+          "tag": "fire",
+          "claim": "Commands elemental fire and dragons.",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Wields powerful curses and enchantments",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact limits of his diminished combat capacity at the end of the First Age.",
+        "Exact upper limit of his strength after dispersing his power into Matter is unquantifiable.",
+        "Removed by review (not supported by the cited source): technique: Grond hammer blows; defense: Vast angelic resilience; defense: Iron crown and impenetrable armor; weakness: Permanently diminished in power due to scattering his essence into Arda; weakness: Vulnerable to physical wounds (wounded by Fingolfin); limitation: Bound permanently to his physical form and crippled in foot and face; mobility: Ground movement of a massive titan; feat: Slew Fingolfin in single combat after a grueling duel.; result: Fingolfin; tag: Supreme dark Vala with god-like magical and corruptive powers",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Morgoth is the primordial dark Vala, wielding catastrophic elemental power, dark sorcery, and wielding Grond, the hammer of the underworld."
+    },
+    {
+      "id": "lotr:Morgoth (Melkor)|Melkor Unbound",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related Legendarium texts)",
+      "summary": "Melkor Unbound represents the primordial state of the Dark Lord before his power was heavily poured into the matter of Arda and before his physical form became permanently scarred and bound.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "Primeval elemental manipulation",
+          "Divine combat and shape-shifting",
+          "Not established by the cited source"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Undiminished Valian resilience",
+          "Shape-shifting form flexibility",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Arrogance and vulnerability to coordinated assaults by the Valar"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings",
+          "kind": "source"
+        },
+        {
+          "title": "The Silmarillion (Legendarium)",
+          "kind": "earlier-record"
+        }
+      ],
+      "formDifferences": "Represents Melkor in his full pre-dissipation might, possessing greater shape-shifting freedom and unweakened divine energy before pouring his strength into Middle-earth.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Melkor",
+          "supports": "Melkor's original power before dissipation in Arda."
+        }
+      ],
+      "unknowns": [
+        "Specific combat feats prior to the creation of Arda outside general cosmological summaries.",
+        "Direct combat feats in this uninhibited state occurred primarily in cosmic wars against all Valar combined.",
+        "Removed by review (not supported by the cited source): technique: Primordial elemental devastation; technique: Unyielding god-like might; defense: Unaltered divine resilience; defense: Undiminished essence; weakness: Arrogance and inability to understand free will; mobility: Divine transit and ground movement",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Melkor Unbound represents the peak primordial state of Melkor before his power was dissipated into Arda and before his physical form became permanently scarred.",
+      "mobility": []
+    }
+  ]
+}
