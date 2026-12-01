@@ -1237,7 +1237,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-combat.js?v=20261130-v2"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
-<script src="data/campaign.js?v=20261130-shared-surge"></script>
+<script src="data/campaign.js?v=20261201-rotating-board"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
@@ -1246,7 +1246,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
-<script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
+<script src="data/campaign-strategy.js?v=20261201-rotating-board"></script>
 <script src="data/after-action.js?v=20261130-fighter-stats"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
@@ -5316,7 +5316,7 @@ async function useH2HVariant() {
       const surge=useVariantSurge(v,target,'h2h|'+id+'|'+side);
       if(!surge)throw {code:'no_variant'};
       await ref.update({surges:{...(d.surges||{}),[side]:v.surge},updatedAt:Date.now()});
-      reveal={slot:entry[0],base:entry[1].n,name:surge.name};
+      reveal={slot:entry[0],id:entry[1].id,base:entry[1].n,name:surge.name};
       if(S.h2h.cid===id&&S.h2h.contest?.status==='powers')S.h2h.contest={...S.h2h.contest,surges:{...S.h2h.contest.surges,[side]:v.surge}};
     });
   }catch(e){toast(e.code==='no_variant'?'Variant Surge already used or no eligible character selected.':dbErr(e));}
@@ -6051,10 +6051,11 @@ document.addEventListener('click', e => {
     case 'c-kind': c.campaignMode = t.dataset.v === 'campaign'; c.stage = 'setup'; break;
     case 'camp-sport':
       if (campaignSportValid(t.dataset.sport) && S.campaign.sport !== t.dataset.sport) {
-        const name = S.campaign.teamName,singleUse=S.campaign.singleUse;
-        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse };
+        const name = S.campaign.teamName,singleUse=S.campaign.singleUse,rotatingBoard=S.campaign.rotatingBoard;
+        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
       }
       break;
+    case 'camp-board': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake&&!S.campaign.board)S.campaign.rotatingBoard=t.dataset.v==='1';break;
     case 'camp-single-use': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake)S.campaign.singleUse=t.dataset.v==='1';break;
     case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
     case 'camp-start': if(S.campaign.defeat){S.campaign.status='defeated';break;} if(!S.campaign.stageOrder)S.campaign.stageOrder=campaignNewOrder(S.campaign.sport); S.campaign.status = S.campaign.result ? 'results' : S.campaign.step >= 10 ? 'complete' : 'draft'; break;
@@ -6129,7 +6130,7 @@ document.addEventListener('click', e => {
       const st=campaignStage();campaignSnakeOpponent(v,st);
       for(const p of slots)if(!v.roster[p.id]&&Object.keys(v.roster).length<campaignLimit(v.sport,st.rule)){
         const taken=new Set(Object.values(v.roster).map(c=>c.id));
-        const options=shuffleDeck(getCands('mashup').filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
+        const options=shuffleDeck(campaignBoardPool(v,st).filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
         if(!options.length)break;v.roster[p.id]=options.pop();campaignSnakeOpponent(v,st);
       }
       v.selected=null;
@@ -6144,7 +6145,7 @@ document.addEventListener('click', e => {
       if(v.status!=='draft'||!base||!campaignSurgeSlots(v).has(slot)) {v.surgeDialog=null;break;}
       const surge=campaignUseVariantSurge(v,base.id);
       v.surgeDialog=null;
-      if(surge){v.surgeReveal={slot,base:base.n,name:surge.name};saveCampaign();}
+      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};saveCampaign();}
       else toast('Variant Surge unavailable for this character.');
       break;
     }
@@ -6228,7 +6229,7 @@ document.addEventListener('click', e => {
       if(c.stage!=='draft'||!base||!boardSurgeSlots(c).has(slot)){c.surgeDialog=null;break;}
       const surge=useVariantSurge(c,base.id,'board|'+c.variantSeed);
       c.surgeDialog=null;
-      if(surge)c.surgeReveal={slot,base:base.n,name:surge.name};
+      if(surge)c.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};
       else toast('Variant Surge unavailable for the selected character.');
       break;
     }
