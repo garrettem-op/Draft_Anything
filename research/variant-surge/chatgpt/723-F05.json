@@ -1,0 +1,1875 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F05",
+  "purpose": "Isolated proposed data; no live deployment. Form ratings editorial, not canonical measurements.",
+  "validation": {
+    "executed": [
+      "Both branch bulk roster and existing catalog checks",
+      "Exact assignment and ID uniqueness",
+      "Allowed attributes, bounded deltas, exact form IDs, nine-column ability rows and explicit source claim mapping"
+    ],
+    "notExecuted": [
+      "Canonical augmented-roster checkBatch; generator/CI/browser tests"
+    ],
+    "notes": "Unresolved rows are not finalized. Research-final rows with blockers cannot be deployed until fixed. No definitive odds for incomplete form sets. Existing form records not overwritten."
+  },
+  "records": [
+    {
+      "key": "actionmovies:Xerxes",
+      "runtimeId": "actionmovies:xerxes",
+      "status": "new variant(s) recommended",
+      "reason": "Film sequel explicitly shows transformation from human prince to stylized enlarged God-King. Baseline already God-King; add earlier human prince only. No historical Xerxes feats or divinity assumed.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Prince Xerxes (Before God-King)",
+            "changes": {
+              "siz": -24,
+              "str": -4,
+              "spd": 4,
+              "agi": 5,
+              "tch": 3,
+              "clu": -5,
+              "ldr": -8
+            },
+            "surgePower": -2,
+            "origin": "300: Rise of an Empire (2014) · before golden pool",
+            "continuity": "300 (2006 film, released 2007) identity; 300: Rise of an Empire (2014 film)",
+            "source": "https://www.fxguide.com/fxfeatured/inside-the-battles-of-300-rise-of-an-empire/"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented special attack; use documented standard physical actions/support only.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Pre-transformation human prince.",
+              "source": "https://themoviespoiler.com/movies/300-rise-of-an-empire-2014/"
+            },
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Before enlargement; ordinary human stature.",
+              "source": "https://www.fxguide.com/fxfeatured/inside-the-battles-of-300-rise-of-an-empire/"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Xerxes|Prince Xerxes (Before God-King)",
+            "continuity": "300 (2006 film, released 2007) identity; 300: Rise of an Empire (2014 film)",
+            "summary": "Xerxes before the depicted God-King transformation.",
+            "formDifferences": "Smaller human stature and earlier career, without transformed intimidating presence.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conventional martial and command training"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human protection"
+              ]
+            },
+            "weaknesses": [
+              "Human vulnerability and limited experience."
+            ],
+            "limitations": [
+              "Ordinary human prince; not historical king, no supernatural powers or automatic Persian army."
+            ],
+            "sources": [
+              {
+                "url": "https://www.fxguide.com/fxfeatured/inside-the-battles-of-300-rise-of-an-empire/",
+                "supports": "Film VFX supervisor describes scene transforming Xerxes after golden bath."
+              },
+              {
+                "url": "https://themoviespoiler.com/movies/300-rise-of-an-empire-2014/",
+                "supports": "Plot places earlier prince and death of Darius before transformation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Size92→68; lower leadership78→70, modestly greater mobility without claiming superior skill feats. No actual supernatural feat granted to either version.",
+          "tests": [
+            "Same roster ID",
+            "Pre-form giants false and mortal true in Campaign/Brawl"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:Xerxes",
+          "entry": {
+            "name": "Prince Xerxes (Before God-King)",
+            "changes": {
+              "siz": -24,
+              "str": -4,
+              "spd": 4,
+              "agi": 5,
+              "tch": 3,
+              "clu": -5,
+              "ldr": -8
+            },
+            "surgePower": -2,
+            "origin": "300: Rise of an Empire (2014) · before golden pool",
+            "continuity": "300 (2006 film, released 2007) identity; 300: Rise of an Empire (2014 film)",
+            "source": "https://www.fxguide.com/fxfeatured/inside-the-battles-of-300-rise-of-an-empire/"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:Xerxes|Prince Xerxes (Before God-King)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Pre-transformation human prince.",
+          "source": "https://themoviespoiler.com/movies/300-rise-of-an-empire-2014/"
+        },
+        {
+          "key": "actionmovies:Xerxes|Prince Xerxes (Before God-King)",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Before enlargement; ordinary human stature.",
+          "source": "https://www.fxguide.com/fxfeatured/inside-the-battles-of-300-rise-of-an-empire/"
+        }
+      ]
+    },
+    {
+      "key": "dc:Amanda Waller",
+      "runtimeId": "dc:amanda-waller",
+      "status": "new variant(s) recommended",
+      "reason": "Absolute Power command of Amazo, Failsafe and Brainiac Queen is not personal technology or innate theft; reject as form. Post-event psychically locked intel is a documented sustained depowerment of command leverage, not a loss of general intelligence.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Intel-Locked Amanda Waller",
+            "changes": {
+              "iq": -8,
+              "ldr": -25,
+              "clu": -4
+            },
+            "surgePower": -3.2,
+            "origin": "Absolute Power #4 (2024); Secret Six (2025)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2025/06/30/drama-and-dreams-nia-nals-journey-into-the-dc-universe"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented special attack; use documented standard physical actions/support only.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human government agent.",
+              "source": "https://www.dc.com/characters/amanda-waller"
+            },
+            {
+              "tag": "tech",
+              "decision": "no",
+              "reason": "No personally wielded advanced gear established; external robots are separate.",
+              "source": "https://www.dc.com/blog/2024/04/18/absolute-power-dc-reveals-the-july-titles-for-its-summer-blockbuster-event"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Amanda Waller|Intel-Locked Amanda Waller",
+            "continuity": "DC Prime Earth",
+            "summary": "Waller after her metahuman intelligence files become mentally inaccessible.",
+            "formDifferences": "Loses her primary information leverage while retaining political experience.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Cannot exploit erased or inaccessible intelligence."
+            ],
+            "limitations": [
+              "Specific intel inaccessible; no generalized cognitive disability, no automatic agents, robots or Amazo power theft."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2025/06/30/drama-and-dreams-nia-nals-journey-into-the-dc-universe",
+                "supports": "Dreamer makes Waller forget her collected superhero intel."
+              },
+              {
+                "url": "https://www.dc.com/blog/2026/01/16/morally-gray-heroes-and-villains-take-center-stage-in-secret-six",
+                "supports": "Post-event Waller's intel is psychically locked and unusable as leverage."
+              },
+              {
+                "url": "https://www.dc.com/characters/amanda-waller",
+                "supports": "Baseline is political operator, not superpowered combatant."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "IQ95→87 models battlefield information effectiveness, not general IQ loss; leadership97→72 models lost leverage. Physical attrs unchanged.",
+          "tests": [
+            "No Amazo power theft",
+            "No general mental impairment claim"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Amanda Waller",
+          "entry": {
+            "name": "Intel-Locked Amanda Waller",
+            "changes": {
+              "iq": -8,
+              "ldr": -25,
+              "clu": -4
+            },
+            "surgePower": -3.2,
+            "origin": "Absolute Power #4 (2024); Secret Six (2025)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2025/06/30/drama-and-dreams-nia-nals-journey-into-the-dc-universe"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Amanda Waller|Intel-Locked Amanda Waller",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human government agent.",
+          "source": "https://www.dc.com/characters/amanda-waller"
+        },
+        {
+          "key": "dc:Amanda Waller|Intel-Locked Amanda Waller",
+          "tag": "tech",
+          "decision": "no",
+          "reason": "No personally wielded advanced gear established; external robots are separate.",
+          "source": "https://www.dc.com/blog/2024/04/18/absolute-power-dc-reveals-the-july-titles-for-its-summer-blockbuster-event"
+        }
+      ]
+    },
+    {
+      "key": "dc:Ares (DC)",
+      "runtimeId": "dc:ares-dc",
+      "status": "needs manual research",
+      "reason": "Official DC distinguishes actual god from an impersonator; do not duplicate impostor. Just War rebirth changes moral outlook, but evidence of different power scale is not yet conclusive. Post-Crisis God of Death is plausible distinct office and requires direct issue evidence.",
+      "forms": [],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Ares, God of Death",
+          "sources": [
+            {
+              "url": "https://dcuguide.com/Wonder_Woman_Vol._2_217",
+              "supports": "Ares arrives to kill Hades at Athena's behest."
+            }
+          ],
+          "reason": "Confirm acquisition of necromantic authority and exact feats in later issues; distinguish title from actual power."
+        },
+        {
+          "candidate": "Resurrected Just War Ares",
+          "sources": [
+            {
+              "url": "https://www.dc.com/comics/wonder-woman-2016/wonder-woman-58",
+              "supports": "Imprisoned Ares repents and returns."
+            },
+            {
+              "url": "https://www.dc.com/comics/wonder-woman-2016/wonder-woman-60",
+              "supports": "Fights Wonder Woman over how war should be used."
+            },
+            {
+              "url": "https://www.dc.com/characters/ares",
+              "supports": "Real Ares distinguished from prior impersonator."
+            }
+          ],
+          "reason": "Need documented mechanical distinction beyond motives."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "dc:Batgirl (Barbara Gordon)",
+      "runtimeId": "dc:batgirl-barbara-gordon",
+      "status": "new variant(s) recommended",
+      "reason": "Oracle is same roster identity, not a separate entry in current DC pool. Wheelchair-era Oracle is documented; modern ambulatory Oracle and Batgirl coexist, so specify historical support-specialist form. Do not count an alias alone or treat wheelchair use as loss of intellect.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Oracle (Barbara Gordon, Birds of Prey era)",
+            "changes": {
+              "spd": -28,
+              "agi": -20,
+              "lep": -65,
+              "tch": -15,
+              "iq": 3,
+              "ldr": 14,
+              "clu": 3
+            },
+            "surgePower": 0.2,
+            "origin": "Suicide Squad #23/#38 (1989–90); Birds of Prey (1999 onward)",
+            "continuity": "DC Post-Crisis, pre-spinal-chip Oracle",
+            "source": "https://www.dc.com/blog/2021/12/14/first-look-talking-batgirls-with-becky-cloonan-and-michael-w-conrad"
+          },
+          "classification": "Lateral",
+          "abilityRow": null,
+          "signatureDecision": "No invented special attack; use documented standard physical actions/support only.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human with specialized skills.",
+              "source": "https://www.dc.com/blog/2021/12/14/first-look-talking-batgirls-with-becky-cloonan-and-michael-w-conrad"
+            },
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Directly uses cyber-intelligence equipment.",
+              "source": "https://dcuguide.com/Oracle_%28Barbara_Gordon%29"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Batgirl (Barbara Gordon)|Oracle (Barbara Gordon, Birds of Prey era)",
+            "continuity": "DC Post-Crisis, pre-spinal-chip Oracle",
+            "summary": "Oracle focuses on information intelligence and team coordination rather than field traversal.",
+            "formDifferences": "Mechanically distinct support role, mobility/loadout trade-off; no generalized impairment.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Remote intelligence operations",
+                "Team coordination"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human vulnerability; safe operating position when available"
+              ]
+            },
+            "weaknesses": [
+              "Communications/access dependency; exposed to direct attacks without cover."
+            ],
+            "limitations": [
+              "Network and equipment dependent information support; no direct machine hacking against all targets, no automatic Birds of Prey army."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2021/12/14/first-look-talking-batgirls-with-becky-cloonan-and-michael-w-conrad",
+                "supports": "DC writers discuss Oracle identity and later mobility chip."
+              },
+              {
+                "url": "https://dcuguide.com/Oracle_%28Barbara_Gordon%29",
+                "supports": "Historical Oracle role follows injury."
+              },
+              {
+                "url": "https://www.comics.org/character/4290/",
+                "supports": "Oracle publication/identity history."
+              }
+            ],
+            "researchStatus": "provisional",
+            "support": [
+              "Coordinates hero operations and intelligence as Oracle."
+            ]
+          },
+          "attributeRationale": "Base assassin speed86 agility93 leap87, technique92. Lower field mobility; IQ96→99 and leadership80→94. No reduction in strength/endurance solely because of wheelchair. Lateral support trade-off.",
+          "tests": [
+            "researchSupportOf exact form returns coordination",
+            "Analysis support activates; no invented damage power"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "form-aware-leadership-if-domain-changed"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Batgirl (Barbara Gordon)",
+          "entry": {
+            "name": "Oracle (Barbara Gordon, Birds of Prey era)",
+            "changes": {
+              "spd": -28,
+              "agi": -20,
+              "lep": -65,
+              "tch": -15,
+              "iq": 3,
+              "ldr": 14,
+              "clu": 3
+            },
+            "surgePower": 0.2,
+            "origin": "Suicide Squad #23/#38 (1989–90); Birds of Prey (1999 onward)",
+            "continuity": "DC Post-Crisis, pre-spinal-chip Oracle",
+            "source": "https://www.dc.com/blog/2021/12/14/first-look-talking-batgirls-with-becky-cloonan-and-michael-w-conrad"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Batgirl (Barbara Gordon)|Oracle (Barbara Gordon, Birds of Prey era)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human with specialized skills.",
+          "source": "https://www.dc.com/blog/2021/12/14/first-look-talking-batgirls-with-becky-cloonan-and-michael-w-conrad"
+        },
+        {
+          "key": "dc:Batgirl (Barbara Gordon)|Oracle (Barbara Gordon, Birds of Prey era)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Directly uses cyber-intelligence equipment.",
+          "source": "https://dcuguide.com/Oracle_%28Barbara_Gordon%29"
+        }
+      ]
+    },
+    {
+      "key": "dc:Beast Boy",
+      "runtimeId": "dc:beast-boy",
+      "status": "needs manual research",
+      "reason": "Existing Starro form checked. Regular animal transformations are already ordinary baseline; extraordinary dragon and large dinosaur are distinct fixed-form loadouts. Do not list every ordinary animal or cosmetic color swap.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Fire-Breathing Dragon Beast Boy",
+            "changes": {
+              "str": 6,
+              "siz": 23,
+              "end": 6,
+              "tch": 9,
+              "acc": 6,
+              "agi": -7
+            },
+            "surgePower": 2.8,
+            "origin": "Teen Titans #82 (2010) · dragon transformation",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Beast Boy",
+            "Fire-Breathing Dragon Beast Boy",
+            "Dragon Fire Breath",
+            "elemental",
+            "",
+            "",
+            2,
+            "chaos",
+            "Fixed dragon anatomy for the surged form; documented fire breath, not immunity to fire or every other animal's abilities simultaneously."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "fire",
+              "decision": "yes",
+              "reason": "Explicitly breathes fire.",
+              "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Beast Boy|Fire-Breathing Dragon Beast Boy",
+            "continuity": "DC Comics",
+            "summary": "Garfield Logan assumes a fire-breathing dragon form.",
+            "formDifferences": "Supernatural animal attack, distinct from usual animal shapes.",
+            "offense": {
+              "domains": [
+                "elemental",
+                "physical"
+              ],
+              "techniques": [
+                "Fire breath",
+                "Dragon physical attacks"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Large animal body; no immunity inferred"
+              ]
+            },
+            "weaknesses": [
+              "Opponent in issue withstands fire; no automatic elemental immunity."
+            ],
+            "limitations": [
+              "Fixed dragon anatomy for the surged form; documented fire breath, not immunity to fire or every other animal's abilities simultaneously."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy",
+                "supports": "Official DC article expressly identifies a fire-breathing dragon form and issue."
+              },
+              {
+                "url": "https://bartallenimpulse.blogspot.com/2019/04/teen-titans-82.html",
+                "supports": "Issue recap corroborates actual fire breath."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Trade agility for bulk and ranged fire; base strength93 caps99/end93 caps99; explicit 2.8 reflects actual form specificity.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Dinosaur Beast Boy",
+            "changes": {
+              "str": 6,
+              "siz": 24,
+              "end": 6,
+              "agi": -11,
+              "tch": -8,
+              "acc": -12
+            },
+            "surgePower": 0.6,
+            "origin": "Titans: Burning Rage #6 (2019–20)",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Beast Boy",
+            "Dinosaur Beast Boy",
+            "Dinosaur Charge",
+            "melee",
+            "",
+            "",
+            2,
+            "unbreakable",
+            "Single dinosaur body; no combined fish, bird, or dragon abilities. Exact species/height not asserted."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "fire",
+              "decision": "no",
+              "reason": "No fire-breathing feat for this dinosaur form.",
+              "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Beast Boy|Dinosaur Beast Boy",
+            "continuity": "DC Comics",
+            "summary": "Garfield becomes a dinosaur.",
+            "formDifferences": "Fixed large animal body rather than normal agile human/animal repertoire.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Large animal melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Massive animal body"
+              ]
+            },
+            "weaknesses": [
+              "Size and reduced precision; no unsupported powers."
+            ],
+            "limitations": [
+              "Single dinosaur body; no combined fish, bird, or dragon abilities. Exact species/height not asserted."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy",
+                "supports": "Official DC article identifies dinosaur form."
+              },
+              {
+                "url": "https://www.comics.org/issue/2188342/",
+                "supports": "Grand Comics Database confirms Beast Boy as dinosaur in #6."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Size60→84, strength93→99, endurance93→99, agility95→84. Estimate scale, not exact species.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Starro Beast Boy",
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Giant alien Starro transformation to fight Necrostar.",
+              "source": "https://www.dc.com/blog/2023/10/30/dc-preview-titans-beast-world-1-beast-boy-becomes-a-starro-as-the-titans-take-on-the-necrostar"
+            }
+          ],
+          "note": "Existing V2 control signature tier3; current baseline ability rules must not grant simultaneous unrestricted animal repertoire."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Form-specific size, flight, aquatic evidence",
+          "reason": "Confirm dinosaur species/size and dragon flight directly in relevant issues before changed eligibility is treated as exhaustive."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Beast Boy",
+          "entry": {
+            "name": "Fire-Breathing Dragon Beast Boy",
+            "changes": {
+              "str": 6,
+              "siz": 23,
+              "end": 6,
+              "tch": 9,
+              "acc": 6,
+              "agi": -7
+            },
+            "surgePower": 2.8,
+            "origin": "Teen Titans #82 (2010) · dragon transformation",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+          }
+        },
+        {
+          "key": "dc:Beast Boy",
+          "entry": {
+            "name": "Dinosaur Beast Boy",
+            "changes": {
+              "str": 6,
+              "siz": 24,
+              "end": 6,
+              "agi": -11,
+              "tch": -8,
+              "acc": -12
+            },
+            "surgePower": 0.6,
+            "origin": "Titans: Burning Rage #6 (2019–20)",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Beast Boy",
+          "Fire-Breathing Dragon Beast Boy",
+          "Dragon Fire Breath",
+          "elemental",
+          "",
+          "",
+          2,
+          "chaos",
+          "Fixed dragon anatomy for the surged form; documented fire breath, not immunity to fire or every other animal's abilities simultaneously."
+        ],
+        [
+          "dc:Beast Boy",
+          "Dinosaur Beast Boy",
+          "Dinosaur Charge",
+          "melee",
+          "",
+          "",
+          2,
+          "unbreakable",
+          "Single dinosaur body; no combined fish, bird, or dragon abilities. Exact species/height not asserted."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Beast Boy|Fire-Breathing Dragon Beast Boy",
+          "tag": "fire",
+          "decision": "yes",
+          "reason": "Explicitly breathes fire.",
+          "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+        },
+        {
+          "key": "dc:Beast Boy|Dinosaur Beast Boy",
+          "tag": "fire",
+          "decision": "no",
+          "reason": "No fire-breathing feat for this dinosaur form.",
+          "source": "https://www.dc.com/blog/2023/11/29/no-sleep-till-bludhaven-everything-you-need-to-know-about-beast-boy"
+        },
+        {
+          "key": "dc:Beast Boy|Starro Beast Boy",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Giant alien Starro transformation to fight Necrostar.",
+          "source": "https://www.dc.com/blog/2023/10/30/dc-preview-titans-beast-world-1-beast-boy-becomes-a-starro-as-the-titans-take-on-the-necrostar"
+        }
+      ]
+    },
+    {
+      "key": "dc:Black Adam",
+      "runtimeId": "dc:black-adam",
+      "status": "needs manual research",
+      "reason": "Base includes divine lightning and rampage feats; do not add 'Mighty Adam' or World War III as simple aliases. Documented living depowered Teth-Adam, Yellow Lantern artifact and 2022 plague/transfer era considered. Malik White is a distinct person, not an Adam variant.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Depowered Teth-Adam (The Dark Age)",
+            "changes": {
+              "spd": -26,
+              "agi": -10,
+              "str": -30,
+              "siz": -8,
+              "lep": -30,
+              "end": -20,
+              "tch": -7,
+              "acc": -5,
+              "ref": -7,
+              "iq": -5,
+              "clu": -5,
+              "ldr": -4
+            },
+            "surgePower": -7,
+            "origin": "Black Adam: The Dark Age #1–6 (2007)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented special attack; use documented standard physical actions/support only.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Living depowered man in defined Dark Age portrayal.",
+              "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Godly powers stripped in this defined state.",
+              "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+            },
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "Godly powers stripped in this defined state.",
+              "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+            },
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "Godly powers stripped in this defined state.",
+              "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Black Adam|Depowered Teth-Adam (The Dark Age)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Teth-Adam searching for means to regain his powers.",
+            "formDifferences": "No godly transformation abilities; retains experience.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conventional physical action and tactical experience"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human injury and loss of divine powers."
+            ],
+            "limitations": [
+              "Godly powers stripped; no lightning, magic flight, divine shield or immortality. Not the original ash/death scene."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1",
+                "supports": "Publisher describes godly powers stripped while Teth-Adam remains alive and seeks restoration."
+              },
+              {
+                "url": "https://www.dc.com/blog/2022/10/26/meanwhile-on-the-page-catching-up-with-black-adam-in-comics",
+                "supports": "Places Dark Age after 52."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Powerhouse base strength99/end98→69/78, speed96→70. No catastrophic aging import from other continuity.",
+          "tests": [
+            "No inherited divine guard/lightning/flight"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Yellow Lantern Black Adam",
+            "changes": {
+              "tch": 10,
+              "acc": 8,
+              "ref": 5,
+              "end": 1
+            },
+            "surgePower": 4.5,
+            "origin": "Sinestro #17 (2015) · temporary Yellow Lantern ring",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/sinestro-2014/sinestro-17"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Black Adam",
+            "Yellow Lantern Black Adam",
+            "Yellow Lantern Constructs",
+            "energy",
+            "energy",
+            "",
+            4,
+            "unbreakable",
+            "Temporary ring, charge and use dependent; no unrestricted control of all fear or extra divine power beyond base."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Wields a technological power ring.",
+              "source": "https://www.dc.com/comics/sinestro-2014/sinestro-17"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Retains Black Adam flight; ring further supports mobility.",
+              "source": "https://www.dc.com/characters/black-adam"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Retains divine powers.",
+              "source": "https://www.dc.com/characters/black-adam"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Black Adam|Yellow Lantern Black Adam",
+            "continuity": "DC Prime Earth",
+            "summary": "Black Adam temporarily joins Sinestro's Corps and wields a yellow ring.",
+            "formDifferences": "Ring constructs and defensive energy supplement original divine lightning.",
+            "offense": {
+              "domains": [
+                "energy",
+                "magic"
+              ],
+              "techniques": [
+                "Yellow ring constructs",
+                "Divine lightning retained"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring energy constructs and divine durability"
+              ]
+            },
+            "weaknesses": [
+              "Ring energy dependency and magical counters to original powers."
+            ],
+            "limitations": [
+              "Temporary ring, charge and use dependent; no unrestricted control of all fear or extra divine power beyond base."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/sinestro-2014/sinestro-17",
+                "supports": "Publisher confirms Black Adam and Sinestro confront Paling."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Teth-Adam_%28Prime_Earth%29",
+                "supports": "Temporarily granted a yellow ring by Sinestro."
+              },
+              {
+                "url": "https://www.dc.com/comics/sinestro-2014/sinestro-19",
+                "supports": "Yellow rings deployed against Paling."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "No redundant raw strength; improve technical control and range. Tier4 is design for additional artifact, not absolute cosmic omnipotence.",
+          "tests": [
+            "Exact ring variant distinct from base, no automatic universal mind control"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Plague-stricken and power-transfer Black Adam (2022)",
+          "sources": [
+            {
+              "url": "https://www.dc.com/comics/black-adam-2022/black-adam-1",
+              "supports": "Transfers powers while ill and becomes mystically linked to Malik White."
+            }
+          ],
+          "reason": "Confirm specific period of reduced powers and persistent combat feats; avoid adding Malik as Adam or assuming complete loss after sharing."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Black Adam",
+          "entry": {
+            "name": "Depowered Teth-Adam (The Dark Age)",
+            "changes": {
+              "spd": -26,
+              "agi": -10,
+              "str": -30,
+              "siz": -8,
+              "lep": -30,
+              "end": -20,
+              "tch": -7,
+              "acc": -5,
+              "ref": -7,
+              "iq": -5,
+              "clu": -5,
+              "ldr": -4
+            },
+            "surgePower": -7,
+            "origin": "Black Adam: The Dark Age #1–6 (2007)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+          }
+        },
+        {
+          "key": "dc:Black Adam",
+          "entry": {
+            "name": "Yellow Lantern Black Adam",
+            "changes": {
+              "tch": 10,
+              "acc": 8,
+              "ref": 5,
+              "end": 1
+            },
+            "surgePower": 4.5,
+            "origin": "Sinestro #17 (2015) · temporary Yellow Lantern ring",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/sinestro-2014/sinestro-17"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Black Adam",
+          "Yellow Lantern Black Adam",
+          "Yellow Lantern Constructs",
+          "energy",
+          "energy",
+          "",
+          4,
+          "unbreakable",
+          "Temporary ring, charge and use dependent; no unrestricted control of all fear or extra divine power beyond base."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Black Adam|Depowered Teth-Adam (The Dark Age)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Living depowered man in defined Dark Age portrayal.",
+          "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+        },
+        {
+          "key": "dc:Black Adam|Depowered Teth-Adam (The Dark Age)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Godly powers stripped in this defined state.",
+          "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+        },
+        {
+          "key": "dc:Black Adam|Depowered Teth-Adam (The Dark Age)",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "Godly powers stripped in this defined state.",
+          "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+        },
+        {
+          "key": "dc:Black Adam|Depowered Teth-Adam (The Dark Age)",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "Godly powers stripped in this defined state.",
+          "source": "https://www.dc.com/comics/black-adam-the-dark-age-2007/black-adam-the-dark-age-1"
+        },
+        {
+          "key": "dc:Black Adam|Yellow Lantern Black Adam",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Wields a technological power ring.",
+          "source": "https://www.dc.com/comics/sinestro-2014/sinestro-17"
+        },
+        {
+          "key": "dc:Black Adam|Yellow Lantern Black Adam",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Retains Black Adam flight; ring further supports mobility.",
+          "source": "https://www.dc.com/characters/black-adam"
+        },
+        {
+          "key": "dc:Black Adam|Yellow Lantern Black Adam",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Retains divine powers.",
+          "source": "https://www.dc.com/characters/black-adam"
+        }
+      ]
+    },
+    {
+      "key": "dc:Black Manta",
+      "runtimeId": "dc:black-manta",
+      "status": "new variant(s) recommended",
+      "reason": "Normal human armored suit is baseline. Neron's hybrid body and Black Trident film artifact are documented materially different forms; no separate identity or ordinary armor color swap.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Neron-Mutated Black Manta",
+            "changes": {
+              "str": 10,
+              "siz": 10,
+              "end": 9,
+              "agi": -2,
+              "tch": -3
+            },
+            "surgePower": 1.8,
+            "origin": "Underworld Unleashed (1995) / Aquaman vol. 5",
+            "continuity": "DC Post-Crisis",
+            "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Black Manta",
+            "Neron-Mutated Black Manta",
+            "Manta Hybrid Assault",
+            "melee",
+            "",
+            "",
+            2,
+            "unbreakable",
+            "Mutated body and suit; reversal possible via magical healing hand. Do not grant demon's entire powers or assume unrelated mental traits."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Supernaturally mutated hybrid.",
+              "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+            },
+            {
+              "tag": "aquatic",
+              "decision": "yes",
+              "reason": "Documented manta-ray hybrid and aquatic combat.",
+              "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+            },
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Hybrid wears a new suit.",
+              "source": "https://comicvine.gamespot.com/black-manta/4005-8345/"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Black Manta|Neron-Mutated Black Manta",
+            "continuity": "DC Post-Crisis",
+            "summary": "Neron-empowered Black Manta becomes humanoid manta ray.",
+            "formDifferences": "Mutated physical body in addition to equipment.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Physical hybrid attacks"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Mutated body and armored suit"
+              ]
+            },
+            "weaknesses": [
+              "Magical reversal of transformation; no invulnerability."
+            ],
+            "limitations": [
+              "Mutated body and suit; reversal possible via magical healing hand. Do not grant demon's entire powers or assume unrelated mental traits."
+            ],
+            "sources": [
+              {
+                "url": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29",
+                "supports": "Neron transforms Manta into a human/manta-ray hybrid in exchange for soul."
+              },
+              {
+                "url": "https://comicvine.gamespot.com/black-manta/4005-8345/",
+                "supports": "Confirms hybrid form and new suit."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base str82→92, siz72→82, end89→98. Modest changes, not cosmic power.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        },
+        {
+          "catalog": {
+            "name": "Black Trident Black Manta",
+            "changes": {
+              "str": 7,
+              "end": 7,
+              "tch": 10,
+              "acc": 2,
+              "clu": -10
+            },
+            "surgePower": 4.1,
+            "origin": "Aquaman and the Lost Kingdom (2023) · Black Trident",
+            "continuity": "DC film alternate continuity; David Hyde",
+            "source": "https://www.dc.com/blog/2023/10/03/warner-bros-discovery-global-consumer-products-and-dc-take-fans-on-a-deep-dive"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Black Manta",
+            "Black Trident Black Manta",
+            "Black Trident Strike",
+            "magic,melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "Artifact and possession dependent; no automatic undead army or unsupported innate magical spellcasting. Do not stack Neron hybrid with film."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Retains armor and technology.",
+              "source": "https://www.dc.com/comics/aquaman-and-the-lost-kingdom-special-1"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Empowered/possessed by supernatural artifact.",
+              "source": "https://www.dc.com/blog/2023/10/03/warner-bros-discovery-global-consumer-products-and-dc-take-fans-on-a-deep-dive"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Black Manta|Black Trident Black Manta",
+            "continuity": "DC film alternate continuity; David Hyde",
+            "summary": "Film David Hyde wields the Black Trident and is influenced by its power.",
+            "formDifferences": "Artifact-empowered melee and possession, not baseline optic lasers.",
+            "offense": {
+              "domains": [
+                "magic",
+                "physical"
+              ],
+              "techniques": [
+                "Black Trident attacks"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Armor and artifact empowerment"
+              ]
+            },
+            "weaknesses": [
+              "Artifact loss and supernatural control compromise autonomy."
+            ],
+            "limitations": [
+              "Artifact and possession dependent; no automatic undead army or unsupported innate magical spellcasting. Do not stack Neron hybrid with film."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2023/10/03/warner-bros-discovery-global-consumer-products-and-dc-take-fans-on-a-deep-dive",
+                "supports": "Official DC description says mythical Black Trident increases Manta's power."
+              },
+              {
+                "url": "https://www.dc.com/blog/2024/01/02/aquamans-maori-culture-runs-deep",
+                "supports": "Black Trident possesses Manta."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Moderate artifact benefit and control penalty; distinguish continuity. No universal summoning.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "dc:Black Manta",
+          "entry": {
+            "name": "Neron-Mutated Black Manta",
+            "changes": {
+              "str": 10,
+              "siz": 10,
+              "end": 9,
+              "agi": -2,
+              "tch": -3
+            },
+            "surgePower": 1.8,
+            "origin": "Underworld Unleashed (1995) / Aquaman vol. 5",
+            "continuity": "DC Post-Crisis",
+            "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+          }
+        },
+        {
+          "key": "dc:Black Manta",
+          "entry": {
+            "name": "Black Trident Black Manta",
+            "changes": {
+              "str": 7,
+              "end": 7,
+              "tch": 10,
+              "acc": 2,
+              "clu": -10
+            },
+            "surgePower": 4.1,
+            "origin": "Aquaman and the Lost Kingdom (2023) · Black Trident",
+            "continuity": "DC film alternate continuity; David Hyde",
+            "source": "https://www.dc.com/blog/2023/10/03/warner-bros-discovery-global-consumer-products-and-dc-take-fans-on-a-deep-dive"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Black Manta",
+          "Neron-Mutated Black Manta",
+          "Manta Hybrid Assault",
+          "melee",
+          "",
+          "",
+          2,
+          "unbreakable",
+          "Mutated body and suit; reversal possible via magical healing hand. Do not grant demon's entire powers or assume unrelated mental traits."
+        ],
+        [
+          "dc:Black Manta",
+          "Black Trident Black Manta",
+          "Black Trident Strike",
+          "magic,melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "Artifact and possession dependent; no automatic undead army or unsupported innate magical spellcasting. Do not stack Neron hybrid with film."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Black Manta|Neron-Mutated Black Manta",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Supernaturally mutated hybrid.",
+          "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+        },
+        {
+          "key": "dc:Black Manta|Neron-Mutated Black Manta",
+          "tag": "aquatic",
+          "decision": "yes",
+          "reason": "Documented manta-ray hybrid and aquatic combat.",
+          "source": "https://dc.fandom.com/wiki/Black_Manta_%28New_Earth%29"
+        },
+        {
+          "key": "dc:Black Manta|Neron-Mutated Black Manta",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Hybrid wears a new suit.",
+          "source": "https://comicvine.gamespot.com/black-manta/4005-8345/"
+        },
+        {
+          "key": "dc:Black Manta|Black Trident Black Manta",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Retains armor and technology.",
+          "source": "https://www.dc.com/comics/aquaman-and-the-lost-kingdom-special-1"
+        },
+        {
+          "key": "dc:Black Manta|Black Trident Black Manta",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Empowered/possessed by supernatural artifact.",
+          "source": "https://www.dc.com/blog/2023/10/03/warner-bros-discovery-global-consumer-products-and-dc-take-fans-on-a-deep-dive"
+        }
+      ]
+    },
+    {
+      "key": "dc:Brainiac",
+      "runtimeId": "dc:brainiac",
+      "status": "needs manual research",
+      "reason": "DC confirms prime Brainiac upgrades across eras; Brainiac 2/Vril Dox, Brainiac 5, and Brainiac Queen are distinct entities and excluded. Brainiac 13 and ultimate Convergence form documented. 1983 skull upgrade is largely already represented by robotic cybernetic baseline; exact Brainiac 2.5 and other upgrades require continuity-specific review.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Brainiac 13",
+            "changes": {
+              "tch": 4,
+              "ref": 3,
+              "end": 0,
+              "ldr": 3
+            },
+            "surgePower": 4.5,
+            "origin": "Superman Y2K (2000); Action Comics #763",
+            "continuity": "DC Post-Crisis future iteration",
+            "source": "https://dcuguide.com/Brainiac_13"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Brainiac",
+            "Brainiac 13",
+            "B13 Technological Conversion",
+            "control,energy",
+            "",
+            "",
+            4,
+            "chaos",
+            "Technology-dependent conversion; not control of organic opponents or every machine regardless of compatibility."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Future computer-based Brainiac.",
+              "source": "https://dcuguide.com/Brainiac_13"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Brainiac|Brainiac 13",
+            "continuity": "DC Post-Crisis future iteration",
+            "summary": "Future Brainiac 13 converts and upgrades Metropolis technology.",
+            "formDifferences": "Self-upgrading technological infection, not standard city-shrinking ray.",
+            "offense": {
+              "domains": [
+                "control",
+                "energy"
+              ],
+              "techniques": [
+                "Nanotechnology conversion"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Advanced cybernetic system"
+              ]
+            },
+            "weaknesses": [
+              "Can be countered by original Brainiac and technological disruption."
+            ],
+            "limitations": [
+              "Technology-dependent conversion; not control of organic opponents or every machine regardless of compatibility."
+            ],
+            "sources": [
+              {
+                "url": "https://dcuguide.com/Brainiac_13",
+                "supports": "Future Brainiac returns to seize computers/technology; defeated by present self and allies."
+              },
+              {
+                "url": "https://www.supermanhomepage.com/news/2000-news/2000-news-comic.php?topic=2000-news-comic%2F0118",
+                "supports": "Contemporary account of self-upgrading viral nanotechnology."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base IQ99/end99 near cap; power override encodes new tech-control reach, not stat inflation.",
+          "tests": [
+            "No generic organic mind-control claim"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Convergence Brainiac",
+            "changes": {
+              "tch": 4,
+              "iq": 0,
+              "ldr": 4
+            },
+            "surgePower": 11,
+            "origin": "Convergence #0–1 (2015)",
+            "continuity": "DC multiversal Convergence",
+            "source": "https://www.dc.com/blog/2015/04/03/convergence-kicks-off-with-superman-vs-brainiac-s"
+          },
+          "classification": "God-tier",
+          "abilityRow": [
+            "dc:Brainiac",
+            "Convergence Brainiac",
+            "Convergence World Collection",
+            "cosmic,reality",
+            "",
+            "",
+            5,
+            "chaos",
+            "Specific multiversal city-collection feat with infrastructure; not automatic deletion of all opponents, no unconditional omnipotence."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Continuity of upgrading prime Brainiac.",
+              "source": "https://www.dc.com/blog/2024/04/16/is-brainiac-a-robot"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Brainiac|Convergence Brainiac",
+            "continuity": "DC multiversal Convergence",
+            "summary": "Ultimate Brainiac encompasses past iterations and collects worlds beyond conventional space-time.",
+            "formDifferences": "Multiversal collection rather than ordinary Kryptonian city bottling.",
+            "offense": {
+              "domains": [
+                "cosmic",
+                "reality"
+              ],
+              "techniques": [
+                "Collection of cities from doomed worlds"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Extra-dimensional operating context"
+              ]
+            },
+            "weaknesses": [
+              "Depends on story context and infrastructure; no universal immunity inferred."
+            ],
+            "limitations": [
+              "Specific multiversal city-collection feat with infrastructure; not automatic deletion of all opponents, no unconditional omnipotence."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2015/04/03/convergence-kicks-off-with-superman-vs-brainiac-s",
+                "supports": "DC identifies ultimate Brainiac beyond space and time, encompassing previous versions."
+              },
+              {
+                "url": "https://www.dc.com/comics/convergence-2015/convergence-1",
+                "supports": "Collects cities of forgotten worlds outside time/space."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Explicit high relative power at capped baseline; tier5 only for extraordinary documented multiversal scope.",
+          "tests": [
+            "No auto-win or universal reality control"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Brainiac 2.5, 1983 skull-body upgrade, other same-identity iterations",
+          "source": "https://www.dc.com/blog/2024/04/16/is-brainiac-a-robot",
+          "reason": "Separate major mechanical upgrades from ordinary baseline robotic iterations; exact form-specific feats still needed."
+        }
+      ],
+      "integrationBlockers": [
+        "technology-compatible-conversion",
+        "convergence-context-and-apex-validation"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Brainiac",
+          "entry": {
+            "name": "Brainiac 13",
+            "changes": {
+              "tch": 4,
+              "ref": 3,
+              "end": 0,
+              "ldr": 3
+            },
+            "surgePower": 4.5,
+            "origin": "Superman Y2K (2000); Action Comics #763",
+            "continuity": "DC Post-Crisis future iteration",
+            "source": "https://dcuguide.com/Brainiac_13"
+          }
+        },
+        {
+          "key": "dc:Brainiac",
+          "entry": {
+            "name": "Convergence Brainiac",
+            "changes": {
+              "tch": 4,
+              "iq": 0,
+              "ldr": 4
+            },
+            "surgePower": 11,
+            "origin": "Convergence #0–1 (2015)",
+            "continuity": "DC multiversal Convergence",
+            "source": "https://www.dc.com/blog/2015/04/03/convergence-kicks-off-with-superman-vs-brainiac-s"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Brainiac",
+          "Brainiac 13",
+          "B13 Technological Conversion",
+          "control,energy",
+          "",
+          "",
+          4,
+          "chaos",
+          "Technology-dependent conversion; not control of organic opponents or every machine regardless of compatibility."
+        ],
+        [
+          "dc:Brainiac",
+          "Convergence Brainiac",
+          "Convergence World Collection",
+          "cosmic,reality",
+          "",
+          "",
+          5,
+          "chaos",
+          "Specific multiversal city-collection feat with infrastructure; not automatic deletion of all opponents, no unconditional omnipotence."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Brainiac|Brainiac 13",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Future computer-based Brainiac.",
+          "source": "https://dcuguide.com/Brainiac_13"
+        },
+        {
+          "key": "dc:Brainiac|Convergence Brainiac",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Continuity of upgrading prime Brainiac.",
+          "source": "https://www.dc.com/blog/2024/04/16/is-brainiac-a-robot"
+        }
+      ]
+    },
+    {
+      "key": "dc:Cassandra Cain",
+      "runtimeId": "dc:cassandra-cain",
+      "status": "new variant(s) recommended",
+      "reason": "Batgirl, Black Bat and Orphan identities alone are not variants. Telepath rewiring temporarily removes specific body-reading combat advantage; distinct state. Deathstroke's coercion considered but not treated as superpowered form because existing source establishes behavioral control, not increased combat capabilities.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Cassandra Cain (Body-Reading Lost)",
+            "changes": {
+              "tch": -15,
+              "ref": -15,
+              "agi": -5,
+              "iq": 3,
+              "clu": -6
+            },
+            "surgePower": -3.2,
+            "origin": "Batgirl #4–9 (2000) · after telepath encounter, before Shiva retraining",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2022/05/23/how-cassandra-cain-defies-a-stereotype"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented special attack; use documented standard physical actions/support only.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human trained martial artist.",
+              "source": "https://www.dc.com/characters/cassandra-cain"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Cassandra Cain|Cassandra Cain (Body-Reading Lost)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Cassandra loses her distinctive movement-reading advantage after telepathic alteration.",
+            "formDifferences": "Retains physical training; reduced predictive counters until retraining.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Trained martial arts without exceptional body-reading"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary defensive skill and protective suit"
+              ]
+            },
+            "weaknesses": [
+              "Cannot reliably anticipate opponents using her former body-reading method."
+            ],
+            "limitations": [
+              "Retains trained martial arts, but no exceptional movement-prediction defense in this state; verbal ability not equated with general cognitive superiority."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2022/05/23/how-cassandra-cain-defies-a-stereotype",
+                "supports": "Official editorial describes telepath rewiring her ability to think verbally."
+              },
+              {
+                "url": "https://comicvine.gamespot.com/batgirl-8/4000-75509/",
+                "supports": "Issue #8 confirms body-language ability absent."
+              },
+              {
+                "url": "https://comicvine.gamespot.com/batgirl-9/4000-75510/",
+                "supports": "Issue #9 confirms asking Lady Shiva to retrain it."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Technique99→84/reflex99→84, agility98→93. Small verbal/tactical trade-off; do not remove physical training.",
+          "tests": [
+            "Form-specific proficiency expert rather than base master; no inherited movement-prediction evasion"
+          ],
+          "proficiencyOverlay": {
+            "level": "expert",
+            "technique": "Martial arts without predictive body-reading"
+          },
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Explicit power ranking and audited catalog count; sole form 100%"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Cassandra Cain",
+          "entry": {
+            "name": "Cassandra Cain (Body-Reading Lost)",
+            "changes": {
+              "tch": -15,
+              "ref": -15,
+              "agi": -5,
+              "iq": 3,
+              "clu": -6
+            },
+            "surgePower": -3.2,
+            "origin": "Batgirl #4–9 (2000) · after telepath encounter, before Shiva retraining",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2022/05/23/how-cassandra-cain-defies-a-stereotype"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Cassandra Cain|Cassandra Cain (Body-Reading Lost)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human trained martial artist.",
+          "source": "https://www.dc.com/characters/cassandra-cain"
+        }
+      ]
+    },
+    {
+      "key": "dc:Circe",
+      "runtimeId": "dc:circe",
+      "status": "needs manual research",
+      "reason": "Hecate's inherited power is distinct from ordinary transmutation. Eclipso+Hecate power in mirror prison is not a freely combat-capable form; do not combine. Wonder Woman impersonation in 2006 requires separating disguise from actual stolen physical powers.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Hecate-Empowered Circe",
+            "changes": {
+              "tch": 1,
+              "iq": 1,
+              "ref": 4,
+              "end": 6,
+              "ldr": 10
+            },
+            "surgePower": 9,
+            "origin": "Justice League Dark #14–19 (2019–20) · inherited Hecate power during Witching War",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+          },
+          "classification": "God-tier",
+          "abilityRow": [
+            "dc:Circe",
+            "Hecate-Empowered Circe",
+            "Hecate's Witching Power",
+            "magic",
+            "magic",
+            "",
+            5,
+            "chaos",
+            "Stolen/inherited goddess power, before mirror containment; no automatic Eclipso power or total control of all magic. Can be contained by appropriate magical counters."
+          ],
+          "signatureDecision": "Exact typed form attack; tier is game-design interpretation.",
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "yes",
+              "reason": "Empowered sorceress uses goddess magic.",
+              "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Immortal sorceress with goddess power.",
+              "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Circe|Hecate-Empowered Circe",
+            "continuity": "DC Prime Earth",
+            "summary": "Circe inherits Hecate's power and wages Witching War.",
+            "formDifferences": "Power from ancient goddess far above baseline sorcery, not costume or alias.",
+            "offense": {
+              "domains": [
+                "magic"
+              ],
+              "techniques": [
+                "Empowered witchcraft and transmutation"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Magical force fields"
+              ]
+            },
+            "weaknesses": [
+              "Wonder Woman's mirror-like magical containment; finite context of inherited power."
+            ],
+            "limitations": [
+              "Stolen/inherited goddess power, before mirror containment; no automatic Eclipso power or total control of all magic. Can be contained by appropriate magical counters."
+            ],
+            "sources": [
+              {
+                "url": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15",
+                "supports": "Issue recap explains fifth Witchmark and inherited Hecate power."
+              },
+              {
+                "url": "https://www.dc.com/graphic-novels/justice-league-dark-vol-3-the-witching-war",
+                "supports": "Official collection anchors Witching War."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_19",
+                "supports": "Finale describes containment in magic's moon mirror."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Baseline IQ98/tch98 near cap. Tier5 and explicit 9 power express goddess-grade upgrade, not fake stat inflation.",
+          "tests": [
+            "No Eclipso stacking",
+            "Exact active form retains magic, no automatic universal immunity"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Unresolved complete form set; recompute with all existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Circe as Wonder Woman (2006)",
+          "source": "https://dc.fandom.com/wiki/Wonder_Woman_Vol_3_4",
+          "reason": "Need direct proof of distinct stolen strength/gear beyond magical disguise and separate identity; no duplicate Wonder Woman."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "dc:Circe",
+          "entry": {
+            "name": "Hecate-Empowered Circe",
+            "changes": {
+              "tch": 1,
+              "iq": 1,
+              "ref": 4,
+              "end": 6,
+              "ldr": 10
+            },
+            "surgePower": 9,
+            "origin": "Justice League Dark #14–19 (2019–20) · inherited Hecate power during Witching War",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Circe",
+          "Hecate-Empowered Circe",
+          "Hecate's Witching Power",
+          "magic",
+          "magic",
+          "",
+          5,
+          "chaos",
+          "Stolen/inherited goddess power, before mirror containment; no automatic Eclipso power or total control of all magic. Can be contained by appropriate magical counters."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Circe|Hecate-Empowered Circe",
+          "tag": "magic",
+          "decision": "yes",
+          "reason": "Empowered sorceress uses goddess magic.",
+          "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+        },
+        {
+          "key": "dc:Circe|Hecate-Empowered Circe",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Immortal sorceress with goddess power.",
+          "source": "https://dc.fandom.com/wiki/Justice_League_Dark_Vol_2_15"
+        }
+      ]
+    }
+  ]
+}
