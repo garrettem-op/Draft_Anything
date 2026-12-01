@@ -100,6 +100,52 @@ const CAMPAIGN_VARIANTS=Object.freeze(Object.fromEntries(
 function campaignStageSeed(v,step=v.step){
   return String(v.seed||'legacy-campaign')+'|'+v.sport+'|'+step+'|'+(v.stageOrder?.[step]??step);
 }
+// Campaign rotation uses base-legal, disjoint roster witnesses; no lucky Surge assumed.
+function campaignBoardWitnesses(v,stage,all){
+  const sides=stage.criteria?.encounters===2||campaignCriteria(stage.rule)?.encounters===2?['cpu','cpu','player']:['cpu','player'];
+  const used=new Set(),rosters=[];
+  for(const side of sides){
+    const roster=campaignCanFill(v.sport,stage.rule,all,side,v,used,{}, {baseOnly:true,witness:true});
+    if(!roster)return null;
+    for(const c of Object.values(roster))used.add(c.id);
+    rosters.push(roster);
+  }
+  return rosters;
+}
+function campaignBoardPool(v,stage){
+  const full=getCands('mashup');
+  if(!v.rotatingBoard)return full;
+  if(v.board?.step===v.step&&Array.isArray(v.board.ids)){
+    const ids=new Set(v.board.ids);
+    return full.filter(c=>ids.has(c.id));
+  }
+  const all=[...new Map(full.map(c=>[c.id,c])).values()].sort((a,b)=>a.id.localeCompare(b.id));
+  const rng=rngFrom(campaignStageSeed(v)+':rotating-board:v1');
+  for(let i=all.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[all[i],all[j]]=[all[j],all[i]];}
+  const slots=campaignSlots(v.sport,stage.rule);
+  const encounters=stage.criteria?.encounters||campaignCriteria(stage.rule)?.encounters||1;
+  const target=Math.max(30,2*(encounters+1)*campaignLimit(v.sport,stage.rule));
+  const eligible=[],other=[];
+  for(const c of all){
+    (slots.some(p=>campaignPickAllowed(c,stage.rule,p,'player',v)||campaignPickAllowed(c,stage.rule,p,'cpu',v))?eligible:other).push(c);
+  }
+  const chosen=new Map();
+  const add=c=>chosen.set(c.id,c);
+  eligible.slice(0,target).forEach(add);
+  other.slice(0,Math.max(0,100-chosen.size)).forEach(add);
+  for(const c of all){if(chosen.size>=100)break;add(c);}
+  let board=[...chosen.values()];
+  // Conservative sequential flow: if the sample cannot certify all teams, add
+  // disjoint legal witnesses from the full pool; if that fails, retain full pool.
+  if(!campaignBoardWitnesses(v,stage,board)){
+    const witnesses=campaignBoardWitnesses(v,stage,all);
+    if(witnesses){for(const roster of witnesses)Object.values(roster).forEach(add);board=[...chosen.values()];}
+    else board=all;
+  }
+  v.board={step:v.step,ids:board.map(c=>c.id)};
+  saveCampaign();
+  return full.filter(c=>chosen.has(c.id)||board===all);
+}
 // Stable encounter seeds, with independent combat rolls per submission.
 function campaignCombatSeed(v,index=0,attempt=v.attempts?.[v.step]||0){
   return campaignStageSeed(v)+':match:'+attempt+':boss-'+index;
@@ -142,7 +188,7 @@ function campaignBuildOpponent(v,stage,excludedIds=new Set(),side='player'){
   const rng=rngFrom(campaignStageSeed(v)+':opponent');
   // Later stages reduce drafting noise instead of granting raw rating bonuses.
   const jitter=18-15*Math.max(0,Math.min(9,v.step))/9;
-  const roster=campaignDraftLegalRoster(v.sport,stage.rule,getCands('mashup').filter(c=>!excludedIds.has(c.id)),rng,jitter,side,side==='cpu'?v:S.campaign);
+  const roster=campaignDraftLegalRoster(v.sport,stage.rule,campaignBoardPool(v,stage).filter(c=>!excludedIds.has(c.id)),rng,jitter,side,side==='cpu'?v:S.campaign);
   if(!roster)return null;
   const strategies=CAMPAIGN_RULE_TACTICS[stage.rule]||['assault','control','blitz'];
   const tactic=strategies[Math.floor(rng()*strategies.length)]||strategies[0];
@@ -198,7 +244,7 @@ function campaignSnakeOpponent(v,stage){
   const slots=campaignSlots(v.sport,stage.rule),limit=campaignLimit(v.sport,stage.rule);
   if(v.snake?.step!==v.step)v.snake={step:v.step,cpu:{},tactic:null};
   const draft=v.snake,playerIds=new Set(Object.values(v.roster||{}).map(c=>c.id));
-  const all=getCands('mashup'),candidates=new Map(all.map(c=>[c.id,c]));
+  const all=campaignBoardPool(v,stage),candidates=new Map(all.map(c=>[c.id,c]));
   const positions=new Map(slots.map(p=>[p.id,p]));
   // Active-form rules (data/campaign.js). The CPU decides from eligibility and the published surge
   // odds only; a surge is rolled when it commits to a pick, and a failed roll burns that character

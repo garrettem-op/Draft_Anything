@@ -1237,7 +1237,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-combat.js?v=20261130-v2"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
-<script src="data/campaign.js?v=20261130-shared-surge"></script>
+<script src="data/campaign.js?v=20261201-rotating-board"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
@@ -1246,7 +1246,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
-<script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
+<script src="data/campaign-strategy.js?v=20261201-rotating-board"></script>
 <script src="data/after-action.js?v=20261130-fighter-stats"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
@@ -6051,10 +6051,11 @@ document.addEventListener('click', e => {
     case 'c-kind': c.campaignMode = t.dataset.v === 'campaign'; c.stage = 'setup'; break;
     case 'camp-sport':
       if (campaignSportValid(t.dataset.sport) && S.campaign.sport !== t.dataset.sport) {
-        const name = S.campaign.teamName,singleUse=S.campaign.singleUse;
-        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse };
+        const name = S.campaign.teamName,singleUse=S.campaign.singleUse,rotatingBoard=S.campaign.rotatingBoard;
+        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
       }
       break;
+    case 'camp-board': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake&&!S.campaign.board)S.campaign.rotatingBoard=t.dataset.v==='1';break;
     case 'camp-single-use': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake)S.campaign.singleUse=t.dataset.v==='1';break;
     case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
     case 'camp-start': if(S.campaign.defeat){S.campaign.status='defeated';break;} if(!S.campaign.stageOrder)S.campaign.stageOrder=campaignNewOrder(S.campaign.sport); S.campaign.status = S.campaign.result ? 'results' : S.campaign.step >= 10 ? 'complete' : 'draft'; break;
@@ -6129,7 +6130,7 @@ document.addEventListener('click', e => {
       const st=campaignStage();campaignSnakeOpponent(v,st);
       for(const p of slots)if(!v.roster[p.id]&&Object.keys(v.roster).length<campaignLimit(v.sport,st.rule)){
         const taken=new Set(Object.values(v.roster).map(c=>c.id));
-        const options=shuffleDeck(getCands('mashup').filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
+        const options=shuffleDeck(campaignBoardPool(v,st).filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
         if(!options.length)break;v.roster[p.id]=options.pop();campaignSnakeOpponent(v,st);
       }
       v.selected=null;
