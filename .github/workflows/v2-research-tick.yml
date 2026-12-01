@@ -204,3 +204,35 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node tools/v2-research-tick.cjs reconcile --snapshot "$RUNNER_TEMP/snap/snapshot.json"
+
+  variant-discovery:
+    # Separate provisional issue-only research; no game writes or merge permissions.
+    # Runs after the existing Gemini jobs to share the authorized free-tier quota.
+    needs: [snapshot2, generate, refine, reconcile-new]
+    if: always() && github.repository == 'garrettem-op/Draft_Anything' && github.ref == 'refs/heads/main' && needs.snapshot2.result == 'success' && vars.GEMINI_FREE_TIER_CONFIRMED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: v2-roster-snapshot-2
+          path: ${{ runner.temp }}/snap
+      - name: Verify variant queue logic
+        run: node tools/gemini-variant-audit.cjs --self-test
+      - name: Discover missing forms for Gemini's exclusive assignment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_FREE_TIER_CONFIRMED: ${{ vars.GEMINI_FREE_TIER_CONFIRMED }}
+        run: node tools/gemini-variant-audit.cjs "$RUNNER_TEMP/snap/snapshot.json"
