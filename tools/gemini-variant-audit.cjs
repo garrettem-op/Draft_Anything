@@ -121,17 +121,21 @@ async function main(){
   catch(e){if(e instanceof worker.QuotaError){console.log(e.daily?'Gemini daily quota; resume next tick':'Gemini rate/server/empty-content limit; resume next tick');break;}if(e instanceof SyntaxError){console.log('Invalid Gemini JSON; retry requested identities on next tick');continue;}throw Error('Gemini call failed; inspect configuration without exposing response or key');}
   // Preserve valid records when one member of a response fails validation.
   const records=[];
+  // A failed model response is a real deferred identity, not a completed candidate
+  // or an invented research finding. Preserve its position in the resume ledger.
+  const blocked=(id,reason)=>({identity:id,characterId:id,status:'manual_research',reason,candidatesConsidered:[],sources:[],forms:[]});
   for(const id of pending){
    const matches=Array.isArray(raw?.records)?raw.records.filter(r=>r?.identity===id):[];
-   if(matches.length!==1){console.log('Missing or duplicate requested identity: '+id);continue;}
-   try{records.push(...validate({records:matches},[id],context));}catch{console.log('Candidate validation failed: '+id);}
+   if(matches.length!==1){console.log('Missing or duplicate requested identity: '+id);records.push(blocked(id,'Worker received missing or duplicate identity; retry research.'));continue;}
+   try{records.push(...validate({records:matches},[id],context));}catch{console.log('Candidate validation failed: '+id);records.push(blocked(id,'Worker rejected candidate schema or roster context; retry research.'));}
   }
-  if(!records.length)continue;
-  const safe=JSON.stringify({records}).replace(/~/g,'\\u007e').replace(/@/g,'\\u0040').replace(/</g,'\\u003c');
-  const message=MARK+'\n**Deployment candidate submissions (not independently validated or finalized)** — '+new Set([...seen.keys(),...records.map(r=>r.identity)]).size+' / '+ids.length+' distinct submitted. Canonical claims, full engine validation and integration review are still required. Manual research records remain blocked. No game data modified.\n~~~json\n'+safe+'\n~~~';
-  if(Buffer.byteLength(message)>60000)throw Error('batch exceeds issue comment size; no completion recorded');
-  gh([endpoint,'--method','POST','--input','-'],{body:message});
-  for(const r of records){seen.set(r.identity,r);if(r.status!=='manual_research')done.add(r.identity);}
+  for(let r of records){
+   const messageOf=r=>MARK+'\n**Deployment candidate submission (not independently validated or finalized)** — '+new Set([...seen.keys(),r.identity]).size+' / '+ids.length+' distinct submitted. Canonical claims, full engine validation and integration review are still required. Manual research records remain blocked. No game data modified.\n~~~json\n'+JSON.stringify({records:[r]}).replace(/~/g,'\\u007e').replace(/@/g,'\\u0040').replace(/</g,'\\u003c')+'\n~~~';
+   let message=messageOf(r);
+   if(Buffer.byteLength(message)>60000){r=blocked(r.identity,'Candidate exceeded safe issue-comment size; retry with compact evidence.');message=messageOf(r);}
+   gh([endpoint,'--method','POST','--input','-'],{body:message});
+   seen.set(r.identity,r);if(r.status!=='manual_research')done.add(r.identity);
+  }
   console.log('Distinct submissions: '+seen.size+'/'+ids.length+'; non-blocked candidates: '+done.size+'; deferred: '+(seen.size-done.size));
  }
  console.log('Variant queue submissions (not final): '+seen.size+'/'+ids.length+'; non-blocked candidates: '+done.size+'; deferred: '+(seen.size-done.size));
