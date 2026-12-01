@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F03",
+  "purpose": "Isolated integration handoff, not a registered runtime research batch. Add catalog forms and explicit eligibility, then use researchRecords in canonical research/option-c/batches format and regenerate research moves; do not overwrite shared files. Claude independently validates/merges.",
+  "sourceBranches": [
+    "main",
+    "develop/v2-option-c"
+  ],
+  "validation": {
+    "executed": [
+      "Assignment membership and no overlap with F01/F02",
+      "Unique exact IDs",
+      "Known attribute keys and bounded integer deltas",
+      "Nonempty HTTPS sources and exact form-record key matching"
+    ],
+    "notExecuted": [
+      "Canonical checkBatch against augmented runtime roster",
+      "Generator output",
+      "Node/browser CI and cross-mode regression tests"
+    ],
+    "notes": "No live files changed. Research record status provisional per review governance. Null ability row is deliberate when no documented special attack. Ordinary-human forms rely on standard physical attacks and form-keyed V2 research extras. Gorgo explicitly deferred; no deployment-ready claim."
+  },
+  "records": [
+    {
+      "key": "actionmovies:Dwayne Hicks",
+      "runtimeId": "actionmovies:dwayne-hicks",
+      "status": "no qualifying variants",
+      "continuity": "Aliens (1986); Alien 3 (1992)",
+      "reason": "Baseline Colonial Marine includes leadership and standard equipment. Acid wound is an ordinary temporary injury, not a sustained independently documented combat form. Expanded game continuity not accepted without specific mechanically distinct evidence.",
+      "sources": [
+        "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal",
+        "https://en.wikipedia.org/wiki/List_of_Alien_%28franchise%29_characters"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Katsumoto",
+      "runtimeId": "actionmovies:katsumoto",
+      "status": "no qualifying variants",
+      "continuity": "The Last Samurai (2003)",
+      "reason": "Imperial teacher and rebel commander are stages of one film identity; baseline already includes master swordsmanship and command (tch95, ldr99). No documented mechanically distinct form.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Last_Samurai",
+        "https://www.rottentomatoes.com/m/last_samurai/cast-and-crew"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Ujio",
+      "runtimeId": "actionmovies:ujio",
+      "status": "no qualifying variants",
+      "continuity": "The Last Samurai (2003)",
+      "reason": "Swordmaster and battlefield role are one portrayal; ordinary armor and weapons belong to baseline. Fatal injury is not a form.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Last_Samurai",
+        "https://www.rottentomatoes.com/m/last_samurai/cast-and-crew"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:T-800 (Terminator 2)",
+      "runtimeId": "actionmovies:t-800-terminator-2",
+      "status": "no qualifying variants",
+      "continuity": "Terminator 2: Judgment Day (1991), theatrical and special editions",
+      "reason": "Both cuts depict the same reprogrammed protector learning from humans. Special-edition switch scene explains this capability rather than establishing a separate form. Other T-800 units are distinct identities; terminal damage does not add a form.",
+      "sources": [
+        "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY",
+        "https://www.movie-censorship.com/report.php?ID=5698359"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Max Rockatansky",
+      "runtimeId": "actionmovies:max-rockatansky",
+      "status": "no qualifying variants",
+      "continuity": "Mad Max (1979) through Fury Road (2015)",
+      "reason": "Earlier Main Force Patrol identity is documented but the recurring knee brace does not establish a material combat-performance difference beyond the baseline or justify a quantified mobility change. Different films' standard equipment and jobs do not independently justify a variant.",
+      "sources": [
+        "https://theplaylist.net/listen-george-miller-talks-mad-max-continuity-practical-effects-and-more-in-1-hour-of-fury-road-interviews-20160211/",
+        "https://en.wikipedia.org/wiki/Max_Rockatansky"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Gorgo",
+      "runtimeId": "actionmovies:gorgo",
+      "status": "needs manual research",
+      "continuity": "300 (2006); 300: Rise of an Empire (2014)",
+      "reason": "Documented change from political leadership to battlefield naval command. Current V2 leadershipOf(c) uses base-name key and inherits political 0.60 share for active forms. Do not mark deployment-ready until form-specific leadership is supported.",
+      "sources": [
+        "https://www.legendary.com/film/300rise/",
+        "https://themoviespoiler.com/movies/300-rise-of-an-empire-2014/"
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": [],
+      "dependency": {
+        "file": "data/option-c/research-moves.js",
+        "function": "leadershipOf",
+        "observed": "main uses leadIndex[c.pool+':'+(c.variantBase||c.n)]",
+        "proposal": "Use exact form researchIdOf(c) override when present, fall back to base only when explicitly appropriate; reviewed form leadership share should be military 1.0, not political 0.60. Test that only active naval commander changes domain.",
+        "candidate": {
+          "name": "Naval Commander Gorgo",
+          "changes": {
+            "ldr": 8,
+            "iq": 2,
+            "tch": 4
+          },
+          "origin": "300: Rise of an Empire (2014) · leads Spartan reinforcements",
+          "continuity": "300 film series",
+          "source": "https://themoviespoiler.com/movies/300-rise-of-an-empire-2014/"
+        },
+        "reason": "Leadership domain is the meaningful distinction; changing only numerical leadership would retain wrong combat-transfer multiplier."
+      }
+    },
+    {
+      "key": "actionmovies:Bishop",
+      "runtimeId": "actionmovies:bishop",
+      "status": "new variant(s) recommended",
+      "continuity": "Aliens (1986), climax",
+      "reason": "Severed lower body remains conscious and saves Newt. This is a documented sustained functional depowered synthetic state, not a cosmetic injury.",
+      "sources": [
+        "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal",
+        "https://en.wikipedia.org/wiki/Aliens_%28film%29"
+      ],
+      "forms": [
+        {
+          "catalog": {
+            "name": "Damaged Bishop (Aliens)",
+            "changes": {
+              "spd": -65,
+              "agi": -55,
+              "str": -25,
+              "siz": -30,
+              "lep": -75,
+              "end": -50,
+              "tch": -12,
+              "acc": -15,
+              "ref": -5,
+              "ldr": -10
+            },
+            "origin": "Aliens (1986) · queen confrontation and airlock rescue",
+            "continuity": "Alien film continuity; damaged synthetic",
+            "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+          },
+          "classification": "Depowered",
+          "odds": {
+            "conditionalOnSurge": 100,
+            "basis": "sole catalog form at audited branch state"
+          },
+          "attributeRationale": "Robot archetype base 83/77/87/68/82/95/82/95/94/89/87/76; lower-body loss severely reduces mobility, reach and remaining survivability; retain IQ and near-baseline reactions because he still helps Newt. Deltas are conservative design estimates, not canonical measurements.",
+          "abilityRow": null,
+          "signatureDecision": "No new signature attack; ordinary physical action only. Do not infer healing, flight, or combat shield from rescue.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Remains a functioning engineered synthetic despite damage.",
+              "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Synthetic rather than ordinary human.",
+              "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Damaged lower-body-less state has no demonstrated operating flight capability; earlier piloting belongs to intact Bishop.",
+              "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Bishop|Damaged Bishop (Aliens)",
+            "continuity": "Aliens (1986) · climax",
+            "summary": "Severely damaged synthetic remains active long enough to hold Newt during decompression.",
+            "formDifferences": "Lower body severed; cannot run or perform intact-body movement.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Synthetic upper body remains functional after catastrophic separation; no invulnerability."
+              ]
+            },
+            "weaknesses": [
+              "Loss of lower body prevents normal locomotion; further structural damage can disable him."
+            ],
+            "limitations": [
+              "No independent aircraft, automatic repair or regeneration granted."
+            ],
+            "sources": [
+              {
+                "url": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal",
+                "supports": "Queen tears Bishop in half after return to the ship."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Aliens_%28film%29",
+                "supports": "Damaged Bishop protects Newt during the final confrontation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "tests": [
+            "Form retains exact base ID and synthetic eligibility",
+            "No flight challenge qualification",
+            "Reduced mobility and endurance, no new typed attack"
+          ]
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:Bishop",
+          "entry": {
+            "name": "Damaged Bishop (Aliens)",
+            "changes": {
+              "spd": -65,
+              "agi": -55,
+              "str": -25,
+              "siz": -30,
+              "lep": -75,
+              "end": -50,
+              "tch": -12,
+              "acc": -15,
+              "ref": -5,
+              "ldr": -10
+            },
+            "origin": "Aliens (1986) · queen confrontation and airlock rescue",
+            "continuity": "Alien film continuity; damaged synthetic",
+            "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:Bishop|Damaged Bishop (Aliens)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Remains a functioning engineered synthetic despite damage.",
+          "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+        },
+        {
+          "key": "actionmovies:Bishop|Damaged Bishop (Aliens)",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Synthetic rather than ordinary human.",
+          "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+        },
+        {
+          "key": "actionmovies:Bishop|Damaged Bishop (Aliens)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Damaged lower-body-less state has no demonstrated operating flight capability; earlier piloting belongs to intact Bishop.",
+          "source": "https://catalog.afi.com/Film/68347-ALIENS?cxt=ymal"
+        }
+      ]
+    },
+    {
+      "key": "actionmovies:Imperator Furiosa",
+      "runtimeId": "actionmovies:imperator-furiosa",
+      "status": "new variant(s) recommended",
+      "continuity": "Furiosa: A Mad Max Saga (2024), adult pre-amputation; Fury Road (2015)",
+      "reason": "Earlier adult Praetorian-era portrayal has two natural arms and a materially different career stage. Do not treat a prosthesis as an inherent performance penalty; balance earlier hands-on training against later command experience.",
+      "sources": [
+        "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985",
+        "https://www.gamespot.com/articles/furiosa-a-mad-max-saga-ending-explained/1100-6523678/"
+      ],
+      "forms": [
+        {
+          "catalog": {
+            "name": "Praetorian-era Furiosa",
+            "changes": {
+              "tch": 2,
+              "ldr": -7,
+              "clu": -2
+            },
+            "origin": "Furiosa: A Mad Max Saga (2024) · Praetorian Jack era, before arm loss",
+            "continuity": "Mad Max film prequel",
+            "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+          },
+          "classification": "Lateral (trade-off)",
+          "odds": {
+            "conditionalOnSurge": 100,
+            "basis": "sole catalog form at audited branch state"
+          },
+          "attributeRationale": "Fury Road base fighter technique83, leadership97, clutch98. Small technique change models bilateral weapon handling without asserting general disability disadvantage; earlier command experience is lower. Retain normal human strength and speed.",
+          "abilityRow": null,
+          "signatureDecision": "Ordinary ranged and close combat; no supernatural signature or vehicle-as-body.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Adult human before amputation; no supernatural powers.",
+              "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+            },
+            {
+              "tag": "kids",
+              "decision": "no",
+              "reason": "Adult Praetorian period, not childhood.",
+              "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Imperator Furiosa|Praetorian-era Furiosa",
+            "continuity": "Furiosa: A Mad Max Saga (2024) · adult Praetorian era before amputation",
+            "summary": "War Rig crew member and combat driver before later command role.",
+            "formDifferences": "Two natural arms, earlier career and experience, prior to mechanical prosthesis.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Expert marksmanship and vehicle combat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human use of cover"
+              ]
+            },
+            "weaknesses": [
+              "Ordinary human injury; vehicle loss removes transport and cover."
+            ],
+            "limitations": [
+              "No vehicle automatically present in a neutral fight."
+            ],
+            "sources": [
+              {
+                "url": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985",
+                "supports": "Prequel portrays adult Furiosa working with Praetorian Jack and later losing her arm."
+              },
+              {
+                "url": "https://www.gamespot.com/articles/furiosa-a-mad-max-saga-ending-explained/1100-6523678/",
+                "supports": "Furiosa and Jack participate in the Bullet Farm confrontation before the amputation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "tests": [
+            "No innate flight or superhuman body",
+            "Same identity and ordinary-human campaign eligibility",
+            "No forced vehicle or artificial power"
+          ]
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:Imperator Furiosa",
+          "entry": {
+            "name": "Praetorian-era Furiosa",
+            "changes": {
+              "tch": 2,
+              "ldr": -7,
+              "clu": -2
+            },
+            "origin": "Furiosa: A Mad Max Saga (2024) · Praetorian Jack era, before arm loss",
+            "continuity": "Mad Max film prequel",
+            "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:Imperator Furiosa|Praetorian-era Furiosa",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Adult human before amputation; no supernatural powers.",
+          "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+        },
+        {
+          "key": "actionmovies:Imperator Furiosa|Praetorian-era Furiosa",
+          "tag": "kids",
+          "decision": "no",
+          "reason": "Adult Praetorian period, not childhood.",
+          "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
+        }
+      ]
+    },
+    {
+      "key": "actionmovies:John Connor (1991)",
+      "runtimeId": "actionmovies:john-connor-1991",
+      "status": "new variant(s) recommended",
+      "continuity": "Terminator 2: Judgment Day (1991), future-war opening",
+      "reason": "Adult future leader is explicitly depicted and contrasts with child roster profile. Same film timeline, no importing other actors' feats or additional armies.",
+      "sources": [
+        "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY",
+        "https://www.denofgeek.com/movies/the-brilliance-of-the-terminator-2-judgment-day-opening-sequence/"
+      ],
+      "forms": [
+        {
+          "catalog": {
+            "name": "John Connor (2029 Resistance Commander)",
+            "changes": {
+              "spd": 9,
+              "agi": 9,
+              "str": 32,
+              "siz": 34,
+              "lep": 8,
+              "end": 31,
+              "tch": 15,
+              "acc": 22,
+              "ref": 17,
+              "iq": 29,
+              "clu": 32,
+              "ldr": 57
+            },
+            "surgePower": 3.5,
+            "origin": "Terminator 2: Judgment Day (1991) · 2029 opening",
+            "continuity": "T2 film's future-war timeline",
+            "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+          },
+          "classification": "Enhanced",
+          "odds": {
+            "conditionalOnSurge": 100,
+            "basis": "sole form; explicit surgePower 3.5 avoids misleading God-tier label from child-to-adult stat growth"
+          },
+          "attributeRationale": "Child base [58,63,34,32,57,47,60,54,64,61,57,38] becomes [67,72,66,66,65,78,75,76,81,90,89,95]. Human commander-scale design values; no claimed superhuman feat or precise physical feat absent from brief portrayal.",
+          "abilityRow": null,
+          "signatureDecision": "No individual supernatural/typed signature; command and ordinary combat only. Army is not summoned.",
+          "eligibility": [
+            {
+              "tag": "kids",
+              "decision": "no",
+              "reason": "2029 version is adult, unlike 1991 roster child.",
+              "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human resistance commander, not a Terminator.",
+              "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:John Connor (1991)|John Connor (2029 Resistance Commander)",
+            "continuity": "Terminator 2: Judgment Day (1991) · 2029 opening",
+            "summary": "Adult leader of humanity's resistance against Skynet.",
+            "formDifferences": "Child-to-adult career progression; leadership rather than a new power.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human protection and cover"
+              ]
+            },
+            "weaknesses": [
+              "Ordinary human vulnerability; no independently demonstrated enhanced durability."
+            ],
+            "limitations": [
+              "No army, time machine, or protector automatically provided; brief film appearance limits physical feat claims."
+            ],
+            "sources": [
+              {
+                "url": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY",
+                "supports": "Opening establishes 2029 human resistance and John Connor as its leader."
+              },
+              {
+                "url": "https://www.denofgeek.com/movies/the-brilliance-of-the-terminator-2-judgment-day-opening-sequence/",
+                "supports": "Discusses 2029 opening and future military leadership."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "tests": [
+            "kids false, mortal true",
+            "Final attrs bounded 1–99; leadership 95",
+            "One-form surge 100%, Enhanced label; no supernatural attack"
+          ]
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:John Connor (1991)",
+          "entry": {
+            "name": "John Connor (2029 Resistance Commander)",
+            "changes": {
+              "spd": 9,
+              "agi": 9,
+              "str": 32,
+              "siz": 34,
+              "lep": 8,
+              "end": 31,
+              "tch": 15,
+              "acc": 22,
+              "ref": 17,
+              "iq": 29,
+              "clu": 32,
+              "ldr": 57
+            },
+            "surgePower": 3.5,
+            "origin": "Terminator 2: Judgment Day (1991) · 2029 opening",
+            "continuity": "T2 film's future-war timeline",
+            "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:John Connor (1991)|John Connor (2029 Resistance Commander)",
+          "tag": "kids",
+          "decision": "no",
+          "reason": "2029 version is adult, unlike 1991 roster child.",
+          "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+        },
+        {
+          "key": "actionmovies:John Connor (1991)|John Connor (2029 Resistance Commander)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human resistance commander, not a Terminator.",
+          "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+        }
+      ]
+    },
+    {
+      "key": "actionmovies:John Wick",
+      "runtimeId": "actionmovies:john-wick",
+      "status": "new variant(s) recommended",
+      "continuity": "John Wick: Chapter 2 (2017), tailored ballistic suit",
+      "reason": "Explicit documented armor absent from the original 2014 baseline. Existing V2 wornArmor abstraction supports standard armor but is not literal bullet immunity; no new attack added.",
+      "sources": [
+        "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/",
+        "https://www.slashfilm.com/566482/john-wick-3-costume-designer-interview/"
+      ],
+      "forms": [
+        {
+          "catalog": {
+            "name": "Armored Suit John Wick",
+            "changes": {
+              "end": 2
+            },
+            "surgePower": 1.2,
+            "origin": "John Wick: Chapter 2 (2017) · tailored armored suit",
+            "continuity": "John Wick film series",
+            "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+          },
+          "classification": "Enhanced",
+          "odds": {
+            "conditionalOnSurge": 100,
+            "basis": "sole catalog form; modest positive explicit surgePower accounts for armor not reflected by attributes"
+          },
+          "attributeRationale": "Base assassin endurance86, accuracy99 and reflex98. Small endurance adjustment; protection primarily from existing V2 standard worn armor mechanic, not exaggerated durability or aim.",
+          "abilityRow": null,
+          "signatureDecision": "No new attack: existing gun-fu should be preserved via exact form-specific research proficiency, not an invented supernatural signature.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human in protective clothing.",
+              "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+            },
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Documented armored suit; owner ruling armor alone qualifies Tech Titans.",
+              "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:John Wick|Armored Suit John Wick",
+            "continuity": "John Wick: Chapter 2 (2017) · armored suit",
+            "summary": "John Wick wears a tailored ballistic-protective suit while retaining elite conventional combat skills.",
+            "formDifferences": "Armor protects covered areas against bullets; no new supernatural ability.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Master gun-fu (close-quarters firearm and martial arts integration)"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Armored suit with tactical ballistic lining"
+              ]
+            },
+            "weaknesses": [
+              "Exposed areas and transmitted impact remain vulnerable; armor is not immunity."
+            ],
+            "limitations": [
+              "Worn suit only. Existing standard armor abstraction gives a modest 0.07 physical guard, not universal projectile immunity."
+            ],
+            "sources": [
+              {
+                "url": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/",
+                "supports": "Costume designer explains tactical lining and use of suit jacket as ballistic shield."
+              },
+              {
+                "url": "https://www.slashfilm.com/566482/john-wick-3-costume-designer-interview/",
+                "supports": "Costume designer appeared as the tailor who supplies bulletproof suit in Chapter 2."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "proficiencyOverlay": {
+            "level": "master",
+            "technique": "Gun-fu (close-quarters firearm and martial arts integration)"
+          },
+          "tests": [
+            "V2 researchCombatOf exact form returns standard armor 0.07",
+            "Preserve reviewed main baseline master proficiency using form-specific overlay",
+            "Tech and mortal qualify; not a supernatural signature"
+          ]
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:John Wick",
+          "entry": {
+            "name": "Armored Suit John Wick",
+            "changes": {
+              "end": 2
+            },
+            "surgePower": 1.2,
+            "origin": "John Wick: Chapter 2 (2017) · tailored armored suit",
+            "continuity": "John Wick film series",
+            "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:John Wick|Armored Suit John Wick",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human in protective clothing.",
+          "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+        },
+        {
+          "key": "actionmovies:John Wick|Armored Suit John Wick",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Documented armored suit; owner ruling armor alone qualifies Tech Titans.",
+          "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
+        }
+      ]
+    }
+  ]
+}
