@@ -1,0 +1,2200 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F08",
+  "purpose": "Isolated research handoff; no runtime changes, no premature deployment.",
+  "validation": {
+    "executed": [
+      "Both branches roster and existing form checks",
+      "Frozen assignment exact keys, unique identities, valid attribute names and deltas, source claims and ability tuple shape",
+      "Odds ranking for completed form sets"
+    ],
+    "notExecuted": [
+      "Canonical augmented-roster validator, generated data, independent CI/browser checks"
+    ],
+    "notes": "Final research does not equal deployable. Unresolved forms and engine dependencies explicitly separated."
+  },
+  "records": [
+    {
+      "key": "dc:Static",
+      "runtimeId": "dc:static",
+      "status": "needs manual research",
+      "reason": "Pre-Big-Bang ordinary Virgil is distinct from current electromagnetism. Future Static is documented, including 2025–26 Q-Wave engineering; need separate issue-level evidence of changed personal powers rather than granting city infrastructure.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Virgil Hawkins (Before the Big Bang)",
+            "changes": {
+              "spd": -19,
+              "agi": -12,
+              "str": -6,
+              "end": -15,
+              "tch": -25,
+              "acc": -19,
+              "ref": -15,
+              "lep": -20
+            },
+            "surgePower": -6,
+            "origin": "Static Shock (2000) origin; Milestone Static origin",
+            "continuity": "DC / animated same-character origin; before gas exposure",
+            "source": "https://www.dc.com/tv/static-shock-2000-2004"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human before mutation.",
+              "source": "https://www.dc.com/tv/static-shock-2000-2004"
+            },
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "No electromagnetic power before gas.",
+              "source": "https://www.dc.com/tv/static-shock-2000-2004"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No powered disc before mutation.",
+              "source": "https://www.dc.com/characters/static"
+            },
+            {
+              "tag": "kids",
+              "decision": "yes",
+              "reason": "High-school freshman.",
+              "source": "https://www.dc.com/tv/static-shock-2000-2004"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Static|Virgil Hawkins (Before the Big Bang)",
+            "continuity": "DC / animated same-character origin; before gas exposure",
+            "summary": "Ordinary teen before electromagnetic mutation.",
+            "formDifferences": "Ordinary teen before electromagnetic mutation.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary physical action"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Human body"
+              ]
+            },
+            "weaknesses": [
+              "No powered defense or mobility"
+            ],
+            "limitations": [
+              "No electromagnetism, force fields, powered disc or flight."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/tv/static-shock-2000-2004",
+                "supports": "Ordinary high-school student gains electromagnetic powers only after gas exposure."
+              },
+              {
+                "url": "https://www.dc.com/characters/static",
+                "supports": "Publisher identifies later electricity, force fields and static saucers."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base strength58→52/end80→65/accuracy96→77; retain IQ88, remove power-derived combat performance.",
+          "integrationBlockers": [
+            "active-form-body-and-traits",
+            "active-form-ability-suppression"
+          ],
+          "rationale": "Base strength58→52/end80→65/accuracy96→77; retain IQ88, remove power-derived combat performance.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Future Static (Batman Beyond / Batman/Static: Beyond)",
+          "sources": [
+            {
+              "url": "https://www.dc.com/graphic-novels/batman-static-beyond-2025/batman-static-beyond",
+              "supports": "Future Virgil invents Q-Wave Energy Grid."
+            },
+            {
+              "url": "https://www.dc.com/blog/2026-08-07/the-fight-against-crime-grows-up-in-batman-static-beyond",
+              "supports": "Future research into Q-Juice."
+            },
+            {
+              "url": "https://www.dc.com/blog/2021/06/16/five-shocking-static-facts-you-should-know",
+              "supports": "Animated future Static is also documented."
+            }
+          ],
+          "reason": "Different future continuities; determine personal power changes, age and career effects, not city-grid power as innate."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Static",
+          "entry": {
+            "name": "Virgil Hawkins (Before the Big Bang)",
+            "changes": {
+              "spd": -19,
+              "agi": -12,
+              "str": -6,
+              "end": -15,
+              "tch": -25,
+              "acc": -19,
+              "ref": -15,
+              "lep": -20
+            },
+            "surgePower": -6,
+            "origin": "Static Shock (2000) origin; Milestone Static origin",
+            "continuity": "DC / animated same-character origin; before gas exposure",
+            "source": "https://www.dc.com/tv/static-shock-2000-2004"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Static|Virgil Hawkins (Before the Big Bang)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human before mutation.",
+          "source": "https://www.dc.com/tv/static-shock-2000-2004"
+        },
+        {
+          "key": "dc:Static|Virgil Hawkins (Before the Big Bang)",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "No electromagnetic power before gas.",
+          "source": "https://www.dc.com/tv/static-shock-2000-2004"
+        },
+        {
+          "key": "dc:Static|Virgil Hawkins (Before the Big Bang)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No powered disc before mutation.",
+          "source": "https://www.dc.com/characters/static"
+        },
+        {
+          "key": "dc:Static|Virgil Hawkins (Before the Big Bang)",
+          "tag": "kids",
+          "decision": "yes",
+          "reason": "High-school freshman.",
+          "source": "https://www.dc.com/tv/static-shock-2000-2004"
+        }
+      ]
+    },
+    {
+      "key": "dc:Superman",
+      "runtimeId": "dc:superman",
+      "status": "needs manual research",
+      "reason": "Current catalog already has Prime One Million, Kingdom Come, Blue, Red and Doomed; base covers ordinary yellow-sun powers. Red-sun loss is documented distinct. Cosmic Armor is explicitly Kal-El/Ultraman fusion in a separate construct; reject under same-identity rule unless owner permits fusions. Further major alternate same-identity forms require source-specific audit, not conflating descendants, Superboy-Prime or unrelated Kryptonians.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Red-Sun Superman",
+            "changes": {
+              "spd": -36,
+              "agi": -22,
+              "str": -28,
+              "end": -29,
+              "tch": -12,
+              "acc": -12,
+              "ref": -25,
+              "lep": -45
+            },
+            "surgePower": -9,
+            "origin": "Infinite Crisis #7 (2006); red-sun depowerment",
+            "continuity": "DC Comics, Kal-El under red solar radiation",
+            "source": "https://www.dc.com/blog/2025/07/17/only-human-eight-times-superman-lost-his-powers"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Red sun removes solar-powered flight.",
+              "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Publisher describes powerless Kryptonian as ordinary person under red sun.",
+              "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "Solar-powered body abilities absent.",
+              "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Superman|Red-Sun Superman",
+            "continuity": "DC Comics, Kal-El under red solar radiation",
+            "summary": "Superman without yellow-sun abilities.",
+            "formDifferences": "Superman without yellow-sun abilities.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conventional learned physical skill"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary Kryptonian under red sun"
+              ]
+            },
+            "weaknesses": [
+              "Loss of superstrength, flight, heat vision and invulnerability"
+            ],
+            "limitations": [
+              "No automatic solar recharge mid-surge; no power-derived Apex defense."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2025/07/17/only-human-eight-times-superman-lost-his-powers",
+                "supports": "Red sun depowers Superman, including Infinite Crisis #7."
+              },
+              {
+                "url": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld",
+                "supports": "Kryptonians powerless under red sun."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Human-scale physical targets, preserve leadership99 and learned experience; depowerment not identity replacement.",
+          "integrationBlockers": [
+            "active-form-body-and-traits",
+            "active-form-ability-suppression"
+          ],
+          "rationale": "Human-scale physical targets, preserve leadership99 and learned experience; depowerment not identity replacement.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Sixth-Dimension Sun-Dipped Superman",
+            "changes": {
+              "str": 0,
+              "end": 0,
+              "spd": 0,
+              "tch": 4,
+              "clu": 4
+            },
+            "surgePower": 8.5,
+            "origin": "Justice League #25 (2019) · World Forger confrontation",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/justice-league-2018/justice-league-25"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Superman",
+            "Sixth-Dimension Sun-Dipped Superman",
+            "Sun-Dipped Solar Strike",
+            "cosmic,melee",
+            "melee",
+            "magic",
+            5,
+            "unbreakable",
+            "Temporary overcharge; no universal reality control or assumption of infinite power."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [],
+          "researchRecord": {
+            "id": "dc:Superman|Sixth-Dimension Sun-Dipped Superman",
+            "continuity": "DC Prime Earth",
+            "summary": "Temporarily solar-overcharged Superman faces World Forger.",
+            "formDifferences": "Temporarily solar-overcharged Superman faces World Forger.",
+            "offense": {
+              "domains": [
+                "cosmic",
+                "physical"
+              ],
+              "techniques": [
+                "Solar-empowered punches"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Solar-empowered body"
+              ]
+            },
+            "weaknesses": [
+              "Solar dependence, magic susceptibility remains"
+            ],
+            "limitations": [
+              "Temporary overcharge; no universal reality control or assumption of infinite power."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/justice-league-2018/justice-league-25",
+                "supports": "Publisher anchors World Forger confrontation."
+              },
+              {
+                "url": "https://www.dc.com/blog/2025/06/11/superman-the-solar-battery",
+                "supports": "Solar charging mechanics and empowerment history."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base stats near cap; explicit power rank reflects temporary state, not numerical strength inflation.",
+          "integrationBlockers": [
+            "apex-tier-and-feat-review"
+          ],
+          "rationale": "Base stats near cap; explicit power rank reflects temporary state, not numerical strength inflation.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Superman Prime One Million",
+          "note": "Preserve existing catalog and reviewed profile; include in final odds and check exact active-form eligibility."
+        },
+        {
+          "name": "Kingdom Come Superman",
+          "note": "Preserve existing catalog and reviewed profile; include in final odds and check exact active-form eligibility."
+        },
+        {
+          "name": "Superman Blue",
+          "note": "Preserve existing catalog and reviewed profile; include in final odds and check exact active-form eligibility."
+        },
+        {
+          "name": "Superman Red",
+          "note": "Preserve existing catalog and reviewed profile; include in final odds and check exact active-form eligibility."
+        },
+        {
+          "name": "Superman Doomed",
+          "note": "Preserve existing catalog and reviewed profile; include in final odds and check exact active-form eligibility."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Sword of Superman, Strange Visitor, Warworld depowered gladiator and early Golden Age era",
+          "reason": "Need direct issue-specific feats and identity continuity, especially whether red-sun loss and other depower states materially differ. No fabricated exhaustive coverage."
+        },
+        {
+          "candidate": "Cosmic Armor Superman",
+          "source": "https://www.slashfilm.com/2047703/cosmic-armor-superman-dc-strongest-version-explained/",
+          "reason": "Rejected as single-identity form: fusion of Superman and Ultraman into Thought Robot."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression",
+        "apex-tier-and-feat-review"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Superman",
+          "entry": {
+            "name": "Red-Sun Superman",
+            "changes": {
+              "spd": -36,
+              "agi": -22,
+              "str": -28,
+              "end": -29,
+              "tch": -12,
+              "acc": -12,
+              "ref": -25,
+              "lep": -45
+            },
+            "surgePower": -9,
+            "origin": "Infinite Crisis #7 (2006); red-sun depowerment",
+            "continuity": "DC Comics, Kal-El under red solar radiation",
+            "source": "https://www.dc.com/blog/2025/07/17/only-human-eight-times-superman-lost-his-powers"
+          }
+        },
+        {
+          "key": "dc:Superman",
+          "entry": {
+            "name": "Sixth-Dimension Sun-Dipped Superman",
+            "changes": {
+              "str": 0,
+              "end": 0,
+              "spd": 0,
+              "tch": 4,
+              "clu": 4
+            },
+            "surgePower": 8.5,
+            "origin": "Justice League #25 (2019) · World Forger confrontation",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/justice-league-2018/justice-league-25"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Superman",
+          "Sixth-Dimension Sun-Dipped Superman",
+          "Sun-Dipped Solar Strike",
+          "cosmic,melee",
+          "melee",
+          "magic",
+          5,
+          "unbreakable",
+          "Temporary overcharge; no universal reality control or assumption of infinite power."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Superman|Red-Sun Superman",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Red sun removes solar-powered flight.",
+          "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+        },
+        {
+          "key": "dc:Superman|Red-Sun Superman",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Publisher describes powerless Kryptonian as ordinary person under red sun.",
+          "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+        },
+        {
+          "key": "dc:Superman|Red-Sun Superman",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "Solar-powered body abilities absent.",
+          "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+        }
+      ]
+    },
+    {
+      "key": "dc:The Atom (Ray Palmer)",
+      "runtimeId": "dc:the-atom-ray-palmer",
+      "status": "needs manual research",
+      "reason": "Sword of the Atom size-locked warrior and temporary Indigo deputy are distinct. Ryan Choi and other Atoms excluded; ordinary shrinking is already baseline, not a separate form. Need exact full inventory of Indigo-ring limits and other major age/size-altering story states.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Sword of the Atom Ray Palmer",
+            "changes": {
+              "siz": -35,
+              "tch": 10,
+              "str": -7,
+              "acc": -7,
+              "ldr": 6
+            },
+            "surgePower": -0.4,
+            "origin": "Sword of the Atom #1–4 (1983) · six-inch jungle exile",
+            "continuity": "DC Pre-Crisis",
+            "source": "https://dc.fandom.com/wiki/Sword_of_the_Atom_Vol_1_1"
+          },
+          "classification": "Lateral",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Six-inch fixed height.",
+              "source": "https://dc.fandom.com/wiki/Sword_of_the_Atom_Vol_1_1"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:The Atom (Ray Palmer)|Sword of the Atom Ray Palmer",
+            "continuity": "DC Pre-Crisis",
+            "summary": "Ray trapped in six-inch body and adapting as jungle warrior.",
+            "formDifferences": "Ray trapped in six-inch body and adapting as jungle warrior.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Sword combat at miniature scale"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Small target profile"
+              ]
+            },
+            "weaknesses": [
+              "Cannot change size or weight at will"
+            ],
+            "limitations": [
+              "No unrestricted subatomic travel, growing or shrinking while controls short-circuited."
+            ],
+            "sources": [
+              {
+                "url": "https://dc.fandom.com/wiki/Sword_of_the_Atom_Vol_1_1",
+                "supports": "Malfunctioning size controls strand Ray at six inches."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Size reduced sharply; sword and leadership trade-off; no claim miniature strength is superhuman.",
+          "integrationBlockers": [
+            "fixed-miniature-size-and-ability-suppression"
+          ],
+          "rationale": "Size reduced sharply; sword and leadership trade-off; no claim miniature strength is superhuman.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Indigo Lantern Atom",
+            "changes": {
+              "tch": 13,
+              "end": 10,
+              "ref": 5,
+              "acc": 5
+            },
+            "surgePower": 3.8,
+            "origin": "Blackest Night #6 (2009); The Atom and Hawkman #46 (2010)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/705428/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:The Atom (Ray Palmer)",
+            "Indigo Lantern Atom",
+            "Indigo Energy",
+            "energy",
+            "energy",
+            "",
+            3,
+            "unbreakable",
+            "Do not copy every opponent's powers; only demonstrated ring spectrum conditions."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Power ring and Atom equipment.",
+              "source": "https://www.comics.org/issue/705428/"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:The Atom (Ray Palmer)|Indigo Lantern Atom",
+            "continuity": "DC Post-Crisis",
+            "summary": "Ray temporarily wielding Indigo Power Ring.",
+            "formDifferences": "Ray temporarily wielding Indigo Power Ring.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Indigo light and ring-dependent powers"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring energy protection"
+              ]
+            },
+            "weaknesses": [
+              "Ring and proximity dependence"
+            ],
+            "limitations": [
+              "Do not copy every opponent's powers; only demonstrated ring spectrum conditions."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comics.org/issue/705428/",
+                "supports": "Index identifies Ray as Indigo Tribe member."
+              },
+              {
+                "url": "https://www.writeups.org/atom-ray-palmer-dc-comics-jla-2/",
+                "supports": "Temporary Indigo ring and conditional duplication of nearby rings."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "nearby-ring-copy-condition"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Other major Ray Palmer alternate states",
+          "reason": "Verify Teen Titans de-aged Ray and exact scope of Indigo teleportation in issue-level evidence."
+        }
+      ],
+      "integrationBlockers": [
+        "fixed-miniature-size-and-ability-suppression",
+        "nearby-ring-copy-condition"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:The Atom (Ray Palmer)",
+          "entry": {
+            "name": "Sword of the Atom Ray Palmer",
+            "changes": {
+              "siz": -35,
+              "tch": 10,
+              "str": -7,
+              "acc": -7,
+              "ldr": 6
+            },
+            "surgePower": -0.4,
+            "origin": "Sword of the Atom #1–4 (1983) · six-inch jungle exile",
+            "continuity": "DC Pre-Crisis",
+            "source": "https://dc.fandom.com/wiki/Sword_of_the_Atom_Vol_1_1"
+          }
+        },
+        {
+          "key": "dc:The Atom (Ray Palmer)",
+          "entry": {
+            "name": "Indigo Lantern Atom",
+            "changes": {
+              "tch": 13,
+              "end": 10,
+              "ref": 5,
+              "acc": 5
+            },
+            "surgePower": 3.8,
+            "origin": "Blackest Night #6 (2009); The Atom and Hawkman #46 (2010)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/705428/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:The Atom (Ray Palmer)",
+          "Indigo Lantern Atom",
+          "Indigo Energy",
+          "energy",
+          "energy",
+          "",
+          3,
+          "unbreakable",
+          "Do not copy every opponent's powers; only demonstrated ring spectrum conditions."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:The Atom (Ray Palmer)|Sword of the Atom Ray Palmer",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Six-inch fixed height.",
+          "source": "https://dc.fandom.com/wiki/Sword_of_the_Atom_Vol_1_1"
+        },
+        {
+          "key": "dc:The Atom (Ray Palmer)|Indigo Lantern Atom",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Power ring and Atom equipment.",
+          "source": "https://www.comics.org/issue/705428/"
+        }
+      ]
+    },
+    {
+      "key": "dc:The Spectre",
+      "runtimeId": "dc:the-spectre",
+      "status": "needs manual research",
+      "reason": "The roster is divine vengeance entity, not one particular host. Unhosted Day of Vengeance state is documented, and host-specific Crispus Allen/Jim Corrigan require material distinction rather than mere host labels. Hal Jordan's Spectre already belongs to Hal's catalog; do not duplicate without policy for entity-vs-host variants.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Unhosted Spectre (Day of Vengeance)",
+            "changes": {
+              "tch": 1,
+              "iq": -4,
+              "clu": -20,
+              "ldr": -10
+            },
+            "surgePower": 5,
+            "origin": "Day of Vengeance #1–6 (2005)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:The Spectre",
+            "Unhosted Spectre (Day of Vengeance)",
+            "Unrestrained Vengeance",
+            "magic,cosmic",
+            "",
+            "",
+            5,
+            "chaos",
+            "Not blanket immunity to all magic or automatic elimination of casters; no claim independent of divine mission."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "yes",
+              "reason": "Direct supernatural interaction with magic.",
+              "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Unhosted spirit of vengeance.",
+              "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:The Spectre|Unhosted Spectre (Day of Vengeance)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Divine vengeance without human restraint.",
+            "formDifferences": "Divine vengeance without human restraint.",
+            "offense": {
+              "domains": [
+                "magic",
+                "cosmic"
+              ],
+              "techniques": [
+                "Large-scale destruction of magic sources"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Supernatural spirit body"
+              ]
+            },
+            "weaknesses": [
+              "Susceptible to manipulation without a human moral anchor"
+            ],
+            "limitations": [
+              "Not blanket immunity to all magic or automatic elimination of casters; no claim independent of divine mission."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1",
+                "supports": "Publisher explicitly describes unhosted Spectre destroying magic sources across DCU."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "divine-mission-and-apex-review"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Host-specific Crispus Allen and Jim Corrigan; Asmodel takeover",
+          "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1",
+          "reason": "Confirm concrete capability differences and avoid treating a separate host as same roster identity merely by name."
+        }
+      ],
+      "integrationBlockers": [
+        "divine-mission-and-apex-review"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:The Spectre",
+          "entry": {
+            "name": "Unhosted Spectre (Day of Vengeance)",
+            "changes": {
+              "tch": 1,
+              "iq": -4,
+              "clu": -20,
+              "ldr": -10
+            },
+            "surgePower": 5,
+            "origin": "Day of Vengeance #1–6 (2005)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:The Spectre",
+          "Unhosted Spectre (Day of Vengeance)",
+          "Unrestrained Vengeance",
+          "magic,cosmic",
+          "",
+          "",
+          5,
+          "chaos",
+          "Not blanket immunity to all magic or automatic elimination of casters; no claim independent of divine mission."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:The Spectre|Unhosted Spectre (Day of Vengeance)",
+          "tag": "magic",
+          "decision": "yes",
+          "reason": "Direct supernatural interaction with magic.",
+          "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+        },
+        {
+          "key": "dc:The Spectre|Unhosted Spectre (Day of Vengeance)",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Unhosted spirit of vengeance.",
+          "source": "https://www.dc.com/comics/infinite-crisis-aftermath-the-spectre-2006/infinite-crisis-aftermath-the-spectre-1"
+        }
+      ]
+    },
+    {
+      "key": "dc:Vixen",
+      "runtimeId": "dc:vixen",
+      "status": "new variant(s) recommended",
+      "reason": "Ordinary Tantu Totem animal powers and using them without the physical necklace are already baseline. Anansi-induced metahuman copying replaces ordinary animal mechanism; major distinct but engine cannot represent conditional copy by arbitrary opponents.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Anansi-Altered Power-Mimic Vixen",
+            "changes": {
+              "tch": 9,
+              "iq": 4,
+              "acc": 3,
+              "clu": -5
+            },
+            "surgePower": 3,
+            "origin": "Justice League of America #24–26 (2008)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/justice-league-of-america-2006/justice-league-of-america-25"
+          },
+          "classification": "Enhanced",
+          "abilityRow": null,
+          "signatureDecision": "No typed damage surrogate for copying; resolve actual compatible-target rule before integration.",
+          "eligibility": [],
+          "researchRecord": {
+            "id": "dc:Vixen|Anansi-Altered Power-Mimic Vixen",
+            "continuity": "DC Post-Crisis",
+            "summary": "Vixen copies nearby superhuman abilities instead of ordinary animal traits.",
+            "formDifferences": "Vixen copies nearby superhuman abilities instead of ordinary animal traits.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conditional nearby-metahuman power borrowing"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Depends on actually available borrowed powers"
+              ]
+            },
+            "weaknesses": [
+              "No nearby compatible powers; Anansi restoration ends form"
+            ],
+            "limitations": [
+              "No universal permanent power copying, no inherited animal abilities unless supported."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/justice-league-of-america-2006/justice-league-of-america-25",
+                "supports": "Publisher confirms Anansi changes Vixen and Animal Man's powers."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Vixen_%28character%29",
+                "supports": "Vixen draws abilities of those nearby instead of animals."
+              },
+              {
+                "url": "https://comicvine.gamespot.com/vixen/4005-2551/",
+                "supports": "Temporary metahuman mimicry ends."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "conditional-nearby-power-copy",
+            "active-form-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Existing power-sorted odds table, near-tie averaging."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "conditional-nearby-power-copy",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Vixen",
+          "entry": {
+            "name": "Anansi-Altered Power-Mimic Vixen",
+            "changes": {
+              "tch": 9,
+              "iq": 4,
+              "acc": 3,
+              "clu": -5
+            },
+            "surgePower": 3,
+            "origin": "Justice League of America #24–26 (2008)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/justice-league-of-america-2006/justice-league-of-america-25"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "dc:Zoom (Hunter Zolomon)",
+      "runtimeId": "dc:zoom-hunter-zolomon",
+      "status": "needs manual research",
+      "reason": "Baseline is time-relative speed, not Eobard's Negative Speed Force. Pre-accident profiler and documented multi-Force states are distinct; CW Hunter is a same-name alternate continuity whose Black Flash transformation needs separate issue/episode-level review.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Hunter Zolomon (Pre-Accident Profiler)",
+            "changes": {
+              "spd": -45,
+              "agi": -25,
+              "str": -19,
+              "lep": -28,
+              "end": -20,
+              "tch": -12,
+              "ref": -35
+            },
+            "surgePower": -9,
+            "origin": "The Flash #196–197 (2003) origin · before Cosmic Treadmill accident",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/zoom"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human before power acquisition.",
+              "source": "https://www.dc.com/characters/zoom"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Zoom (Hunter Zolomon)|Hunter Zolomon (Pre-Accident Profiler)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Hunter before relative-time powers.",
+            "formDifferences": "Hunter before relative-time powers.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conventional human skills and profiling"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Human vulnerability"
+              ]
+            },
+            "weaknesses": [
+              "No time acceleration or enhanced combat speed"
+            ],
+            "limitations": [
+              "No speed or time-force powers before accident."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/zoom",
+                "supports": "Hunter gains perceived super-speed through time alteration after tragedy."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Hunter_Zolomon_%28New_Earth%29",
+                "supports": "Pre-power criminal profiler and later time manipulation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "active-form-body-and-traits",
+            "active-form-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Flash War Zoom (Strength and Sage Forces)",
+            "changes": {
+              "str": 9,
+              "tch": 7,
+              "iq": 6,
+              "end": 5
+            },
+            "surgePower": 5,
+            "origin": "The Flash #50 (2018)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/the-flash-2016/the-flash-50"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Zoom (Hunter Zolomon)",
+            "Flash War Zoom (Strength and Sage Forces)",
+            "Strength and Sage Force Strike",
+            "time,melee,psychic",
+            "",
+            "",
+            4,
+            "chaos",
+            "Specific Flash War state; no Still Force or fully mastered Forever Force yet."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "psychic",
+              "decision": "yes",
+              "reason": "Sage Force mental power documented.",
+              "source": "https://www.dc.com/blog/2023/04/11/the-speed-force-explained"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Zoom (Hunter Zolomon)|Flash War Zoom (Strength and Sage Forces)",
+            "continuity": "DC Prime Earth",
+            "summary": "Zoom gains Strength/Sage and Speed Force access beyond baseline relative-time effect.",
+            "formDifferences": "Zoom gains Strength/Sage and Speed Force access beyond baseline relative-time effect.",
+            "offense": {
+              "domains": [
+                "time",
+                "physical",
+                "psychic"
+              ],
+              "techniques": [
+                "Strength-enhanced physical strikes",
+                "Sage Force mental effects"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Force-enhanced physical resilience"
+              ]
+            },
+            "weaknesses": [
+              "Not all four Forces yet; opposed by Barry and Wally"
+            ],
+            "limitations": [
+              "Specific Flash War state; no Still Force or fully mastered Forever Force yet."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/the-flash-2016/the-flash-50",
+                "supports": "Publisher confirms two new powers adapted against Barry and Wally."
+              },
+              {
+                "url": "https://dccomicsnews.com/2018/07/12/review-the-flash-50/",
+                "supports": "Identifies Strength and Sage Forces in addition to Speed Force."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "All-Forces Forever Force Zoom",
+            "changes": {
+              "str": 10,
+              "tch": 10,
+              "iq": 7,
+              "end": 8
+            },
+            "surgePower": 9,
+            "origin": "The Flash #80–81 (2019) · Death and the Speed Force",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Hunter_Zolomon_%28Prime_Earth%29"
+          },
+          "classification": "God-tier",
+          "abilityRow": [
+            "dc:Zoom (Hunter Zolomon)",
+            "All-Forces Forever Force Zoom",
+            "Forever Force Assault",
+            "time,cosmic",
+            "",
+            "",
+            5,
+            "chaos",
+            "No automatic time erasure or omnipotence; exact cosmic scaling reviewed separately."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [],
+          "researchRecord": {
+            "id": "dc:Zoom (Hunter Zolomon)|All-Forces Forever Force Zoom",
+            "continuity": "DC Prime Earth",
+            "summary": "Fully empowered multi-Force Hunter.",
+            "formDifferences": "Fully empowered multi-Force Hunter.",
+            "offense": {
+              "domains": [
+                "time",
+                "cosmic"
+              ],
+              "techniques": [
+                "Time alteration and combined Forces"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Force-enhanced physical capabilities"
+              ]
+            },
+            "weaknesses": [
+              "Black Flash pursues him; force-dependent state"
+            ],
+            "limitations": [
+              "No automatic time erasure or omnipotence; exact cosmic scaling reviewed separately."
+            ],
+            "sources": [
+              {
+                "url": "https://dc.fandom.com/wiki/Hunter_Zolomon_%28Prime_Earth%29",
+                "supports": "Acquires all four Forces and stronger direct access to Forever Force."
+              },
+              {
+                "url": "https://speedforce.org/2019/10/death-and-the-speed-force-part-five-review-of-the-flash-80/",
+                "supports": "Describes acquiring Forces and attracting Black Flash."
+              },
+              {
+                "url": "https://www.dc.com/comics/the-flash-2016/the-flash-81",
+                "supports": "Confrontation involving death and saving Speed Force."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "apex-tier-and-feat-review"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Arrowverse Hunter Zolomon / Black Flash",
+          "source": "https://dc.fandom.com/wiki/Hunter_Zolomon_%28Arrowverse%3A_Earth-2%29",
+          "reason": "Verify transformation episode, distinct speed mechanics and limits rather than importing Black Flash as universal death touch."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression",
+        "apex-tier-and-feat-review"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Zoom (Hunter Zolomon)",
+          "entry": {
+            "name": "Hunter Zolomon (Pre-Accident Profiler)",
+            "changes": {
+              "spd": -45,
+              "agi": -25,
+              "str": -19,
+              "lep": -28,
+              "end": -20,
+              "tch": -12,
+              "ref": -35
+            },
+            "surgePower": -9,
+            "origin": "The Flash #196–197 (2003) origin · before Cosmic Treadmill accident",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/zoom"
+          }
+        },
+        {
+          "key": "dc:Zoom (Hunter Zolomon)",
+          "entry": {
+            "name": "Flash War Zoom (Strength and Sage Forces)",
+            "changes": {
+              "str": 9,
+              "tch": 7,
+              "iq": 6,
+              "end": 5
+            },
+            "surgePower": 5,
+            "origin": "The Flash #50 (2018)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/comics/the-flash-2016/the-flash-50"
+          }
+        },
+        {
+          "key": "dc:Zoom (Hunter Zolomon)",
+          "entry": {
+            "name": "All-Forces Forever Force Zoom",
+            "changes": {
+              "str": 10,
+              "tch": 10,
+              "iq": 7,
+              "end": 8
+            },
+            "surgePower": 9,
+            "origin": "The Flash #80–81 (2019) · Death and the Speed Force",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Hunter_Zolomon_%28Prime_Earth%29"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Zoom (Hunter Zolomon)",
+          "Flash War Zoom (Strength and Sage Forces)",
+          "Strength and Sage Force Strike",
+          "time,melee,psychic",
+          "",
+          "",
+          4,
+          "chaos",
+          "Specific Flash War state; no Still Force or fully mastered Forever Force yet."
+        ],
+        [
+          "dc:Zoom (Hunter Zolomon)",
+          "All-Forces Forever Force Zoom",
+          "Forever Force Assault",
+          "time,cosmic",
+          "",
+          "",
+          5,
+          "chaos",
+          "No automatic time erasure or omnipotence; exact cosmic scaling reviewed separately."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Zoom (Hunter Zolomon)|Hunter Zolomon (Pre-Accident Profiler)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human before power acquisition.",
+          "source": "https://www.dc.com/characters/zoom"
+        },
+        {
+          "key": "dc:Zoom (Hunter Zolomon)|Flash War Zoom (Strength and Sage Forces)",
+          "tag": "psychic",
+          "decision": "yes",
+          "reason": "Sage Force mental power documented.",
+          "source": "https://www.dc.com/blog/2023/04/11/the-speed-force-explained"
+        }
+      ]
+    },
+    {
+      "key": "games:Altaïr",
+      "runtimeId": "games:altair",
+      "status": "new variant(s) recommended",
+      "reason": "Current base original master Assassin. Revelations explicitly depicts aging loss of mobility and Apple use in Passing the Torch; distinguish one earlier aged Mentor/Hidden Gun stage and later Apple artifact stage. Do not grant Al Mualim's illusions indiscriminately to Altaïr. No alternate Ezio identity.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Aged Mentor Altaïr",
+            "changes": {
+              "spd": -15,
+              "agi": -22,
+              "str": -12,
+              "end": -15,
+              "lep": -35,
+              "tch": 0,
+              "acc": 8,
+              "iq": 8,
+              "ldr": 10
+            },
+            "surgePower": -2,
+            "origin": "Assassin's Creed: Revelations (2011) · The Mentor's Return (1247)",
+            "continuity": "Assassin's Creed game canon",
+            "source": "https://www.trueachievements.com/game/assassins-creed-the-ezio-collection/walkthrough/14"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human Assassin.",
+              "source": "https://primagames.com/eguides/assassins-creed-revelations-eguide/essentials/extras/story-recap-glossary"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Altaïr|Aged Mentor Altaïr",
+            "continuity": "Assassin's Creed game canon",
+            "summary": "Aged Mentor trades field mobility for experience and different weapon.",
+            "formDifferences": "Aged Mentor trades field mobility for experience and different weapon.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Hidden Gun and experienced combat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Conventional defense"
+              ]
+            },
+            "weaknesses": [
+              "Age-related movement limits; ordinary human injury"
+            ],
+            "limitations": [
+              "No automatic Brotherhood support or modern equipment."
+            ],
+            "sources": [
+              {
+                "url": "https://www.trueachievements.com/game/assassins-creed-the-ezio-collection/walkthrough/14",
+                "supports": "Older Altaïr is slower and movement is limited."
+              },
+              {
+                "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed%3A_Revelations",
+                "supports": "Uses crafted Hidden Gun in Mentor's Return."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base agi95→73/lep86→51; IQ88→96/leadership84→94. Preserve skill, reduced mobility.",
+          "proficiencyOverlay": {
+            "level": "master",
+            "technique": "Assassin combat and Hidden Gun"
+          },
+          "rationale": "Base agi95→73/lep86→51; IQ88→96/leadership84→94. Preserve skill, reduced mobility.",
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Existing power-sorted odds table, near-tie averaging."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Apple of Eden Altaïr (Passing the Torch)",
+            "changes": {
+              "spd": -25,
+              "agi": -30,
+              "str": -20,
+              "end": -20,
+              "lep": -50,
+              "tch": 7,
+              "acc": 8,
+              "iq": 10,
+              "ldr": 12
+            },
+            "surgePower": 2,
+            "origin": "Assassin's Creed: Revelations · Passing the Torch (1257)",
+            "continuity": "Assassin's Creed game canon",
+            "source": "https://www.gamerguides.com/assassins-creed-revelations/guide/primary-memories/sequence-7-underworld/memory-7-passing-the-torch"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Altaïr",
+            "Apple of Eden Altaïr (Passing the Torch)",
+            "Apple of Eden Discharge",
+            "energy",
+            "",
+            "",
+            3,
+            "chaos",
+            "Only Altaïr's depicted charged artifact use; no automatic Al Mualim illusions or universal mind control."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "First Civilization technological artifact.",
+              "source": "https://primagames.com/eguides/assassins-creed-revelations-eguide/essentials/extras/story-recap-glossary"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Altaïr|Apple of Eden Altaïr (Passing the Torch)",
+            "continuity": "Assassin's Creed game canon",
+            "summary": "Elder Altaïr using documented First Civilization artifact.",
+            "formDifferences": "Elder Altaïr using documented First Civilization artifact.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Charged Apple of Eden attack"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Artifact-dependent offensive protection"
+              ]
+            },
+            "weaknesses": [
+              "Very limited physical mobility; Apple dependency"
+            ],
+            "limitations": [
+              "Only Altaïr's depicted charged artifact use; no automatic Al Mualim illusions or universal mind control."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamerguides.com/assassins-creed-revelations/guide/primary-memories/sequence-7-underworld/memory-7-passing-the-torch",
+                "supports": "Player uses Apple against attackers while aged movement is slow."
+              },
+              {
+                "url": "https://primagames.com/eguides/assassins-creed-revelations-eguide/essentials/extras/story-recap-glossary",
+                "supports": "Altaïr studies and ultimately entombs Apple."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Elder physical decline offset by documented artifact and intellectual experience; explicit positive power trade-off.",
+          "rationale": "Elder physical decline offset by documented artifact and intellectual experience; explicit positive power trade-off.",
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Existing power-sorted odds table, near-tie averaging."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Altaïr",
+          "entry": {
+            "name": "Aged Mentor Altaïr",
+            "changes": {
+              "spd": -15,
+              "agi": -22,
+              "str": -12,
+              "end": -15,
+              "lep": -35,
+              "tch": 0,
+              "acc": 8,
+              "iq": 8,
+              "ldr": 10
+            },
+            "surgePower": -2,
+            "origin": "Assassin's Creed: Revelations (2011) · The Mentor's Return (1247)",
+            "continuity": "Assassin's Creed game canon",
+            "source": "https://www.trueachievements.com/game/assassins-creed-the-ezio-collection/walkthrough/14"
+          }
+        },
+        {
+          "key": "games:Altaïr",
+          "entry": {
+            "name": "Apple of Eden Altaïr (Passing the Torch)",
+            "changes": {
+              "spd": -25,
+              "agi": -30,
+              "str": -20,
+              "end": -20,
+              "lep": -50,
+              "tch": 7,
+              "acc": 8,
+              "iq": 10,
+              "ldr": 12
+            },
+            "surgePower": 2,
+            "origin": "Assassin's Creed: Revelations · Passing the Torch (1257)",
+            "continuity": "Assassin's Creed game canon",
+            "source": "https://www.gamerguides.com/assassins-creed-revelations/guide/primary-memories/sequence-7-underworld/memory-7-passing-the-torch"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Altaïr",
+          "Apple of Eden Altaïr (Passing the Torch)",
+          "Apple of Eden Discharge",
+          "energy",
+          "",
+          "",
+          3,
+          "chaos",
+          "Only Altaïr's depicted charged artifact use; no automatic Al Mualim illusions or universal mind control."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Altaïr|Aged Mentor Altaïr",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human Assassin.",
+          "source": "https://primagames.com/eguides/assassins-creed-revelations-eguide/essentials/extras/story-recap-glossary"
+        },
+        {
+          "key": "games:Altaïr|Apple of Eden Altaïr (Passing the Torch)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "First Civilization technological artifact.",
+          "source": "https://primagames.com/eguides/assassins-creed-revelations-eguide/essentials/extras/story-recap-glossary"
+        }
+      ]
+    },
+    {
+      "key": "games:Arbiter",
+      "runtimeId": "games:arbiter",
+      "status": "needs manual research",
+      "reason": "Thel 'Vadam is current identity; Ripa 'Moramee and other Arbiters are distinct. Earlier Supreme Commander and later Kaidon are documented career stages; current baseline leadership88 and energy shield already encompass experienced warrior. Only materially different armor/loadout stage qualifies, not commander title alone.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Supreme Commander Thel 'Vadam",
+            "changes": {
+              "tch": 4,
+              "ldr": 8,
+              "end": 3,
+              "iq": 2,
+              "clu": -3
+            },
+            "surgePower": 1.2,
+            "origin": "Halo: Combat Evolved era (2552) · pre-Arbiter Covenant commander",
+            "continuity": "Halo game/book continuity",
+            "source": "https://www.halopedia.org/Arbiter_%28character%29"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Arbiter",
+            "Supreme Commander Thel 'Vadam",
+            "Covenant Energy Sword",
+            "energy,melee",
+            "energy",
+            "",
+            2,
+            "clutch",
+            "Armor and command career distinct; no inherent ship support or unlimited invisibility."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Combat harness and energy equipment.",
+              "source": "https://www.halopedia.org/Arbiter_%28character%29"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Arbiter|Supreme Commander Thel 'Vadam",
+            "continuity": "Halo game/book continuity",
+            "summary": "Pre-Arbiter commander with different Covenant armor.",
+            "formDifferences": "Pre-Arbiter commander with different Covenant armor.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Sangheili energy weapon combat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Conventional Sangheili harness and energy shield"
+              ]
+            },
+            "weaknesses": [
+              "Shield depletion; no automatic fleet or superior cloak without evidence"
+            ],
+            "limitations": [
+              "Armor and command career distinct; no inherent ship support or unlimited invisibility."
+            ],
+            "sources": [
+              {
+                "url": "https://www.halopedia.org/Arbiter_%28character%29",
+                "supports": "Thel wears distinct Gheocin-pattern harness as Supreme Commander."
+              },
+              {
+                "url": "https://www.halowaypoint.com/news/anniversary-angle-alien-icons",
+                "supports": "Oversees Fleet of Particular Justice before Arbiter role."
+              },
+              {
+                "url": "https://www.halopedia.org/Arbiter_armor",
+                "supports": "Later Arbiter armor is older shielding/camouflage design."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Existing str92/siz90 retained; modest tech and leadership shift only, not raw strength inflation.",
+          "proficiencyOverlay": {
+            "level": "expert",
+            "technique": "Energy Sword slashing"
+          },
+          "rationale": "Existing str92/siz90 retained; modest tech and leadership shift only, not raw strength inflation.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Kaidon Thel (Halo 5 custom ceremonial armor)",
+          "source": "https://www.halopedia.org/Arbiter_%28character%29",
+          "reason": "Official history confirms later armor and Kaidon leadership; need meaningful gameplay difference rather than ceremonial appearance and base leadership."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Arbiter",
+          "entry": {
+            "name": "Supreme Commander Thel 'Vadam",
+            "changes": {
+              "tch": 4,
+              "ldr": 8,
+              "end": 3,
+              "iq": 2,
+              "clu": -3
+            },
+            "surgePower": 1.2,
+            "origin": "Halo: Combat Evolved era (2552) · pre-Arbiter Covenant commander",
+            "continuity": "Halo game/book continuity",
+            "source": "https://www.halopedia.org/Arbiter_%28character%29"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Arbiter",
+          "Supreme Commander Thel 'Vadam",
+          "Covenant Energy Sword",
+          "energy,melee",
+          "energy",
+          "",
+          2,
+          "clutch",
+          "Armor and command career distinct; no inherent ship support or unlimited invisibility."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Arbiter|Supreme Commander Thel 'Vadam",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Combat harness and energy equipment.",
+          "source": "https://www.halopedia.org/Arbiter_%28character%29"
+        }
+      ]
+    },
+    {
+      "key": "games:Atreus",
+      "runtimeId": "games:atreus",
+      "status": "new variant(s) recommended",
+      "reason": "Wolf and bear are actual on-screen transformations, even if base already counts learned shapeshifting. Distinct fixed-form body/attack trade-offs, not a universal buff. 2018 and 2022 regular humanlike archer eras are largely baseline progression; animal forms should not retain simultaneous bow/spell access.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Wolf Atreus",
+            "changes": {
+              "spd": 16,
+              "agi": 13,
+              "str": 20,
+              "siz": 6,
+              "lep": 10,
+              "end": 12,
+              "tch": -10,
+              "acc": -18,
+              "ref": 6,
+              "clu": -4
+            },
+            "surgePower": 2.2,
+            "origin": "God of War Ragnarök (2022) · combat Rage transformation",
+            "continuity": "God of War Norse saga",
+            "source": "https://www.playstation.com/en-nz/editorial/god-of-war-ragnarok-evolution-of-atreus/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Atreus",
+            "Wolf Atreus",
+            "Wolf Rage Assault",
+            "melee",
+            "",
+            "",
+            2,
+            "clutch",
+            "Combat Rage duration, no concurrent bear or Talon Bow powers."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "Wolf physical attacks rather than arrow lightning in defined state.",
+              "source": "https://gameranx.com/features/id/396124/article/god-of-war-ragnarok-how-to-use-atreus-combat-guide/"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Atreus|Wolf Atreus",
+            "continuity": "God of War Norse saga",
+            "summary": "Atreus in wolf body during combat Rage.",
+            "formDifferences": "Atreus in wolf body during combat Rage.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Wolf melee and mobility"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Animal-form resilience"
+              ]
+            },
+            "weaknesses": [
+              "No bow or human hand-cast spells in transformed anatomy; finite Rage"
+            ],
+            "limitations": [
+              "Combat Rage duration, no concurrent bear or Talon Bow powers."
+            ],
+            "sources": [
+              {
+                "url": "https://www.playstation.com/en-nz/editorial/god-of-war-ragnarok-evolution-of-atreus/",
+                "supports": "Developer confirms combat-only wolf transformation."
+              },
+              {
+                "url": "https://gameranx.com/features/id/396124/article/god-of-war-ragnarok-how-to-use-atreus-combat-guide/",
+                "supports": "Gameplay Rage meter enables raging wolf."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base strength40→60 and speed62→78, reduced precision/weapon technique. No invented divine invulnerability.",
+          "rationale": "Base strength40→60 and speed62→78, reduced precision/weapon technique. No invented divine invulnerability.",
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Existing power-sorted odds table, near-tie averaging."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Bear Atreus (Bjorn)",
+            "changes": {
+              "spd": 3,
+              "agi": -7,
+              "str": 40,
+              "siz": 36,
+              "lep": 3,
+              "end": 24,
+              "tch": -14,
+              "acc": -28,
+              "ref": 0,
+              "iq": -7,
+              "clu": -18
+            },
+            "surgePower": 4.5,
+            "origin": "God of War Ragnarök (2022) · involuntary bear transformation",
+            "continuity": "God of War Norse saga",
+            "source": "https://www.gamepur.com/guides/can-atreus-turn-into-an-animal-in-god-of-war-ragnarok-answered"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "games:Atreus",
+            "Bear Atreus (Bjorn)",
+            "Bear Rage Maul",
+            "melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "Story-depicted involuntary state; no automatic sustained deliberate transformation outside surge abstraction."
+          ],
+          "signatureDecision": "Explicit typed form attack; tier is a game estimate.",
+          "eligibility": [
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "Bear physical attacks, no arrow lightning.",
+              "source": "https://www.gamepur.com/guides/can-atreus-turn-into-an-animal-in-god-of-war-ragnarok-answered"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Atreus|Bear Atreus (Bjorn)",
+            "continuity": "God of War Norse saga",
+            "summary": "Large bear body and loss of control.",
+            "formDifferences": "Large bear body and loss of control.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Bear melee and grappling"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Large animal body"
+              ]
+            },
+            "weaknesses": [
+              "Uncontrolled grief/rage, inability to use human bow"
+            ],
+            "limitations": [
+              "Story-depicted involuntary state; no automatic sustained deliberate transformation outside surge abstraction."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamepur.com/guides/can-atreus-turn-into-an-animal-in-god-of-war-ragnarok-answered",
+                "supports": "Atreus transforms into bear after grief and fights Kratos."
+              },
+              {
+                "url": "https://www.epicdope.com/how-did-atreus-turn-into-a-bear-in-god-of-war-ragnarok",
+                "supports": "Bear not selectable normal player Rage; wolf is normal gameplay form."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base size42→78, strength40→80, endurance65→89; reduce control and accuracy. Height threshold not asserted absent exact scale.",
+          "rationale": "Base size42→78, strength40→80, endurance65→89; reduce control and accuracy. Height threshold not asserted absent exact scale.",
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Existing power-sorted odds table, near-tie averaging."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-ability-suppression",
+        "rage-health-cost-and-form-duration"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Atreus",
+          "entry": {
+            "name": "Wolf Atreus",
+            "changes": {
+              "spd": 16,
+              "agi": 13,
+              "str": 20,
+              "siz": 6,
+              "lep": 10,
+              "end": 12,
+              "tch": -10,
+              "acc": -18,
+              "ref": 6,
+              "clu": -4
+            },
+            "surgePower": 2.2,
+            "origin": "God of War Ragnarök (2022) · combat Rage transformation",
+            "continuity": "God of War Norse saga",
+            "source": "https://www.playstation.com/en-nz/editorial/god-of-war-ragnarok-evolution-of-atreus/"
+          }
+        },
+        {
+          "key": "games:Atreus",
+          "entry": {
+            "name": "Bear Atreus (Bjorn)",
+            "changes": {
+              "spd": 3,
+              "agi": -7,
+              "str": 40,
+              "siz": 36,
+              "lep": 3,
+              "end": 24,
+              "tch": -14,
+              "acc": -28,
+              "ref": 0,
+              "iq": -7,
+              "clu": -18
+            },
+            "surgePower": 4.5,
+            "origin": "God of War Ragnarök (2022) · involuntary bear transformation",
+            "continuity": "God of War Norse saga",
+            "source": "https://www.gamepur.com/guides/can-atreus-turn-into-an-animal-in-god-of-war-ragnarok-answered"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Atreus",
+          "Wolf Atreus",
+          "Wolf Rage Assault",
+          "melee",
+          "",
+          "",
+          2,
+          "clutch",
+          "Combat Rage duration, no concurrent bear or Talon Bow powers."
+        ],
+        [
+          "games:Atreus",
+          "Bear Atreus (Bjorn)",
+          "Bear Rage Maul",
+          "melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "Story-depicted involuntary state; no automatic sustained deliberate transformation outside surge abstraction."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Atreus|Wolf Atreus",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "Wolf physical attacks rather than arrow lightning in defined state.",
+          "source": "https://gameranx.com/features/id/396124/article/god-of-war-ragnarok-how-to-use-atreus-combat-guide/"
+        },
+        {
+          "key": "games:Atreus|Bear Atreus (Bjorn)",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "Bear physical attacks, no arrow lightning.",
+          "source": "https://www.gamepur.com/guides/can-atreus-turn-into-an-animal-in-god-of-war-ragnarok-answered"
+        }
+      ]
+    },
+    {
+      "key": "games:Blinky",
+      "runtimeId": "games:blinky",
+      "status": "needs manual research",
+      "reason": "Arcade frightened mode and Cruise Elroy are documented mechanical phases. Eyes-only return state is not a normal combat-capable ghost; retain as blocked noncombatant candidate rather than fake attack. Scatter/chase are ordinary AI behaviors, not distinct variants.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Frightened Blue Blinky",
+            "changes": {
+              "spd": -18,
+              "agi": -10,
+              "end": -60,
+              "ref": -10,
+              "iq": -10,
+              "clu": -20
+            },
+            "surgePower": -5,
+            "origin": "PAC-MAN (1980) · power-pellet frightened phase",
+            "continuity": "Namco original arcade",
+            "source": "https://pacman.com/en/character/"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "red",
+              "decision": "no",
+              "reason": "Blue frightened state.",
+              "source": "https://pacman.com/en/character/"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Blinky|Frightened Blue Blinky",
+            "continuity": "Namco original arcade",
+            "summary": "Blue frightened ghost is slower and vulnerable to Pac-Man.",
+            "formDifferences": "Blue frightened ghost is slower and vulnerable to Pac-Man.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "No normal chase attack in this phase"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ghost body temporarily vulnerable to Pac-Man"
+              ]
+            },
+            "weaknesses": [
+              "Temporary power-pellet vulnerability"
+            ],
+            "limitations": [
+              "Do not grant ordinary contact threat against Pac-Man; generic cross-universe vulnerability is not established."
+            ],
+            "sources": [
+              {
+                "url": "https://pacman.com/en/character/",
+                "supports": "Official ghosts turn blue when power pellets eaten."
+              },
+              {
+                "url": "https://www.gamedeveloper.com/design/the-pac-man-dossier",
+                "supports": "Frightened movement differs from chase."
+              },
+              {
+                "url": "https://openers.jp/en/design/design_features/4CoXi",
+                "supports": "Creator confirms roles reversed and ghosts can be eaten."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta models the documented mechanical change, not a canonical measurement.",
+          "integrationBlockers": [
+            "noncombatant-form-attack-floor",
+            "contextual-power-pellet-vulnerability"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Cruise Elroy Blinky",
+            "changes": {
+              "spd": 12,
+              "agi": 3,
+              "ref": 4,
+              "clu": 4
+            },
+            "surgePower": 1.5,
+            "origin": "PAC-MAN (1980) · low remaining pellet thresholds",
+            "continuity": "Namco original arcade",
+            "source": "https://www.gamedeveloper.com/design/the-pac-man-dossier"
+          },
+          "classification": "Enhanced",
+          "abilityRow": null,
+          "signatureDecision": "No invented form signature; suppress incompatible base abilities.",
+          "eligibility": [
+            {
+              "tag": "red",
+              "decision": "yes",
+              "reason": "Blinky remains red in Elroy mode.",
+              "source": "https://pacman.com/en/character/"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Blinky|Cruise Elroy Blinky",
+            "continuity": "Namco original arcade",
+            "summary": "Accelerated relentless chase at low pellet count.",
+            "formDifferences": "Accelerated relentless chase at low pellet count.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Accelerated pursuit and contact threat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Normal ghost body"
+              ]
+            },
+            "weaknesses": [
+              "Still vulnerable to power pellet state"
+            ],
+            "limitations": [
+              "Specific level phase; surge abstracts threshold without granting universal damage or invulnerability."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamedeveloper.com/design/the-pac-man-dossier",
+                "supports": "Technical dossier documents Blinky's increased speed/continued chase behavior at remaining-dot thresholds."
+              },
+              {
+                "url": "https://pacman.love/ghosts",
+                "supports": "Corroborates Elroy distinct speed state."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base speed78→90, reflex86→90. No invented signature or added strength.",
+          "rationale": "Base speed78→90, reflex86→90. No invented signature or added strength.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute with existing forms after final review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Returning Eyes Blinky",
+          "sources": [
+            {
+              "url": "https://openers.jp/en/design/design_features/4CoXi",
+              "supports": "Creator confirms eaten ghosts become eyes and return to revive."
+            },
+            {
+              "url": "https://www.gamedeveloper.com/design/the-pac-man-dossier",
+              "supports": "Eyes return to ghost house, then revive."
+            }
+          ],
+          "reason": "Cannot harm Pac-Man in return state, explicit noncombatant mechanic needed; no independent ghost house resurrection anywhere."
+        }
+      ],
+      "integrationBlockers": [
+        "noncombatant-form-attack-floor",
+        "contextual-power-pellet-vulnerability"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Blinky",
+          "entry": {
+            "name": "Frightened Blue Blinky",
+            "changes": {
+              "spd": -18,
+              "agi": -10,
+              "end": -60,
+              "ref": -10,
+              "iq": -10,
+              "clu": -20
+            },
+            "surgePower": -5,
+            "origin": "PAC-MAN (1980) · power-pellet frightened phase",
+            "continuity": "Namco original arcade",
+            "source": "https://pacman.com/en/character/"
+          }
+        },
+        {
+          "key": "games:Blinky",
+          "entry": {
+            "name": "Cruise Elroy Blinky",
+            "changes": {
+              "spd": 12,
+              "agi": 3,
+              "ref": 4,
+              "clu": 4
+            },
+            "surgePower": 1.5,
+            "origin": "PAC-MAN (1980) · low remaining pellet thresholds",
+            "continuity": "Namco original arcade",
+            "source": "https://www.gamedeveloper.com/design/the-pac-man-dossier"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:Blinky|Frightened Blue Blinky",
+          "tag": "red",
+          "decision": "no",
+          "reason": "Blue frightened state.",
+          "source": "https://pacman.com/en/character/"
+        },
+        {
+          "key": "games:Blinky|Cruise Elroy Blinky",
+          "tag": "red",
+          "decision": "yes",
+          "reason": "Blinky remains red in Elroy mode.",
+          "source": "https://pacman.com/en/character/"
+        }
+      ]
+    }
+  ]
+}
