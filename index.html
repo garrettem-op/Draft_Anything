@@ -5316,7 +5316,7 @@ async function useH2HVariant() {
       const surge=useVariantSurge(v,target,'h2h|'+id+'|'+side);
       if(!surge)throw {code:'no_variant'};
       await ref.update({surges:{...(d.surges||{}),[side]:v.surge},updatedAt:Date.now()});
-      reveal={slot:entry[0],base:entry[1].n,name:surge.name};
+      reveal={slot:entry[0],id:entry[1].id,base:entry[1].n,name:surge.name};
       if(S.h2h.cid===id&&S.h2h.contest?.status==='powers')S.h2h.contest={...S.h2h.contest,surges:{...S.h2h.contest.surges,[side]:v.surge}};
     });
   }catch(e){toast(e.code==='no_variant'?'Variant Surge already used or no eligible character selected.':dbErr(e));}
@@ -6145,7 +6145,7 @@ document.addEventListener('click', e => {
       if(v.status!=='draft'||!base||!campaignSurgeSlots(v).has(slot)) {v.surgeDialog=null;break;}
       const surge=campaignUseVariantSurge(v,base.id);
       v.surgeDialog=null;
-      if(surge){v.surgeReveal={slot,base:base.n,name:surge.name};saveCampaign();}
+      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};saveCampaign();}
       else toast('Variant Surge unavailable for this character.');
       break;
     }
@@ -6229,7 +6229,7 @@ document.addEventListener('click', e => {
       if(c.stage!=='draft'||!base||!boardSurgeSlots(c).has(slot)){c.surgeDialog=null;break;}
       const surge=useVariantSurge(c,base.id,'board|'+c.variantSeed);
       c.surgeDialog=null;
-      if(surge)c.surgeReveal={slot,base:base.n,name:surge.name};
+      if(surge)c.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};
       else toast('Variant Surge unavailable for the selected character.');
       break;
     }
