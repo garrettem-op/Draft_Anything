@@ -13,7 +13,7 @@
       "Actual augmented roster checkBatch",
       "Generated research data, CI or browser tests"
     ],
-    "notes": "Research complete is not independently validated deployable. Some source links returned 403 on direct open; corroborating sources and search snippets recorded. Sora, Kratos, Ganondorf and Wesker remain deferred due further coverage. Form-specific limits require engine work where indicated."
+    "notes": "Research complete is not independently validated deployable. Some source links returned 403 on direct open; corroborating sources and search snippets recorded. Sora, Kratos, Ganondorf and Wesker remain deferred due further coverage. Form-specific limits require engine work where indicated. Odds for Jin corrected using existing form deltas as well as the proposed form; no assumed odds for unresolved Ganondorf. Smith signature rows withdrawn rather than misrepresent copying and foresight."
   },
   "engineDependencies": [
     {
@@ -550,7 +550,8 @@
                 "supports": "Independent transcription corroborates low-power dialogue."
               }
             ],
-            "researchStatus": "provisional"
+            "researchStatus": "provisional",
+            "offenseNote": "Canonical validator requires nonempty offense.domains; this placeholder is not evidence of an attack and must not be consumed until noncombatant support exists."
           },
           "attributeRationale": "Base size70/end99/str40 → size1/end10/str1; retain IQ97. Do not grant a signature or durability trait.",
           "tests": [
@@ -963,8 +964,8 @@
           "attributeRationale": "Preserve elite skill and composure but reduce physical performance/endurance. No automatic electricity tag from visual martial arts effects.",
           "tests": [],
           "odds": {
-            "conditionalPercent": 100,
-            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+            "conditionalPercent": 55,
+            "basis": "Three forms: Purified explicit -2.5, Devil Jin 1.25 from clamped base delta, Angel Jin 2.5 from clamped base delta. Current odds table 55/35/10; no ties."
           }
         }
       ],
@@ -984,7 +985,11 @@
               "reason": "Devil blood controls mind and body.",
               "source": "https://tekken.com/fighters/devil-jin"
             }
-          ]
+          ],
+          "odds": {
+            "conditionalPercent": 35,
+            "power": 1.25
+          }
         },
         {
           "name": "Angel Jin",
@@ -1001,7 +1006,11 @@
               "reason": "Angel transformation uses Devil and Kazama power.",
               "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
             }
-          ]
+          ],
+          "odds": {
+            "conditionalPercent": 10,
+            "power": 2.5
+          }
         }
       ],
       "deferred": [],
@@ -1432,18 +1441,8 @@
             "source": "https://time.com/6129306/matrix-trilogy-recap/"
           },
           "classification": "Enhanced",
-          "abilityRow": [
-            "actionmovies:Agent Smith",
-            "Rogue Replicator Smith",
-            "Rogue Program Replication",
-            "control",
-            "",
-            "",
-            3,
-            "chaos",
-            "Replication only compatible connected Matrix hosts, not independent flesh-and-blood opponents or unlimited extra drafted fighters."
-          ],
-          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "abilityRow": null,
+          "signatureDecision": "Blocked: do not add a typed damage surrogate for copying or foresight. Resolve explicit mechanic or owner-approved abstraction first.",
           "eligibility": [
             {
               "tag": "mortal",
@@ -1514,18 +1513,8 @@
             "source": "https://en.wikipedia.org/wiki/Agent_Smith"
           },
           "classification": "Ascended",
-          "abilityRow": [
-            "actionmovies:Agent Smith",
-            "Oracle-Assimilated Smith",
-            "Oracle-Assimilated Foresight",
-            "psychic,control",
-            "",
-            "",
-            3,
-            "chaos",
-            "Foresight and flight are Matrix-dependent; no universal omniscience or unlimited copy creation."
-          ],
-          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "abilityRow": null,
+          "signatureDecision": "Blocked: do not add a typed damage surrogate for copying or foresight. Resolve explicit mechanic or owner-approved abstraction first.",
           "eligibility": [
             {
               "tag": "flight",
@@ -1630,30 +1619,7 @@
           }
         }
       ],
-      "abilityChanges": [
-        [
-          "actionmovies:Agent Smith",
-          "Rogue Replicator Smith",
-          "Rogue Program Replication",
-          "control",
-          "",
-          "",
-          3,
-          "chaos",
-          "Replication only compatible connected Matrix hosts, not independent flesh-and-blood opponents or unlimited extra drafted fighters."
-        ],
-        [
-          "actionmovies:Agent Smith",
-          "Oracle-Assimilated Smith",
-          "Oracle-Assimilated Foresight",
-          "psychic,control",
-          "",
-          "",
-          3,
-          "chaos",
-          "Foresight and flight are Matrix-dependent; no universal omniscience or unlimited copy creation."
-        ]
-      ],
+      "abilityChanges": [],
       "eligibilityChanges": [
         {
           "key": "actionmovies:Agent Smith|Rogue Replicator Smith",
@@ -1767,8 +1733,8 @@
           "attributeRationale": "Base str96 cap99; size80→95 and end90→98; reduced agility and planning.",
           "tests": [],
           "odds": {
-            "conditionalPercent": 75,
-            "basis": "Provisional only: currently listed forms, will recompute after remaining forms"
+            "conditionalPercent": null,
+            "basis": "Deferred pending full form set, including two existing catalog forms; do not use new-forms-only odds."
           }
         },
         {
@@ -1861,8 +1827,8 @@
           "attributeRationale": "Favor size/strength/endurance and straight-line speed; reduce weapon technique and command.",
           "tests": [],
           "odds": {
-            "conditionalPercent": 25,
-            "basis": "Provisional only: currently listed forms, will recompute after remaining forms"
+            "conditionalPercent": null,
+            "basis": "Deferred pending full form set, including two existing catalog forms; do not use new-forms-only odds."
           }
         }
       ],
