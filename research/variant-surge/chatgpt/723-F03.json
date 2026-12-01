@@ -19,7 +19,7 @@
       "Generator output",
       "Node/browser CI and cross-mode regression tests"
     ],
-    "notes": "No live files changed. Research record status provisional per review governance. Null ability row is deliberate when no documented special attack. Ordinary-human forms rely on standard physical attacks and form-keyed V2 research extras. Gorgo explicitly deferred; no deployment-ready claim. The exact validator also needs the candidate catalog additions applied first; no independent reviewer status is asserted."
+    "notes": "No live files changed. Research record status provisional per review governance. Null ability row is deliberate when no documented special attack. Ordinary-human forms rely on standard physical attacks and form-keyed V2 research extras. Gorgo explicitly deferred; no deployment-ready claim. The exact validator also needs the candidate catalog additions applied first; no independent reviewer status is asserted. Three human-form records are research-complete but have the shared active-form trait/ordinary-body integration dependency identified in later inspection. Do not deploy until it is fixed and regression-tested."
   },
   "records": [
     {
@@ -364,6 +364,9 @@
             "No innate flight or superhuman body",
             "Same identity and ordinary-human campaign eligibility",
             "No forced vehicle or artificial power"
+          ],
+          "integrationBlockers": [
+            "active-form-body-and-traits"
           ]
         }
       ],
@@ -399,6 +402,9 @@
           "reason": "Adult Praetorian period, not childhood.",
           "source": "https://ew.com/furiosa-ending-explained-loses-her-arm-mad-max-cameo-more-8651985"
         }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
       ]
     },
     {
@@ -495,6 +501,9 @@
             "kids false, mortal true",
             "Final attrs bounded 1–99; leadership 95",
             "One-form surge 100%, Enhanced label; no supernatural attack"
+          ],
+          "integrationBlockers": [
+            "active-form-body-and-traits"
           ]
         }
       ],
@@ -540,6 +549,9 @@
           "reason": "Human resistance commander, not a Terminator.",
           "source": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
         }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
       ]
     },
     {
@@ -631,6 +643,9 @@
             "V2 researchCombatOf exact form returns standard armor 0.07",
             "Preserve reviewed main baseline master proficiency using form-specific overlay",
             "Tech and mortal qualify; not a supernatural signature"
+          ],
+          "integrationBlockers": [
+            "active-form-body-and-traits"
           ]
         }
       ],
@@ -665,6 +680,27 @@
           "reason": "Documented armored suit; owner ruling armor alone qualifies Tech Titans.",
           "source": "https://www.filmindependent.org/blog/detail-oriented-john-wick-costume-designer-luca-mosca-part-two/"
         }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ]
+    }
+  ],
+  "engineDependencies": [
+    {
+      "id": "active-form-body-and-traits",
+      "files": [
+        "data/campaign.js",
+        "data/new-pool-traits.js",
+        "data/brawl-combat.js"
+      ],
+      "observed": "campaignFormEligibility reads CAMPAIGN_FORM_RULES, but brawl-combat hasOrdinaryBody calls campaignTraitAllowed(active,'mortal'), which calls campaignTraitEvidence against active.n. DA_CAMPAIGN_TRAIT_EVIDENCE uses only candidate.n in the base roster lists; it does not read form decisions. Thus an otherwise eligible human variant may lose ordinary-body classification in combat.",
+      "required": "Make campaignTraitEvidence form-aware using exact base-name|form records for changed traits (including explicit false); otherwise preserve reviewed base identity trait. Ensure women/underdog/history remain base rules. Do not rely on form name as a new roster identity. Verify active mortal forms in both campaign eligibility and Brawl ordinaryBody, with false result for a canonically superhuman form.",
+      "tests": [
+        "Armored Suit John Wick: campaign mortal=true and fighter.ordinaryBody=true",
+        "Adult John Connor: kids=false and fighter.ordinaryBody=true",
+        "Praetorian-era Furiosa: mortal=true and fighter.ordinaryBody=true",
+        "A powered Batman variant explicitly mortal=false remains nonordinary; base Batman remains ordinary"
       ]
     }
   ]
