@@ -51,7 +51,9 @@
   "data/pools-dc.js": "Version 2 DC attribute review (docs/dc-attribute-review.md).",
   "data/pools-harry-potter.js": "Version 2 Harry Potter attribute review (docs/harry-potter-attribute-review.md).",
   "data/pools-middle-earth.js": "Version 2 Middle-earth attribute review (docs/middle-earth-attribute-review.md).",
-  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md)."
+  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md).",
+  "data/campaign.js": "Optional Campaign rotating board setup, persistence, player availability and legal roster witnesses (#726).",
+  "data/campaign-strategy.js": "Seeded shared Campaign board sampling and CPU availability, with legal roster capacity fallback (#726)."
  },
  "tests": [
   "tests/ability-source-audit.test.cjs",
