@@ -6129,7 +6129,7 @@ document.addEventListener('click', e => {
       const st=campaignStage();campaignSnakeOpponent(v,st);
       for(const p of slots)if(!v.roster[p.id]&&Object.keys(v.roster).length<campaignLimit(v.sport,st.rule)){
         const taken=new Set(Object.values(v.roster).map(c=>c.id));
-        const options=shuffled(getCands('mashup').filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
+        const options=shuffleDeck(getCands('mashup').filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
         if(!options.length)break;v.roster[p.id]=options.pop();campaignSnakeOpponent(v,st);
       }
       v.selected=null;
