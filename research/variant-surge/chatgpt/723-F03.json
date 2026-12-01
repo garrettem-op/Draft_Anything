@@ -11,14 +11,15 @@
       "Assignment membership and no overlap with F01/F02",
       "Unique exact IDs",
       "Known attribute keys and bounded integer deltas",
-      "Nonempty HTTPS sources and exact form-record key matching"
+      "Nonempty HTTPS sources and exact form-record key matching",
+      "Research-record continuity explicitly includes the base roster film title and year, per filmContinuityError; sequel form separately labeled."
     ],
     "notExecuted": [
       "Canonical checkBatch against augmented runtime roster",
       "Generator output",
       "Node/browser CI and cross-mode regression tests"
     ],
-    "notes": "No live files changed. Research record status provisional per review governance. Null ability row is deliberate when no documented special attack. Ordinary-human forms rely on standard physical attacks and form-keyed V2 research extras. Gorgo explicitly deferred; no deployment-ready claim."
+    "notes": "No live files changed. Research record status provisional per review governance. Null ability row is deliberate when no documented special attack. Ordinary-human forms rely on standard physical attacks and form-keyed V2 research extras. Gorgo explicitly deferred; no deployment-ready claim. The exact validator also needs the candidate catalog additions applied first; no independent reviewer status is asserted."
   },
   "records": [
     {
@@ -189,14 +190,15 @@
           ],
           "researchRecord": {
             "id": "actionmovies:Bishop|Damaged Bishop (Aliens)",
-            "continuity": "Aliens (1986) · climax",
+            "continuity": "Aliens (1986 film) · climax",
             "summary": "Severely damaged synthetic remains active long enough to hold Newt during decompression.",
             "formDifferences": "Lower body severed; cannot run or perform intact-body movement.",
             "offense": {
               "domains": [
                 "physical"
               ],
-              "techniques": []
+              "techniques": [],
+              "range": "close range only"
             },
             "defense": {
               "mechanisms": [
@@ -323,7 +325,7 @@
           ],
           "researchRecord": {
             "id": "actionmovies:Imperator Furiosa|Praetorian-era Furiosa",
-            "continuity": "Furiosa: A Mad Max Saga (2024) · adult Praetorian era before amputation",
+            "continuity": "Mad Max: Fury Road (2015 film) identity; Furiosa: A Mad Max Saga (2024 film) · adult Praetorian era",
             "summary": "War Rig crew member and combat driver before later command role.",
             "formDifferences": "Two natural arms, earlier career and experience, prior to mechanical prosthesis.",
             "offense": {
@@ -332,7 +334,8 @@
               ],
               "techniques": [
                 "Expert marksmanship and vehicle combat"
-              ]
+              ],
+              "range": "ordinary human physical combat range"
             },
             "defense": {
               "mechanisms": [
@@ -455,14 +458,15 @@
           ],
           "researchRecord": {
             "id": "actionmovies:John Connor (1991)|John Connor (2029 Resistance Commander)",
-            "continuity": "Terminator 2: Judgment Day (1991) · 2029 opening",
+            "continuity": "Terminator 2: Judgment Day (1991 film) · 2029 opening",
             "summary": "Adult leader of humanity's resistance against Skynet.",
             "formDifferences": "Child-to-adult career progression; leadership rather than a new power.",
             "offense": {
               "domains": [
                 "physical"
               ],
-              "techniques": []
+              "techniques": [],
+              "range": "ordinary human physical combat range"
             },
             "defense": {
               "mechanisms": [
@@ -584,7 +588,7 @@
           ],
           "researchRecord": {
             "id": "actionmovies:John Wick|Armored Suit John Wick",
-            "continuity": "John Wick: Chapter 2 (2017) · armored suit",
+            "continuity": "John Wick (2014 film) identity; John Wick: Chapter 2 (2017 film) · armored suit",
             "summary": "John Wick wears a tailored ballistic-protective suit while retaining elite conventional combat skills.",
             "formDifferences": "Armor protects covered areas against bullets; no new supernatural ability.",
             "offense": {
@@ -593,7 +597,8 @@
               ],
               "techniques": [
                 "Master gun-fu (close-quarters firearm and martial arts integration)"
-              ]
+              ],
+              "range": "ordinary human physical combat range"
             },
             "defense": {
               "mechanisms": [
