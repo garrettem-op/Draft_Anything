@@ -684,6 +684,7 @@
         if(!finisher&&!bodily&&target.protection&&target.protection.against.includes(f.researchId)){
           rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
         }
+        if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
         if(finisher)f.finishers++;
         const dealt=Math.min(target.hp,incoming);
         target.hp-=dealt;
@@ -703,12 +704,13 @@
         }
         if(target.hp===0){
           f.kos++;
+          options.army?.defeat(target.side,target.id);
           target.koRound=round;
           target.koBy=f.name;
         }
         if(rebound>0){
           f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
-          if(f.hp===0){target.kos++;f.koRound=round;f.koBy=target.name;}
+          if(f.hp===0){options.army?.defeat(f.side,f.id);target.kos++;f.koRound=round;f.koBy=target.name;}
           log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
         }
         log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,

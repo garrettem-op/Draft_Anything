@@ -120,5 +120,11 @@
       "coverage": "partial",
       "resistance": "conventional physical attacks; exact limits unverified"
     }
-  ]
+  ],
+  "equipment": {
+    "weapon": "spear and sword",
+    "penetration": 1,
+    "resistance": 1
+  },
+  "commanderId": "actionmovies:leonidas"
 }

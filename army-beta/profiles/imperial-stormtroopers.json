@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "id": "imperial-stormtroopers",
+  "name": "Imperial stormtroopers",
+  "continuity": "Star Wars original trilogy",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 120,
+    "unitType": "stormtroopers equipped with standard blaster rifles",
+    "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
+  },
+  "ratings": {
+    "meleeOffense": 52,
+    "rangedOffense": 84,
+    "meleeDefense": 52,
+    "rangedDefense": 70,
+    "antiAir": 28,
+    "antiArmor": 22,
+    "mobility": 48,
+    "moraleResilience": 92
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.starwars.com/databank/stormtroopers",
+      "supports": "Standard armored shock troops, rifle training and loyalty."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "blaster",
+    "penetration": 2,
+    "resistance": 2
+  },
+  "commanderId": "starwars:darth-vader"
+}

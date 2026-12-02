@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "id": "dora-milaje",
+  "name": "Wakandan Royal Guard",
+  "continuity": "Marvel Cinematic Universe: Black Panther / Wakanda Forever",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 30,
+    "unitType": "Dora Milaje spear fighters",
+    "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
+  },
+  "ratings": {
+    "meleeOffense": 94,
+    "rangedOffense": 64,
+    "meleeDefense": 93,
+    "rangedDefense": 77,
+    "antiAir": 12,
+    "antiArmor": 55,
+    "mobility": 75,
+    "moraleResilience": 95
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://assets.scriptslug.com/live/pdf/scripts/black-panther-wakanda-forever-2022.pdf#page=11",
+      "supports": "Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "vibranium spear",
+    "penetration": 3,
+    "resistance": 2
+  },
+  "commanderId": "mcu:okoye"
+}
