@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "spartans-300-film",
+  "name": "300 Spartans",
+  "continuity": "300 (2006 theatrical film)",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 300,
+    "unitType": "Spartan infantry",
+    "excludes": [
+      "allied Greek forces",
+      "named draftable hero duplicates"
+    ],
+    "note": "300 generic infantry slots; named leaders not separately simulated. Five companies of 60."
+  },
+  "ratings": {
+    "meleeOffense": 78,
+    "rangedOffense": 22,
+    "meleeDefense": 79,
+    "rangedDefense": 62,
+    "antiAir": 2,
+    "antiArmor": 12,
+    "mobility": 42,
+    "moraleResilience": 98
+  },
+  "ratingRationale": {
+    "meleeOffense": "Elite human spear and sword combat, not superhuman weapon damage.",
+    "rangedOffense": "Thrown spears, no dedicated ranged formation established.",
+    "meleeDefense": "Coordinated shields and close combat; vulnerable outside formation.",
+    "rangedDefense": "Shields resist conventional arrows, not necessarily modern or energy weapons.",
+    "antiAir": "No demonstrated dedicated aerial engagement; incidental thrown weapon only.",
+    "antiArmor": "Conventional weapons; no demonstrated modern armored vehicle defeat.",
+    "mobility": "Trained infantry on foot; no vehicles or flight.",
+    "moraleResilience": "Refusal to surrender despite overwhelming odds; not immunity to injury."
+  },
+  "abilities": [
+    {
+      "id": "shield_formation",
+      "condition": "formation intact and attack compatible with physical shields",
+      "effect": "Enable shared conditional protection rule; do not stack baseline defense twice.",
+      "evidence": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Conventional human durability",
+    "Limited reach and ranged volume",
+    "No demonstrated modern armor penetration or dedicated anti-air",
+    "Formation protection conditional, not universal"
+  ],
+  "terrain": {
+    "home": "thermopylae-hot-gates",
+    "note": "Constrained frontage via shared terrain rules; no arbitrary home damage bonus."
+  },
+  "chemistry": {
+    "note": "Leonidas canonical leader affinity; resolve exact roster ID before activation."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.classification.gov.au/sites/default/files/2019-09/crb-decision-28february2007-300.pdf#page=2",
+      "locator": "Sections 5 and 6(a)",
+      "supports": "Elite force size, mutual protection, willingness to fight to death."
+    },
+    {
+      "id": "s2",
+      "url": "https://assets.scriptslug.com/live/pdf/scripts/300-2006.pdf#page=48",
+      "locator": "Script page 47",
+      "supports": "Shield formation, spears; screenplay supporting evidence, not final-cut authority."
+    },
+    {
+      "id": "s3",
+      "url": "https://www.imdb.com/title/tt0416449/plotsummary/",
+      "locator": "Battle summary",
+      "supports": "Conventional arrow shielding; secondary source."
+    },
+    {
+      "id": "s4",
+      "url": "https://www.youtube.com/watch?v=4Prc1UfuokY",
+      "locator": "Licensed Movieclips description",
+      "supports": "Film continuity and deployment identity."
+    }
+  ],
+  "reviewNotes": [
+    "Numerical values are hypotheses, not measured canonical facts; calibrate across all five forces.",
+    "No claim of immunity to projectiles, energy, or supernatural attacks.",
+    "Confirm final-cut scenes independently and link exact timestamps before release.",
+    "Shared ability implementation and identity resolution pending."
+  ]
+}
