@@ -24,13 +24,56 @@
       "id": "s1",
       "url": "https://assets.scriptslug.com/live/pdf/scripts/black-panther-wakanda-forever-2022.pdf#page=11",
       "supports": "Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation."
+    },
+    {
+      "id": "s2",
+      "url": "https://impact.disney.com/app/uploads/2023/07/Black-Panther-Wakanda-Forever-Activity-Packet.pdf#page=7",
+      "supports": "Identifies Okoye as Dora Milaje general and vibranium spear specialist."
     }
   ],
   "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
   "equipment": {
     "weapon": "vibranium spear",
     "penetration": 3,
-    "resistance": 2
+    "resistance": 2,
+    "bodyResistance": 2,
+    "airTargets": true
   },
-  "commanderId": "mcu:okoye"
+  "commanderId": "mcu:okoye",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "rangedOffense": "Precision at range. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "mobility": "Movement and access to the target. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for Dora Milaje spear fighters. Dora Milaje coordinated combat, protective weave and thrown spear in the opening operation."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
 }

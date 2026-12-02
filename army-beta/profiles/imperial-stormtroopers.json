@@ -30,7 +30,45 @@
   "equipment": {
     "weapon": "blaster",
     "penetration": 2,
-    "resistance": 2
+    "resistance": 2,
+    "bodyResistance": 2,
+    "airTargets": true
   },
-  "commanderId": "starwars:darth-vader"
+  "commanderId": "starwars:darth-vader",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "rangedOffense": "Precision at range. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "mobility": "Movement and access to the target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
 }

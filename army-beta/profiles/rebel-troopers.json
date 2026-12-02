@@ -30,7 +30,45 @@
   "equipment": {
     "weapon": "blaster",
     "penetration": 2,
-    "resistance": 0
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": true
   },
-  "commanderId": "starwars:leia-organa"
+  "commanderId": "starwars:leia-organa",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "rangedOffense": "Precision at range. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "mobility": "Movement and access to the target. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for Rebel infantry with blaster rifles. Front-line troops adapt equipment and tactics across operations."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
 }

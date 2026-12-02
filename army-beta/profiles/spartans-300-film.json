@@ -124,7 +124,43 @@
   "equipment": {
     "weapon": "spear and sword",
     "penetration": 1,
-    "resistance": 1
+    "resistance": 1,
+    "bodyResistance": 0,
+    "airTargets": true
   },
-  "commanderId": "actionmovies:leonidas"
+  "commanderId": "actionmovies:leonidas",
+  "ratingSources": {
+    "meleeOffense": [
+      "s1",
+      "s2"
+    ],
+    "rangedOffense": [
+      "s1",
+      "s2"
+    ],
+    "meleeDefense": [
+      "s1",
+      "s2"
+    ],
+    "rangedDefense": [
+      "s1",
+      "s2"
+    ],
+    "antiAir": [
+      "s1",
+      "s2"
+    ],
+    "antiArmor": [
+      "s1",
+      "s2"
+    ],
+    "mobility": [
+      "s1",
+      "s2"
+    ],
+    "moraleResilience": [
+      "s1",
+      "s2"
+    ]
+  }
 }

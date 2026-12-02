@@ -30,7 +30,45 @@
   "equipment": {
     "weapon": "claws",
     "penetration": 1,
-    "resistance": 0
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": false
   },
-  "commanderId": "games:sarah-kerrigan"
+  "commanderId": "games:sarah-kerrigan",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "rangedOffense": "Precision at range. Beta estimate for unupgraded zerglings. No attack of this type in this deployment.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for unupgraded zerglings. No attack of this type in this deployment.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "mobility": "Movement and access to the target. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
 }

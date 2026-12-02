@@ -32,3 +32,21 @@ test('every ordered army matchup resolves on every battlefield with reproducible
     assert.deepEqual(play(),play());
   }
 });
+
+test('gear compatibility and finite shield coverage bound an elite force', async()=>{
+  const {startBattle,fields}=await import('../army-beta/battle.mjs');
+  const app=loadApp();
+  const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(931)).map(r=>teamScore('brawl',r))");
+  const sp=require('../army-beta/profiles/spartans-300-film.json');
+  const imp=require('../army-beta/profiles/imperial-stormtroopers.json');
+  function exchange(forces){
+    const army=startBattle(forces,teams,fields[0],()=>0.6);
+    const fighter=i=>({id:teams[i].rows[0].cand.id,side:i,fit:99,guardTier:1});
+    const left=fighter(0),right=fighter(1);
+    const damage=army.strike(left,right,80,'psychic',false);
+    return {state:army.report().states[1],damage};
+  }
+  assert.equal(exchange([sp,imp]).state.casualties,0);
+  assert.ok(exchange([imp,sp]).state.casualties>0);
+  assert.equal(exchange([imp,sp]).damage,80);
+});
