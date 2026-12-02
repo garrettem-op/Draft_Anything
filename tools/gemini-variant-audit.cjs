@@ -73,6 +73,8 @@ function validate(raw,ids,context=null){
  if(seen.size!==expected.size)throw Error('missing identity');
  return raw.records;
 }
+const VALIDATION_DIAGNOSTICS=new Set(["wrong record count","invalid record or identity","final disposition candidate requires evidence","status/forms mismatch","base absent from current roster","runtime ID mismatch","runtime ID collision requires manual resolution","cross-branch variant mismatch requires manual resolution","invalid form","duplicate form","invalid numeric attribute deltas","invalid structured combat profile","invalid signature","no-signature record must not invent a typed move","classification/power mismatch","invalid eligibility","missing challenge disposition","invalid surge probability distribution","odds differ from complete runtime distribution","missing proposed form in odds distribution","missing identity"]);
+function validationDiagnostic(e){return VALIDATION_DIAGNOSTICS.has(e?.message)?e.message:'unexpected validator exception';}
 function latestRecords(comments,ids){
  const allowed=new Set(ids),done=new Map();
  for(const c of comments){
@@ -99,6 +101,8 @@ async function main(){
  if(process.argv.includes('--self-test')){
   const r={identity:ids[0],characterId:ids[0],runtimeId:'actionmovies:agamemnon',status:'no_qualifying',reason:'no documented change',candidatesConsidered:[],sources:[{url:'https://example.com',reference:'test fixture',supports:'test fixture'}],forms:[]};
   assert.deepEqual(validate({records:[r]},[ids[0]]),[r]);
+  assert.equal(validationDiagnostic(new Error('runtime ID mismatch')),'runtime ID mismatch');
+  assert.equal(validationDiagnostic(new Error('untrusted response content')),'unexpected validator exception');
   assert.throws(()=>validate({records:[r]},[ids[1]]));
   assert.throws(()=>validate({records:[{...r,status:'new_variants'}]},[ids[0]]));
   const comment={user:{login:'github-actions[bot]'},body:MARK+'\nProvisional\n~~~json\n'+JSON.stringify({records:[r]})+'\n~~~'};
@@ -164,7 +168,7 @@ async function main(){
   for(const id of pending){
    const matches=Array.isArray(raw?.records)?raw.records.filter(r=>r?.identity===id):[];
    if(matches.length!==1){console.log('Missing or duplicate requested identity: '+id);records.push(blocked(id,'Worker received missing or duplicate identity; retry research.'));continue;}
-   try{records.push(...validate({records:matches},[id],context));}catch{console.log('Candidate validation failed: '+id);records.push(blocked(id,'Worker rejected candidate schema or roster context; retry research.'));}
+   try{records.push(...validate({records:matches},[id],context));}catch(e){const reason=validationDiagnostic(e);console.log('Candidate validation failed: '+id+'; '+reason);records.push(blocked(id,'Worker rejected candidate: '+reason+'; retry research.'));}
   }
   for(let r of records){
    const messageOf=r=>MARK+'\n**Deployment candidate submission (not independently validated or finalized)** — '+new Set([...seen.keys(),r.identity]).size+' / '+ids.length+' distinct submitted. Canonical claims, full engine validation and integration review are still required. Manual research records remain blocked. No game data modified.\n~~~json\n'+JSON.stringify({records:[r]}).replace(/~/g,'\\u007e').replace(/@/g,'\\u0040').replace(/</g,'\\u003c')+'\n~~~';
