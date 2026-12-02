@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F13",
+  "assignment": 723,
+  "validation": {
+    "method": "Matched frozen crosswalk runtime identities and roster entries. Inspected current main and develop campaign strategy and expansion lookup keys. No local runtime execution was available for this batch.",
+    "review": "pending independent review"
+  },
+  "records": [
+    {
+      "key": "actionmovies:Colonel Sam Trautman",
+      "runtimeId": "actionmovies:Colonel Sam Trautman",
+      "continuity": "First Blood (1982) and direct film sequels",
+      "supersedes": "F01",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://catalog.afi.com/Film/56779-FIRST-BLOOD?pos=0&sr=9.006926",
+          "canonicalLocations": "First Blood (1982), Trautman arrives at the manhunt and talks Rambo down.",
+          "supports": "Identifies Trautman’s command relationship with Rambo and his role in the police standoff."
+        },
+        {
+          "url": "https://www.paramountpictures.com/movies/rambo-iii",
+          "canonicalLocations": "Rambo III (1988), Afghanistan mission, captivity and rescue.",
+          "supports": "Identifies the same former mentor as the captured officer in the sequel."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Vietnam-era commander",
+          "disposition": "excluded",
+          "reason": "The films establish the role through prior service and the existing mentor relationship. They establish no distinct loadout or combat profile for that era."
+        },
+        {
+          "name": "Afghanistan field mission and captivity",
+          "disposition": "excluded",
+          "reason": "The same officer goes into the field. Capture briefly constrains him without creating a mechanically distinct playable form."
+        }
+      ],
+      "baseComparison": {
+        "profile": "Rambo’s former commander and mentor; IQ 90 and leadership 93 already model that role.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Deputy Art Galt",
+      "runtimeId": "actionmovies:Deputy Art Galt",
+      "continuity": "First Blood (1982) film continuity",
+      "supersedes": "F01",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://catalog.afi.com/Film/56779-FIRST-BLOOD?pos=0&sr=9.006926",
+          "canonicalLocations": "First Blood (1982), station sequence and helicopter pursuit.",
+          "supports": "Identifies the deputy and the fatal pursuit in the film."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Helicopter pursuit",
+          "disposition": "excluded",
+          "reason": "Galt rides as a passenger. The aircraft and his conventional weapon do not establish a durable equipment form or a piloting capability."
+        },
+        {
+          "name": "The novel’s depiction",
+          "disposition": "excluded",
+          "reason": "The film and novel are distinct adaptations. The novel supplies no in-continuity transformation of the rostered deputy."
+        }
+      ],
+      "baseComparison": {
+        "profile": "Aggressive deputy represented as an ordinary human fighter.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Rama",
+      "runtimeId": "actionmovies:Rama",
+      "continuity": "The Raid: Redemption (2011) and The Raid 2 (2014)",
+      "supersedes": "F01",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.sonyclassics.com/theraid/m/",
+          "canonicalLocations": "The Raid: Redemption (2011), tower operation and final fight.",
+          "supports": "Establishes Rama as a police officer surviving the tower raid."
+        },
+        {
+          "url": "https://www.sonyclassics.com/theraid2/",
+          "canonicalLocations": "The Raid 2 (2014), undercover assignment, prison yard and kitchen fight.",
+          "supports": "Establishes that the same officer infiltrates the crime organization as an undercover cop."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Undercover Rama",
+          "disposition": "excluded",
+          "reason": "New cover and assignment use the same martial-arts skill set. Combat scenes expand the evidence for the base character without documenting a new form."
+        },
+        {
+          "name": "Sequel fight equipment",
+          "disposition": "excluded",
+          "reason": "Equipment picked up or carried for individual encounters does not constitute a distinct loadout across the sequel."
+        }
+      ],
+      "baseComparison": {
+        "profile": "Elite police officer. The base profile already gives him agility 98 and reflex 99.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Mad Dog",
+      "runtimeId": "actionmovies:Mad Dog",
+      "continuity": "The Raid: Redemption (2011) film continuity",
+      "supersedes": "F01",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.sonyclassics.com/theraid/m/",
+          "canonicalLocations": "The Raid: Redemption (2011), fight with Jaka and final fight with Rama and Andi.",
+          "supports": "The film depicts Mad Dog as the tower’s close-quarters enforcer."
+        },
+        {
+          "url": "https://www.sonyclassics.com/theraid2/",
+          "canonicalLocations": "The Raid 2 (2014), character gallery for Prakoso.",
+          "supports": "Identifies Yayan Ruhian’s sequel character as Prakoso, a different individual."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Unarmed Mad Dog",
+          "disposition": "excluded",
+          "reason": "Fighting without a gun is how the base character demonstrates his core ability."
+        },
+        {
+          "name": "Prakoso",
+          "disposition": "excluded",
+          "reason": "The same actor portrays a different character in the sequel. Sequel feats stay with Prakoso."
+        }
+      ],
+      "baseComparison": {
+        "profile": "Hand-to-hand enforcer. Endurance 95 and technique 98 already model his close-quarters specialty.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Jade Fox",
+      "runtimeId": "actionmovies:Jade Fox",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000) film continuity",
+      "supersedes": "F02",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.sonyclassics.com/film/crouchingtigerhiddendragon",
+          "canonicalLocations": "Crouching Tiger, Hidden Dragon (2000), governess reveal and final confrontation.",
+          "supports": "Distributor identifies the film and Cheng Pei-pei. The film scenes show Jade Fox’s concealed identity and use of poison."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Governess identity",
+          "disposition": "excluded",
+          "reason": "Cover role for the same martial artist and mentor."
+        },
+        {
+          "name": "Poison-using Jade Fox",
+          "disposition": "excluded",
+          "reason": "Poison is used by the existing identity in the film. It is evidence for the base arsenal, without a separate transformation or fixed kit."
+        }
+      ],
+      "baseComparison": {
+        "profile": "The roster already identifies her as an outlaw martial artist and covert mentor.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Lee",
+      "runtimeId": "actionmovies:Lee",
+      "continuity": "Enter the Dragon (1973) film continuity",
+      "supersedes": "F02",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://catalog.afi.com/Film/54969-ENTER-THEDRAGON",
+          "canonicalLocations": "Enter the Dragon (1973), Shaolin briefing, tournament and Han confrontation.",
+          "supports": "Identifies the recruited martial artist Lee and his mission on Han’s island."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Tournament entrant",
+          "disposition": "excluded",
+          "reason": "Entering undercover uses Lee’s existing martial-arts and infiltration skills."
+        },
+        {
+          "name": "Other Bruce Lee film roles",
+          "disposition": "excluded",
+          "reason": "The actor’s other characters belong to separate screen identities."
+        }
+      ],
+      "baseComparison": {
+        "profile": "The roster already describes his tournament infiltration and gives him agility, technique and reflex 99.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ]
+}
