@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F14",
+  "assignment": 723,
+  "validation": {
+    "method": "Matched unique entries in the main and develop roster source and evaluated both branches’ unmodified surge engine against the matching exact IDs. Citations and eligibility reviewed for absence of changed forms. CI and independent review pending."
+  },
+  "records": [
+    {
+      "key": "games:Tom Nook",
+      "runtimeId": "games:Tom Nook",
+      "continuity": "Animal Crossing mainline games",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.nintendo.com/us/amiibo/detail/tom-nook-amiibo-animal-crossing-series/",
+          "canonicalLocations": "Nintendo’s New Leaf-era Tom Nook amiibo profile",
+          "supports": "Identifies Tom Nook as the owner of Nook’s Homes."
+        },
+        {
+          "url": "https://animalcrossing.nintendo.com/new-horizons/",
+          "canonicalLocations": "Animal Crossing: New Horizons, Nook Inc. island package and Resident Services",
+          "supports": "The official game site describes the Nook Inc. island package. In-game Resident Services depicts Tom Nook administering it."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Shopkeeper and Nook’s Homes owner",
+          "disposition": "excluded",
+          "reason": "The jobs document the same entrepreneur and differ in business scope. They supply no distinct movement, defenses or combat toolkit."
+        },
+        {
+          "name": "Nook Inc. island administrator",
+          "disposition": "excluded",
+          "reason": "Island administration extends the same entrepreneurial role. Branded clothing and an expanded business do not constitute a form."
+        }
+      ],
+      "baseComparison": {
+        "profile": "The roster captures Nook’s landlord and entrepreneur role, including IQ 90.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Regulus Black",
+      "runtimeId": "harrypotter:Regulus Black",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/regulus-black",
+          "canonicalLocations": "Harry Potter and the Deathly Hallows, chapter 10, Kreacher’s Tale",
+          "supports": "Identifies Regulus and his change of allegiance. The chapter accounts for the locket swap and his death."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Death Eater and defector",
+          "disposition": "excluded",
+          "reason": "The change is in allegiance and intent. The cave episode does not show a new set of personal abilities."
+        },
+        {
+          "name": "The cave and Slytherin’s locket",
+          "disposition": "excluded",
+          "reason": "Regulus steals and entrusts the Horcrux to Kreacher for destruction. He does not wield it as an empowerment or sustained alternate loadout."
+        }
+      ],
+      "baseComparison": {
+        "profile": "The roster covers Regulus’s Death Eater affiliation and later defection, with clutch 93.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Seamus Finnigan",
+      "runtimeId": "harrypotter:Seamus Finnigan",
+      "continuity": "Harry Potter novel and film continuities, considered separately",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/seamus-finnigan",
+          "canonicalLocations": "Philosopher’s Stone film classroom scenes; Deathly Hallows novel, chapter 30; Deathly Hallows Part 2 film, bridge defense",
+          "supports": "Identifies the Gryffindor student. Film scenes use the classroom mishaps as a setup for the bridge defense."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Bridge defense specialist",
+          "disposition": "excluded",
+          "reason": "The film payoff uses the same aptitude already portrayed in class. A mission assignment does not create a new form."
+        },
+        {
+          "name": "Dumbledore’s Army and Battle of Hogwarts",
+          "disposition": "excluded",
+          "reason": "Training and school defense develop his existing wand skills without documenting a distinct altered state."
+        }
+      ],
+      "baseComparison": {
+        "profile": "Base description already covers his Gryffindor school era and the on-screen explosive mishaps.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Theseus Scamander",
+      "runtimeId": "harrypotter:Theseus Scamander",
+      "continuity": "Fantastic Beasts film continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/theseus-scamander",
+          "canonicalLocations": "Fantastic Beasts: The Crimes of Grindelwald and The Secrets of Dumbledore",
+          "supports": "Identifies wartime service before the promotion to Head Auror. The films show the same trained wand-user after the promotion."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "First World War service",
+          "disposition": "excluded",
+          "reason": "The official biography supplies historical service and reputation without a sufficiently documented wartime magic or equipment profile to distinguish an alternate form."
+        },
+        {
+          "name": "Head Auror",
+          "disposition": "excluded",
+          "reason": "The promotion develops the leadership already represented in his base profile. His combat remains trained wand-based Auror work."
+        }
+      ],
+      "baseComparison": {
+        "profile": "The roster already represents him as an experienced Auror and gives leadership 95.",
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ]
+}
