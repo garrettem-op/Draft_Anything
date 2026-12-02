@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "spartans-300-film",
   "name": "300 Spartans",
   "continuity": "300 (2006 theatrical film)",
@@ -14,9 +14,9 @@
     "note": "300 generic infantry slots; named leaders not separately simulated. Five companies of 60."
   },
   "ratings": {
-    "meleeOffense": 78,
+    "meleeOffense": 95,
     "rangedOffense": 22,
-    "meleeDefense": 79,
+    "meleeDefense": 97,
     "rangedDefense": 62,
     "antiAir": 2,
     "antiArmor": 12,
@@ -24,10 +24,10 @@
     "moraleResilience": 98
   },
   "ratingRationale": {
-    "meleeOffense": "Elite human spear and sword combat, not superhuman weapon damage.",
+    "meleeOffense": "Exceptional demonstrated spear and sword execution against conventional infantry; excludes weapon power and penetration.",
     "rangedOffense": "Thrown spears, no dedicated ranged formation established.",
-    "meleeDefense": "Coordinated shields and close combat; vulnerable outside formation.",
-    "rangedDefense": "Shields resist conventional arrows, not necessarily modern or energy weapons.",
+    "meleeDefense": "Exceptional blocking, shield technique and coordinated defense; excludes shield material resistance and conditional formation bonus.",
+    "rangedDefense": "Shield positioning and conventional projectile avoidance proficiency, not material resistance.",
     "antiAir": "No demonstrated dedicated aerial engagement; incidental thrown weapon only.",
     "antiArmor": "Conventional weapons; no demonstrated modern armored vehicle defeat.",
     "mobility": "Trained infantry on foot; no vehicles or flight.",
@@ -87,6 +87,38 @@
     "Numerical values are hypotheses, not measured canonical facts; calibrate across all five forces.",
     "No claim of immunity to projectiles, energy, or supernatural attacks.",
     "Confirm final-cut scenes independently and link exact timestamps before release.",
-    "Shared ability implementation and identity resolution pending."
+    "Shared ability implementation and identity resolution pending.",
+    "95/97 are provisional proficiency estimates, not calibrated scores; other ratings require same rubric audit. Weapon and protection descriptors require independent source verification."
+  ],
+  "weaponProfiles": [
+    {
+      "id": "spear",
+      "delivery": [
+        "melee",
+        "thrown"
+      ],
+      "powerClass": "conventional human-powered",
+      "penetration": "conventional; no demonstrated advanced armor penetration"
+    },
+    {
+      "id": "sword",
+      "delivery": [
+        "melee"
+      ],
+      "powerClass": "conventional human-powered",
+      "penetration": "conventional"
+    }
+  ],
+  "protectionProfiles": [
+    {
+      "id": "shield",
+      "coverage": "directional",
+      "resistance": "conventional physical attacks; no demonstrated energy or supernatural resistance"
+    },
+    {
+      "id": "armor",
+      "coverage": "partial",
+      "resistance": "conventional physical attacks; exact limits unverified"
+    }
   ]
 }
