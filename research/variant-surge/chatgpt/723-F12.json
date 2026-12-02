@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F12",
+  "assignment": 723,
+  "supersedes": "F01/F02 records for these exact keys",
+  "records": [
+    {
+      "key": "actionmovies:Andi",
+      "runtimeId": "actionmovies:Andi",
+      "continuity": "The Raid: Redemption (2011); The Raid 2 (2014)",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.sonyclassics.com/theraid/m/",
+          "canonicalLocations": "The Raid: Redemption, Andi’s reunion with Rama and the brothers’ escape; The Raid 2, opening scene",
+          "supports": "The films portray the same human gang lieutenant, Rama’s brother, whose execution motivates the sequel."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Raid_2",
+          "canonicalLocations": "The Raid 2 (2014), opening execution",
+          "supports": "Andi’s execution motivates Rama to accept a new assignment."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Gang lieutenant and ally to Rama",
+          "disposition": "excluded",
+          "reason": "The change in allegiance is a narrative decision. The same human martial artist retains his existing fighting profile."
+        },
+        {
+          "name": "The Raid 2 execution",
+          "disposition": "excluded",
+          "reason": "Death supplies no active moves or alternate loadout."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:August Walker",
+      "runtimeId": "actionmovies:August Walker",
+      "continuity": "Mission: Impossible – Fallout (2018)",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.paramount.com/movies/mission-impossible-fallout",
+          "canonicalLocations": "Fallout, Paris extraction, London safehouse reveal, Kashmir finale",
+          "supports": "Walker is the CIA agent assigned to the IMF operation, revealed to be the conspirator using the John Lark alias."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "John Lark",
+          "disposition": "excluded",
+          "reason": "Walker’s cover identity changes his allegiance and mission objective. His physical capabilities and combat toolkit are those of the base character."
+        },
+        {
+          "name": "Kashmir helicopter pursuit",
+          "disposition": "excluded",
+          "reason": "The helicopter is a vehicle in the encounter. The scene does not establish a distinct, sustained combat form."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "actionmovies:Hans Gruber",
+      "runtimeId": "actionmovies:Hans Gruber",
+      "continuity": "Die Hard (1988) film continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.20thcenturystudios.com/movies/die-hard",
+          "canonicalLocations": "Die Hard, Nakatomi takeover, rooftop Bill Clay encounter, final office confrontation",
+          "supports": "Gruber leads the Nakatomi robbery and briefly poses as a hostage."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Bill Clay",
+          "disposition": "excluded",
+          "reason": "The improvised cover identity uses the same human body and skill set."
+        },
+        {
+          "name": "Anton Gruber",
+          "disposition": "excluded",
+          "reason": "The novel’s antagonist belongs to the source adaptation rather than a transformation of the rostered film character."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ]
+}
