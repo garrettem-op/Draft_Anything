@@ -496,6 +496,10 @@ const CAMPAIGN_LEGACY_POOLS=new Set(['mcu','toons','muppets','games','pokemon','
 // individually promoted to a universe-scoped, documented taxonomy entry.
 function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
+  if(c.pool==='rangers'){
+    const ranger=window.DA_RANGERS?.bases[c.n];
+    if(ranger && Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
+  }
   if(trait==='mortal'&&c.pool==='nba')
     return {allowed:true,source:'nba-pool',reason:'Basketball participants have ordinary human bodies.'};
   const curated=typeof window!=='undefined'?window.DA_CAMPAIGN_TRAIT_EVIDENCE?.(c,trait):null;
@@ -621,6 +625,10 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   if(!base||!active||!active.variantBase||active.id!==base.id||active.pool!==base.pool)return initial;
   const history=campaignHistoryReason(base,rule,side,v);
   if(history)return {allowed:false,reason:history,source:'campaign-history'};
+  if(base.pool==='rangers'){
+    const form=variantOptions(base).find(x=>x.name===active.n);
+    if(form && Object.hasOwn(form.eligibility,rule))return {allowed:form.eligibility[rule],source:'ranger-incarnation',reason:form.origin+' · '+form.wearer};
+  }
   if(initial.source==='commander-specialty'||rule==='underdog'||rule==='women')return initial;
   const criteria=campaignCriteria(rule);
   // Numerical challenges read the transformed attributes.

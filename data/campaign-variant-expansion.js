@@ -2521,6 +2521,7 @@
     }
   ]
 };
+  for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
   root.DA_CAMPAIGN_VARIANT_EXPANSION = Object.freeze(Object.fromEntries(Object.entries(DATA).map(([id,forms])=>[id,Object.freeze(forms.map(f=>Object.freeze(f)))])));
   if(typeof module!=='undefined'&&module.exports) module.exports=root.DA_CAMPAIGN_VARIANT_EXPANSION;
 })(typeof window!=='undefined'?window:globalThis);

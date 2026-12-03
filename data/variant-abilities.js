@@ -112,6 +112,9 @@
       tier,kind,limit
     });
   }
+  for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) {
+    for (const form of forms) lookup[key+'|'+form.name] = Object.freeze(form.ability);
+  }
   const VARIANT_ABILITY_PROFILES=Object.freeze(lookup);
   function variantAbilityProfile(base,form){
     if(!base||!form)return null;
