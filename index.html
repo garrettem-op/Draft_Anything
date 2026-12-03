@@ -1238,7 +1238,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-exceptional-power.js"></script>
 <script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
-<script src="data/brawl-combat.js?v=20261130-v2"></script>
+<script src="data/brawl-combat.js?v=20261203-army-last-stand"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
 <script src="data/campaign.js?v=20261201-rotating-board"></script>
@@ -6009,7 +6009,7 @@ document.addEventListener('click', e => {
       if (!armyPreview) return;
       if (armyView) {S.mode='army'; render(); return;}
       t.disabled=true;
-      import('./army-beta/view.mjs').then(m=>m.createArmyView({
+      import('./army-beta/view.mjs?v=20261203-last-stand').then(m=>m.createArmyView({
         slots:SPORTS.brawl.pos, candidates:()=>BUILTIN.filter(k=>k!=='mashup').flatMap(getCands),
         fit:(c,p)=>fitAI('brawl',c,p), team:r=>teamScore('brawl',r), rngFrom, esc,
         combat:(teams,rng,army)=>window.DA_BRAWL_COMBAT.resolveBrawlCombat(...teams,teams.map(t=>t.rating),rng,{army})

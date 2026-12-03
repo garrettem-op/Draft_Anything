@@ -24,7 +24,9 @@ async function run() {
           previous=options;
           await page.locator('[data-act="army-pick"]').first().click();
           await page.locator('[data-act="army-restart"]').waitFor();
-          assert.match(await page.locator('main').innerText(),/Victory|Defeat/);
+          assert.match(await page.locator('main').innerText(),/Victory|Defeat|Unresolved battle/);
+          assert.equal(await page.locator('main li').filter({hasText:/\(reinforcement\)/}).count(),2);
+          assert.equal(await page.locator('main li').filter({hasText:/\(commander\)/}).count(),2);
           await page.locator('[data-act="army-restart"]').click();
         }
       } finally {await browser.close();}

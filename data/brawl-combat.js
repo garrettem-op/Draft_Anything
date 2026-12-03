@@ -479,11 +479,27 @@
       return kind?{kind,name:row.cand.n,will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
     });
     const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
+    const supportActive=[true,true];
+    function armyDefeat(f){
+      if(!options.army)return;
+      const next=options.army.defeat(f.side,f.id);
+      if(!next)return;
+      supportActive[f.side]=false;
+      const entrant=fighter(next.row,f.side);
+      if(next.troops){
+        entrant.hp=entrant.maxHp=next.hp;
+        entrant.ability=null; entrant.wardHp=0; entrant.shield=null; entrant.shieldHp=0;
+      }
+      fighters[f.side].push(entrant);
+      names[f.side].set(entrant.id,entrant.name);
+      log({round,type:'last-stand',side:f.side,fighter:entrant.id});
+    }
     let round=0,attacks=0;
-    for(round=1;round<=90;round++) {
+    const limit=options.army?600:90;
+    for(round=1;round<=limit;round++) {
       if(round>=MEDIC_FIRST_ROUND&&(round-MEDIC_FIRST_ROUND)%MEDIC_EVERY===0)for(let side=0;side<2;side++){
         const medic=medics[side];
-        if(!medic)continue;
+        if(!medic||!supportActive[side])continue;
         const hurt=fighters[side].filter(f=>f.hp>0&&f.hp<f.maxHp).sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp||byIdentity(a,b))[0];
         if(!hurt)continue;
         const amount=Math.min(hurt.maxHp-hurt.hp,Math.max(1,Math.round(hurt.maxHp*MEDIC_SHARE)));
@@ -492,7 +508,7 @@
       }
       for(let side=0;side<2;side++){
         const sup=supports[side];
-        if(!sup)continue;
+        if(!sup||!supportActive[side])continue;
         if(sup.kind==='shielding'&&round>=SUPPORT.shieldFirst&&(round-SUPPORT.shieldFirst)%SUPPORT.shieldEvery===0){
           const ally=fighters[side].filter(f=>f.hp>0&&f.shieldHp<SUPPORT.shieldCap).sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp||byIdentity(a,b))[0];
           if(ally){
@@ -592,7 +608,7 @@
         // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
         const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
         if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
-        if(supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
+        if(supportActive[f.side]&&supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
         f.hitChanceSum+=hitChance;
         if(rng()>hitChance){
           log({round,type:'miss',attacker:f.id,side:f.side,target:target.id,
@@ -676,12 +692,12 @@
         }
         // A prophecy's holder falters before its doom ("as if in sudden doubt", The Return of the King).
         const doubt=!!f.prophecy&&(f.prophecy.traits.includes('women')&&target.women||f.prophecy.archetypes.includes(target.archetype))?PROPHECY_DOUBT:1;
-        const analysis=supports[f.side]?.kind==='analysis'?SUPPORT.analysis:1;
+        const analysis=supportActive[f.side]&&supports[f.side]?.kind==='analysis'?SUPPORT.analysis:1;
         let incoming=finisher?Math.max(target.hp,1):Math.max(1,Math.round((raw-prevented)*form*doubt*analysis*(duel?duel.edge:1)));
         // Fight rule 9: a protection turns a share of one named enemy's blows back on that enemy.
         let rebound=0;
         // Only the enemy's curses and powers rebound, not every blow (the 1981 and 1998 curses).
-        if(!finisher&&!bodily&&target.protection&&target.protection.against.includes(f.researchId)){
+        if(!finisher&&!bodily&&!options.army?.isTroops(f)&&target.protection&&target.protection.against.includes(f.researchId)){
           rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
         }
         if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
@@ -698,19 +714,19 @@
         t.hits++;t.dmg+=incoming;
         // Extraction: once a fight, the side's Reinforcement pulls a fallen ally out and back in.
         const ext=supports[target.side];
-        if(target.hp===0&&ext&&ext.kind==='extraction'&&!ext.extracted){
+        if(target.hp===0&&!options.army&&ext&&ext.kind==='extraction'&&!ext.extracted){
           ext.extracted=target.name;ext.uses++;target.hp=Math.max(1,Math.round(target.maxHp*SUPPORT.extractShare));
           log({round,type:'extract',side:target.side,fighter:target.id,by:ext.name,hp:target.hp});
         }
         if(target.hp===0){
           f.kos++;
-          options.army?.defeat(target.side,target.id);
+          armyDefeat(target);
           target.koRound=round;
           target.koBy=f.name;
         }
         if(rebound>0){
           f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
-          if(f.hp===0){options.army?.defeat(f.side,f.id);target.kos++;f.koRound=round;f.koBy=target.name;}
+          if(f.hp===0){armyDefeat(f);target.kos++;f.koRound=round;f.koBy=target.name;}
           log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
         }
         log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,
@@ -753,12 +769,12 @@
       };
     };
     const sides=[sideSummary(0),sideSummary(1)];
-    if(sides[0].survivors&&sides[1].survivors)
+    if(!options.army&&sides[0].survivors&&sides[1].survivors)
       throw new Error('Battle Royale combat failed to resolve in 90 rounds');
-    const winner=sides[0].survivors?0:1,loser=1-winner;
+    const winner=options.army&&Boolean(sides[0].survivors)===Boolean(sides[1].survivors)?null:sides[0].survivors?0:1,loser=winner===null?null:1-winner;
     const result={
-      version:2,model:'typed-signature-v3-intrinsic-peer',winner,rounds:round,attacks,
-      line:[sides[winner].kos,sides[loser].kos,
+      version:2,model:'typed-signature-v3-intrinsic-peer',winner,rounds:Math.min(round,limit),attacks,
+      line:winner===null?[sides[0].kos,sides[1].kos,'unresolved']:[sides[winner].kos,sides[loser].kos,
         sides[loser].kos===0?'flawless':sides[winner].survivors===1?'last one standing':''],
       sides
     };

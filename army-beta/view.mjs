@@ -1,4 +1,4 @@
-import {fields,forceIds,startBattle,cpuPick,validateForce} from './battle.mjs';
+import {fields,forceIds,startBattle,cpuPick,validateForce} from './battle.mjs?v=20261203-last-stand';
 
 export async function createArmyView(api) {
   const forces=await Promise.all(forceIds.map(async id=>{
@@ -42,13 +42,13 @@ export async function createArmyView(api) {
   }
   const button=(id,label)=>'<button class="btn" data-act="army-pick" data-id="'+esc(id)+'">'+esc(label)+'</button>';
   function render(){
-    const prompt=!field?'Draft your '+slots[turn].nm:!result?'Choose your force':result.winner===0?'Victory':'Defeat';
+    const prompt=!field?'Draft your '+slots[turn].nm:!result?'Choose your force':result.winner===null?'Unresolved battle':result.winner===0?'Victory':'Defeat';
     let body;
     if(!field)body='<p>Pick '+(turn+1)+' of '+slots.length+' · CPU drafts from the same hand.</p>'+hand.map(c=>button(c.id,c.n)).join(' ');
     else if(!result)body='<p>'+esc(field.name)+' · '+(cpuFirst?'CPU picked '+esc(picked[1].name)+' first.':'You have first pick.')+'</p>'+forces.filter(f=>!picked.includes(f)).map(f=>button(f.id,f.name+' · '+f.deployment.units)).join(' ');
     else body='<p>'+esc(field.name)+' · '+result.rounds+' rounds</p>'+report.states.map((state,i)=>{
       const cmd=report.command[i];
-      return '<section><h3>'+(i?'CPU':'Your team')+' · '+esc(picked[i].name)+'</h3><p>Commander '+esc(cmd.name)+' · command fit '+Math.round(cmd.fit)+(cmd.style?' · '+esc(cmd.style):'')+(cmd.affinity?' · canonical affinity':'')+'</p><p>'+state.casualties+' casualties / '+state.initial+' deployed · '+state.reserve+' in reserve</p><ul>'+state.companies.map(c=>'<li>'+esc(Object.values(teams[i]).find(hero=>hero.id===c.id).n)+' · '+(c.alive?'standing':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul></section>';
+      return '<section><h3>'+(i?'CPU':'Your team')+' · '+esc(picked[i].name)+'</h3><p>Commander '+esc(cmd.name)+' · command fit '+Math.round(cmd.fit)+(cmd.style?' · '+esc(cmd.style):'')+(cmd.affinity?' · canonical affinity':'')+'</p><p>'+state.casualties+' casualties / '+state.initial+' deployed · '+state.independent+' fighting independently</p><ul>'+state.companies.map(c=>'<li>'+esc(Object.values(teams[i]).find(hero=>hero.id===c.id).n)+(c.role==='hero'?'':' ('+c.role+')')+' · '+(c.active?'standing':c.alive?'held in reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (state.transfers.some(t=>t.units)?'<h4>Fallbacks</h4><ul>'+state.transfers.filter(t=>t.units).map(t=>'<li>'+t.units+' troops fell back from '+esc(Object.values(teams[i]).find(hero=>hero.id===t.from).n)+' to '+(t.to?esc(Object.values(teams[i]).find(hero=>hero.id===t.to).n):'independent resistance')+'</li>').join('')+'</ul>':'')+'</section>';
     }).join('')+'<button class="btn" data-act="army-restart">Draft again</button>';
     return '<section class="card"><h2>Army Battle β · '+esc(prompt)+'</h2>'+body+'</section>';
   }
