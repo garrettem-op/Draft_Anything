@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "morgul-host",
+  "name": "Morgul siege infantry",
+  "continuity": "Return of the King, siege of Minas Tirith",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 160,
+    "unitType": "Orc assault infantry",
+    "note": "Scenario headcount for matchup testing. Orcs form part of the siege host. This infantry detachment excludes Grond, the Nazgûl and allied mûmakil."
+  },
+  "ratings": {
+    "meleeOffense": 76,
+    "rangedOffense": 45,
+    "meleeDefense": 66,
+    "rangedDefense": 49,
+    "antiAir": 12,
+    "antiArmor": 27,
+    "mobility": 51,
+    "moraleResilience": 68
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/Siege_of_Gondor",
+      "supports": "Orcs form part of the siege host. This infantry detachment excludes Grond, the Nazgûl and allied mûmakil."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Orc assault infantry",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "lotr:witch-king-of-angmar",
+  "ratingRationale": {
+    "meleeOffense": "Orc assault infantry. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Orc assault infantry. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Orc assault infantry. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Orc assault infantry. A closing formation is exposed between cover and contact.",
+    "antiAir": "Orc assault infantry. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Orc assault infantry. No specialized anti-armor system included in the deployment.",
+    "mobility": "Orc assault infantry. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Orc assault infantry. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

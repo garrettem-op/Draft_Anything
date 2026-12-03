@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "pandoran-riders",
+  "name": "Na’vi ikran riders",
+  "continuity": "Avatar (2009), Hallelujah Mountains",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 45,
+    "unitType": "Tayrangi mounted archers",
+    "note": "Scenario headcount for matchup testing. Tayrangi answered the call with experienced ikran riders. Rider and mount count as one fighting unit; no wildlife reinforcements."
+  },
+  "ratings": {
+    "meleeOffense": 55,
+    "rangedOffense": 87,
+    "meleeDefense": 61,
+    "rangedDefense": 80,
+    "antiAir": 82,
+    "antiArmor": 24,
+    "mobility": 96,
+    "moraleResilience": 84
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.avatar.com/pandorapedia/tayrangi-clan",
+      "supports": "Tayrangi answered the call with experienced ikran riders. Rider and mount count as one fighting unit; no wildlife reinforcements."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Tayrangi mounted archers",
+    "penetration": 1,
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": true
+  },
+  "commanderId": null,
+  "ratingRationale": {
+    "meleeOffense": "Tayrangi mounted archers. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "Tayrangi mounted archers. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Tayrangi mounted archers. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Tayrangi mounted archers. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Tayrangi mounted archers. Weapons and engagement angles permit sustained attacks on visible airborne targets.",
+    "antiArmor": "Tayrangi mounted archers. No specialized anti-armor system included in the deployment.",
+    "mobility": "Tayrangi mounted archers. Mounted or airborne movement increases access across open terrain.",
+    "moraleResilience": "Tayrangi mounted archers. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

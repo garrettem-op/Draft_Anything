@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "angband-host",
+  "name": "Angband orc host",
+  "continuity": "The Silmarillion, War of Wrath",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 185,
+    "unitType": "Angband orc infantry",
+    "note": "Scenario headcount for matchup testing. Bounded infantry contingent of Morgoth’s host. Dragons, Balrogs and Morgoth personally are outside its equipment."
+  },
+  "ratings": {
+    "meleeOffense": 75,
+    "rangedOffense": 54,
+    "meleeDefense": 61,
+    "rangedDefense": 51,
+    "antiAir": 20,
+    "antiArmor": 32,
+    "mobility": 58,
+    "moraleResilience": 66
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/War_of_Wrath",
+      "supports": "Bounded infantry contingent of Morgoth’s host. Dragons, Balrogs and Morgoth personally are outside its equipment."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Angband orc infantry",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "lotr:morgoth-melkor",
+  "ratingRationale": {
+    "meleeOffense": "Angband orc infantry. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Angband orc infantry. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Angband orc infantry. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Angband orc infantry. A closing formation is exposed between cover and contact.",
+    "antiAir": "Angband orc infantry. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Angband orc infantry. No specialized anti-armor system included in the deployment.",
+    "mobility": "Angband orc infantry. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Angband orc infantry. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

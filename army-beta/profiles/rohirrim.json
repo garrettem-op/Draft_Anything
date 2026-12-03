@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "rohirrim",
+  "name": "Riders of Rohan",
+  "continuity": "Return of the King, Pelennor Fields",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 100,
+    "unitType": "Mounted spear and sword riders",
+    "note": "Scenario headcount for matchup testing. Théoden leads the mounted relief force. Count a horse and rider once."
+  },
+  "ratings": {
+    "meleeOffense": 89,
+    "rangedOffense": 38,
+    "meleeDefense": 75,
+    "rangedDefense": 50,
+    "antiAir": 13,
+    "antiArmor": 37,
+    "mobility": 94,
+    "moraleResilience": 88
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_the_Pelennor_Fields",
+      "supports": "Théoden leads the mounted relief force. Count a horse and rider once."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Mounted spear and sword riders",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "lotr:theoden",
+  "ratingRationale": {
+    "meleeOffense": "Mounted spear and sword riders. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Mounted spear and sword riders. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Mounted spear and sword riders. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Mounted spear and sword riders. A closing formation is exposed between cover and contact.",
+    "antiAir": "Mounted spear and sword riders. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Mounted spear and sword riders. No specialized anti-armor system included in the deployment.",
+    "mobility": "Mounted spear and sword riders. Mounted or airborne movement increases access across open terrain.",
+    "moraleResilience": "Mounted spear and sword riders. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

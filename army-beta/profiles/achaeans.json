@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "achaeans",
+  "name": "Achaean assault party",
+  "continuity": "Odyssey, Book VIII (sack of Troy)",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 90,
+    "unitType": "Spear and shield infantry",
+    "note": "Scenario headcount for matchup testing. The concealed party emerges from the horse; this scenario fields the assault party without a reusable horse or divine aid."
+  },
+  "ratings": {
+    "meleeOffense": 83,
+    "rangedOffense": 30,
+    "meleeDefense": 79,
+    "rangedDefense": 65,
+    "antiAir": 5,
+    "antiArmor": 24,
+    "mobility": 63,
+    "moraleResilience": 84
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://pressbooks.bccampus.ca/greekromanmyth/chapter/the-end-of-the-war/",
+      "supports": "The concealed party emerges from the horse; this scenario fields the assault party without a reusable horse or divine aid."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Spear and shield infantry",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "actionmovies:agamemnon",
+  "ratingRationale": {
+    "meleeOffense": "Spear and shield infantry. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Spear and shield infantry. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Spear and shield infantry. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Spear and shield infantry. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Spear and shield infantry. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Spear and shield infantry. No specialized anti-armor system included in the deployment.",
+    "mobility": "Spear and shield infantry. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Spear and shield infantry. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

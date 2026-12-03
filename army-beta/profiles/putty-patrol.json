@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "putty-patrol",
+  "name": "Rita’s Putty Patrol",
+  "continuity": "Mighty Morphin Power Rangers, season one",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 180,
+    "unitType": "Original clay foot soldiers",
+    "note": "Scenario headcount for matchup testing. Rita’s original patrol fights in groups. Excludes Z-Putties, named monsters and mid-battle replacements."
+  },
+  "ratings": {
+    "meleeOffense": 49,
+    "rangedOffense": 0,
+    "meleeDefense": 36,
+    "rangedDefense": 20,
+    "antiAir": 0,
+    "antiArmor": 8,
+    "mobility": 61,
+    "moraleResilience": 63
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.hasbro.com/common/instruct/Mighty_Morphin_Power_Rangers_Electronic_LCD_Game.pdf",
+      "supports": "Rita’s original patrol fights in groups. Excludes Z-Putties, named monsters and mid-battle replacements."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Original clay foot soldiers",
+    "penetration": 1,
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": false
+  },
+  "commanderId": null,
+  "ratingRationale": {
+    "meleeOffense": "Original clay foot soldiers. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "No eligible attack of this type with the listed equipment.",
+    "meleeDefense": "Original clay foot soldiers. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Original clay foot soldiers. A closing formation is exposed between cover and contact.",
+    "antiAir": "No eligible attack of this type with the listed equipment.",
+    "antiArmor": "Original clay foot soldiers. No specialized anti-armor system included in the deployment.",
+    "mobility": "Original clay foot soldiers. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Original clay foot soldiers. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

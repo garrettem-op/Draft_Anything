@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "crazy-88",
+  "name": "Crazy 88",
+  "continuity": "Kill Bill Vol. 1, House of Blue Leaves",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 50,
+    "unitType": "Sword fighters",
+    "note": "Scenario headcount for matchup testing. The House of Blue Leaves sequence supplies the sword-fighting contingent. Excludes named duelists and treats headcount as a scenario choice."
+  },
+  "ratings": {
+    "meleeOffense": 82,
+    "rangedOffense": 0,
+    "meleeDefense": 74,
+    "rangedDefense": 31,
+    "antiAir": 0,
+    "antiArmor": 8,
+    "mobility": 70,
+    "moraleResilience": 59
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://test.miramax.com/movie/kill-bill-volume-i/",
+      "supports": "The House of Blue Leaves sequence supplies the sword-fighting contingent. Excludes named duelists and treats headcount as a scenario choice."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Sword fighters",
+    "penetration": 1,
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": false
+  },
+  "commanderId": "actionmovies:o-ren-ishii",
+  "ratingRationale": {
+    "meleeOffense": "Sword fighters. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "No eligible attack of this type with the listed equipment.",
+    "meleeDefense": "Sword fighters. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Sword fighters. A closing formation is exposed between cover and contact.",
+    "antiAir": "No eligible attack of this type with the listed equipment.",
+    "antiArmor": "Sword fighters. No specialized anti-armor system included in the deployment.",
+    "mobility": "Sword fighters. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Sword fighters. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

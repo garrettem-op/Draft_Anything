@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "moria-orcs",
+  "name": "Orcs of Moria",
+  "continuity": "Fellowship of the Ring, Chamber of Mazarbul",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 140,
+    "unitType": "Orcs with blades, spears and bows",
+    "note": "Scenario headcount for matchup testing. Orcs confront the Fellowship in Moria. Excludes the troll and Balrog."
+  },
+  "ratings": {
+    "meleeOffense": 73,
+    "rangedOffense": 52,
+    "meleeDefense": 59,
+    "rangedDefense": 46,
+    "antiAir": 17,
+    "antiArmor": 18,
+    "mobility": 71,
+    "moraleResilience": 57
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_the_Chamber_of_Mazarbul",
+      "supports": "Orcs confront the Fellowship in Moria. Excludes the troll and Balrog."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Orcs with blades, spears and bows",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": null,
+  "ratingRationale": {
+    "meleeOffense": "Orcs with blades, spears and bows. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "Orcs with blades, spears and bows. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Orcs with blades, spears and bows. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Orcs with blades, spears and bows. A closing formation is exposed between cover and contact.",
+    "antiAir": "Orcs with blades, spears and bows. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Orcs with blades, spears and bows. No specialized anti-armor system included in the deployment.",
+    "mobility": "Orcs with blades, spears and bows. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Orcs with blades, spears and bows. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}
