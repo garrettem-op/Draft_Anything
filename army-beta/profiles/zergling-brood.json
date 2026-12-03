@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "zergling-brood",
+  "name": "Zergling brood",
+  "continuity": "StarCraft II: Legacy of the Void",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 240,
+    "unitType": "unupgraded zerglings",
+    "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
+  },
+  "ratings": {
+    "meleeOffense": 82,
+    "rangedOffense": 0,
+    "meleeDefense": 42,
+    "rangedDefense": 30,
+    "antiAir": 0,
+    "antiArmor": 16,
+    "mobility": 90,
+    "moraleResilience": 78
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://liquipedia.net/starcraft2/Zergling_%28Legacy_of_the_Void%29",
+      "supports": "Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "claws",
+    "penetration": 1,
+    "resistance": 0,
+    "bodyResistance": 0,
+    "airTargets": false
+  },
+  "commanderId": "games:sarah-kerrigan",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "rangedOffense": "Precision at range. Beta estimate for unupgraded zerglings. No attack of this type in this deployment.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for unupgraded zerglings. No attack of this type in this deployment.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "mobility": "Movement and access to the target. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for unupgraded zerglings. Fast ground melee units attack with claws. No upgrades, ranged attack or aerial targets."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

@@ -4275,6 +4275,8 @@ function renderField(sportKey, roster, o = {}) {
 }
 
 // ----- Header + modal -----
+const armyPreview = new URLSearchParams(location.search).get('armyBeta') === '1';
+let armyView;
 function renderTop() {
   return `<header class="top">
     <div class="brand"><h1>Draft <em>Anything</em></h1><small>Any pool · any sport</small></div>
@@ -4284,6 +4286,7 @@ function renderTop() {
       <button data-act="mode" data-mode="h2h" aria-pressed="${S.mode === 'h2h'}">Head-to-Head</button>
        <button data-act="mode" data-mode="grid" aria-pressed="${S.mode === 'grid'}">Daily Grid</button>
       <button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>
+      ${armyPreview ? '<button data-act="army-open">Army Battle β</button>' : ''}
       <button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>
     </div>
     <button class="linkish" data-act="open-guide">Character guide</button><button class="linkish" data-act="howto">How scoring works</button>
@@ -5790,13 +5793,14 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
+  if (S.mode === 'army' && armyView) main = armyView.render();
+  else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
   else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
   else if (S.mode === 'champ' && S.champ.campaignMode) main = renderCampaign();
   else if (S.mode !== 'h2h') main = S.champ.stage === 'setup' ? renderChampSetup() : S.champ.stage === 'draft' ? renderChampDraft() : S.champ.result && S.champ.result.cross ? renderPerfectResults() : renderChampResults();
   else main = renderH2H();
-  const draftActive = (S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
+  const draftActive = (S.mode==='army' || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
@@ -5990,6 +5994,18 @@ document.addEventListener('click', e => {
   if (t.dataset.act === 'close-modal' && e.target?.closest?.('[data-stop]') && !e.target?.closest?.('button[data-act="close-modal"]')) return;
   const a = t.dataset.act, c = S.champ, h = S.h2h;
   switch (a) {
+    case 'army-open':
+      if (!armyPreview) return;
+      if (armyView) {S.mode='army'; render(); return;}
+      t.disabled=true;
+      import('./army-beta/view.mjs').then(m=>m.createArmyView({
+        slots:SPORTS.brawl.pos, candidates:()=>BUILTIN.filter(k=>k!=='mashup').flatMap(getCands),
+        fit:(c,p)=>fitAI('brawl',c,p), team:r=>teamScore('brawl',r), rngFrom, esc,
+        combat:(teams,rng,army)=>window.DA_BRAWL_COMBAT.resolveBrawlCombat(...teams,teams.map(t=>t.rating),rng,{army})
+      })).then(view=>{armyView=view; S.mode='army';render();}).catch(error=>{t.disabled=false;t.textContent='Retry Army Battle';console.error(error);});
+      return;
+    case 'army-pick': armyView.pick(t.dataset.id);render();return;
+    case 'army-restart': armyView.restart();render();return;
     case 'mode': S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
     case 'tap-pick': {
       if (!S.tapone) S.tapone = TapOne.newState();
