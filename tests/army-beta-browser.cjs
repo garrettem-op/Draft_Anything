@@ -13,22 +13,22 @@ async function run() {
         const page = await browser.newPage(devices['iPhone 13']);
         await page.goto('http://127.0.0.1:'+port,{waitUntil:'domcontentloaded'});
         assert.equal(await page.locator('[data-act="army-open"]').count(),0);
-        await page.goto('http://127.0.0.1:'+port+'/?armyBeta=1',{waitUntil:'domcontentloaded'});
-        await page.locator('[data-act="army-open"]').click();
-        let previous;
-        for(let match=0;match<2;match++){
-          for(let slot=0;slot<7;slot++) await page.locator('[data-act="army-pick"]').first().click();
-          const options=await page.locator('[data-act="army-pick"]').count();
-          assert.ok([4,5].includes(options));
-          if(previous)assert.notEqual(options,previous);
-          previous=options;
-          await page.locator('[data-act="army-pick"]').first().click();
-          await page.locator('[data-act="army-restart"]').waitFor();
-          assert.match(await page.locator('main').innerText(),/Victory|Defeat|Unresolved battle/);
-          assert.equal(await page.locator('main li').filter({hasText:/\(reinforcement\)/}).count(),2);
-          assert.equal(await page.locator('main li').filter({hasText:/\(commander\)/}).count(),2);
-          await page.locator('[data-act="army-restart"]').click();
-        }
+        await page.evaluate(()=>{
+          S.mode='deal';
+          Object.assign(S.champ,{sport:'brawl',poolId:'mcu',opps:3,format:'quick',stage:'draft',
+            roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
+          runChampionship();render();
+        });
+        assert.equal(await page.locator('[data-act="army-select"]').count(),5);
+        await page.locator('[data-act="army-select"]').first().click();
+        const result=await page.evaluate(()=>({
+          stage:S.champ.stage,
+          army:S.champ.result?.teams[0].score.armyId,
+          games:S.champ.result?.sim.games.map(g=>g.combat?.army?.forces)
+        }));
+        assert.equal(result.stage,'results');
+        assert.ok(result.army&&result.games.every(g=>g.length===2));
+        await page.locator('.da-results-screen').waitFor();
       } finally {await browser.close();}
     }
   } finally {server.kill();}

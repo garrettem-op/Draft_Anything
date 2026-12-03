@@ -1238,10 +1238,13 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-exceptional-power.js"></script>
 <script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
+<script src="army-beta/core.js?v=20261203-standard"></script>
+<script src="army-beta/battle.js?v=20261203-standard"></script>
+<script src="army-beta/catalog.js?v=20261203-standard"></script>
 <script src="data/brawl-combat.js?v=20261203-army-last-stand"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
-<script src="data/campaign.js?v=20261201-rotating-board"></script>
+<script src="data/campaign.js?v=20261203-armies"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
@@ -1251,7 +1254,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
 <script src="data/campaign-strategy.js?v=20261201-rotating-board"></script>
-<script src="data/after-action.js?v=20261130-fighter-stats"></script>
+<script src="data/after-action.js?v=20261203-armies"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
@@ -3309,10 +3312,14 @@ function playGame(sportKey, A, B, sigma, rng, playoff = false) {
   if (m === 0) { const tiebreak = rng() < 0.5 ? -0.01 : 0.01; randomDelta += tiebreak; m=tiebreak; }
   // Ratings adjust combat effectiveness, but only modeled hits and depletion cause KOs.
   const hasFighters=T=>Array.isArray(T?.rows)&&T.rows.some(r=>r.cand&&!r.pos.coach&&!r.pos.bench);
+  const forceA=armyCatalog.find(f=>f.id===A.armyId),forceB=armyCatalog.find(f=>f.id===B.armyId);
+  const field=forceA&&forceB?(A.armyField||armyField(rng)):null;
+  const army=sportKey==='brawl'&&field?DA_ARMY_BATTLE.startBattle([forceA,forceB],[A,B],field,rng):null;
   const combat=sportKey==='brawl'&&hasFighters(A)&&hasFighters(B)
     ?window.DA_BRAWL_COMBAT.resolveBrawlCombat(A,B,
-      [g.ra+randomDelta/2,g.rb-randomDelta/2],rng)
+      [g.ra+randomDelta/2,g.rb-randomDelta/2],rng,army?{army}:{})
     :null;
+  if(army&&combat)combat.army={...army.report(),forces:[forceA.name,forceB.name],names:[A,B].map(t=>Object.fromEntries(t.rows.filter(r=>r.cand).map(r=>[r.cand.id,r.cand.n])))};
   const w=combat?combat.winner:(m>0?0:1);
   const result={ winner:w,margin:Math.abs(m),
     line:combat?combat.line:scoreline(sportKey,Math.abs(m),(g.ra+g.rb)/2,rng),
@@ -3383,13 +3390,20 @@ function scoreline(sportKey, margin, avg, r) {
 }
 
 // Full championship: round robin then a seeded playoff bracket.
+function decisiveGame(sportKey,A,B,sigma,rng,playoff){
+  for(let attempt=0;attempt<8;attempt++){
+    const g=playGame(sportKey,A,B,sigma,rng,playoff);
+    if(g.winner!==null)return g;
+  }
+  throw new Error('Battle remained unresolved after eight replays. You can rerun the tournament.');
+}
 function simChampionship(sportKey, teams, sigma, rng) {
   // teams: [{ name, roster, score:{rating,...}, user? }]
   const n = teams.length;
   const rec = teams.map(() => ({ w: 0, l: 0, pf: 0, pa: 0 }));
   const games = [];
   for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
-    const g = playGame(sportKey, teams[i].score, teams[j].score, sigma, rng);
+    const g = decisiveGame(sportKey, teams[i].score, teams[j].score, sigma, rng);
     const [W, L] = g.winner === 0 ? [i, j] : [j, i];
     rec[W].w++; rec[L].l++;
     rec[W].pf += g.line[0]; rec[W].pa += g.line[1]; rec[L].pf += g.line[1]; rec[L].pa += g.line[0];
@@ -3403,7 +3417,7 @@ function simChampionship(sportKey, teams, sigma, rng) {
   let round = pairs.map(([a, b]) => [seeds[a], seeds[b]]);
   const rounds = [];
   while (true) {
-    const res = round.map(([a, b]) => { const g = playGame(sportKey, teams[a].score, teams[b].score, sigma, rng, true); return { a, b, w: g.winner === 0 ? a : b, line: g.line, m: g.margin, bo: 1, breakdown:g.breakdown, combat:g.combat, ev: g.ev.map(e => ({ ...e, team: e.side === 0 ? a : b, g: 1 })) }; });
+    const res = round.map(([a, b]) => { const g = decisiveGame(sportKey, teams[a].score, teams[b].score, sigma, rng, true); return { a, b, w: g.winner === 0 ? a : b, line: g.line, m: g.margin, bo: 1, breakdown:g.breakdown, combat:g.combat, ev: g.ev.map(e => ({ ...e, team: e.side === 0 ? a : b, g: 1 })) }; });
     rounds.push(res);
     if (res.length === 1) break;
     const next = [];
@@ -3487,7 +3501,7 @@ function playoffField(sportKey, n) {
 function playSeries(sportKey, teams, a, b, bo, sigma, rng) {
   const need = Math.ceil(bo / 2); let wa = 0, wb = 0, last = null; const games = [], ev = [];
   while (wa < need && wb < need) {
-    const g = playGame(sportKey, teams[a].score, teams[b].score, sigma, rng, true);
+    const g = decisiveGame(sportKey, teams[a].score, teams[b].score, sigma, rng, true);
     games.push({ w:g.winner===0?a:b,line:g.line,breakdown:g.breakdown,combat:g.combat });
     for (const e of g.ev) ev.push({ ...e, team: e.side === 0 ? a : b, g: games.length });
     if (g.winner === 0) wa++; else wb++;
@@ -3502,7 +3516,7 @@ function simSeason(sportKey, teams, rng) {
   const games = [];
   for (const [a, b] of seasonSchedule(n, S.games)) {
     if (sportKey==='brawl') {
-      const g=playGame(sportKey,teams[a].score,teams[b].score,sigma,rng);
+      const g=decisiveGame(sportKey,teams[a].score,teams[b].score,sigma,rng);
       const W=g.winner===0?a:b,L=W===a?b:a;
       rec[W].w++;rec[L].l++;
       rec[W].pf+=g.line[0];rec[W].pa+=g.line[1];
@@ -4116,7 +4130,7 @@ function loadBoard(mode) {
   return st;
 }
 const S = {
-  mode: lsGet('da.mode', 'champ'),
+  mode: lsGet('da.mode', 'champ')==='army'?'champ':lsGet('da.mode', 'champ'),
   boards: { champ: loadBoard('champ'), deal: loadBoard('deal') },
   get champ() { return this.boards[this.mode === 'deal' ? 'deal' : 'champ']; },
   custom: {},           // custom pools from db/local
@@ -4284,8 +4298,26 @@ function renderField(sportKey, roster, o = {}) {
 }
 
 // ----- Header + modal -----
-const armyPreview = new URLSearchParams(location.search).get('armyBeta') === '1';
-let armyView;
+const armyCatalog=DA_ARMY_CATALOG.map(DA_ARMY_BATTLE.validateForce);
+let armySelection=null;
+function armyField(rng){return DA_ARMY_BATTLE.fields[Math.floor(rng()*DA_ARMY_BATTLE.fields.length)];}
+function armyFirstSide(id){return rngFrom(id+':army-first')()<.5?'host':'guest';}
+function armyChoices(action,field,excluded=[],heading='Choose your army'){
+  return '<section class="panel" style="padding:16px"><h2 class="h">'+esc(heading)+'</h2>'+ (field?'<p>Battlefield: '+esc(field.name)+'</p>':'<p>Your army remains with you for this tournament.</p>')+
+    armyCatalog.filter(f=>!excluded.includes(f.id)).map(f=>'<button class="btn" style="margin:4px" data-act="'+action+'" data-id="'+esc(f.id)+'">'+esc(f.name)+' · '+f.deployment.units+' troops</button>').join('')+'</section>';
+}
+function armyCpu(score,field,excluded=[]){
+  const cmd=score.rows.find(r=>r.pos.coach)?.cand?.id;
+  return DA_ARMY_BATTLE.cpuPick(armyCatalog.filter(f=>!excluded.includes(f.id)),field,f=>f.commanderId===cmd?1.3:1,()=>1).id;
+}
+function assignSeasonArmies(teams,id,rng){
+  teams[0].score.armyId=id;
+  for(const t of teams.slice(1))t.score.armyId=armyCpu(t.score,armyField(rng));
+}
+function armyReportHTML(combat,names){
+  const a=combat?.army;if(!a)return '';
+  return '<section class="panel" style="padding:12px"><h3 class="h">'+esc(a.field)+'</h3>'+a.states.map((s,i)=>'<p><b>'+esc(names[i])+' · '+esc(a.forces[i])+'</b><br>'+s.casualties+' / '+s.initial+' casualties · '+(s.initial-s.casualties)+' survivors</p><ul>'+s.companies.map(c=>'<li>'+esc(a.names[i][c.id]||c.id)+' · '+esc(c.role)+' · '+(c.active?'standing':c.alive?'reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (s.transfers.some(t=>t.units)?'<p>'+s.transfers.filter(t=>t.units).map(t=>t.units+' from '+esc(a.names[i][t.from])+' to '+esc(t.to?a.names[i][t.to]:'independent resistance')).join('<br>')+'</p>':'')).join('')+'</section>';
+}
 function renderTop() {
   return `<header class="top">
     <div class="brand"><h1>Draft <em>Anything</em></h1><small>Any pool · any sport</small></div>
@@ -4295,7 +4327,6 @@ function renderTop() {
       <button data-act="mode" data-mode="h2h" aria-pressed="${S.mode === 'h2h'}">Head-to-Head</button>
        <button data-act="mode" data-mode="grid" aria-pressed="${S.mode === 'grid'}">Daily Grid</button>
       <button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>
-      ${armyPreview ? '<button data-act="army-open">Army Battle β</button>' : ''}
       <button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>
     </div>
     <button class="linkish" data-act="open-guide">Character guide</button><button class="linkish" data-act="howto">How scoring works</button>
@@ -4765,8 +4796,9 @@ function renderChampDraft() {
 }
 
 // ----- Championship: simulate + results -----
-function runChampionship() {
-  if (!handMode()) return runPerfectSeason();
+function runChampionship(armyId) {
+  if(S.champ.sport==='brawl'&&!armyId){if(!rosterFull(S.champ.sport,S.champ.roster))return;armySelection={kind:'season'};return;}
+  if (!handMode()) return runPerfectSeason(armyId);
   const c = S.champ, sp = SPORTS[c.sport];
   const seed = Date.now() + ':' + Math.random();
   const rng = rngFrom(seed);
@@ -4780,6 +4812,7 @@ function runChampionship() {
   const names = poolRivalTeamNames(c.poolId, c.opps, rng, mineName);
   const teams = [{ name: mineName, roster: variantRoster(c), user: true }, ...ai.map((r, i) => ({ name: names[i], roster: cpuVariantRoster(c.sport,r,'board|'+c.variantSeed+'|cpu|'+i) }))];
   for (const t of teams) t.score = teamScore(c.sport, t.roster);
+  if(c.sport==='brawl')assignSeasonArmies(teams,armyId,rng);
   const season = c.format === 'season';
   const sim = season ? simSeason(c.sport, teams, rng) : simChampionship(c.sport, teams, UPSET_SIGMA[c.upsets], rng);
   c.reportMatch=null;
@@ -4936,13 +4969,14 @@ function buildCrossLeague(sportKey, userPoolId, userRoster, rng) {
   }
   return shuffleWith(out, rng);
 }
-function runPerfectSeason() {
+function runPerfectSeason(armyId) {
   const c = S.champ;
   const rng = rngFrom(Date.now() + ':' + Math.random());
   const opp = buildCrossLeague(c.sport, c.poolId, c.roster, rng);
   const names = aiTeamNames(opp.length, rng);
   const teams = [{ name: c.teamName || 'Your team', roster: variantRoster(c), user: true, u: c.poolId }, ...opp.map((t, i) => ({ name: names[i], roster: cpuVariantRoster(c.sport,t.roster,'board|'+c.variantSeed+'|cpu|'+i), u: t.u, elite: t.elite }))];
   for (const t of teams) t.score = teamScore(c.sport, t.roster);
+  if(c.sport==='brawl')assignSeasonArmies(teams,armyId,rng);
   const sim = simSeason(c.sport, teams, rng);
   const pi = perfectInfo(sim);
   c.reportMatch=null;
@@ -5345,9 +5379,22 @@ async function lockH2HAbilities(){
       const d=(await ref.get()).data();
       if(!d||d.status!=='powers'||d.powerReady?.[side])throw {code:'stale'};
       const ready={...(d.powerReady||{}),[side]:true};
-      await ref.update({powerReady:ready,status:ready.host&&ready.guest?'complete':'powers',updatedAt:Date.now()});
+      await ref.update({powerReady:ready,status:ready.host&&ready.guest?(d.sport==='brawl'?'armies':'complete'):'powers',updatedAt:Date.now()});
     });
   }catch(e){if(e.code!=='stale')toast(dbErr(e));}
+}
+async function pickH2HArmy(id){
+  const room=S.h2h.contest,side=mySide(room);
+  if(!room||!side||!armyCatalog.some(f=>f.id===id))return;
+  const ref=S.cap.db.doc('contests/'+S.h2h.cid);
+  try{await withLease(ref,async()=>{
+    const d=(await ref.get()).data();
+    if(!d||d.status!=='armies'||mySide(d)!==side)return;
+    const picks=d.armies||{},first=armyFirstSide(d.id||S.h2h.cid),turn=picks[first]?(first==='host'?'guest':'host'):first;
+    if(turn!==side||picks[side]||Object.values(picks).includes(id))return;
+    const armies={...picks,[side]:id};
+    await ref.update({armies,status:armies.host&&armies.guest?'complete':'armies',updatedAt:Date.now()});
+  });}catch(e){toast(dbErr(e));}
 }
 // Clock: updates the countdown and auto-picks when time runs out
 setInterval(() => {
@@ -5421,6 +5468,11 @@ function renderRoom() {
   }
   if (d.status === 'complete') return head('') + renderH2HResult(d);
   if (d.status === 'powers') return head('') + renderH2HPowers(d);
+  if(d.status==='armies'){
+    const first=armyFirstSide(d.id),picks=d.armies||{},turn=picks[first]?(first==='host'?'guest':'host'):first;
+    const field=armyField(rngFrom(d.id+':army-field'));
+    return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks)):'<div class="panel" style="padding:16px">Battlefield: '+esc(field.name)+' · Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>');
+  }
   // drafting
   const k = d.picks.length, onSide = sideForPick(k, d), myTurn = onSide === me, forced = forcedSlot(k, d);
   if (myTurn && forced) S.h2h.sel = forced;
@@ -5477,7 +5529,11 @@ function renderH2HResult(d) {
   // their own device says. The Commander's rating reads reviewed leadership domains, which follow that switch.
   const hostRules = fn => typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, fn) : fn();
   const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
+  if(d.sport==='brawl'&&d.armies?.host&&d.armies?.guest){
+    A.armyId=d.armies.host;B.armyId=d.armies.guest;A.armyField=armyField(rngFrom(d.id+':army-field'));
+  }
   const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
+  if(g.winner===null)return '<section class="da-results-screen"><h2>Unresolved battle</h2>'+armyReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])+'<button class="btn" data-act="h-rematch">Rematch</button></section>';
   const winSide = g.winner === 0 ? 'host' : 'guest', loseSide = winSide === 'host' ? 'guest' : 'host';
   const sc = { host: A, guest: B };
   const iWon = winSide === me, spectator = !mySide(d);
@@ -5495,6 +5551,7 @@ function renderH2HResult(d) {
     <div class="cta-row">${mySide(d)?'<button class="btn primary" data-act="h-rematch">Rematch</button>':''}<button class="btn" data-act="h-lobby">Back to lobby</button></div>
     ${sc[me].muppetTeam?.percent?`<div class="panel" style="padding:12px 16px;margin:12px 0"><b>MuppetForce camaraderie · +${sc[me].muppetTeam.percent.toFixed(2)}% team rating</b><p class="note">${sc[me].muppetTeam.performers} Muppet(s) increased team rating by ${sc[me].muppetTeam.points.toFixed(2)} points beyond their personal role-fit multipliers.</p></div>`:''}
     ${benchChemPanel(sc[me])}
+    ${armyReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])}
     ${daComparison(d.sport,sc[me],sc[opp],yours,theirs,contestName(d,me),contestName(d,opp),d.id,{note:g.line[2],leftSide:g.winner===(me==='host'?0:1)?0:1,rightSide:g.winner===(opp==='host'?0:1)?0:1,stableSideKeys:[me,opp],combat,breakdown,summaryHTML:summary})}
   </section>`;
 }
@@ -5804,14 +5861,14 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (S.mode === 'army' && armyView) main = armyView.render();
+  if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army')+'<button class="btn" data-act="army-cancel">Back to roster</button>';
   else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
   else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
   else if (S.mode === 'champ' && S.champ.campaignMode) main = renderCampaign();
   else if (S.mode !== 'h2h') main = S.champ.stage === 'setup' ? renderChampSetup() : S.champ.stage === 'draft' ? renderChampDraft() : S.champ.result && S.champ.result.cross ? renderPerfectResults() : renderChampResults();
   else main = renderH2H();
-  const draftActive = (S.mode==='army' || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
+  const draftActive = (armySelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
@@ -6005,19 +6062,18 @@ document.addEventListener('click', e => {
   if (t.dataset.act === 'close-modal' && e.target?.closest?.('[data-stop]') && !e.target?.closest?.('button[data-act="close-modal"]')) return;
   const a = t.dataset.act, c = S.champ, h = S.h2h;
   switch (a) {
-    case 'army-open':
-      if (!armyPreview) return;
-      if (armyView) {S.mode='army'; render(); return;}
-      t.disabled=true;
-      import('./army-beta/view.mjs?v=20261203-last-stand').then(m=>m.createArmyView({
-        slots:SPORTS.brawl.pos, candidates:()=>BUILTIN.filter(k=>k!=='mashup').flatMap(getCands),
-        fit:(c,p)=>fitAI('brawl',c,p), team:r=>teamScore('brawl',r), rngFrom, esc,
-        combat:(teams,rng,army)=>window.DA_BRAWL_COMBAT.resolveBrawlCombat(...teams,teams.map(t=>t.rating),rng,{army})
-      })).then(view=>{armyView=view; S.mode='army';render();}).catch(error=>{t.disabled=false;t.textContent='Retry Army Battle';console.error(error);});
-      return;
-    case 'army-pick': armyView.pick(t.dataset.id);render();return;
-    case 'army-restart': armyView.restart();render();return;
-    case 'mode': S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
+    case 'army-select': {
+      const selection=armySelection;
+      if(!selection||selection.excluded?.includes(t.dataset.id)||!armyCatalog.some(f=>f.id===t.dataset.id))return;
+      armySelection=null;
+      if(selection.kind==='season'){
+        try{runChampionship(t.dataset.id);}catch(error){toast(error.message);}
+      }else {try{campaignPlay(t.dataset.id,selection.field,selection.cpuId);}catch(error){toast(error.message);}}
+      window.scrollTo(0,0);break;
+    }
+    case 'army-cancel': armySelection=null;break;
+    case 'h-army-pick': void pickH2HArmy(t.dataset.id);return;
+    case 'mode': armySelection=null; S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
     case 'tap-pick': {
       if (!S.tapone) S.tapone = TapOne.newState();
       if (S.tapone.busy) return;
