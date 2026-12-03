@@ -702,6 +702,9 @@ html.draft-active .clock .who, html.draft-active .clock .time { font-size: 17px;
 
 /* Preview-inspired self-contained SVG art for five launch exemplars. */
 .trading-card .tc-illustration { width: 100%; height: 100%; display: grid; place-items: center; }
+.av-img { padding: 0; overflow: hidden; }
+.av-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.trading-card .tc-illustration img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 3px 3px rgba(0,0,0,.2)); }
 .trading-card .tc-illustration svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 3px rgba(0,0,0,.2)); }
 .trading-card .tc-art[data-pool="nba"] { background: radial-gradient(ellipse at 50% 28%, #bda2d9, #302149); }
 .trading-card .tc-art[data-pool="mcu"] { background: radial-gradient(ellipse at 50% 28%, #deb964, #572019); }
@@ -1226,6 +1229,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/pool-lore-dc.js"></script>
 <script src="data/pool-lore-middle-earth.js"></script>
 <script src="data/pool-lore-harry-potter.js"></script>
+<script src="data/character-images.js"></script>
 <script src="data/character-abilities.js"></script>
 <script src="data/campaign-eligibility.js"></script>
 <script src="data/muppet-force.js"></script>
@@ -4232,7 +4236,12 @@ window.setInterval(checkDailyRollover,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDailyRollover();});
 
 // ----- Shared render bits -----
-function avatar(c, cls = 'av') { return `<span class="${cls}">${tokenSVG(c)}</span>`; }
+function characterImage(c) { return (window.DA_CHARACTER_IMAGES && c && window.DA_CHARACTER_IMAGES[c.id]) || ''; }
+function avatar(c, cls = 'av') {
+  const src = characterImage(c);
+  if (src) return `<span class="${cls} av-img"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" draggable="false"></span>`;
+  return `<span class="${cls}">${tokenSVG(c)}</span>`;
+}
 function sigLine(c) { return c.sig ? `<small class="sig">Signature move · ${esc(c.sig.name)}</small>` : ''; }
 function boardSurgeSlots(v) {
   const eligible=new Set(variantSurgeCandidates(v).map(c=>c.id));
@@ -4612,6 +4621,8 @@ const HAND_CARD_PORTRAITS = {
   "games|Mario": `<svg viewBox="0 0 160 155"><path d="M38 66q-6-51 44-52 45 0 47 52z" fill="#bd2b26" stroke="#66201e" stroke-width="4"/><path d="M27 66q52-18 106 0v15H27z" fill="#d6362c" stroke="#72271d" stroke-width="3"/><circle cx="82" cy="39" r="15" fill="#f8eddb"/><text x="82" y="46" font-size="20" font-weight="bold" fill="#d63428" text-anchor="middle">M</text><ellipse cx="81" cy="98" rx="43" ry="38" fill="#e9ad7c"/><ellipse cx="112" cy="101" rx="21" ry="17" fill="#e8a775"/><path d="M56 112q15-15 27 0 16-15 30 0-18 19-30 4-14 15-27-4" fill="#42281e"/><ellipse cx="66" cy="87" rx="6" ry="11" fill="#fff"/><ellipse cx="96" cy="87" rx="6" ry="11" fill="#fff"/><circle cx="68" cy="88" r="3"/><circle cx="94" cy="88" r="3"/><path d="M44 134h72l15 21H29z" fill="#2763ab"/><circle cx="62" cy="148" r="5" fill="#eccb57"/><circle cx="100" cy="148" r="5" fill="#eccb57"/></svg>`
 };
 function handCardIllustration(x) {
+  const src = characterImage(x);
+  if (src) return '<span class="tc-illustration" aria-hidden="true"><img src="' + esc(src) + '" alt="" decoding="async" draggable="false"></span>';
   const illustration = HAND_CARD_PORTRAITS[x.pool + '|' + x.n];
   return illustration ? '<span class="tc-illustration" aria-hidden="true">' + illustration + '</span>' : avatar(x);
 }
