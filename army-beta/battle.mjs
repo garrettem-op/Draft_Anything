@@ -1,4 +1,4 @@
-import {deploy, resolveCompanyEvent, validateRatings} from './core.mjs';
+import {deploy, resolveCompanyEvent, loseIndependent, validateRatings} from './core.mjs?v=20261203-last-stand';
 
 export const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje'];
 export const fields = [
@@ -39,24 +39,36 @@ export function cpuPick(available, field, ownSupport, enemySupport) {
 }
 export function startBattle(forces, teams, field, rng) {
   const rows = teams.map(t=>t.rows.filter(r=>!r.pos.coach && !r.pos.bench));
-  let states = forces.map((f,i)=>deploy(f.deployment.units,rows[i].map(r=>r.cand.id)));
+  const reserves=teams.map(t=>[t.rows.find(r=>r.pos.bench),t.rows.find(r=>r.pos.coach)]);
+  let states = forces.map((f,i)=>deploy(f.deployment.units,rows[i].map(r=>r.cand.id),...reserves[i].map(r=>r.cand.id)));
+  const troopIds=forces.map((f,i)=>'army-resistance:'+i+':'+f.id);
+  const troopRow=side=>{
+    const r=forces[side].ratings;
+    const attrs=[r.mobility,r.mobility,Math.max(r.meleeOffense,r.rangedOffense),50,20,r.moraleResilience,50,Math.max(r.meleeOffense,r.rangedOffense),r.meleeDefense,50,r.moraleResilience,50];
+    return {cand:{id:troopIds[side],n:forces[side].name+' survivors',pool:'army',a:attrs},pos:{id:'d2'},fit:Math.max(r.meleeOffense,r.rangedOffense)};
+  };
+  function isTroops(f){return f.id===troopIds[f.side];}
+  function current(id,side){
+    if(id===troopIds[side])return {alive:states[side].phase==='independent',units:states[side].independent};
+    return states[side].companies.find(c=>c.id===id);
+  }
   const command = teams.map((team,i)=>{
     const leader = team.rows.find(r=>r.pos.coach);
     const affinity = leader.cand.id === forces[i].commanderId;
     return {name:leader.cand.n,fit:leader.fit,style:team.syn?.style?.label || null,affinity};
   });
-  const heroTags = rows.map(team=>new Map(team.map(row=>[row.cand.id,
+  const heroTags = teams.map(team=>new Map(team.rows.map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
   function strike(attacker,target,damage,domain,finisher) {
     const side=attacker.side, other=1-side, force=forces[side], enemy=forces[other];
-    const company=states[side].companies.find(c=>c.id===attacker.id);
-    const defending=states[other].companies.find(c=>c.id===target.id);
+    const company=current(attacker.id,side);
+    const defending=current(target.id,other);
     if(!company?.alive || !defending?.alive) throw new Error('Inactive army target');
     const ranged=rng()<field.range, r=force.ratings;
     const proficiency=ranged?r.rangedOffense:r.meleeOffense;
     const defense=ranged?enemy.ratings.rangedDefense:enemy.ratings.meleeDefense;
     const active=Math.min(company.units,field.frontage);
-    const support=0.75+(command[side].fit+attacker.fit)/400+(command[side].affinity?0.08:0);
+    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+(command[side].affinity?0.08:0);
     const mobileContact=0.75+r.mobility/400;
     const hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
     const formation=enemy.abilities?.some(a=>a.id==='shield_formation') &&
@@ -68,17 +80,33 @@ export function startBattle(forces, teams, field, rng) {
     const area=domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
     const diverted=screen?4*Math.min(defending.units,Math.floor(damage*0.20/4)):0;
-    const losses=unitLoss+Math.floor((area?damage:diverted)/4);
+    if(isTroops(target)){
+      // Each casualty removes four HP. A soldier-only force has no separate hero health.
+      const heroLoss=isTroops(attacker)?0:Math.max(1,Math.floor(damage/4));
+      const actual=Math.min(defending.units,unitLoss+heroLoss);
+      states[other]=loseIndependent(states[other],actual);
+      return actual*4;
+    }
+    const losses=unitLoss+(isTroops(attacker)?0:Math.floor((area?damage:diverted)/4));
     states[other]=resolveCompanyEvent(states[other],target.id,losses);
     // Companies reach an exposed hero only after the defending company's line falls.
     const exposed=defending.units===0 && !(target.shieldHp>0 || target.wardHp>0);
     const canHurt=force.equipment.penetration>=Math.max(1,target.guardTier) && !target.apexRank && !target.intrinsicRank;
-    const tags=heroTags[other].get(target.id);
+    const tags=heroTags[other].get(target.id)||[];
     const airborne=ranged && tags.some(tag=>['natural-flight','powered-flight','self-flight'].includes(tag));
     const engagement=airborne?r.antiAir/100:target.armorHp>0?r.antiArmor/100:1;
     const canReach=!airborne || force.equipment.airTargets;
-    return damage-diverted+(exposed && canHurt && canReach ? Math.floor(hits*engagement):0);
+    return (isTroops(attacker)?0:damage-diverted)+(exposed && canHurt && canReach ? Math.floor(hits*engagement):0);
   }
-  function defeat(side,id) { states[side]=resolveCompanyEvent(states[side],id,0,true); }
-  return {strike,defeat,report:()=>({states,command,field:field.name})};
+  function defeat(side,id) {
+    if(id===troopIds[side])return null;
+    const prior=states[side].phase;
+    states[side]=resolveCompanyEvent(states[side],id,0,true);
+    const next=states[side].phase;
+    if(next===prior||next==='eliminated')return null;
+    if(next==='independent')return {row:troopRow(side),hp:states[side].independent*4,troops:true};
+    const row=reserves[side][next==='reinforcement'?0:1];
+    return {row:{...row,pos:{id:'d2'},fit:typeof globalThis.fitIn==='function'?globalThis.fitIn('brawl',row.cand,{...rows[side][2].pos}):row.fit}};
+  }
+  return {strike,defeat,isTroops,report:()=>({states,command,field:field.name})};
 }
