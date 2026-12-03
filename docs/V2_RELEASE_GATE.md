@@ -15,6 +15,8 @@ Version 2 is Version 1's code with documented additions, not a rewrite. `tests/v
 | `data/brawl-combat.js` | Fight rules 1 to 10, all behind the research switch |
 | `data/brawl-combat-transfer.js` | Toughness share; reads reviewed leadership domains |
 | `data/brawl-attack-profiles.js` | Yoda and Palpatine at tier 4 |
+| `data/new-pool-traits.js` | Young Guns: owner-approved Link and explicit Power Girl exclusion |
+| `data/variant-form-research.js` | Ancient Hero’s Aspect Link eligibility with exact form identity and source notes |
 | `data/after-action.js` | Report states proficiency and documented weaknesses |
 | `data/bench-chemistry.js` | Owner-approved bench rework (2026-11-15) |
 | `data/pools-dc.js`, `data/pools-middle-earth.js`, `data/pools-harry-potter.js` | Attribute reviews |

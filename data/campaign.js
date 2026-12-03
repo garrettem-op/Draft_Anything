@@ -625,7 +625,11 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   const criteria=campaignCriteria(rule);
   // Numerical challenges read the transformed attributes.
   if(criteria?.stats)return campaignEligibilityResult(active,rule,pos,side,v);
-  const evidence=CAMPAIGN_FORM_RULES[base.pool+':'+base.n+'|'+active.n];
+  const formKey=base.pool+':'+base.n+'|'+active.n;
+  const reviewed=CAMPAIGN_FORM_RESEARCH[formKey]?.[rule];
+  if((criteria?.trait||criteria?.acceptedTags)&&reviewed?.decision==='unverified')
+    return {allowed:false,reason:reviewed.reason,source:'missing-form-evidence'};
+  const evidence=CAMPAIGN_FORM_RULES[formKey];
   if((criteria?.trait||criteria?.acceptedTags)&&typeof evidence?.[rule]==='boolean'){
     const allowed=evidence[rule];
     return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.'),source:'campaign-variant-evidence'};
@@ -967,7 +971,7 @@ function campaignPlay(armyId,field,cpuArmyId){
   if(campaignCheckExhaustion(v,st))return;
   if(!campaignReady())return toast(st.criteria?.minDistinctPools?'Fill the roster and represent at least '+st.criteria.minDistinctPools+' different talent pools.':'Fill all available roster spots first.');
   if(!campaignQualified()){
-    v.validation='The highlighted characters do not meet this challenge’s requirements.';
+    v.validation='The highlighted characters need eligibility review before this lineup can play.';
     v.validationOpen=true;
     return;
   }
@@ -1067,15 +1071,30 @@ function renderCampaignRejected(){
   if(!v.validationOpen||!v.validation||v.status!=='draft')return '';
   const bad=campaignInvalidSlots();
   if(!bad.size)return '';
-  const offenders=[...bad].map(id=>({slot:id,c:v.roster[id],position:SPORTS[v.sport].pos.find(p=>p.id===id)})).filter(x=>x.c);
+  const rule=campaignStage().rule;
+  const active=campaignVariantRoster(v);
+  const positions=new Map(campaignSlots(v.sport,rule).map(p=>[p.id,p]));
+  const offenders=[...bad].map(slot=>{
+    const c=v.roster[slot],display=active[slot]||c;
+    if(!c)return null;
+    const blocked=campaignPlayerPickBlocked(c,v,rule);
+    const detail=blocked?{allowed:false,reason:blocked,source:'campaign-history'}:
+      campaignActivePickResult(c,rule,positions.get(slot),'player',v,display);
+    return {slot,c,display,detail,unverified:detail.source?.startsWith('missing-')};
+  }).filter(Boolean);
+  const unknown=offenders.filter(x=>x.unverified).length,denied=offenders.length-unknown;
   return `<div class="campaign-reject-overlay" data-act="camp-reject-close">
     <div class="campaign-reject-card" role="alertdialog" aria-modal="true" aria-labelledby="campaign-reject-title" aria-describedby="campaign-reject-description" data-stop="1">
       <div class="eyebrow" style="color:var(--bad)">Campaign challenge</div>
-      <h2 class="h" id="campaign-reject-title" style="margin:8px 0 12px">Lineup rejected</h2>
-      <p id="campaign-reject-description">Your lineup includes ${bad.size} ${bad.size===1?'character who does not':'characters who do not'} qualify for <b>${esc(campaignStage().name)}</b>.</p>
-      <p class="note" style="margin:8px 0">Highlighted in red on the field:</p>
-      <ul class="campaign-reject-names">${offenders.map(({slot,c,position})=>{const detail=campaignActivePickResult(c,campaignStage().rule,position,'player',v);const trait=campaignCriteria(campaignStage().rule)?.trait;const issueUrl="https://github.com/garrettem-op/Draft_Anything/issues/new?"+new URLSearchParams({title:"Campaign eligibility: "+c.n+" / "+campaignStage().name,body:"Character: "+c.pool+":"+c.n+"\\nChallenge: "+campaignStage().name+"\\nCurrent finding: "+detail.reason+"\\nSupporting source / evidence: "}).toString();return `<li><span>${esc(c.n)}</span><small style="display:block;max-width:36ch;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${campaignHasTheme(campaignStage().rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge rejection of ${esc(c.n)}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">Report missing evidence</a>`:""}</li>`}).join('')}</ul>
-      <p class="note">Unverified evidence is not an automatic denial. Report an incorrect classification without spending AI credits, or challenge an ability ruling through the review service.</p>
+      <h2 class="h" id="campaign-reject-title" style="margin:8px 0 12px">${unknown?'Eligibility review required':'Lineup rejected'}</h2>
+      <p id="campaign-reject-description">For <b>${esc(campaignStage().name)}</b>: ${denied} ineligible · ${unknown} unverified. ${unknown?'Unverified picks are not confirmed ineligible, but require verified evidence before play.':'The highlighted picks do not satisfy the challenge rules.'}</p>
+      <p class="note" style="margin:8px 0">Highlighted on the field:</p>
+      <ul class="campaign-reject-names">${offenders.map(({slot,c,display,detail,unverified})=>{
+        const trait=campaignCriteria(rule)?.trait;
+        const issueUrl="https://github.com/garrettem-op/Draft_Anything/issues/new?"+new URLSearchParams({title:"Campaign eligibility: "+display.n+" / "+campaignStage().name,body:"Character: "+c.pool+":"+c.n+"\nActive form: "+display.n+"\nChallenge: "+campaignStage().name+"\nCurrent finding: "+detail.reason+"\nSupporting source / evidence: "}).toString();
+        return `<li style="width:100%;display:block"><span>${esc(display.n)}</span><small style="display:block;margin:4px 0;color:var(--muted)">${unverified?'UNVERIFIED — evidence needed':'INELIGIBLE — rule not met'}</small><small style="display:block;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${campaignHasTheme(rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge ruling for ${esc(display.n)}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">${unverified?'Report missing evidence':'Report incorrect classification'}</a>`:""}</li>`;
+      }).join('')}</ul>
+      <p class="note">Eligible picks are accepted. Ineligible picks fail a rule; unverified picks lack sufficient evidence. Report a classification issue without spending AI credits, or challenge an ability ruling through the review service.</p>
       <button class="btn primary" data-act="camp-reject-close" style="width:100%;margin-top:10px">Review highlighted characters</button>
     </div>
   </div>`;

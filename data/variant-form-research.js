@@ -134,6 +134,13 @@ no('games:Mario','Cat Mario','red','The Super Bell cat suit is yellow rather tha
 yes('games:Mewtwo','Armored Mewtwo','tech','Giovanni\u2019s engineered armor; owner ruling 2026-11-10: armor alone counts for Tech Titans.','Pok\u00e9mon: The First Movie (1998)');
 yes('games:Charizard','Gigantamax Charizard','giants','Same form as the Pok\u00e9mon pool record: Gigantamax produces a towering, stadium-scale enlargement.','Pok\u00e9mon Sword and Shield (2019)');
 
+// Owner ruling 2026-12-03: the armor does not change Link's age category.
+(records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={
+ decision:'yes',
+ reason:"Ancient Hero's Aspect is armor worn by Tears of the Kingdom Link, not a separate ancient warrior. Nintendo confirms the sequel takes place shortly after Breath of the Wild but does not establish his exact age; exact canonical age remains unverified. Owner ruling 2026-12-03: this armor-only form qualifies for Young Guns on the same basis as standard Link.",
+ source:'https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-9-the-legend-of-zelda-tears-of-the-kingdom-part-1/',
+ additionalSource:'https://www.zeldadungeon.net/wiki/Ancient_Hero%27s_Aspect'
+};
 const frozen=Object.freeze(records);
 if(typeof module!=='undefined'&&module.exports)module.exports=frozen;
 if(root)root.DA_VARIANT_FORM_RESEARCH=frozen;
