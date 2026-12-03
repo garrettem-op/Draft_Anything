@@ -961,7 +961,7 @@ function renderCampaignDraft(){
     <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>${renderCampaignSurgeDialog(v)}
   </section>`;
 }
-function campaignPlay(){
+function campaignPlay(armyId,field,cpuArmyId){
   const v=S.campaign,st=campaignStage();
   if(v.status!=='draft'||v.defeat)return;
   if(campaignCheckExhaustion(v,st))return;
@@ -980,6 +980,13 @@ function campaignPlay(){
     const second=campaignSnakeSecond(v,st,first);
     if(!second)return toast('No legal second opponent is available for this challenge.');
     encounters.push({name:'The Nexus Champion',opponent:second});
+  }
+  if(v.sport==='brawl'&&!armyId){
+    const attempt=(Number(v.attempts?.[v.step])||0)+1;
+    const rng=rngFrom(campaignCombatSeed(v,0,attempt));
+    const field=armyField(rng);
+    const cpuId=attempt%2===0?armyCpu(teamScore(v.sport,campaignCpuActiveRoster(v,st,first.roster,0)),field):null;
+    armySelection={kind:'campaign',field,cpuId,excluded:cpuId?[cpuId]:[]};return;
   }
   const variants=variantForms(v);
   const variant=variants[0]||null;
@@ -1005,14 +1012,19 @@ function campaignPlay(){
     // Shared teamScore applies the transformed attributes and cosmic bonus once.
     score.rating+=tactics.yourPoints;
     oppScore.rating+=tactics.rivalPoints;
+    if(v.sport==='brawl'){
+      score.armyId=armyId;score.armyField=index===0?field:armyField(rngFrom(gameSeed+':field'));
+      oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+    }
     const game=playGame(v.sport,score,oppScore,SEASONS[v.sport].sigma*1.1,rngFrom(gameSeed),true);
+    if(game.winner===null)return null;
     const win=game.winner===0,ourPoints=win?game.line[0]:game.line[1],theirPoints=win?game.line[1]:game.line[0];
 
     const breakdownHTML=daMatchBreakdown(game.breakdown,score,oppScore,v.teamName,name,null,game.combat);
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
       ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc(x.n)).join('')}</p>`;
-    const report=daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
+    const report=armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
       note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary
     });
     return {win,name,ourPoints,theirPoints,commander,tactics,muppetTeam:score.muppetTeam,
@@ -1020,6 +1032,7 @@ function campaignPlay(){
       breakdownHTML,report,reportVersion:2,opponentReport:'',
       note:game.line[2]||'',ourRating:+score.rating.toFixed(1),theirRating:+oppScore.rating.toFixed(1)};
   });
+  if(rounds.some(round=>!round)){saveCampaign();return toast('Battle unresolved. Retry the challenge.');}
   const success=rounds.every(round=>round.win);
   const deciding=rounds.find(round=>!round.win)||rounds[rounds.length-1];
   v.result={...deciding,win:success,opponent:deciding.name,

@@ -75,7 +75,7 @@ test('browser wires combat into every brawl match path and report',()=>{
  const reports=fs.readFileSync(path.join(__dirname,'../data/after-action.js'),'utf8');
  assert.equal(require('./lib/html-scripts.cjs').scriptTags(html,'data/brawl-combat.js').length,1);
  assert.match(html,/resolveBrawlCombat\(A,B,/);
- assert.match(html,/if \(sportKey==='brawl'\) \{\s*const g=playGame/);
+ assert.match(html,/if \(sportKey==='brawl'\) \{\s*const g=decisiveGame/);
  assert.match(html,/combat:g\.combat/g);
  assert.match(reports,/combat:match\.combat/);
  assert.match(reports,/combat:orderedCombat/);

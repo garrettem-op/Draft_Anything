@@ -525,6 +525,7 @@ function daMatchBrowser(sport,sim,teams,selected,summaryHTML='') {
   return `<section class="da-match-browser">
     <label class="field-label"><span>Match</span><select data-input="report-match" id="report-match">${matches.map((g,i)=>`<option value="${i}" ${i===ix?'selected':''}>${esc(g.label)} · ${esc(teams[g.a===0?g.b:g.a].name)}</option>`).join('')}</select></label>
     <p class="da-match-outcome"><b>${game.w===-1?'Draw':game.w===0?'Win':'Loss'}</b> vs ${esc(right.name)} · <span class="num">${aPts}–${bPts}</span></p>
+    ${typeof armyReportHTML==="function"?armyReportHTML(game.combat,[teams[game.a].name,teams[game.b].name]):""}
     ${daComparison(sport,left.score,right.score,aPts,bPts,left.name,right.name,game.key,{note:game.line[2],leftSide:sideA,rightSide:sideB,breakdown:factors,combat:orderedCombat,summaryHTML:recap})}
   </section>`;
 }
