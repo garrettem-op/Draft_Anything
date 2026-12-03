@@ -19,7 +19,7 @@ async function run() {
             roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
           runChampionship();render();
         });
-        assert.equal(await page.locator('[data-act="army-select"]').count(),5);
+        assert.equal(await page.locator('[data-act="army-select"]').count(),7);
         await page.locator('[data-act="army-select"]').first().click();
         const result=await page.evaluate(()=>({
           stage:S.champ.stage,

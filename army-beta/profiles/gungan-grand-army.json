@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "gungan-grand-army",
+  "name": "Gungan Grand Army infantry",
+  "continuity": "Star Wars: Episode I – The Phantom Menace",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 100,
+    "unitType": "Naboo militia with personal shields and boomas",
+    "note": "Scenario headcount for testing; infantry only. Vehicles, named heroes and external support excluded."
+  },
+  "ratings": {
+    "meleeOffense": 58,
+    "rangedOffense": 62,
+    "meleeDefense": 75,
+    "rangedDefense": 82,
+    "antiAir": 12,
+    "antiArmor": 49,
+    "mobility": 62,
+    "moraleResilience": 66
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.starwars.com/databank/gungan-personal-energy-shield",
+      "supports": "Portable protection against blasters and solid weapons."
+    },
+    {
+      "id": "s2",
+      "url": "https://www.starwars.com/databank/energy-ball-booma",
+      "supports": "Thrown charges shock organisms and disrupt electronics."
+    },
+    {
+      "id": "s3",
+      "url": "https://www.starwars.com/databank/gungan-grand-army",
+      "supports": "Organized militia with separate mounted and shield-support units."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "boomas and personal energy shields",
+    "penetration": 2,
+    "resistance": 2,
+    "bodyResistance": 0,
+    "airTargets": true
+  },
+  "commanderId": "starwars:jar-jar-binks",
+  "ratingRationale": {
+    "meleeOffense": "Close shocks threaten a fighter within reach.",
+    "rangedOffense": "Thrown boomas require a closer approach than rifles.",
+    "meleeDefense": "Personal shields intercept solid blows.",
+    "rangedDefense": "Portable energy screens deflect blaster fire.",
+    "antiAir": "Hand-launched projectiles offer little aerial coverage.",
+    "antiArmor": "Electrical disruption supports a moderate estimate against machinery.",
+    "mobility": "Foot infantry carry their own shields.",
+    "moraleResilience": "Organized militia can regroup after losing formation."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s2"
+    ],
+    "rangedOffense": [
+      "s2"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s2"
+    ],
+    "antiArmor": [
+      "s2"
+    ],
+    "mobility": [
+      "s3"
+    ],
+    "moraleResilience": [
+      "s3"
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 (function(root){
 const {deploy,resolveCompanyEvent,loseIndependent,validateRatings}=root.DA_ARMY_CORE;
 
-const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje'];
+const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje', 'gungan-grand-army', 'trade-federation-b1'];
 const fields = [
   {name:'Thermopylae', frontage:8, range:0.15},
   {name:'Endor forest moon', frontage:16, range:0.45},
