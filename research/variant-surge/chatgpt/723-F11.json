@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F11",
+  "assignment": 723,
+  "validation": {
+    "main": "e8ef937f010d1e1150a5946f7150cfa266315410",
+    "develop": "75074da09842cb4116742bccf0e304a79de8fafe",
+    "method": "Production roster loader and surge engine on both refs. Each display name resolves once and matches the exact ID. Catalog options and effective odds are empty on both refs.",
+    "review": "pending independent review"
+  },
+  "records": [
+    {
+      "key": "harrypotter:Crookshanks",
+      "runtimeId": "harrypotter:Crookshanks",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/crookshanks",
+          "canonicalLocations": "Prisoner of Azkaban, chs. 4 and 17–19; Deathly Hallows, ch. 6",
+          "supports": "Hermione’s half-Kneazle companion recognizes deceptive appearances and cooperates with Sirius."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Half-Kneazle heritage",
+          "disposition": "excluded",
+          "reason": "Permanent biology already reflected in the base, not an alternate state."
+        },
+        {
+          "name": "Shrieking Shack ally",
+          "disposition": "excluded",
+          "reason": "Helping Sirius and recognizing Scabbers show the same discernment and agility, without a changed body or equipment set."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Fluffy",
+      "runtimeId": "harrypotter:Fluffy",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/fluffy-fact-file",
+          "canonicalLocations": "Philosopher’s Stone, chs. 9, 14 and 16",
+          "supports": "Hagrid lends his three-headed dog as a guard. Music puts him to sleep."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Trapdoor guard",
+          "disposition": "excluded",
+          "reason": "This is the base depiction."
+        },
+        {
+          "name": "Sleeping Fluffy",
+          "disposition": "excluded",
+          "reason": "Music temporarily disables the guard entirely. It is a counter to the active base, with no alternate playable moves or defenses."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Cho Chang",
+      "runtimeId": "harrypotter:Cho Chang",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/cho-chang",
+          "canonicalLocations": "Prisoner of Azkaban, ch. 13; Order of the Phoenix, chs. 16 and 27; Deathly Hallows, chs. 29–31",
+          "supports": "The same Ravenclaw Seeker joins Dumbledore’s Army and returns to Hogwarts."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Ravenclaw Seeker",
+          "disposition": "excluded",
+          "reason": "Flying and Seeker duties are in the base profile."
+        },
+        {
+          "name": "Dumbledore’s Army and Battle of Hogwarts",
+          "disposition": "excluded",
+          "reason": "Defensive training and return as an alumnus continue the base wizard toolkit. The appearances give no distinct equipment or transformation."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Madam Hooch",
+      "runtimeId": "harrypotter:Madam Hooch",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/rolanda-hooch",
+          "canonicalLocations": "Philosopher’s Stone, chs. 9 and 11",
+          "supports": "Rolanda Hooch teaches flying and referees Hogwarts Quidditch."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Flying instructor",
+          "disposition": "excluded",
+          "reason": "Broom handling is her existing specialization."
+        },
+        {
+          "name": "Quidditch referee",
+          "disposition": "excluded",
+          "reason": "Same instructor with officiating duties. The whistle and uniform do not create a combat loadout."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Lee Jordan",
+      "runtimeId": "harrypotter:Lee Jordan",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/lee-jordan",
+          "canonicalLocations": "Philosopher’s Stone, ch. 11; Deathly Hallows, chs. 22 and 32",
+          "supports": "Lee commentates on Quidditch, later hosts Potterwatch and fights at Hogwarts."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Potterwatch (River)",
+          "disposition": "excluded",
+          "reason": "Broadcast alias and resistance role extend the character’s existing commentary skill without changing how he fights."
+        },
+        {
+          "name": "Battle of Hogwarts",
+          "disposition": "excluded",
+          "reason": "Ordinary wand combat does not establish a distinct form or artifact loadout."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "harrypotter:Oliver Wood",
+      "runtimeId": "harrypotter:Oliver Wood",
+      "continuity": "Harry Potter novel continuity",
+      "status": "no qualifying variants",
+      "sources": [
+        {
+          "url": "https://www.harrypotter.com/fact-file/characters-and-pets/oliver-wood",
+          "canonicalLocations": "Philosopher’s Stone, chs. 9–11; Goblet of Fire, ch. 7; Deathly Hallows, chs. 31–32",
+          "supports": "Oliver is Gryffindor keeper and captain, joins Puddlemere United’s reserve team, and returns to Hogwarts."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "Puddlemere United reserve keeper",
+          "disposition": "excluded",
+          "reason": "The club change continues the same Keeper position. Canon gives no materially different flying technique or equipment to rate as a separate era."
+        },
+        {
+          "name": "Battle of Hogwarts alumnus",
+          "disposition": "excluded",
+          "reason": "Returning to fight does not establish a new form or changed loadout."
+        }
+      ],
+      "baseComparison": {
+        "catalogForms": [],
+        "attributes": "unchanged",
+        "combat": "unchanged",
+        "campaignEligibility": "unchanged",
+        "surge": {
+          "available": false,
+          "odds": []
+        }
+      },
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ]
+}
