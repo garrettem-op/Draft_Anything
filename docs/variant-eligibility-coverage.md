@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 243 |
-| Forms with at least one reviewed decision | 83 |
-| Reviewed form decisions | 106 |
-| Forms with no reviewed decision (follow-up) | 160 |
+| Forms with at least one reviewed decision | 84 |
+| Reviewed form decisions | 107 |
+| Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -48,6 +48,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Charizard → Gigantamax Charizard | giants | — |
 | games:Charizard → Mega Charizard X | fire, flight | — |
 | games:Charizard → Mega Charizard Y | fire, flight | — |
+| games:Link → Ancient Hero's Aspect Link | kids | — |
 | games:Luigi → Ice Luigi | ice | — |
 | games:Mario → Cat Mario | — | red |
 | games:Mario → Fire Mario | fire | — |
@@ -118,7 +119,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (160)
+## Forms with no reviewed decision (159)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -152,7 +153,7 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Jin Kazama | Angel Jin; Devil Jin |
 | games:Kirby | Hypernova Kirby; Star Rod Kirby; Ultra Sword Kirby |
 | games:Knuckles | Hyper Knuckles |
-| games:Link | Ancient Hero's Aspect Link; Fierce Deity Link; Wolf Link |
+| games:Link | Fierce Deity Link; Wolf Link |
 | games:Liu Kang | Fire God Liu Kang |
 | games:Luigi | Super Star Luigi |
 | games:Mario | Metal Mario; Starman Mario |

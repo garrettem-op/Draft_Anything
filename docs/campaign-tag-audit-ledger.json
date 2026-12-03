@@ -779,9 +779,9 @@
     "forms": 243,
     "abilityGranted": 1253,
     "abilityMissing": 13195,
-    "traitGranted": 669,
-    "traitRejected": 4,
-    "traitUnreviewed": 4143,
+    "traitGranted": 670,
+    "traitRejected": 5,
+    "traitUnreviewed": 4141,
     "formTagsPending": 3888
   },
   "byPool": {
@@ -19386,7 +19386,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.nintendo.com/us/amiibo/detail/link-ocarina-of-time-amiibo-30th-anniversary-series/",
+            "reason": "Nintendo documents teenage Link in Ocarina of Time. Owner ruling 2026-12-03 accepts the standard roster Link and his armor-only Ancient Hero form for Young Guns; this is a game classification, not an exact age claim for every incarnation."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -33291,7 +33293,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The standard Earth-2 Kara Zor-L is depicted as an adult Justice Society veteran, not a teenage incarnation."
           },
           "mortal": {
             "decision": "needs-individual-review"

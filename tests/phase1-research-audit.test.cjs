@@ -107,7 +107,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 17840 -> 17838 on 2026-11-27: owner ruling PR #678 resolved Shelob and Carcharoth giants to yes.
  // 17838 -> 17820 the same day: PR #679 reviewed 18 form-specific Variant Surge decisions.
  // 17820 -> 17817 on 2026-11-29: V1 PR #707 (Skyborne for Jean Grey, Sam Eagle, Hoots the Owl) carried into V2.
- assert.equal(load().summary.needsReview,17817);
+ // 17817 -> 17815 on 2026-12-03: owner approved standard Link and Ancient Hero armor for Young Guns.
+ assert.equal(load().summary.needsReview,17815);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

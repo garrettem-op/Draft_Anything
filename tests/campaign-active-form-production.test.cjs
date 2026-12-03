@@ -287,3 +287,15 @@ test('nothing about forms is revealed before selection',()=>{
     for(const leak of ['variantOdds','variantOptions','CAMPAIGN_FORM_RULES','campaignFormQualifyChance','campaignCpuRoll','.failed'])
       assert.ok(!body.includes(leak),'pre-selection UI must not use '+leak);
 });
+
+test('Owner ruling accepts Link and Ancient Hero armor; Power Girl is explicitly excluded',()=>{
+  const link=get('games','Link'),powerGirl=get('dc','Power Girl');
+  for(const side of ['player','cpu']){
+    const missing=inForm(link,"Ancient Hero's Aspect Link",'kids',fresh(),side);
+    assert.equal(base(link,'kids',fresh(),side).allowed,true);
+    assert.equal(missing.allowed,true);
+    assert.equal(missing.source,'campaign-variant-evidence');
+    assert.equal(base(powerGirl,'kids',fresh(),side).allowed,false);
+    assert.notEqual(base(powerGirl,'kids',fresh(),side).source,'missing-trait-evidence');
+  }
+});

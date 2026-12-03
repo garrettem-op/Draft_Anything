@@ -40,7 +40,7 @@
  },
  kids:{
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
-   games:"Atreus|Ellie|Ness|Ash Ketchum",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter",
    starwars:"Grogu|Omega|Ezra Bridger"
  },
@@ -81,6 +81,8 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   'kids:games:Link':{reason:'Nintendo documents teenage Link in Ocarina of Time. Owner ruling 2026-12-03 accepts the standard roster Link and his armor-only Ancient Hero form for Young Guns; this is a game classification, not an exact age claim for every incarnation.',url:'https://www.nintendo.com/us/amiibo/detail/link-ocarina-of-time-amiibo-30th-anniversary-series/'},
+   'kids:dc:Power Girl':{reason:'The standard Earth-2 Kara Zor-L is depicted as an adult Justice Society veteran, not a teenage incarnation.',url:'https://comicvine.gamespot.com/power-girl/4005-4915/',excluded:true},
    "kids:dc:Supergirl (Kara Zor-El)":{reason:"DC's 2016 main-continuity Supergirl writer identifies Kara Zor-El as sixteen years old in the DC Universe.",url:"https://www.dc.com/blog/2016/08/11/karas-back-steve-orlando-takes-supergirl-to-new-heights"},
    'kids:dc:Shazam':{reason:'Billy Batson is a teenage boy who magically transforms into the adult superhero Shazam.',url:'https://www.dc.com/characters/shazam'},
    'women:mcu:Cosmo the Spacedog':{reason:'Cosmo is depicted as a female talking dog in Guardians of the Galaxy Vol. 3.'},
