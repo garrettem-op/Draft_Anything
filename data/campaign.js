@@ -390,7 +390,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 function loadCampaign(){
   const saved=lsGet('da.campaign.v1',{}),v={...campaignDefault(),...saved};
   if(!SPORTS[v.sport]||!Number.isInteger(v.step)||v.step<0||v.step>10||!Array.isArray(v.history)){return campaignDefault();}
@@ -404,6 +404,8 @@ function loadCampaign(){
   if(!v.opponents||typeof v.opponents!=='object')v.opponents={};
   if(!v.attempts||typeof v.attempts!=='object')v.attempts={};
   v.singleUse=v.singleUse===true;
+  v.rotatingBoard=v.rotatingBoard===true;
+  if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignRecoverHistory(v);
   if(v.result?.ids?.length)campaignRecordUsage(v,v.result);
   v.surge=variantSurgeRecords(v);
@@ -415,7 +417,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -479,6 +481,7 @@ function campaignReservedIds(v=S.campaign){
   return new Set([...Object.values(v.snake.cpu||{}),...Object.values(v.snake.second?.roster||{})]);
 }
 function campaignPlayerPickBlocked(c,v=S.campaign,rule=campaignStage().rule){
+  if(v.rotatingBoard&&v.board?.step===v.step&&!v.board.ids.includes(c.id))return 'Not on this draft board.';
   return campaignHistoryReason(c,rule,'player',v)|| (campaignReservedIds(v).has(c.id)?'Drafted by CPU':'');
 }
 // Identity/color/age classifications remain their own legacy trait source.
@@ -722,7 +725,7 @@ function campaignInvalidSlots(){
   const v=S.campaign,rule=campaignStage().rule;
   const positions=new Map(campaignSlots(v.sport,rule).map(p=>[p.id,p]));
   const active=typeof campaignVariantRoster==='function'?campaignVariantRoster(v):v.roster;
-  return new Set(Object.entries(v.roster).filter(([slot,c])=>c&&(!campaignActivePickResult(c,rule,positions.get(slot),'player',v,active[slot]).allowed||campaignHistoryReason(c,rule,'player',v)||campaignReservedIds(v).has(c.id))).map(([slot])=>slot));
+  return new Set(Object.entries(v.roster).filter(([slot,c])=>c&&(!campaignActivePickResult(c,rule,positions.get(slot),'player',v,active[slot]).allowed||campaignPlayerPickBlocked(c,v,rule))).map(([slot])=>slot));
 }
 function campaignQualified(){return campaignInvalidSlots().size===0;}
 function campaignRosterReady(sport,rule,roster){
@@ -740,14 +743,15 @@ function campaignRosterLegal(sport,rule,roster,side='player',v=S.campaign){
 // Exact legal-roster feasibility. Min-cost max-flow finds a maximum-size
 // assignment and maximizes distinct pools (the first unit per pool earns -1).
 // No fit scores, sampled combat outcomes or candidate truncation are used.
-function campaignCanFill(sport,rule,all,side,v,reserved=new Set(),fixed={}){
+function campaignCanFill(sport,rule,all,side,v,reserved=new Set(),fixed={},options={}){
+  const allowed=(c,p)=>options.baseOnly?campaignPickAllowed(c,rule,p,side,v):campaignCanPotentiallyPick(c,rule,p,side,v);
   const slots=campaignSlots(sport,rule),limit=campaignLimit(sport,rule);
   const entries=Object.entries(fixed),bySlot=new Map(slots.map(p=>[p.id,p]));
   const used=new Set(entries.map(([,c])=>c?.id));
-  if(entries.length>limit||used.size!==entries.length||entries.some(([id,c])=>!c||!bySlot.has(id)||reserved.has(c.id)||!campaignCanPotentiallyPick(c,rule,bySlot.get(id),side,v)))return false;
+  if(entries.length>limit||used.size!==entries.length||entries.some(([id,c])=>!c||!bySlot.has(id)||reserved.has(c.id)||!allowed(c,bySlot.get(id))))return false;
   const poolsUsed=new Set(entries.map(([,c])=>c.pool));
   const need=limit-entries.length,minimum=campaignCriteria(rule)?.minDistinctPools||0;
-  if(!need)return poolsUsed.size>=minimum;
+  if(!need)return poolsUsed.size>=minimum?(options.witness?fixed:true):false;
   const remaining=slots.filter(p=>!Object.hasOwn(fixed,p.id));
   const candidates=[...new Map(all.filter(c=>!reserved.has(c.id)&&!used.has(c.id)).map(c=>[c.id,c])).values()];
   if(candidates.length<need)return false;
@@ -757,12 +761,12 @@ function campaignCanFill(sport,rule,all,side,v,reserved=new Set(),fixed={}){
     graph[a].push({to:b,rev:graph[b].length,cap,cost});
     graph[b].push({to:a,rev:graph[a].length-1,cap:0,cost:-cost});
   }
-  const slotNodes=remaining.map(p=>({p,n:node()})),poolNodes=new Map();
+  const slotNodes=remaining.map(p=>({p,n:node()})),poolNodes=new Map(),candidateNodes=new Map();
   for(const {n} of slotNodes)edge(source,n,1);
   for(const c of candidates){
-    const legal=slotNodes.filter(({p})=>campaignCanPotentiallyPick(c,rule,p,side,v));
+    const legal=slotNodes.filter(({p})=>allowed(c,p));
     if(!legal.length)continue;
-    const n=node();
+    const n=node();candidateNodes.set(n,c);
     for(const slot of legal)edge(slot.n,n,1);
     if(!poolNodes.has(c.pool)){
       const pool=node();poolNodes.set(c.pool,pool);
@@ -791,12 +795,16 @@ function campaignCanFill(sport,rule,all,side,v,reserved=new Set(),fixed={}){
       const [a,j]=prev[b],e=graph[a][j];e.cap--;graph[b][e.rev].cap++;b=a;
     }
   }
-  return poolsUsed.size-cost>=minimum;
+  if(poolsUsed.size-cost<minimum)return false;
+  if(!options.witness)return true;
+  const witness={...fixed};
+  for(const {p,n} of slotNodes){const e=graph[n].find(e=>candidateNodes.has(e.to)&&e.cap===0);if(e)witness[p.id]=candidateNodes.get(e.to);}
+  return Object.keys(witness).length===limit?witness:false;
 }
 // Only declare exhaustion if the CPU's locked picks can themselves be
 // completed legally. In the finale require a fully legal first boss and
 // a legal or demonstrably fillable second boss before ruling out the player.
-function campaignExhaustion(v,stage,all=getCands('mashup')){
+function campaignExhaustion(v,stage,all=typeof campaignBoardPool==='function'?campaignBoardPool(v,stage):getCands('mashup')){
   if(v.status!=='draft'||v.snake?.step!==v.step)return null;
   const rule=stage.rule,reserved=campaignReservedIds(v);
   if(campaignRosterLegal(v.sport,rule,v.roster,'player',v)&&Object.values(v.roster).every(c=>!reserved.has(c.id)))return null;
@@ -860,6 +868,7 @@ function renderCampaignSetup(){
     </div>
     <div class="step"><div class="step-head"><span class="n">2</span><h2 class="h">Your team</h2></div><div class="panel rules"><label class="field-label"><span>Team name</span><input data-input="camp-team" maxlength="32" value="${esc(v.teamName)}" placeholder="The Challengers"></label></div></div>
     <div class="panel rules" style="margin-bottom:16px"><div class="field-label"><span>Campaign-wide single use</span><div class="seg"><button data-act="camp-single-use" data-v="0" aria-pressed="${!v.singleUse}" ${existing?'disabled':''}>Off</button><button data-act="camp-single-use" data-v="1" aria-pressed="${!!v.singleUse}" ${existing?'disabled':''}>On</button></div></div><p class="note">On: once either side uses a character in a completed challenge, neither side may draft that identity again. Variants count as the same character. Set before beginning a new campaign.</p></div>
+    <div class="panel rules"><div class="field-label"><span>Draft Board</span><div class="seg"><button data-act="camp-board" data-v="0" aria-pressed="${!v.rotatingBoard}" ${existing||v.snake||v.board?'disabled':''}>Classic</button><button data-act="camp-board" data-v="1" aria-pressed="${!!v.rotatingBoard}" ${existing||v.snake||v.board?'disabled':''}>Rotating Board</button></div></div><p class="note">Both teams draft from the same randomized board each challenge. Ratings and challenge rules stay unchanged.</p></div>
     ${renderCampaignDefeatHistory()}
     <div class="cta-row"><button class="btn primary big" data-act="camp-start">${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}<span class="note">Win all ten matchups to become Campaign Champion.</span></div>
   </section>`;
@@ -903,19 +912,26 @@ function campaignSurgeSlots(v){
   const candidates=new Set(variantSurgeCandidates(v).map(c=>c.id));
   return new Set(campaignSlots(v.sport,campaignStage().rule).filter(p=>candidates.has(v.roster[p.id]?.id)).map(p=>p.id));
 }
+// One mystery-surge dialog for every roster-based mode. Only editability and lock scope differ.
+function renderBoardSurgeDialog({reveal,base,scope,closeAct,confirmAct,editAct,busy=false}){
+  if(reveal){
+    const original=reveal.id?candById('mashup',reveal.id):null;
+    const ability=original&&globalThis.DA_VARIANT_ABILITY_API?.variantAbilityProfile(original,{name:reveal.name});
+    return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge revealed"><h3>Variant Surge!</h3><p>${esc(reveal.base)} has transformed into</p><h3>${esc(reveal.name)}</h3>${ability?.move?`<p class="note">Unique move: ${esc(ability.move)}</p>`:'' }<p class="note">Transformation locked for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
+  }
+  if(!base)return '';
+  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
+}
 function renderCampaignSurgeDialog(v){
-  const reveal=v.surgeReveal;
-  if(reveal)return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge revealed"><h3>Variant Surge!</h3><p>${esc(reveal.base)} has transformed into</p><h3>${esc(reveal.name)}</h3><p class="note">Transformation locked for this challenge.</p><button class="btn primary" data-act="camp-surge-close">Continue</button></div></div>`;
-  const slot=v.surgeDialog,c=v.roster[slot];
-  if(!c||!campaignSurgeSlots(v).has(slot))return '';
-  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(c.n)}</b> is eligible for a Variant Surge. The new form is a surprise and the roll is permanent for this challenge.</p><div class="row"><button class="btn" data-act="camp-surge-close">Cancel</button><button class="btn" data-act="camp-surge-edit">Change character</button><button class="btn primary" data-act="camp-variant">Activate Surge</button></div></div></div>`;
+  const slot=v.surgeDialog;
+  return renderBoardSurgeDialog({reveal:v.surgeReveal,base:campaignSurgeSlots(v).has(slot)?v.roster[slot]:null,scope:'challenge',closeAct:'camp-surge-close',confirmAct:'camp-variant',editAct:'camp-surge-edit'});
 }
 function renderCampaignDraft(){
   const v=S.campaign,st=campaignStage(),slots=campaignSlots(v.sport,st.rule),allowedSet=new Set(slots.map(p=>p.id)),opponent=campaignSnakeOpponent(v,st);
   const second=opponent&&campaignReady()&&st.criteria?.encounters===2?campaignSnakeSecond(v,st,opponent):null;
   if(campaignCheckExhaustion(v,st))return renderCampaignDefeat();
   const tactic=CAMPAIGN_TACTICS[opponent?.tactic||v.snake?.tactic]||CAMPAIGN_TACTICS.assault;
-  const filled=slots.filter(p=>v.roster[p.id]).length,limit=campaignLimit(v.sport,st.rule),valid=campaignReady(),all=getCands('mashup'),taken=new Set(Object.values(v.roster).map(c=>c.id));
+  const filled=slots.filter(p=>v.roster[p.id]).length,limit=campaignLimit(v.sport,st.rule),valid=campaignReady(),all=campaignBoardPool(v,st),taken=new Set(Object.values(v.roster).map(c=>c.id));
   const distinctPools=new Set(slots.filter(p=>v.roster[p.id]).map(p=>v.roster[p.id].pool)).size,minPools=st.criteria?.minDistinctPools||0;
   const pos=SPORTS[v.sport].pos.find(p=>p.id===v.selected);
   const q=v.query.toLowerCase().trim(),pools=campaignPickerPools(v);
@@ -930,7 +946,7 @@ function renderCampaignDraft(){
   `<div class="panel" style="padding:14px"><b>${filled===limit?'Roster ready':'Select a position on the field'}</b><p class="note" style="margin:6px 0 0">${filled}/${limit} selected. Tap a position to draft or replace; hold a filled position to drag and swap. Eligibility is checked in the active form when you submit. A Surge can qualify or disqualify a pick.</p></div>`;
   return `<section>${campaignProgress()}
     ${v.history.some(h=>!h.ids?.length||!h.cpuIds?.length)?'<p class="note">Some older saved rounds have missing lineup records. Recoverable characters are blocked, but a new campaign is required for fully reliable history enforcement.</p>':''}
-    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p><p class="note" style="margin:8px 0 0">${all.length} characters to choose from · ${limit} roster spots · Opponent: ${esc(st.rival)}.</p>${minPools?`<p class="note" style="margin:8px 0 0"><b>Universe alliance: ${distinctPools}/${minPools} pools represented.</b> All roster positions, including commander and reinforcement, count.</p>`:''}<p class="note" style="margin:8px 0 0">Coaches and commanders may qualify through challenge-specific tactics and improve their team. Other roster positions must meet the normal requirements. Tactical specialties are revealed after submission. Your picks: ${v.singleUse?"single use across both sides":"maximum two winning lineups; none repeated in finale"}. CPU picks cannot repeat across rounds.</p></div>
+    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p><p class="note" style="margin:8px 0 0">${all.length} characters to choose from${v.rotatingBoard?' · Rotating Board':''} · ${limit} roster spots · Opponent: ${esc(st.rival)}.</p>${minPools?`<p class="note" style="margin:8px 0 0"><b>Universe alliance: ${distinctPools}/${minPools} pools represented.</b> All roster positions, including commander and reinforcement, count.</p>`:''}<p class="note" style="margin:8px 0 0">Coaches and commanders may qualify through challenge-specific tactics and improve their team. Other roster positions must meet the normal requirements. Tactical specialties are revealed after submission. Your picks: ${v.singleUse?"single use across both sides":"maximum two winning lineups; none repeated in finale"}. CPU picks cannot repeat across rounds.</p></div>
     <div class="panel" style="padding:14px 16px;margin-bottom:14px">
       <div class="eyebrow">Shared snake draft · Opponent picks</div>
       <p class="note">CPU picks: ${Object.keys(v.snake?.cpu||{}).length}/${limit} · ${v.step%2?'CPU':'You'} picked first. Drafted CPU characters are unavailable.</p>
@@ -1181,14 +1197,14 @@ function renderCampaign(){
   const status=S.campaign.status;
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
-function campaignReset(){const {sport,teamName,singleUse}=S.campaign;S.campaign={...campaignDefault(),sport,teamName,singleUse};S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();}
+function campaignReset(){const {sport,teamName,singleUse,rotatingBoard}=S.campaign;S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();}
 function campaignAdvance(){
   const v=S.campaign;
   if(v.status!=='results'||!v.result?.win)return;
   campaignRecordUsage(v,v.result);
   v.history.push({name:campaignStage().name,ids:v.result.ids||Object.values(v.roster).map(c=>c.id),playerUsedIds:v.stageUsage.player,cpuIds:v.stageUsage.cpu,report:v.result.report,finalRounds:v.result.finalRounds,breakdownHTML:v.result.breakdownHTML,score:v.result.ourPoints+'–'+v.result.theirPoints});
   v.step++;
-  v.roster={};v.snake=null;v.stageUsage=null;v.selected=null;v.query='';v.result=null;v.surge=null;v.variantTarget=null;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.selected=null;v.query='';v.result=null;v.surge=null;v.variantTarget=null;
   v.status=v.step>=campaignStages().length?'complete':'draft';
   saveCampaign();
 }

@@ -1,0 +1,2889 @@
+{
+ "schema": 1,
+ "note": "Reviewed power tiers for Version 2 research moves (editorial gameplay calibration by the project lead; rubric in docs/option-c/POWER_TIERS.md). Every listed tier is tied to a feat or technique in that character's own research record by tools/build-research-moves.cjs. Characters not listed stay at the standard research strength (tier 2).",
+ "reviewedPools": [
+  "mcu",
+  "dc",
+  "starwars",
+  "lotr",
+  "harrypotter",
+  "actionmovies",
+  "muppets",
+  "toons",
+  "games",
+  "pokemon"
+ ],
+ "tiers": {
+  "actionmovies:Aslan": {
+   "tier": 4,
+   "move": "Divine roars"
+  },
+  "actionmovies:Evelyn Carnahan": {
+   "tier": 1
+  },
+  "actionmovies:Imhotep": {
+   "tier": 3,
+   "domain": "magic",
+   "move": "Sandstorm manipulation"
+  },
+  "actionmovies:Li Mu Bai": {
+   "tier": 2,
+   "move": "Wudang internal breath control (qi)",
+   "technique": "Wudang internal breath control (qi)"
+  },
+  "actionmovies:Neo": {
+   "tier": 3
+  },
+  "actionmovies:The Bride (Beatrix Kiddo)": {
+   "tier": 2,
+   "move": "Five Point Palm Exploding Heart Technique",
+   "technique": "Five Point Palm Exploding Heart Technique"
+  },
+  "actionmovies:White Witch (Jadis)": {
+   "tier": 3,
+   "overcome": "turns the target to stone"
+  },
+  "actionmovies:Xenomorph Queen": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Tail impalement",
+   "feat": 1
+  },
+  "dc:Aquaman": {
+   "tier": 2,
+   "domain": "control",
+   "move": "Marine life command"
+  },
+  "dc:Atrocitus": {
+   "tier": 3
+  },
+  "dc:Bane": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Venom-pumped strikes"
+  },
+  "dc:Batman|Devastator Batman": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Brutal physical strikes with Doomsday-enhanced strength"
+  },
+  "dc:Beast Boy|Starro Beast Boy": {
+   "tier": 3
+  },
+  "dc:Bizarro": {
+   "tier": 3
+  },
+  "dc:Black Adam": {
+   "tier": 3,
+   "domain": "magic"
+  },
+  "dc:Brainiac": {
+   "tier": 3
+  },
+  "dc:Captain Atom": {
+   "tier": 3
+  },
+  "dc:Cheetah": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Feral claw slashing"
+  },
+  "dc:Circe": {
+   "tier": 3
+  },
+  "dc:Deathstroke|Godkiller Deathstroke": {
+   "tier": 3
+  },
+  "dc:Etrigan": {
+   "tier": 3
+  },
+  "dc:Firestorm": {
+   "tier": 3
+  },
+  "dc:General Zod": {
+   "tier": 3
+  },
+  "dc:Giganta": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Giant-scale physical strikes"
+  },
+  "dc:Gorilla Grodd": {
+   "tier": 3,
+   "overcome": "takes control of the mind"
+  },
+  "dc:Green Lantern (Hal Jordan)": {
+   "tier": 3
+  },
+  "dc:Green Lantern (John Stewart)": {
+   "tier": 3
+  },
+  "dc:Green Lantern (John Stewart)|Ascended John Stewart": {
+   "tier": 4,
+   "domain": "cosmic"
+  },
+  "dc:Hawkman": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Nth-metal mace bludgeoning"
+  },
+  "dc:Jon Kent": {
+   "tier": 3
+  },
+  "dc:King Shark": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Crushing bite"
+  },
+  "dc:Krypto": {
+   "tier": 3
+  },
+  "dc:Larfleeze": {
+   "tier": 3
+  },
+  "dc:Lex Luthor|Apex Lex": {
+   "tier": 3,
+   "feat": 0
+  },
+  "dc:Lobo": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Brutal hand-to-hand combat",
+   "technique": "Brutal hand-to-hand combat"
+  },
+  "dc:Martian Manhunter": {
+   "tier": 3,
+   "domain": "psychic",
+   "feat": 0
+  },
+  "dc:Martian Manhunter|Fernus the Burning": {
+   "tier": 4,
+   "domain": "psychic",
+   "feat": 0
+  },
+  "dc:Mera": {
+   "tier": 3
+  },
+  "dc:Penguin": {
+   "tier": 1
+  },
+  "dc:Power Girl": {
+   "tier": 3
+  },
+  "dc:Raven": {
+   "tier": 3
+  },
+  "dc:Reverse-Flash (Eobard Thawne)": {
+   "tier": 3
+  },
+  "dc:Shazam": {
+   "tier": 3,
+   "domain": "magic"
+  },
+  "dc:Sinestro": {
+   "tier": 3
+  },
+  "dc:Sinestro|Parallax Sinestro": {
+   "tier": 4
+  },
+  "dc:Solomon Grundy": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Brute force strikes"
+  },
+  "dc:Starfire": {
+   "tier": 3
+  },
+  "dc:Supergirl (Kara Zor-El)": {
+   "tier": 3
+  },
+  "dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl": {
+   "tier": 3
+  },
+  "dc:Superman|Kingdom Come Superman": {
+   "tier": 3
+  },
+  "dc:Superman|Superman Doomed": {
+   "tier": 3
+  },
+  "dc:Swamp Thing": {
+   "tier": 3,
+   "feat": 1,
+   "move": "Plant manipulation and growth"
+  },
+  "dc:The Flash (Barry Allen)": {
+   "tier": 3
+  },
+  "dc:The Flash (Barry Allen)|Black Racer Barry Allen": {
+   "tier": 4
+  },
+  "dc:The Flash (Wally West)": {
+   "tier": 3
+  },
+  "dc:Wonder Woman|Golden Eagle Armor Wonder Woman": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Wing-assisted strikes"
+  },
+  "dc:Zoom (Hunter Zolomon)": {
+   "tier": 3
+  },
+  "games:Aerith Gainsborough": {
+   "tier": 3,
+   "move": "Holy"
+  },
+  "games:Albert Wesker": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Superhuman strike combos"
+  },
+  "games:Alduin": {
+   "tier": 3
+  },
+  "games:Aloy": {
+   "tier": 1,
+   "move": "Element-tipped arrows"
+  },
+  "games:Arthas Menethil": {
+   "tier": 3
+  },
+  "games:Arthas Menethil|Death Knight Arthas": {
+   "tier": 3,
+   "feat": 2
+  },
+  "games:Bayonetta": {
+   "tier": 4
+  },
+  "games:Bayonetta|Demon Masquerade Bayonetta": {
+   "tier": 3,
+   "technique": "Infernal demon limb manifestation"
+  },
+  "games:Bowser|Giga Bowser": {
+   "tier": 3,
+   "technique": "Colossal fire breath"
+  },
+  "games:Calamity Ganon": {
+   "tier": 3
+  },
+  "games:Charizard|Gigantamax Charizard": {
+   "tier": 3
+  },
+  "games:Charizard|Mega Charizard X": {
+   "tier": 3
+  },
+  "games:Charizard|Mega Charizard Y": {
+   "tier": 3
+  },
+  "games:Chrono": {
+   "tier": 3,
+   "move": "Luminaire"
+  },
+  "games:Ciri": {
+   "tier": 3,
+   "move": "Elder Blood dimensional surge",
+   "feat": 1
+  },
+  "games:Clank": {
+   "tier": 2,
+   "move": "Giant Clank transformation",
+   "technique": "Giant Clank transformation"
+  },
+  "games:Cloud Strife": {
+   "tier": 3,
+   "move": "Omnislash"
+  },
+  "games:Creeper": {
+   "tier": 1
+  },
+  "games:Dante": {
+   "tier": 3
+  },
+  "games:Dante|Devil Trigger Dante": {
+   "tier": 3
+  },
+  "games:Dante|Sin Devil Trigger Dante": {
+   "tier": 3
+  },
+  "games:Doomguy": {
+   "tier": 3,
+   "move": "BFG 9000 energy blast"
+  },
+  "games:Dovahkiin": {
+   "tier": 3,
+   "move": "Unrelenting Force"
+  },
+  "games:Dr. Neo Cortex": {
+   "tier": 1
+  },
+  "games:Duke Nukem": {
+   "tier": 1,
+   "move": "Shrink raying"
+  },
+  "games:GLaDOS": {
+   "tier": 2,
+   "move": "Neurotoxin gas deployment",
+   "technique": "Neurotoxin gas deployment"
+  },
+  "games:Ganondorf": {
+   "tier": 3
+  },
+  "games:Ganondorf|Demon Dragon Ganondorf": {
+   "tier": 3,
+   "technique": "Gloom energy breath"
+  },
+  "games:Geralt of Rivia": {
+   "tier": 2,
+   "move": "Aard (telekinesis push wave)",
+   "technique": "Aard (telekinesis push wave)"
+  },
+  "games:Gordon Freeman": {
+   "tier": 2,
+   "move": "Gravity Gun object projection",
+   "technique": "Gravity Gun object projection"
+  },
+  "games:Illidan Stormrage": {
+   "tier": 3
+  },
+  "games:Illidan Stormrage|Metamorphosis Illidan": {
+   "tier": 3,
+   "technique": "Fel fire auras"
+  },
+  "games:Jigglypuff": {
+   "tier": 1
+  },
+  "games:Jin Kazama|Devil Jin": {
+   "tier": 3
+  },
+  "games:King Dedede": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Giant hammer swings"
+  },
+  "games:Kirby": {
+   "tier": 3,
+   "feat": 1
+  },
+  "games:Kirby|Star Rod Kirby": {
+   "tier": 3,
+   "technique": "Star Rod energy beam emission"
+  },
+  "games:Kirby|Ultra Sword Kirby": {
+   "tier": 3
+  },
+  "games:Knuckles|Hyper Knuckles": {
+   "tier": 3
+  },
+  "games:Kratos": {
+   "tier": 4,
+   "move": "Blade of Olympus strikes"
+  },
+  "games:Link": {
+   "tier": 3,
+   "move": "Master Sword beam"
+  },
+  "games:Link|Ancient Hero's Aspect Link": {
+   "tier": 3,
+   "technique": "Master Sword beam barrage"
+  },
+  "games:Liu Kang": {
+   "tier": 3,
+   "feat": 0
+  },
+  "games:Luigi": {
+   "tier": 1
+  },
+  "games:Luigi|Ice Luigi": {
+   "tier": 1,
+   "technique": "Ice Ball Throw"
+  },
+  "games:M. Bison": {
+   "tier": 3,
+   "move": "Psycho Crusher",
+   "technique": "Psycho Crusher"
+  },
+  "games:Mario|Fire Mario": {
+   "tier": 1,
+   "technique": "Fireball throw"
+  },
+  "games:Mario|Ice Mario": {
+   "tier": 1
+  },
+  "games:Master Chief": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "CQC combat"
+  },
+  "games:Ness": {
+   "tier": 3
+  },
+  "games:Raiden": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "High-Frequency Blade slashes"
+  },
+  "games:Raiden (MK)": {
+   "tier": 3
+  },
+  "games:Ratchet": {
+   "tier": 2,
+   "move": "RYNO missile barrage",
+   "technique": "RYNO missile barrage"
+  },
+  "games:Ryu|Power of Nothingness Ryu": {
+   "tier": 3
+  },
+  "games:Samus Aran": {
+   "tier": 3,
+   "feat": 1
+  },
+  "games:Sarah Kerrigan": {
+   "tier": 3
+  },
+  "games:Sephiroth": {
+   "tier": 3
+  },
+  "games:Sephiroth|Bizarro Sephiroth": {
+   "tier": 3,
+   "technique": "Elemental Laser Beams"
+  },
+  "games:Shadow the Hedgehog": {
+   "tier": 3
+  },
+  "games:Shadow the Hedgehog|Doom Wings Shadow": {
+   "tier": 3,
+   "technique": "Dark Blast"
+  },
+  "games:Sonic the Hedgehog": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Spin Dash"
+  },
+  "games:Sonic the Hedgehog|Darkspine Sonic": {
+   "tier": 3,
+   "technique": "Defeated Alf Layla wa-Layla"
+  },
+  "games:Sonic the Hedgehog|Excalibur Sonic": {
+   "tier": 3,
+   "technique": "Defeated Merlina the Dark Queen"
+  },
+  "games:Sora": {
+   "tier": 3
+  },
+  "games:Spyro": {
+   "tier": 1,
+   "technique": "Fire breath"
+  },
+  "games:Tails|Super Tails": {
+   "tier": 3
+  },
+  "games:Thrall": {
+   "tier": 3,
+   "feat": 1
+  },
+  "games:Yennefer": {
+   "tier": 3,
+   "feat": 1
+  },
+  "games:Zelda": {
+   "tier": 3
+  },
+  "games:Zelda|Light Dragon Zelda": {
+   "tier": 3,
+   "technique": "Sacred light aura projection"
+  },
+  "harrypotter:Aberforth Dumbledore": {
+   "tier": 2,
+   "move": "Duelling spells",
+   "technique": "Duelling spells"
+  },
+  "harrypotter:Aragog": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Mandible bite"
+  },
+  "harrypotter:Basilisk": {
+   "tier": 3,
+   "domain": "magic",
+   "move": "Instant death gaze",
+   "overcome": "kills on eye contact"
+  },
+  "harrypotter:Cho Chang": {
+   "tier": 1,
+   "move": "Stunning spells",
+   "technique": "Student defensive charms"
+  },
+  "harrypotter:Credence Barebone": {
+   "tier": 3,
+   "move": "Obscurus destructive energy wave"
+  },
+  "harrypotter:Fleur Delacour": {
+   "tier": 2,
+   "move": "offensive jinxes",
+   "technique": "offensive jinxes"
+  },
+  "harrypotter:Gellert Grindelwald": {
+   "tier": 3,
+   "move": "Protego Diabolica"
+  },
+  "harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand": {
+   "tier": 3,
+   "move": "Elder Wand-amplified destructive spellcasting",
+   "technique": "Wields the Elder Wand while mastering it, until defeated in 1945"
+  },
+  "harrypotter:Gilderoy Lockhart": {
+   "tier": 1,
+   "move": "Memory Charm (Obliviate)",
+   "technique": "Memory Charm (Obliviate), his only spell of real ability per Rowling"
+  },
+  "harrypotter:Hermione Granger": {
+   "tier": 2,
+   "move": "Stupefy",
+   "technique": "Stupefy"
+  },
+  "harrypotter:Lavender Brown": {
+   "tier": 1
+  },
+  "harrypotter:Madam Hooch": {
+   "tier": 1,
+   "technique": "Standard wand magic"
+  },
+  "harrypotter:Minerva McGonagall": {
+   "tier": 2,
+   "move": "Statue animation (Piertotum Locomotor)"
+  },
+  "harrypotter:Narcissa Malfoy": {
+   "tier": 1,
+   "technique": "No combat techniques described in the cited sources"
+  },
+  "harrypotter:Norbert (Norberta)": {
+   "tier": 1
+  },
+  "harrypotter:Obscurus": {
+   "tier": 3
+  },
+  "harrypotter:Padma Patil": {
+   "tier": 1,
+   "move": "Disarming Charms"
+  },
+  "harrypotter:Pansy Parkinson": {
+   "tier": 1,
+   "technique": "No fighting skills documented"
+  },
+  "harrypotter:Parvati Patil": {
+   "tier": 1
+  },
+  "harrypotter:Remus Lupin": {
+   "tier": 2,
+   "move": "Offensive and defensive duel spellcasting",
+   "technique": "Offensive and defensive duel spellcasting"
+  },
+  "harrypotter:Remus Lupin|Werewolf Remus Lupin": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Feral biting",
+   "technique": "Wolf form that hunts humans aggressively"
+  },
+  "harrypotter:Rita Skeeter": {
+   "tier": 1,
+   "technique": "Standard wand charms"
+  },
+  "harrypotter:Rubeus Hagrid": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Raw physical striking"
+  },
+  "harrypotter:Severus Snape": {
+   "tier": 2,
+   "move": "Sectumsempra (self-invented)",
+   "technique": "Sectumsempra (self-invented)"
+  },
+  "harrypotter:Sybill Trelawney": {
+   "tier": 1,
+   "technique": "Non-verbal spells"
+  },
+  "harrypotter:Thunderbird (Frank)": {
+   "tier": 3
+  },
+  "harrypotter:Winky": {
+   "tier": 1
+  },
+  "harrypotter:Zouwu": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Crushing physical blows"
+  },
+  "lotr:Ancalagon the Black": {
+   "tier": 4,
+   "domain": "elemental",
+   "move": "Devastating dragon-fire"
+  },
+  "lotr:Beorn|Beorn (Bear Form)": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Colossal paw swipes",
+   "technique": "Killed Bolg and scattered his bodyguard at the Battle of Five Armies"
+  },
+  "lotr:Carcharoth": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Crushing bite"
+  },
+  "lotr:Durin's Bane": {
+   "tier": 3,
+   "domain": "elemental",
+   "move": "fiery whip strikes"
+  },
+  "lotr:Ecthelion of the Fountain": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "helmet-spike ramming attack"
+  },
+  "lotr:Elendil": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "sword strikes with Narsil"
+  },
+  "lotr:Elrond": {
+   "tier": 3
+  },
+  "lotr:Eärendil": {
+   "tier": 4
+  },
+  "lotr:Fingolfin": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Swordsmanship with Ringil (a sword that bites with ice-cold flame)"
+  },
+  "lotr:Finrod Felagund": {
+   "tier": 3
+  },
+  "lotr:Fëanor": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Swordsmanship with his own blade"
+  },
+  "lotr:Galadriel": {
+   "tier": 3
+  },
+  "lotr:Gil-galad": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Spear thrusts with Aeglos"
+  },
+  "lotr:Glaurung": {
+   "tier": 3,
+   "domain": "elemental",
+   "move": "Torrential fire-breath"
+  },
+  "lotr:Glorfindel": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Elven blade mastery"
+  },
+  "lotr:Gothmog (Lord of Balrogs)": {
+   "tier": 3,
+   "domain": "elemental",
+   "move": "Command of fire and shadow"
+  },
+  "lotr:Huan the Hound": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Fang and claw combat"
+  },
+  "lotr:Húrin Thalion": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Heavy battle-axe strikes (\"Aure entuluva!\")"
+  },
+  "lotr:Lúthien Tinúviel": {
+   "tier": 4,
+   "overcome": "puts the target into an enchanted sleep"
+  },
+  "lotr:Meriadoc Brandybuck": {
+   "tier": 1
+  },
+  "lotr:Oromë": {
+   "tier": 4,
+   "domain": "melee",
+   "move": "Mastery of bow, spear, and hunting hounds"
+  },
+  "lotr:Ossë": {
+   "tier": 3,
+   "move": "Summoning violent tempests and massive waves",
+   "technique": "Summoning violent tempests and massive waves"
+  },
+  "lotr:Quickbeam": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Rending masonry and metal with giant wooden limbs"
+  },
+  "lotr:Smaug": {
+   "tier": 3
+  },
+  "lotr:Thorondor": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Talon strikes"
+  },
+  "lotr:Tilion": {
+   "tier": 3
+  },
+  "lotr:Treebeard": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Arboreal crushing and smashing"
+  },
+  "lotr:Tuor": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Axe strikes with Dramborleg"
+  },
+  "lotr:Túrin Turambar": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Swordsmanship with Gurthang"
+  },
+  "lotr:Ungoliant": {
+   "tier": 4,
+   "domain": "magic",
+   "move": "Energy and light draining venom"
+  },
+  "lotr:Witch-king of Angmar": {
+   "tier": 3,
+   "move": "Morgul-blade strike",
+   "feat": 1
+  },
+  "mcu:Agatha Harkness": {
+   "tier": 3
+  },
+  "mcu:Captain America|Worthy Captain America": {
+   "tier": 3
+  },
+  "mcu:Captain Marvel": {
+   "tier": 3
+  },
+  "mcu:Cassandra Nova": {
+   "tier": 4,
+   "overcome": "takes control of the mind"
+  },
+  "mcu:Doctor Doom": {
+   "tier": 3
+  },
+  "mcu:Druig": {
+   "tier": 3,
+   "overcome": "takes control of the mind"
+  },
+  "mcu:Ego": {
+   "tier": 4
+  },
+  "mcu:Gorr the God Butcher": {
+   "tier": 3
+  },
+  "mcu:Grandmaster": {
+   "tier": 1
+  },
+  "mcu:Hela": {
+   "tier": 4
+  },
+  "mcu:Hulk": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Destructive ground smashes"
+  },
+  "mcu:Hulk|Green Scar Hulk": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Calculated shockwave stomps"
+  },
+  "mcu:Human Torch": {
+   "tier": 3,
+   "technique": "Supernova blast"
+  },
+  "mcu:Ikaris": {
+   "tier": 3,
+   "feat": 1
+  },
+  "mcu:Invisible Woman": {
+   "tier": 3
+  },
+  "mcu:Iron Man|Godbuster Iron Man": {
+   "tier": 3
+  },
+  "mcu:Kang the Conqueror": {
+   "tier": 3
+  },
+  "mcu:Luke Cage": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Superhuman punch",
+   "feat": 1
+  },
+  "mcu:Monica Rambeau": {
+   "tier": 3
+  },
+  "mcu:Namor": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Vibranium spear strikes"
+  },
+  "mcu:Professor X": {
+   "tier": 4,
+   "overcome": "takes control of the mind"
+  },
+  "mcu:Ronan the Accuser": {
+   "tier": 3
+  },
+  "mcu:Sentry": {
+   "tier": 4,
+   "domain": "melee",
+   "move": "Overwhelming superhuman strength",
+   "feat": 2
+  },
+  "mcu:Sersi": {
+   "tier": 3,
+   "feat": 2
+  },
+  "mcu:Shang-Chi": {
+   "tier": 3
+  },
+  "mcu:She-Hulk": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Gamma-powered strikes and shockwaves"
+  },
+  "mcu:Silver Surfer": {
+   "tier": 4,
+   "domain": "cosmic"
+  },
+  "mcu:Smart Hulk": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Hulk-level physical strikes",
+   "feat": 1
+  },
+  "mcu:Thanos": {
+   "tier": 4,
+   "domain": "melee",
+   "move": "Brute physical pummeling"
+  },
+  "mcu:The Ancient One": {
+   "tier": 3,
+   "domain": "magic"
+  },
+  "mcu:The Thing": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Heavy rock punches"
+  },
+  "mcu:Thor": {
+   "tier": 3
+  },
+  "mcu:Ultron|Phalanx Ultron": {
+   "tier": 3
+  },
+  "mcu:Vision": {
+   "tier": 3
+  },
+  "mcu:Wolverine": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Adamantium claw slashing and stabbing",
+   "technique": "Adamantium claw slashing and stabbing"
+  },
+  "mcu:Wolverine|Old Man Logan": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Adamantium claw slashing"
+  },
+  "mcu:Wolverine|Weapon X Wolverine": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Adamantium claw strikes",
+   "feat": 1
+  },
+  "mcu:Xu Wenwu": {
+   "tier": 3
+  },
+  "mcu:Zeus": {
+   "tier": 4
+  },
+  "muppets:Abby Cadabby": {
+   "tier": 1,
+   "technique": "Spellcasting via fairy wand"
+  },
+  "muppets:Crazy Harry": {
+   "tier": 1
+  },
+  "muppets:Dr. Bunsen Honeydew": {
+   "tier": 1
+  },
+  "muppets:Dr. Julius Strangepork": {
+   "tier": 1,
+   "move": "Dissolvatron ray",
+   "technique": "Dissolvatron ray"
+  },
+  "muppets:Miss Piggy": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Karate chop"
+  },
+  "muppets:The Amazing Mumford": {
+   "tier": 1
+  },
+  "pokemon:Abra": {
+   "tier": 1
+  },
+  "pokemon:Alakazam|Mega Alakazam": {
+   "tier": 3,
+   "technique": "Expanded psychic blasts"
+  },
+  "pokemon:Articuno": {
+   "tier": 3
+  },
+  "pokemon:Bellsprout": {
+   "tier": 1
+  },
+  "pokemon:Blastoise|Gigantamax Blastoise": {
+   "tier": 3
+  },
+  "pokemon:Blastoise|Mega Blastoise": {
+   "tier": 3
+  },
+  "pokemon:Bulbasaur": {
+   "tier": 1
+  },
+  "pokemon:Charizard|Gigantamax Charizard": {
+   "tier": 3
+  },
+  "pokemon:Charmander": {
+   "tier": 1
+  },
+  "pokemon:Clefairy": {
+   "tier": 1
+  },
+  "pokemon:Cubone": {
+   "tier": 1
+  },
+  "pokemon:Diglett": {
+   "tier": 1
+  },
+  "pokemon:Dragonite": {
+   "tier": 3
+  },
+  "pokemon:Dratini": {
+   "tier": 1
+  },
+  "pokemon:Drowzee": {
+   "tier": 1
+  },
+  "pokemon:Exeggcute": {
+   "tier": 1
+  },
+  "pokemon:Gastly": {
+   "tier": 1
+  },
+  "pokemon:Gengar|Gigantamax Gengar": {
+   "tier": 3,
+   "move": "G-Max Terror",
+   "technique": "G-Max Terror"
+  },
+  "pokemon:Goldeen": {
+   "tier": 1
+  },
+  "pokemon:Growlithe": {
+   "tier": 1
+  },
+  "pokemon:Gyarados": {
+   "tier": 3
+  },
+  "pokemon:Gyarados|Mega Gyarados": {
+   "tier": 3
+  },
+  "pokemon:Horsea": {
+   "tier": 1
+  },
+  "pokemon:Jigglypuff": {
+   "tier": 1
+  },
+  "pokemon:Kabuto": {
+   "tier": 1
+  },
+  "pokemon:Kingler|Gigantamax Kingler": {
+   "tier": 3
+  },
+  "pokemon:Koffing": {
+   "tier": 1
+  },
+  "pokemon:Krabby": {
+   "tier": 1
+  },
+  "pokemon:Lapras|Gigantamax Lapras": {
+   "tier": 3
+  },
+  "pokemon:Machamp|Gigantamax Machamp": {
+   "tier": 3
+  },
+  "pokemon:Magnemite": {
+   "tier": 1
+  },
+  "pokemon:Meowth|Alolan Meowth": {
+   "tier": 1,
+   "technique": "Dark Pulse"
+  },
+  "pokemon:Mew": {
+   "tier": 3,
+   "feat": 0
+  },
+  "pokemon:Moltres": {
+   "tier": 3,
+   "technique": "Fire Blast"
+  },
+  "pokemon:Omanyte": {
+   "tier": 1
+  },
+  "pokemon:Pidgeot|Mega Pidgeot": {
+   "tier": 3
+  },
+  "pokemon:Pidgey": {
+   "tier": 1
+  },
+  "pokemon:Pikachu|Gigantamax Pikachu": {
+   "tier": 3
+  },
+  "pokemon:Poliwag": {
+   "tier": 1
+  },
+  "pokemon:Ponyta": {
+   "tier": 1
+  },
+  "pokemon:Psyduck": {
+   "tier": 1
+  },
+  "pokemon:Rhyhorn": {
+   "tier": 1
+  },
+  "pokemon:Sandshrew": {
+   "tier": 1
+  },
+  "pokemon:Sandshrew|Alolan Sandshrew": {
+   "tier": 1
+  },
+  "pokemon:Seel": {
+   "tier": 1
+  },
+  "pokemon:Shellder": {
+   "tier": 1
+  },
+  "pokemon:Slowbro|Mega Slowbro": {
+   "tier": 3
+  },
+  "pokemon:Slowpoke": {
+   "tier": 1
+  },
+  "pokemon:Squirtle": {
+   "tier": 1
+  },
+  "pokemon:Staryu": {
+   "tier": 1
+  },
+  "pokemon:Tentacool": {
+   "tier": 1
+  },
+  "pokemon:Venonat": {
+   "tier": 1
+  },
+  "pokemon:Venusaur|Gigantamax Venusaur": {
+   "tier": 3
+  },
+  "pokemon:Venusaur|Mega Venusaur": {
+   "tier": 3
+  },
+  "pokemon:Voltorb": {
+   "tier": 1
+  },
+  "pokemon:Vulpix": {
+   "tier": 1
+  },
+  "pokemon:Vulpix|Alolan Vulpix": {
+   "tier": 1
+  },
+  "pokemon:Zapdos": {
+   "tier": 3
+  },
+  "pokemon:Zubat": {
+   "tier": 1
+  },
+  "starwars:Anakin Skywalker": {
+   "tier": 3
+  },
+  "starwars:Bo-Katan Kryze": {
+   "tier": 2,
+   "move": "Darksaber combat"
+  },
+  "starwars:Boba Fett": {
+   "tier": 1,
+   "move": "Wrist flamethrower"
+  },
+  "starwars:Chopper": {
+   "tier": 1
+  },
+  "starwars:Darth Maul": {
+   "tier": 3
+  },
+  "starwars:Emperor Palpatine|Clone Emperor Palpatine": {
+   "tier": 4,
+   "domain": "magic"
+  },
+  "starwars:Jango Fett": {
+   "tier": 1
+  },
+  "starwars:Kylo Ren": {
+   "tier": 3
+  },
+  "starwars:Luke Skywalker|Dark Empire Luke": {
+   "tier": 3,
+   "feat": 0
+  },
+  "starwars:Mace Windu": {
+   "tier": 3
+  },
+  "starwars:Moff Gideon": {
+   "tier": 2,
+   "move": "Darksaber combat"
+  },
+  "starwars:Obi-Wan Kenobi": {
+   "tier": 3
+  },
+  "starwars:R2-D2": {
+   "tier": 1
+  },
+  "starwars:Rancor": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Massive physical crushing"
+  },
+  "starwars:Rey": {
+   "tier": 3,
+   "feat": 1
+  },
+  "starwars:Supreme Leader Snoke": {
+   "tier": 3
+  },
+  "starwars:The Mandalorian": {
+   "tier": 1
+  },
+  "toons:Aang": {
+   "tier": 3,
+   "feat": 1
+  },
+  "toons:Blossom": {
+   "tier": 3
+  },
+  "toons:Bubbles": {
+   "tier": 3
+  },
+  "toons:Bugs Bunny": {
+   "tier": 2,
+   "move": "Cartoon physics manipulation"
+  },
+  "toons:Bugs Bunny|Big Chungus (Bugs Bunny)": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Body-slam crushing",
+   "technique": "Massive physical weight dominance"
+  },
+  "toons:Buttercup": {
+   "tier": 3
+  },
+  "toons:Courage the Cowardly Dog": {
+   "tier": 2,
+   "move": "Cartoon physics retaliation"
+  },
+  "toons:Dexter": {
+   "tier": 2,
+   "move": "Giant robotic mecha deployment"
+  },
+  "toons:Elsa": {
+   "tier": 3,
+   "move": "Blizzard generation",
+   "feat": 1
+  },
+  "toons:Hades": {
+   "tier": 4
+  },
+  "toons:Jafar": {
+   "tier": 3
+  },
+  "toons:Katara": {
+   "tier": 3
+  },
+  "toons:King Triton": {
+   "tier": 3,
+   "move": "Trident energy beam"
+  },
+  "toons:Lumière": {
+   "tier": 1
+  },
+  "toons:Maleficent": {
+   "tier": 3,
+   "feat": 1
+  },
+  "toons:Maui": {
+   "tier": 3
+  },
+  "toons:Megatron": {
+   "tier": 3,
+   "feat": 1
+  },
+  "toons:Megatron|Galvatron (Megatron Reborn)": {
+   "tier": 3,
+   "technique": "Supercharged plasma beams"
+  },
+  "toons:Mojo Jojo": {
+   "tier": 2,
+   "move": "Giant mech piloting"
+  },
+  "toons:Mushu": {
+   "tier": 1
+  },
+  "toons:Optimus Prime": {
+   "tier": 3,
+   "feat": 1
+  },
+  "toons:Optimus Prime|Jetfire-Powered Optimus Prime": {
+   "tier": 3
+  },
+  "toons:Pepé Le Pew": {
+   "tier": 1
+  },
+  "toons:Po": {
+   "tier": 3,
+   "move": "chi manipulation"
+  },
+  "toons:Rick Sanchez": {
+   "tier": 4,
+   "move": "Portal gun bisection/teleportation"
+  },
+  "toons:Stitch": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Super-strength multi-arm strikes"
+  },
+  "toons:Stitch|Experiment 626 Unrestrained": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Quad-arm flurry strikes"
+  },
+  "toons:Toph Beifong": {
+   "tier": 3,
+   "feat": 1
+  },
+  "toons:Uncle Iroh": {
+   "tier": 3,
+   "move": "Explosive concussive fire blasts",
+   "feat": 1
+  },
+  "toons:Ursula": {
+   "tier": 3,
+   "move": "Trident energy beam projection",
+   "feat": 1
+  },
+  "toons:WALL-E": {
+   "tier": 1
+  },
+  "toons:Wile E. Coyote": {
+   "tier": 1
+  },
+  "toons:Zuko": {
+   "tier": 3,
+   "feat": 3
+  }
+ },
+ "noMove": {
+  "actionmovies:Lucy Pevensie": "A dagger is an ordinary weapon and the healing cordial is not an attack.",
+  "actionmovies:Xerxes": "Commanding an army is leadership, not an arena attack.",
+  "dc:Amanda Waller": "Deploying a task force is not an arena attack.",
+  "dc:Batman|The Batman Who Laughs": "Batarangs are ordinary thrown weapons; plain attacks model them.",
+  "dc:Clayface": "Mimicry is a disguise, not an attack.",
+  "dc:Killer Croc": "A bite is a physical attack; plain attacks model it.",
+  "dc:Plastic Man": "Constriction is a physical hold; plain attacks model it.",
+  "dc:Riddler": "Prepared death traps are a scheme, not an arena attack.",
+  "dc:Vixen": "Borrowed animal attributes are physical; plain attacks model them.",
+  "dc:Wonder Woman|Flashpoint Wonder Woman": "Sword and spear combat is a physical skill; plain attacks model it.",
+  "games:Altaïr": "The Hidden Blade and throwing knives are ordinary weapons; plain attacks and proficiency model them.",
+  "games:Amy Rose": "Hammer blows are ordinary blows; plain attacks model them.",
+  "games:Ash Ketchum": "The attack is his Pikachu's; commanding a Pokémon is not his own arena attack.",
+  "games:Cortana": "Hacking and network lockdown are not arena attacks.",
+  "games:Falco Lombardi": "A starfighter's lasers are not available in a personal fight, and a blaster is an ordinary sidearm.",
+  "games:Fox McCloud": "A starfighter's lasers are not available in a personal fight, and a blaster is an ordinary sidearm.",
+  "games:Garrus Vakarian": "A sniper rifle is an ordinary firearm; plain attacks and proficiency model it.",
+  "games:Isabelle": "Party poppers, a fishing rod and a toy trap are not power attacks.",
+  "games:Marth": "Swordplay with Falchion is weapon skill; plain attacks and proficiency model it.",
+  "games:Professor Oak": "Commanding a team of Pokémon is not his own arena attack.",
+  "games:Q*bert": "Jumping and dodging are not attacks.",
+  "games:Steve": "A sword, a bow and thrown potions are ordinary weapons; plain attacks model them.",
+  "games:Tails": "A tail sweep and gadgets are ordinary blows; plain attacks model them.",
+  "games:Tracer": "Pulse pistols are ordinary weapons (rubric); her blink and recall are movement, not attacks.",
+  "games:Yoshi": "A ground pound and thrown eggs are ordinary blows; plain attacks model them.",
+  "harrypotter:Bloody Baron": "Being feared by Peeves is not an arena attack; a ghost cannot touch the living.",
+  "harrypotter:Cornelius Fudge": "Political authority as Minister is not an arena attack.",
+  "harrypotter:Helga Hufflepuff": "The record describes food and household charms and says no combat magic is recorded.",
+  "harrypotter:Madam Poppy Pomfrey": "Healing spells are not an attack; the record describes healing rather than combat.",
+  "harrypotter:Moaning Myrtle": "Wailing and flooding a bathroom are not attacks.",
+  "harrypotter:Nearly Headless Nick": "A ghost's presence is not an attack; it cannot touch or curse the living.",
+  "harrypotter:Ollivander": "Wandlore and subtle wandcraft are not attacks; the record shows no duel.",
+  "harrypotter:Peeves": "Dropped and thrown objects are ordinary blows; plain attacks model them.",
+  "harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus)": "Eavesdropping as a beetle is infiltration, not an attack.",
+  "harrypotter:Rowena Ravenclaw": "The record says no combat magic is described in the cited sources.",
+  "harrypotter:Seraphina Picquery": "The record establishes no technique of her own: she commands Aurors rather than fighting.",
+  "harrypotter:The Grey Lady (Helena Ravenclaw)": "The record establishes no technique, and a ghost cannot touch or curse the living.",
+  "lotr:Amandil": "Naval leadership and diplomacy are not attacks.",
+  "lotr:Beleg Cúthalion": "Archery with a great bow is ordinary weapon skill; plain attacks and proficiency model it.",
+  "lotr:Celeborn": "Elven swordplay is ordinary weapon skill; plain attacks and proficiency model it.",
+  "lotr:Celebrimbor": "Forging rings and artifacts is craft, not an arena attack.",
+  "lotr:Círdan the Shipwright": "Sword and spear combat is ordinary weapon skill; plain attacks and proficiency model it.",
+  "lotr:Elwing": "Bearing the Silmaril is not an attack in her record; her feat is an escape.",
+  "lotr:Estë": "Healing rest is not an attack; the record has no feat of harm.",
+  "lotr:Finarfin": "Commanding the Host of the Valar is leadership, not an arena attack.",
+  "lotr:Frodo Baggins": "A stab with Sting is an ordinary weapon blow; plain attacks model it.",
+  "lotr:Gollum (Sméagol)": "Throttling and biting are ordinary blows; plain attacks model them.",
+  "lotr:Gríma Wormtongue": "Slow poisoning and whispered counsel are schemes, not arena attacks.",
+  "lotr:Idril Celebrindal": "Foresight and an escape tunnel are not attacks.",
+  "lotr:Irmo (Lórien)": "Dreams, visions and restorative rest are not attacks.",
+  "lotr:Isildur": "One cut with a broken hilt is ordinary swordplay; plain attacks and proficiency model it.",
+  "lotr:Maglor": "Noldorin swordplay is ordinary weapon skill; plain attacks and proficiency model it.",
+  "lotr:Melian": "The Girdle is a defence, not an attack; the record shows no offensive use of her power.",
+  "lotr:Nienna": "Grief and mercy are not attacks.",
+  "lotr:Námo (Mandos)": "A pronouncement of doom is a judgment, not an arena attack.",
+  "lotr:Sauron|Annatar, Lord of Gifts": "Persuasion and deceit are social influence, not an arena attack.",
+  "lotr:Tar-Míriel": "A claim to royal authority is not an attack; the record shows no combat.",
+  "lotr:Tar-Palantir": "A royal decree and foresight are not attacks.",
+  "lotr:Thingol": "Sword combat with Aranrúth is ordinary weapon skill; plain attacks and proficiency model it.",
+  "lotr:Vairë": "Weaving the tapestries of history is not an attack.",
+  "lotr:Vána": "Making flowers bloom is not an attack.",
+  "lotr:Yavanna": "The song that made the Two Trees is creation, not an attack.",
+  "mcu:Black Widow": "Widow's Bite is a stun weapon: an ordinary weapon, covered by her fighting proficiency.",
+  "mcu:Captain America|Hydra Supreme (Steve Rogers)": "A thrown shield is an ordinary weapon strike; plain attacks model it.",
+  "mcu:Deadpool|Zenpool": "Non-violent mediation is not a way of hurting an opponent.",
+  "mcu:Heimdall": "Sword combat is a physical skill; plain attacks and proficiency model it.",
+  "mcu:Hercules": "Mace strikes are physical blows; plain attacks model them.",
+  "mcu:Mole Man": "An ambush is a tactic; plain attacks already model it.",
+  "mcu:Moon Knight": "A thrown blade is an ordinary weapon strike; plain attacks model it.",
+  "mcu:Moon Knight|Jake Lockley (Moon Knight)": "Close-quarters combat is a physical skill; plain attacks model it.",
+  "mcu:Moon Knight|Mr. Knight": "Truncheon strikes are physical blows; plain attacks model them.",
+  "mcu:Nebula": "Wrist blasters are ordinary weapons (rubric).",
+  "mcu:Ned Leeds": "Opening a portal for positioning is not an attack.",
+  "mcu:Obadiah Stane": "A machine gun is an ordinary weapon; plain attacks model it.",
+  "mcu:Star-Lord": "Blasters are ordinary weapons (rubric).",
+  "mcu:Valentina Allegra de Fontaine": "Recruiting and directing operatives is not an arena attack.",
+  "mcu:Yelena Belova": "Widow's Bite is a stun weapon: an ordinary weapon, covered by her fighting proficiency.",
+  "mcu:Zemo": "Psychological manipulation and framing is a scheme, not an arena attack.",
+  "muppets:Annie Sue": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Cantus": "Pipe music that makes flowers bloom is not an attack.",
+  "muppets:Curly Bear": "A toddler's growl is not an attack.",
+  "muppets:Dr. Teeth": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Ernie": "Talking and practical jokes are comedy, not an arena attack.",
+  "muppets:Guy Smiley": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Hilda": "Running a show or a doorway is management, not an attack.",
+  "muppets:Honkers": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Hoots the Owl": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Janice": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Ji-Young": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Johnny Fiama": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Kermit the Frog": "Running a show or a doorway is management, not an attack.",
+  "muppets:Lefty the Salesman": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Link Hogthrob": "A blaster is an ordinary sidearm; plain attacks model it.",
+  "muppets:Lips": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Mahna Mahna": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Marjory the Trash Heap": "Prophecy and oracle guidance are not attacks.",
+  "muppets:Marvin Suggs": "Mallet strikes are ordinary blows; plain attacks model them.",
+  "muppets:Mokey Fraggle": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Mr. Johnson": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Murray Monster": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "muppets:Oscar the Grouch": "Thrown trash and insults are ordinary blows and talk; plain attacks model them.",
+  "muppets:Pepe the King Prawn": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Philo and Gunge": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Pops": "Running a show or a doorway is management, not an attack.",
+  "muppets:Prairie Dawn": "Running a show or a doorway is management, not an attack.",
+  "muppets:Roosevelt Franklin": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Sam Eagle": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Scooter": "Running a show or a doorway is management, not an attack.",
+  "muppets:Sherlock Hemlock": "Observation and deduction are not attacks.",
+  "muppets:Spa'am": "Commanding a tribe and its boars is leadership, not an arena attack.",
+  "muppets:The Newsman": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Uncle Deadly": "A theatrical scare is intimidation, not an attack.",
+  "muppets:Waldorf": "Talk, complaint or persuasion is social influence, not an arena attack.",
+  "muppets:Zoot": "A stage performance is not an attack; the Muppets' comedy is modelled by MuppetForce.",
+  "pokemon:Ditto": "Transform copies an opponent; it is not an attack of its own.",
+  "pokemon:Porygon": "Conversion changes its own type; it is not an attack.",
+  "starwars:Admiral Ackbar": "Coordinating a fleet bombardment is command, not an arena attack.",
+  "starwars:Admiral Holdo": "A lightspeed ram is a starship maneuver, not an arena attack.",
+  "starwars:Bail Organa": "Political maneuvering is not a way of hurting an opponent.",
+  "starwars:Battle Droid": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Bossk": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Cad Bane": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Captain Phasma": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Captain Rex": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Chewbacca": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Chirrut Îmwe": "Staff strikes are physical blows; plain attacks and proficiency model them.",
+  "starwars:Droideka": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Finn": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Greedo": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Jabba the Hutt": "Ordering an execution is not his own arena attack.",
+  "starwars:Maz Kanata": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Mon Mothma": "Oratory and political mobilization is not an arena attack.",
+  "starwars:Obi-Wan Kenobi|Force Spirit Obi-Wan": "Guidance and telepathic counsel is not an attack.",
+  "starwars:Sabine Wren": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Stormtrooper": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Watto": "Verbal threats are not an attack.",
+  "starwars:Wedge Antilles": "A starfighter torpedo is a vehicle weapon, not an arena attack.",
+  "starwars:Wrecker": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "starwars:Zeb Orrelios": "A blaster is the setting's ordinary sidearm; plain attacks and proficiency model it.",
+  "toons:Aladdin": "A scimitar slash is an ordinary weapon blow; plain attacks model it.",
+  "toons:Ariel": "Singing and swimming are not attacks; the record names no power that harms.",
+  "toons:Belle": "Improvised or ordinary weapon blows; plain attacks model them.",
+  "toons:Bluey": "Imaginative play and persuasion are not attacks.",
+  "toons:Buzz Lightyear": "The toy's wrist laser is a light, and his karate-chop action is an ordinary blow.",
+  "toons:Frollo": "A sword, torches and a militia are ordinary weapons and command; plain attacks model them.",
+  "toons:Garfield": "Scratches, insults and pranks are ordinary blows and comedy.",
+  "toons:Goofy": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
+  "toons:Jasmine": "Improvised or ordinary weapon blows; plain attacks model them.",
+  "toons:Lucy van Pelt": "Pulling the football away is a prank, not an arena attack.",
+  "toons:Master Splinter": "Ninjutsu with sword and staff is weapon skill; plain attacks and proficiency model it.",
+  "toons:Moana": "The ocean's help with navigation is not an attack of hers.",
+  "toons:Snow White": "Calling forest animals by singing is not an attack.",
+  "toons:Speedy Gonzales": "Running fast is his Speed score, not a separate power attack.",
+  "toons:Timon": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
+  "toons:Velma": "Building a trap is a scheme, not an arena attack.",
+  "toons:Woody": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
+  "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms."
+ },
+ "proficiency": {
+  "actionmovies:Achilles": {
+   "level": "master",
+   "technique": "Spear thrusts and sweeps"
+  },
+  "actionmovies:Agent Smith": {
+   "level": "master",
+   "technique": "Martial arts mastery"
+  },
+  "actionmovies:Ardeth Bay": {
+   "level": "expert",
+   "technique": "Rifle marksmanship"
+  },
+  "actionmovies:August Walker": {
+   "level": "expert",
+   "technique": "Knife combat"
+  },
+  "actionmovies:Azeem": {
+   "level": "expert",
+   "technique": "Scimitar dual-wielding and slashing"
+  },
+  "actionmovies:Bryan Mills": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "actionmovies:Colonel Sam Trautman": {
+   "level": "expert",
+   "technique": "Firearms marksmanship"
+  },
+  "actionmovies:Conan": {
+   "level": "master",
+   "technique": "Atavistic swordplay"
+  },
+  "actionmovies:Dutch Schaefer": {
+   "level": "expert",
+   "technique": "Bow and arrow combat"
+  },
+  "actionmovies:Ethan Hunt": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "actionmovies:Gogo Yubari": {
+   "level": "expert",
+   "technique": "Hidden blade attacks"
+  },
+  "actionmovies:Han": {
+   "level": "expert",
+   "technique": "Prosthetic hand blade strikes"
+  },
+  "actionmovies:Hector Barbossa": {
+   "level": "expert",
+   "technique": "Cutlass fencing"
+  },
+  "actionmovies:Ilsa Faust": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat and grappling"
+  },
+  "actionmovies:Imperator Furiosa": {
+   "level": "expert",
+   "technique": "Sniper rifle marksmanship"
+  },
+  "actionmovies:Jack Sparrow": {
+   "level": "expert",
+   "technique": "Unpredictable fencing style"
+  },
+  "actionmovies:Jade Fox": {
+   "level": "expert",
+   "technique": "Wudang sword styles"
+  },
+  "actionmovies:Jason Bourne": {
+   "level": "master",
+   "technique": "Advanced military hand-to-hand combat (Kali/systema style)"
+  },
+  "actionmovies:Jen Yu": {
+   "level": "master",
+   "technique": "Green Destiny sword mastery"
+  },
+  "actionmovies:John Rambo": {
+   "level": "master",
+   "technique": "Knife combat"
+  },
+  "actionmovies:John Wick": {
+   "level": "master",
+   "technique": "Gun-fu (close-quarters firearm and martial arts integration)"
+  },
+  "actionmovies:Jungle Hunter Predator": {
+   "level": "expert",
+   "technique": "Wrist blades"
+  },
+  "actionmovies:Katsumoto": {
+   "level": "master",
+   "technique": "Katana mastery"
+  },
+  "actionmovies:Lee": {
+   "level": "master",
+   "technique": "Jeet Kune Do martial arts"
+  },
+  "actionmovies:Leonidas": {
+   "level": "master",
+   "technique": "spear thrust"
+  },
+  "actionmovies:Li Mu Bai": {
+   "level": "master",
+   "technique": "Green Destiny sword mastery"
+  },
+  "actionmovies:Mad Dog": {
+   "level": "master",
+   "technique": "knife combat"
+  },
+  "actionmovies:Maximus Decimus Meridius": {
+   "level": "master",
+   "technique": "gladius sword fighting"
+  },
+  "actionmovies:Morpheus": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "actionmovies:Ms. Perkins": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "actionmovies:Nathan Algren": {
+   "level": "expert",
+   "technique": "Katana swordplay"
+  },
+  "actionmovies:Neo": {
+   "level": "master",
+   "technique": "Advanced martial arts"
+  },
+  "actionmovies:O-Ren Ishii": {
+   "level": "master",
+   "technique": "Kenjutsu sword fighting"
+  },
+  "actionmovies:Proximo": {
+   "level": "expert",
+   "technique": "Gladiatorial sword fighting"
+  },
+  "actionmovies:Rama": {
+   "level": "master",
+   "technique": "Pencak Silat martial arts"
+  },
+  "actionmovies:Robin of Locksley": {
+   "level": "master",
+   "technique": "Trick archery"
+  },
+  "actionmovies:Roper": {
+   "level": "expert",
+   "technique": "Western boxing and martial arts strikes"
+  },
+  "actionmovies:Stelios": {
+   "level": "expert",
+   "technique": "Spartan spear thrusting and throwing"
+  },
+  "actionmovies:Subotai": {
+   "level": "expert",
+   "technique": "Nomad composite bow archery"
+  },
+  "actionmovies:T-800 (Terminator 2)": {
+   "level": "expert",
+   "technique": "Firearms proficiency"
+  },
+  "actionmovies:The Bride (Beatrix Kiddo)": {
+   "level": "master",
+   "technique": "Hattori Hanzo sword combat"
+  },
+  "actionmovies:The Professor": {
+   "level": "expert",
+   "technique": "Long-range sniper rifle engagement"
+  },
+  "actionmovies:Trinity": {
+   "level": "expert",
+   "technique": "Wire-fu martial arts kicks and strikes"
+  },
+  "actionmovies:Ujio": {
+   "level": "master",
+   "technique": "Katana sword strikes"
+  },
+  "actionmovies:Valeria": {
+   "level": "expert",
+   "technique": "Sword combat"
+  },
+  "actionmovies:Vernita Green": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "actionmovies:White Witch (Jadis)": {
+   "level": "expert",
+   "technique": "Sorcerous blade combat"
+  },
+  "actionmovies:Will Turner": {
+   "level": "master",
+   "technique": "Precision swordplay (trained by master blacksmithing and self-taught fencing)"
+  },
+  "actionmovies:William Wallace": {
+   "level": "expert",
+   "technique": "Spear and shield wall tactics"
+  },
+  "actionmovies:Williams": {
+   "level": "expert",
+   "technique": "Hand-to-hand striking combos"
+  },
+  "actionmovies:Yu Shu Lien": {
+   "level": "master",
+   "technique": "Dual sword fencing"
+  },
+  "dc:Aquaman": {
+   "level": "expert",
+   "technique": "Trident strikes"
+  },
+  "dc:Bane": {
+   "level": "expert",
+   "technique": "Wrestling holds"
+  },
+  "dc:Batgirl (Barbara Gordon)": {
+   "level": "expert",
+   "technique": "Judo throws"
+  },
+  "dc:Batman": {
+   "level": "master",
+   "technique": "Master martial arts"
+  },
+  "dc:Batman|Devastator Batman": {
+   "level": "master",
+   "technique": "Brutal physical strikes with Doomsday-enhanced strength"
+  },
+  "dc:Batman|Hellbat Armor Batman": {
+   "level": "master",
+   "technique": "Hard-light bat-wings and weapons"
+  },
+  "dc:Batman|Kingdom Come Batman": {
+   "level": "master",
+   "technique": "Martial arts and detective skill (limited by his injuries)"
+  },
+  "dc:Batman|The Batman Who Laughs": {
+   "level": "master",
+   "technique": "Machine guns, knives and a bladed chain"
+  },
+  "dc:Batwoman": {
+   "level": "expert",
+   "technique": "Firearms and tactical close-quarters combat"
+  },
+  "dc:Big Barda": {
+   "level": "master",
+   "technique": "Hand-to-hand combat master strikes"
+  },
+  "dc:Black Canary": {
+   "level": "master",
+   "technique": "Advanced martial arts strikes"
+  },
+  "dc:Black Manta": {
+   "level": "expert",
+   "technique": "Blade combat"
+  },
+  "dc:Cassandra Cain": {
+   "level": "master",
+   "technique": "Precognitive body-reading counterattacks"
+  },
+  "dc:Catwoman": {
+   "level": "expert",
+   "technique": "Martial arts (trained by the Armless Master)"
+  },
+  "dc:Deadshot": {
+   "level": "master",
+   "technique": "Expert with firearms"
+  },
+  "dc:Deathstroke": {
+   "level": "master",
+   "technique": "Martial arts and swordsmanship"
+  },
+  "dc:Deathstroke|Godkiller Deathstroke": {
+   "level": "master",
+   "technique": "Enhanced strength, speed and healing; master swordsman"
+  },
+  "dc:Green Arrow": {
+   "level": "master",
+   "technique": "Master archery"
+  },
+  "dc:Hawkgirl": {
+   "level": "expert",
+   "technique": "Nth-metal mace strikes"
+  },
+  "dc:Hawkman": {
+   "level": "master",
+   "technique": "Nth-metal mace bludgeoning"
+  },
+  "dc:Huntress": {
+   "level": "expert",
+   "technique": "Expert martial artist and markswoman"
+  },
+  "dc:Lobo": {
+   "level": "expert",
+   "technique": "Brutal hand-to-hand combat"
+  },
+  "dc:Nightwing": {
+   "level": "master",
+   "technique": "Acrobatic martial arts combinations"
+  },
+  "dc:Peacemaker": {
+   "level": "expert",
+   "technique": "master marksman"
+  },
+  "dc:Ra's al Ghul": {
+   "level": "master",
+   "technique": "Master Swordsmanship"
+  },
+  "dc:Red Hood": {
+   "level": "expert",
+   "technique": "Expert marksman with twin pistols and a dagger"
+  },
+  "dc:Red Robin (Tim Drake)": {
+   "level": "expert",
+   "technique": "Bo staff, throwing discs and grapnel guns"
+  },
+  "dc:Robin (Damian Wayne)": {
+   "level": "expert",
+   "technique": "Trained from birth by the League of Assassins: expert martial artist and swordsman"
+  },
+  "dc:Starfire": {
+   "level": "expert",
+   "technique": "Hand-to-hand combat"
+  },
+  "dc:Talia al Ghul": {
+   "level": "expert",
+   "technique": "Advanced martial arts"
+  },
+  "dc:Two-Face": {
+   "level": "trained",
+   "technique": "Expert marksmanship"
+  },
+  "dc:Wonder Woman": {
+   "level": "master",
+   "technique": "Sword and shield combat"
+  },
+  "dc:Wonder Woman|Flashpoint Wonder Woman": {
+   "level": "master",
+   "technique": "Ruthless sword and spear combat"
+  },
+  "dc:Wonder Woman|Golden Eagle Armor Wonder Woman": {
+   "level": "master",
+   "technique": "Wing-assisted strikes"
+  },
+  "dc:Wonder Woman|Witching Hour Wonder Woman": {
+   "level": "master",
+   "technique": "Witching Hour spellcasting"
+  },
+  "games:Agent 47": {
+   "level": "master",
+   "technique": "Hand-to-hand: kickboxing, Panantukan, Krav Maga, Eskrima, Jiu-Jitsu; disarms armed soldiers"
+  },
+  "games:Aloy": {
+   "level": "expert",
+   "technique": "Precision archery"
+  },
+  "games:Altaïr": {
+   "level": "master",
+   "technique": "Hidden Blade assassination"
+  },
+  "games:Arbiter": {
+   "level": "expert",
+   "technique": "Energy Sword slashing"
+  },
+  "games:Arthas Menethil": {
+   "level": "expert",
+   "technique": "Frostmourne strikes; the blade steals souls"
+  },
+  "games:Arthas Menethil|Death Knight Arthas": {
+   "level": "expert",
+   "technique": "Frostmourne strikes; the blade steals souls"
+  },
+  "games:Arthas Menethil|The Lich King": {
+   "level": "expert",
+   "technique": "Soul Reaper (delayed heavy shadow strike on his main foe)"
+  },
+  "games:Bayonetta": {
+   "level": "master",
+   "technique": "Bullet Arts"
+  },
+  "games:Bayonetta|Demon Masquerade Bayonetta": {
+   "level": "master",
+   "technique": "Witch Time evasion strikes"
+  },
+  "games:Big Boss": {
+   "level": "master",
+   "technique": "CQC, matching The Boss's mastery in their final duel"
+  },
+  "games:Captain Falcon": {
+   "level": "expert",
+   "technique": "Falcon Punch"
+  },
+  "games:Chun-Li": {
+   "level": "master",
+   "technique": "Spinning Bird Kick"
+  },
+  "games:Ciri": {
+   "level": "expert",
+   "technique": "Sword slash combos"
+  },
+  "games:Cloud Strife": {
+   "level": "master",
+   "technique": "The Buster Sword, an enormous sword that can cut almost anything in two"
+  },
+  "games:Commander Shepard": {
+   "level": "expert",
+   "technique": "Infiltrator: cloak and sniper rifle with time-slowing scope"
+  },
+  "games:Dante": {
+   "level": "master",
+   "technique": "Swordmaster style: extra sword and melee techniques"
+  },
+  "games:Dante|Devil Trigger Dante": {
+   "level": "master",
+   "technique": "Swords Formation (DMC5 Devil Trigger skill, costs two DT bars)"
+  },
+  "games:Dante|Sin Devil Trigger Dante": {
+   "level": "master",
+   "technique": "Sin Stinger: flies toward the enemy and cuts with the sword"
+  },
+  "games:Doomguy": {
+   "level": "expert",
+   "technique": "Crucible blade strike"
+  },
+  "games:Ezio Auditore": {
+   "level": "master",
+   "technique": "Hidden blade counter-assassination"
+  },
+  "games:Ganondorf": {
+   "level": "master",
+   "technique": "Ganon form melee (knocked the Master Sword from Link's hands)"
+  },
+  "games:Ganondorf|Demon King Ganondorf": {
+   "level": "master",
+   "technique": "Gloom sword strikes"
+  },
+  "games:Garrus Vakarian": {
+   "level": "expert",
+   "technique": "Sniper rifle headshots"
+  },
+  "games:Geralt of Rivia": {
+   "level": "master",
+   "technique": "Steel and silver sword strikes"
+  },
+  "games:Guile": {
+   "level": "expert",
+   "technique": "Flash Kick"
+  },
+  "games:Heihachi Mishima": {
+   "level": "master",
+   "technique": "Mishima-style Karate palm strikes"
+  },
+  "games:Illidan Stormrage": {
+   "level": "master",
+   "technique": "Warglaive dual-wielding melee strikes"
+  },
+  "games:Illidan Stormrage|Metamorphosis Illidan": {
+   "level": "master",
+   "technique": "Slamming claw and melee attacks"
+  },
+  "games:Jill Valentine": {
+   "level": "expert",
+   "technique": "Handgun and assault rifle precision marksmanship"
+  },
+  "games:Jin Kazama": {
+   "level": "expert",
+   "technique": "Kazama-style traditional martial arts"
+  },
+  "games:Jin Kazama|Angel Jin": {
+   "level": "expert",
+   "technique": "Enhanced Mishima karate strikes"
+  },
+  "games:Kratos": {
+   "level": "master",
+   "technique": "Blade of Olympus strikes"
+  },
+  "games:Lara Croft": {
+   "level": "expert",
+   "technique": "Climbing axe melee takedowns"
+  },
+  "games:Leon S. Kennedy": {
+   "level": "expert",
+   "technique": "Tactical knife parry"
+  },
+  "games:Link": {
+   "level": "master",
+   "technique": "Flurry Rush"
+  },
+  "games:Link|Ancient Hero's Aspect Link": {
+   "level": "master",
+   "technique": "Master Sword beam barrage"
+  },
+  "games:Link|Fierce Deity Link": {
+   "level": "master",
+   "technique": "Cross-slash sword beams"
+  },
+  "games:Liu Kang": {
+   "level": "master",
+   "technique": "Bicycle Kick"
+  },
+  "games:Liu Kang|Fire God Liu Kang": {
+   "level": "master",
+   "technique": "Lightning Strikes"
+  },
+  "games:M. Bison": {
+   "level": "master",
+   "technique": "Scissors Kick"
+  },
+  "games:Marcus Fenix": {
+   "level": "expert",
+   "technique": "Assault Rifle Suppression"
+  },
+  "games:Marth": {
+   "level": "expert",
+   "technique": "Swordplay with Falchion"
+  },
+  "games:Master Chief": {
+   "level": "expert",
+   "technique": "Firearms (carries two weapons; dual wields one-handed weapons in Halo 2)"
+  },
+  "games:Meta Knight": {
+   "level": "master",
+   "technique": "Swordsmanship (Galaxia)"
+  },
+  "games:Raiden": {
+   "level": "master",
+   "technique": "High-Frequency Blade slashes"
+  },
+  "games:Ryu": {
+   "level": "master",
+   "technique": "Shoryuken"
+  },
+  "games:Sam Fisher": {
+   "level": "expert",
+   "technique": "Knife Combat"
+  },
+  "games:Samus Aran": {
+   "level": "expert",
+   "technique": "Arm cannon beams"
+  },
+  "games:Samus Aran|Gravity Suit Samus": {
+   "level": "expert",
+   "technique": "High-speed Underwater Combat"
+  },
+  "games:Sarah Kerrigan": {
+   "level": "expert",
+   "technique": "Blade Talons"
+  },
+  "games:Scorpion": {
+   "level": "master",
+   "technique": "Expert ninja martial artist"
+  },
+  "games:Sephiroth": {
+   "level": "master",
+   "technique": "Masamune long sword"
+  },
+  "games:Sephiroth|Bizarro Sephiroth": {
+   "level": "master",
+   "technique": "Multiple Limb Strikes"
+  },
+  "games:Solid Snake": {
+   "level": "master",
+   "technique": "Close-quarters combat and firearms"
+  },
+  "games:Thrall": {
+   "level": "expert",
+   "technique": "Doomhammer melee strikes"
+  },
+  "games:Tifa Lockhart": {
+   "level": "master",
+   "technique": "Hand-to-hand martial artist who fights with gloves"
+  },
+  "games:Widowmaker": {
+   "level": "expert",
+   "technique": "Widow's Kiss sniper rifle"
+  },
+  "harrypotter:Alastor Moody": {
+   "level": "expert",
+   "technique": "Auror combat curses"
+  },
+  "harrypotter:Albus Dumbledore": {
+   "level": "master",
+   "technique": "Legendary duellist: defeated Grindelwald in 1945"
+  },
+  "harrypotter:Albus Dumbledore|Dumbledore with Elder Wand": {
+   "level": "master",
+   "technique": "Overcharged elemental spells"
+  },
+  "harrypotter:Barty Crouch Jr.": {
+   "level": "expert",
+   "technique": "Formidable duellist who overpowered Mad-Eye Moody"
+  },
+  "harrypotter:Bellatrix Lestrange": {
+   "level": "expert",
+   "technique": "Formidable duellist"
+  },
+  "harrypotter:Filius Flitwick": {
+   "level": "master",
+   "technique": "Former duelling champion"
+  },
+  "harrypotter:Gellert Grindelwald": {
+   "level": "master",
+   "technique": "Duellist of phenomenal skill, second only to Dumbledore"
+  },
+  "harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand": {
+   "level": "master",
+   "technique": "Elder Wand-amplified destructive spellcasting"
+  },
+  "harrypotter:Godric Gryffindor": {
+   "level": "master",
+   "technique": "Expert swordplay with a goblin-made enchanted blade"
+  },
+  "harrypotter:Harry Potter": {
+   "level": "expert",
+   "technique": "Killed the Basilisk with the Sword of Gryffindor"
+  },
+  "harrypotter:Harry Potter|Harry Potter with Elder Wand": {
+   "level": "expert",
+   "technique": "Advanced shielding and repair charms"
+  },
+  "harrypotter:Kingsley Shacklebolt": {
+   "level": "expert",
+   "technique": "Auror-level duelling: fought two Death Eaters at once"
+  },
+  "harrypotter:Lord Voldemort": {
+   "level": "expert",
+   "technique": "Avada Kedavra (Killing Curse)"
+  },
+  "harrypotter:Lord Voldemort|Voldemort with Elder Wand": {
+   "level": "expert",
+   "technique": "Elder-wand amplified Killing Curse"
+  },
+  "harrypotter:Minerva McGonagall": {
+   "level": "expert",
+   "technique": "Fast, precise nonverbal duelling"
+  },
+  "harrypotter:Nymphadora Tonks": {
+   "level": "expert",
+   "technique": "Stunning Spells"
+  },
+  "harrypotter:Remus Lupin": {
+   "level": "expert",
+   "technique": "Offensive and defensive duel spellcasting"
+  },
+  "harrypotter:Remus Lupin|Werewolf Remus Lupin": {
+   "level": "expert",
+   "technique": "Claw slashes"
+  },
+  "harrypotter:Rufus Scrimgeour": {
+   "level": "expert",
+   "technique": "Defensive and offensive dueling hexes"
+  },
+  "harrypotter:Severus Snape": {
+   "level": "expert",
+   "technique": "Disarming Charm"
+  },
+  "harrypotter:Severus Snape|Snape as Half-Blood Prince": {
+   "level": "expert",
+   "technique": "Self-invented curses, hexes and jinxes"
+  },
+  "harrypotter:Sirius Black": {
+   "level": "expert",
+   "technique": "Duelling spells"
+  },
+  "harrypotter:Sirius Black|Sirius (Animagus Dog)": {
+   "level": "expert",
+   "technique": "Grappling a werewolf"
+  },
+  "lotr:Anárion": {
+   "level": "expert",
+   "technique": "Melee combat with sword and shield"
+  },
+  "lotr:Aragorn": {
+   "level": "master",
+   "technique": "Swordsmanship with Andúril"
+  },
+  "lotr:Balin": {
+   "level": "expert",
+   "technique": "Dwarven swordplay"
+  },
+  "lotr:Bard the Bowman": {
+   "level": "master",
+   "technique": "Master archer precision with great bow and Black Arrow"
+  },
+  "lotr:Beleg Cúthalion": {
+   "level": "master",
+   "technique": "Unmatched archery with Belthronding"
+  },
+  "lotr:Beren Erchamion": {
+   "level": "expert",
+   "technique": "Swordplay with Aranruth (borrowed) or standard blades"
+  },
+  "lotr:Boromir": {
+   "level": "master",
+   "technique": "Swordplay with broadsword"
+  },
+  "lotr:Celegorm": {
+   "level": "expert",
+   "technique": "Archery"
+  },
+  "lotr:Ecthelion of the Fountain": {
+   "level": "master",
+   "technique": "elven swordplay"
+  },
+  "lotr:Elendil": {
+   "level": "master",
+   "technique": "sword strikes with Narsil"
+  },
+  "lotr:Elrond": {
+   "level": "expert",
+   "technique": "elven sword combat with Hadhafang"
+  },
+  "lotr:Éomer": {
+   "level": "master",
+   "technique": "mounted spear charge"
+  },
+  "lotr:Éowyn": {
+   "level": "expert",
+   "technique": "sword and shield combat"
+  },
+  "lotr:Faramir": {
+   "level": "expert",
+   "technique": "Swordsmanship with a sword of Gondor"
+  },
+  "lotr:Fëanor": {
+   "level": "master",
+   "technique": "Swordsmanship with his own blade"
+  },
+  "lotr:Fingolfin": {
+   "level": "master",
+   "technique": "Swordsmanship with Ringil (a sword that bites with ice-cold flame)"
+  },
+  "lotr:Finrod Felagund": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Gandalf": {
+   "level": "expert",
+   "technique": "Swordsmanship with Glamdring (the Foe-hammer)"
+  },
+  "lotr:Gandalf|Gandalf the White": {
+   "level": "expert",
+   "technique": "Swordplay with Glamdring"
+  },
+  "lotr:Gil-galad": {
+   "level": "master",
+   "technique": "Spear thrusts with Aeglos"
+  },
+  "lotr:Gimli": {
+   "level": "master",
+   "technique": "Dwarf axe-fighter, valiant at Helm's Deep"
+  },
+  "lotr:Glóin": {
+   "level": "expert",
+   "technique": "Dwarven axe fighting"
+  },
+  "lotr:Glorfindel": {
+   "level": "master",
+   "technique": "Elven blade mastery"
+  },
+  "lotr:Gothmog (Lord of Balrogs)": {
+   "level": "expert",
+   "technique": "Black axe combat"
+  },
+  "lotr:Húrin Thalion": {
+   "level": "master",
+   "technique": "Heavy battle-axe strikes (\"Aure entuluva!\")"
+  },
+  "lotr:Isildur": {
+   "level": "expert",
+   "technique": "Swordplay with Narsil's hilt-shard"
+  },
+  "lotr:Legolas": {
+   "level": "master",
+   "technique": "Master archer with the bow of Galadriel"
+  },
+  "lotr:Mablung": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Maedhros": {
+   "level": "master",
+   "technique": "Left-handed swordplay"
+  },
+  "lotr:Maglor": {
+   "level": "expert",
+   "technique": "Noldorin swordplay"
+  },
+  "lotr:Oromë": {
+   "level": "master",
+   "technique": "Mastery of bow, spear, and hunting hounds"
+  },
+  "lotr:Théoden": {
+   "level": "expert",
+   "technique": "Mounted sword charge"
+  },
+  "lotr:Thingol": {
+   "level": "expert",
+   "technique": "Aranrúth sword combat"
+  },
+  "lotr:Thorin Oakenshield": {
+   "level": "expert",
+   "technique": "Orcrist blade strikes"
+  },
+  "lotr:Thranduil": {
+   "level": "expert",
+   "technique": "Elven swordplay"
+  },
+  "lotr:Tulkas": {
+   "level": "master",
+   "technique": "Wrestling"
+  },
+  "lotr:Tuor": {
+   "level": "expert",
+   "technique": "Axe strikes with Dramborleg"
+  },
+  "lotr:Turgon": {
+   "level": "expert",
+   "technique": "Swordsmanship with Glamdring"
+  },
+  "lotr:Túrin Turambar": {
+   "level": "master",
+   "technique": "Swordsmanship with Gurthang"
+  },
+  "lotr:Witch-king of Angmar": {
+   "level": "expert",
+   "technique": "Morgul-blade strike"
+  },
+  "mcu:Attuma": {
+   "level": "expert",
+   "technique": "Vibranium spear thrusts"
+  },
+  "mcu:Ayo": {
+   "level": "expert",
+   "technique": "Vibranium spear combat"
+  },
+  "mcu:Black Panther": {
+   "level": "master",
+   "technique": "Acrobatic martial arts combos"
+  },
+  "mcu:Black Panther|Intergalactic Emperor T'Challa": {
+   "level": "master",
+   "technique": "Vibranium energy blades"
+  },
+  "mcu:Black Panther|King of the Dead Black Panther": {
+   "level": "master",
+   "technique": "T'Challa's own enhanced strength, speed, senses and martial arts"
+  },
+  "mcu:Black Widow": {
+   "level": "master",
+   "technique": "Red Room-trained spy and assassin, expert hand-to-hand fighter"
+  },
+  "mcu:Bullseye": {
+   "level": "master",
+   "technique": "FBI agent Benjamin Poindexter, a highly skilled marksman"
+  },
+  "mcu:Captain America": {
+   "level": "master",
+   "technique": "Master hand-to-hand fighter and tactician"
+  },
+  "mcu:Captain America|Hydra Supreme (Steve Rogers)": {
+   "level": "master",
+   "technique": "Shield throwing"
+  },
+  "mcu:Captain America|Worthy Captain America": {
+   "level": "master",
+   "technique": "Shield throw"
+  },
+  "mcu:Captain Carter": {
+   "level": "expert",
+   "technique": "Close-quarters combatives"
+  },
+  "mcu:Daredevil": {
+   "level": "master",
+   "technique": "Expert hand-to-hand fighter with billy clubs"
+  },
+  "mcu:Deadpool": {
+   "level": "master",
+   "technique": "Skilled mercenary with swords and guns"
+  },
+  "mcu:Drax": {
+   "level": "expert",
+   "technique": "expert hand-to-hand combat"
+  },
+  "mcu:Echo": {
+   "level": "expert",
+   "technique": "Martial arts mimicry"
+  },
+  "mcu:Elektra": {
+   "level": "master",
+   "technique": "Hand martial arts mastery"
+  },
+  "mcu:Falcon": {
+   "level": "expert",
+   "technique": "Wing-blade melee strikes"
+  },
+  "mcu:Falcon|Captain America (Sam Wilson)": {
+   "level": "expert",
+   "technique": "Shield throwing and ricochet strikes"
+  },
+  "mcu:Gamora": {
+   "level": "master",
+   "technique": "Master swordswoman with the Godslayer blade"
+  },
+  "mcu:Gorr the God Butcher": {
+   "level": "expert",
+   "technique": "Necrosword slashes"
+  },
+  "mcu:Hawkeye": {
+   "level": "master",
+   "technique": "Master archer and marksman with trick arrows"
+  },
+  "mcu:Heimdall": {
+   "level": "expert",
+   "technique": "Bifrost sword strikes"
+  },
+  "mcu:Hela": {
+   "level": "expert",
+   "technique": "Necro-sword projectile barrage"
+  },
+  "mcu:Hercules": {
+   "level": "expert",
+   "technique": "Superhuman wrestling"
+  },
+  "mcu:Iron Fist": {
+   "level": "master",
+   "technique": "Chi-enhanced martial arts strike"
+  },
+  "mcu:John Walker": {
+   "level": "expert",
+   "technique": "aggressive military close-quarters combat"
+  },
+  "mcu:Kate Bishop": {
+   "level": "expert",
+   "technique": "precise archery"
+  },
+  "mcu:Killmonger": {
+   "level": "expert",
+   "technique": "dual vibranium swords"
+  },
+  "mcu:Kingpin": {
+   "level": "expert",
+   "technique": "heavy brawling"
+  },
+  "mcu:Loki": {
+   "level": "expert",
+   "technique": "Dagger combat"
+  },
+  "mcu:M'Baku": {
+   "level": "expert",
+   "technique": "Wrestling throws"
+  },
+  "mcu:Maria Hill": {
+   "level": "expert",
+   "technique": "S.H.I.E.L.D. commander: expert marksman, hand-to-hand fighter and tactician"
+  },
+  "mcu:Moon Knight": {
+   "level": "expert",
+   "technique": "Crescent Blade throwing"
+  },
+  "mcu:Moon Knight|Jake Lockley (Moon Knight)": {
+   "level": "expert",
+   "technique": "Unforgiving lethal close-quarters combat"
+  },
+  "mcu:Moon Knight|Mr. Knight": {
+   "level": "expert",
+   "technique": "Truncheon strikes"
+  },
+  "mcu:Mordo": {
+   "level": "expert",
+   "technique": "Armed and hand-to-hand martial arts"
+  },
+  "mcu:Nakia": {
+   "level": "expert",
+   "technique": "Ring blade throwing and dual-wielding"
+  },
+  "mcu:Namor": {
+   "level": "expert",
+   "technique": "Vibranium spear strikes"
+  },
+  "mcu:Namor|Phoenix Five Namor": {
+   "level": "expert",
+   "technique": "Enhanced trident strikes"
+  },
+  "mcu:Nebula": {
+   "level": "expert",
+   "technique": "Cybernetic close-quarters combat"
+  },
+  "mcu:Nick Fury": {
+   "level": "expert",
+   "technique": "Advanced firearms combat"
+  },
+  "mcu:Odin": {
+   "level": "expert",
+   "technique": "Gungnir spear strikes"
+  },
+  "mcu:Odin|Odin in Destroyer Armor": {
+   "level": "expert",
+   "technique": "Enchanted melee strikes"
+  },
+  "mcu:Odin|Young Odin (Prehistoric Avengers)": {
+   "level": "expert",
+   "technique": "Early Mjolnir thunder strikes"
+  },
+  "mcu:Okoye": {
+   "level": "expert",
+   "technique": "vibranium spear throws and melee"
+  },
+  "mcu:Red Guardian": {
+   "level": "expert",
+   "technique": "shield-bashing and wrestling"
+  },
+  "mcu:Rocket": {
+   "level": "expert",
+   "technique": "Hadron Enforcer, laser cannon and blaster rifle fire"
+  },
+  "mcu:Shang-Chi": {
+   "level": "master",
+   "technique": "Master martial arts striking"
+  },
+  "mcu:Sharon Carter": {
+   "level": "expert",
+   "technique": "Close-quarters knife combat"
+  },
+  "mcu:Sif": {
+   "level": "expert",
+   "technique": "Double-bladed sword combat"
+  },
+  "mcu:Stick": {
+   "level": "master",
+   "technique": "Master-level staff fighting"
+  },
+  "mcu:Taskmaster": {
+   "level": "master",
+   "technique": "Archery and swordsmanship"
+  },
+  "mcu:Thanos": {
+   "level": "expert",
+   "technique": "Double-bladed sword whirlwind"
+  },
+  "mcu:Thanos|King Thanos": {
+   "level": "expert",
+   "technique": "Surtur's Sword of Doom"
+  },
+  "mcu:The Punisher": {
+   "level": "expert",
+   "technique": "Close-quarters knife and brutal melee fighting"
+  },
+  "mcu:Thena": {
+   "level": "master",
+   "technique": "Spear and shield combat mastery"
+  },
+  "mcu:Valkyrie": {
+   "level": "expert",
+   "technique": "Dragonfang sword strikes"
+  },
+  "mcu:Winter Soldier": {
+   "level": "master",
+   "technique": "Hand-to-hand martial arts"
+  },
+  "mcu:Winter Soldier|Captain America (Bucky Barnes)": {
+   "level": "master",
+   "technique": "Firearm marksmanship"
+  },
+  "mcu:Winter Soldier|White Wolf (Bucky Barnes)": {
+   "level": "master",
+   "technique": "Tactical firearm marksmanship"
+  },
+  "mcu:Wolverine": {
+   "level": "master",
+   "technique": "Adamantium claw slashing and stabbing"
+  },
+  "mcu:Wolverine|Hellverine (Logan)": {
+   "level": "master",
+   "technique": "Hellfire-wreathed adamantium claw strikes"
+  },
+  "mcu:Wolverine|Old Man Logan": {
+   "level": "master",
+   "technique": "Adamantium claw slashing"
+  },
+  "mcu:Wolverine|Phoenix Wolverine": {
+   "level": "master",
+   "technique": "Phoenix-infused Adamantium claw strikes"
+  },
+  "mcu:Wolverine|Weapon X Wolverine": {
+   "level": "master",
+   "technique": "Adamantium claw strikes"
+  },
+  "mcu:Wong": {
+   "level": "expert",
+   "technique": "Eldritch magic whip and blade generation"
+  },
+  "mcu:Xu Wenwu": {
+   "level": "master",
+   "technique": "Centuries of expert hand-to-hand combat"
+  },
+  "mcu:Yelena Belova": {
+   "level": "expert",
+   "technique": "Tactical firearms and knife combat"
+  },
+  "mcu:Yondu": {
+   "level": "expert",
+   "technique": "Whistle-controlled Yaka arrow"
+  },
+  "mcu:Zemo": {
+   "level": "expert",
+   "technique": "Tactical firearms and explosive sabotage"
+  },
+  "pokemon:Hitmonchan": {
+   "level": "expert",
+   "technique": "Fire Punch"
+  },
+  "pokemon:Hitmonlee": {
+   "level": "expert",
+   "technique": "Mega Kick"
+  },
+  "pokemon:Machamp": {
+   "level": "expert",
+   "technique": "Karate Chop"
+  },
+  "pokemon:Machamp|Gigantamax Machamp": {
+   "level": "expert",
+   "technique": "G-Max Chi Strike"
+  },
+  "starwars:Aayla Secura": {
+   "level": "expert",
+   "technique": "Lightsaber combat (Soresu and Ataru forms, reverse grip)"
+  },
+  "starwars:Ahsoka Tano": {
+   "level": "expert",
+   "technique": "Dual lightsabers (Shien reverse grip)"
+  },
+  "starwars:Ahsoka Tano|Ahsoka the White": {
+   "level": "expert",
+   "technique": "Twin white lightsaber combat"
+  },
+  "starwars:Anakin Skywalker": {
+   "level": "master",
+   "technique": "Aggressive Djem So lightsaber combat"
+  },
+  "starwars:Asajj Ventress": {
+   "level": "expert",
+   "technique": "Dual curved lightsabers (saberstaff configuration)"
+  },
+  "starwars:Aurra Sing": {
+   "level": "expert",
+   "technique": "Long-range sniper rifle marksmanship"
+  },
+  "starwars:Bo-Katan Kryze": {
+   "level": "expert",
+   "technique": "Blaster pistol fusillades"
+  },
+  "starwars:Boba Fett": {
+   "level": "expert",
+   "technique": "EE-3 carbine rifle fire"
+  },
+  "starwars:Cad Bane": {
+   "level": "expert",
+   "technique": "Dual LL-30 blaster pistol draw"
+  },
+  "starwars:Cal Kestis": {
+   "level": "expert",
+   "technique": "Lightsaber dual-wielding and double-bladed forms"
+  },
+  "starwars:Captain Rex": {
+   "level": "expert",
+   "technique": "Dual DC-17 blaster pistol crossfire"
+  },
+  "starwars:Cara Dune": {
+   "level": "expert",
+   "technique": "Heavy blaster rifle fire"
+  },
+  "starwars:Chirrut Îmwe": {
+   "level": "master",
+   "technique": "Staff striking and martial arts"
+  },
+  "starwars:Commander Cody": {
+   "level": "expert",
+   "technique": "Blaster rifle fire"
+  },
+  "starwars:Count Dooku": {
+   "level": "master",
+   "technique": "Form II Makashi lightsaber fencing"
+  },
+  "starwars:Crosshair": {
+   "level": "expert",
+   "technique": "Sniper rifle long-range elimination"
+  },
+  "starwars:Darth Maul": {
+   "level": "master",
+   "technique": "Double-bladed lightsaber combat"
+  },
+  "starwars:Darth Vader": {
+   "level": "master",
+   "technique": "Lightsaber combat (Form V Djem So)"
+  },
+  "starwars:Darth Vader|Vader of Mustafar (Fully Restored)": {
+   "level": "master",
+   "technique": "Unrestricted lightsaber acrobatics"
+  },
+  "starwars:Emperor Palpatine": {
+   "level": "master",
+   "technique": "Lightsaber combat"
+  },
+  "starwars:Fennec Shand": {
+   "level": "expert",
+   "technique": "Long-range sniper rifle fire"
+  },
+  "starwars:General Grievous": {
+   "level": "expert",
+   "technique": "Quad-wielding lightsaber spinning attack"
+  },
+  "starwars:Grand Inquisitor": {
+   "level": "expert",
+   "technique": "Spinning double-bladed lightsaber combat"
+  },
+  "starwars:Han Solo": {
+   "level": "expert",
+   "technique": "Quick-draw blaster shooting"
+  },
+  "starwars:Hunter": {
+   "level": "expert",
+   "technique": "Vibro-knife close quarters combat"
+  },
+  "starwars:Jango Fett": {
+   "level": "expert",
+   "technique": "WESTAR-34 blaster pistol dual-wielding"
+  },
+  "starwars:Kanan Jarrus": {
+   "level": "expert",
+   "technique": "Lightsaber combat"
+  },
+  "starwars:Kit Fisto": {
+   "level": "master",
+   "technique": "Jedi Master: Force abilities and lightsaber combat"
+  },
+  "starwars:Kylo Ren": {
+   "level": "expert",
+   "technique": "Crossguard lightsaber combat"
+  },
+  "starwars:Luke Skywalker": {
+   "level": "master",
+   "technique": "Lightsaber combat"
+  },
+  "starwars:Luke Skywalker|Dark Empire Luke": {
+   "level": "master",
+   "technique": "Lightsaber combat"
+  },
+  "starwars:Luke Skywalker|Grand Master Luke Skywalker": {
+   "level": "master",
+   "technique": "Lightsaber combat (Form V Djem So)"
+  },
+  "starwars:Mace Windu": {
+   "level": "master",
+   "technique": "Vaapad (Form VII lightsaber form)"
+  },
+  "starwars:Obi-Wan Kenobi": {
+   "level": "master",
+   "technique": "Soresu (Form III lightsaber form)"
+  },
+  "starwars:Plo Koon": {
+   "level": "expert",
+   "technique": "Lightsaber combat (Form V variants)"
+  },
+  "starwars:Qui-Gon Jinn": {
+   "level": "expert",
+   "technique": "Ataru lightsaber form (Form IV)"
+  },
+  "starwars:Reva": {
+   "level": "expert",
+   "technique": "Inquisitor double-bladed spinning lightsaber"
+  },
+  "starwars:Sabine Wren": {
+   "level": "expert",
+   "technique": "Blaster pistol and rifle marksmanship"
+  },
+  "starwars:The Mandalorian": {
+   "level": "expert",
+   "technique": "Heavy blaster pistol and rifle marksmanship"
+  },
+  "starwars:Yoda": {
+   "level": "master",
+   "technique": "Form IV (Ataru) acrobatic lightsaber combat"
+  },
+  "toons:Captain Hook": {
+   "level": "expert",
+   "technique": "Rapier fencing duel"
+  },
+  "toons:Donatello": {
+   "level": "expert",
+   "technique": "Bo staff martial arts strikes"
+  },
+  "toons:Leonardo": {
+   "level": "expert",
+   "technique": "Twin ninjato sword strikes"
+  },
+  "toons:Master Shifu": {
+   "level": "master",
+   "technique": "Precision nerve strikes"
+  },
+  "toons:Master Splinter": {
+   "level": "master",
+   "technique": "Ninjutsu sword and staff combat"
+  },
+  "toons:Megatron": {
+   "level": "expert",
+   "technique": "Particle beam sniper mode"
+  },
+  "toons:Michelangelo": {
+   "level": "expert",
+   "technique": "Nunchuck strikes"
+  },
+  "toons:Mulan": {
+   "level": "expert",
+   "technique": "Jian swordsmanship"
+  },
+  "toons:Optimus Prime": {
+   "level": "expert",
+   "technique": "Ion blaster barrage"
+  },
+  "toons:Optimus Prime|Jetfire-Powered Optimus Prime": {
+   "level": "expert",
+   "technique": "Dual energon sword strikes"
+  },
+  "toons:Peter Pan": {
+   "level": "expert",
+   "technique": "dagger thrusts"
+  },
+  "toons:Phoebus": {
+   "level": "expert",
+   "technique": "sword combat"
+  },
+  "toons:Po": {
+   "level": "master",
+   "technique": "Panda Style Kung Fu"
+  },
+  "toons:Puss in Boots": {
+   "level": "master",
+   "technique": "Rapier fencing"
+  },
+  "toons:Raphael": {
+   "level": "expert",
+   "technique": "Twin sai strikes"
+  },
+  "toons:Shan Yu": {
+   "level": "expert",
+   "technique": "Archery"
+  },
+  "toons:Tigress": {
+   "level": "master",
+   "technique": "Tiger Style kung fu"
+  },
+  "toons:Uncle Iroh": {
+   "level": "expert",
+   "technique": "enhanced hand-to-hand combat"
+  },
+  "toons:Zuko": {
+   "level": "expert",
+   "technique": "Dual broadsword combat"
+  },
+  "toons:Zuko|Blue Spirit Zuko": {
+   "level": "expert",
+   "technique": "Throwing knives"
+  }
+ },
+ "noProficiency": {
+  "actionmovies:Lucy Pevensie": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "dc:Amanda Waller": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "dc:Brainiac": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "dc:Lucifer Morningstar": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Diddy Kong": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Dr. Neo Cortex": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Kirby": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Steve": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Zelda|Light Dragon Zelda": "Read on review: restoring the Master Sword is not sword skill.",
+  "harrypotter:Griphook": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "harrypotter:Lee Jordan": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "lotr:Gríma Wormtongue": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "lotr:Shelob": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "mcu:Obadiah Stane": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "mcu:Sprite": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "muppets:Herry Monster": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "muppets:Janice": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "muppets:Sweetums": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Arbok": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Blastoise": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Cloyster": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Horsea": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Kabuto": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Kingler": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Muk": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Omanyte": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Poliwag": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Poliwhirl": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Psyduck": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Seadra": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Seel": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Shellder": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Slowbro": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Slowpoke": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Squirtle": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Staryu": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Tentacool": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "pokemon:Wartortle": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Bart Simpson": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Beast": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Dexter": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Donald Duck": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Fred Jones": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Hank Hill": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Johnny Bravo": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Mojo Jojo": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Morty": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Snoopy": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:SpongeBob SquarePants": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Stitch": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Sulley": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "toons:Tom": "Read on review: the wording names no fighting or weapon skill of this character."
+ },
+ "proficiencyReviewedPools": [
+  "actionmovies",
+  "dc",
+  "games",
+  "harrypotter",
+  "lotr",
+  "mcu",
+  "starwars",
+  "toons",
+  "muppets",
+  "pokemon"
+ ]
+}

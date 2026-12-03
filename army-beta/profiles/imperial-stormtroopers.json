@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "imperial-stormtroopers",
+  "name": "Imperial stormtroopers",
+  "continuity": "Star Wars original trilogy",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 120,
+    "unitType": "stormtroopers equipped with standard blaster rifles",
+    "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
+  },
+  "ratings": {
+    "meleeOffense": 52,
+    "rangedOffense": 84,
+    "meleeDefense": 52,
+    "rangedDefense": 70,
+    "antiAir": 28,
+    "antiArmor": 22,
+    "mobility": 48,
+    "moraleResilience": 92
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.starwars.com/databank/stormtroopers",
+      "supports": "Standard armored shock troops, rifle training and loyalty."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "blaster",
+    "penetration": 2,
+    "resistance": 2,
+    "bodyResistance": 2,
+    "airTargets": true
+  },
+  "commanderId": "starwars:darth-vader",
+  "ratingRationale": {
+    "meleeOffense": "Execution in close quarters. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "rangedOffense": "Precision at range. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "meleeDefense": "Close avoidance and blocking. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "rangedDefense": "Evasion under ranged pressure. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "antiAir": "Ability to engage an airborne target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "antiArmor": "Ability to engage a protected target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "mobility": "Movement and access to the target. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty.",
+    "moraleResilience": "Persistence under disruption. Beta estimate for stormtroopers equipped with standard blaster rifles. Standard armored shock troops, rifle training and loyalty."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

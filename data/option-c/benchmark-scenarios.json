@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "kind": "qualitative benchmark registry (20 pre-implementation cases + PR 1 shadow-evaluator fixtures)",
+  "note": "Directional rules/acceptance cases, NOT verified quantitative outcomes or automatic ability grants. Case references must be validated against exact in-game selected identities/forms; content under needs-review is not an approved sports-rule ruling.",
+  "cases": [
+    {
+      "id": "combat-identity-form-hellbat",
+      "mode": "brawl",
+      "category": "form-identity",
+      "participants": [
+        "dc:Batman",
+        "dc:Batman|Hellbat Armor Batman"
+      ],
+      "reviewState": "approved-structural",
+      "checks": [
+        "Selected Hellbat form is distinct from base Batman; base receives no Apex gear",
+        "Reviewed selected form activates approved exceptional profile and associated limitations",
+        "Do not guarantee a win against high-order counterabilities"
+      ]
+    },
+    {
+      "id": "combat-identity-form-king-thanos",
+      "mode": "brawl",
+      "category": "form-identity",
+      "participants": [
+        "mcu:Thanos",
+        "mcu:Thanos|King Thanos"
+      ],
+      "reviewState": "approved-structural",
+      "checks": [
+        "Base and reviewed form have distinct runtime identities and powers",
+        "King Thanos form-specific impact survives legacy attribute-score caps",
+        "Unselected form must not leak into base character"
+      ]
+    },
+    {
+      "id": "combat-continuity-black-adam-surfer",
+      "mode": "brawl",
+      "category": "continuity-guard",
+      "participants": [
+        "dc:Black Adam",
+        "mcu:Silver Surfer"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "Preserve exact pool/continuity for both participants",
+        "Use only mcu:Silver Surfer's own researched record; since the owner ruling of 2026-11-20 it may include comic depictions, each feat labelled with its depiction",
+        "Do not hardcode the conversational 80/20 judgment as a canonical outcome"
+      ],
+      "uncertainty": "Cross-media roster continuity and feats require matching source review before numeric odds benchmark"
+    },
+    {
+      "id": "combat-cosmic-vs-physical",
+      "mode": "brawl",
+      "category": "typed-counter",
+      "participants": [
+        "mcu:Franklin Richards",
+        "mcu:Abomination"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "Reality/cosmic abilities are not silently reduced to physical punch-strength score",
+        "Individual power activation, reach and limitations must have source evidence",
+        "No unsupported baby/adult version transfer; comic and screen feats count only from the character's own record, labelled by depiction (owner ruling 2026-11-20)"
+      ],
+      "uncertainty": "Continuity, variant, and available feats must be reviewed for each exact roster portrayal"
+    },
+    {
+      "id": "combat-high-tier-vs-high-tier",
+      "mode": "brawl",
+      "category": "typed-counter",
+      "participants": [
+        "dc:Darkseid",
+        "dc:The Spectre"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "High-order opposing defenses and counters are considered",
+        "Do not grant automatic invulnerability from a coarse tier",
+        "No fixed universal odds without reviewed continuity and feat basis"
+      ],
+      "uncertainty": "Cross-version portrayal and exceptional power limitations need expert review"
+    },
+    {
+      "id": "bench-sidekick-no-lead",
+      "mode": "all",
+      "category": "sidekick",
+      "participants": [
+        "dc:Robin (Damian Wayne)"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Sidekick in the Bench/Reinforcement slot gets the existing unconditional lock even with no lead",
+        "Role tag is not an innate power or combat tier",
+        "Do not apply legacy lock a second time in shadow"
+      ]
+    },
+    {
+      "id": "bench-sidekick-reunion",
+      "mode": "all",
+      "category": "sidekick",
+      "participants": [
+        "dc:Robin (Damian Wayne)",
+        "dc:Batman"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Named lead's presence activates the additional reunion benefit",
+        "Coach counts as eligible lead when roster rules permit",
+        "Combined bench-chemistry percentage remains at most 8 percent"
+      ]
+    },
+    {
+      "id": "bench-group-mesh-non-sidekick",
+      "mode": "all",
+      "category": "sidekick",
+      "participants": [
+        "nba:Stephen Curry",
+        "nba:Klay Thompson"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Owner ruling 2026-11-15: sharing a chemistry group with the bench player gives no bench lift",
+        "A non-sidekick bench candidate with no documented bench record adds nothing through bench chemistry",
+        "Group chemistry still counts for the bench player through the normal chemistry links",
+        "Combined bench-chemistry percentage remains at most 8 percent"
+      ]
+    },
+    {
+      "id": "bench-specialist-sixth-man",
+      "mode": "all",
+      "category": "sidekick",
+      "participants": [
+        "nba:James Harden",
+        "nba:Manu Ginóbili"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "A documented Sixth Man of the Year winner in the bench slot gets a lift smaller than the sidekick lock",
+        "A character who is both sidekick and specialist gets the larger lift once, never both",
+        "Evidence is the NBA.com Sixth Man of the Year list; no undocumented specialists"
+      ]
+    },
+    {
+      "id": "muppet-cross-pool-ensemble",
+      "mode": "all",
+      "category": "muppetforce",
+      "participants": [
+        "muppets:Kermit the Frog",
+        "mcu:Iron Man"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "An eligible Muppet contributes a single full-team ensemble benefit",
+        "The non-Muppet teammate benefits without acquiring the MuppetForce trait",
+        "Do not double-apply an aura already inside existing teamScore rating"
+      ]
+    },
+    {
+      "id": "muppet-contribution-weights",
+      "mode": "all",
+      "category": "muppetforce",
+      "participants": [
+        "muppets:Kermit the Frog",
+        "muppets:Fozzie Bear",
+        "mcu:Iron Man"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Starter, coach and bench Muppet ensemble contributions use existing distinct weights",
+        "Inclusion of multiple Muppets obeys diminishing returns",
+        "Total teamwide MuppetForce contribution is capped at 22 percent"
+      ]
+    },
+    {
+      "id": "toonforce-not-team-aura",
+      "mode": "all",
+      "category": "toonforce",
+      "participants": [
+        "toons:Bugs Bunny",
+        "mcu:Iron Man"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "ToonForce individual multiplier stays attached to eligible toon",
+        "No automatic full-team ToonForce aura",
+        "Optional spotlight event uses its own conditional seeded trigger and cannot be counted twice"
+      ]
+    },
+    {
+      "id": "legacy-signatures-chemistry",
+      "mode": "all",
+      "category": "legacy-effect-ledger",
+      "participants": [
+        "nba:Michael Jordan",
+        "nba:Scottie Pippen"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Observe existing named chemistry/signature bonuses in the ledger",
+        "An observation must never be applied a second time as a fresh Option C bonus",
+        "Changing a named partner or coach predictably changes only the eligible relationship effects"
+      ]
+    },
+    {
+      "id": "shadow-symmetry",
+      "mode": "all",
+      "category": "determinism",
+      "participants": [],
+      "reviewState": "approved-rule",
+      "checks": [
+        "evaluate(A,B) and evaluate(B,A) have swapped side labels and complementary probabilities",
+        "Repeat evaluations are deterministic",
+        "Evaluation does not mutate passed team objects or consume game RNG"
+      ]
+    },
+    {
+      "id": "shadow-no-live-result-change",
+      "mode": "all",
+      "category": "determinism",
+      "participants": [],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Legacy results with shadow disabled match baseline golden seeds",
+        "Legacy results with shadow enabled match the same baseline outcomes, scores and player box scores",
+        "No additional randomness changes series or Head-to-Head cross-client determinism"
+      ]
+    },
+    {
+      "id": "sport-basketball-flight-rules",
+      "mode": "basketball",
+      "category": "sport-officiating",
+      "participants": [
+        "dc:Superman"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "Permitted flight may influence coverage and play execution",
+        "Flight does not waive ordinary ball-possession, traveling, scoring or interference rules",
+        "Rules ambiguities must yield needs-review rather than an invented advantage"
+      ],
+      "uncertainty": "Precise airborne dribbling/traveling applications need an approved game-specific officiating interpretation"
+    },
+    {
+      "id": "sport-football-portal-rules",
+      "mode": "football",
+      "category": "sport-officiating",
+      "participants": [
+        "mcu:Doctor Strange"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "Portal effect is not assumed equivalent to a legal forward pass",
+        "Apply field/possession/player rules based on documented ruling",
+        "Unknown legal use yields needs-review and no silent numeric buff"
+      ],
+      "uncertainty": "Portal-mediated forward pass, field bounds, and interference legality need an approved football ruling"
+    },
+    {
+      "id": "sport-basketball-telekinesis-rules",
+      "mode": "basketball",
+      "category": "sport-officiating",
+      "participants": [
+        "mcu:Scarlet Witch"
+      ],
+      "reviewState": "needs-review",
+      "checks": [
+        "Telekinesis is a real capability only for a continuity-matching source",
+        "Moving the basketball without ordinary legal handling is not silently accepted",
+        "Unresolved rules yield needs-review, not automatic dominance"
+      ],
+      "uncertainty": "Ball contact/handling through telekinesis needs officiating review"
+    },
+    {
+      "id": "sport-volleyball-libero-restrictions",
+      "mode": "volleyball",
+      "category": "stat-eligibility",
+      "participants": [
+        "mcu:Spider-Man"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Libero can receive appropriate anticipation/reflex advantages within rules",
+        "Libero is not credited with kills or blocks by the existing score allocator",
+        "Libero's legal roles and attacks are constrained by the game rules, regardless of supernatural strength"
+      ]
+    },
+    {
+      "id": "sport-volleyball-middle-restrictions",
+      "mode": "volleyball",
+      "category": "stat-eligibility",
+      "participants": [],
+      "reviewState": "approved-rule",
+      "checks": [
+        "Middle Blocker is not assigned digs in Draft Anything's existing box score model",
+        "Kills, blocks and aces contribute to individual PTS",
+        "PTS = KILLS + BLK + ACE in match reporting"
+      ]
+    },
+    {
+      "id": "sports-position-specific-value",
+      "mode": "all",
+      "category": "position-context",
+      "participants": [
+        "mcu:Spider-Man"
+      ],
+      "reviewState": "approved-rule",
+      "checks": [
+        "One well-documented capability can have different competitive effect for libero, goalkeeper and other positions",
+        "Position evaluation retains numeric 12-attribute baseline and can express nonadditive power consequences",
+        "No universal combat tier is used as a substitute for sport position fit"
+      ]
+    },
+    {
+      "id": "combat-unreviewed-form-no-powers",
+      "mode": "brawl",
+      "category": "form-identity",
+      "participants": [
+        "dc:Batman"
+      ],
+      "reviewState": "approved-structural",
+      "addedIn": "PR 1 shadow evaluator",
+      "basis": "docs/brawl-combat-model.md rule 1 and docs/V2_OPTION_C_EVALUATOR_BUILD.md: unreviewed forms change stats only",
+      "checks": [
+        "A selected form without a reviewed ability profile receives no power, guard, weakness or Apex rank from its base; since the owner decision of 2026-11-20 it may fight with a standard-strength move from its own research record",
+        "Its combat evidence is reported as unknown (or provisional, with its own research move) rather than inherited from the base character",
+        "Base-character ability tags are downgraded to needs-review for the form"
+      ]
+    },
+    {
+      "id": "evidence-undocumented-ability-unknown",
+      "mode": "all",
+      "category": "continuity-guard",
+      "participants": [
+        "nba:Michael Jordan",
+        "dc:Black Adam"
+      ],
+      "reviewState": "approved-structural",
+      "addedIn": "PR 1 shadow evaluator",
+      "basis": "docs/OPTION_C_CHARACTER_INTELLIGENCE.md: an unreviewed ability is unknown, not automatically absent",
+      "checks": [
+        "A capability with no record is reported as unknown, never as a researched no",
+        "An unknown capability grants no advantage in any sport",
+        "The matchup assessment lists unresearched kits as a material uncertainty"
+      ]
+    },
+    {
+      "id": "coach-commander-effects",
+      "mode": "all",
+      "category": "legacy-effect-ledger",
+      "participants": [
+        "nba:Phil Jackson",
+        "mcu:Nick Fury"
+      ],
+      "reviewState": "approved-rule",
+      "addedIn": "PR 1 shadow evaluator",
+      "basis": "Existing Version 1 coach/commander multiplier and coaching-style rules",
+      "checks": [
+        "Head coach and Battle Royale commander effects are observed with the character who supplies them",
+        "The coach multiplier is recorded inside the position-fit baseline and not added a second time",
+        "Coach and bench slots receive no individual ToonForce multiplier"
+      ]
+    },
+    {
+      "id": "ledger-derived-never-rating",
+      "mode": "all",
+      "category": "legacy-effect-ledger",
+      "participants": [],
+      "reviewState": "approved-structural",
+      "addedIn": "PR 1 shadow evaluator",
+      "basis": "CLAUDE.md and docs/V2_OPTION_C_EVALUATOR_BUILD.md: derived effects live in a separate partition and are never added to Version 1 scores",
+      "checks": [
+        "Option C derived entries are probability-interaction or tactical only",
+        "A derived entry that overlaps a legacy effect names the legacy stack key",
+        "Observed team-score entries reconcile exactly to the Version 1 rating"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1416 @@
+{
+  "batchId": "Claude manual-research batch lotr-missing (16 identities that had no profile)",
+  "schemaVersion": 1,
+  "pool": "lotr",
+  "researchedBy": "Claude (claude-fable-5-2), manual pass 2026-11-15",
+  "method": "Facts taken from fetched pages (mostly Wikipedia and Tolkien Gateway, plus search-result articles); claims a page did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+  "characters": [
+    {
+      "id": "lotr:Fëanor",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The History of Middle-earth)",
+      "summary": "Fëanor is the greatest of the Noldor, wielding formidable skill in swordsmanship and craftsmanship. He forged the Silmarils and fought fiercely against multiple Balrogs at the Gates of Angband before succumbing to Gothmog.",
+      "offense": {
+        "domains": [
+          "physical",
+          "magic",
+          "tech"
+        ],
+        "techniques": [
+          "Swordsmanship with his own blade",
+          "Forging of artifacts of immense power",
+          "Renowned warrior and the greatest craftsman of the Elves",
+          "Made the Silmarils and the palantíri; devised the Tengwar",
+          "Led the Noldor in the Battle under the Stars"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Personal combat prowess",
+          "High spiritual fire and endurance",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Prone to intense pride, wrath, and impulsive decisions under oath",
+        "Overmastering pride and rashness",
+        "Mortally wounded by Gothmog after being ambushed by Balrogs"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "foot"
+      ],
+      "limitations": [
+        "Mortal physical body despite great spiritual stature"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F%C3%ABanor",
+          "supports": "Fëanor's role, creation of the Silmarils, and battle against Balrogs"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/F%C3%ABanor",
+          "supports": "Fëanor was the greatest of the Noldor in skill of word and hand, a craftsman, gem-smith and warrior."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Silmarillion",
+          "supports": "Fëanor created the Silmarils, swore his oath and was killed by Balrogs."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought alone against multiple Balrogs at the gates of Angband for a long time before being slain by Gothmog.",
+          "citation": "The Silmarillion, Chapter 13: 'Of the Return of the Noldor'",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Balrogs",
+          "result": "win",
+          "citation": "The Silmarillion, Chapter 13",
+          "note": "Fought off several Balrogs initially before being ambushed by Gothmog",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        },
+        {
+          "opponent": "Gothmog (Lord of Balrogs)",
+          "result": "loss",
+          "citation": "The Silmarillion, Chapter 13",
+          "note": "Fëanor was mortally wounded by Gothmog",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Forged the Silmarils containing the light of the Two Trees",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact details of his swordplay style beyond general mastery",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Greatest craftsman of the Noldor, maker of the Silmarils; led the Noldor into exile under his Oath."
+    },
+    {
+      "id": "lotr:Caranthir",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Caranthir the Dark is the harsh and ambitious fourth son of Fëanor, ruling over Thargelion and engaging in trade with the Dwarves of Ered Luin.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Mounted and infantry warfare commanded from eastern realms",
+          "Noldorin prince and lord of Thargelion",
+          "Grew rich through trade with the Dwarves of the Blue Mountains"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Armored retinue and fortified territory",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Hot-tempered and prone to greed or alienation of allies",
+        "Harsh, haughty and quick to anger",
+        "Driven from Thargelion in the Dagor Bragollach",
+        "Betrayed by Ulfang's people",
+        "Killed in the attack on Doriath"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "horseback",
+        "foot"
+      ],
+      "limitations": [
+        "Bound by the fatal Oath of Fëanor"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Caranthir's domain in Thargelion and relations with dwarves"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Caranthir",
+          "supports": "Caranthir the Dark ruled Thargelion, traded with the Dwarves, was harsh and quick to anger, fled in F.A. 455 and died in the Second Kinslaying."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Second_Kinslaying",
+          "supports": "Celegorm, Curufin and Caranthir fell in the attack on Dior in Doriath."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Established the realm of Thargelion and traded extensively with the Dwarves of Belegost and Nogrod.",
+          "citation": "The Silmarillion, Chapter 13",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Dagor Bragollach forces",
+          "result": "loss",
+          "citation": "The Silmarillion, Chapter 18",
+          "note": "Driven from Thargelion by Morgoth's sudden assault",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Specific personal combat records in individual duels",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Fourth son of Fëanor, called the Dark; lord of Thargelion."
+    },
+    {
+      "id": "lotr:Curufin",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Curufin the Crafty is the fifth son of Fëanor, possessing his father's skill in smithcraft and wielding a notable bow and dagger, though marked by cunning and deceit.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech"
+        ],
+        "techniques": [
+          "Archery with the bow Angrist",
+          "Hand-to-hand combat with a poisoned knife",
+          "Inherited Fëanor's skill in craft",
+          "Carried the Dwarf-made knife Angrist, which cut iron",
+          "Strong and cunning horseman",
+          "Persuasive schemer who swayed Nargothrond against its king"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Armored defense and tactical cunning",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Treacherous nature alienates allies; vulnerable in close combat against superior warriors like Beren",
+        "Thrown down and throttled by Beren, who took Angrist and his horse",
+        "Banished from Nargothrond",
+        "Killed in the attack on Doriath"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "horseback",
+        "foot"
+      ],
+      "limitations": [
+        "Bound by the Oath of Fëanor"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Curufin's skills, crafts, and association with Celebrimbor"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Curufin",
+          "supports": "Curufin resembled Fëanor in skill, bore Angrist, schemed in Nargothrond, was overpowered by Beren and died at Doriath."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Angrist",
+          "supports": "Angrist was Curufin's knife, made by Telchar, able to cleave iron; Beren took it from him."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Attempted to kill Lúthien with a borrowed horse and arrow before being disarmed by Beren.",
+          "citation": "The Silmarillion, Chapter 19",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Beren",
+          "result": "loss",
+          "citation": "The Silmarillion, Chapter 19",
+          "note": "Disarmed and wrestled down by Beren bare-handed",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "gadgets",
+          "claim": "Exceptional smithcraft and weaponry creation",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Details of his specific metallurgical secrets compared to Fëanor",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Fifth son of Fëanor, called the Crafty; father of Celebrimbor."
+    },
+    {
+      "id": "lotr:Amrod",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Amrod is one of the twin youngest sons of Fëanor, serving as a hunter in the eastern marches of Beleriand and bound inexorably to the Oath.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Marcher patrol and wilderness combat",
+          "Noldorin prince who held the woods south of the March of Maedhros"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Wilderness stealth and armed retinue",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Bound by the tragic Oath of Fëanor leading to self-destructive choices",
+        "Bound by the Oath of Fëanor",
+        "Killed in the attack on the Havens of Sirion"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "foot",
+        "horseback"
+      ],
+      "limitations": [
+        "Subject to the destructive compulsions of the Oath"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Amrod's identity as twin son and hunter"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Amrod and Amras, the twin youngest sons, dwelt in the woods south of the March of Maedhros and swore the Oath."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Defended the eastern territories of the Noldor alongside his twin brother Amras.",
+          "citation": "The Silmarillion, Chapter 14",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Forces of Morgoth",
+          "result": "loss",
+          "citation": "The Silmarillion, Chapter 24",
+          "note": "Perished during the final kinslayings and assault on the Havens of Sirion",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Distinguishing individual combat feats from his twin Amras in historical accounts",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "One of the twin youngest sons of Fëanor, bound by his father's Oath."
+    },
+    {
+      "id": "lotr:Amras",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Amras is the twin brother of Amrod, operating as a hunter and warrior in the eastern marches of Beleriand under the shadow of the Oath.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Wilderness tracking and martial skirmishing",
+          "Noldorin prince who held the woods south of the March of Maedhros"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Armor and forest combat proficiency",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to the doom invoked by the Oath of Fëanor",
+        "Bound by the Oath of Fëanor",
+        "Killed in the attack on the Havens of Sirion"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "foot"
+      ],
+      "limitations": [
+        "Bound by the Oath"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Amras's role as twin hunter"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor",
+          "supports": "Amrod and Amras, the twin youngest sons, dwelt in the woods south of the March of Maedhros and swore the Oath."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Participated in the defense and subsequent tragic conflicts of the sons of Fëanor.",
+          "citation": "The Silmarillion, Chapter 24",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Defenders of the Havens of Sirion",
+          "result": "loss",
+          "citation": "The Silmarillion, Chapter 24",
+          "note": "Died in the Second Kinslaying",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Disputed traditional versions regarding whether he died in the ships at Lammoth or at Sirion",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "One of the twin youngest sons of Fëanor, bound by his father's Oath."
+    },
+    {
+      "id": "lotr:Dior Eluchíl",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The History of Middle-earth)",
+      "summary": "Dior Eluchíl is the son of Beren and Lúthien, possessing both Men, Elven, and angelic (Maiar) heritage through his mother. As King of Doriath, he defended his realm against the sons of Fëanor while wearing the Silmaril, ultimately perishing in the Second Kinslaying at Menegroth.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Armed combat with heirloom weaponry",
+          "Fought the Dwarves of Nogrod at Sarn Athrad with his father",
+          "Killed Celegorm in single combat"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Elven and royal armor",
+          "Inherited resilience from his mother Lúthien and father Beren",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Mortal vulnerability despite Maia and Elven heritage",
+        "The blinding obsession and oath-bound wrath of the sons of Fëanor seeking the Silmaril",
+        "Killed in the Second Kinslaying after ruling only a few years"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "kind": "source"
+        },
+        {
+          "title": "The History of Middle-earth (Volumes X-XII)",
+          "kind": "sequel"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot travel"
+      ],
+      "limitations": [
+        "Mortal lifespan component inherited from Beren, leading to his eventual death in combat"
+      ],
+      "sources": [
+        {
+          "url": "https://lotr.fandom.com/wiki/Dior",
+          "supports": "Details of the attack by the sons of Fëanor and his family background"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Dior",
+          "supports": "Dior fought at Sarn Athrad, became King of Doriath, slew Celegorm and was killed in the Second Kinslaying."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath",
+          "supports": "Dior wore the Silmaril; the sons of Fëanor attacked; Dior slew Celegorm but was killed."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Defended the halls of Menegroth against the sons of Fëanor",
+          "citation": "The Silmarillion, Chapter 'Of the Ruin of Doriath'",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact details of martial training prior to inheriting Doriath",
+        "Unverified (cited source failed the automatic check): Slew Celegorm in single combat during the assault on Menegroth",
+        "Unverified result (cited source failed the automatic check): win vs Celegorm",
+        "Unverified result (cited source failed the automatic check): loss vs Sons of Fëanor",
+        "Unverified condition (cited source failed the automatic check): Radiant aura and immense prestige depends on Wearing the Silmaril",
+        "Unverified campaign tag magic-item (cited source failed the automatic check): Wearer and bearer of the Silmaril set upon the Nauglamír",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Son of Beren and Lúthien; Thingol's heir and King of Doriath."
+    },
+    {
+      "id": "lotr:Finarfin",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Finarfin is the wise and golden-haired King of the Noldor in Aman, who turned back from the Exile and later led the Host of the Valar in the War of Wrath.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "tactical"
+        ],
+        "techniques": [
+          "Command of the angelic Host of the Valar",
+          "Commanded the Elves of Valinor in the War of Wrath"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Divine backing from Valinor",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Reluctance to engage in needless bloodshed among kindred",
+        "Turned back from the exile; no individual combat feats recorded"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "foot"
+      ],
+      "limitations": [
+        "Bound by the peaceful wisdom of Valinor"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Finarfin",
+          "supports": "Finarfin's lineage, leadership of Aman Noldor, and Host of Valar"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Finarfin",
+          "supports": "Finarfin turned back after the Doom of Mandos, ruled the Noldor in Aman and led them in the War of Wrath."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/War_of_Wrath",
+          "supports": "Finarfin is listed as commander of the Elves of Valinor in the War of Wrath."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Led the Host of the Valar out of Valinor to overthrow Morgoth at the end of the First Age.",
+          "citation": "The Silmarillion, Chapter 24",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Morgoth's armies",
+          "result": "win",
+          "citation": "The Silmarillion, Chapter 24",
+          "note": "Victorious alongside the Vanyar and Maiar in the War of Wrath",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Specific personal duels during the War of Wrath",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Youngest son of Finwë; King of the Noldor who stayed in Valinor."
+    },
+    {
+      "id": "lotr:Glóin",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Hobbit, The Lord of the Rings)",
+      "summary": "Glóin is a dwarf of Durin's Folk, one of Thorin Oakenshield's company in the quest to reclaim Erebor, and the father of Gimli. He is a sturdy combatant wielding battle-axes and hammers, later attending the Council of Elrond.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Dwarven axe fighting",
+          "Close-quarters melee combat",
+          "Fought at the Battle of Azanulbizar",
+          "Fought in and survived the Battle of Five Armies"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Dwarven mail armor",
+          "Sturdy physical constitution and resilience",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Standard mortal dwarf vulnerability to overwhelming physical force and magical hazards",
+        "No individual feats recorded in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Hobbit (1937)",
+          "kind": "source"
+        },
+        {
+          "title": "The Lord of the Rings (1954-1955)",
+          "kind": "sequel"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot travel"
+      ],
+      "limitations": [
+        "Lacks magical abilities or ranged attack options beyond thrown axes or bows"
+      ],
+      "sources": [
+        {
+          "url": "https://lotr.fandom.com/wiki/Gl%C3%B3in",
+          "supports": "Participation in the Battle of the Five Armies and weapons used"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Gl%C3%B3in",
+          "supports": "Glóin fought at Azanulbizar, joined the Quest of Erebor, survived the Battle of Five Armies and attended the Council of Elrond."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hobbit",
+          "supports": "Glóin is one of the twelve dwarves who accompany Thorin."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought courageously in the Battle of the Five Armies alongside Thorin's company",
+          "citation": "The Hobbit, Chapter 'The Clouds Burst'",
+          "depiction": "The Hobbit (1937)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Orcs of the Misty Mountains",
+          "result": "win",
+          "citation": "The Hobbit and related skirmishes",
+          "note": "Fought successfully in various company engagements",
+          "depiction": "The Hobbit (1937)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Specific individual kill counts during the Battle of the Five Armies",
+        "Unverified (cited source failed the automatic check): Traveled across Wilderland, through Mirkwood, and participated in the defense and retaking of the Lonely Mountain",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Dwarf of Durin's Folk, member of Thorin's company and father of Gimli."
+    },
+    {
+      "id": "lotr:Manwë",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+      "summary": "Manwë Sulimo is the King of the Valar, lord of the winds, air, and birds, commanding immense angelic power and the Great Eagles.",
+      "offense": {
+        "domains": [
+          "energy",
+          "control",
+          "magic"
+        ],
+        "techniques": [
+          "Manipulation of weather, winds, and atmospheric storms",
+          "Lord of air, wind and clouds",
+          "Chief of the Valar"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Impenetrable angelic authority and incorporeal/divine status",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Reluctance to suspect evil or use direct destructive force prematurely",
+        "Pardoned Melkor after his long imprisonment"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977 book)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "natural-flight"
+      ],
+      "limitations": [
+        "Bound by Eru Ilúvatar's decrees and the cosmic balance of Arda"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manw%C3%AB",
+          "supports": "Manwë's dominion over the winds, birds, and role as chief of the Valar"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vala_(Middle-earth)",
+          "supports": "Manwë is lord of the Valar and king of Arda, lord of air, wind and clouds; he pardons Melkor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Silmarillion",
+          "supports": "Manwë is the head of the Valar."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Sent the Great Eagles under Thorondor to intervene at key battles including the Nirnaeth Arnoediad and the War of Wrath.",
+          "citation": "The Silmarillion, Chapters 18 and 24",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Melkor",
+          "result": "win",
+          "citation": "The Silmarillion, Chapter 24",
+          "note": "Cast down Melkor in the War of Wrath through his heralds and host",
+          "depiction": "The Silmarillion (1977 book)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Lord of all birds and winds with sovereign mastery of the skies",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full extent of his direct offensive combat magic outside of authority over nature",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Lord of the Valar and King of Arda."
+    },
+    {
+      "id": "lotr:Thorondor",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The Lord of the Rings)",
+      "summary": "Thorondor is the King of Eagles, an immense and ancient avian spirit of Arda capable of supernatural swiftness, physical combat against major dark entities, and sustained high-altitude flight across Beleriand.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Talon strikes",
+          "Beak strikes",
+          "Areal dive attacks",
+          "Wingspan of thirty fathoms",
+          "Led the Eagles with Eärendil against the winged dragons in the War of Wrath",
+          "Recovered Fingolfin's body from Morgoth"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Vast size and physical durability",
+          "Extreme flight speed and aerial agility",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to focused dark sorcery or massed enemy archers if grounded"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Natural flight at immense speeds",
+        "Flight"
+      ],
+      "limitations": [
+        "Subject to physical exhaustion during prolonged journeys across great distances"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eagle_(Middle-earth)",
+          "supports": "Thorondor's status as greatest of eagles, size, and notable feats in Beleriand."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Fingolfin",
+          "supports": "Thorondor rescued Fingolfin's body before Morgoth could feed it to his wolves."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Marred the face of Morgoth during the duel between Fingolfin and the Dark Lord.",
+          "citation": "The Silmarillion, Chapter 18",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        },
+        {
+          "claim": "Rescued the body of Fingolfin from the battlefield of Angband, bearing it away from Morgoth's reach.",
+          "citation": "The Silmarillion, Chapter 18",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Morgoth",
+          "result": "win",
+          "citation": "The Silmarillion, Chapter 18",
+          "note": "Marred Morgoth's face while rescuing Fingolfin's body.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Thorondor is a giant eagle with innate powers of flight.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact wingspan and physical weight are not quantified in metric terms in the text.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Lord of the Eagles, the mightiest of all birds."
+    },
+    {
+      "id": "lotr:Tilion",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The History of Middle-earth)",
+      "summary": "Tilion is a Maia of Oromë the Huntsman who elected to steer the vessel of the Moon. He is swift, unpredictable, and drawn to the light of Telperion, wielding a silver bow and glowing with celestial light.",
+      "offense": {
+        "domains": [
+          "energy",
+          "magic",
+          "physical"
+        ],
+        "techniques": [
+          "Celestial illumination",
+          "Archery with a silver bow",
+          "Hunter with a silver bow",
+          "Won a battle against the shadowy spirits Morgoth sent to attack him"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Maian incorporeal nature/spirit form",
+          "Silver raiment",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Susceptibility to the heavy shadows and smoke cast by Ungoliant or Sauron when exposed",
+        "Erratic temperament that causes him to stray from his assigned path",
+        "Less mighty than Arien",
+        "An unsteady steersman; the Moon was scorched when he came too close to the Sun"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "kind": "source"
+        },
+        {
+          "title": "The History of Middle-earth (Volume IV, The Shaping of Middle-earth)",
+          "kind": "sequel"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Flight",
+        "Celestial navigation",
+        "Steers the vessel of the Moon"
+      ],
+      "limitations": [
+        "Bound to the course of the Moon, though prone to erratic wanderings causing lunar eclipses"
+      ],
+      "sources": [
+        {
+          "url": "https://lotr.fandom.com/wiki/Tilion",
+          "supports": "Use of a silver bow and encounters with Arien and the servants of Melkor"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Tilion",
+          "supports": "Tilion was a hunter of Oromë with a silver bow who was given the Moon; less mighty than Arien."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Nurtal%C3%AB_Valin%C3%B3reva",
+          "supports": "Morgoth sent shadowy spirits against Tilion; there was a battle in Ilmen, which Tilion won."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Moon",
+          "supports": "Tilion was an unsteady steersman, drawn too close to the Sun."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Challenged the shadow spirits and servants of Melkor that attempted to assail the Moon vessel",
+          "citation": "The Silmarillion, Chapter 'Of the Sun and Moon'",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Servants of Melkor",
+          "result": "win",
+          "citation": "The Silmarillion, 'Of the Sun and Moon'",
+          "note": "Repelled attacks by dragons and dark spirits in the upper air",
+          "depiction": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "The full extent of his combat power outside of his celestial vehicle",
+        "Unverified (cited source failed the automatic check): Steered the Moon across the skies of Arda after the destruction of the Two Trees",
+        "Unverified campaign tag natural-flight (cited source failed the automatic check): Navigates the skies steering the vessel of the Moon through the heavens",
+        "Unverified campaign tag magic (cited source failed the automatic check): Is an angelic Maia spirit operating celestial bodies",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Maia of Oromë's hunt who steers the Moon."
+    },
+    {
+      "id": "lotr:Uinen",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, Unfinished Tales)",
+      "summary": "Uinen is a Maia of Ulmo, known as the Lady of the Seas whose hair covers all waters under sky. She holds dominion over the creatures and plants of the sea and has the power to calm storms and restrain her violent spouse, Ossë.",
+      "offense": {
+        "domains": [
+          "magic",
+          "control"
+        ],
+        "techniques": [
+          "Water manipulation",
+          "Calming storms and subduing marine entities",
+          "Calms the sea",
+          "Alone can restrain Ossë's storms"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Maiar spiritual resilience",
+          "Immersion in deep waters",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Tied to aquatic environments and the domain of oceans",
+        "Influence is diminished away from vast bodies of water",
+        "No combat recorded in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion)",
+          "kind": "source"
+        },
+        {
+          "title": "Unfinished Tales of Númenor and Middle-earth",
+          "kind": "sequel"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Swimming",
+        "Aquatic teleportation/manifestation across oceans"
+      ],
+      "limitations": [
+        "Power is concentrated exclusively in aquatic and marine domains"
+      ],
+      "sources": [
+        {
+          "url": "https://lotr.fandom.com/wiki/Uinen",
+          "supports": "Power over water, love by the Númenóreans, and restraining Ossë"
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Uinen",
+          "supports": "Uinen, Lady of the Seas, brings calm seas, calms Ossë's waves and brought him back to Ulmo's service."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Oss%C3%AB",
+          "supports": "Only Ossë's spouse Uinen could restrain his wild urges."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Answered the pleas of the Númenóreans to calm tempests and protect their mariners",
+          "citation": "Unfinished Tales, 'A Description of the Island of Númenor'",
+          "depiction": "Unfinished Tales of Númenor and Middle-earth",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "water-control",
+          "claim": "Controls waves, calms storms, and restrains Ossë's violent surges",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Direct physical combat feats outside of water control and persuasion",
+        "Unverified (cited source failed the automatic check): Restrained and pacified Ossë when he sought to rebel against Valinor",
+        "Unverified result (cited source failed the automatic check): win vs Ossë",
+        "Unverified campaign tag aquatic (cited source failed the automatic check): Lady of the Seas with total dominion over ocean waters and marine life",
+        "Unverified campaign tag water-breathing (cited source failed the automatic check): Inherent aquatic Maia nature",
+        "Unverified campaign tag magic (cited source failed the automatic check): Angelic Maia spirit with vast environmental control powers",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Maia of Ulmo, the Lady of the Seas and spouse of Ossë."
+    },
+    {
+      "id": "lotr:Amandil",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion and related writings)",
+      "summary": "Amandil was the last Lord of Andúnië and the leader of the Faithful in Númenor before its downfall. Recognizing the doom approaching his homeland, he sailed into the West to seek the pardon and aid of the Valar.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech",
+          "control"
+        ],
+        "techniques": [
+          "Naval leadership",
+          "Diplomatic and political influence among the Faithful",
+          "Mariner and lord of the Faithful",
+          "Advised Elendil to ready the ships that survived the Downfall"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Seafaring vessel",
+          "Counsel and loyalty of the Faithful",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Standard mortality of the Númenórean race",
+        "Stripped of his titles when Sauron came to power",
+        "Sailed west to plead with the Valar and was not heard of again"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "The Lost Road and Other Writings (1987)",
+          "kind": "sequel"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Ship travel"
+      ],
+      "limitations": [
+        "Subject to human mortality and physical destruction of Númenor."
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/N%C3%BAmenor",
+          "supports": "Amandil's role as the last Lord of Andúnië, leader of the Faithful, and father of Elendil."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Amandil",
+          "supports": "Amandil was the eighteenth and last Lord of Andúnië, a mariner and one of the Faithful, who sailed west in S.A. 3316."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Faithful",
+          "supports": "Amandil sailed west to beg the Valar for mercy after advising Elendil to prepare nine ships."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Sailed secretly into the West on a desperate mission to Valinor to plead for the Númenóreans.",
+          "citation": "The Silmarillion, 'Akallabêth'",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Sauron and Ar-Pharazôn's regime",
+          "result": "inconclusive",
+          "citation": "The Silmarillion, 'Akallabêth'",
+          "note": "Led the resistance of the Faithful covertly before departing on his final voyage into the West, never to return.",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "pilot",
+          "claim": "Commands and navigates ships across the Great Sea.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "The exact fate of Amandil upon reaching Valinor is unrecorded, though it is presumed he perished with Númenor or was lost.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Last Lord of Andúnië and leader of the Faithful; father of Elendil."
+    },
+    {
+      "id": "lotr:Tar-Palantir",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The Akallabêth)",
+      "summary": "Tar-Palantir was the twenty-fourth King of Númenor who repented of his people's rebellion against the Valar, attempting to restore ancient piety and foresight through wisdom.",
+      "offense": {
+        "domains": [
+          "control"
+        ],
+        "techniques": [
+          "Royal decree",
+          "Foresight and prophecy",
+          "Gift of foresight",
+          "Royal authority: gave the Faithful peace"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Royal guard protection",
+          "Wisdom and moral authority",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Physically frail in old age; politically undermined by the King's Men faction",
+        "Could not win back the Valar or his people; opposed by his brother Gimilkhâd",
+        "No combat recorded in the cited sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard human movement and royal transport"
+      ],
+      "limitations": [
+        "Limited by human mortality and political opposition within his own kingdom"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-Palantir",
+          "supports": "Tar-Palantir's reign, repentance, and foresight as king of Númenor."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Tar-Palantir",
+          "supports": "Tar-Palantir repented of his predecessors' deeds, had foresight, and faced rebellion led by Gimilkhâd and Pharazôn."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/N%C3%BAmen%C3%B3r%C3%AB",
+          "supports": "Tar-Palantir tried to reunite Númenor with the Elves and Valar but was opposed by his brother."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fore-saw the doom of Númenor linked to the White Tree Nimloth and maintained it during his reign.",
+          "citation": "The Silmarillion, Akallabêth",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Did not engage in direct martial combat during his reign.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Twenty-fourth King of Númenor, called the Farsighted, who tried to restore the old ways."
+    },
+    {
+      "id": "lotr:Tar-Míriel",
+      "continuity": "J.R.R. Tolkien's Middle-earth writings (The Silmarillion, The Akallabêth)",
+      "summary": "Tar-Míriel was the rightful Ruling Queen of Númenor whose throne was usurped by her cousin Ar-Pharazôn through forced marriage during the downfall of the island kingdom.",
+      "offense": {
+        "domains": [
+          "control"
+        ],
+        "techniques": [
+          "Royal authority claim",
+          "Not established by the cited sources"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Royal lineage status",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Politically overpowered and forcibly subjugated by Ar-Pharazôn",
+        "Forced into marriage by Pharazôn, who usurped her sceptre",
+        "Drowned in the Downfall while trying to reach the Meneltarma"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Silmarillion (1977)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's legendarium (The Silmarillion and related writings).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard human movement"
+      ],
+      "limitations": [
+        "Human physical limitations and lack of personal military forces"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-M%C3%ADriel",
+          "supports": "Tar-Míriel's status as rightful queen and her usurpation by Ar-Pharazôn."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/Tar-M%C3%ADriel",
+          "supports": "Tar-Míriel should have been Ruling Queen; Pharazôn married her unwillingly and took the sceptre; the great wave took her."
+        },
+        {
+          "url": "https://tolkiengateway.net/wiki/N%C3%BAmen%C3%B3r%C3%AB",
+          "supports": "Pharazôn usurped the sceptre from Tar-Míriel and forced her into marriage."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Sought refuge on the holy mountain of Meneltarma as the waves of the Downfall consumed Númenor.",
+          "citation": "The Silmarillion, Akallabêth",
+          "depiction": "The Silmarillion (1977)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "No documented battlefield engagements.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Daughter of Tar-Palantir and rightful Ruling Queen of Númenor."
+    },
+    {
+      "id": "lotr:Thorin Oakenshield",
+      "continuity": "J.R.R. Tolkien's The Hobbit and related Middle-earth writings",
+      "summary": "Thorin Oakenshield is a fierce dwarven king and master combatant who led the company of dwarves to reclaim the Lonely Mountain from the dragon Smaug, wielding heavy axes and inspiring immense loyalty.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech"
+        ],
+        "techniques": [
+          "Orcrist blade strikes",
+          "Dwarven war-axe combat",
+          "Shield wall defense",
+          "Wields the Elven sword Orcrist",
+          "Led the company to Erebor",
+          "Fought in the Battle of Five Armies"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Dwarven mail armor",
+          "Sturdy physical constitution and resilience",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Prone to stubbornness and dragon-sickness (greed)",
+        "Pride and a quick temper",
+        "Greed for the hoard and the Arkenstone",
+        "Mortally wounded in the Battle of Five Armies"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Hobbit (1937)",
+          "kind": "source"
+        },
+        {
+          "title": "J.R.R. Tolkien's The Hobbit.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot movement and riding ponies"
+      ],
+      "limitations": [
+        "Humanoid physical stamina and susceptibility to mortal wounds"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thorin_Oakenshield",
+          "supports": "Thorin's role, weapons like Orcrist, and leadership in The Hobbit."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hobbit",
+          "supports": "Thorin's greed over the Arkenstone leads him to banish Bilbo; he is fatally wounded in the battle."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought valiantly at the Battle of Five Armies using Orcrist and heavy armor before succumbing to his wounds.",
+          "citation": "The Hobbit, Chapter 18",
+          "depiction": "The Hobbit (1937)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Azog",
+          "result": "loss",
+          "citation": "The Hobbit (film trilogy adaptation / book background)",
+          "note": "Fought fiercely in past and final conflicts with heavy casualties.",
+          "depiction": "The Hobbit (1937)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact separation of book feats versus cinematic adaptations in popular culture.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Heir of Durin and leader of the quest to retake Erebor from Smaug."
+    }
+  ]
+}

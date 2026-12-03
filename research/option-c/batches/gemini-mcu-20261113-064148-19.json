@@ -1,0 +1,1351 @@
+{
+  "batchId": "Gemini V2 research mcu 20261113-064148 #19",
+  "schemaVersion": 1,
+  "pool": "mcu",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "mcu:The Ancient One",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Doctor Strange (2016), Avengers: Endgame (2019)) and Marvel Comics",
+      "summary": "The Ancient One is a master of the mystic arts who employs sling-ring portals, astral projection, the Mirror Dimension, and eldritch weapons to fight opponents, while drawing on the Dark Dimension to sustain her longevity.",
+      "offense": {
+        "domains": [
+          "magic",
+          "physical",
+          "control",
+          "energy"
+        ],
+        "techniques": [
+          "Eldritch whips and shields",
+          "Astral projection strike",
+          "Mirror Dimension entrapment",
+          "Sling-ring portal relocation",
+          "Eldritch energy weapons",
+          "Tao fans",
+          "Mirror Dimension manipulation",
+          "Sling-ring portals",
+          "Forcing others' astral forms out of their bodies"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Eldritch energy shields",
+          "Mirror Dimension isolation",
+          "Regenerative healing enhanced by the Dark Dimension",
+          "Eldritch shields (blocked an Arrow of Apollon)",
+          "Astral projection",
+          "Space warping in the Mirror Dimension using Dark Dimension power"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to fatal physical trauma despite drawing on dark dimension power",
+        "Severing physical connection or concentration disrupts spell casting",
+        "Her immortality only suppresses aging; she can still be killed by fatal wounds",
+        "Can be caught off guard (Kaecilius stabbed her through the Tall Zealot)"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Doctor Strange (2016 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Avengers: Endgame (2019 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Earth-616), Doctor Strange (2016); brief 2012 appearance in Avengers: Endgame (2019)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Running",
+        "Sling-ring teleportation",
+        "Sling-ring portals across great distances and between dimensions",
+        "Enters the Mirror Dimension without a sling ring"
+      ],
+      "limitations": [
+        "Mortally wounded by physical piercing damage when caught off guard",
+        "Must keep drawing on the Dark Dimension to sustain her life",
+        "Cannot see the futures past her own death"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+          "supports": "Portrayal of the Ancient One in Doctor Strange, use of mystic arts, astral projection, and portals."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+          "supports": "Appearance in Avengers: Endgame regarding astral projection timeline explanation."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One",
+          "supports": "MCU powers (portals, Mirror Dimension, astral projection, eldritch weapons and shields, Dark Dimension power), weaknesses, the astral push on Strange, and her fights with Kaecilius and the Zealots."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Pushed Doctor Strange's astral form out of his physical body with a single palm strike.",
+          "citation": "Doctor Strange (2016 film)",
+          "depiction": "Doctor Strange (2016 film)",
+          "source": 0
+        },
+        {
+          "claim": "Blocked an attack from zealots with an eldritch shield and manipulated the Mirror Dimension.",
+          "citation": "Doctor Strange (2016 film)",
+          "depiction": "Doctor Strange (2016 film)",
+          "source": 0
+        },
+        {
+          "claim": "Pushed Doctor Strange's astral form out of his physical body after he touched her.",
+          "citation": "Doctor Strange (2016)",
+          "source": 2,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Doctor Strange (2016); brief 2012 appearance in Avengers: Endgame (2019)"
+        },
+        {
+          "claim": "Blocked an Arrow of Apollon with an eldritch shield while fighting the Dragon Raiders with Mordo.",
+          "citation": "Doctor Strange (2016)",
+          "source": 2,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Doctor Strange (2016); brief 2012 appearance in Avengers: Endgame (2019)"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Kaecilius",
+          "result": "loss",
+          "citation": "Doctor Strange (2016 film)",
+          "note": "Mortally wounded via stealth attack in the Mirror Dimension",
+          "depiction": "Doctor Strange (2016 film)",
+          "source": 0
+        },
+        {
+          "opponent": "Kaecilius",
+          "result": "loss",
+          "citation": "Doctor Strange (2016)",
+          "note": "In the Mirror Dimension she beat the Tall Zealot and pressured Kaecilius, but he stabbed her through the Tall Zealot; she was kicked back to the Earthly Plane and died in hospital.",
+          "source": 2,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Doctor Strange (2016); brief 2012 appearance in Avengers: Endgame (2019)"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Prolonged longevity and heightened resilience",
+          "dependsOn": "Drawing power from the Dark Dimension",
+          "depiction": "Doctor Strange (2016 film)",
+          "source": 0
+        },
+        {
+          "ability": "Greatly boosted power and space warping in the Mirror Dimension; suppressed aging",
+          "dependsOn": "Drawing on the Dark Dimension",
+          "source": 2,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Doctor Strange (2016); brief 2012 appearance in Avengers: Endgame (2019)"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Mastery of mystic arts and eldritch magic",
+          "source": 0
+        },
+        {
+          "tag": "portals",
+          "claim": "Uses sling rings to create dimensional portals",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Casts complex defensive and offensive spells",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact limits of her power when cut off entirely from the Dark Dimension",
+        "Levitation/flight is not documented on the MCU wiki page; removed from mobility.",
+        "Use of the Eye of Agamotto's time powers is presumed but never shown.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "The Ancient One is the Sorcerer Supreme of Kamar-Taj, a master of the mystic arts who uses sling-ring portals, the Mirror Dimension, astral projection, eldritch weapons and shields, and secretly drew on the Dark Dimension to extend her life."
+    },
+    {
+      "id": "mcu:The Thing",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (The Fantastic Four: First Steps (2025)) and Marvel Comics",
+      "summary": "Ben Grimm is a massive, rock-skinned brawler possessing immense superhuman strength and durability, complemented by veteran piloting skills.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Heavy rock punches",
+          "Charging tackle",
+          "Improvised debris throwing",
+          "Super-strength blows"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Thick, durable rock-like organic hide resisting heavy physical blows and extreme temperatures",
+          "Indestructible rock-like hide"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to high-intensity molecular disruption and extreme psychic manipulation"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "The Fantastic Four: First Steps (2025 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe, Earth-828: The Fantastic Four: First Steps (2025), Ben Grimm",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Running",
+        "Leaping",
+        "On foot"
+      ],
+      "limitations": [
+        "Limited mobility due to massive body weight and bulk",
+        "not established"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps",
+          "supports": "Depiction of Ben Grimm as The Thing in the MCU Fantastic Four film."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/The_Fantastic_Four:_First_Steps",
+          "supports": "Ben Grimm's origin (cosmic radiation on the Excelsior), super strength and indestructible rock-like hide, and his part in the battle against Galactus."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Helped physically push massive cosmic entities toward a bridge portal.",
+          "citation": "The Fantastic Four: First Steps (2025 film)",
+          "depiction": "The Fantastic Four: First Steps (2025 film)",
+          "source": 0
+        },
+        {
+          "claim": "Helped Reed, Sue and Johnny physically push Galactus toward the teleportation bridge.",
+          "citation": "The Fantastic Four: First Steps (2025)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe, Earth-828: The Fantastic Four: First Steps (2025), Ben Grimm"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "giant-sized",
+          "claim": "Massive stature and stone physique",
+          "source": 0
+        },
+        {
+          "tag": "pilot",
+          "claim": "Expert aerospace and starship pilot",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full upper threshold of his physical lifting strength in the MCU continuity",
+        "The MCU wiki Thing page could not be opened (site error), so specific strength/durability feats and his height are unverified.",
+        "Lifting and hurling vehicles (original claim, cited to general comics/media) is not supported by an MCU source; removed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "notableResults": [
+        {
+          "opponent": "Galactus",
+          "result": "win",
+          "citation": "The Fantastic Four: First Steps (2025)",
+          "note": "Team effort: the Fantastic Four pushed Galactus toward the teleportation bridge with Sue straining past her limits, and Silver Surfer rammed him through; Grimm's individual contribution is not detailed.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe, Earth-828: The Fantastic Four: First Steps (2025), Ben Grimm"
+        }
+      ],
+      "earlierSummary": "Ben Grimm gained super strength and an indestructible rock-like hide from cosmic radiation aboard the Excelsior, and fights alongside the Fantastic Four of Earth-828."
+    },
+    {
+      "id": "mcu:The Wasp",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)) and Marvel Comics",
+      "summary": "Hope van Dyne is a skilled martial artist equipped with a Pym Particle suit that grants her miniature size, full proportional strength, sustained flight via synthetic wings, and energy stinger blasts.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "tech"
+        ],
+        "techniques": [
+          "Bio-electric stinger blasts",
+          "Shrinking surprise strikes",
+          "Pym disk mass manipulation",
+          "Energy bolts / concussive streams from gauntlet stingers",
+          "Pym Particle disks",
+          "Shrinking strikes that gain force as she regrows",
+          "Mixed martial arts (muay Thai, Brazilian jiu-jitsu, judo, kickboxing, aikido)",
+          "Enlarging objects as weapons"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Hard-to-hit tiny target profile",
+          "Armored suit resilience",
+          "Shrinking makes her a tiny, hard-to-hit target while retaining full-size durability"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to attacks that disrupt suit electronics or regulator function",
+        "Phasing opponents can pass through her stinger shots (Ghost)"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Ant-Man (2015 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Ant-Man and the Wasp (2018 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Avengers: Endgame (2019 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Winged flight",
+        "Running",
+        "Wing flight at up to 125 mph in the suit",
+        "Shrinking"
+      ],
+      "limitations": [
+        "Dependent on finite Pym Particle gas supply for shrinking and growing",
+        "Flight, shrinking and stingers depend on the Wasp Suit"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+          "supports": "Abilities of the Wasp suit, flight, stingers, and shrinking combat style."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp",
+          "supports": "Hope van Dyne's Wasp Suit (shrinking, wings, gauntlet blasts, Pym disks), martial arts, infiltration feats and fights with Burch's men, Ghost and alternate Thanos's army."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Knocked out multiple armed goons using sudden size manipulation and martial arts.",
+          "citation": "Ant-Man and the Wasp (2018 film)",
+          "depiction": "Ant-Man and the Wasp (2018 film)",
+          "source": 0
+        },
+        {
+          "claim": "Stinger blasts combined with others helped knock down alternate Thanos at the Battle of Earth.",
+          "citation": "Avengers: Endgame (2019 film)",
+          "depiction": "Avengers: Endgame (2019 film)",
+          "source": 0
+        },
+        {
+          "claim": "Shrank and flew through Cassie's school with Lang to recover the old suit.",
+          "citation": "Ant-Man and the Wasp (2018)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        },
+        {
+          "claim": "Knocked out Sonny Burch's goons at his restaurant using size changes, including an enlarged salt shaker.",
+          "citation": "Ant-Man and the Wasp (2018)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        },
+        {
+          "claim": "Her stinger blasts, combined with Shuri's and Pepper Potts's, knocked alternate Thanos down at the Battle of Earth.",
+          "citation": "Avengers: Endgame (2019)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Flight and shrinking",
+          "dependsOn": "Wasp suit and Pym Particles",
+          "depiction": "Ant-Man and the Wasp (2018 film)",
+          "source": 0
+        },
+        {
+          "ability": "Flight, shrinking and energy stingers",
+          "dependsOn": "Wasp Suit and Pym Particles",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies using artificial wings on the Wasp suit",
+          "source": 0
+        },
+        {
+          "tag": "powered-flight",
+          "claim": "Flight powered by suit technology",
+          "source": 0
+        },
+        {
+          "tag": "size-change",
+          "claim": "Can shrink to microscopic size using Pym particles",
+          "source": 0
+        },
+        {
+          "tag": "electric-weapon",
+          "claim": "Fires bio-electric energy stinger blasts from gauntlets",
+          "source": 0
+        },
+        {
+          "tag": "tech",
+          "claim": "Relies on the Pym-tech Wasp Suit, stingers and Pym disks",
+          "source": 1
+        },
+        {
+          "tag": "infiltration",
+          "claim": "Shrank to slip through Cassie's school and hid in a chandelier at Burch's restaurant",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Maximum sustained duration in giant form if attempted without safety limits",
+        "Stinger blasts are described as energy bolts / concussive streams, not bio-electric; the 'bio-electric' wording was removed.",
+        "Ant-Man and the Wasp: Quantumania (2023) is not covered by the opened page.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "notableResults": [
+        {
+          "opponent": "Sonny Burch's henchmen (incl. Uzman)",
+          "result": "win",
+          "citation": "Ant-Man and the Wasp (2018)",
+          "note": "Defeated them at the restaurant with size changes and kitchen items and kept the component.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        },
+        {
+          "opponent": "Ghost (Ava Starr)",
+          "result": "win",
+          "citation": "Ant-Man and the Wasp (2018)",
+          "note": "After Starr knocked out Hope and Pym at the hideout, Hope defeated her with her stingers and took the lab back. Other encounters with Ghost were not wins.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Hope van Dyne: Ant-Man (2015), Ant-Man and the Wasp (2018), Avengers: Endgame (2019)"
+        }
+      ],
+      "earlierSummary": "Hope van Dyne is a lifelong martial artist who uses the Pym Particle Wasp Suit to shrink while keeping her full-size strength, fly on four artificial wings, and fire energy bolts and Pym disks from her gauntlet stingers."
+    },
+    {
+      "id": "mcu:The Watcher",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (What If...? (animated, 2021-2024)) and Marvel Comics",
+      "summary": "Uatu is a cosmic observer who surveys infinite realities from the Nexus, possessing immense cosmic awareness, telekinesis, and protective energy shields, though bound by an oath of non-interference.",
+      "offense": {
+        "domains": [
+          "energy",
+          "control",
+          "physical"
+        ],
+        "techniques": [
+          "Cosmic energy blasts",
+          "Multiversal portal creation",
+          "Telekinetic projection",
+          "Superhuman strikes",
+          "Telekinesis",
+          "Force fields"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Impenetrable cosmic energy force fields",
+          "Dimensional phase shifting",
+          "Superhuman durability",
+          "Force fields",
+          "Golden armor form"
+        ]
+      },
+      "weaknesses": [
+        "Bound by strict cosmic oaths restricting direct intervention except under extreme multiversal threat",
+        "His oath often stops him from acting",
+        "Was outmatched one-on-one by Infinity Ultron"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "What If...? (animated series)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe, What If...? (animated, 2021-2024), Uatu",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Multiversal teleportation",
+        "Travels between universes via the Nexus and the Observational Plane",
+        "Entered the Mirror Dimension"
+      ],
+      "limitations": [
+        "Cannot casually alter timelines without breaking sacred cosmic vows",
+        "Oath of non-interference: he must only observe"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/What_If...?(TV_series)",
+          "supports": "Uatu's role as the Watcher, cosmic powers, and battle against Infinity Ultron."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/Uatu",
+          "supports": "Uatu's powers, oath, multiverse travel, transport of others, the fight with Infinity Ultron and recruiting the Guardians of the Multiverse."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Recruited and led the Guardians of the Multiverse to defeat Infinity Ultron.",
+          "citation": "What If...? Season 1",
+          "depiction": "What If...? (animated series)",
+          "source": 0
+        },
+        {
+          "claim": "Observes and affects universes across the multiverse through the Observational Plane's Nexus.",
+          "citation": "What If...? (Season 1)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe, What If...? (animated, 2021-2024), Uatu"
+        },
+        {
+          "claim": "Recruited the Guardians of the Multiverse with Strange Supreme's help to stop Infinity Ultron.",
+          "citation": "What If...? (Season 1)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe, What If...? (animated, 2021-2024), Uatu"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Infinity Ultron",
+          "result": "win",
+          "citation": "What If...? Season 1 Finale",
+          "note": "Achieved victory by assembling a multiversal team of heroes",
+          "depiction": "What If...? (animated series)",
+          "source": 0
+        },
+        {
+          "opponent": "Infinity Ultron",
+          "result": "loss",
+          "citation": "What If...? Season 1 ('What If... Ultron Won?')",
+          "note": "Ultron beat him across multiple universes and tried to crush his head; Uatu broke free by punching Ultron's arm and escaped to Strange Supreme, then gathered the Guardians.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe, What If...? (animated, 2021-2024), Uatu"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Floats and travels across dimensions unaided",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Innate cosmic levitation and space travel",
+          "source": 0
+        },
+        {
+          "tag": "telekinesis",
+          "claim": "Telekinesis is listed among his powers",
+          "source": 1
+        },
+        {
+          "tag": "teleports-others",
+          "claim": "Transported Captain Carter, Black Widow and others between universes",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Full extent of offensive combat power if he ceased holding back his abilities",
+        "Episode numbers are not stated on the opened page; the Ultron fight is cited to the 'What If... Ultron Won?' arc.",
+        "'Cosmic energy projection' was not supported and was removed.",
+        "The season 3 confrontation with Eminence, Incarnate and Executioner (who blasted him into the Observational Plane wall) and the later battle are not detailed on the page.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Uatu is a Watcher who observes the multiverse from the Observational Plane, with superhuman physical attributes, force fields, telekinesis and a golden armor form, but is sworn to observe and not intervene."
+    },
+    {
+      "id": "mcu:Thena",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Eternals (2021)) and Marvel Comics",
+      "summary": "Thena is an elite Eternal warrior capable of forging any handheld weapon instantly out of cosmic energy, possessing superhuman physical traits tempered by bouts of Mahd Wy'ry.",
+      "offense": {
+        "domains": [
+          "energy",
+          "physical"
+        ],
+        "techniques": [
+          "Cosmic energy blade creation",
+          "Spear and shield combat mastery",
+          "Acrescent melee combos",
+          "Cosmic-energy weapons (spears, swords, shields, knives, axes, staffs) that change form instantly",
+          "Master weapon combat"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Eternal physiological resilience",
+          "Energy shield deflection",
+          "Eternal physiology with a healing factor",
+          "Manifested cosmic shields"
+        ]
+      },
+      "weaknesses": [
+        "Sffers from Mahd Wy'ry, causing memory degradation and disorientation in combat",
+        "Mahd Wy'ry episodes make her turn on allies",
+        "Outmatched by Ikaris in brute force"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Eternals (2021 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Earth-616), Eternals (2021)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Running",
+        "Superhuman agility",
+        "Superhuman speed",
+        "Great leaps"
+      ],
+      "limitations": [
+        "Memory loops and cognitive slips caused by Mahd Wy'ry can hinder tactical decisions",
+        "Mahd Wy'ry causes memory loss and loss of control"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eternals_(film)",
+          "supports": "Thena's cosmic weapon generation, Eternal physiology, and Mahd Wy'ry condition."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/Thena",
+          "supports": "Thena's powers, Mahd Wy'ry, mobility and her fights with Deviants, Kro, Gilgamesh and Ikaris."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Killed numerous Deviants over centuries using manifested cosmic weapons.",
+          "citation": "Eternals (2021 film)",
+          "depiction": "Eternals (2021 film)",
+          "source": 0
+        },
+        {
+          "claim": "Withstood physical assault from Kro after he absorbed enhanced powers.",
+          "citation": "Eternals (2021 film)",
+          "depiction": "Eternals (2021 film)",
+          "source": 0
+        },
+        {
+          "claim": "Killed dozens of Deviants over the centuries with cosmic-energy weapons.",
+          "citation": "Eternals (2021)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Eternals (2021)"
+        },
+        {
+          "claim": "Withstood the force of Kro after he absorbed Gilgamesh's powers and blocked his sneak attack.",
+          "citation": "Eternals (2021)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Eternals (2021)"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Kro",
+          "result": "win",
+          "citation": "Eternals (2021 film)",
+          "note": "Defeated the mutated Deviant leader in single combat",
+          "depiction": "Eternals (2021 film)",
+          "source": 0
+        },
+        {
+          "opponent": "Kro",
+          "result": "win",
+          "citation": "Eternals (2021)",
+          "note": "Killed Kro during the battle against Ikaris, avenging Gilgamesh.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Eternals (2021)"
+        },
+        {
+          "opponent": "Gilgamesh",
+          "result": "loss",
+          "citation": "Eternals (2021)",
+          "note": "During a Mahd Wy'ry episode he subdued her unharmed; he was holding back.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Eternals (2021)"
+        },
+        {
+          "opponent": "Ikaris",
+          "result": "loss",
+          "citation": "Eternals (2021)",
+          "note": "Fought him evenly for a while before being subdued one-on-one; later, with Makkari and Phastos, she landed blows on him.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Eternals (2021)"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Cosmic weapon manifestation",
+          "dependsOn": "Eternal energy channeling",
+          "depiction": "Eternals (2021 film)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "healing",
+          "claim": "Eternal cellular self-regeneration",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact recovery prognosis for advanced Mahd Wy'ry outside of memory resets",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Thena is an Eternal warrior who manifests any handheld weapon from cosmic energy, with Eternal physiology and master combat skill, but suffers from Mahd Wy'ry."
+    },
+    {
+      "id": "mcu:Thor",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Thor (2011) through Thor: Love and Thunder (2022)) and Marvel Comics",
+      "summary": "Thor is the Asgardian God of Thunder, possessing monumental physical strength, weather manipulation, innate lightning generation, and wields legendary weapons like Mjølnir and Stormbreaker.",
+      "offense": {
+        "domains": [
+          "energy",
+          "physical",
+          "electric"
+        ],
+        "techniques": [
+          "God of Thunder lightning strike",
+          "Stormbreaker energy slash",
+          "Mjølnir orbital throw",
+          "Lightning from his own body",
+          "Mjølnir and Stormbreaker strikes and throws",
+          "Redirecting energy beams"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Asgardian divine durability",
+          "Storm absorption resilience",
+          "Asgardian physiology",
+          "Survived the full power of a star while forging Stormbreaker"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerable to severe psychological trauma and potent energy-draining effects",
+        "Overconfidence: struck Thanos in the chest to taunt him instead of finishing him",
+        "Can be disabled by an Obedience Disk (Sakaar)"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Thor (2011 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Thor: Ragnarok (2017 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Thor: Love and Thunder (2022 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Hammer-flight",
+        "Bifrost teleportation",
+        "Superhuman running",
+        "Flight with Mjølnir or Stormbreaker",
+        "Unaided flight after unlocking his full powers"
+      ],
+      "limitations": [
+        "Requires weapons or extreme emotional focus to maximize long-range lightning output",
+        "Mjølnir requires worthiness; he was briefly unworthy to lift it",
+        "Odin could strip his powers"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder",
+          "supports": "Thor's powers, weapons, and feats in the MCU films."
+        },
+        {
+          "url": "https://marvelcinematicuniverse.fandom.com/wiki/Thor",
+          "supports": "MCU Thor's powers (lightning from his body, flight), Stormbreaker forging, and his fights with Hulk, Hela, Thanos, Gorr, the Destroyer and Loki."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Held Nidavellir's iris open, taking the full force of a neutron star to forge Stormbreaker.",
+          "citation": "Avengers: Infinity War (2018 film)",
+          "depiction": "Marvel Cinematic Universe films and Disney+ series",
+          "source": 0
+        },
+        {
+          "claim": "Summoned massive lightning without a hammer to blast Hela on the Rainbow Bridge.",
+          "citation": "Thor: Ragnarok (2017 film)",
+          "depiction": "Thor: Ragnarok (2017 film)",
+          "source": 0
+        },
+        {
+          "claim": "Held Nidavellir's iris open and took the full brunt of the star's power to light the forge for Stormbreaker, leaving him severely charred and unconscious.",
+          "citation": "Avengers: Infinity War (2018)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "claim": "Summoned lightning without Mjølnir to blast Hela from the Rainbow Bridge.",
+          "citation": "Thor: Ragnarok (2017)",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Hela",
+          "result": "inconclusive",
+          "citation": "Thor: Ragnarok (2017 film)",
+          "note": "Resulted in Asgard's destruction to defeat her forces",
+          "depiction": "Thor: Ragnarok (2017 film)",
+          "source": 0
+        },
+        {
+          "opponent": "The Destroyer",
+          "result": "win",
+          "citation": "Thor (2011)",
+          "note": "Deflected its energy beam back into its head, disabling it.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "opponent": "Hulk",
+          "result": "loss",
+          "citation": "Thor: Ragnarok (2017)",
+          "note": "Contest of Champions on Sakaar: Thor was winning until the Grandmaster activated his Obedience Disk, and Hulk landed the final blow.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "opponent": "Hela",
+          "result": "win",
+          "citation": "Thor: Ragnarok (2017)",
+          "note": "Lost an eye to her; he had Loki unleash Ragnarök, which destroyed Asgard and killed Hela. Not a direct one-on-one win.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "opponent": "Thanos",
+          "result": "loss",
+          "citation": "Avengers: Infinity War (2018)",
+          "note": "Utterly defeated by Thanos aboard the Statesman.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "opponent": "Thanos",
+          "result": "loss",
+          "citation": "Avengers: Endgame (2019)",
+          "note": "Battle of Earth: Thanos knocked Thor out; Iron Man later used the Stones to end Thanos and his army.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        },
+        {
+          "opponent": "Gorr the God Butcher",
+          "result": "win",
+          "citation": "Thor: Love and Thunder (2022)",
+          "note": "With Jane Foster, at the cost of her life; ended at the Gates of Eternity.",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Flight and enhanced bifrost travel",
+          "dependsOn": "Holding Mjølnir or Stormbreaker",
+          "depiction": "Thor: Ragnarok (2017 film)",
+          "source": 0
+        },
+        {
+          "ability": "Flight before unlocking his full powers",
+          "dependsOn": "Mjølnir or Stormbreaker",
+          "source": 1,
+          "depiction": "Marvel Cinematic Universe (Earth-616), Thor (2011) through Thor: Love and Thunder (2022)"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies by hurling Mjølnir or using Stormbreaker",
+          "source": 0
+        },
+        {
+          "tag": "powered-flight",
+          "claim": "Flight aided by enchanted weapons",
+          "source": 0
+        },
+        {
+          "tag": "electric",
+          "claim": "Generates and controls massive lightning and thunder",
+          "source": 0
+        },
+        {
+          "tag": "electric-control",
+          "claim": "Summons and directs lightning strikes",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "After unlocking his full powers he can hover, glide and fly at great speeds without outside help",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Upper limit of physical durability when exposed to sustained divine-tier weapons",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Thor is the Asgardian God of Thunder, with superhuman strength and durability, lightning generated from his own body, unaided flight, and the weapons Mjølnir and Stormbreaker."
+    },
+    {
+      "id": "mcu:Thor|Herald of Thunder Thor",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, extended through Marvel Comics (Earth-616) continuity for the Herald of Thunder arc in Thor (2020) #1-6",
+      "summary": "Herald of Thunder Thor is a heavily empowered iteration of Thor granted the Power Cosmic by Galactus to face the Black Winter, fusing his godly thunder with cosmic energy to devastate planetary surfaces and drain celestial foes.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "cosmic"
+        ],
+        "techniques": [
+          "Cosmic lightning strikes infused with the Power Cosmic",
+          "Drainage of planetary and cosmic energy",
+          "Explosive release of cosmic radiation using Galactus's body",
+          "Power Cosmic added to his existing Asgardian abilities",
+          "Mjolnir (changed by the transformation)"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Power Cosmic durability amplification",
+          "Regenerative restoration of lost anatomy (restored eye and arm)",
+          "Absorption of ambient energy",
+          "Asgardian durability augmented by the Power Cosmic"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to absolute corruption or coercion when bound to cosmic entities like Galactus",
+        "Dependence on sustained cosmic energy sources"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics (Earth-616), Thor (2020) #1-6 by Donny Cates; comics form, not MCU",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight across space",
+        "Interstellar teleportation via cosmic portals",
+        "not established"
+      ],
+      "limitations": [
+        "Requires ongoing connection to cosmic energy reserves to maintain peak herald output",
+        "Bound to serve Galactus as herald, an arrangement Thor resisted"
+      ],
+      "formDifferences": "Replaces standard godly abilities and Mjolnir/Stormbreaker reliance with the direct channel of the Power Cosmic, granting a massive tier boost in energy projection, physical scale, and cosmic awareness.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+          "supports": "General publication history of Thor comic arcs and cosmic power-ups."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Thor_Vol_6_1",
+          "supports": "Thor becoming the Herald of Thunder under Galactus and wielding the Power Cosmic."
+        },
+        {
+          "url": "https://comicbook.com/marvel/2020/01/04/marvel-thor-herald-of-galactus-thunder/",
+          "supports": "Names the form 'Herald of Thunder'; Galactus transforms Thor with the Power Cosmic and restores his severed arm in Thor #1 (2020)."
+        },
+        {
+          "url": "https://marvel.com/articles/comics/how-thor-1-heralds-a-new-age-of-thunder",
+          "supports": "Thor gains the Power Cosmic as Galactus's herald and is rejuvenated with his eye and arm restored; Mjolnir appears changed."
+        },
+        {
+          "url": "https://www.marvel.com/articles/comics/how-thor-6-rocks-the-marvel-universe-to-its-core",
+          "supports": "Power Cosmic added to Thor's abilities; Thor executes Galactus and uses his body as a cosmic bomb against the Black Winter."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)",
+          "supports": "Herald period: led Galactus to five planets, drove back the Black Winter, stripped and drained Galactus, used him as a bomb."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Used Galactus's body as a cosmic bomb, reducing the Black Winter to a mere snowflake.",
+          "citation": "Thor (2020) #6",
+          "depiction": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "source": 1
+        },
+        {
+          "claim": "Stripped Galactus of the power he had taken from five planets and drained him.",
+          "citation": "Thor (2020) #5",
+          "depiction": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "source": 1
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Galactus",
+          "result": "win",
+          "citation": "Thor (2020) #5",
+          "note": "Drained Galactus completely of his planetary energies.",
+          "depiction": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "source": 1
+        },
+        {
+          "opponent": "The Black Winter",
+          "result": "win",
+          "citation": "Thor (2020) #6",
+          "note": "Destroyed the entity by detonating Galactus as a cosmic bomb.",
+          "depiction": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "source": 1
+        },
+        {
+          "opponent": "Galactus",
+          "result": "win",
+          "citation": "Thor (2020) #6",
+          "note": "Thor passed judgment on Galactus and executed him.",
+          "source": 4,
+          "depiction": "Marvel Comics (Earth-616), Thor (2020) #1-6 by Donny Cates; comics form, not MCU"
+        },
+        {
+          "opponent": "Black Winter",
+          "result": "win",
+          "citation": "Thor (2020) #6",
+          "note": "Drove back the Black Winter's shades of his greatest enemies, then destroyed it with Galactus as a bomb.",
+          "source": 5,
+          "depiction": "Marvel Comics (Earth-616), Thor (2020) #1-6 by Donny Cates; comics form, not MCU"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Power Cosmic manipulation and planetary energy draining",
+          "dependsOn": "Imbued status as Herald of Galactus",
+          "depiction": "Thor (Marvel Comics, 2020-2021) #1-6",
+          "source": 1
+        },
+        {
+          "ability": "Power Cosmic amplification",
+          "dependsOn": "Being imbued as Galactus's herald",
+          "source": 2,
+          "depiction": "Marvel Comics (Earth-616), Thor (2020) #1-6 by Donny Cates; comics form, not MCU"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "electric",
+          "claim": "Wields cosmic-enhanced lightning.",
+          "source": 1
+        },
+        {
+          "tag": "flight",
+          "claim": "Flies across interstellar distances using cosmic power.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Whether this form can be sustained indefinitely without a cosmic master.",
+        "Comics form, not MCU: no MCU appearance.",
+        "The opened sources do not describe this form's flight, lightning output or how and when Thor lost the Power Cosmic; the original 'cosmic lightning' and 'cosmic flight' claims and the electric-control and natural-flight tags were removed.",
+        "A clash with Beta Ray Bill that destroyed Stormbreaker is mentioned on the Earth-616 page, but whether it happened in this form is unclear.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Herald of Thunder is the form Thor took when Galactus imbued him with the Power Cosmic and made him his herald against the Black Winter, rejuvenating him and restoring his lost eye and arm."
+    },
+    {
+      "id": "mcu:Thor|King Thor",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, extended through Marvel Comics Earth-14412 King Thor storylines originating in Thor: God of Thunder #1 (2012)",
+      "summary": "King Thor is the ancient, ultimate sovereign of Asgard wielding the full magnitude of the All-Father power and the Necrosword, capable of moving celestial bodies and fighting cosmic threats across millennia.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "magic",
+          "cosmic"
+        ],
+        "techniques": [
+          "All-Father blast",
+          "Godbomb activation",
+          "Necrosword dark energy constructs and planet-throwing",
+          "Thor-Force",
+          "Mjolnir",
+          "All-Black the Necrosword"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Impenetrable Asgardian All-Father durability",
+          "Destroyer armor prosthetic enhancement",
+          "Regenerative life-giving aura",
+          "Thor-Force-empowered divine durability"
+        ]
+      },
+      "weaknesses": [
+        "Advanced age and depletion from prolonged universal wars",
+        "Vulnerability to supreme cosmic forces like the Phoenix Force or entropy",
+        "Doom's Penance Stare incapacitated him"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "kind": "comic"
+        },
+        {
+          "title": "King Thor (Marvel Comics, 2019) #1-4",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Innate godly flight",
+        "Interdimensional and interstellar travel",
+        "Flight via Mjolnir",
+        "Skidbladnir (ship)"
+      ],
+      "limitations": [
+        "Exhaustion from millennia of constant combat against universal entropy",
+        "Missing his left arm (Destroyer prosthetic)",
+        "Needed the Forever Sleep to recover after his battle with Doom"
+      ],
+      "formDifferences": "Replaces younger Thor's impetuosity and standard Mjolnir/Stormbreaker loadout with the infinite scope of the Thor-Force (All-Father power), an artificial Destroyer arm, and centuries of tactical wisdom.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+          "supports": "General publication context for far-future Thor iterations."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Thor_Vol_1_1",
+          "supports": "Overview of King Thor history, All-Father power, and Earth-14412 depictions."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-14412)",
+          "supports": "King Thor's Thor-Force, flight via Mjolnir, Destroyer arm, All-Black use and his fights with Gorr, Galactus, Doom and Old Man Phoenix."
+        },
+        {
+          "url": "https://www.marvel.com/articles/comics/how-thor-became-a-king",
+          "supports": "Thor-Power (previously the Odin-Power), fights with the Black Berserkers, Gorr and Galactus, and the Necrosword."
+        },
+        {
+          "url": "https://www.wikiwand.com/en/articles/Alternative_versions_of_Thor_(Marvel_Comics)",
+          "supports": "King Thor's origin on Earth-14412, the Thor Force, his restoration of Earth and his Phoenix-powered battle with Doom."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Threw Gorr's entire planet into a black hole with the Necrosword.",
+          "citation": "Thor: God of Thunder #11",
+          "depiction": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "source": 1
+        },
+        {
+          "claim": "His blood restored plant life to Earth after his battle with Galactus.",
+          "citation": "Thor: God of Thunder #24",
+          "depiction": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "source": 1
+        },
+        {
+          "claim": "Fought Doctor Doom for 99 years and finally smashed him into New Midgard's mantle with Phoenix Force power.",
+          "citation": "King Thor #4",
+          "depiction": "King Thor (Marvel Comics, 2019) #1-4",
+          "source": 1
+        },
+        {
+          "claim": "Fought Doom for 99 years and finally smashed him into New Midgard's mantle with Phoenix Force power.",
+          "citation": "Marvel Comics, King Thor stories (Earth-14412)",
+          "source": 2,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Gorr the God Butcher",
+          "result": "win",
+          "citation": "Thor: God of Thunder #25",
+          "note": "Defeated Gorr in the far future using combined prayers and All-Father power.",
+          "depiction": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "source": 1
+        },
+        {
+          "opponent": "Galactus",
+          "result": "win",
+          "citation": "Thor: God of Thunder #24",
+          "note": "Killed a starved Galactus who came to consume a dead Earth.",
+          "depiction": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "source": 1
+        },
+        {
+          "opponent": "Doctor Doom",
+          "result": "win",
+          "citation": "King Thor #4",
+          "note": "Secured victory after a 99-year duel utilizing Phoenix Force amplification.",
+          "depiction": "King Thor (Marvel Comics, 2019) #1-4",
+          "source": 1
+        },
+        {
+          "opponent": "Gorr the God Butcher",
+          "result": "win",
+          "citation": "Thor: God of Thunder",
+          "note": "Team effort with his two past selves; earlier Gorr defeated him and nailed him to a comet.",
+          "source": 3,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        },
+        {
+          "opponent": "Galactus",
+          "result": "win",
+          "citation": "Marvel Comics, King Thor stories (Earth-14412)",
+          "note": "Galactus knocked him into deep space; he returned with All-Black and repelled Galactus from Earth.",
+          "source": 2,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        },
+        {
+          "opponent": "Doom",
+          "result": "win",
+          "citation": "Marvel Comics, King Thor stories (Earth-14412)",
+          "note": "After Doom's Penance Stare incapacitated him, Logan moved the Phoenix Force into Mjolnir and Thor ended their 99-year battle.",
+          "source": 2,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        },
+        {
+          "opponent": "Old Man Phoenix",
+          "result": "loss",
+          "citation": "Marvel Comics, King Thor stories (Earth-14412)",
+          "note": "Old Man Phoenix won and stopped short of killing him.",
+          "source": 2,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        },
+        {
+          "opponent": "Black Berserkers",
+          "result": "loss",
+          "citation": "Thor: God of Thunder",
+          "note": "Overtaken by them after a long battle, though not killed.",
+          "source": 3,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Planetary manipulation and shadow tentacles via the Necrosword",
+          "dependsOn": "Possession of All-Black / Necrosword",
+          "depiction": "Thor: God of Thunder (Marvel Comics, 2012-2014) #1-25",
+          "source": 1
+        },
+        {
+          "ability": "Phoenix Force integration",
+          "dependsOn": "Bonding with the Phoenix entity",
+          "depiction": "King Thor (Marvel Comics, 2019) #1-4",
+          "source": 1
+        },
+        {
+          "ability": "Phoenix-empowered strikes",
+          "dependsOn": "Phoenix Force transferred into Mjolnir by Logan",
+          "source": 2,
+          "depiction": "Marvel Comics, Earth-14412 (Thor: God of Thunder #1, 2012, and later King Thor stories); comics form, not MCU"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "electric",
+          "claim": "Commands godly thunder at All-Father scale.",
+          "source": 1
+        },
+        {
+          "tag": "flight",
+          "claim": "Flies unassisted through space and across realms.",
+          "source": 1
+        },
+        {
+          "tag": "magic",
+          "claim": "Wields powerful ancient Asgardian magic and the Odin-Force/Thor-Force.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "The exact limits of the Thor-Force without external amplification like the Phoenix.",
+        "Comics form, not MCU: no MCU appearance.",
+        "The opened sources do not describe King Thor's lightning or weather control, or call the Thor-Force spellcasting; the electric-control and magic tags and 'reality-altering spells' were removed.",
+        "'Odinforce slumber requirements' replaced by the documented Forever Sleep after the Doom battle.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "King Thor is a far-future All-Father version of Thor, one-eyed and with a Destroyer prosthetic arm, who commands the Thor-Force (formerly the Odin-Power) inherited from his father."
+    }
+  ]
+}

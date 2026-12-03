@@ -839,7 +839,7 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .hand-info-back { z-index: 70; }
 
 
-/* Gauntlet (experimental, flag-gated): head-to-head voting and ranking ladder. */
+/* Gauntlet: head-to-head voting and ranking ladder. */
 .gt-shell { width:min(100%,860px); margin:0 auto; display:grid; gap:15px; }
 .gt-setup, .gt-ladder { padding:15px; display:grid; gap:12px; }
 .gt-field { display:grid; gap:6px; }
@@ -1053,21 +1053,32 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .da-battle-stats {padding:8px 6px 14px; min-width:0}
 .da-battle-stats h4 {font-size:14px;text-align:center;margin:12px 0 8px}
 .da-battle-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start}
-.da-battle-cell,.da-battle-casualty {min-width:0;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--you) 8%,transparent)}
-.da-battle-cell:nth-child(even),.da-battle-casualty:nth-child(even) {background:color-mix(in srgb,var(--opp) 8%,transparent)}
-.da-battle-name {display:flex;align-items:center;gap:5px;font-size:12px;overflow-wrap:anywhere;line-height:1.2}
+.da-battle-team {min-width:0;display:grid;gap:8px}
+.da-battle-team-heading {min-width:0;text-align:center;overflow-wrap:anywhere;font-size:14px}
+.da-battle-team-heading small {display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.da-battle-cell {min-width:0;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--you) 8%,transparent);display:grid;gap:7px}
+.da-battle-team.is-opponent .da-battle-cell {background:color-mix(in srgb,var(--opp) 8%,transparent)}
+.da-battle-name {display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.2}
 .da-battle-name .av {flex-shrink:0}
-.da-battle-cell>b {display:block;text-align:right;margin:4px 0;font-size:14px}
-.da-battle-cell:nth-child(even)>b {text-align:left}
-.da-battle-track {height:9px;border-radius:6px;overflow:hidden;background:rgba(128,128,128,.2);display:flex}
-.da-battle-track>span {display:block;background:var(--you);border-radius:6px}
-.da-battle-cell:nth-child(even) .da-battle-track {justify-content:flex-end}
-.da-battle-cell:nth-child(even) .da-battle-track>span {background:var(--opp)}
-.da-battle-status {padding:7px 0;border-top:1px solid rgba(128,128,128,.24)}
-.da-battle-status small {display:block;font-size:11px;margin-top:3px;overflow-wrap:anywhere}
-.da-battle-casualty p {font-size:12px;margin:6px 0}
-.da-battle-metric {margin-top:16px}
-.da-battle-metric .note {font-size:11px;margin:6px 0 0}
+.da-fighter-status {display:block;min-width:0;font-size:11px;overflow-wrap:anywhere;color:var(--muted)}
+.da-fighter-status.is-eliminated {font-weight:700}
+.da-fighter-metric {min-width:0;display:grid;gap:3px}
+.da-fighter-metric-label {display:flex;align-items:baseline;justify-content:space-between;gap:3px;font-size:10px;line-height:1.2}
+.da-fighter-metric-label span {min-width:0;overflow-wrap:anywhere}
+.da-fighter-metric-label b {font-size:11px;white-space:nowrap}
+.da-battle-track {height:7px;border-radius:5px;overflow:hidden;background:rgba(128,128,128,.2)}
+.da-battle-track>span {display:block;height:100%;background:var(--you);border-radius:5px}
+.da-fighter-metric[data-metric="dmg"] .da-battle-track>span {background:#d97706}
+.da-fighter-metric[data-metric="abs"] .da-battle-track>span {background:#dc5858}
+.da-fighter-metric[data-metric="mit"] .da-battle-track>span {background:#4385d1}
+.da-fighter-metric[data-metric="kos"] .da-battle-track>span {background:#9467bd}
+.da-fighter-metric[data-metric="hp"] .da-battle-track>span {background:#36945d}
+.da-fighter-stats-note {font-size:11px;margin:10px 0 0;line-height:1.4}
+@media(max-width:360px) {
+ .da-battle-grid {gap:6px}
+ .da-battle-cell {padding:5px}
+ .da-fighter-metric-label {flex-wrap:wrap}
+}
 
 .da-inner-details { border-top:1px solid var(--line); padding:8px 0; }
 .da-inner-details>summary { cursor:pointer; font-weight:650; padding:10px 6px; }
@@ -1209,9 +1220,9 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/toons-profiles.js"></script>
 <script src="data/games-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
-<script src="data/pools-dc.js"></script>
-<script src="data/pools-middle-earth.js"></script>
-<script src="data/pools-harry-potter.js"></script>
+<script src="data/pools-dc.js?v=20261130-v2"></script>
+<script src="data/pools-middle-earth.js?v=20261130-v2"></script>
+<script src="data/pools-harry-potter.js?v=20261130-v2"></script>
 <script src="data/pools-action-movies.js?v=20261127-combat-audit"></script>
 <script src="data/new-pool-traits.js"></script>
 <script src="data/new-pool-powers.js"></script>
@@ -1223,23 +1234,39 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/campaign-eligibility.js"></script>
 <script src="data/muppet-force.js"></script>
 <script src="data/toon-force.js?v=20261127-combat-audit"></script>
-<script src="data/bench-chemistry.js"></script>
+<script src="data/bench-chemistry.js?v=20261130-v2"></script>
 <script src="data/brawl-exceptional-power.js"></script>
-<script src="data/brawl-attack-profiles.js?v=20261127-casters-shields"></script>
-<script src="data/brawl-combat-transfer.js?v=20261127-command-transfer"></script>
-<script src="data/brawl-combat.js?v=20261128-battle-story"></script>
+<script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
+<script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
+<script src="data/brawl-combat.js?v=20261130-v2"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261127-active-forms"></script>
-<script src="data/campaign.js?v=20261127-active-forms"></script>
+<script src="data/campaign.js?v=20261201-rotating-board"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
 <script src="data/gauntlet.js"></script>
 <script src="data/gauntlet-feed.js"></script>
+<script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/campaign-variant-expansion.js"></script>
 <script src="data/variant-abilities.js"></script>
-<script src="data/campaign-strategy.js?v=20261127-active-forms"></script>
-<script src="data/after-action.js?v=20261128-battle-story"></script>
+<script src="data/campaign-strategy.js?v=20261201-rotating-board"></script>
+<script src="data/after-action.js?v=20261130-fighter-stats"></script>
+<!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
+<script src="data/option-c/runtime.js?v=20261130-v2"></script>
+<script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
+<script src="data/option-c/mcu-research-batch-01.js?v=20261130-v2"></script>
+<script src="data/option-c/research-ledger.js?v=20261130-v2"></script>
+<script src="data/option-c/research-profile.js?v=20261130-v2"></script>
+<script src="data/option-c/research-moves-data.js?v=20261130-v2"></script>
+<script src="data/option-c/research-moves.js?v=20261130-v2"></script>
+<script src="data/option-c/profile-adapter.js?v=20261130-v2"></script>
+<script src="data/option-c/interaction-engine.js?v=20261130-v2"></script>
+<script src="data/option-c/sport-rules.js?v=20261130-v2"></script>
+<script src="data/option-c/team-ledger.js?v=20261130-v2"></script>
+<script src="data/option-c/probability.js?v=20261130-v2"></script>
+<script src="data/option-c/explain.js?v=20261130-v2"></script>
+<script src="data/option-c/evaluator.js?v=20261130-v2"></script>
 <script>
 const POOLS = {};
 Object.assign(POOLS, window.DA_ADDED_POOLS || {});
@@ -1695,12 +1722,12 @@ const NBA_STATS = {"Michael Jordan":[33.4,6.1,5.9,2.9,1.1,0.533,0.273,31.5,0.305
 // Marvel Cinematic Universe characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
 POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb: '143 heroes, villains and sidekicks from the films and series', entries: [
 ["Iron Man","🦾","Genius in a flying suit",[95,83,96,76,96,91,90,97,93,99,88,87]],
-["Captain America","🛡️","Super-soldier, shield thrower",[84,93,88,70,89,95,96,97,95,96,98,99]],
+["Captain America","🛡️","Super-soldier, shield thrower",[90,95,88,70,89,95,96,97,98,96,98,99]],
 ["Thor","⚡","God of Thunder",[97,83,99,85,99,99,87,92,88,84,89,88]],
 ["Hulk","💚","Rage Hulk (Banner is separate)",[82,65,99,98,99,99,42,45,80,38,65,40]],
 ["Bruce Banner","🧪","The Hulk's brain, minus the Hulk",[44,50,46,58,40,58,82,60,64,99,72,78]],
 ["Smart Hulk","🧠","Banner's mind in Hulk's body",[74,64,97,96,92,94,72,62,76,95,84,78]],
-["Black Widow","🕷️","Elite spy and acrobat",[77,96,65,50,85,88,96,95,96,94,97,89]],
+["Black Widow","🕷️","Elite spy and acrobat",[77,95,65,50,85,88,96,95,92,94,97,89]],
 ["Hawkeye","🏹","Never misses",[70,86,63,59,76,86,98,99,93,92,96,85]],
 ["Kate Bishop","🎯","Hawkeye's protégé",[76,90,58,56,76,84,90,97,90,84,70,70]],
 ["Spider-Man","🕸️","Spider-sense and web-slinging",[95,99,96,63,99,92,97,94,99,88,80,74]],
@@ -2174,7 +2201,7 @@ POOLS.games = { id: 'games', name: 'Video Game Characters', short: 'Video Games'
 ["Liu Kang","","Shaolin champion",[82,94,82,60,92,92,78,76,94,86,96,84],["Mortal Kombat","Fighters"]],
 ["Jin Kazama","","Devil-gene Tekken fighter",[80,90,84,64,84,90,72,72,92,76,90,70],["Tekken","Fighters"]],
 ["Heihachi Mishima","","Ruthless Tekken patriarch",[66,76,92,68,70,92,60,66,84,88,92,92],["Tekken","Fighters","Masterminds"]],
-["Cloud Strife","","Buster Sword ex-SOLDIER",[78,88,86,66,96,88,76,70,90,76,86,70],["Final Fantasy","Swordsmen","Soldiers"]],
+["Cloud Strife","","Buster Sword ex-SOLDIER",[88,92,91,66,96,90,90,84,94,80,94,74],["Final Fantasy","Swordsmen","Soldiers"]],
 ["Sephiroth","","One-winged angel",[88,95,92,74,97,94,82,84,96,92,94,86],["Final Fantasy","Swordsmen","Villains"]],
 ["Tifa Lockhart","","Martial artist bartender",[78,92,84,56,88,90,78,70,92,76,88,78],["Final Fantasy","Fighters"]],
 ["Aerith Gainsborough","","Flower girl and Ancient",[48,55,25,45,45,50,60,55,55,85,85,75],["Final Fantasy","Mages"]],
@@ -2921,6 +2948,7 @@ const STYLE_DEF = {
   },
 };
 
+
 const SYN_MEMBERS = {};   // pool id -> { name -> [group ids] }
 for (const pk of Object.keys(SYN_DEF)) {
   SYN_MEMBERS[pk] = {};
@@ -2943,6 +2971,15 @@ function registerCustomLinks(pool, list) {
     GROUPS[id] = { name: t.name, strength: 0.7 };
     for (const i of t.idx) list[i].g.push(id);
   }
+}
+
+// Archetype and tag groups (data/archetype-groups.js): one shared id per group across every pool, so the same group,
+// tier and cap machinery links members within a pool and across universes in Mashup. poolCandidates adds the ids.
+const ARCH_MEMBERS = {};   // pool id -> { name -> [archetype/tag group ids] }
+if (typeof ArchetypeGroups !== 'undefined') for (const g of ArchetypeGroups.groups) {
+  const id = (g.kind === 'tag' ? 'tag:' : 'arch:') + g.slug;
+  GROUPS[id] = { name: g.name, strength: g.strength };
+  for (const m of g.members) ((ARCH_MEMBERS[m.pool] = ARCH_MEMBERS[m.pool] || {})[m.name] = ARCH_MEMBERS[m.pool][m.name] || []).push(id);
 }
 
 // Commander system compatibility v2. Curated philosophical matches are
@@ -3041,8 +3078,8 @@ function benchChemPanel(score) {
   const list = a => a.map(esc).join(', ').replace(/, ([^,]*)$/, ' and $1');
   const bits = [];
   if (b.sidekick) bits.push(`${esc(b.bench)} is a born sidekick and thrives in the bench role`);
+  else if (b.specialist) bits.push(`${esc(b.bench)} is a proven reserve (${b.specialist.awards.length > 1 ? b.specialist.awards.length + ' Sixth Man of the Year awards' : 'Sixth Man of the Year'}) and lifts the team from the bench`);
   if (b.leads.length) bits.push(`backing ${list(b.leads)}`);
-  if (b.mesh.length) bits.push(`${b.sidekick ? 'and meshes' : `${esc(b.bench)} meshes`} with ${list(b.mesh)}`);
   return `<div class="panel" style="padding:12px 16px;margin:12px 0"><b>Bench Chemistry · +${b.percent.toFixed(2)}% team rating</b><p class="note">${bits.join(', ')}. That lifted the whole squad by ${b.points.toFixed(2)} rating points.</p></div>`;
 }
 
@@ -3068,6 +3105,8 @@ function poolCandidates(pool) {
     return c;
   });
   if (!mem && pool.entries.some(e => Array.isArray(e[4]))) registerCustomLinks(pool, list);
+  const arch = ARCH_MEMBERS[pool.id];
+  if (arch) for (const c of list) for (const id of arch[c.n] || []) if (!c.g.includes(id)) c.g.push(id);
   return list;
 }
 function initials(name) { const w = name.replace(/[^\p{L}\p{N} ]/gu, ' ').split(/\s+/).filter(Boolean); return ((w[0] || '?')[0] + (w.length > 1 ? w[w.length - 1][0] : (w[0] || '')[1] || '')).toUpperCase(); }
@@ -3275,10 +3314,15 @@ function playGame(sportKey, A, B, sigma, rng, playoff = false) {
       [g.ra+randomDelta/2,g.rb-randomDelta/2],rng)
     :null;
   const w=combat?combat.winner:(m>0?0:1);
-  return { winner:w,margin:Math.abs(m),
+  const result={ winner:w,margin:Math.abs(m),
     line:combat?combat.line:scoreline(sportKey,Math.abs(m),(g.ra+g.rb)/2,rng),
     combat,ev:g.ev,toonEvents:g.toonEvents,
     breakdown:matchRatingBreakdown(A,B,g,randomDelta) };
+  // Option C shadow mode (default OFF): a developer-only, read-only comparison made
+  // AFTER the result is final. It receives no rng and adds nothing to the result.
+  const shadow=window.DA_OPTION_C&&window.DA_OPTION_C.shadow;
+  if(shadow&&shadow.enabled)shadow.observe(sportKey,A,B,result,{playoff});
+  return result;
 }
 
 // Sport-flavored final score for a game won by `margin` rating points. Returns [winnerScore, loserScore, note]
@@ -4053,7 +4097,7 @@ function fmt(x) { return (Math.round(x * 10) / 10).toFixed(1); }
 function ordinal(n) { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function copyText(txt) { try { await navigator.clipboard.writeText(txt); toast('Copied'); } catch { toast('Copy blocked — select the text instead'); } }
 
-const HAND_SIZE = 3, REDEALS = 3, RESERVE_HAND = 6;
+const HAND_SIZE = 3, REDEALS = 3;
 // Balanced Dealt Hand rivals judge their hands with human-sized mistakes (sharp = perfect judgment).
 const RIVAL_NOISE = { sharp: 0, balanced: 20 };
 const BOARD_DEFAULTS = { campaignMode: false, stage: 'setup', sport: 'basketball', poolId: 'nba', opps: 7, upsets: 'off', showRatings: false, teamName: '', roster: {}, sel: null, query: '', result: null, style: 'open', hand: [], redeals: 3, handSel: null, seen: [], rivals: 'balanced', champRivals: 'stack', format: 'quick', surge: null, variantTarget: null, variantSeed: null };
@@ -4087,7 +4131,7 @@ const S = {
 function saveChamp() {
   if (S.mode === 'h2h' || S.mode === 'grid' || S.mode === 'gauntlet') return;
   const c = S.champ;
-  lsSet(BOARD_KEYS[S.mode], { campaignMode: !!c.campaignMode, stage: c.stage, sport: c.sport, poolId: c.poolId, opps: c.opps, upsets: c.upsets, rivals: c.rivals, rv2: true, champRivals: c.champRivals, format: c.format, teamName: c.teamName, roster: Object.fromEntries(Object.entries(c.roster).map(([k, v]) => [k, v.id])), surge: c.surge || null, variantTarget: c.variantTarget || null, variantSeed: c.variantSeed, style: c.style, hand: (c.hand || []).map(x => x.id), seen: c.seen || [], redeals: c.redeals, queue: c.queue || null, pickIdx: c.pickIdx || 0, draftOpps: c.draftOpps || null, ai: c.ai ? c.ai.map(r => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, v.id]))) : null });
+  lsSet(BOARD_KEYS[S.mode], { campaignMode: !!c.campaignMode, stage: c.stage, sport: c.sport, poolId: c.poolId, opps: c.opps, upsets: c.upsets, rivals: c.rivals, rv2: true, champRivals: c.champRivals, format: c.format, teamName: c.teamName, roster: Object.fromEntries(Object.entries(c.roster).map(([k, v]) => [k, v.id])), surge: c.surge || null, variantTarget: c.variantTarget || null, variantSeed: c.variantSeed, style: c.style, hand: (c.hand || []).map(x => x.id), seen: c.seen || [], deck: c.deck || null, discard: c.discard || null, redeals: c.redeals, queue: c.queue || null, pickIdx: c.pickIdx || 0, draftOpps: c.draftOpps || null, ai: c.ai ? c.ai.map(r => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, v.id]))) : null });
 }
 
 // ----- Pools -----
@@ -4162,30 +4206,20 @@ function restoreBoard(st, key) {
   if (st.hand.length < (lsGet(key, {}).hand || []).length) lost = true;
   // drafts saved before the roster grew (e.g. the Bench Spark slot) can't resume
   if (Array.isArray(st.queue) && SPORTS[st.sport] && st.queue.length !== ((st.draftOpps || 0) + 1) * SPORTS[st.sport].pos.length) lost = true;
-  if (!okPool || lost) { st.roster = {}; st.hand = []; st.redeals = REDEALS; st.queue = null; st.ai = null; st.pickIdx = 0; st.seen = []; st.draftOpps = null; st.surge=null; st.variantTarget=null; }
+  if (!okPool || lost) { st.roster = {}; st.hand = []; st.redeals = REDEALS; st.queue = null; st.ai = null; st.pickIdx = 0; st.seen = []; st.deck = null; st.discard = null; st.draftOpps = null; st.surge=null; st.variantTarget=null; }
 }
 restoreBoard(S.boards.champ, BOARD_KEYS.champ);
 restoreBoard(S.boards.deal, BOARD_KEYS.deal);
 S.campaign = loadCampaign();
 S.daily = DailyGrid.newState();
-// Gauntlet is an experimental mode, OFF by default. Enable with ?gauntlet=1 (remembered on this device); ?gauntlet=0 turns it off.
-function gauntletEnabled() {
-  try { return localStorage.getItem('da.flag.gauntlet') === '1'; } catch { return false; }
-}
+// Version 2: research powers in Battle Royale are ON by default. ?researchPowers=0 turns them off on this
+// device (remembered) to compare with Version 1; ?researchPowers=1 turns them back on.
 try {
-  const q = new URLSearchParams(location.search).get('gauntlet');
-  if (q === '1') localStorage.setItem('da.flag.gauntlet', '1'); else if (q === '0') localStorage.removeItem('da.flag.gauntlet');
+  const q = new URLSearchParams(location.search).get('researchPowers');
+  if (q === '0') localStorage.setItem('da.flag.researchPowers', '0'); else if (q === '1') localStorage.removeItem('da.flag.researchPowers');
 } catch { }
-if (S.mode === 'gauntlet' && !gauntletEnabled()) { S.mode = 'champ'; lsSet('da.mode', S.mode); }
-// Tap One is an experimental mode, OFF by default. Enable with ?tapone=1 (remembered on this device); ?tapone=0 turns it off.
-function tapOneEnabled() {
-  try { return localStorage.getItem('da.flag.tapone') === '1'; } catch { return false; }
-}
-try {
-  const q = new URLSearchParams(location.search).get('tapone');
-  if (q === '1') localStorage.setItem('da.flag.tapone', '1'); else if (q === '0') localStorage.removeItem('da.flag.tapone');
-} catch { }
-if (S.mode === 'tapone' && !tapOneEnabled()) { S.mode = 'champ'; lsSet('da.mode', S.mode); }
+function researchPowersOn() { try { return localStorage.getItem('da.flag.researchPowers') !== '0'; } catch { return true; } }
+if (typeof DA_RESEARCH_MOVES !== 'undefined') DA_RESEARCH_MOVES.setEnabled(researchPowersOn());
 // Shared Gauntlet ladder endpoint (separate Supabase project). Voters must opt in before anything is sent.
 Gauntlet.configureSync('https://xijqendpphnclwthqtfy.supabase.co/functions/v1/submit-votes');
 document.addEventListener('visibilitychange', () => { if (document.hidden && S.gauntlet) Gauntlet.flush(S.gauntlet, { includeLatest: true }).catch(() => { }); });
@@ -4209,20 +4243,12 @@ function avatar(c, cls = 'av') {
   return `<span class="${cls}">${tokenSVG(c)}</span>`;
 }
 function sigLine(c) { return c.sig ? `<small class="sig">Signature move · ${esc(c.sig.name)}</small>` : ''; }
-// One shared controls component for Perfect Season, Campaign, Dealt Hand and H2H.
-function renderVariantSurgePanel(v,action,input,ready,label='draft') {
-  const choices=variantSurgeCandidates(v),selected=choices.find(c=>c.id===v.variantTarget)||choices[0];
-  if(selected)v.variantTarget=selected.id;
-  const active=variantForms(v),spent=variantSurgeRecords(v);
-  return `<div class="panel" style="padding:14px 16px;margin-bottom:14px">
-    <div class="row" style="justify-content:space-between">
-      <div><b>Variant Surge</b><p class="note" style="margin:5px 0 0">One weighted roll per character per ${esc(label)}. Surge as many different characters as you want; stronger forms are rarer. Rolls are permanent even if you remove a character.</p></div>
-      <button type="button" class="btn ${choices.length?'primary':''}" data-act="${action}" ${!choices.length||!ready?'disabled':''}>${choices.length?'Activate surge':'No surges available'}</button>
-    </div>
-    ${choices.length?`<label class="field-label" style="margin-top:10px"><span>Select character to transform</span><select data-input="${input}" id="${input}">${choices.map(c=>`<option value="${esc(c.id)}" ${selected?.id===c.id?'selected':''}>${esc(c.n)} · Surge available</option>`).join('')}</select></label>`:''}
-    <p class="note" style="margin:8px 0 0">${spent.length} locked surge(s) · ${choices.length} remaining eligible character(s).${ready?'':' Complete the lineup to activate.'}</p>
-    ${active.map(({base,form})=>{const ability=window.DA_VARIANT_ABILITY_API?.variantAbilityProfile(base,form);return `<div class="note" style="margin-top:10px"><b>${esc(base.n)} → ${esc(form.name)}</b> · ${esc(form.origin)}${ability?`<div>Unique move: ${esc(ability.move)} · ${esc(ability.domains.join(', '))}</div><div>Defenses: ${esc(ability.guards.join(', ')||'none documented')}${ability.weakTo.length?' · Vulnerable to: '+esc(ability.weakTo.join(', ')):''}.</div><div>Limit: ${esc(ability.limit)}</div>`:'<div>Attribute changes only; special ability profile awaits review.</div>'}</div>`;}).join('')}
-  </div>`;
+function boardSurgeSlots(v) {
+  const eligible=new Set(variantSurgeCandidates(v).map(c=>c.id));
+  return new Set(Object.entries(v.roster).filter(([,c])=>eligible.has(c?.id)).map(([slot])=>slot));
+}
+function renderSoloSurgeDialog(c) {
+  return renderBoardSurgeDialog({reveal:c.surgeReveal,base:boardSurgeSlots(c).has(c.surgeDialog)?c.roster[c.surgeDialog]:null,scope:handMode()?'draft':'season',closeAct:'c-surge-close',confirmAct:'c-variant',editAct:handMode()?null:'c-surge-edit'});
 }
 function shortName(n) { if (n.length <= 12) return n; const w = n.split(' '); return w[w.length - 1].length > 2 ? w[w.length - 1] : w.slice(-2).join(' '); }
 function needsText(pos) { if (pos.tank) return ['Physical resilience', 'Reflexes']; if (pos.styles) return pos.styles.map(st => st.name); const t = pos.keys.map(i => ATTRS[i].n); return pos.dh ? ['Contact', 'Power'] : pos.bats ? [...t, '+ bats'] : t; }
@@ -4258,6 +4284,8 @@ function renderField(sportKey, roster, o = {}) {
 }
 
 // ----- Header + modal -----
+const armyPreview = new URLSearchParams(location.search).get('armyBeta') === '1';
+let armyView;
 function renderTop() {
   return `<header class="top">
     <div class="brand"><h1>Draft <em>Anything</em></h1><small>Any pool · any sport</small></div>
@@ -4266,8 +4294,9 @@ function renderTop() {
       <button data-act="mode" data-mode="deal" aria-pressed="${S.mode === 'deal'}">Dealt Hand</button>
       <button data-act="mode" data-mode="h2h" aria-pressed="${S.mode === 'h2h'}">Head-to-Head</button>
        <button data-act="mode" data-mode="grid" aria-pressed="${S.mode === 'grid'}">Daily Grid</button>
-      ${gauntletEnabled() ? `<button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>` : ''}
-      ${tapOneEnabled() ? `<button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>` : ''}
+      <button data-act="mode" data-mode="gauntlet" aria-pressed="${S.mode === 'gauntlet'}">Gauntlet</button>
+      ${armyPreview ? '<button data-act="army-open">Army Battle β</button>' : ''}
+      <button data-act="mode" data-mode="tapone" aria-pressed="${S.mode === 'tapone'}">Tap One</button>
     </div>
     <button class="linkish" data-act="open-guide">Character guide</button><button class="linkish" data-act="howto">How scoring works</button>
   </header>`;
@@ -4425,7 +4454,7 @@ function renderChampSetup() {
     <div class="cta-row"><button class="btn primary big" data-act="c-start" ${getCands(c.poolId).length >= SPORTS[c.sport].pos.length ? '' : 'disabled'}>Start casting</button><span class="note">Pick anyone. No limits, no clock.</span></div>
   </section>`;
   return `<section class="setup">
-    ${handMode() ? `<div class="mode-intro panel"><b>Dealt Hand</b><span>Every round you're dealt ${HAND_SIZE} random candidates you haven't seen yet. Take one, put them in any open spot, and live with it. Picks are final, with ${REDEALS} redeals per draft. Rival teams draft alongside you, then everyone plays the season and playoffs.</span></div>` : ''}
+    ${handMode() ? `<div class="mode-intro panel"><b>Dealt Hand</b><span>Everyone draws up to ${HAND_SIZE} cards from one shuffled deck. Choose one for any open spot; the rest go to a shared discard pile. Discards are reshuffled only when the deck runs out. Picks are final, with ${REDEALS} player redeals per draft. Rival teams draft alongside you, then everyone plays the season and playoffs.</span></div>` : ''}
     <div class="step"><div class="step-head"><span class="n">1</span><h2 class="h">Pick a sport</h2></div>${sportPicker(c.sport, 'c-sport')}</div>
     <div class="step"><div class="step-head"><span class="n">2</span><h2 class="h">Pick a talent pool</h2></div>${poolPicker(c.poolId, 'c-pool', c.sport)}</div>
     <div class="step"><div class="step-head"><span class="n">3</span><h2 class="h">Set the league</h2></div>
@@ -4433,7 +4462,7 @@ function renderChampSetup() {
         <label class="field-label" for="c-team"><span>Your team name</span><input id="c-team" type="text" maxlength="32" placeholder="${esc(suggestedTeamName(c.poolId, 0, 'Chicago Originals'))}" value="${esc(c.teamName)}" data-input="c-team"></label>
         <label class="field-label" for="c-opps"><span>Rival teams: <b class="num" id="c-opps-v">${c.opps}</b></span><input id="c-opps" type="range" min="3" max="${Math.max(3, lim.maxOpp)}" value="${c.opps}" data-input="c-opps" ${lim.ok ? '' : 'disabled'}><small class="note">Up to ${Math.max(3, lim.maxOpp)} with this pool (${lim.n} candidates ÷ ${SPORTS[c.sport].pos.length} roster spots).</small></label>
         ${handMode() ? '' : `<div class="field-label"><span>Rival strength</span><div class="seg" role="group"><button data-act="c-crivals" data-v="stack" aria-pressed="${c.champRivals !== 'even'}">Superteams first</button><button data-act="c-crivals" data-v="even" aria-pressed="${c.champRivals === 'even'}">Spread evenly · easier</button></div><small class="note">${c.champRivals === 'even' ? 'What you leave is snake-drafted so every rival is about the same.' : 'The first rival is the best team possible from what you leave, then the next best, and so on.'}</small></div>`}
-        ${handMode() ? `<div class="field-label"><span>Rival drafters</span><div class="seg" role="group"><button data-act="c-rivals" data-v="random" aria-pressed="${c.rivals === 'random'}">Random · easy</button><button data-act="c-rivals" data-v="balanced" aria-pressed="${c.rivals === 'balanced'}">Balanced</button><button data-act="c-rivals" data-v="sharp" aria-pressed="${c.rivals === 'sharp'}">Sharp · hard</button></div><small class="note">${c.rivals === 'sharp' ? 'Rivals get random hands too, but always take the best fit. Tough to beat.' : c.rivals === 'random' ? 'Rivals fill their rosters at random. Your judgment is the edge.' : 'Rivals get random hands and draft like good fans: usually smart, sometimes wrong. Winning it all is very hard but doable.'}</small></div>` : ''}
+        ${handMode() ? `<div class="field-label"><span>Rival drafters</span><div class="seg" role="group"><button data-act="c-rivals" data-v="random" aria-pressed="${c.rivals === 'random'}">Random · easy</button><button data-act="c-rivals" data-v="balanced" aria-pressed="${c.rivals === 'balanced'}">Balanced</button><button data-act="c-rivals" data-v="sharp" aria-pressed="${c.rivals === 'sharp'}">Sharp · hard</button></div><small class="note">${c.rivals === 'sharp' ? 'Rivals get random hands too, but always take the best fit. Tough to beat.' : c.rivals === 'random' ? 'Rivals choose randomly from their dealt hand and fill a random open spot. Your judgment is the edge.' : 'Rivals get random hands and draft like good fans: usually smart, sometimes wrong. Winning it all is very hard but doable.'}</small></div>` : ''}
         <div class="field-label"><span>Format</span><div class="seg" role="group"><button data-act="c-format" data-v="quick" aria-pressed="${c.format !== 'season'}">Quick league</button><button data-act="c-format" data-v="season" aria-pressed="${c.format === 'season'}">Full pro season</button></div><small class="note">${c.format === 'season' ? `${esc(SEASONS[c.sport].league)}-style: ${esc(SEASONS[c.sport].desc)}.` : 'Everyone plays everyone once, then a single-game playoff bracket.'}</small></div>
         ${c.format === 'season' ? `<div class="field-label"><span>Upsets</span><small class="note" style="margin-top:4px">A full season has real game-to-game swings, like the actual league. Baseball swings the most, basketball the least.</small></div>` : `<div class="field-label"><span>Upsets</span><div class="seg" role="group">${['off', 'low', 'high'].map(u => `<button data-act="c-upsets" data-v="${u}" aria-pressed="${c.upsets === u}">${u === 'off' ? 'Off' : u === 'low' ? 'Occasional' : 'Chaos'}</button>`).join('')}</div><small class="note">${c.upsets === 'off' ? 'The better team wins, except when a boom player catches fire in the playoffs.' : c.upsets === 'low' ? 'Now and then the weaker team steals one.' : 'Anything can happen on any night.'}</small></div>`}
       </div>
@@ -4458,46 +4487,89 @@ function takenIds() {
   return t;
 }
 function availCands() { const t = takenIds(); return getCands(S.champ.poolId).filter(x => !t.has(x.id)); }
-// Nobody is dealt to you twice: everyone you've been shown goes into `seen`.
-function freshCands() { const seen = new Set(S.champ.seen || []); return availCands().filter(x => !seen.has(x.id)); }
-function userRoundsLeft() { const c = S.champ; return SPORTS[c.sport].pos.filter(p => !c.roster[p.id]).length; }
-function shuffled(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+// All teams share a shuffled draw pile and discard pile. Persist IDs, not candidate objects.
+function shuffleDeck(cards, rng = Math.random) {
+  const a = cards.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function takeDeckHand(state, size, rng = Math.random) {
+  const hand = [];
+  while (hand.length < size) {
+    if (!state.deck.length) {
+      if (!state.discard.length) break;
+      state.deck = shuffleDeck(state.discard, rng);
+      state.discard = [];
+    }
+    hand.push(state.deck.pop());
+  }
+  return hand;
+}
+function discardDeckHand(state, hand, pickedId = null) {
+  state.discard.push(...hand.filter(id => id !== pickedId));
+}
+function ensureSharedDeck() {
+  const c = S.champ, held = new Set((c.hand || []).map(x => x.id));
+  const available = availCands().map(x => x.id).filter(id => !held.has(id));
+  const valid = new Set(available);
+  if (Array.isArray(c.deck) && Array.isArray(c.discard)) {
+    const all = [...c.deck, ...c.discard];
+    if (all.length === valid.size && new Set(all).size === all.length && all.every(id => valid.has(id))) return;
+  }
+  // Migrate older drafts without disturbing their picks or visible hand. Only the
+  // player's previously seen cards are recoverable from legacy saves.
+  const seen = new Set(c.seen || []);
+  c.deck = shuffleDeck(available.filter(id => !seen.has(id)));
+  c.discard = available.filter(id => seen.has(id));
+}
+function drawSharedHand() {
+  const c = S.champ;
+  const byId = new Map(availCands().map(x => [x.id, x]));
+  return takeDeckHand(c, HAND_SIZE).map(id => byId.get(id)).filter(Boolean);
+}
 function dealHand() {
   const c = S.champ;
-  let hand = shuffled(freshCands()).slice(0, HAND_SIZE);
-  if (!hand.length) hand = shuffled(availCands()).slice(0, HAND_SIZE); // safety net; the reserve below keeps this from happening
-  c.seen = [...new Set([...(c.seen || []), ...hand.map(x => x.id)])];
-  c.hand = hand;
+  ensureSharedDeck();
+  // On a redeal, hold the rejected hand aside until its replacement is drawn.
+  const previous = (c.hand || []).map(x => x.id);
+  c.hand = drawSharedHand();
+  discardDeckHand(c, previous);
   c.handSel = null; c.sel = null;
   handDealPending = true;
 }
-// A redeal is allowed only if enough unseen candidates remain for every later hand.
-function canRedeal() { const c = S.champ; return c.redeals > 0 && freshCands().length >= HAND_SIZE * userRoundsLeft(); }
-function resetDraft() { const c = S.champ; c.roster = {}; c.hand = []; c.seen = []; c.handSel = null; c.sel = null; c.redeals = REDEALS; c.result = null; c.queue = null; c.ai = null; c.pickIdx = 0; c.draftOpps = null; c.surge=null; c.variantTarget=null; c.variantSeed=Date.now().toString(36)+':'+Math.random().toString(36).slice(2); }
-// Live snake draft: you and the rival teams take turns, each pick from a dealt hand. Queue entry 0 = you, k = rival k.
+function canRedeal() {
+  const c = S.champ;
+  if (c.redeals <= 0 || !c.hand?.length) return false;
+  ensureSharedDeck();
+  return c.deck.length + c.discard.length >= HAND_SIZE;
+}
+function resetDraft() { const c = S.champ; c.roster = {}; c.hand = []; c.seen = []; c.deck = null; c.discard = null; c.handSel = null; c.sel = null; c.redeals = REDEALS; c.result = null; c.queue = null; c.ai = null; c.pickIdx = 0; c.draftOpps = null; c.surge=null; c.variantTarget=null; c.surgeDialog=null; c.surgeReveal=null; c.variantSeed=Date.now().toString(36)+':'+Math.random().toString(36).slice(2); }
+// Live snake draft: randomized opening order, reversed in alternate rounds.
 function initHandDraft() {
   const c = S.champ, T = c.opps + 1, P = SPORTS[c.sport].pos.length;
   resetDraft();
-  const order = [...Array(T).keys()].sort(() => Math.random() - 0.5);
+  const order = shuffleDeck([...Array(T).keys()]);
   c.queue = []; for (let r = 0; r < P; r++) c.queue.push(...(r % 2 === 0 ? order : [...order].reverse()));
   c.ai = Array.from({ length: c.opps }, () => ({}));
   c.draftOpps = c.opps;
+  c.deck = shuffleDeck([...new Set(getCands(c.poolId).map(x => x.id))]);
+  c.discard = [];
   advanceDraft();
 }
 function advanceDraft() {
   const c = S.champ, hb = handBase(c.sport, c.poolId, getCands(c.poolId));
+  ensureSharedDeck();
   while (c.pickIdx < c.queue.length && c.queue[c.pickIdx] !== 0) {
     const team = c.queue[c.pickIdx] - 1;
-    // Rivals deal from everyone still available. If that would leave too few unseen candidates for your
-    // remaining hands, they deal from the players you passed on instead.
-    const avail = availCands(), seen = new Set(c.seen || []);
-    const fresh = avail.filter(x => !seen.has(x.id)), passed = avail.filter(x => seen.has(x.id));
-    const tight = fresh.length - 1 < HAND_SIZE * userRoundsLeft() && passed.length;
-    const from = tight ? passed : avail;
+    const hand = drawSharedHand();
     const pick = c.rivals in RIVAL_NOISE
-      ? aiHandPick(c.sport, c.ai[team], from, tight ? RESERVE_HAND : HAND_SIZE, Math.random, hb, RIVAL_NOISE[c.rivals])
-      : randomPick(c.sport, c.ai[team], from);
+      ? aiHandPick(c.sport, c.ai[team], hand, hand.length, Math.random, hb, RIVAL_NOISE[c.rivals])
+      : randomPick(c.sport, c.ai[team], hand);
     if (pick) c.ai[team][pick.slot] = pick.c;
+    discardDeckHand(c, hand.map(x => x.id), pick?.c.id);
     c.pickIdx++;
   }
   if (c.pickIdx < c.queue.length) dealHand(); else { c.hand = []; c.handSel = null; c.sel = null; }
@@ -4505,7 +4577,10 @@ function advanceDraft() {
 function placeFromHand(slot, cid) {
   const c = S.champ, cand = c.hand.find(x => x.id === cid);
   if (!cand || c.roster[slot]) return;
+  ensureSharedDeck();
+  discardDeckHand(c, c.hand.map(x => x.id), cid);
   c.roster[slot] = cand;
+  c.hand = [];
   c.pickIdx++;
   advanceDraft();
 }
@@ -4599,7 +4674,7 @@ function handPanelHTML() {
   const hint = selCand ? `Now tap an open spot for <b>${esc(selCand.n)}</b>.` : selPos ? `Pick someone from your hand for <b>${esc(selPos.nm)}</b>.` : 'Tap a card, then tap an open spot. Picks are final.';
   return `<div class="panel hand-panel">
     <div class="hand-head"><div><div class="eyebrow">Round ${filled + 1} of ${sp.pos.length} · you pick ${ordinal((c.pickIdx % (c.opps + 1)) + 1)} of ${c.opps + 1}</div><h3 class="h">Your hand</h3></div>
-      <button class="btn small" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough unseen candidates left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button></div>
+      <button class="btn small" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough other cards left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button></div>
     ${selPos ? `<div class="needs" style="padding:0 16px 8px" title="What this role leans on most">${needsText(selPos).map(n => `<span>${n}</span>`).join('')}</div>` : ''}
     <div class="hand-list ${animateDeal ? 'dealing' : ''}">${c.hand.map((x, i) => handTradingCardHTML(x, c.handSel === x.id, i)).join('')}</div>
     <div class="hand-hint note">${hint}</div>
@@ -4610,7 +4685,7 @@ function handPanelHTML() {
 /* A new hand opens as a three-card dialog; position placement stays on the field. */
 function renderDealPopup() {
   const c = S.champ;
-  if (!handMode() || c.stage !== 'draft' || c.handSel || !c.hand?.length ||
+  if (!handMode() || c.stage !== 'draft' || c.handSel || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
       rosterFull(c.sport, c.roster)) return '';
   const sp = SPORTS[c.sport];
   const filled = sp.pos.filter(p => c.roster[p.id]).length;
@@ -4626,7 +4701,7 @@ function renderDealPopup() {
       <div class="hand-list ${animateDeal ? 'dealing' : ''}">${c.hand.map((x, i) => handTradingCardHTML(x, false, i)).join('')}</div>
       <div class="deal-popup-actions">
         <span class="note">Choose one card · picks become final when placed</span>
-        <button type="button" class="btn" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough unseen candidates left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button>
+        <button type="button" class="btn" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough other cards left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button>
       </div>
     </div>
   </div>`;
@@ -4685,8 +4760,8 @@ function renderChampDraft() {
       <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}` : ""}
       <button class="btn" data-act="c-setup">Change setup</button>
       ${handMode() ? `<button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Simulate championship</button>` : `<button class="btn" data-act="c-share" ${full ? '' : 'disabled'}>Share lineup</button><button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Play the season</button>`}</div>
-    ${renderVariantSurgePanel(c,'c-variant','c-variant-target',full,handMode()?'draft':'season')}
-    <div class="board ${handMode() ? 'hand' : ''}"><div>${renderField(c.sport, variantRoster(c), { sel: c.sel, interactive: true, lockFilled: handMode(), targets: handMode() && !!c.handSel })}</div><div class="board-side">${panel}</div></div>`;
+    ${boardSurgeSlots(c).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
+    <div class="board ${handMode() ? 'hand' : ''}"><div>${renderField(c.sport, variantRoster(c), { sel: c.sel, interactive: true, lockFilled: handMode(), targets: handMode() && !!c.handSel, variantSlots:boardSurgeSlots(c),variantAction:'slot',variantShakeSlot:c.surgeReveal?.slot })}</div><div class="board-side">${panel}</div></div>${renderSoloSurgeDialog(c)}`;
 }
 
 // ----- Championship: simulate + results -----
@@ -5125,7 +5200,7 @@ function subscribePools() {
 }
 function openRoom(id) {
   if (unsubRoom) { unsubRoom(); unsubRoom = null; }
-  S.h2h.cid = id; S.h2h.stage = 'room'; S.h2h.sel = null; S.h2h.query = ''; S.h2h.handPick=null; S.h2h.handInfoId=null; S.h2h.variantTarget=null; S.h2h.contest = S.h2h.contests.find(c => c.id === id) || null;
+  S.h2h.cid = id; S.h2h.stage = 'room'; S.h2h.sel = null; S.h2h.query = ''; S.h2h.handPick=null; S.h2h.handInfoId=null; S.h2h.variantTarget=null; S.h2h.surgeReveal=null;S.h2h.surgeBusy=false; S.h2h.contest = S.h2h.contests.find(c => c.id === id) || null;
   unsubRoom = S.cap.db.doc('contests/' + id).onSnapshot(snap => {
     const prev = S.h2h.contest;
     S.h2h.contest = snap.exists ? { id: snap.id, ...snap.data() } : null;
@@ -5159,7 +5234,7 @@ async function createContest() {
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
@@ -5240,20 +5315,26 @@ async function makePick(slot, cid, auto = false, expectK = null) {
 // Both H2H players can roll one documented alternate form per character and lock abilities
 // before scoring. This prevents a final pick from bypassing the Surge option.
 async function useH2HVariant() {
-  const side=mySide(S.h2h.contest),id=S.h2h.cid;
-  if(!side||!id)return;
+  const side=mySide(S.h2h.contest),id=S.h2h.cid,target=S.h2h.variantTarget;
+  if(!side||!id||!target||S.h2h.surgeBusy)return;
+  S.h2h.surgeBusy=true;
+  let reveal=null;
+  render();
   const ref=S.cap.db.doc('contests/'+id);
   try{
     await withLease(ref,async()=>{
       const d=(await ref.get()).data();
       if(!d||d.status!=='powers'||d.powerReady?.[side])throw {code:'stale'};
       const v={sport:d.sport,roster:rosterOf(d,side),surge:d.surges?.[side]||null};
-      const target=S.h2h.variantTarget||variantSurgeCandidates(v)[0]?.id;
+      const entry=Object.entries(v.roster).find(([,c])=>c.id===target);
       const surge=useVariantSurge(v,target,'h2h|'+id+'|'+side);
       if(!surge)throw {code:'no_variant'};
       await ref.update({surges:{...(d.surges||{}),[side]:v.surge},updatedAt:Date.now()});
+      reveal={slot:entry[0],id:entry[1].id,base:entry[1].n,name:surge.name};
+      if(S.h2h.cid===id&&S.h2h.contest?.status==='powers')S.h2h.contest={...S.h2h.contest,surges:{...S.h2h.contest.surges,[side]:v.surge}};
     });
   }catch(e){toast(e.code==='no_variant'?'Variant Surge already used or no eligible character selected.':dbErr(e));}
+  finally{if(S.h2h.cid===id){S.h2h.surgeBusy=false;S.h2h.variantTarget=null;S.h2h.surgeReveal=reveal;render();}}
 }
 async function lockH2HAbilities(){
   const side=mySide(S.h2h.contest),id=S.h2h.cid;
@@ -5369,7 +5450,7 @@ function renderH2HCourt(d,side,powers=false,sel=null,forced=null){
   const picks=Object.entries(showOpp?myR:oppR);
   return `<div class="h2h-court-layout">
     <div class="h2h-main-court"><div class="mini-head"><b>${showOpp?esc(contestName(d,opp)): 'Your team'}</b><span class="num muted">${Object.keys(roster).length}/${sp.pos.length}</span></div>
-      ${renderField(d.sport,roster,{sel:showOpp?null:sel,interactive:!powers&&!showOpp,forced:!showOpp?forced:null,lockFilled:!powers,team:showOpp?'opp':undefined,variantSlots:eligibleSlots,coachFirst:d.sport==='volleyball'})}</div>
+      ${renderField(d.sport,roster,{sel:showOpp?null:sel,interactive:!powers&&!showOpp,forced:!showOpp?forced:null,lockFilled:!powers,team:showOpp?'opp':undefined,variantSlots:eligibleSlots,variantShakeSlot:!showOpp&&powers?S.h2h.surgeReveal?.slot:null,coachFirst:d.sport==='volleyball'})}</div>
     <aside class="h2h-opponent-rail">
       <button class="h2h-rail-toggle" type="button" data-act="h-toggle-court" aria-pressed="${showOpp}">
         <b>${showOpp?'Your picks':esc(contestName(d,opp))}</b><span>${showOpp?'View your court':'View opponent court'} ↔</span>
@@ -5385,14 +5466,18 @@ function renderH2HPowers(d){
   const target=S.h2h.variantTarget,selected=slots.find(c=>c.id===target);
   return `<section class="h2h-ability-phase">
     ${mySide(d)?`<div class="h2h-ready-actions"><span class="note">${ready?'Ready · waiting for opponent':variantSurgeRecords({surge:d.surges?.[me]}).length?'Variants locked · continue or confirm':'Optional Variant Surge'}</span>${!ready?`<button class="btn primary" data-act="h-ready">${variantSurgeRecords({surge:d.surges?.[me]}).length?'Finalize & view results':'Skip Surge · Finalize'}</button>`:''}</div>`:''}
+    ${canChoose&&slots.length&&!S.h2h.viewOpp?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
     ${renderH2HCourt(d,me,true)}
-    ${canChoose&&selected?`<div class="h2h-variant-shade" data-act="h-variant-cancel"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p>Use Variant Surge on <b>${esc(selected.n)}</b>?</p><div class="row"><button class="btn" data-act="h-variant-cancel">Cancel</button><button class="btn primary" data-act="h-variant-confirm">Use Variant Surge</button></div></div></div>`:''}
+    ${canChoose?renderBoardSurgeDialog({reveal:S.h2h.surgeReveal,base:selected,scope:'match',closeAct:'h-variant-cancel',confirmAct:'h-variant-confirm',busy:S.h2h.surgeBusy}):''}
   </section>`;
 }
 function renderH2HResult(d) {
   const sp = SPORTS[d.sport], me = mySide(d) || 'host', opp = me === 'host' ? 'guest' : 'host';
-  const A = teamScore(d.sport, h2hRoster(d, 'host')), B = teamScore(d.sport, h2hRoster(d, 'guest'));
-  const g = simH2H(d.sport, A, B, d.rules.upsets, d.id);
+  // Both players score the teams and replay the fight with the host's research-powers setting (V2), whatever
+  // their own device says. The Commander's rating reads reviewed leadership domains, which follow that switch.
+  const hostRules = fn => typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, fn) : fn();
+  const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
+  const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
   const winSide = g.winner === 0 ? 'host' : 'guest', loseSide = winSide === 'host' ? 'guest' : 'host';
   const sc = { host: A, guest: B };
   const iWon = winSide === me, spectator = !mySide(d);
@@ -5719,13 +5804,14 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (S.mode === 'gauntlet' && gauntletEnabled()) main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
+  if (S.mode === 'army' && armyView) main = armyView.render();
+  else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
-  else if (S.mode === 'tapone' && tapOneEnabled()) main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
+  else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
   else if (S.mode === 'champ' && S.champ.campaignMode) main = renderCampaign();
   else if (S.mode !== 'h2h') main = S.champ.stage === 'setup' ? renderChampSetup() : S.champ.stage === 'draft' ? renderChampDraft() : S.champ.result && S.champ.result.cross ? renderPerfectResults() : renderChampResults();
   else main = renderH2H();
-  const draftActive = (S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
+  const draftActive = (S.mode==='army' || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
@@ -5919,6 +6005,18 @@ document.addEventListener('click', e => {
   if (t.dataset.act === 'close-modal' && e.target?.closest?.('[data-stop]') && !e.target?.closest?.('button[data-act="close-modal"]')) return;
   const a = t.dataset.act, c = S.champ, h = S.h2h;
   switch (a) {
+    case 'army-open':
+      if (!armyPreview) return;
+      if (armyView) {S.mode='army'; render(); return;}
+      t.disabled=true;
+      import('./army-beta/view.mjs').then(m=>m.createArmyView({
+        slots:SPORTS.brawl.pos, candidates:()=>BUILTIN.filter(k=>k!=='mashup').flatMap(getCands),
+        fit:(c,p)=>fitAI('brawl',c,p), team:r=>teamScore('brawl',r), rngFrom, esc,
+        combat:(teams,rng,army)=>window.DA_BRAWL_COMBAT.resolveBrawlCombat(...teams,teams.map(t=>t.rating),rng,{army})
+      })).then(view=>{armyView=view; S.mode='army';render();}).catch(error=>{t.disabled=false;t.textContent='Retry Army Battle';console.error(error);});
+      return;
+    case 'army-pick': armyView.pick(t.dataset.id);render();return;
+    case 'army-restart': armyView.restart();render();return;
     case 'mode': S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
     case 'tap-pick': {
       if (!S.tapone) S.tapone = TapOne.newState();
@@ -5980,10 +6078,11 @@ document.addEventListener('click', e => {
     case 'c-kind': c.campaignMode = t.dataset.v === 'campaign'; c.stage = 'setup'; break;
     case 'camp-sport':
       if (campaignSportValid(t.dataset.sport) && S.campaign.sport !== t.dataset.sport) {
-        const name = S.campaign.teamName,singleUse=S.campaign.singleUse;
-        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse };
+        const name = S.campaign.teamName,singleUse=S.campaign.singleUse,rotatingBoard=S.campaign.rotatingBoard;
+        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
       }
       break;
+    case 'camp-board': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake&&!S.campaign.board)S.campaign.rotatingBoard=t.dataset.v==='1';break;
     case 'camp-single-use': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake)S.campaign.singleUse=t.dataset.v==='1';break;
     case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
     case 'camp-start': if(S.campaign.defeat){S.campaign.status='defeated';break;} if(!S.campaign.stageOrder)S.campaign.stageOrder=campaignNewOrder(S.campaign.sport); S.campaign.status = S.campaign.result ? 'results' : S.campaign.step >= 10 ? 'complete' : 'draft'; break;
@@ -6058,7 +6157,7 @@ document.addEventListener('click', e => {
       const st=campaignStage();campaignSnakeOpponent(v,st);
       for(const p of slots)if(!v.roster[p.id]&&Object.keys(v.roster).length<campaignLimit(v.sport,st.rule)){
         const taken=new Set(Object.values(v.roster).map(c=>c.id));
-        const options=shuffled(getCands('mashup').filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
+        const options=shuffleDeck(campaignBoardPool(v,st).filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
         if(!options.length)break;v.roster[p.id]=options.pop();campaignSnakeOpponent(v,st);
       }
       v.selected=null;
@@ -6073,7 +6172,7 @@ document.addEventListener('click', e => {
       if(v.status!=='draft'||!base||!campaignSurgeSlots(v).has(slot)) {v.surgeDialog=null;break;}
       const surge=campaignUseVariantSurge(v,base.id);
       v.surgeDialog=null;
-      if(surge){v.surgeReveal={slot,base:base.n,name:surge.name};saveCampaign();}
+      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};saveCampaign();}
       else toast('Variant Surge unavailable for this character.');
       break;
     }
@@ -6123,15 +6222,16 @@ document.addEventListener('click', e => {
     case 'c-ratings': c.showRatings = t.dataset.v === '1'; break;
     case 'c-start':
       c.stage = 'draft';
-      if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) dealHand(); }
+      if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) { if (c.queue[c.pickIdx] === 0) dealHand(); else advanceDraft(); } }
       else { c.sel = nextEmpty(c.sport, c.roster); if (window.innerWidth < 900) c.sel = null; }
       window.scrollTo(0, 0); break;
-    case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; break;
+    case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; c.surgeDialog=null;c.surgeReveal=null;break;
     case 'slot':
       if (S.mode === 'champ' && c.campaignMode) {
         if (campaignSlots(S.campaign.sport,campaignStage().rule).some(p=>p.id===t.dataset.slot)) {const v=S.campaign;if(campaignSurgeSlots(v).has(t.dataset.slot)){v.surgeDialog=t.dataset.slot;v.selected=null;}else{v.selected=t.dataset.slot;v.validationOpen=false;}}
         break;
       }
+      if ((S.mode==='champ'||handMode())&&c.stage==='draft'&&boardSurgeSlots(c).has(t.dataset.slot)) {c.surgeDialog=t.dataset.slot;c.sel=null;break;}
       if (handMode()) {
         const slot = t.dataset.slot;
         if (c.roster[slot] || !c.handSel) break;
@@ -6149,10 +6249,14 @@ document.addEventListener('click', e => {
     case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = window.innerWidth < 900 ? null : nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
     case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = getCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
+    case 'c-surge-close': c.surgeDialog=null;c.surgeReveal=null;break;
+    case 'c-surge-edit': if(!handMode()&&c.surgeDialog){c.sel=c.surgeDialog;c.query='';}c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-variant': {
-      if(!rosterFull(c.sport,c.roster)) {toast('Complete the lineup before activating Variant Surge.');break;}
-      const surge=useVariantSurge(c,c.variantTarget,'board|'+c.variantSeed);
-      if(surge)toast('Variant Surge: '+surge.name+'! Transformation locked for this draft.');
+      const slot=c.surgeDialog,base=c.roster[slot];
+      if(c.stage!=='draft'||!base||!boardSurgeSlots(c).has(slot)){c.surgeDialog=null;break;}
+      const surge=useVariantSurge(c,base.id,'board|'+c.variantSeed);
+      c.surgeDialog=null;
+      if(surge)c.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};
       else toast('Variant Surge unavailable for the selected character.');
       break;
     }
@@ -6196,8 +6300,8 @@ document.addEventListener('click', e => {
       if(c&&variantSurgeCandidates({sport:d.sport,roster:rosterOf(d,side),surge:d.surges?.[side]||null}).some(v=>v.id===c.id))h.variantTarget=c.id;
       break;
     }
-    case 'h-variant-cancel': h.variantTarget=null; break;
-    case 'h-variant-confirm': h.variantTarget&&void useH2HVariant().then(()=>{h.variantTarget=null;render();}); return;
+    case 'h-variant-cancel': if(!h.surgeBusy){h.variantTarget=null;h.surgeReveal=null;}break;
+    case 'h-variant-confirm': h.variantTarget&&void useH2HVariant(); return;
     case 'h-variant': void useH2HVariant(); return;
     case 'h-ready': void lockH2HAbilities(); return;
     case 'h-rematch': rematch(); return;
@@ -6236,6 +6340,8 @@ document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && S.mode==='grid' && S.daily.target!==null) {S.daily.target=null;S.daily.query='';render();return;}
   if(e.key === 'Escape' && S.handInfoId){S.handInfoId=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.disputeSlot&&!S.campaign.disputeBusy) {S.campaign.disputeSlot=null;S.campaign.disputeResult=null;render();return;}
+  if(e.key==='Escape'&&(S.mode==='deal'||(S.mode==='champ'&&!S.champ.campaignMode))&&(S.champ.surgeDialog||S.champ.surgeReveal)){S.champ.surgeDialog=null;S.champ.surgeReveal=null;render();return;}
+  if(e.key==='Escape'&&S.mode==='h2h'&&!S.h2h.surgeBusy&&(S.h2h.variantTarget||S.h2h.surgeReveal)){S.h2h.variantTarget=null;S.h2h.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && (S.campaign?.surgeDialog||S.campaign?.surgeReveal)) {S.campaign.surgeDialog=null;S.campaign.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.infoId) { S.campaign.infoId=null; render(); return; }
   if (e.key === 'Escape') { if (S.modal) { S.modal = null; render(); } else if (S.champ.sel || S.h2h.sel || S.champ.handSel) { S.champ.sel = null; S.h2h.sel = null; S.champ.handSel = null; render(); } }

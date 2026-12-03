@@ -1,0 +1,519 @@
+{
+ "schema": 1,
+ "note": "Documented duels for Version 2 fights (fight rule 10, docs/option-c/FIGHT_RULES.md; review in docs/option-c/HEAD_TO_HEAD_REVIEW.md). Each entry is a one-on-one result that the characters' own research records document (the generator refuses an entry whose basis is not a notable result in that record), which the engine otherwise got wrong. kind 'win': the records show one side winning; kind 'even': a mutual kill, a draw, or wins documented both ways. edge multiplies the favoured side's damage against that one opponent and divides the opponent's: editorial calibration so the documented result shows without becoming certain; target is the band it was calibrated to (300 seeded duels).",
+ "duels": [
+  {
+   "favours": "games:Mario",
+   "over": "games:Bowser",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.85
+   ],
+   "edge": 1.5,
+   "basis": [
+    [
+     "games:Mario",
+     "Bowser"
+    ],
+    [
+     "games:Bowser",
+     "Mario"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Kirby",
+   "over": "games:Meta Knight",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.85
+   ],
+   "edge": 1.3,
+   "basis": [
+    [
+     "games:Meta Knight",
+     "Kirby"
+    ]
+   ]
+  },
+  {
+   "favours": "starwars:Luke Skywalker",
+   "over": "starwars:Darth Vader",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "starwars:Luke Skywalker",
+     "Vader"
+    ],
+    [
+     "starwars:Darth Vader",
+     "Luke"
+    ]
+   ]
+  },
+  {
+   "favours": "starwars:Rey",
+   "over": "starwars:Kylo Ren",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "starwars:Rey",
+     "Kylo"
+    ],
+    [
+     "starwars:Kylo Ren",
+     "Rey"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Chell",
+   "over": "games:GLaDOS",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.85
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "games:Chell",
+     "GLaDOS"
+    ],
+    [
+     "games:GLaDOS",
+     "Chell"
+    ]
+   ]
+  },
+  {
+   "favours": "harrypotter:Molly Weasley",
+   "over": "harrypotter:Bellatrix Lestrange",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "harrypotter:Molly Weasley",
+     "Bellatrix"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Road Runner",
+   "over": "toons:Wile E. Coyote",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.95
+   ],
+   "edge": 2.1,
+   "basis": [
+    [
+     "toons:Road Runner",
+     "Coyote"
+    ],
+    [
+     "toons:Wile E. Coyote",
+     "Road Runner"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Tweety",
+   "over": "toons:Sylvester",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.9
+   ],
+   "edge": 1.6,
+   "basis": [
+    [
+     "toons:Tweety",
+     "Sylvester"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Speedy Gonzales",
+   "over": "toons:Sylvester",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.9
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "toons:Speedy Gonzales",
+     "Sylvester"
+    ],
+    [
+     "toons:Sylvester",
+     "Speedy"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Sandy Cheeks",
+   "over": "toons:SpongeBob SquarePants",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.85
+   ],
+   "edge": 1.6,
+   "basis": [
+    [
+     "toons:Sandy Cheeks",
+     "SpongeBob"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Hercules",
+   "over": "toons:Hades",
+   "kind": "win",
+   "target": [
+    0.45,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "toons:Hercules",
+     "Hades"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Arthas Menethil",
+   "over": "games:Illidan Stormrage",
+   "kind": "win",
+   "target": [
+    0.45,
+    0.75
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "games:Arthas Menethil",
+     "Illidan"
+    ]
+   ]
+  },
+  {
+   "favours": "starwars:Supreme Leader Snoke",
+   "over": "starwars:Rey",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.8
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "starwars:Supreme Leader Snoke",
+     "Rey"
+    ]
+   ]
+  },
+  {
+   "favours": "harrypotter:Dobby",
+   "over": "harrypotter:Lucius Malfoy",
+   "kind": "win",
+   "target": [
+    0.45,
+    0.7
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "harrypotter:Dobby",
+     "Lucius"
+    ]
+   ]
+  },
+  {
+   "favours": "lotr:Eärendil",
+   "over": "lotr:Ancalagon the Black",
+   "kind": "win",
+   "target": [
+    0.45,
+    0.75
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "lotr:Eärendil",
+     "Ancalagon"
+    ],
+    [
+     "lotr:Ancalagon the Black",
+     "Eärendil"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Princess Peach",
+   "over": "games:Bowser",
+   "kind": "win",
+   "target": [
+    0.35,
+    0.6
+   ],
+   "edge": 1.3,
+   "basis": [
+    [
+     "games:Princess Peach",
+     "vibe powers"
+    ]
+   ]
+  },
+  {
+   "favours": "dc:Doomsday",
+   "over": "dc:Darkseid",
+   "kind": "win",
+   "target": [
+    0.35,
+    0.6
+   ],
+   "edge": 1.4,
+   "basis": [
+    [
+     "dc:Doomsday",
+     "Darkseid"
+    ]
+   ]
+  },
+  {
+   "favours": "lotr:Lúthien Tinúviel",
+   "over": "lotr:Morgoth (Melkor)",
+   "kind": "win",
+   "target": [
+    0.2,
+    0.4
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "lotr:Lúthien Tinúviel",
+     "Morgoth"
+    ]
+   ],
+   "proven": true
+  },
+  {
+   "favours": "mcu:Gamora",
+   "over": "mcu:Nebula",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.8
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "mcu:Gamora",
+     "Sovereign"
+    ],
+    [
+     "mcu:Nebula",
+     "knocked off the ship"
+    ]
+   ]
+  },
+  {
+   "favours": "mcu:Black Widow",
+   "over": "mcu:Taskmaster",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "mcu:Taskmaster",
+     "Black Widow"
+    ]
+   ]
+  },
+  {
+   "favours": "harrypotter:Neville Longbottom",
+   "over": "harrypotter:Nagini",
+   "kind": "win",
+   "target": [
+    0.45,
+    0.7
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "harrypotter:Neville Longbottom",
+     "Nagini"
+    ]
+   ]
+  },
+  {
+   "favours": "lotr:Ecthelion of the Fountain",
+   "over": "lotr:Gothmog (Lord of Balrogs)",
+   "kind": "even",
+   "target": [
+    0.4,
+    0.6
+   ],
+   "edge": 1.3,
+   "basis": [
+    [
+     "lotr:Ecthelion of the Fountain",
+     "Gothmog"
+    ],
+    [
+     "lotr:Gothmog (Lord of Balrogs)",
+     "Ecthelion"
+    ]
+   ]
+  },
+  {
+   "favours": "dc:Doomsday",
+   "over": "dc:Superman",
+   "kind": "even",
+   "target": [
+    0.4,
+    0.6
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "dc:Doomsday",
+     "Mutual kill"
+    ]
+   ]
+  },
+  {
+   "favours": "mcu:Jessica Jones",
+   "over": "mcu:Luke Cage",
+   "kind": "even",
+   "target": [
+    0.35,
+    0.6
+   ],
+   "edge": 1.4,
+   "basis": [
+    [
+     "mcu:Jessica Jones",
+     "Luke Cage"
+    ]
+   ]
+  },
+  {
+   "favours": "toons:Patrick Star",
+   "over": "toons:SpongeBob SquarePants",
+   "kind": "even",
+   "target": [
+    0.4,
+    0.6
+   ],
+   "edge": 1.3,
+   "basis": [
+    [
+     "toons:Patrick Star",
+     "SpongeBob"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Knuckles",
+   "over": "games:Sonic the Hedgehog",
+   "kind": "even",
+   "target": [
+    0.35,
+    0.55
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "games:Knuckles",
+     "Sonic"
+    ]
+   ]
+  },
+  {
+   "favours": "games:Sub-Zero",
+   "over": "games:Scorpion",
+   "kind": "even",
+   "target": [
+    0.4,
+    0.6
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "games:Sub-Zero",
+     "Scorpion"
+    ],
+    [
+     "games:Scorpion",
+     "Sub-Zero"
+    ]
+   ]
+  },
+  {
+   "favours": "dc:Batman",
+   "over": "dc:Bane",
+   "kind": "even",
+   "target": [
+    0.4,
+    0.6
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "dc:Batman",
+     "Bane"
+    ],
+    [
+     "dc:Bane",
+     "Single-combat defeat"
+    ]
+   ]
+  },
+  {
+   "favours": "dc:Superman",
+   "over": "dc:Darkseid",
+   "kind": "even",
+   "target": [
+    0.35,
+    0.6
+   ],
+   "edge": 1.2,
+   "basis": [
+    [
+     "dc:Superman",
+     "Darkseid"
+    ],
+    [
+     "dc:Darkseid",
+     "counter-vibrations"
+    ]
+   ]
+  }
+ ]
+}

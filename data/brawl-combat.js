@@ -16,8 +16,79 @@
   const active=score=>(score?.rows||[]).filter(r=>r.cand&&!r.pos.coach&&!r.pos.bench);
   const abilityApi=(root&&root.DA_BRAWL_ABILITY_API)||
     (typeof module!=='undefined'&&module.exports?require('./brawl-attack-profiles.js'):null);
-  const abilityFor=c=>abilityApi?.brawlAbilityOf?.(c)||null;
+  // Version 2: a character with no individual V1 combat profile may fight with a move from its research
+  // record (data/option-c/research-moves.js, docs/option-c/RESEARCH_POWERS.md). Looked up at call time, so a
+  // page without those files (Version 1) fights exactly as before. Precedence: an individual V1 profile
+  // or reviewed form, then the researched move, then V1's generic derived attack (#691) as the floor.
+  const researchFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchMoveOf==='function'?api.researchMoveOf(c):null;};
+  const abilityFor=c=>{
+    const own=abilityApi?.brawlAbilityOf?.(c)||null;
+    if(own&&!own.derived)return own;
+    return researchFor(c)||own;
+  };
   const shieldFor=c=>abilityApi?.brawlShieldOf?.(c)||null;
+  // Version 2: guards, weaknesses, a power barrier and fighting proficiency from the research record
+  // (data/option-c/research-moves.js researchCombatOf). Null on a page without it, so V1 is unchanged.
+  const researchCombatFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchCombatOf==='function'?api.researchCombatOf(c):null;};
+  const researchRecordedFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return !!(api&&typeof api.researchRecordedOf==='function'&&api.researchRecordedOf(c));};
+  const fateApi=()=>root&&root.DA_RESEARCH_MOVES&&typeof root.DA_RESEARCH_MOVES.duelOf==='function'?root.DA_RESEARCH_MOVES:null;
+  const unionOf=(a,b)=>[...new Set([...(a||[]),...(b||[])])];
+  // Version 2 fight rules (2026-11-27, docs/option-c/FIGHT_RULES.md) follow the research switch:
+  // with ?researchPowers=0 every one of them is off and the engine is Version 1's.
+  const fightRulesOn=()=>{const api=root&&root.DA_RESEARCH_MOVES;return !!(api&&typeof api.enabled==='function'&&api.enabled());};
+  const researchIdFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchIdOf==='function'?api.researchIdOf(c):'';};
+  const isMachine=c=>{
+    const index=typeof CHARACTER_ABILITY_TAGS!=='undefined'?CHARACTER_ABILITY_TAGS:root&&root.CHARACTER_ABILITY_TAGS;
+    const tags=c&&index&&index[c.pool]&&index[c.pool][c.variantBase||c.n];
+    return Array.isArray(tags)&&tags.includes('robot-or-ai');
+  };
+  // Fight rule 8 (2026-11-29): support from the Reinforcement. A Reinforcement with the reviewed
+  // 'heals-others' ability tag tends the side's most wounded fighter between exchanges.
+  const hasReviewedTag=(c,tag)=>{
+    const index=typeof CHARACTER_ABILITY_TAGS!=='undefined'?CHARACTER_ABILITY_TAGS:root&&root.CHARACTER_ABILITY_TAGS;
+    const tags=c&&index&&index[c.pool]&&index[c.pool][c.variantBase||c.n];
+    return Array.isArray(tags)&&tags.includes(tag);
+  };
+  const MEDIC_FIRST_ROUND=4,MEDIC_EVERY=4,MEDIC_SHARE=.08;
+  // Fight rule 8 (extended 2026-11-30): what a Reinforcement does for the side, from reviewed evidence only.
+  // One kind per Reinforcement, in this order: healing (the 'heals-others' tag, or field medicine in the
+  // record's support), shielding (a documented power barrier), extraction ('teleports-others' or 'portals'),
+  // control ('mind-control'), a telepathic link ('telepathy'), analysis ('inventor' with Game IQ 90, or
+  // coordination in the record's support). None of them uses dice.
+  const SUPPORT=Object.freeze({shieldEvery:4,shieldFirst:2,shieldPool:30,shieldCap:60,extractShare:.15,
+    controlFirst:3,controlEvery:4,linkHit:.03,analysis:1.05});
+  const supportApi=()=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchSupportOf==='function'?api:null;};
+  function supportOf(c){
+    if(!c)return null;
+    const text=(supportApi()?.researchSupportOf(c)||[]).join(' ');
+    if(hasReviewedTag(c,'heals-others')||/\b(medic\w*|medicine|sutur\w*|surger\w*|heal\w*)\b/i.test(text))return 'healing';
+    const sh=shieldFor(c)||researchCombatFor(c)?.shield||null;
+    // A cast barrier (telekinetic, magical, the Force, a Lantern construct) can cover an ally; a suit's or armour's
+    // energy shield is personal.
+    if(sh&&['telekinetic','magical','force'].includes(sh.kind)&&!/\b(suit|armou?r|generator|belt|gauntlet|harness|device)\b/i.test(String(sh.feat||'')))return 'shielding';
+    if(hasReviewedTag(c,'teleports-others')||hasReviewedTag(c,'portals'))return 'extraction';
+    if(hasReviewedTag(c,'mind-control'))return 'control';
+    if(hasReviewedTag(c,'telepathy'))return 'link';
+    const iq=Number(combatAttrs(c)[KEYS.indexOf('iq')])||0;
+    if((hasReviewedTag(c,'inventor')&&iq>=90)||/\b(coordinat\w*|operations|intelligence|oracle)\b/i.test(text))return 'analysis';
+    return null;
+  }
+  // A power that takes the opponent out of the fight instead of wounding (mind control, enchanted
+  // sleep, petrification, a killing gaze). The chance per landed use follows the reviewed tier and the
+  // two wills; a matching guard, a high-order ward, a combat rank or an equal power of the same type
+  // each cut it, and a machine has no mind to take.
+  function overcomeChance(f,target,p,proven=false){
+    if(target.machine&&p.domain!=='magic')return 0;
+    let chance=clamp(.30+.20*(p.tier-3)+.006*(f.will-target.will),.05,.85);
+    if(target.guard.includes(p.domain))chance*=.35;
+    if(target.weakTo.includes(p.domain))chance=Math.min(.9,chance*1.3);
+    // A power the records show working on this exact opponent (fight rule 10) is not cut by its ward or rank.
+    if(target.wardHp>0&&!proven)chance*=.5;
+    if(combatRank(target)&&!proven)chance*=.15;
+    const tp=target.ability;
+    if(tp&&tp.domain===p.domain&&tp.tier>=p.tier)chance*=.5;
+    return chance;
+  }
   // Rare, reviewed transformations must feel qualitatively different from a
   // mild stat boost. Tier-5 forms and feat-reviewed flagship forms are Apex;
   // other reviewed tier-4 forms are Empowered. Baseline characters and
@@ -182,12 +253,76 @@
   function fighter(row,side) {
     const tank=!!row.pos.tank;
     const a=k=>attr(row,k);
-    const fit=clamp(Number(row.fit)||50,1,165);
-    const power=.44*a('str')+.18*a('acc')+.16*a('spd')+.12*a('ref')+.10*a('iq');
-    const armor=.34*a('end')+.21*a('siz')+.23*a('str')+.13*a('ref')+.09*a('agi');
+    const storedFit=clamp(Number(row.fit)||50,1,165);
+    // A documented weapon or fighting technique carries the blow: it sets a floor under raw strength.
+    const research=researchCombatFor(row.cand);
+    const proficiency=research?.proficiency||null;
+    // Version 2 (2026-11-27): between signature uses a power user strikes with a lesser use of the power,
+    // not with bare hands, so a non-physical signature sets a floor under Strength by its tier
+    // (65/75/85/95/99). Physical-delivery signatures (melee, tech, toxin) still strike with the body.
+    const strikePower=abilityFor(row.cand);
+    // (Fight rule 6: a tier-1 research move is a minor gadget or trainee's trick. It is used on its cadence,
+    // but it does not replace how its owner fights between uses.)
+    const minorGadget=fightRulesOn()&&strikePower&&strikePower.origin==='research'&&strikePower.tier<=1;
+    const powerStrike=strikePower&&!minorGadget&&!['melee','toxin','tech','physical'].includes(strikePower.domain)?Math.min(99,55+10*strikePower.tier):0;
+    // Version 2 fight rules: a reviewed melee signature is tied to a feat, so like a power it carries the
+    // blow between signature uses (the same floor by tier), and for a beyond-human body it stands for
+    // strength above the 1-99 scale (8 points per tier above the standard). Landing a blow is fighting
+    // skill, not ball skill: documented proficiency or a reviewed melee signature sets a floor under Accuracy.
+    const rulesOn=fightRulesOn();
+    // Reviewed means an individual profile or a research move with a reviewed tier, never the generic attack.
+    const meleeSig=rulesOn&&strikePower&&strikePower.domain==='melee'&&!strikePower.derived&&(strikePower.origin!=='research'||strikePower.tierReviewed)?strikePower:null;
+    const meleeStrike=meleeSig?Math.min(99,55+10*meleeSig.tier):0;
+    // Version 2 fight rule 6 (2026-11-29): the body. Durability is the body's own toughness, read from the
+    // research record (hardy 1, superhuman 2, extreme 3), not from Size or Strength. For a researched
+    // character a beyond-human body tier needs documented durability; cartoons and Muppets keep their own
+    // resilience models, and an unresearched character keeps the Version 1 reading.
+    let toon=null,muppet=null;
+    if(typeof toonForceOf==='function')toon=toonForceOf(row.cand);
+    if(typeof muppetForceOf==='function')muppet=muppetForceOf(row.cand);
+    const ordinaryBody=hasOrdinaryBody(row.cand);
+    const formulaTier=a('str')>=90&&a('end')>=85&&!ordinaryBody?3:a('str')>=75&&a('end')>=70?2:1;
+    const bodyRule=rulesOn&&!toon&&!muppet&&researchRecordedFor(row.cand);
+    const durability=bodyRule?research?.durability||null:null;
+    const dur=durability?durability.rank:0;
+    const physicalTier=!bodyRule?formulaTier:dur===3?3:dur===2?Math.max(2,formulaTier):Math.min(2,formulaTier);
+    const beyondHuman=bodyRule?physicalTier===3&&a('str')>=90:a('str')>=90&&a('end')>=85&&!ordinaryBody;
+    const overflow=meleeSig&&beyondHuman?8*Math.max(0,meleeSig.tier-2):0;
+    // Fight rule 4 (2026-11-30): skill and strength combine. A documented weapon or technique carries the blow
+    // for a lighter fighter; a strong one also puts part of the strength above an average build behind it.
+    const skilledStr=proficiency?proficiency.strike+(rulesOn?STRENGTH_BEHIND_SKILL*Math.max(0,a('str')-AVERAGE_BUILD):0):0;
+    // Cartoon physics is a power too: a profiled cartoon's gags land and arrive by that power, scaled by how
+    // much of the profile is combat-relevant (the same gate as its resilience). Rules 3, 4 and 7 gave skill
+    // and powers these floors; without one, cartoon physics fell behind them.
+    const toonGate=toon?(Number.isFinite(toon.combatGate)?toon.combatGate:1):0;
+    const toonSkill=rulesOn&&toon?.dimensions?Math.round(60+35*toonGate*((Number(toon.dimensions.comedy)||0)+(Number(toon.dimensions.body)||0))/198):0;
+    const aim=rulesOn?Math.max(proficiency?proficiency.aim||0:0,meleeSig?Math.min(97,72+6*meleeSig.tier):0,toonSkill):0;
+    // The same gags carry the blow (an anvil does not need a strong arm), as a weapon does for a trained fighter.
+    const strikeStr=Math.max(a('str'),skilledStr,powerStrike,meleeStrike,TOON_STRIKE*toonSkill)+overflow;
+    const acc=Math.max(a('acc'),aim);
+    // A tough body takes blows like a bigger one: documented durability sets a floor under Size here.
+    // Size is mass, not toughness: where a character's ratings were earned outside combat (the
+    // combat-transfer record), Size above an average build counts only in part toward taking blows.
+    const toughShare=rulesOn?Number(transferApi?.combatTransfer?.(row.cand)?.toughness??1):1;
+    const mass=toughShare<1&&a('siz')>AVERAGE_BUILD?AVERAGE_BUILD+toughShare*(a('siz')-AVERAGE_BUILD):a('siz');
+    const frame=dur?Math.max(mass,65+10*dur):mass;
+    // The role fit was scored with the stored Accuracy; give it the same floor through this slot's own weight.
+    const weights=row.pos&&(row.pos.w||row.pos.weights)||null;
+    const weightSum=weights?Object.values(weights).reduce((s,v)=>s+(Number(v)||0),0):0;
+    // The same goes for Size where the slot's own weights read it as toughness (the Tank slots).
+    const fit=clamp(storedFit+(weightSum&&weights.acc?(acc-a('acc'))*weights.acc/weightSum:0)
+      +(weightSum&&weights.siz&&row.pos.tank?(frame-a('siz'))*weights.siz/weightSum:0),1,165);
+    // Fight rule 7 (2026-11-29): delivery. How fast a blow arrives is weapon or power skill, not footspeed:
+    // documented proficiency, a reviewed melee signature or a power sets the same floor under the speed and
+    // reflexes that go into striking power, and under the Speed that decides who acts first and whether the
+    // blow outpaces its target. Evasion (being hit) still reads the stored Agility and Reflexes.
+    const deliver=rulesOn?Math.max(aim,powerStrike):0;
+    const dSpd=Math.max(a('spd'),deliver),dRef=Math.max(a('ref'),deliver);
+    const power=.44*strikeStr+.18*acc+.16*dSpd+.12*dRef+.10*a('iq');
+    const armor=.34*a('end')+.21*frame+.23*a('str')+.13*a('ref')+.09*a('agi');
     // Rating/fit already account for signature team support, selected variants,
     // ToonForce/MuppetForce and registered exceptional-power bonuses.
-    const attack=9+.31*power+.32*fit+.10*a('spd');
+    const attack=9+.31*power+.32*fit+.10*dSpd;
     const c=row.cand;
     const ability=abilityFor(c);
     const apexRank=apexRankOf(c,ability);
@@ -199,39 +334,51 @@
     // High-order magic/reality/cosmic entities bring limited protective power
     // even when their human/child physical stats are unexceptional. This is a
     // depleted gameplay ward, not an assertion of literal invulnerability.
+    // Version 2 (2026-11-27): tier-4+ psychic power (Omega-level telekinesis or telepathy) is as
+    // high-order as tier-4 elemental power, so it brings the same finite ward and damage floor.
     const wardHp=ability&&ability.tier>=4&&
-      ['reality','cosmic','magic','elemental'].includes(ability.domain)
+      ['reality','cosmic','magic','elemental','psychic'].includes(ability.domain)
       ?Math.round(26*ability.tier):0;
     const armorHp=ability?.armorHp||0;
+    // Worn armour named in the research record turns a share of physical blows where no individual kit does.
     const armorPhysicalGuard=ability?.armorPhysicalGuard||0;
+    const wornArmor=rulesOn&&research?.armor?research.armor.guard:0;
     // A documented power shield: a separate, depleting barrier (see brawlShieldOf).
-    const shield=shieldFor(c);
+    // An individual V1 shield entry wins; otherwise the barrier named in the research record.
+    const shield=shieldFor(c)||research?.shield||null;
     const maxHp=Math.round(130+1.30*a('end')+.62*a('str')+
-      .58*a('siz')+.24*fit+(tank?64:0)+wardHp+Math.max(apexHp,intrinsicHp)+armorHp);
+      .58*frame+.24*fit+(tank?64:0)+wardHp+Math.max(apexHp,intrinsicHp)+armorHp+.62*overflow);
     // A physical combat tier is distinct from magic/reality technique tiers.
     // This reduces conventional blows against opponents with established
     // extreme bodies without accidentally ranking all cosmic spells as fists.
     // Tier 3 is an extreme, beyond-human body. A character the game classifies as having an
     // ordinary human body ('No Powers Allowed' trait) tops out at tier 2 however strong they
     // are for a human: an athlete's or warrior's 95 Strength is not invulnerable physiology.
-    const ordinaryBody=hasOrdinaryBody(row.cand);
-    const physicalTier=a('str')>=90&&a('end')>=85&&!ordinaryBody?3:
-      a('str')>=75&&a('end')>=70?2:1;
-    let toon=null,muppet=null;
-    if(typeof toonForceOf==='function')toon=toonForceOf(c);
-    if(typeof muppetForceOf==='function')muppet=muppetForceOf(c);
+    // (Version 2 reads the body tier from documented durability: see fight rule 6 above.)
+    // An extreme body guards one tier above the scale; a body that is both extreme (or strong above the
+    // scale) and super-strong also strikes there, so such bodies can still hurt each other.
+    const guardTier=dur===3?4:physicalTier;
+    const strikeTier=physicalTier+(bodyRule&&physicalTier===3&&a('str')>=90&&(dur===3||overflow>0)?1:0);
+    // Anticipation named in the record: a fighter who reads the blow before it lands is harder to hit.
+    const dodge=rulesOn&&research?.evasion?research.evasion.dodge:0;
     // Do not translate tank resilience / defensive ToonForce fit into strike
     // damage. Speed remains useful in initiative, accuracy and evasion.
     const credibility=offensiveCredibility(c);
     const attackFit=toon?Math.min(fit,99*credibility):fit;
-    const strike=toon?9+.31*power+.32*attackFit+.10*a('spd')*credibility:attack;
+    const strike=toon?9+.31*power+.32*attackFit+.10*dSpd*credibility:attack;
     const offenseScale=toon?.dimensions?(.65+.35*credibility):1;
     return {
       id:c.id,name:c.n,position:row.pos.id,side,tank,
       shield,shieldHp:shield?shield.pool:0,shieldAbsorbed:0,
-      ability,tactics:tacticsFor(c),physicalTier,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
+      prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
+      women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
+      ability,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
-      accuracy:a('acc'),focus:a('iq'),speed:a('spd'),reflex:a('ref'),agility:a('agi'),
+      accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
+      will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
+      counters:rulesOn&&research?.counters?research.counters:[],parry:rulesOn&&proficiency?proficiency.parry||0:0,
+      gapSkill:rulesOn&&proficiency?proficiency.gap||0:0,wornArmor,meleeSigTier:meleeSig?meleeSig.tier:0,aim,overflow,finishers:0,rulesOn,
       toon,muppet,skillDomain:transferApi?.combatTransfer?.(c)?.domain||'combat',
       dmg:0,abs:0,mit:0,overkill:0,kos:0,attacks:0,hits:0,
       powerUses:0,powerDmg:0,wear:0,roundsAlive:0,receivedHits:0,koRound:0,
@@ -259,6 +406,16 @@
     for(let i=0;i<targets.length;i++){roll-=weights[i];if(roll<0)return targets[i];}
     return targets[targets.length-1];
   }
+  // A fixed private stream for the form probes (mulberry32), so the game's own dice are untouched.
+  const FORM_PROBE_SEEDS=[0x2545f491,0x6c8e9cf5];
+  const probeRng=seed=>{let t=seed>>>0;return()=>{t=(t+0x6d2b79f5)>>>0;let x=Math.imul(t^(t>>>15),1|t);x^=x+Math.imul(x^(x>>>7),61|x);return((x^(x>>>14))>>>0)/4294967296;};};
+  // Log spread of an even fight's form draw, and the probe margin at which it fades to none.
+  // Calibrated in docs/option-c/FIGHT_RULES.md.
+  const FORM_SPREAD=.6,FORM_FADE=.6;
+  // Fight rule 6: what an extreme body turns of a lesser body's blow, beyond the ordinary step per tier.
+  const GAP_EXTREME=0,GAP_CAP_EXTREME=.45;
+  const AVERAGE_BUILD=70,STRENGTH_BEHIND_SKILL=.4,PROPHECY_DOUBT=.75,TOON_STRIKE=.9;
+  const formSpread=()=>FORM_SPREAD,formFade=()=>FORM_FADE;
   function resolveBrawlCombat(A,B,effectiveRatings,rng,options={}) {
     const teams=[A,B];
     const fighters=teams.map((t,i)=>active(t).map(row=>fighter(row,i)));
@@ -268,6 +425,26 @@
     if(!fighters[0].length||!fighters[1].length)
       throw new Error('Battle Royale requires fighters on both teams');
     if(typeof rng!=='function')throw new Error('Battle Royale requires a seeded RNG');
+    // Version 2: form on the day (docs/option-c/FIGHT_RULES.md, rule 5). Each fighter's damage for this
+    // fight is scaled once by a draw centred on 1, so near-equals split their fights and upsets happen.
+    // The size of the swing follows how close the fight is: two private probe fights with no form, on
+    // their own fixed random stream (never the game's), measure the margin; a mismatch gets almost none.
+    // Drawn only while the research switch is on.
+    if(!options.probe&&fighters.some(team=>team.some(f=>f.rulesOn))){
+      let margin=0;
+      for(const seed of FORM_PROBE_SEEDS){
+        const r=resolveBrawlCombat(A,B,effectiveRatings,probeRng(seed),{probe:true});
+        margin+=r.probeMargin/FORM_PROBE_SEEDS.length;
+      }
+      // Full swing for an even fight, none once one side would finish with 60% more of its health left.
+      const closeness=clamp(1-Math.abs(margin)/formFade(),0,1);
+      const spread=formSpread()*closeness;
+      for(const team of fighters)for(const f of team){
+        const z=(rng()+rng()+rng()-1.5)*2;
+        f.form=Math.exp(spread*z);
+        f.formSpread=spread;
+      }
+    }
     const support=teams.map((t,i)=>{
       const base=Number(t.rating)||70;
       const effective=Number(effectiveRatings?.[i]);
@@ -294,8 +471,45 @@
       if(targeting==='intercept'&&!storyGuard)storyGuard=beat;
       if(ko)storyKOs.push(beat);
     };
+    // Rule 8: the healer on each side's bench, if the reviewed index names one. No dice are used.
+    const supports=teams.map(t=>{
+      if(!fightRulesOn())return null;
+      const row=(t?.rows||[]).find(r=>r.cand&&r.pos&&r.pos.bench);
+      const kind=row?supportOf(row.cand):null;
+      return kind?{kind,name:row.cand.n,will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
+    });
+    const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
     let round=0,attacks=0;
     for(round=1;round<=90;round++) {
+      if(round>=MEDIC_FIRST_ROUND&&(round-MEDIC_FIRST_ROUND)%MEDIC_EVERY===0)for(let side=0;side<2;side++){
+        const medic=medics[side];
+        if(!medic)continue;
+        const hurt=fighters[side].filter(f=>f.hp>0&&f.hp<f.maxHp).sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp||byIdentity(a,b))[0];
+        if(!hurt)continue;
+        const amount=Math.min(hurt.maxHp-hurt.hp,Math.max(1,Math.round(hurt.maxHp*MEDIC_SHARE)));
+        hurt.hp+=amount;hurt.healed=(hurt.healed||0)+amount;medic.healed+=amount;medic.uses++;
+        log({round,type:'heal',side,fighter:hurt.id,by:medic.name,amount,hp:hurt.hp});
+      }
+      for(let side=0;side<2;side++){
+        const sup=supports[side];
+        if(!sup)continue;
+        if(sup.kind==='shielding'&&round>=SUPPORT.shieldFirst&&(round-SUPPORT.shieldFirst)%SUPPORT.shieldEvery===0){
+          const ally=fighters[side].filter(f=>f.hp>0&&f.shieldHp<SUPPORT.shieldCap).sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp||byIdentity(a,b))[0];
+          if(ally){
+            const add=Math.min(SUPPORT.shieldPool,SUPPORT.shieldCap-ally.shieldHp);
+            if(!ally.shield)ally.shield={kind:'ally barrier',pool:0,share:.6,blocks:'all',source:'',origin:'support'};
+            ally.shieldHp+=add;sup.shielded+=add;sup.uses++;
+            log({round,type:'shield',side,fighter:ally.id,by:sup.name,amount:add});
+          }
+        }
+        if(sup.kind==='control'&&round>=SUPPORT.controlFirst&&(round-SUPPORT.controlFirst)%SUPPORT.controlEvery===0){
+          // The most dangerous enemy loses its next action, unless it has no mind to take, guards its mind,
+          // or holds a combat rank (Mantis held Thanos in Infinity War; nobody holds Galactus).
+          const foe=fighters[1-side].filter(f=>f.hp>0&&!f.machine&&!f.guard.includes('psychic')&&!combatRank(f))
+            .sort((a,b)=>b.attack-a.attack||byIdentity(a,b))[0];
+          if(foe){foe.heldRound=round;sup.held++;sup.uses++;log({round,type:'held',side,fighter:foe.id,by:sup.name});}
+        }
+      }
       const alive=fighters.flatMap(team=>team.filter(f=>f.hp>0).sort(byIdentity));
       for(const f of alive){
         f.roundsAlive++;
@@ -310,7 +524,7 @@
         }
       }
       const ordered=alive.map(f=>({
-        f,initiative:.57*f.speed+.43*f.reflex+18*rng()
+        f,initiative:.57*f.strikeSpeed+.43*f.reflex+18*rng()
       })).sort((a,b)=>b.initiative-a.initiative);
       const fatigue=round>17?1+Math.min(3,(round-17)*.13):1;
       const overrides=formation?formationOverrides(fighters,round):null;
@@ -320,6 +534,7 @@
         .map(x=>({...x,action:1})));
       for(const {f,action=0} of actions) {
         if(f.hp<=0)continue;
+        if(f.heldRound===round){f.heldRound=0;continue;}
         // The intrinsic second action is Apex parity; it is not taken when every opponent left
         // is an unranked high-order peer.
         if(action&&!f.apexRank&&fighters[1-f.side].every(o=>o.hp<=0||unrankedHighOrderPeer(f,o)))continue;
@@ -354,11 +569,30 @@
         f.attacks++;attacks++;
         if(signature)f.powerUses++;
         let hitChance=clamp(.79+.0014*(f.accuracy-target.reflex)+
-          .0011*(f.speed-target.agility),.53,.97);
+          .0011*(f.strikeSpeed-target.agility),.53,.97);
         // Reality alteration, spellcasting and psionic force are not hand-eye marksmanship.
         if(signature&&['reality','cosmic','magic','psychic'].includes(p.domain))
           hitChance=Math.max(hitChance,clamp(.78+.025*(p.tier-3)+
             .0005*(f.focus-target.reflex),.66,.94));
+        // A bodily blow: a plain attack by someone who strikes with the body, or a physical signature.
+        // A trained fighter parries and slips such blows, and worn armour turns a share of them, but
+        // neither does much against a beyond-human body that outclasses the defender's.
+        const bodily=signature?['melee','toxin','tech','physical'].includes(p.domain):!f.powerStrike;
+        const strikerTier=signature&&f.meleeSigTier?Math.max(f.strikeTier,Math.min(3,f.meleeSigTier-1)):f.strikeTier;
+        // Fight rule 9: a prophecy's exceptions strike past the protection that puts its holder's body beyond reach.
+        const doomed=!!target.prophecy&&(target.prophecy.traits.includes('women')&&f.women||target.prophecy.archetypes.includes(f.archetype));
+        const tGuard=doomed?Math.min(target.guardTier,2):target.guardTier;
+        // Fight rule 10: a documented result between these two exact identities.
+        const duel=f.rulesOn?fateApi()?.duelOf(f.researchId,target.researchId)||null:null;
+        const outclass=strikerTier>=3?Math.max(0,strikerTier-tGuard):0; // only an extreme body outclasses gear
+        const gearScale=!bodily||outclass>=2?0:outclass===1?.5:1;
+        // Cartoon body manipulation is as hard to parry as it is to out-muscle (the same bypass as the gap below).
+        const toonBypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
+        if(target.parry&&gearScale)hitChance=Math.max(.53,hitChance-target.parry*gearScale*(1-toonBypass));
+        // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
+        const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
+        if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
+        if(supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
         f.hitChanceSum+=hitChance;
         if(rng()>hitChance){
           log({round,type:'miss',attacker:f.id,side:f.side,target:target.id,
@@ -366,13 +600,35 @@
           continue;
         }
         f.hits++;
+        // Version 2: a landed overcome power, or a named counter on its cadence, can end this opponent's
+        // fight outright. Each is rolled only where the reviewed data provides it.
+        let finisher='',finisherMove='';
+        if(signature&&p.overcome){
+          const chance=overcomeChance(f,target,p,!!duel?.proven);
+          if(chance>0&&rng()<chance)finisher=p.overcome;
+        }
+        if(!finisher&&action===0&&f.counters.length&&(round-1)%3===0){
+          const counter=f.counters.find(x=>x.targets.includes(target.researchId)&&!(x.kind==='break'&&target.broken));
+          if(counter&&rng()<counter.chance){
+            if(counter.kind==='break'){
+              // The thing that put the body beyond reach is gone for the rest of the fight.
+              target.broken=counter.name;target.guardTier=Math.min(target.guardTier,2);target.physicalTier=Math.min(target.physicalTier,2);target.wardHp=0;
+              log({round,type:'break',attacker:f.id,side:f.side,target:target.id,counter:counter.name});
+            }else{finisher=(counter.verb||'driven off by')+' the '+counter.name;finisherMove=counter.name;}
+          }
+        }
         // Exceptional reality/cosmic abilities should not be reduced to
         // their owner's conventional punch strength (e.g. Franklin Richards).
         // Only reviewed, cooldown-limited signature events receive this floor.
+        // Form scales what gets through the defences, not the raw blow, so a flat defence (a cartoon's
+        // resilience) keeps its weight. A good day does not make a bodily blow hurt a tougher body more.
+        // (Since rule 6 this holds against an extreme or beyond-human body; skill has good days against a
+        // tougher human-range body.)
+        const form=bodily&&tGuard>=3&&tGuard>strikerTier?Math.min(1,f.form||1):(f.form||1);
         const rolled=f.attack*(f.tank?1.02:1.14)*support[f.side]*
           (.83+.34*rng())*fatigue*(action?.82:1)*(signature?(1+.19+.06*p.tier):1);
         const elevated=signature&&p.tier>=4&&
-          ['reality','cosmic','magic','elemental'].includes(p.domain);
+          ['reality','cosmic','magic','elemental','psychic'].includes(p.domain);
         const floor=elevated?(30+14*p.tier)*support[f.side]*fatigue:0;
         let raw=Math.max(1,Math.round(Math.max(rolled,floor)));
         const domain=signature?p.domain:'physical';
@@ -382,20 +638,23 @@
         // Keep the established defense against conventional empowered strikes,
         // but never halve a cosmic peer's offense merely because it is a form.
         block+=raw*interaction.baselineGuard;
-        if(signature&&target.ability?.guard?.includes(domain))block+=raw*.13;
-        if(signature&&target.ability?.weakTo?.includes(domain))block-=raw*.12;
+        if(signature&&target.guard.includes(domain))block+=raw*.13;
+        if(signature&&target.weakTo.includes(domain))block-=raw*.12;
         // A non-superhuman punch or gadget does not routinely punch through
         // invulnerable physiology. Toon physics uses its own resilience model.
         // Signature reality/cosmic/magic attacks bypass the *physical* gap;
         // their own specific domain guards still apply above.
         const physicalAttack=!signature||['melee','toxin','tech','physical'].includes(domain);
         if(physicalAttack){
-          block+=raw*target.armorPhysicalGuard;
-          const gap=Math.max(0,target.physicalTier-f.physicalTier);
+          block+=raw*Math.max(target.armorPhysicalGuard,target.wornArmor*gearScale);
+          // A reviewed melee signature strikes above its owner's stored body. Skill works around a
+          // tougher human-range body, not an extreme one.
+          // (Rule 6: skill works around a stronger human body, not documented superhuman durability.)
+          const gap=Math.max(0,tGuard-strikerTier)*(tGuard<3&&!(target.durability&&target.durability.rank>=2)?1-f.gapSkill:1);
           // Cartoon body manipulation mitigates a strength mismatch, but
           // merely surviving slapstick does not erase it.
           const bypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
-          block+=raw*Math.min(.32,.11*gap)*(1-bypass);
+          block+=raw*Math.min(tGuard>3?GAP_CAP_EXTREME:.32,.11*gap+(tGuard>3&&gap>0?GAP_EXTREME:0))*(1-bypass);
         }
         if(combatRank(target)&&!combatRank(f)&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
           // Standard weapons and punches struggle against empowered forms,
@@ -410,11 +669,23 @@
           block+=raw*.10; // delivery to extreme physiologies is less reliable
         let prevented=Math.min(raw-1,Math.max(0,Math.round(block)));
         // A power shield takes a share of what gets through until its pool is spent.
-        if(target.shieldHp>0&&(target.shield.blocks!=='powers'||signature)){
+        if(finisher)prevented=0;
+        if(!finisher&&target.shieldHp>0&&(target.shield.blocks!=='powers'||signature)){
           const caught=Math.min(target.shieldHp,raw-1-prevented,Math.round((raw-prevented)*target.shield.share));
           if(caught>0){target.shieldHp-=caught;target.shieldAbsorbed+=caught;prevented+=caught;}
         }
-        const incoming=Math.max(1,raw-prevented);
+        // A prophecy's holder falters before its doom ("as if in sudden doubt", The Return of the King).
+        const doubt=!!f.prophecy&&(f.prophecy.traits.includes('women')&&target.women||f.prophecy.archetypes.includes(target.archetype))?PROPHECY_DOUBT:1;
+        const analysis=supports[f.side]?.kind==='analysis'?SUPPORT.analysis:1;
+        let incoming=finisher?Math.max(target.hp,1):Math.max(1,Math.round((raw-prevented)*form*doubt*analysis*(duel?duel.edge:1)));
+        // Fight rule 9: a protection turns a share of one named enemy's blows back on that enemy.
+        let rebound=0;
+        // Only the enemy's curses and powers rebound, not every blow (the 1981 and 1998 curses).
+        if(!finisher&&!bodily&&target.protection&&target.protection.against.includes(f.researchId)){
+          rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
+        }
+        if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
+        if(finisher)f.finishers++;
         const dealt=Math.min(target.hp,incoming);
         target.hp-=dealt;
         f.dmg+=incoming;
@@ -425,15 +696,27 @@
         target.receivedHits++;
         const t=f.targets[target.id]||(f.targets[target.id]={name:target.name,hits:0,dmg:0});
         t.hits++;t.dmg+=incoming;
+        // Extraction: once a fight, the side's Reinforcement pulls a fallen ally out and back in.
+        const ext=supports[target.side];
+        if(target.hp===0&&ext&&ext.kind==='extraction'&&!ext.extracted){
+          ext.extracted=target.name;ext.uses++;target.hp=Math.max(1,Math.round(target.maxHp*SUPPORT.extractShare));
+          log({round,type:'extract',side:target.side,fighter:target.id,by:ext.name,hp:target.hp});
+        }
         if(target.hp===0){
           f.kos++;
+          options.army?.defeat(target.side,target.id);
           target.koRound=round;
           target.koBy=f.name;
         }
+        if(rebound>0){
+          f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
+          if(f.hp===0){options.army?.defeat(f.side,f.id);target.kos++;f.koRound=round;f.koBy=target.name;}
+          log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
+        }
         log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,
-          move:signature?p.move:'Standard attack',targeting,domain,raw,prevented,
+          move:finisherMove||(signature?p.move:'Standard attack'),targeting,domain,raw,prevented,
           counterMultiplier:interaction.counterMultiplier,baselineGuard:interaction.baselineGuard,
-          peerSignature:interaction.peerSignature,
+          peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),
           incoming,absorbed:dealt,overkill:incoming-dealt,hp:target.hp,ko:target.hp===0});
       }
       if(!fighters[0].some(f=>f.hp>0)||!fighters[1].some(f=>f.hp>0))break;
@@ -441,6 +724,8 @@
     const sideSummary=side=>{
       const list=fighters[side];
       return {
+        ...(supports[side]?{support:{kind:supports[side].kind,by:supports[side].name,uses:supports[side].uses,
+          ...(supports[side].kind==='healing'?{healed:supports[side].healed}:supports[side].kind==='shielding'?{shielded:supports[side].shielded}:supports[side].kind==='extraction'?{extracted:supports[side].extracted}:supports[side].kind==='control'?{held:supports[side].held}:{})}}:{}),
         damage:list.reduce((s,f)=>s+f.dmg,0),
         absorbed:list.reduce((s,f)=>s+f.abs,0),
         mitigated:list.reduce((s,f)=>s+f.mit,0),
@@ -456,6 +741,10 @@
           powerUses:f.powerUses,powerDmg:f.powerDmg,powerMove:f.ability?.move||'',
           physicalTier:f.physicalTier,ordinaryBody:f.ordinaryBody,wardHp:f.wardHp,armorHp:f.armorHp,armorPhysicalGuard:f.armorPhysicalGuard,
           shieldKind:f.shield?.kind||'',shieldMax:f.shield?.pool||0,shieldAbsorbed:f.shieldAbsorbed,shieldSource:f.shield?.source||'',
+          // Version 2 fight-rule fields are reported only while the rules are on, so a switched-off
+          // report is byte-identical to Version 1's.
+          ...(f.rulesOn?{rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
+          proficiency:f.proficiency?.level||'',proficiencyTechnique:f.proficiency?.technique||'',powerStrike:f.powerStrike||0,weakTo:f.weakTo.slice(),guard:f.guard.slice(),
           apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',
           powerLimit:f.ability?.limit||'',powerContinuity:f.ability?.continuity||'',
@@ -473,12 +762,21 @@
         sides[loser].kos===0?'flawless':sides[winner].survivors===1?'last one standing':''],
       sides
     };
+    if(options.probe){
+      // Share of health left on each side; positive when side 0 comes out ahead.
+      const left=side=>fighters[side].reduce((t,f)=>t+f.hp,0)/Math.max(1,fighters[side].reduce((t,f)=>t+f.maxHp,0));
+      return {winner,probeMargin:left(0)-left(1)};
+    }
     result.storyEvents=[...new Map([...storyFirst,...storyBig,...storyPower,storyGuard,...storyKOs]
       .filter(Boolean).map(e=>[e.seq,e])).values()].sort((a,b)=>a.seq-b.seq);
     if(events)result.events=events;
     return result;
   }
-  const api={resolveBrawlCombat,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
+  // apexRankOf is exported read-only so the Option C shadow evaluator reports the
+  // SAME Apex/Empowered ranks this engine applies, instead of keeping a second list.
+  // supportOf (fight rule 8) is exported read-only for the same reason: the evaluator reports the engine's own reading.
+  const supportKindOf=c=>fightRulesOn()?supportOf(c):null;
+  const api={resolveBrawlCombat,supportKindOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
   if(root)root.DA_BRAWL_COMBAT=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

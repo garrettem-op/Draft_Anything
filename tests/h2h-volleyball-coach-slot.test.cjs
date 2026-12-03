@@ -40,7 +40,7 @@ test('other sports and standard view preserve existing coach sideline order',()=
  }
 });
 test('H2H caller passes coach-first only for volleyball and uses local scroll on mobile',()=>{
- assert.match(html,/variantSlots:eligibleSlots,coachFirst:d\.sport==='volleyball'/);
+ assert.match(html,/variantSlots:eligibleSlots,variantShakeSlot:[^,]+,coachFirst:d\.sport==='volleyball'/);
  assert.match(html,/html\.draft-active \.h2h-main-court\{[^}]*overflow-y:auto/);
  assert.match(html,/html\.draft-active \.h2h-opponent-rail\{[^}]*overflow-y:auto/);
  assert.match(html,/\.h2h-main-court \.h2h-coach-first \.side-node\{/);

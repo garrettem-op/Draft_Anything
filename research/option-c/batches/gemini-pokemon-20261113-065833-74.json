@@ -1,0 +1,851 @@
+{
+  "batchId": "Gemini V2 research pokemon 20261113-065833 #74",
+  "schemaVersion": 1,
+  "pool": "pokemon",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "pokemon:Meowth|Alolan Meowth",
+      "continuity": "Pokémon games and anime (including Pokémon Ultra Sun and Ultra Moon, Pokémon Sun and Moon)",
+      "summary": "Alolan Meowth is a regional variant of Meowth that is a Dark-type. It fights with cunning, scratch attacks, and bite maneuvers, displaying a selfish and sly personality.",
+      "offense": {
+        "domains": [
+          "physical",
+          "dark"
+        ],
+        "techniques": [
+          "Scratch",
+          "Bite",
+          "Dark Pulse"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Agility",
+          "Evasion",
+          "Evade"
+        ]
+      },
+      "weaknesses": [
+        "Fighting-type attacks",
+        "Bug-type attacks",
+        "Fairy-type attacks",
+        "Fighting-type moves",
+        "Bug-type moves",
+        "Fairy-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon Sun and Moon (anime)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Pokémon Ultra Sun and Ultra Moon",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Quadrupedal running",
+        "Walking",
+        "Running"
+      ],
+      "limitations": [
+        "Vulnerable to common special fighting and bug attacks",
+        "Physical frailness compared to fully evolved Pokémon"
+      ],
+      "formDifferences": "Changes type from Normal to Dark, alters coloration to a purplish-gray, and shifts personality traits to be more sly and snobby.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Meowth",
+          "supports": "Basic characteristics and regional variants of Meowth."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)",
+          "supports": "Alolan Meowth details, typing, and abilities."
+        }
+      ],
+      "unknowns": [
+        "Exact battle scaling relative to standard Meowth outside of type matchups",
+        "Exact wild temperament variations across different regions",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Alolan Meowth is a Dark-type Pokémon that relies on cunning, scratching attacks, and bite techniques rather than raw physical strength."
+    },
+    {
+      "id": "pokemon:Meowth|Galarian Meowth",
+      "continuity": "Pokémon games and anime (including Pokémon Sword and Shield)",
+      "summary": "Galarian Meowth is a Steel-type regional variant featuring a dense beard of iron hair and hardened claws. It dives headfirst into melee combat with tough metal-based strikes.",
+      "offense": {
+        "domains": [
+          "physical",
+          "steel"
+        ],
+        "techniques": [
+          "Metal Claw",
+          "Iron Head",
+          "Scratch"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Steel-type body resistance",
+          "Dense iron beard armor",
+          "Steel body durability"
+        ]
+      },
+      "weaknesses": [
+        "Fire-type attacks",
+        "Fighting-type attacks",
+        "Ground-type attacks",
+        "Fire-type moves",
+        "Fighting-type moves",
+        "Ground-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon Sword and Shield",
+          "kind": "sequel"
+        }
+      ],
+      "mobility": [
+        "Ground movement",
+        "Walking"
+      ],
+      "limitations": [
+        "Slow relative to agile opponents due to heavy iron coat",
+        "Slow speed relative to standard Meowth forms"
+      ],
+      "formDifferences": "Changes type from Normal to Steel, adds a prominent iron beard, and increases physical defense significantly.",
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)",
+          "supports": "Galarian Meowth typing, abilities, and steel attributes."
+        }
+      ],
+      "unknowns": [
+        "Full potential of its iron beard in extended combat",
+        "Origin of the iron-like hardening in its hair",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Galarian Meowth is a Steel-type Pokémon characterized by a dense beard of hair and fierce claw-based attacks."
+    },
+    {
+      "id": "pokemon:Meowth|Gigantamax Meowth",
+      "continuity": "Pokémon games and anime (including Pokémon Sword and Shield)",
+      "summary": "Gigantamax Meowth grows to a massive, elongated body height capable of using exclusive G-Max moves to hurl gold coins and cause chaos.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "normal"
+        ],
+        "techniques": [
+          "G-Max Gold Rush",
+          "Mega Punch",
+          "Mega Kick"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Massive HP pool typical of Gigantamax forms",
+          "Massive HP pool due to Dynamax energy"
+        ]
+      },
+      "weaknesses": [
+        "Fighting-type attacks",
+        "Time limit of the Gigantamax transformation",
+        "Fighting-type moves",
+        "Time limit of the Dynamax phenomenon"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon Sword and Shield",
+          "kind": "sequel"
+        }
+      ],
+      "mobility": [
+        "Giant leaping",
+        "Stationary colossal posture",
+        "Stretching body movement"
+      ],
+      "limitations": [
+        "Transformation wears off after a short duration in battle",
+        "Effect wears off automatically after three turns"
+      ],
+      "formDifferences": "Enlarges the body to an immense skyscraper-like length and grants access to G-Max Gold Rush.",
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)",
+          "supports": "Gigantamax Meowth size, G-Max Gold Rush, and transformation mechanics."
+        }
+      ],
+      "unknowns": [
+        "Behavior outside of Dynamax energy hotspots",
+        "The precise mechanics of how Dynamax energy alters its coin physiology",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "conditional": [
+        {
+          "ability": "Gigantamax form and G-Max Gold Rush",
+          "dependsOn": "Dynamax energy in specific battle locations",
+          "source": 0,
+          "depiction": "Pokémon Sword and Shield"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "giant-sized",
+          "claim": "Grows to an elongated skyscraper height through the Gigantamax phenomenon.",
+          "source": 0
+        },
+        {
+          "tag": "size-change",
+          "claim": "Transforms into a massive giant temporarily during battle via Dynamax band energy.",
+          "source": 0
+        }
+      ],
+      "earlierSummary": "Gigantamax Meowth grows to an immense elongated size and uses special G-Max moves to scatter gold coins and paralyze opponents."
+    },
+    {
+      "id": "pokemon:Metapod",
+      "continuity": "Pokémon games and anime (including Pokémon Red and Blue)",
+      "summary": "Metapod is a cocoon Pokémon that relies almost exclusively on hardening its outer shell to endure incoming damage while waiting for its eventual evolution.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Tackle",
+          "String Shot"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Harden (drastically boosts shell durability)",
+          "Harden technique to raise physical defense"
+        ]
+      },
+      "weaknesses": [
+        "Fire-type attacks",
+        "Flying-type attacks",
+        "Rock-type attacks",
+        "Fire-type moves",
+        "Flying-type moves",
+        "Rock-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon Red and Blue",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Immobile cocoon",
+        "None beyond minor shifting"
+      ],
+      "limitations": [
+        "Almost completely immobile; cannot evade attacks",
+        "Almost entirely immobile except for slight twitching"
+      ],
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Metapod_(Pok%C3%A9mon)",
+          "supports": "Metapod moveset, Harden ability, and defensive lifestyle."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Metapod evolves into Butterfree which can fly, but as Metapod it remains stationary.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Ability to deal damage against opponents with high physical defense",
+        "Internal cellular transformation processes during shell phase",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Metapod is a cocoon Pokémon that relies on hardening its outer shell to endure incoming attacks while waiting to evolve."
+    },
+    {
+      "id": "pokemon:Mew",
+      "continuity": "Pokémon games and anime (including Pokémon Red and Blue)",
+      "summary": "Mew is a legendary psychic Pokémon containing the genetic code of all Pokémon. It utilizes complete versatility in move learning, invisibility, and free flight to outmaneuver foes.",
+      "offense": {
+        "domains": [
+          "psychic",
+          "energy",
+          "magic",
+          "physical"
+        ],
+        "techniques": [
+          "Transform",
+          "Psychic",
+          "Aura Sphere",
+          "Any learnable move"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Invisibility",
+          "Psychic barriers",
+          "Flight evasion",
+          "Force fields",
+          "Teleportation"
+        ]
+      },
+      "weaknesses": [
+        "Dark-type attacks",
+        "Ghost-type attacks",
+        "Bug-type attacks",
+        "Bug-type moves",
+        "Ghost-type moves",
+        "Dark-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon: The First Movie",
+          "kind": "sequel"
+        },
+        {
+          "title": "Pokémon Red and Blue",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Natural flight",
+        "Teleportation"
+      ],
+      "limitations": [
+        "Playful demeanor can lead to holding back in serious conflicts",
+        "Relies on versatility rather than overwhelming specialized power"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
+          "supports": "Mew's status as a legendary psychic Pokémon containing all genetic codes."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mew_(Pok%C3%A9mon)",
+          "supports": "Mew's moveset, invisibility, and flying capabilities."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Mew flies freely through the air using psychic power.",
+          "source": 1
+        },
+        {
+          "tag": "invisibility",
+          "claim": "Mew can turn completely invisible to avoid detection.",
+          "source": 1
+        },
+        {
+          "tag": "psychic",
+          "claim": "Mew possesses powerful innate psychic abilities.",
+          "source": 1
+        },
+        {
+          "tag": "self-teleport",
+          "claim": "Teleports across vast distances instantly.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Exact upper limit of its power when fully enraged",
+        "Full genetic relationship to other Pokémon species",
+        "Unsupported by cited source (term check, 1/4 key terms found): natural-flight: Floats and flies freely through the air without wings.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats pass 2026-11-29 (Claude, project lead): feats added from the cited issues, films and games; not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Mew is a legendary psychic Pokémon capable of learning any move, turning invisible, and traveling freely through the air.",
+      "feats": [
+        {
+          "claim": "Matched Mewtwo blow for blow on New Island, neither able to overcome the other.",
+          "citation": "Pokémon: The First Movie (1998)",
+          "source": 0,
+          "depiction": "Pokémon: The First Movie"
+        }
+      ]
+    },
+    {
+      "id": "pokemon:Mewtwo",
+      "continuity": "Pokémon games and anime (including Pokémon Red and Blue)",
+      "summary": "Mewtwo is an engineered psychic mastermind possessing overwhelming telekinesis, devastating energy blasts, and high-speed flight capabilities.",
+      "offense": {
+        "domains": [
+          "psychic",
+          "energy"
+        ],
+        "techniques": [
+          "Shadow Ball",
+          "Psychic",
+          "Psystrike",
+          "Barrier",
+          "Aura Sphere"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Psychic shields",
+          "Reflect",
+          "Light Screen",
+          "Psychic barriers",
+          "Telekinetic deflection"
+        ]
+      },
+      "weaknesses": [
+        "Bug-type attacks",
+        "Ghost-type attacks",
+        "Dark-type attacks",
+        "Bug-type moves",
+        "Ghost-type moves",
+        "Dark-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon: The First Movie",
+          "kind": "sequel"
+        },
+        {
+          "title": "Pokémon Red and Blue",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Natural flight",
+        "Teleportation"
+      ],
+      "limitations": [
+        "Vulnerable to surprise attacks when concentrating heavy psychic power",
+        "Vulnerable to surprise attacks when concentrating power"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mewtwo",
+          "supports": "Mewtwo origin as a genetically engineered psychic Pokémon."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)",
+          "supports": "Mewtwo base stats, psychic abilities, and signature moves."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Mewtwo levitates and flies at high speeds using psychic power.",
+          "source": 1
+        },
+        {
+          "tag": "psychic",
+          "claim": "Mastery of high-tier psychic attacks and telekinesis.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Limits of its telekinetic lifting capacity in unstructured environments",
+        "Limits of its genetic enhancement ceiling",
+        "Unsupported by cited source (term check, 2/6 key terms found): telekinesis: Lifts and hurls massive objects and opponents with the mind.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Mewtwo is a genetically engineered psychic powerhouse capable of devastating energy blasts, telekinesis, and flight."
+    },
+    {
+      "id": "pokemon:Mewtwo|Mega Mewtwo X",
+      "continuity": "Pokémon games and anime (including Pokémon X and Y)",
+      "summary": "Mega Mewtwo X is a towering psychic and fighting form that trades special attack focus for immense physical muscle and crushing striking power.",
+      "offense": {
+        "domains": [
+          "psychic",
+          "physical",
+          "fighting"
+        ],
+        "techniques": [
+          "Drain Punch",
+          "Zen Headbutt",
+          "Psystrike",
+          "Psychic"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Enhanced physical durability",
+          "Psychic shielding",
+          "Enhanced physical muscle mass",
+          "Psychic guards"
+        ]
+      },
+      "weaknesses": [
+        "Psychic-type attacks",
+        "Flying-type attacks",
+        "Fairy-type attacks",
+        "Flying-type moves",
+        "Psychic-type moves",
+        "Fairy-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon X and Y",
+          "kind": "sequel"
+        }
+      ],
+      "mobility": [
+        "Natural flight",
+        "Enhanced leaping power"
+      ],
+      "limitations": [
+        "Requires Mega Stone and deep bond or trigger to transform",
+        "Requires active Mega Evolution trigger per battle"
+      ],
+      "formDifferences": "Gains the Fighting secondary type, bulks up significantly in muscle mass, and shifts offense toward devastating physical strikes.",
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)",
+          "supports": "Mega Mewtwo X typing, physical stat boosts, and abilities."
+        }
+      ],
+      "unknowns": [
+        "Duration limits of the Mega Evolution state under extreme duress",
+        "Strain of prolonged Mega Evolution on base biology",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "conditional": [
+        {
+          "ability": "Mega Mewtwo X transformation",
+          "dependsOn": "Mewtwonite X stone and Mega Bracelet resonance",
+          "source": 0,
+          "depiction": "Pokémon X and Y"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Retains levitation and flight capabilities in Mega Form.",
+          "source": 0
+        },
+        {
+          "tag": "psychic",
+          "claim": "Maintains powerful psychic energy alongside physical enhancements.",
+          "source": 0
+        }
+      ],
+      "earlierSummary": "Mega Mewtwo X is a towering psychic and fighting form that trades some special attack for immense physical muscle and striking power."
+    },
+    {
+      "id": "pokemon:Mewtwo|Mega Mewtwo Y",
+      "continuity": "Pokémon games and anime (including Pokémon X and Y)",
+      "summary": "Mega Mewtwo Y is a compact, highly accelerated psychic form focused on overwhelming special attack power and extreme mental speed.",
+      "offense": {
+        "domains": [
+          "psychic",
+          "energy"
+        ],
+        "techniques": [
+          "Psystrike",
+          "Psychic",
+          "Shadow Ball"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "High speed evasion",
+          "Advanced psychic barriers",
+          "Enhanced psychic shields"
+        ]
+      },
+      "weaknesses": [
+        "Bug-type attacks",
+        "Ghost-type attacks",
+        "Dark-type attacks",
+        "Bug-type moves",
+        "Ghost-type moves",
+        "Dark-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon X and Y",
+          "kind": "sequel"
+        }
+      ],
+      "mobility": [
+        "Natural flight",
+        "High speed levitation",
+        "Teleportation"
+      ],
+      "limitations": [
+        "Requires Mewtwonite Y to activate transformation",
+        "Requires Mewtwonite Y and trainer resonance"
+      ],
+      "formDifferences": "Streamlines the body into a smaller form with a tail-like appendage on its head, vastly boosting special attack and psychic projection speed.",
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)",
+          "supports": "Mega Mewtwo Y special attack boosts, appearance, and psychic focus."
+        }
+      ],
+      "unknowns": [
+        "Physical durability compared to base form",
+        "Exact limits of its amplified mental processing speed",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "conditional": [
+        {
+          "ability": "Mega Mewtwo Y transformation",
+          "dependsOn": "Mewtwonite Y stone and Mega Bracelet resonance",
+          "source": 0,
+          "depiction": "Pokémon X and Y"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Hovers and flies effortlessly using amplified psychic power.",
+          "source": 0
+        },
+        {
+          "tag": "psychic",
+          "claim": "Amplified psychic mastery surpassing standard Mewtwo.",
+          "source": 0
+        }
+      ],
+      "earlierSummary": "Mega Mewtwo Y is a compact, highly accelerated psychic form focused on overwhelming special attack and psychic speed."
+    },
+    {
+      "id": "pokemon:Moltres",
+      "continuity": "Pokémon games and anime (including Pokémon Red and Blue)",
+      "summary": "Moltres is a legendary bird Pokémon that commands intense fire abilities, bathing the battlefield in flames and soaring on radiant fiery wings.",
+      "offense": {
+        "domains": [
+          "fire",
+          "energy",
+          "aerial"
+        ],
+        "techniques": [
+          "Flamethrower",
+          "Fire Blast",
+          "Sky Attack",
+          "Heat Wave"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Flame aura",
+          "Aerial agility",
+          "High thermal endurance",
+          "Aerial evasion"
+        ]
+      },
+      "weaknesses": [
+        "Rock-type attacks",
+        "Electric-type attacks",
+        "Water-type attacks",
+        "Rock-type moves",
+        "Electric-type moves",
+        "Water-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon The Movie 2000",
+          "kind": "sequel"
+        },
+        {
+          "title": "Pokémon Red and Blue",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Natural flight"
+      ],
+      "limitations": [
+        "Quadruple weakness to stealth rock and rock-type onslaughts",
+        "Extremely vulnerable to stealth rocks and sharp projectile hazards"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moltres",
+          "supports": "Moltres legendary status and fire bird attributes."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Moltres_(Pok%C3%A9mon)",
+          "supports": "Moltres moveset, fire powers, and flying capabilities."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Moltres flies using large wings wreathed in flames.",
+          "source": 1
+        },
+        {
+          "tag": "fire-control",
+          "claim": "Moltres creates and manipulates intense fire attacks like Flamethrower and Fire Blast.",
+          "source": 1
+        },
+        {
+          "tag": "fire",
+          "claim": "Generates and controls intense flames and heat waves.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Extent of fire control underwater or in vacuum environments",
+        "Exact lifespan and nesting habits in the wild",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Moltres is a legendary bird Pokémon that commands intense fire abilities, bathing the battlefield in flames and soaring on fiery wings."
+    },
+    {
+      "id": "pokemon:Mr. Mime",
+      "continuity": "Pokémon games and anime (including Pokémon Red and Blue)",
+      "summary": "Mr. Mime is a psychic and fairy type Pokémon that creates invisible solid barriers through pantomime to block, trap, and manipulate opponents.",
+      "offense": {
+        "domains": [
+          "psychic",
+          "magic",
+          "energy",
+          "fairy"
+        ],
+        "techniques": [
+          "Psychic",
+          "Light Screen",
+          "Reflect",
+          "Dazzling Gleam",
+          "Barrier"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Invisible walls",
+          "Barrier creation",
+          "Psychic evasion",
+          "Invisible barriers",
+          "Reflect",
+          "Light Screen"
+        ]
+      },
+      "weaknesses": [
+        "Ghost-type attacks",
+        "Steel-type attacks",
+        "Poison-type attacks",
+        "Steel-type moves",
+        "Poison-type moves",
+        "Ghost-type moves"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Pokémon games and anime",
+          "kind": "source"
+        },
+        {
+          "title": "Pokémon Detective Pikachu",
+          "kind": "sequel"
+        },
+        {
+          "title": "Pokémon Red and Blue",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Bipedal walking",
+        "Teleportation",
+        "Walking",
+        "Running"
+      ],
+      "limitations": [
+        "Relies heavily on preparation and positioning of barriers",
+        "Low physical durability when barriers are bypassed"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._Mime",
+          "supports": "Mr. Mime classification as a barrier and psychic/fairy Pokémon."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)",
+          "supports": "Mr. Mime moveset, barrier construction, and psychic abilities."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "psychic",
+          "claim": "Mr. Mime uses psychic energy to manipulate objects and construct solid invisible walls.",
+          "source": 1
+        }
+      ],
+      "unknowns": [
+        "Durability limits of invisible barriers against high-tier legendary attacks",
+        "The precise physical state of its pantomimic creations",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Mr. Mime is a psychic and fairy type Pokémon that creates invisible solid barriers through pantomime to block and trap opponents."
+    }
+  ]
+}

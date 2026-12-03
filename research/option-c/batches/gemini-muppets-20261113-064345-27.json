@@ -1,0 +1,935 @@
+{
+  "batchId": "Gemini V2 research muppets 20261113-064345 #27",
+  "schemaVersion": 1,
+  "pool": "muppets",
+  "researchedBy": "Gemini (gemini-3.5-flash-lite), automated; not independently verified",
+  "method": "Structured JSON from the Gemini API, instructed by docs/PROJECT_VISION.md@main blob fe2f414774b7. Every cited URL was fetched; dead links and pages that never mention the character were removed, and feats, results, conditions and campaign tags that lost their source were moved to unknowns. All records provisional.",
+  "characters": [
+    {
+      "id": "muppets:Guy Smiley",
+      "continuity": "The Muppet Show, Sesame Street, and related comic depictions",
+      "summary": "Guy Smiley is a hyperactive, fast-talking game show host who overwhelms opponents with endless broadcasting energy, persistent questioning, and microphones. He has no physical combat capabilities and relies entirely on verbal engagement and performance.",
+      "offense": {
+        "domains": [
+          "social",
+          "control"
+        ],
+        "techniques": [
+          "Rapid-fire questioning",
+          "Broadcasting microphone strike",
+          "Quiz questioning",
+          "Game show broadcasting",
+          "Loud microphone announcement"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Social evasion",
+          "Distraction via game show format",
+          "Evading difficult questions through redirection",
+          "Social charm"
+        ]
+      },
+      "weaknesses": [
+        "Completely lacking physical combat training or superhuman durability"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sesame Street (1969-present)",
+          "kind": "source"
+        },
+        {
+          "title": "The Muppet Show (1976-1981)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Muppet Comics (Marvel/Boom! Studios)",
+          "kind": "comic"
+        },
+        {
+          "title": "The Muppet Show / Sesame Street",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot movement",
+        "Standard walking"
+      ],
+      "limitations": [
+        "Physically fragile human-sized puppet with no offensive superpowers",
+        "No physical combat capability",
+        "Relies entirely on verbal hosting scenarios"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guy_Smiley",
+          "supports": "Role as a frantic game show host across television and comics"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Guy_Smiley",
+          "supports": "General history as a game show host on Sesame Street and The Muppet Show"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Hosted countless game shows and interviews, maintaining intense broadcasting energy under chaotic conditions",
+          "citation": "Sesame Street episode broadcasts",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 0
+        },
+        {
+          "claim": "Hosted numerous game shows and interviews on Sesame Street and The Muppet Show",
+          "citation": "Sesame Street",
+          "source": 1,
+          "depiction": "The Muppet Show / Sesame Street"
+        }
+      ],
+      "unknowns": [
+        "Exact limits of his persuasive broadcasting endurance in combat",
+        "No documented combat encounters or physical feats",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Guy Smiley is an enthusiastic game show host who fights primarily through verbal persuasion, rapid-fire questioning, and overwhelming broadcasting energy. He possesses no combat-oriented offense or defense, relying purely on social engagement and performance."
+    },
+    {
+      "id": "muppets:Herry Monster",
+      "continuity": "Sesame Street and related comic depictions",
+      "summary": "Herry Monster is a gentle, exceptionally strong blue monster who relies on raw physical power, lifting heavy objects, and enthusiastic wrestling moves. Despite his strength, he is generally friendly and peaceful.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Heavy lifting",
+          "Object bending",
+          "Monster wrestling",
+          "Monster lifting",
+          "Heavy grasping",
+          "Gentle pushing"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Thick furry hide",
+          "High physical durability",
+          "Thick monster fur",
+          "Durable physical build"
+        ]
+      },
+      "weaknesses": [
+        "Gentle disposition makes him reluctant to intentionally harm others"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sesame Street (1969-present)",
+          "kind": "source"
+        },
+        {
+          "title": "Sesame Street Comics",
+          "kind": "comic"
+        },
+        {
+          "title": "Sesame Street",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard heavy monster foot movement",
+        "Standard monster walking and running"
+      ],
+      "limitations": [
+        "Easily distracted by gentle pursuits and educational games",
+        "Prone to gentle restraint rather than aggressive combat"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Herry_Monster",
+          "supports": "Super strength and furry monster characteristics"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Herry_Monster",
+          "supports": "Details on physical strength, size, and Sesame Street appearances"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Lifted heavy boulders and bent steel bars effortlessly on Sesame Street",
+          "citation": "Sesame Street segments",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 0
+        },
+        {
+          "claim": "Demonstrated great physical strength by lifting and bending objects on Sesame Street",
+          "citation": "Sesame Street",
+          "source": 1,
+          "depiction": "Sesame Street"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "giant-sized",
+          "claim": "Possesses a large, towering monster stature compared to ordinary humans and Muppets",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Maximum lifting capacity under combat stress",
+        "Exact lifting limit or durability against high-tier attacks",
+        "Unsupported by cited source (term check, 1/9 key terms found): giant-sized: Is a large monster standing above average human height with massive physical proportions",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Herry Monster is a large, gentle blue monster who possesses immense physical strength capable of bending heavy objects and lifting disproportionately heavy loads. He relies on raw physical power and enthusiastic grappling in physical confrontations."
+    },
+    {
+      "id": "muppets:Hilda",
+      "continuity": "The Muppet Show and related comic depictions",
+      "summary": "Hilda is the wardrobe mistress of The Muppet Show who interacts with guests and cast members with dry wit and practical wisdom. She takes part in backstage operations rather than direct combat.",
+      "offense": {
+        "domains": [
+          "social",
+          "control"
+        ],
+        "techniques": [
+          "Wardrobe critique",
+          "Backstage management",
+          "Not established by the cited source"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Backstage shelter",
+          "Social tact",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "No combat skills or physical weaponry",
+        "Backstage seamstress with no combat ability shown",
+        "Mostly a background character after season one"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Muppet Show (1976-1981)",
+          "kind": "source"
+        },
+        {
+          "title": "The Muppet Show Comic Book (Marvel/Boom!)",
+          "kind": "comic"
+        },
+        {
+          "title": "The Muppet Show",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard foot movement",
+        "Standard walking"
+      ],
+      "limitations": [
+        "Non-combatant civilian",
+        "No combat training or powers"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+          "supports": "Hilda's role as wardrobe mistress"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Muppets",
+          "supports": "Hilda is the elderly wardrobe mistress of The Muppet Show, seen mainly in season one."
+        },
+        {
+          "url": "https://toughpigs.com/?p=69635",
+          "supports": "Hilda was the matronly seamstress, one of the few backstage Muppets in season one, later relegated to the background."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Managed complex theatrical wardrobes and costuming for chaotic live stage productions",
+          "citation": "The Muppet Show episodes",
+          "depiction": "The Muppet Show (1976-1981)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Combat capabilities outside of wardrobe management",
+        "No documented combat history",
+        "Unsupported by cited source (term check, 2/6 key terms found): Managed the wardrobe and costumes for the entire Muppet cast",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Hilda is the Muppet Show's wardrobe mistress. The cited sources describe no combat ability."
+    },
+    {
+      "id": "muppets:Honkers",
+      "continuity": "Sesame Street (1969-present television series) and Sesame Street comic books",
+      "summary": "Honkers are gentle, bulbous creatures from Sesame Street who communicate exclusively by producing honking sounds resembling bicycle horns. While generally peaceful and easily startled, they can participate in musical numbers or group antics with other Muppets.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy"
+        ],
+        "techniques": [
+          "Honking loudly to express emotions or communicate",
+          "Group physical comedy",
+          "Honk their bulbous noses to communicate and make music"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Durability typical of soft plush Muppets",
+          "Hiding or fleeing when startled",
+          "Not established by the cited source"
+        ]
+      },
+      "weaknesses": [
+        "Easily startled",
+        "Lack of combat skills",
+        "Never speak; communicate only by honking",
+        "No combat ability shown"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sesame Street (1969-present television series)",
+          "kind": "source"
+        },
+        {
+          "title": "Sesame Street comic books (Marvel/Gladstone/Lynton)",
+          "kind": "comic"
+        },
+        {
+          "title": "Sesame Street",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Walking",
+        "Standard bouncing or walking"
+      ],
+      "sources": [
+        {
+          "url": "https://muppet.fandom.com/wiki/Honkers",
+          "supports": "Honkers communication methods, appearance, and Sesame Street history."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Sesame_Street_Muppets",
+          "supports": "Honkers are creatures that communicate only through honking."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Communicated with other Honkers and Muppets exclusively through bicycle-horn honking sounds",
+          "citation": "Sesame Street television episodes",
+          "depiction": "Sesame Street (1969-present television series)",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full anatomical limits of Honkers beyond standard Muppet puppetry",
+        "Intelligence level and actual combat utility of their honks",
+        "Unsupported by cited source (term check, 2/7 key terms found): Produced loud horn noises by being squeezed or expressing emotion",
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "limitations": [
+        "Communication limited to honking sounds"
+      ],
+      "earlierSummary": "Honkers are strange creatures that communicate by honking loudly like bicycle horns when squeezed or interacting with others. They possess unusual physical properties but no combat skills."
+    },
+    {
+      "id": "muppets:Hoots the Owl",
+      "continuity": "Sesame Street, The Muppet Show, and related comic depictions",
+      "summary": "Hoots the Owl is a cool, street-wise jazz saxophonist who brings rhythm, musical performance, and upbeat philosophy to his interactions. He uses his saxophone and musical vibration as his primary form of expression and engagement.",
+      "offense": {
+        "domains": [
+          "energy",
+          "social",
+          "control"
+        ],
+        "techniques": [
+          "Saxophone sonic blast",
+          "Rhythmic distraction",
+          "Saxophone performance",
+          "Jazz rhythm distraction"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Acrobatic flight",
+          "Musical rhythm evasion",
+          "Acrobatic street-dancing agility"
+        ]
+      },
+      "weaknesses": [
+        "Distracted by complex jazz improv and jam sessions"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sesame Street (1969-present)",
+          "kind": "source"
+        },
+        {
+          "title": "Muppet Magazine",
+          "kind": "comic"
+        },
+        {
+          "title": "Sesame Street",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Avian flight",
+        "Walking",
+        "Flight (as an owl)",
+        "Standard walking"
+      ],
+      "limitations": [
+        "Relies heavily on having his saxophone available for musical expression",
+        "No combat training beyond street rhythm and performance"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hoots_the_Owl",
+          "supports": "Hoots the Owl's jazz saxophone background on Sesame Street"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Hoots_the_Owl",
+          "supports": "Role as the saxophone-playing jazz owl on Sesame Street"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Performed complex jazz saxophone solos that captivated entire audiences on Sesame Street",
+          "citation": "Sesame Street musical segments",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 0
+        },
+        {
+          "claim": "Performed complex jazz music on the saxophone regularly",
+          "citation": "Sesame Street",
+          "source": 1,
+          "depiction": "Sesame Street"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "natural-flight",
+          "claim": "Is an owl capable of natural avian flight",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Combat effectiveness without his saxophone",
+        "Combat effectiveness of avian attributes",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Hoots the Owl is a musical saxophonist who brings rhythm and cool jazz performance to his interactions. He fights or expresses himself through music, performance, and upbeat street-wise wisdom."
+    },
+    {
+      "id": "muppets:Janice",
+      "continuity": "The Muppet Show (1976-1981 television series), Muppet feature films, and The Muppet Show comic books",
+      "summary": "Janice is the laid-back, flower-child lead guitarist of the house band Dr. Teeth and the Electric Mayhem. She combines a relaxed, spiritual demeanor with sharp musical performance and occasional deadpan martial arts or physical comedy poses.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "control"
+        ],
+        "techniques": [
+          "Electric guitar performance",
+          "Karate chops and physical posturing",
+          "Electric guitar riffing",
+          "Sonic feedback blast"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Laid-back evasion",
+          "Social camaraderie of the Electric Mayhem",
+          "Zen-like calm detachment",
+          "Dodging through passive swaying"
+        ]
+      },
+      "weaknesses": [
+        "Spaced-out mindset can lead to distraction"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Muppet Show (1976-1981 television series)",
+          "kind": "source"
+        },
+        {
+          "title": "The Muppet Movie (1979 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Muppets Christmas Carol (1992 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Muppet Show comic books (Boom! Studios)",
+          "kind": "comic"
+        },
+        {
+          "title": "The Muppet Show",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Walking",
+        "Tour bus passenger",
+        "Standard walking"
+      ],
+      "sources": [
+        {
+          "url": "https://muppet.fandom.com/wiki/Janice",
+          "supports": "Janice background as Electric Mayhem guitarist, personality traits, and appearances."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Performed intricate lead guitar solos as part of Dr. Teeth and the Electric Mayhem",
+          "citation": "The Muppet Show television series",
+          "depiction": "The Muppet Show (1976-1981 television series)",
+          "source": 0
+        },
+        {
+          "claim": "Participated in cross-country travel and group musical performances with the Muppets",
+          "citation": "The Muppet Movie",
+          "depiction": "The Muppet Movie (1979 film)",
+          "source": 0
+        },
+        {
+          "claim": "Performed intricate lead guitar solos with Electric Mayhem",
+          "citation": "The Muppet Show",
+          "source": 0,
+          "depiction": "The Muppet Show"
+        }
+      ],
+      "unknowns": [
+        "Exact extent of martial arts proficiency hinted at in occasional sketches",
+        "Combat application outside of musical performance",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "limitations": [
+        "Dependent on musical instruments for offensive output"
+      ],
+      "conditional": [
+        {
+          "ability": "Electric guitar projection",
+          "dependsOn": "Access to her electric guitar",
+          "source": 0,
+          "depiction": "The Muppet Show"
+        }
+      ],
+      "earlierSummary": "Janice is the laid-back lead guitarist of Electric Mayhem who combines musical performance with spaced-out philosophy. She uses her guitar and relaxed demeanor in performance-based confrontations."
+    },
+    {
+      "id": "muppets:Ji-Young",
+      "continuity": "Sesame Street and related comic depictions",
+      "summary": "Ji-Young is a multi-talented young Muppet who plays the electric guitar, snowboards, and skateboards with agile dexterity. She combines youthful energy, musical performance, and board-based mobility in her activities.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy"
+        ],
+        "techniques": [
+          "Skateboard drop-in",
+          "Electric guitar riff",
+          "Skateboarding crash",
+          "Guitar performance"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Skateboarding agility",
+          "Quick reflexes",
+          "Agile skateboarding maneuvers"
+        ]
+      },
+      "weaknesses": [
+        "Younger and less physically imposing than adult monsters"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sesame Street (2021-present)",
+          "kind": "source"
+        },
+        {
+          "title": "Sesame Street Comics",
+          "kind": "comic"
+        },
+        {
+          "title": "Sesame Street",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Skateboarding",
+        "Running",
+        "Standard running"
+      ],
+      "limitations": [
+        "Dependent on her skateboard or guitar for specialized maneuvers",
+        "No formal combat training"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ji-Young",
+          "supports": "Ji-Young's introduction, guitar playing, and skateboarding on Sesame Street"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Ji-Young",
+          "supports": "Introduction of Ji-Young as a Muppet character on Sesame Street"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Performed intricate skateboard tricks and played electric guitar on Sesame Street",
+          "citation": "Sesame Street episodes",
+          "depiction": "Sesame Street (2021-present)",
+          "source": 0
+        },
+        {
+          "claim": "Performed skateboarding tricks and played the electric guitar on Sesame Street",
+          "citation": "Sesame Street",
+          "source": 1,
+          "depiction": "Sesame Street"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "electric-weapon",
+          "claim": "Plays an electric guitar",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Long-term combat scaling",
+        "Combat feats against named adversaries",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Ji-Young is a guitar-playing, skateboarding Muppet who expresses her heritage and artistic passions through music and athletic movement. She engages opponents with youthful energy and skateboarding agility."
+    },
+    {
+      "id": "muppets:Johnny Fiama",
+      "continuity": "Muppets Tonight, The Muppet Show, and related comic depictions",
+      "summary": "Johnny Fiama is a smooth-talking, lounge-singing crooner inspired by mobster tropes. He relies on social bravado, theatrical posturing, and especially his massive gorilla bodyguard Sal Minella for physical protection.",
+      "offense": {
+        "domains": [
+          "social",
+          "control"
+        ],
+        "techniques": [
+          "Crooner distraction",
+          "Bodyguard delegation",
+          "Crooning distraction",
+          "Mobster posturing",
+          "Directing Sal Minella"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Bodyguard protection by Sal Minella",
+          "Mobster posturing",
+          "Using Sal Minella as human shield or muscle"
+        ]
+      },
+      "weaknesses": [
+        "Physically weak without his bodyguard Sal Minella"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Muppets Tonight (1996-1998)",
+          "kind": "source"
+        },
+        {
+          "title": "Muppets From Space (1999)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Muppet Comics",
+          "kind": "comic"
+        },
+        {
+          "title": "Muppets Tonight / The Muppet Show",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard lounge-singer movement",
+        "Standard walking"
+      ],
+      "limitations": [
+        "Completely dependent on Sal Minella for physical defense",
+        "Physically weak on his own without Sal Minella"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Muppets_Tonight",
+          "supports": "Johnny Fiama and his partnership with Sal Minella"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Johnny_Fiama",
+          "supports": "Background as a traditional crooner accompanied by Sal Minella"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Commanded his gorilla bodyguard Sal Minella to handle physical intimidation and security",
+          "citation": "Muppets Tonight episodes",
+          "depiction": "Muppets Tonight (1996-1998)",
+          "source": 0
+        },
+        {
+          "claim": "Ran lounge musical acts and commanded his bodyguard Sal Minella",
+          "citation": "Muppets Tonight",
+          "source": 1,
+          "depiction": "Muppets Tonight / The Muppet Show"
+        }
+      ],
+      "unknowns": [
+        "Performance when separated from Sal Minella",
+        "Fighting capability without backup",
+        "Unsupported by cited source (term check, 1/5 key terms found): Physical muscle protection depends on Presence of Sal Minella",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Johnny Fiama is a smooth-talking crooner backed by his gorilla bodyguard, Sal Minella. He fights through social intimidation, mobster-style posturing, and relying entirely on Sal for physical defense."
+    },
+    {
+      "id": "muppets:Junior Gorg",
+      "continuity": "Jim Henson's Fraggle Rock and related comic depictions",
+      "summary": "Junior Gorg is a massive, towering creature belonging to the Gorg race who relies on raw physical size, crude clubs, and clumsy brute force to catch smaller opponents like Fraggles using traps and heavy swings.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech"
+        ],
+        "techniques": [
+          "Crude club swing",
+          "Net trap deployment",
+          "Stomping charge",
+          "Club swinging",
+          "Heavy stomping",
+          "Net trapping"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Massive giant-sized bulk",
+          "Thick furry hide",
+          "Thick monstrous hide",
+          "Massive size advantage over small opponents"
+        ]
+      },
+      "weaknesses": [
+        "Clumsy and easily outsmarted by smaller, quicker opponents",
+        "Low intelligence",
+        "Easily tricked by smaller opponents"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Jim Henson's Fraggle Rock (1983-1987)",
+          "kind": "source"
+        },
+        {
+          "title": "Fraggle Rock: Back to the Rock (2022)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Fraggle Rock Comic Books (Archaia)",
+          "kind": "comic"
+        },
+        {
+          "title": "Jim Henson's Fraggle Rock",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Heavy giant footsteps",
+        "Standard giant walking and running"
+      ],
+      "limitations": [
+        "Low tactical intelligence makes him susceptible to deception",
+        "Clumsy and slow-witted",
+        "Easily outsmarted"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fraggle_Rock",
+          "supports": "Junior Gorg's size, role as a Gorg, and attempts to catch Fraggles"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Junior_Gorg",
+          "supports": "Role as the young Gorg in Fraggle Rock, size, and characteristics"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Constructed elaborate traps and smashed stone structures while chasing Fraggles across the garden",
+          "citation": "Fraggle Rock episodes",
+          "depiction": "Jim Henson's Fraggle Rock (1983-1987)",
+          "source": 0
+        },
+        {
+          "claim": "Attempted to catch Fraggles using crude traps and physical force throughout Fraggle Rock",
+          "citation": "Fraggle Rock",
+          "source": 1,
+          "depiction": "Jim Henson's Fraggle Rock"
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "giant-sized",
+          "claim": "Is a massive Gorg towering over normal Fraggle and human sizes",
+          "source": 0
+        },
+        {
+          "tag": "gadgets",
+          "claim": "Constructs crude traps and nets to capture opponents",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Combat effectiveness against opponents of equal or greater physical size",
+        "Combat effectiveness against opponents of his own scale",
+        "Unsupported by cited source (term check, 1/7 key terms found): giant-sized: Is a massive Gorg standing several times taller than a human or Fraggle",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Junior Gorg is a massive, towering creature belonging to the Gorg race who relies on raw physical size, clubs, and clumsy brute force. He attempts to capture smaller opponents like Fraggles using traps and heavy physical strikes."
+    },
+    {
+      "id": "muppets:Kermit the Frog",
+      "continuity": "The Muppet Show, Sesame Street, feature films, and related comic depictions",
+      "summary": "Kermit the Frog is the pragmatic, stress-resistant leader of the Muppets who manages chaotic theatrical productions with quick reflexes, banjo playing, diplomatic persuasion, and frantic coordination.",
+      "offense": {
+        "domains": [
+          "social",
+          "energy",
+          "control"
+        ],
+        "techniques": [
+          "Banjo strike",
+          "Diplomatic command",
+          "Stage direction chaos control",
+          "Diplomatic de-escalation",
+          "Frantic arm-waving command"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Acrobatic leap",
+          "Stress resilience",
+          "Diplomatic evasion",
+          "Agile dodging",
+          "Calming negotiation"
+        ]
+      },
+      "weaknesses": [
+        "Prone to high anxiety and exasperation under extreme pressure",
+        "Easily overwhelmed by backstage chaos"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "The Muppet Show (1976-1981)",
+          "kind": "source"
+        },
+        {
+          "title": "The Muppet Movie (1979)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Muppets (2011 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Muppet Comics (Marvel/Boom!)",
+          "kind": "comic"
+        },
+        {
+          "title": "The Muppet Show / Various",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Leaping",
+        "Standard foot movement",
+        "Leaping (frog agility)",
+        "Standard walking"
+      ],
+      "limitations": [
+        "Standard amphibian physical stats without superhuman durability",
+        "Lacks supernatural powers or heavy offensive output"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kermit_the_Frog",
+          "supports": "Kermit's leadership role, banjo playing, and history across Muppet media"
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Kermit_the_Frog",
+          "supports": "History as the host and central leader of the Muppets"
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Successfully managed chaotic theatrical productions and coordinated the entire disparate Muppet cast through numerous crises",
+          "citation": "The Muppet Show episodes",
+          "depiction": "The Muppet Show (1976-1981)",
+          "source": 0
+        },
+        {
+          "claim": "Successfully managed chaotic theatrical productions and coordinated the entire Muppet cast",
+          "citation": "The Muppet Show",
+          "source": 1,
+          "depiction": "The Muppet Show / Various"
+        }
+      ],
+      "unknowns": [
+        "Combat limits when forced into direct lethal combat",
+        "Unverified (cited source failed the automatic check): Traveled across the country assembling the Muppets and performing musical numbers on his banjo",
+        "Exact physical combat limits against armed opponents",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "conditional": [
+        {
+          "ability": "Musical distraction",
+          "dependsOn": "Carrying his banjo",
+          "source": 1,
+          "depiction": "The Muppet Show / Various"
+        }
+      ],
+      "earlierSummary": "Kermit the Frog is the pragmatic, stress-resistant leader of the Muppets who relies on diplomatic persuasion, stage direction, and frantic coordination to manage chaotic situations. While generally non-violent, he can use quick reflexes and banjo playing when pressed."
+    }
+  ]
+}

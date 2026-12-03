@@ -114,8 +114,20 @@ test('Perfect Season, Dealt Hand, Campaign, and H2H use same matchup function',(
   assert.match(html,/const g = gameRatings\(A, B, playoff, rng, sportKey\)/);
   assert.match(camp,/const game=playGame\(v\.sport,score,oppScore/);
   assert.match(html,/return playGame\(sportKey, scoreA, scoreB, UPSET_SIGMA\[upsets\]/);
-  assert.match(html,/function renderVariantSurgePanel/);
-  assert.match(html,/Unique move:/);
+  assert.match(html,/function renderSoloSurgeDialog/);
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:c\.surgeReveal/);
+  assert.match(html,/renderBoardSurgeDialog\(\{reveal:S\.h2h\.surgeReveal/);
+  assert.match(camp,/Unique move:/);
+  const start=camp.indexOf('function renderBoardSurgeDialog(');
+  const end=camp.indexOf('function renderCampaignSurgeDialog(',start);
+  const thor=make('mcu','Thor');
+  const render=vm.runInNewContext(camp.slice(start,end)+';renderBoardSurgeDialog',{
+    DA_VARIANT_ABILITY_API:ability,candById:(_pool,id)=>id===thor.id?thor:null,esc:String
+  });
+  const args={scope:'challenge',closeAct:'close',confirmAct:'confirm'};
+  assert.match(render({...args,reveal:{id:thor.id,base:thor.n,name:'Rune King Thor'}}),/Unique move: Unweave the Ragnarok Cycle/);
+  assert.doesNotMatch(render({...args,reveal:{id:thor.id,base:thor.n,name:'Unknown form'}}),/Unique move:/);
+  assert.doesNotMatch(render({...args,base:thor}),/Unique move:|Rune King Thor/);
 });
 
 test('King Thanos transforms through the shared surge path with an evidence-linked ability, not capped stats alone',()=>{

@@ -31,12 +31,14 @@
   //   force (applies to the Commander slot only; leading a team of athletes is real leadership,
   //   but it is not battlefield command).
   const DOMAINS=Object.freeze({
-    combat:Object.freeze({skill:1,tactics:1,command:1,label:'combat-proven skills'}),
+    // toughness (Version 2 fight rule 6 only): share of Size above an average build that counts as
+    //   being hard to hurt. Mass is real, but taking blows is conditioning a fight career builds.
+    combat:Object.freeze({skill:1,tactics:1,command:1,toughness:1,label:'combat-proven skills'}),
     // Hand-eye coordination, body control and spatial reads are real, but a shooting
     // stroke is not marksmanship with a weapon and ball-handling is not fight technique.
-    sport:Object.freeze({skill:.30,tactics:.50,command:.50,label:'sporting skills, no documented combat training'}),
+    sport:Object.freeze({skill:.30,tactics:.50,command:.50,toughness:.50,label:'sporting skills, no documented combat training'}),
     // An athlete with documented fight training applies more of that coordination.
-    'sport-trained':Object.freeze({skill:.60,tactics:.65,command:.65,label:'sporting skills plus documented fight training'})
+    'sport-trained':Object.freeze({skill:.60,tactics:.65,command:.65,toughness:.70,label:'sporting skills plus documented fight training'})
   });
   // Pool-level statement of what the ratings MEASURE (not a verdict on the people in it).
   // The NBA pool rates real players on what they did on a basketball court (index.html blends
@@ -77,10 +79,14 @@
   function commandAttributes(c){
     const a=combatAttributes(c);
     const t=combatTransfer(c);
-    if(t.command===1)return a;
+    // Version 2: a reviewed leadership domain (research/option-c/leadership.json) says what the Leadership
+    // was earned leading. Absent on a Version 1 page and when research is switched off.
+    const lead=root&&root.DA_RESEARCH_MOVES&&typeof root.DA_RESEARCH_MOVES.leadershipOf==='function'?root.DA_RESEARCH_MOVES.leadershipOf(c):null;
+    const command=Math.min(t.command,lead?lead.share:1);
+    if(command===1)return a;
     return a.map((v,i)=>{
       const n=Number(v)||0;
-      return KEYS[i]==='ldr'&&n>UNTRAINED?UNTRAINED+t.command*(n-UNTRAINED):n;
+      return KEYS[i]==='ldr'&&n>UNTRAINED?UNTRAINED+command*(n-UNTRAINED):n;
     });
   }
   const api={combatTransfer,combatAttributes,commandAttributes,COMBAT_TRANSFER_DOMAINS:DOMAINS,COMBAT_UNTRAINED_BASELINE:UNTRAINED};

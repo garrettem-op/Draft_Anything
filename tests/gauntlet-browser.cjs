@@ -1,4 +1,4 @@
-// Browser check for the flag-gated Gauntlet mode. Run with: node tests/gauntlet-browser.cjs
+// Browser check for the public Gauntlet and Tap One modes. Run with: node tests/gauntlet-browser.cjs
 const assert=require('node:assert/strict');
 const http=require('node:http');
 const fs=require('node:fs');
@@ -30,11 +30,13 @@ const server=http.createServer((req,res)=>{
  page.on('pageerror',e=>errors.push(e.message));
  const base='http://127.0.0.1:'+server.address().port+'/';
  try{
-  // Flag OFF by default: no Gauntlet button.
+  // Fresh installations expose all six modes without activation parameters.
   await page.goto(base,{waitUntil:'domcontentloaded',timeout:30000});
-  assert.equal(await page.locator('[data-mode="gauntlet"]').count(),0,'Gauntlet hidden by default');
-  // Flag ON via URL.
-  await page.goto(base+'?gauntlet=1',{waitUntil:'domcontentloaded',timeout:30000});
+  assert.equal(await page.locator('[data-act="mode"]').count(),6);
+  assert.equal(await page.locator('[data-mode="gauntlet"]').count(),1,'Gauntlet visible by default');
+  assert.equal(await page.locator('[data-mode="tapone"]').count(),1,'Tap One visible by default');
+  await page.locator('[data-mode="tapone"]').click();
+  assert.equal(await page.locator('[data-mode="tapone"][aria-pressed="true"]').count(),1,'Tap One opens');
   await page.locator('[data-mode="gauntlet"]').click();
   await page.locator('[data-act="gaunt-start"]').click();
   assert.equal(await page.locator('.gt-card').count(),2,'two characters dealt');
@@ -63,11 +65,11 @@ const server=http.createServer((req,res)=>{
   assert.equal(await page.locator('.gt-ladder').getByText('Tap again').count(),1,'erase needs a second tap');
   await page.locator('[data-act="gaunt-clear"]').click();
   assert.equal((await page.evaluate(()=>JSON.parse(localStorage.getItem('da.gauntlet.v1')))).votes.length,0);
-  // Mode persists across reload, and turning the flag off falls back to Championship.
-  await page.goto(base+'?gauntlet=0',{waitUntil:'domcontentloaded',timeout:30000});
-  assert.equal(await page.locator('[data-mode="gauntlet"]').count(),0);
-  assert.equal(await page.locator('[data-mode="champ"][aria-pressed="true"]').count(),1,'falls back to Championship');
+  // Mode persists across reload; obsolete activation parameters no longer hide public modes.
+  await page.goto(base+'?gauntlet=0&tapone=0',{waitUntil:'domcontentloaded',timeout:30000});
+  assert.equal(await page.locator('[data-mode="gauntlet"][aria-pressed="true"]').count(),1,'Gauntlet persists');
+  assert.equal(await page.locator('[data-mode="tapone"]').count(),1,'Tap One remains public');
   assert.deepEqual(errors,[]);
-  console.log('Gauntlet browser check passed: flag gating, dealing, voting, local persistence, opt-in sharing, ladder, erase, fallback.');
+  console.log('Gauntlet browser check passed: public navigation, dealing, voting, local persistence, opt-in sharing, ladder, erase, fallback.');
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1);});

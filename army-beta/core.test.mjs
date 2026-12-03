@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {deploy,verify,resolveCompanyEvent as event,validateRatings,ATTRIBUTES} from './core.mjs';
+const ids=['a','b','c','d','e'];
+test('exact deployment including remainder',()=>{const s=deploy(503,ids);assert.deepEqual(s.companies.map(c=>c.units),[101,101,101,100,100]);assert.ok(verify(s));});
+test('one shot transfers every survivor immediately without mutating input',()=>{const s=deploy(500,ids);const n=event(s,'a',0,true);assert.equal(n.companies[1].units,200);assert.equal(s.companies[0].units,100);});
+test('partial casualties transfer and last stand',()=>{let s=deploy(500,ids);s=event(s,'a',40,true);assert.equal(s.companies[1].units,160);for(const id of ['b','c','d'])s=event(s,id,0,true);assert.equal(s.companies[4].units,460);assert.equal(s.casualties,40);assert.ok(verify(s));});
+test('overkill clamps and last defeat retains unassigned survivors',()=>{let s=deploy(500,ids);s=event(s,'a',1000,true);for(const id of ['b','c','d','e'])s=event(s,id,0,true);assert.equal(s.casualties,100);assert.equal(s.reserve,400);assert.ok(verify(s));});
+test('invalid input rejected',()=>{assert.throws(()=>deploy(-1,ids));assert.throws(()=>deploy(10,['a','a','b','c','d']));assert.throws(()=>event(deploy(10,ids),'a',NaN));assert.throws(()=>validateRatings({}));assert.ok(validateRatings(Object.fromEntries(ATTRIBUTES.map(k=>[k,0]))));});
+test('deterministic exhaustive small casualty and defeat cases',()=>{for(let total=0;total<51;total++)for(let loss=0;loss<20;loss++){let s=deploy(total,ids);for(const id of ids){s=event(s,id,loss,true);assert.ok(verify(s));}assert.equal(s.casualties+s.reserve,total);}});

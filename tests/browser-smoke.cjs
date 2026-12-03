@@ -132,8 +132,10 @@ const server=http.createServer((req,res)=>{
   assert.deepEqual(toonAudit.outrankers.filter(o=>o.kind==='ordinary'),[],
     'Only cosmic/exceptional powers or ToonForce peers may outrank Bugs; no ordinary fighter should');
   assert.ok(toonAudit.rank<=Math.ceil(toonAudit.count*0.05),'Bugs should stay in the top 5% of the full roster');
+  // Version 2's form on the day (docs/option-c/FIGHT_RULES.md, rule 5) lets Batman take some fights
+  // from Bugs; "usually" is still the intent.
   for(const n of ['Daffy Duck','Wile E. Coyote','Batman'])
-    assert.ok(toonAudit.matchups[n]>=0.75,'Bugs should usually beat '+n+' one-on-one: '+toonAudit.matchups[n]);
+    assert.ok(toonAudit.matchups[n]>=0.70,'Bugs should usually beat '+n+' one-on-one: '+toonAudit.matchups[n]);
   for(const n of ['Galactus','Anti-Monitor'])
     assert.ok(toonAudit.matchups[n]<=0.10,'Cosmic beings should overwhelm Bugs one-on-one: '+n+' '+toonAudit.matchups[n]);
   assert.ok(toonAudit.triggered,'Daffy should sometimes survive/escape with a situational ToonForce event');
@@ -558,6 +560,34 @@ const server=http.createServer((req,res)=>{
   await page.locator('.modal [data-act="hand-info-close"]').first().waitFor();
   assert.equal(await page.evaluate(()=>S.champ.handSel),selectedBefore,'Opening Info selected the hand card');
   await page.locator('.modal [data-act="hand-info-close"]').first().click();
+  // Both single-player draft modes use the same mobile board interaction
+  // as Campaign, including before a lineup is complete.
+  for(const mode of ['deal','champ']){
+    const slot=await page.evaluate(mode=>{
+      S.mode=mode;const c=S.champ;
+      c.campaignMode=false;c.stage='draft';c.sel=null;c.surge=null;
+      c.surgeDialog=null;c.surgeReveal=null;
+      const thor=getCands('mashup').find(c=>c.pool==='mcu'&&c.n==='Thor');
+      const slot=SPORTS[c.sport].pos.find(p=>!p.coach).id;
+      c.roster={[slot]:thor};
+      if(mode==='deal')c.handSel=c.hand[0].id;
+      render();return slot;
+    },mode);
+    const node=page.locator('.field-wrap .variant-ready[data-slot="'+slot+'"]');
+    await node.click();
+    const dialog=page.getByRole('dialog',{name:'Variant Surge',exact:true});
+    assert.match(await dialog.textContent(),/new form is a surprise/);
+    assert.doesNotMatch(await dialog.textContent(),/Rune King Thor|%/);
+    assert.equal(await dialog.getByText('Change character',{exact:true}).count(),mode==='champ'?1:0);
+    await dialog.getByRole('button',{name:'Activate Surge'}).click();
+    const reveal=page.getByRole('dialog',{name:'Variant Surge revealed'});
+    const locked=await page.evaluate(()=>variantSurgeRecords(S.champ)[0]);
+    assert.ok(locked?.name,'Solo surge must lock a form before full roster');
+    assert.ok((await reveal.textContent()).includes(locked.name));
+    assert.equal(await page.locator('.field-wrap .campaign-surge-shake[data-slot="'+slot+'"]').count(),1);
+    await reveal.getByRole('button',{name:'Continue'}).click();
+    assert.equal(await node.count(),0,'Spent character must not glow again');
+  }
   // Full-roster regression for the reported Hellbat 79 vs Joker 510 outcome:
   // use the actual candidate catalog, variant transformations and scoring
   // pipeline, not manually supplied attributes from an isolated unit test.
@@ -637,6 +667,34 @@ const server=http.createServer((req,res)=>{
     'Darkseid',combatAudit.avgDarkseid.toFixed(1),
     'Chungus wins',combatAudit.wins,'without Lucifer',combatAudit.isolatedWins,
     'Hellbat below Joker',combatAudit.underJoker,'Hellbat no attacks',combatAudit.noAttacks);
+  // Option C shadow evaluator (Version 2): present in the real browser, OFF by
+  // default, and unable to change a seeded result, the RNG stream or storage.
+  const optionC=await page.evaluate(()=>{
+    const OC=window.DA_OPTION_C;
+    const team=(sport,pool,swap)=>{const r={},list=getCands(pool);SPORTS[sport].pos.forEach((p,i)=>r[p.id]=list[i]);
+      if(swap)for(const [slot,pl,name] of swap)r[slot]=getCands(pl).find(c=>c.n===name);return teamScore(sport,r);};
+    const A=team('brawl','dc',[['d1','toons','Bugs Bunny'],['bn','muppets','Kermit the Frog']]),B=team('brawl','mcu');
+    const storageBefore=JSON.stringify(Object.keys(localStorage).sort());
+    const run=()=>{const r=rngFrom('option-c-browser');const games=[];for(let k=0;k<30;k++)games.push(playGame('brawl',A,B,6,r,k%2===1));return JSON.stringify(games)+'|'+r();};
+    const defaultOff=OC.shadow.enabled===false,off=run();
+    OC.shadow.enable();const on=run();const report=OC.shadow.report();OC.shadow.disable();OC.shadow.clear();
+    const frozen=JSON.stringify([A,B]);
+    const a=OC.evaluateMatchup({sportKey:'brawl',teamA:A,teamB:B}),b=OC.evaluateMatchup({sportKey:'brawl',teamA:B,teamB:A});
+    return {present:!!OC,version:OC.modelVersion,defaultOff,identical:off===on,recorded:report.games,errors:report.errors,
+      unchanged:JSON.stringify([A,B])===frozen,sum:a.sides[0].probability+a.sides[1].probability,
+      mirrored:a.sides[0].probability===b.sides[1].probability,status:a.status,
+      reconciled:a.ledgerChecks.reconciliation.every(x=>x.ok)&&a.ledgerChecks.validation.ok,
+      storageSame:JSON.stringify(Object.keys(localStorage).sort())===storageBefore};
+  });
+  assert.ok(optionC.present&&optionC.version==='option-c-shadow-v1','Option C evaluator must load in the browser');
+  assert.ok(optionC.defaultOff,'Option C shadow mode must be OFF by default');
+  assert.ok(optionC.identical,'Shadow mode changed seeded live results or the RNG stream');
+  assert.equal(optionC.recorded,30,'Shadow mode should observe each live game when a developer enables it');
+  assert.equal(optionC.errors,0);
+  assert.ok(optionC.unchanged&&optionC.storageSame,'Shadow evaluation must not mutate teams or write storage');
+  assert.ok(Math.abs(optionC.sum-1)<1e-12&&optionC.mirrored,'Option C probabilities must be complementary and side-symmetric');
+  assert.ok(optionC.reconciled,'Option C effect ledger must reconcile to the Version 1 rating');
+  console.log('Option C shadow evaluator: browser parity OK ('+optionC.recorded+' games observed, status '+optionC.status+').');
   assert.equal(errors.length,0,'Browser JS errors: '+errors.join('; '));
   process.stdout.write('Browser gameplay smoke test passed: mobile campaign draft, A-Z, info scroll, simulated result.\\n');
  } finally {

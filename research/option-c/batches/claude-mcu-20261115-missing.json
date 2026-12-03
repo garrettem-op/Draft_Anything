@@ -1,0 +1,1653 @@
+{
+  "batchId": "Claude manual-research batch mcu-missing (15 identities that had no profile)",
+  "schemaVersion": 1,
+  "pool": "mcu",
+  "researchedBy": "Claude (claude-fable-5-2), manual pass 2026-11-15",
+  "method": "Facts taken from fetched pages (mostly Wikipedia and Tolkien Gateway, plus search-result articles); claims a page did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+  "characters": [
+    {
+      "id": "mcu:Scarlet Witch",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, plus Marvel Comics (Wanda Maximoff)",
+      "summary": "Wanda Maximoff utilizes exceptionally powerful reality-warping chaos magic, telekinesis, and mental manipulation. She is capable of large-scale transmutation, energy projection, and creating hexagonal force fields.",
+      "offense": {
+        "domains": [
+          "magic",
+          "energy",
+          "control",
+          "mental"
+        ],
+        "techniques": [
+          "Chaos magic bolts",
+          "Hex fields",
+          "Mind manipulation",
+          "Chaos magic: reality warping, illusion, life creation",
+          "Telekinesis and telepathy",
+          "Dreamwalking through the Darkhold",
+          "Destroyed the Mind Stone while holding off Thanos",
+          "Killed most of the Illuminati"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Energy shields",
+          "Telekinetic deflection",
+          "Reality-warping durability",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to mental distraction",
+        "Physical fragility when caught off-guard",
+        "Grief and mental instability",
+        "Corrupted by the Darkhold",
+        "Gave herself up when her children recoiled from her"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Avengers: Age of Ultron (2015 film)",
+          "kind": "source"
+        },
+        {
+          "title": "WandaVision (2021 TV series)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Doctor Strange in the Multiverse of Madness (2022 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The X-Men (Marvel Comics, 1963-present)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Wanda Maximoff, Elizabeth Olsen).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Levitation",
+        "Flight"
+      ],
+      "limitations": [
+        "Spellcasting requires physical gestures or focus",
+        "Emotional state heavily impacts control over magic"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scarlet_Witch",
+          "supports": "General overview of abilities and appearance in Marvel media."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wanda_Maximoff_(Marvel_Cinematic_Universe)",
+          "supports": "Wanda's chaos magic, telekinesis, telepathy and dreamwalking; destroyed the Mind Stone; created the Hex; corrupted by the Darkhold."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+          "supports": "Wanda attacks Kamar-Taj, dreamwalks, kills the Illuminati and brings down Mount Wundagore."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Created a complete reality bubble over the town of Westview.",
+          "citation": "WandaVision (2021 TV series)",
+          "depiction": "WandaVision (2021 TV series)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Doctor Strange",
+          "result": "win",
+          "citation": "Doctor Strange in the Multiverse of Madness (2022 film)",
+          "note": "Overpowered Strange's defenses using chaos magic.",
+          "depiction": "Doctor Strange in the Multiverse of Madness (2022 film)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Reality rewriting across reality-spanning scales",
+          "dependsOn": "Access to the Darkhold",
+          "depiction": "Doctor Strange in the Multiverse of Madness (2022 film)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Wields chaos magic and spellcasting abilities.",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Casts reality-altering spells and hexes.",
+          "source": 0
+        },
+        {
+          "tag": "flight",
+          "claim": "Demonstrated sustained levitation and flight.",
+          "source": 0
+        },
+        {
+          "tag": "telepathy",
+          "claim": "Capable of reading and controlling minds.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Full upper limit of chaos magic reality distortion remains undefined.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Sokovian wielder of chaos magic, later corrupted by the Darkhold."
+    },
+    {
+      "id": "mcu:Silver Surfer",
+      "continuity": "Marvel Comics and related media (Norrin Radd)",
+      "summary": "Norrin Radd serves as the Herald of Galactus, wielding the Power Cosmic to manipulate matter, project intense energy beams, and travel faster than light across space.",
+      "offense": {
+        "domains": [
+          "energy",
+          "physical",
+          "control",
+          "cosmic"
+        ],
+        "techniques": [
+          "Cosmic energy blasts",
+          "Matter manipulation",
+          "Energy absorption",
+          "Absorbs and manipulates cosmic energy",
+          "Planet-destroying energy blasts",
+          "Converts matter to energy",
+          "Force fields, healing and telepathy",
+          "Defeated Mephisto"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Invulnerable silvery skin",
+          "Energy shielding",
+          "Self-sustained life support",
+          "Force fields",
+          "Needs no food, air or sleep"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to extreme energy drains or mystical containment",
+        "Heavy use of his powers weakens him",
+        "Cannot raise the dead"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Fantastic Four: Rise of the Silver Surfer (2007 film)",
+          "kind": "source"
+        },
+        {
+          "title": "Silver Surfer (Marvel Comics, 1968-1970)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics (Norrin Radd). No MCU version of Norrin Radd is covered by the cited sources.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Interstellar flight",
+        "Teleportation",
+        "Faster-than-light flight on a near-indestructible board that obeys his mind"
+      ],
+      "limitations": [
+        "Power draws directly from Galactus or ambient cosmic energy reserves"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer",
+          "supports": "Overview of Silver Surfer history, powers, and the Power Cosmic."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Knull_(character)",
+          "supports": "Knull was the main antagonist of the Silver Surfer: Black miniseries."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Traveled across galaxies instantaneously utilizing cosmic power.",
+          "citation": "Silver Surfer (Marvel Comics, 1968-1970)",
+          "depiction": "Silver Surfer (Marvel Comics, 1968-1970)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Fantastic Four",
+          "result": "inconclusive",
+          "citation": "Fantastic Four: Rise of the Silver Surfer (2007 film)",
+          "note": "Initial skirmish before turning against Galactus.",
+          "depiction": "Fantastic Four: Rise of the Silver Surfer (2007 film)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Interstellar flight and enhanced projection",
+          "dependsOn": "Cosmic surfboard",
+          "depiction": "Fantastic Four: Rise of the Silver Surfer (2007 film)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies through interstellar space using his cosmic surfboard.",
+          "source": 0
+        },
+        {
+          "tag": "natural-flight",
+          "claim": "Capable of flying without the surfboard.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact boundaries of the Power Cosmic.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Herald of Galactus empowered by the Power Cosmic."
+    },
+    {
+      "id": "mcu:Silver Surfer|Silver Surfer Black",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Silver Surfer: Black, 2019)",
+      "summary": "This form represents the Silver Surfer infused with Knull's abyss-corruption and temporal displacement, wielding cosmic fire, photon blasts, and raw matter control in distant stellar realms.",
+      "offense": {
+        "domains": [
+          "energy",
+          "physical",
+          "cosmic"
+        ],
+        "techniques": [
+          "Cosmic energy blasts",
+          "Abyss manipulation",
+          "Matter transmutation",
+          "Power Cosmic",
+          "Defeated Knull with cosmic energy"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Cosmic durability",
+          "Regenerative energy flow",
+          "Symbiotic abyss resilience",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Corruptive hold of Knull's abyss",
+        "Depletion in heavy darkness or absence of light sources",
+        "Infected by a Knull symbiote and had to be saved by Ego the Living Planet"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Silver Surfer: Black (2019)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Silver Surfer: Black (2019, Donny Cates and Tradd Moore).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic board flight",
+        "Hyperspace travel",
+        "Faster-than-light flight"
+      ],
+      "limitations": [
+        "Vulnerable to intense symbiotic corruption if cut off from light"
+      ],
+      "formDifferences": "Replaces standard chrome appearance and pure cosmic energy with dark, abyss-tainted cosmic power capable of combating primordial entities like Knull.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer",
+          "supports": "Basic powers and history of Silver Surfer"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Knull_(character)",
+          "supports": "Knull was the main antagonist of Silver Surfer: Black."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Fought Knull's symbiote monsters and escaped a dying star using cosmic power combined with abyss energy",
+          "citation": "Silver Surfer: Black #1-5",
+          "depiction": "Silver Surfer: Black (2019)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Knull",
+          "result": "inconclusive",
+          "citation": "Silver Surfer: Black #5",
+          "note": "Fought across time before utilizing the power of a dying star to banish the threat.",
+          "depiction": "Silver Surfer: Black (2019)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Abyss-enhanced cosmic energy projection",
+          "dependsOn": "Infection and exposure to Knull's symbiote anomaly",
+          "depiction": "Silver Surfer: Black (2019)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies through deep space and planetary atmospheres at superluminal speeds",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact limits of the abyss infection outside of its specific temporal anomaly arc",
+        "Only one cited page gives plot detail for this form.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "The Surfer during Silver Surfer: Black, thrown into unfamiliar space and infected by one of Knull's symbiotes."
+    },
+    {
+      "id": "mcu:The Punisher",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Daredevil, The Punisher), plus tie-in and related Marvel Comics appearances",
+      "summary": "Frank Castle is a former Force Recon Marine who wages a brutal, uncompromising one-man war on crime, relying on exceptional tactical proficiency, extreme pain tolerance, firearms mastery, and ruthless hand-to-hand combat.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech"
+        ],
+        "techniques": [
+          "Close-quarters knife and brutal melee fighting",
+          "Tactical firearms and explosives engagement",
+          "Interrogation through intimidation and torture",
+          "Marksman and sniper",
+          "Hand-to-hand combat and martial arts",
+          "Explosives and infiltration",
+          "Massacred the Irish mob's leadership; killed Billy Russo"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Heavy tactical body armor and ballistic vests",
+          "Exceptional physical durability and high pain tolerance",
+          "Defensive positioning and urban concealment",
+          "Kevlar body armor"
+        ]
+      },
+      "weaknesses": [
+        "Human physiological limits",
+        "Prone to heavy psychological strain and traumatic flashbacks",
+        "Relies heavily on external supply of weaponry and ammunition",
+        "No superpowers",
+        "Captured and imprisoned more than once",
+        "Haunted by hallucinations"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Marvel Comics (Punisher appearances)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Frank Castle, Jon Bernthal), with skills as listed for the comics character.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard human running",
+        "Tactical driving of civilian and military vehicles"
+      ],
+      "limitations": [
+        "Lacks supernatural powers or superhuman physical strength",
+        "Vulnerable to overwhelming coordinated firepower if trapped without cover"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punisher",
+          "supports": "Covers general abilities, weapons expertise, and comic book history."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Castle_(Marvel_Cinematic_Universe)",
+          "supports": "MCU Castle: Force Recon Marine; kills the Irish mob leaders, Schoonover and Russo; captured and imprisoned; hallucinations."
+        }
+      ],
+      "unknowns": [
+        "Exact limits of durability scaling between television appearances and comic depictions.",
+        "Unverified (cited source failed the automatic check): Survives severe beatings, gunshot wounds, and stabbings while continuing to fight back.",
+        "Unverified (cited source failed the automatic check): Systematically eliminates armed criminal gangs using improvised traps and firearms.",
+        "Unverified result (cited source failed the automatic check): inconclusive vs Daredevil (MCU)",
+        "Unverified campaign tag tech (cited source failed the automatic check): Utilizes advanced military firearms, explosives, and tactical gear.",
+        "Unverified campaign tag stealth (cited source failed the automatic check): Employs guerrilla tactics, stalking, and urban concealment to ambush targets.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Former Force Recon Marine waging a lethal one-man war on criminals."
+    },
+    {
+      "id": "mcu:Wolverine",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Deadpool & Wolverine, 2024), plus 20th Century Fox X-Men film depictions and Marvel Comics",
+      "summary": "Logan is an aggressive mutant combatant possessing an indestructible Adamantium-laced skeleton and retractable claws, backed by an accelerated healing factor that allows him to survive catastrophic trauma and engage in ferocious, close-quarters slashing combat.",
+      "offense": {
+        "domains": [
+          "physical"
+        ],
+        "techniques": [
+          "Adamantium claw slashing and stabbing",
+          "Berserker rage physical assault",
+          "Close-quarters grappling and knife combat",
+          "Adamantium claws",
+          "Enhanced strength, speed and reflexes",
+          "Superhumanly acute senses",
+          "With Deadpool destroyed the Time Ripper, killing Cassandra Nova"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Accelerated cellular regeneration and healing factor",
+          "Indestructible Adamantium skeleton and skull plating",
+          "Healing factor",
+          "Adamantium-laced skeleton"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to drowning or suffocation over extended periods",
+        "Susceptible to psychological trauma and berserker loss of control",
+        "Adamantium poisoning in certain advanced comic iterations",
+        "Berserker rage",
+        "Adamantium poisons him once his healing fails, as in Logan",
+        "Died of his wounds in Logan"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "X-Men (2000 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Deadpool & Wolverine (2024 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Comics (Wolverine appearances)",
+          "kind": "comic"
+        },
+        {
+          "title": "20th Century Fox X-Men films and Deadpool & Wolverine (Hugh Jackman).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard human running supplemented by superhuman agility and stamina"
+      ],
+      "limitations": [
+        "Cannot regenerate lost limbs instantly if Adamantium prevents cellular closure in specific ways, though typically regrows tissue rapidly",
+        "Melee-dependent range requiring close proximity to foes"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine",
+          "supports": "Covers mutant powers, healing factor, and adamantium claws."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine_(character)",
+          "supports": "Wolverine's healing factor, senses, adamantium skeleton and claws; berserker rage; adamantium poisoning; played by Hugh Jackman."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Logan_(film)",
+          "supports": "Logan's healing is failing and the adamantium is poisoning him; he dies protecting Laura."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+          "supports": "A Wolverine variant teams with Deadpool to destroy the Time Ripper, killing Cassandra Nova."
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "healing",
+          "claim": "Possesses a powerful regenerative healing factor that instantly cures wounds.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact upper threshold of durability against heavy cosmic or magical disintegration attacks.",
+        "Unverified (cited source failed the automatic check): Recovers rapidly from multiple gunshot wounds and heavy blunt force trauma.",
+        "Unverified (cited source failed the automatic check): Slices through heavy metallic barriers and armored opponents using retractable Adamantium claws.",
+        "Unverified result (cited source failed the automatic check): win vs Deadpool",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Mutant with a healing factor and an adamantium-laced skeleton and claws."
+    },
+    {
+      "id": "mcu:Zemo",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series (Captain America: Civil War, The Falcon and the Winter Soldier), plus Marvel Comics",
+      "summary": "Helmut Zemo is a master tactician, manipulator, and former Sokovian intelligence officer who relies on psychological warfare, espionage, strategic planning, and wealth to destabilize powerful organizations and pit heroes against one another.",
+      "offense": {
+        "domains": [
+          "tech",
+          "control",
+          "tactical",
+          "physical"
+        ],
+        "techniques": [
+          "Psychological manipulation and framing",
+          "Tactical firearms and explosive sabotage",
+          "Espionage and infiltration",
+          "Long-term planning and manipulation",
+          "Framed Bucky Barnes and reactivated his programming",
+          "Killed the other Winter Soldiers",
+          "Turned Stark against Rogers with the footage of his parents' deaths",
+          "Killed Nagel and destroyed most of the serum"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Concealment and operational secrecy",
+          "Subterfuge and using intermediaries as shields",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Normal human physical conditioning without superhuman resilience",
+        "Vulnerable to direct physical confrontation when cornered",
+        "No superpowers",
+        "Captured by T'Challa; later handed to the Dora Milaje"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Captain America: Civil War (2016 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Falcon and the Winter Soldier (2021 series)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Comics (Baron Zemo appearances)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Helmut Zemo, Daniel Brühl).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Standard human movement and international travel via private resources"
+      ],
+      "limitations": [
+        "Lacks supernatural abilities, energy projection, or superhuman physical attributes",
+        "Plans rely heavily on psychological vulnerabilities of others"
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baron_Zemo",
+          "supports": "Covers Helmut Zemo's cinematic and comic background as a master strategist and adversary to the Avengers."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Helmut_Zemo",
+          "supports": "MCU Zemo is a Sokovian baron and former special operations soldier seeking revenge on the Avengers."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
+          "supports": "Zemo bombs the UN, frames and triggers Barnes, kills the super-soldiers, splits the Avengers and is captured."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+          "supports": "Zemo escapes prison, kills Nagel, destroys the serum and is handed to the Dora Milaje."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Successfully fractured the Avengers by uncovering secrets and framing Bucky Barnes.",
+          "citation": "Captain America: Civil War (2016 film)",
+          "depiction": "Captain America: Civil War (2016 film)",
+          "source": 0
+        },
+        {
+          "claim": "Utilized trigger words to control the Winter Soldier remotely.",
+          "citation": "Captain America: Civil War (2016 film)",
+          "depiction": "Captain America: Civil War (2016 film)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Avengers",
+          "result": "win",
+          "citation": "Captain America: Civil War (2016 film)",
+          "note": "Successfully manipulated the team into civil conflict, achieving his goal without defeating them in direct combat.",
+          "depiction": "Captain America: Civil War (2016 film)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "infiltration",
+          "claim": "Expertly infiltrates high-security facilities and evades international intelligence agencies.",
+          "source": 0
+        },
+        {
+          "tag": "stealth",
+          "claim": "Operates from the shadows using covert operations and disguise.",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Extent of financial resources remaining post-imprisonment.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Sokovian baron and former special-operations soldier who set out to destroy the Avengers from within."
+    },
+    {
+      "id": "mcu:Black Panther|Intergalactic Emperor T'Challa",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Black Panther Vol. 7, 2018-2021)",
+      "summary": "Intergalactic Emperor T'Challa commands an interstellar empire across the cosmos, wielding advanced vibranium starships, high-tech armor, and a ruthless authoritarian military doctrine.",
+      "offense": {
+        "domains": [
+          "tech",
+          "energy",
+          "physical",
+          "tactical"
+        ],
+        "techniques": [
+          "Vibranium energy blades",
+          "Orbital bombardment",
+          "Imperial fleet deployment",
+          "Led the rebellion against the empire",
+          "Led an army of Earth's heroes to defeat N'Jadaka",
+          "Vibranium suit with claws"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Intergalactic Emperor armor",
+          "Vibranium energy shields",
+          "Imperial bodyguard forces",
+          "Bulletproof vibranium suit that absorbs impact"
+        ]
+      },
+      "weaknesses": [
+        "Internal rebellion",
+        "Loss of imperial communications network",
+        "Began the story with his memory erased, as a slave"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Black Panther (Marvel Comics, 2018-2021)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Black Panther (2018, Ta-Nehisi Coates): The Intergalactic Empire of Wakanda.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Starship transport",
+        "Powered flight armor"
+      ],
+      "limitations": [
+        "Relies heavily on imperial infrastructure and logistical supply lines"
+      ],
+      "formDifferences": "Swaps traditional Wakandan tribal gear and stealth focus for imperial starship commands, cosmic armor, and absolute authoritarian rule.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
+          "supports": "General attributes and variants of Black Panther"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Killmonger",
+          "supports": "The intergalactic empire's emperor conquered five galaxies and took the name N'Jadaka."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Ruled an empire spanning multiple star systems and suppressed colonial uprisings",
+          "citation": "Black Panther Vol. 7 #1-12",
+          "depiction": "Black Panther (Marvel Comics, 2018-2021)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "N'Jadaka (Intergalactic Empire)",
+          "result": "win",
+          "citation": "Black Panther Vol. 7 #25",
+          "note": "Reclaimed the empire and restored justice after overcoming memory wipes.",
+          "depiction": "Black Panther (Marvel Comics, 2018-2021)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Command of the Intergalactic Empire armada",
+          "dependsOn": "Imperial throne and control over regional satrapies",
+          "depiction": "Black Panther (Marvel Comics, 2018-2021)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "powered-armor",
+          "claim": "Wears advanced interstellar imperial armor integrated with vibranium",
+          "source": 0
+        },
+        {
+          "tag": "tech",
+          "claim": "Commands vast futuristic starships and technological weaponry",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact extent of his fleet outside the known sectors of the Intergalactic Empire",
+        "The cited pages do not describe T'Challa himself reigning as emperor.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "T'Challa in the Intergalactic Empire of Wakanda story: mind-wiped and enslaved by Emperor N'Jadaka, he became a rebel leader and overthrew him."
+    },
+    {
+      "id": "mcu:Captain America|Hydra Supreme (Steve Rogers)",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Secret Empire, 2017)",
+      "summary": "Hydra Supreme is a fascist incarnation of Steve Rogers, combining peak super-soldier physical conditioning with absolute tactical control over global military forces and a corrupted vibranium shield.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech",
+          "control",
+          "tactical"
+        ],
+        "techniques": [
+          "Shield throwing",
+          "Ruthless close-quarters combat",
+          "Tactical military strike coordination",
+          "Commands Hydra, S.H.I.E.L.D. and Earth's defenses",
+          "Armor that harnesses the Cosmic Cube",
+          "Took over the United States"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Vibranium-alloy shield",
+          "Hydra armored combat uniform",
+          "Elite tactical guards",
+          "Cosmic Cube-powered armor"
+        ]
+      },
+      "weaknesses": [
+        "Psychological conflict regarding his true identity",
+        "Reliance on Cosmic Cube reality-altering history",
+        "Defeated when the real Steve Rogers returned and Kobik turned against him",
+        "Imprisoned afterwards"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Secret Empire (2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Secret Empire (2017).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Peak human sprinting",
+        "Military transport vehicles"
+      ],
+      "limitations": [
+        "Subject to reality corrections if the Cosmic Cube's influence is undone"
+      ],
+      "formDifferences": "Replaces noble idealism with ruthless totalitarian ideology, utilizing high-tech Hydra armor and state-level military assets.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_America",
+          "supports": "Captain America baseline abilities and combat style"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Secret_Empire_(2017_comic)",
+          "supports": "Kobik rewrote Rogers into a Hydra agent; he takes over the US, wears Cube-powered armor and is defeated by the real Steve Rogers."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Conquered the United States and subjugated superhero resistance forces using political positioning and military might",
+          "citation": "Secret Empire #1-10",
+          "depiction": "Secret Empire (2017)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "United States Avengers",
+          "result": "win",
+          "citation": "Secret Empire #3",
+          "note": "Successfully trapped heroes outside planetary shields.",
+          "depiction": "Secret Empire (2017)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Control of the United States defense grid and global Hydra sleeper cells",
+          "dependsOn": "Political authority established via Cosmic Cube history manipulation",
+          "depiction": "Secret Empire (2017)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "tech",
+          "claim": "Utilizes advanced Hydra battle armor and global satellite networks",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "True baseline morality when separated from the Kobik alteration",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "A version of Steve Rogers rewritten by the sentient Cosmic Cube Kobik into a lifelong Hydra agent."
+    },
+    {
+      "id": "mcu:Doctor Strange|God of Magic Strange",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Doctor Strange #381-385, 2017-2018)",
+      "summary": "God of Magic Strange is infused with the primordial magical energy of Yggdrasil, granting him godlike mystical supremacy over reality, divine spells, and dimensional forces.",
+      "offense": {
+        "domains": [
+          "magic",
+          "energy",
+          "control",
+          "cosmic"
+        ],
+        "techniques": [
+          "Divine Asgardian spellcasting",
+          "Reality warping",
+          "Mystical entity binding",
+          "More magic than he had ever held, drawn from the World Tree",
+          "Staff of Yggdrasil",
+          "Fought Loki and won back the title of Sorcerer Supreme"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Divine mystical shields",
+          "World Tree magical aura",
+          "Incorporeal transubstantiation",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Instability of raw divine power",
+        "Vulnerability to absolute anti-magic nullification",
+        "The magic's cost was passed to the Sentry, whom he used and betrayed",
+        "Possessed by the Void during the fight",
+        "Gave the power back afterwards"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Doctor Strange #381-385 (2017-2018)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Doctor Strange #381-385 (2017-2018, Donny Cates): Loki, Sorcerer Supreme.",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Self-teleport",
+        "Dimensional flight"
+      ],
+      "limitations": [
+        "Power source is tied to cosmic mystical trees and divine pantheons"
+      ],
+      "formDifferences": "Massive amplification of standard sorcery into divine, reality-shaping magic drawn from the World Tree rather than traditional dimensional entities.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange",
+          "supports": "Doctor Strange magical abilities and history"
+        },
+        {
+          "url": "https://screenrant.com/doctor-strange-god-magic/",
+          "supports": "In Doctor Strange #383 Yggdrasil fills Strange with magic and he calls himself a God of Magic, no longer mortal."
+        },
+        {
+          "url": "https://www.cbr.com/king-in-black-doctor-strange-asgardian-powers/",
+          "supports": "Strange took power from Yggdrasil to beat Loki and win back the Sorcerer Supreme role, then surrendered it."
+        },
+        {
+          "url": "https://www.cbr.com/doctor-strange-the-void/",
+          "supports": "Strange used the Sentry to bear the cost of the World Tree's magic and became possessed by the Void."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Overpowered Loki when Loki held the title of Sorcerer Supreme by unleashing divine Asgardian magic",
+          "citation": "Doctor Strange #385",
+          "depiction": "Doctor Strange #381-385 (2017-2018)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Loki (Sorcerer Supreme)",
+          "result": "win",
+          "citation": "Doctor Strange #385",
+          "note": "Reclaimed the title of Sorcerer Supreme through sheer divine power.",
+          "depiction": "Doctor Strange #381-385 (2017-2018)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Omni-magical awareness and infinite spell capacity",
+          "dependsOn": "Connection to Yggdrasil, the World Tree",
+          "depiction": "Doctor Strange #381-385 (2017-2018)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "magic",
+          "claim": "Wields supreme divine magic drawn directly from Yggdrasil",
+          "source": 0
+        },
+        {
+          "tag": "spellcaster",
+          "claim": "Casts reality-altering divine spells with effortless gestures",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Long-term mental toll of retaining godlike magical energy",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Strange after Yggdrasil, the World Tree, filled him with Asgardian magic so he could take on Loki, who had replaced him as Sorcerer Supreme."
+    },
+    {
+      "id": "mcu:Hulk|Titan Hulk",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Hulk Vol. 5, 2021-2022)",
+      "summary": "Titan Hulk is an apex rage persona that emerges when Bruce Banner completely loses control of his mental engine, characterized by monstrous horn-like projections, devastating physical strength, and malicious sadism.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy"
+        ],
+        "techniques": [
+          "Devastating punches",
+          "Sonic thunderclaps",
+          "Rage shockwaves",
+          "Over thirty feet tall with claws and radiating red energy",
+          "Siphons energy from other gamma monsters",
+          "Quickly dismantled a group of Abominations"
+        ],
+        "range": "melee"
+      },
+      "defense": {
+        "mechanisms": [
+          "Extreme impenetrable hide",
+          "Massive regenerative healing factor",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Psychological trauma rooted in Banner's past",
+        "Total lack of tactical restraint",
+        "Not under Banner's control"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Hulk Vol. 5 (2021-2022)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Hulk (2021, Donny Cates and Ryan Ottley).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Leaping massive distances across continents"
+      ],
+      "limitations": [
+        "Operates purely on unbridled destruction without strategic finesse"
+      ],
+      "formDifferences": "Surpasses standard Hulk strength with horned morphology, extreme sadism, and immunity to normal mental pacification protocols.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk",
+          "supports": "Hulk physical attributes and alternate personas"
+        },
+        {
+          "url": "https://www.cbr.com/hulk-monolith-predicts-bruce-banner-death-marvel/",
+          "supports": "Titan stands over 30 feet tall with black skin, sharp claws and red energy."
+        },
+        {
+          "url": "https://screenrant.com/hulk-deadliest-form-titan-new-power-comics/",
+          "supports": "In Hulk #6 Titan siphons energy from the Abominations and dismantles them."
+        },
+        {
+          "url": "https://screenrant.com/hulk-deadliest-form-titan-explained-brian-banner-father/",
+          "supports": "Titan is Bruce's traumatic projection of his father Brian Banner."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Ripped through reinforced celestial-level armor and overpowered standard Hulk control mechanisms",
+          "citation": "Hulk Vol. 5 #1-6",
+          "depiction": "Hulk Vol. 5 (2021-2022)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Thor",
+          "result": "inconclusive",
+          "citation": "Hulk Vol. 5 #6",
+          "note": "Fought to a standstill before Banner managed to suppress the engine.",
+          "depiction": "Hulk Vol. 5 (2021-2022)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Full Titan manifestation",
+          "dependsOn": "Extreme psychological overload within Starship Hulk's engine",
+          "depiction": "Hulk Vol. 5 (2021-2022)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "self-regeneration",
+          "claim": "Instantly heals from catastrophic physical trauma",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Absolute ceiling of Titan's strength scaling relative to anger",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Titan, \"the Hulk's Hulk\": a persona that emerges when Banner loses control of Starship Hulk, later revealed as a projection of his abusive father."
+    },
+    {
+      "id": "mcu:Jean Grey|Phoenix Force Jean Grey",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (X-Men)",
+      "summary": "Phoenix Force Jean Grey channels the cosmic avatar of life and passion, wielding infinite telepathy, telekinesis, and stellar energy manipulation capable of consuming worlds.",
+      "offense": {
+        "domains": [
+          "energy",
+          "psychic",
+          "control",
+          "mental",
+          "cosmic"
+        ],
+        "techniques": [
+          "Phoenix raptor construct projection",
+          "Molecular disintegration",
+          "Planetary telepathic assault",
+          "Telekinetic control of matter",
+          "Generates and absorbs energy",
+          "Telepathy on a cosmic scale",
+          "As Dark Phoenix consumed a star"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Cosmic forcefields",
+          "Resurrection from the White Hot Room",
+          "Energy dissipation",
+          "Reborn from a cosmic egg if killed"
+        ]
+      },
+      "weaknesses": [
+        "Mental instability under immense emotional duress",
+        "Vulnerability to cosmic-level psychic dampeners",
+        "The power can drive a host insane; corrupted into Dark Phoenix",
+        "Took her own life to stop the threat"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Uncanny X-Men (Marvel Comics)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics (X-Men).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Self-teleport across star systems",
+        "Space travel"
+      ],
+      "limitations": [
+        "Prone to corruption or loss of control if mortal emotions overwhelm the entity"
+      ],
+      "formDifferences": "Enhances base mutant telepathy and telekinesis to omnipotent cosmic levels with unlimited destructive and restorative potential.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jean_Grey",
+          "supports": "Jean Grey and Phoenix Force history"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Force_(comics)",
+          "supports": "The Phoenix Force manipulates matter, energy and life, with cosmic telepathy and telekinesis; it can drive hosts insane."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Consumed the energy of a star and obliterated an entire solar system during a dark surge",
+          "citation": "The Dark Phoenix Saga (Uncanny X-Men #135-137)",
+          "depiction": "Uncanny X-Men (Marvel Comics)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Shi'ar Imperial Guard",
+          "result": "win",
+          "citation": "Uncanny X-Men #137",
+          "note": "Overwhelmed multiple elite combatants before choosing to end the threat.",
+          "depiction": "Uncanny X-Men (Marvel Comics)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Planetary destruction and stellar resurrection",
+          "dependsOn": "Bond with the cosmic Phoenix Force entity",
+          "depiction": "Uncanny X-Men (Marvel Comics)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Soars through interstellar space via Phoenix energy wings",
+          "source": 0
+        },
+        {
+          "tag": "telepathy",
+          "claim": "Commands planetary-scale telepathic communication and domination",
+          "source": 0
+        },
+        {
+          "tag": "telekinesis",
+          "claim": "Manipulates matter at a subatomic and stellar scale",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact boundaries of Phoenix rebirth mechanics",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Jean Grey as host of the Phoenix Force."
+    },
+    {
+      "id": "mcu:Jean Grey|White Phoenix of the Crown",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (X-Men: Phoenix - Endsong, 2005)",
+      "summary": "The White Phoenix of the Crown represents absolute mastery over the Phoenix Force, granting Jean Grey omnipotent control over reality, timelines, and the totality of the multiverse's life matrix.",
+      "offense": {
+        "domains": [
+          "energy",
+          "psychic",
+          "control",
+          "magic",
+          "mental",
+          "cosmic",
+          "reality"
+        ],
+        "techniques": [
+          "Multiversal reality restoration",
+          "Absolute timeline reconstruction",
+          "Conceptual telepathic mastery",
+          "Full Phoenix power in harmony with the host",
+          "Defeated Sublime and erased the dystopian future of Here Comes Tomorrow"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Crown authority over creation",
+          "Absolute conceptual invulnerability",
+          "Timeline immunity",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Self-imposed moral restrictions on altering free will across realities"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "X-Men: Phoenix - Endsong (2005)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics (X-Men).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Multiversal translocation",
+        "Flight"
+      ],
+      "limitations": [
+        "Seldom manifests fully to avoid disrupting universal balance"
+      ],
+      "formDifferences": "Transcends standard Phoenix avatars to become the absolute ruler and heart of the Phoenix Force, clad in white and gold with complete mastery over existence.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jean_Grey",
+          "supports": "White Phoenix of the Crown status and feats"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Force_(comics)",
+          "supports": "After Endsong Jean asserted she and the Force were one entity, marked by a white and gold costume."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Restored a fractured timeline and healed the entire Phoenix Force entity from corruption",
+          "citation": "X-Men: Phoenix - Endsong #5",
+          "depiction": "X-Men: Phoenix - Endsong (2005)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Ord and the Breakworld forces",
+          "result": "win",
+          "citation": "X-Men: Phoenix - Endsong #5",
+          "note": "Effortlessly neutralized all hostile combatants and resurrected fallen allies.",
+          "depiction": "X-Men: Phoenix - Endsong (2005)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Multiversal reality creation and resurrection",
+          "dependsOn": "Sitting upon the White Hot Room's Crown",
+          "depiction": "X-Men: Phoenix - Endsong (2005)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Transcendental flight across dimensions and timelines",
+          "source": 0
+        },
+        {
+          "tag": "telepathy",
+          "claim": "Connects with the consciousness of all living beings in existence",
+          "source": 0
+        },
+        {
+          "tag": "telekinesis",
+          "claim": "Restructures damaged timelines and realities effortlessly",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Limits of the Crown's authority over higher-dimensional entities",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Jean Grey as one with the Phoenix Force, marked by a white and gold costume."
+    },
+    {
+      "id": "mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)",
+      "continuity": "Marvel Cinematic Universe films and Disney+ series, and Marvel Comics (Acts of Vengeance, 1989-1990)",
+      "summary": "Cosmic Spider-Man wields the omnipotent Uni-Power, granting him godlike cosmic awareness, matter manipulation, flight, and near-invulnerability while retaining his spider agility.",
+      "offense": {
+        "domains": [
+          "energy",
+          "physical",
+          "cosmic"
+        ],
+        "techniques": [
+          "Cosmic ray beams",
+          "Subatomic matter transmutation",
+          "Enhanced spider-punch",
+          "Greatly increased strength, speed and durability",
+          "Energy blasts and matter manipulation",
+          "Destroyed the Tri-Sentinel"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Cosmic energy forcefields",
+          "Invulnerability to conventional weaponry",
+          "Not established by the cited sources"
+        ]
+      },
+      "weaknesses": [
+        "Temporary nature of the Uni-Power bond",
+        "Moral hesitation in utilizing lethal cosmic force",
+        "He did not understand the power at first",
+        "Temporary"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Spectacular Spider-Man #158 (1989)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Acts of Vengeance (1989-1990).",
+          "kind": "earlier-record"
+        }
+      ],
+      "mobility": [
+        "Cosmic flight",
+        "Super-speed",
+        "Flight"
+      ],
+      "limitations": [
+        "The Uni-Power departs once the crisis that summoned it is resolved"
+      ],
+      "formDifferences": "Upgrades standard street-level webs and agility into cosmic flight, energy projection, and godlike strength capable of defeating powerhouses effortlessly.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Universe",
+          "supports": "Uni-Power history and powers granted to Spider-Man"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Acts_of_Vengeance",
+          "supports": "Spider-Man held Captain Universe's powers when he stopped Loki's Tri-Sentinel."
+        }
+      ],
+      "feats": [
+        {
+          "claim": "Easily hurled the Hulk into orbit with a single backhand blow",
+          "citation": "Spectacular Spider-Man #158",
+          "depiction": "Spectacular Spider-Man #158 (1989)",
+          "source": 0
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Graviton",
+          "result": "win",
+          "citation": "Spider-Man #31 (Acts of Vengeance)",
+          "note": "Neutralized Graviton's gravity control with overwhelming cosmic energy.",
+          "depiction": "Spectacular Spider-Man #158 (1989)",
+          "source": 0
+        }
+      ],
+      "conditional": [
+        {
+          "ability": "Cosmic blast projection and invulnerability",
+          "dependsOn": "Bond with the sentient Uni-Power",
+          "depiction": "Spectacular Spider-Man #158 (1989)",
+          "source": 0
+        }
+      ],
+      "campaignTags": [
+        {
+          "tag": "flight",
+          "claim": "Flies through the atmosphere and space using cosmic energy",
+          "source": 0
+        }
+      ],
+      "unknowns": [
+        "Exact upper limit of the Uni-Power when channeled through Spider-Man's psyche",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Spider-Man while he held the Uni-Power of Captain Universe."
+    },
+    {
+      "id": "mcu:Spider-Man|Iron Spider",
+      "continuity": "Marvel Cinematic Universe films (Avengers: Infinity War, Avengers: Endgame, Spider-Man: Far From Home, Spider-Man: No Way Home), plus Marvel Comics",
+      "summary": "Peter Parker equipped with the high-tech Iron Spider nanosuit, combining his superhuman agility, spider-sense, and web-slinging with advanced mechanical waldo arms, enhanced durability, and integrated HUD tactical systems.",
+      "offense": {
+        "domains": [
+          "physical",
+          "tech"
+        ],
+        "techniques": [
+          "Nanotech mechanical waldo arm strikes",
+          "Web-shooter entanglement and projectile trapping",
+          "Acrobatic martial arts combined with superhuman strength",
+          "Nanotechnology armor",
+          "Helped subdue Thanos on Titan"
+        ],
+        "range": "ranged"
+      },
+      "defense": {
+        "mechanisms": [
+          "Advanced nanotech armor plating with high impact resistance",
+          "Precognitive Spider-Sense warning of incoming threats",
+          "Enhanced durability and rapid physical recovery",
+          "Nanotech armor"
+        ]
+      },
+      "weaknesses": [
+        "Dependence on suit power and nanotech integrity",
+        "Vulnerable to sensory overload affecting Spider-Sense",
+        "Octavius tore the nanotech out of the suit in No Way Home"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Avengers: Infinity War (2018 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Avengers: Endgame (2019 film)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Marvel Comics (Iron Spider appearances)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Cinematic Universe (Avengers: Infinity War onward).",
+          "kind": "earlier-record"
+        }
+      ],
+      "formDifferences": "Equips Peter Parker with Tony Stark's advanced nanotech suit, adding retractable mechanical spider-legs (waldos), enhanced atmospheric protection, improved armor durability, and advanced HUD tactical processing.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+          "supports": "Covers Spider-Man's cinematic appearances and suit upgrades in the Marvel Cinematic Universe."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Spider",
+          "supports": "Covers the capabilities, design, and features of the Iron Spider armor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Parker_(Marvel_Cinematic_Universe)",
+          "supports": "The Iron Spider armor is nanotech developed by Tony Stark; Peter wears it against Thanos on Titan."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+          "supports": "Octavius tears nanotech from the Iron Spider suit, which bonds with his tentacles."
+        }
+      ],
+      "unknowns": [
+        "Exact limits of nanotech repair speed under continuous heavy bombardment.",
+        "Specific suit functions are not listed in the cited pages.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "earlierSummary": "Nanotech armor Tony Stark built for Peter Parker."
+    },
+    {
+      "id": "mcu:Wolverine|Phoenix Wolverine",
+      "continuity": "Marvel Comics, Earth-14412 (Jason Aaron's Thor and Avengers), plus general Marvel Comics multiverse depictions",
+      "summary": "An apocalyptic far-future incarnation of Logan empowered by the cosmic Phoenix Force, combining his indestructible Adamantium skeleton and healing factor with near-limitless cosmic fire manipulation, planetary-scale energy projection, and resurrection abilities.",
+      "offense": {
+        "domains": [
+          "physical",
+          "energy",
+          "magic",
+          "cosmic"
+        ],
+        "techniques": [
+          "Phoenix-infused Adamantium claw strikes",
+          "Cosmic fire projection and incineration",
+          "Reality-warping and stellar-scale destruction",
+          "Phoenix Force on top of his claws and healing factor",
+          "Destroyed stars and dying worlds",
+          "Beat King Thor"
+        ],
+        "range": "strategic"
+      },
+      "defense": {
+        "mechanisms": [
+          "Cosmic forcefields and absolute invulnerability",
+          "Complete cellular and spiritual resurrection via the Phoenix Force",
+          "Adamantium-laced skeletal structure",
+          "Healing factor",
+          "Resurrected by the Phoenix"
+        ]
+      },
+      "weaknesses": [
+        "Vulnerability to extreme cosmic entities capable of subverting or stripping the Phoenix Force",
+        "Internal psychological burden of hosting a cosmic entity of destruction and rebirth",
+        "Burned to a skeleton by Doom's hellfire",
+        "Gave up the Phoenix Force to Mjolnir",
+        "Later killed by a Mystique who stole the Phoenix"
+      ],
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Marvel Cinematic Universe films and Disney+ series",
+          "kind": "source"
+        },
+        {
+          "title": "Thor (Marvel Comics, Jason Aaron run)",
+          "kind": "comic"
+        },
+        {
+          "title": "Avengers (Marvel Comics, Jason Aaron run)",
+          "kind": "comic"
+        },
+        {
+          "title": "Marvel Comics, Earth-14412 (Jason Aaron's Thor and Avengers): Old Man Phoenix.",
+          "kind": "earlier-record"
+        }
+      ],
+      "formDifferences": "Upgrades baseline Wolverine with the full might of the Phoenix Force, granting cosmic flight, universal energy projection, planetary-scale destruction, and absolute immortality.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine",
+          "supports": "Covers Wolverine's baseline mutant traits and adamantium enhancements."
+        },
+        {
+          "url": "https://www.cbr.com/wolverine-phoenix-logan-cosmic-god/",
+          "supports": "Old Man Phoenix has Wolverine's abilities plus the Phoenix Force; he destroyed celestial bodies, fought King Thor and was burned by Doom."
+        },
+        {
+          "url": "https://screenrant.com/wolverine-xmen-phoenix-powers-most-powerful-form-fight/",
+          "supports": "Old Man Phoenix was killed by a Mystique variant who stole his Phoenix powers, then reassembled."
+        }
+      ],
+      "unknowns": [
+        "Full extent of power scaling when clashing with prime cosmic entities outside of Earth-14412.",
+        "New profile 2026-11-15 (Claude): built only from the cited pages; anything they did not state was left out. Not independently reviewed.",
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+      ],
+      "researchStatus": "provisional",
+      "mobility": [
+        "Space flight"
+      ],
+      "earlierSummary": "A far-future Logan resurrected by the Phoenix Force as its last host."
+    }
+  ]
+}
