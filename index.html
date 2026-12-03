@@ -1244,16 +1244,17 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-combat.js?v=20261203-army-last-stand"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261203-eligibility-review"></script>
-<script src="data/campaign.js?v=20261203-eligibility-review"></script>
+<script src="data/campaign.js?v=20261203-rangers"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
 <script src="data/gauntlet.js"></script>
 <script src="data/gauntlet-feed.js"></script>
 <script src="data/archetype-groups.js?v=20261130-v2"></script>
-<script src="data/campaign-variant-expansion.js"></script>
-<script src="data/variant-abilities.js"></script>
-<script src="data/campaign-strategy.js?v=20261201-rotating-board"></script>
+<script src="data/ranger-mantles.js?v=20261203"></script>
+<script src="data/campaign-variant-expansion.js?v=20261203-rangers"></script>
+<script src="data/variant-abilities.js?v=20261203-rangers"></script>
+<script src="data/campaign-strategy.js?v=20261203-rangers"></script>
 <script src="data/after-action.js?v=20261203-armies"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
@@ -3103,6 +3104,7 @@ function poolCandidates(pool) {
   const list = pool.entries.map((e, i) => {
     const enrichment = window.DA_POOL_LORE?.[pool.id]?.[e[0]] || null;
     const c = { id: pool.id + ':' + candSlug(e[0]), n: e[0], e: e[1] || '', t: (typeof enrichment?.short === 'string' && enrichment.short.trim()) || e[2] || '', a: e[3].map(clampAttr), pool: pool.id, g: mem ? (mem[e[0]] || []).slice() : [], taxonomy: Array.isArray(e[4]) ? e[4].slice() : [], archetype: typeof e[5] === 'string' ? e[5] : null };
+    if (pool.id === "rangers") c.sig = window.DA_RANGERS.bases[e[0]].signature;
     if (sigs[e[0]]) c.sig = { name: sigs[e[0]][0], kind: sigs[e[0]][1] };
     if (booms && booms.has(e[0])) c.boom = true;
     return c;
@@ -4155,6 +4157,7 @@ function mashupOnly(id) { const seen = new Set(getCands('games').map(c => c.n));
 // Mashup selections are encoded in the pool ID so saved drafts and multiplayer
 // contests preserve the exact same universe subset across devices.
 const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr', 'harrypotter', 'actionmovies', 'mashup'];
+if (POOLS.rangers) BUILTIN.splice(BUILTIN.indexOf('mashup'), 0, 'rangers');
 const MASHUP_SOURCES = BUILTIN.filter(id => id !== 'mashup');
 function isMashupId(id) { return id === 'mashup' || (typeof id === 'string' && id.startsWith('mashup:')); }
 function mashupSources(id) {
