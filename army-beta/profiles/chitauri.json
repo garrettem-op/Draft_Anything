@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "chitauri",
+  "name": "Chitauri invasion infantry",
+  "continuity": "The Avengers (2012), New York",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 115,
+    "unitType": "Chitauri foot soldiers with energy weapons",
+    "note": "Scenario headcount for matchup testing. The invasion fields armed ground troops. Excludes chariots and Leviathans; assumes a functioning command link."
+  },
+  "ratings": {
+    "meleeOffense": 65,
+    "rangedOffense": 73,
+    "meleeDefense": 57,
+    "rangedDefense": 54,
+    "antiAir": 38,
+    "antiArmor": 46,
+    "mobility": 66,
+    "moraleResilience": 77
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.youtube.com/watch?v=cILXVO90DeI",
+      "supports": "The invasion fields armed ground troops. Excludes chariots and Leviathans; assumes a functioning command link."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Chitauri foot soldiers with energy weapons",
+    "penetration": 2,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "mcu:loki",
+  "ratingRationale": {
+    "meleeOffense": "Chitauri foot soldiers with energy weapons. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "Chitauri foot soldiers with energy weapons. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Chitauri foot soldiers with energy weapons. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Chitauri foot soldiers with energy weapons. A closing formation is exposed between cover and contact.",
+    "antiAir": "Chitauri foot soldiers with energy weapons. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Chitauri foot soldiers with energy weapons. The detachment can threaten protected targets in suitable conditions.",
+    "mobility": "Chitauri foot soldiers with energy weapons. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Chitauri foot soldiers with energy weapons. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

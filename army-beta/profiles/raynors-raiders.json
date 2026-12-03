@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "raynors-raiders",
+  "name": "Raynor’s Raiders marines",
+  "continuity": "StarCraft II: Wings of Liberty",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 90,
+    "unitType": "Campaign marines with C-14 gauss rifles",
+    "note": "Scenario headcount for matchup testing. The marine rifle can attack ground and air targets. Excludes medics, bunkers, upgrades and Raynor personally."
+  },
+  "ratings": {
+    "meleeOffense": 43,
+    "rangedOffense": 83,
+    "meleeDefense": 52,
+    "rangedDefense": 65,
+    "antiAir": 78,
+    "antiArmor": 48,
+    "mobility": 60,
+    "moraleResilience": 78
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://liquipedia.net/starcraft2/Marine_%28Wings_of_Liberty_Campaign%29",
+      "supports": "The marine rifle can attack ground and air targets. Excludes medics, bunkers, upgrades and Raynor personally."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Campaign marines with C-14 gauss rifles",
+    "penetration": 2,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "games:jim-raynor",
+  "ratingRationale": {
+    "meleeOffense": "Campaign marines with C-14 gauss rifles. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "Campaign marines with C-14 gauss rifles. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Campaign marines with C-14 gauss rifles. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Campaign marines with C-14 gauss rifles. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Campaign marines with C-14 gauss rifles. Weapons and engagement angles permit sustained attacks on visible airborne targets.",
+    "antiArmor": "Campaign marines with C-14 gauss rifles. The detachment can threaten protected targets in suitable conditions.",
+    "mobility": "Campaign marines with C-14 gauss rifles. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Campaign marines with C-14 gauss rifles. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

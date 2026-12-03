@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "last-alliance",
+  "name": "Last Alliance infantry",
+  "continuity": "Second Age, Battle of Dagorlad",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 90,
+    "unitType": "Elven and Númenórean line fighters",
+    "note": "Scenario headcount for matchup testing. Allied contingents include the Dúnedain and Elves. This detachment represents a mixed line with supporting bows."
+  },
+  "ratings": {
+    "meleeOffense": 89,
+    "rangedOffense": 69,
+    "meleeDefense": 91,
+    "rangedDefense": 72,
+    "antiAir": 33,
+    "antiArmor": 36,
+    "mobility": 68,
+    "moraleResilience": 92
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Dagorlad",
+      "supports": "Allied contingents include the Dúnedain and Elves. This detachment represents a mixed line with supporting bows."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Elven and Númenórean line fighters",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "lotr:gil-galad",
+  "ratingRationale": {
+    "meleeOffense": "Elven and Númenórean line fighters. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Elven and Númenórean line fighters. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Elven and Númenórean line fighters. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Elven and Númenórean line fighters. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Elven and Númenórean line fighters. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Elven and Númenórean line fighters. No specialized anti-armor system included in the deployment.",
+    "mobility": "Elven and Númenórean line fighters. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Elven and Númenórean line fighters. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

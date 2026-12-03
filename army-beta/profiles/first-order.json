@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "first-order",
+  "name": "First Order stormtroopers",
+  "continuity": "Star Wars sequel trilogy",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 105,
+    "unitType": "Standard rifle infantry",
+    "note": "Scenario headcount for matchup testing. Training encourages improvisation; ordinary infantry carry blasters. Excludes specialist weapons and vehicles."
+  },
+  "ratings": {
+    "meleeOffense": 54,
+    "rangedOffense": 79,
+    "meleeDefense": 67,
+    "rangedDefense": 72,
+    "antiAir": 48,
+    "antiArmor": 42,
+    "mobility": 70,
+    "moraleResilience": 82
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.starwars.com/databank/first-order-stormtroopers",
+      "supports": "Training encourages improvisation; ordinary infantry carry blasters. Excludes specialist weapons and vehicles."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Standard rifle infantry",
+    "penetration": 2,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "starwars:captain-phasma",
+  "ratingRationale": {
+    "meleeOffense": "Standard rifle infantry. Close engagement gives up the advantages of the primary weapon or numerical support.",
+    "rangedOffense": "Standard rifle infantry. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Standard rifle infantry. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Standard rifle infantry. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Standard rifle infantry. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Standard rifle infantry. No specialized anti-armor system included in the deployment.",
+    "mobility": "Standard rifle infantry. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Standard rifle infantry. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

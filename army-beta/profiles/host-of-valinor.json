@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "host-of-valinor",
+  "name": "Host of Valinor infantry",
+  "continuity": "The Silmarillion, War of Wrath",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 75,
+    "unitType": "Vanyar and Noldor contingent",
+    "note": "Scenario headcount for matchup testing. Vanyar and Noldor participate in the host. This deployment excludes divine intervention and named commanders."
+  },
+  "ratings": {
+    "meleeOffense": 92,
+    "rangedOffense": 73,
+    "meleeDefense": 90,
+    "rangedDefense": 76,
+    "antiAir": 37,
+    "antiArmor": 43,
+    "mobility": 73,
+    "moraleResilience": 94
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tolkiengateway.net/wiki/Host_of_the_Valar",
+      "supports": "Vanyar and Noldor participate in the host. This deployment excludes divine intervention and named commanders."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Vanyar and Noldor contingent",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": null,
+  "ratingRationale": {
+    "meleeOffense": "Vanyar and Noldor contingent. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Vanyar and Noldor contingent. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Vanyar and Noldor contingent. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Vanyar and Noldor contingent. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Vanyar and Noldor contingent. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Vanyar and Noldor contingent. No specialized anti-armor system included in the deployment.",
+    "mobility": "Vanyar and Noldor contingent. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Vanyar and Noldor contingent. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

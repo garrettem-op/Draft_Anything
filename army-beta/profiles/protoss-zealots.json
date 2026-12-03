@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "protoss-zealots",
+  "name": "Protoss zealots",
+  "continuity": "StarCraft II: Legacy of the Void",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 55,
+    "unitType": "Unupgraded zealots with psi blades",
+    "note": "Scenario headcount for matchup testing. Ground-only melee unit with psi blades and shields. Excludes Charge and shield regeneration during an exchange."
+  },
+  "ratings": {
+    "meleeOffense": 93,
+    "rangedOffense": 0,
+    "meleeDefense": 87,
+    "rangedDefense": 53,
+    "antiAir": 0,
+    "antiArmor": 59,
+    "mobility": 64,
+    "moraleResilience": 92
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://liquipedia.net/starcraft2/Zealot",
+      "supports": "Ground-only melee unit with psi blades and shields. Excludes Charge and shield regeneration during an exchange."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Unupgraded zealots with psi blades",
+    "penetration": 2,
+    "resistance": 2,
+    "bodyResistance": 2,
+    "airTargets": false
+  },
+  "commanderId": null,
+  "ratingRationale": {
+    "meleeOffense": "Unupgraded zealots with psi blades. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "No eligible attack of this type with the listed equipment.",
+    "meleeDefense": "Unupgraded zealots with psi blades. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Unupgraded zealots with psi blades. A closing formation is exposed between cover and contact.",
+    "antiAir": "No eligible attack of this type with the listed equipment.",
+    "antiArmor": "Unupgraded zealots with psi blades. The detachment can threaten protected targets in suitable conditions.",
+    "mobility": "Unupgraded zealots with psi blades. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Unupgraded zealots with psi blades. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

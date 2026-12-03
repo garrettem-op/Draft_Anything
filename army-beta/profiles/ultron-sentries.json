@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "ultron-sentries",
+  "name": "Ultron sentries",
+  "continuity": "Avengers: Age of Ultron, Sokovia",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 85,
+    "unitType": "Standard sentry bodies",
+    "note": "Scenario headcount for matchup testing. The Sokovia battle shows numerous expendable drone bodies. Excludes prime Ultron, replication and network escape."
+  },
+  "ratings": {
+    "meleeOffense": 76,
+    "rangedOffense": 65,
+    "meleeDefense": 69,
+    "rangedDefense": 66,
+    "antiAir": 54,
+    "antiArmor": 46,
+    "mobility": 83,
+    "moraleResilience": 91
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.marvel.com/movies/avengers-age-of-ultron",
+      "supports": "The Sokovia battle shows numerous expendable drone bodies. Excludes prime Ultron, replication and network escape."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Standard sentry bodies",
+    "penetration": 2,
+    "resistance": 2,
+    "bodyResistance": 2,
+    "airTargets": true
+  },
+  "commanderId": "mcu:ultron",
+  "ratingRationale": {
+    "meleeOffense": "Standard sentry bodies. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Standard sentry bodies. A dedicated projectile weapon supports repeated aimed attacks.",
+    "meleeDefense": "Standard sentry bodies. Mass or spacing matters more to survival than individual parrying.",
+    "rangedDefense": "Standard sentry bodies. Cover, spacing or maneuver provide an opportunity to evade fire.",
+    "antiAir": "Standard sentry bodies. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Standard sentry bodies. The detachment can threaten protected targets in suitable conditions.",
+    "mobility": "Standard sentry bodies. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Standard sentry bodies. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

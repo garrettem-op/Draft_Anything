@@ -1,7 +1,7 @@
 (function(root){
 const {deploy,resolveCompanyEvent,loseIndependent,validateRatings}=root.DA_ARMY_CORE;
 
-const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje', 'gungan-grand-army', 'trade-federation-b1'];
+const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje', 'gungan-grand-army', 'trade-federation-b1', 'achaeans', 'last-alliance', 'pandoran-riders', 'crazy-88', 'rohirrim', 'morgul-host', 'moria-orcs', 'first-order', 'xerxes-infantry', 'chitauri', 'ultron-sentries', 'protoss-zealots', 'raynors-raiders', 'putty-patrol', 'angband-host', 'host-of-valinor'];
 const fields = [
   {name:'Thermopylae', frontage:8, range:0.15},
   {name:'Endor forest moon', frontage:16, range:0.45},
@@ -21,7 +21,7 @@ function validateForce(force) {
     if (!force.ratingRationale?.[key] || !force.ratingSources?.[key]?.length ||
         !force.ratingSources[key].every(id=>evidence.has(id))) throw new Error('Missing rating evidence: '+key);
   }
-  if (!force.commanderId || typeof force.equipment.airTargets!=='boolean' ||
+  if ((force.commanderId !== null && !force.commanderId) || typeof force.equipment.airTargets!=='boolean' ||
       !Number.isInteger(force.equipment.bodyResistance) || force.equipment.bodyResistance<0 ||
       force.equipment.bodyResistance>force.equipment.resistance) throw new Error('Invalid equipment or commander');
   return force;

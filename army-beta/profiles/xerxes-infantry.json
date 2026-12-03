@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "xerxes-infantry",
+  "name": "Persian Immortals",
+  "continuity": "300 (2006), Thermopylae",
+  "status": "provisional-independent-review-required",
+  "deployment": {
+    "units": 105,
+    "unitType": "Masked Immortal infantry",
+    "note": "Scenario headcount for matchup testing. Masked Immortals in the film represent an elite contingent of Xerxes’ invasion. Excludes beasts and fleet."
+  },
+  "ratings": {
+    "meleeOffense": 86,
+    "rangedOffense": 32,
+    "meleeDefense": 78,
+    "rangedDefense": 52,
+    "antiAir": 8,
+    "antiArmor": 24,
+    "mobility": 72,
+    "moraleResilience": 85
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.legendary.com/film/300movie/",
+      "supports": "Masked Immortals in the film represent an elite contingent of Xerxes’ invasion. Excludes beasts and fleet."
+    }
+  ],
+  "calibration": "Eight provisional design estimates for this deployment. Source establishes unit role and equipment. Numeric coefficients and headcount are playtest assumptions.",
+  "equipment": {
+    "weapon": "Masked Immortal infantry",
+    "penetration": 1,
+    "resistance": 1,
+    "bodyResistance": 1,
+    "airTargets": true
+  },
+  "commanderId": "actionmovies:xerxes",
+  "ratingRationale": {
+    "meleeOffense": "Masked Immortal infantry. The primary equipment supports sustained contact fighting.",
+    "rangedOffense": "Masked Immortal infantry. Limited missile support leaves most of the detachment reliant on closing distance.",
+    "meleeDefense": "Masked Immortal infantry. Close-fighting skill and unit coordination support holding contact.",
+    "rangedDefense": "Masked Immortal infantry. A closing formation is exposed between cover and contact.",
+    "antiAir": "Masked Immortal infantry. Limited shot opportunities against low flyers; no dedicated aerial interception.",
+    "antiArmor": "Masked Immortal infantry. No specialized anti-armor system included in the deployment.",
+    "mobility": "Masked Immortal infantry. Estimate reflects movement of the listed equipment and formation together.",
+    "moraleResilience": "Masked Immortal infantry. Estimate reflects continued coordinated action under losses within this deployment."
+  },
+  "ratingSources": {
+    "meleeOffense": [
+      "s1"
+    ],
+    "rangedOffense": [
+      "s1"
+    ],
+    "meleeDefense": [
+      "s1"
+    ],
+    "rangedDefense": [
+      "s1"
+    ],
+    "antiAir": [
+      "s1"
+    ],
+    "antiArmor": [
+      "s1"
+    ],
+    "mobility": [
+      "s1"
+    ],
+    "moraleResilience": [
+      "s1"
+    ]
+  }
+}

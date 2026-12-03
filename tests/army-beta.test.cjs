@@ -9,7 +9,7 @@ test('every ordered army matchup resolves on every battlefield with reproducible
   const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r))");
   const combat=app.sandbox.DA_BRAWL_COMBAT;
   const forces=forceIds.map(id=>validateForce(require('../army-beta/profiles/'+id+'.json')));
-  for(const force of forces) assert.ok(app.run("BUILTIN.filter(k=>k!=='mashup').flatMap(getCands)").some(c=>c.id===force.commanderId));
+  for(const force of forces.filter(f=>f.commanderId !== null)) assert.ok(app.run("BUILTIN.filter(k=>k!=='mashup').flatMap(getCands)").some(c=>c.id===force.commanderId));
   let independentBattles=0;
   for(const field of fields) for(const a of forces) for(const b of forces){
     if(a===b)continue;
