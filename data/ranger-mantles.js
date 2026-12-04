@@ -549,7 +549,8 @@
         "red": true,
         "mortal": false,
         "kids": false,
-        "magic": true
+        "magic": true,
+        "fire": true
       }
     },
     {
@@ -563,9 +564,10 @@
         "end": 6
       },
       "ability": {
-        "move": "Magi Staff - Sword Mode",
+        "move": "Mystic Lion Staff",
         "domains": [
-          "magic"
+          "magic",
+          "elemental"
         ],
         "guards": [],
         "weakTo": [],
@@ -578,7 +580,8 @@
         "red": true,
         "mortal": false,
         "kids": false,
-        "magic": true
+        "magic": true,
+        "fire": true
       }
     },
     {
@@ -586,28 +589,36 @@
       "wearer": "Nick Russell (Bowen)",
       "origin": "Power Rangers Mystic Force",
       "continuity": "US live-action television",
-      "source": "https://rangercentral.com/database/2006_mysticforce/rg-nick.php",
+      "source": "https://www.youtube.com/watch?v=xa2rmGOvN6A",
       "changes": {
-        "tch": 4
+        "agi": 6,
+        "end": 9,
+        "acc": 5
       },
       "ability": {
-        "move": "Magi Staff - Sword Mode",
+        "move": "Fire Heart aerial assault",
         "domains": [
-          "magic"
+          "magic",
+          "elemental"
         ],
-        "guards": [],
+        "guards": [
+          "melee"
+        ],
         "weakTo": [],
-        "tier": 2,
+        "tier": 4,
         "kind": "lift",
-        "limit": "Individual morphed equipment. Shared Zords and team finishers are excluded."
+        "limit": "Requires union with Fire Heart. Dragon-scale protection and flight belong to this Battlizer."
       },
       "eligibility": {
         "women": false,
         "red": true,
         "mortal": false,
         "kids": false,
-        "magic": true
-      }
+        "magic": true,
+        "fire": true,
+        "flight": true
+      },
+      "gearSource": "https://ranger-retrocenter.com/seasons/14-power-rangers-mystic-force/prmf-arsenal/red-dragon-fire-ranger/"
     },
     {
       "name": "Casey Rhodes · Jungle Fury · Red Tiger Ranger",
