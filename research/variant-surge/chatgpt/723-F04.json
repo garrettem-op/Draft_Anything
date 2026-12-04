@@ -1,0 +1,2243 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F04",
+  "purpose": "Isolated integration handoff. Do not deploy blocked or deferred entries. Explicit surgePower values editorial design estimates, not feats.",
+  "validation": {
+    "executed": [
+      "Frozen assignment membership; unique exact identities and canonical slug formula",
+      "Cross-branch existing form catalog checks",
+      "Allowed attribute names; bounded integer deltas; nine-column variant ability tuples; source claim mapping; exact research form IDs",
+      "Explicit odds table, near-tie averaging"
+    ],
+    "notExecuted": [
+      "Actual augmented roster checkBatch",
+      "Generated research data, CI or browser tests"
+    ],
+    "notes": "Research complete is not independently validated deployable. Some source links returned 403 on direct open; corroborating sources and search snippets recorded. Sora, Kratos, Ganondorf and Wesker remain deferred due further coverage. Form-specific limits require engine work where indicated. Odds for Jin corrected using existing form deltas as well as the proposed form; no assumed odds for unresolved Ganondorf. Smith signature rows withdrawn rather than misrepresent copying and foresight."
+  },
+  "engineDependencies": [
+    {
+      "id": "active-form-body-and-traits",
+      "description": "See F03: shared form-aware mortal trait needed in live combat."
+    },
+    {
+      "id": "noncombatant-form-attack-floor",
+      "description": "Potato GLaDOS cannot independently attack; ensure physical attack floor does not invent a combat capability. Need an explicit noncombatant action restriction."
+    },
+    {
+      "id": "matrix-context-rules",
+      "description": "Distinguish simulated Matrix powers from physical-world capabilities; baseline game currently abstracts context."
+    },
+    {
+      "id": "replication-and-host-overwrite",
+      "description": "No documented current cloning/host compatibility system. Do not substitute generic damage for literal replication without owner-approved abstraction."
+    },
+    {
+      "id": "foresight-as-defense-not-direct-psychic-damage",
+      "description": "Oracle foresight should be anticipation, not unsupported psychic damage."
+    },
+    {
+      "id": "form-aware-leadership-if-domain-changed",
+      "description": "Leadership currently keyed to base; F03 Gorgo dependency may affect Maul command form."
+    },
+    {
+      "id": "active-form-ability-suppression",
+      "description": "Apply explicit loss of form-incompatible abilities across modes, not merely campaign eligibility."
+    },
+    {
+      "id": "rage-health-cost-and-form-duration",
+      "description": "KHIII Rage Riskcharge consumes HP and duration; verify supported lifecycle before integrating."
+    }
+  ],
+  "records": [
+    {
+      "key": "games:Albert Wesker",
+      "runtimeId": "games:albert-wesker",
+      "status": "needs manual research",
+      "reason": "RE5 official documentation distinguishes slower, more powerful Uroboros mutation; serum suppression and pre-virus captain stages also considered. Do not treat ordinary post-virus Wesker as another empowered alias.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Uroboros Wesker",
+            "changes": {
+              "spd": -24,
+              "agi": -22,
+              "str": 7,
+              "siz": 17,
+              "end": 11,
+              "ref": -14,
+              "tch": 6
+            },
+            "surgePower": 1.2,
+            "origin": "Resident Evil 5 (2009) · chapter 6-3 volcano boss",
+            "continuity": "Resident Evil 5 main game continuity",
+            "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Albert Wesker",
+            "Uroboros Wesker",
+            "Uroboros Tentacle Sweep",
+            "melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "No universal infection, invulnerability or free regeneration; exposed core is targetable. Mutation replaces agility with bulk."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Virus-altered nonordinary physiology.",
+              "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Albert Wesker|Uroboros Wesker",
+            "continuity": "Resident Evil 5 main game continuity",
+            "summary": "Uroboros-mutated Wesker trades speed for enlarged upper-body reach and resilience.",
+            "formDifferences": "Genuine mutated upper body and tentacle attacks; less agile than baseline enhanced Wesker.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Tentacle sweeps and extended reach"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Enhanced durability of mutated body"
+              ]
+            },
+            "weaknesses": [
+              "Exposed chest and back core can be damaged; speed and agility reduced."
+            ],
+            "limitations": [
+              "No universal infection, invulnerability or free regeneration; exposed core is targetable. Mutation replaces agility with bulk."
+            ],
+            "sources": [
+              {
+                "url": "https://game.capcom.com/residentevil/en/exfile-1-43.html",
+                "supports": "Official Capcom file says mutation loses fast movement/agility and gains offense/defense; direct open 403 but search excerpt retrieved."
+              },
+              {
+                "url": "https://www.videogameschronicle.com/guide/resident-evil-5-wesker-boss-fight-co-op/",
+                "supports": "Final boss guide identifies exposed chest/back weak points."
+              },
+              {
+                "url": "https://residentevil.fandom.com/wiki/Albert_Wesker/biology",
+                "supports": "Upper-body tentacle mutation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base spd96/agi92/str92/siz58/end88/ref96; cap str99/end99, spd72/agi70, size75. Explicit surgePower modestly positive; superior offense offset by lost mobility.",
+          "tests": [
+            "No Apex ward or universal infection",
+            "Core vulnerability documented; no unsupported giant tag"
+          ],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Provisional only: currently listed forms, will recompute after remaining forms"
+          }
+        },
+        {
+          "catalog": {
+            "name": "Suppressed Wesker",
+            "changes": {
+              "spd": -15,
+              "agi": -14,
+              "str": -13,
+              "end": -15,
+              "ref": -13,
+              "tch": -3
+            },
+            "surgePower": -4,
+            "origin": "Resident Evil 5 (2009) · suppressor overdose before Uroboros",
+            "continuity": "Resident Evil 5 main game continuity",
+            "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+          },
+          "classification": "Depowered",
+          "abilityRow": [
+            "games:Albert Wesker",
+            "Suppressed Wesker",
+            "Weakened Wesker Strike",
+            "melee",
+            "",
+            "",
+            1,
+            "clutch",
+            "Suppression is a temporary biochemical condition; no claim complete removal of regeneration."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Still virus-altered, suppression is not conversion into an ordinary human.",
+              "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Albert Wesker|Suppressed Wesker",
+            "continuity": "Resident Evil 5 main game continuity",
+            "summary": "Virus suppressant weakens Wesker before mutation.",
+            "formDifferences": "Reduced effectiveness of enhanced physiology after inhibitor overdose.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Weakened close-range strikes"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Reduced virus-dependent physical resilience"
+              ]
+            },
+            "weaknesses": [
+              "Biochemical suppression weakens physical performance."
+            ],
+            "limitations": [
+              "Suppression is a temporary biochemical condition; no claim complete removal of regeneration."
+            ],
+            "sources": [
+              {
+                "url": "https://game.capcom.com/residentevil/en/exfile-1-43.html",
+                "supports": "Capcom identifies inhibitor overdose weakening Wesker prior to mutation."
+              },
+              {
+                "url": "https://www.videogameschronicle.com/guide/resident-evil-5-wesker-boss-fight-co-op/",
+                "supports": "Two-phase final fight and separate mutation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Explicit depowering; do not infer complete loss of healing unless additional evidence supports it.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Provisional only: currently listed forms, will recompute after remaining forms"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "S.T.A.R.S. Captain Wesker before virus",
+          "reason": "Source confirms role but exact pre-injection timeline and nonpowered feats need specific evidence; do not conclude full coverage.",
+          "source": "https://game.capcom.com/residentevil/uk/exfile-2-9.html"
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Albert Wesker",
+          "entry": {
+            "name": "Uroboros Wesker",
+            "changes": {
+              "spd": -24,
+              "agi": -22,
+              "str": 7,
+              "siz": 17,
+              "end": 11,
+              "ref": -14,
+              "tch": 6
+            },
+            "surgePower": 1.2,
+            "origin": "Resident Evil 5 (2009) · chapter 6-3 volcano boss",
+            "continuity": "Resident Evil 5 main game continuity",
+            "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+          }
+        },
+        {
+          "key": "games:Albert Wesker",
+          "entry": {
+            "name": "Suppressed Wesker",
+            "changes": {
+              "spd": -15,
+              "agi": -14,
+              "str": -13,
+              "end": -15,
+              "ref": -13,
+              "tch": -3
+            },
+            "surgePower": -4,
+            "origin": "Resident Evil 5 (2009) · suppressor overdose before Uroboros",
+            "continuity": "Resident Evil 5 main game continuity",
+            "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Albert Wesker",
+          "Uroboros Wesker",
+          "Uroboros Tentacle Sweep",
+          "melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "No universal infection, invulnerability or free regeneration; exposed core is targetable. Mutation replaces agility with bulk."
+        ],
+        [
+          "games:Albert Wesker",
+          "Suppressed Wesker",
+          "Weakened Wesker Strike",
+          "melee",
+          "",
+          "",
+          1,
+          "clutch",
+          "Suppression is a temporary biochemical condition; no claim complete removal of regeneration."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Albert Wesker|Uroboros Wesker",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Virus-altered nonordinary physiology.",
+          "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+        },
+        {
+          "key": "games:Albert Wesker|Suppressed Wesker",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Still virus-altered, suppression is not conversion into an ordinary human.",
+          "source": "https://game.capcom.com/residentevil/en/exfile-1-43.html"
+        }
+      ]
+    },
+    {
+      "key": "games:Doomguy",
+      "runtimeId": "games:doomguy",
+      "status": "new variant(s) recommended",
+      "reason": "Baseline already includes modern empowered Slayer, Praetor shielding and BFG. Distinct pre-Divinity Machine classic marine qualifies; do not add a redundant modern Slayer form or cosmetic skins.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Classic Doom Marine (Pre-Divinity Machine)",
+            "changes": {
+              "spd": -12,
+              "agi": -7,
+              "str": -20,
+              "siz": 0,
+              "lep": -10,
+              "end": -20,
+              "tch": -3,
+              "acc": -2,
+              "ref": -7,
+              "clu": -4
+            },
+            "surgePower": -4,
+            "origin": "DOOM (1993) / DOOM II (1994) · before Divinity Machine empowerment",
+            "continuity": "DOOM classic games; same protagonist identified by DOOM Eternal flashbacks",
+            "source": "https://www.gamespot.com/articles/doom-eternal-what-the-hell-are-the-story-and-endin/1100-6475232/"
+          },
+          "classification": "Depowered",
+          "abilityRow": [
+            "games:Doomguy",
+            "Classic Doom Marine (Pre-Divinity Machine)",
+            "Classic BFG 9000",
+            "energy",
+            "",
+            "",
+            3,
+            "chaos",
+            "Weapon and ammunition dependent; classic marine not granted modern Praetor energy barrier or Divinity Machine enhancement."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Earlier marine before supernatural enhancement.",
+              "source": "https://www.gamespot.com/articles/doom-eternal-what-the-hell-are-the-story-and-endin/1100-6475232/"
+            },
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Technological weapons and armor; no claim modern powered armor.",
+              "source": "https://www.xbox.com/en-us/games/store/DOOM/BW92N4DPF5K6"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Doomguy|Classic Doom Marine (Pre-Divinity Machine)",
+            "continuity": "DOOM classic games; same protagonist identified by DOOM Eternal flashbacks",
+            "summary": "Classic human space marine with technologically advanced weapons but no later supernatural empowerment.",
+            "formDifferences": "Before the Divinity Machine and modern Praetor suit.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "BFG 9000 energy blast",
+                "Firearm marksmanship"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Conventional body armor"
+              ]
+            },
+            "weaknesses": [
+              "Human physical injury and finite ammunition; no modern energy barrier."
+            ],
+            "limitations": [
+              "Weapon and ammunition dependent; classic marine not granted modern Praetor energy barrier or Divinity Machine enhancement."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamespot.com/articles/doom-eternal-what-the-hell-are-the-story-and-endin/1100-6475232/",
+                "supports": "Explains pre-Divinity-Machine marine becoming superhuman Slayer."
+              },
+              {
+                "url": "https://www.xbox.com/en-us/games/store/DOOM/BW92N4DPF5K6",
+                "supports": "Official Xbox game synopsis identifies classic marine and BFG 9000."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Reduce str96 to76 and end98 to78. Retain elite skill and BFG tier comparable to baseline. Explicit -4 power reflects lost enhancement rather than rewarding BFG twice.",
+          "tests": [
+            "No modern Praetor shield",
+            "Ordinary-body classification true after shared trait dependency fixed"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Doomguy",
+          "entry": {
+            "name": "Classic Doom Marine (Pre-Divinity Machine)",
+            "changes": {
+              "spd": -12,
+              "agi": -7,
+              "str": -20,
+              "siz": 0,
+              "lep": -10,
+              "end": -20,
+              "tch": -3,
+              "acc": -2,
+              "ref": -7,
+              "clu": -4
+            },
+            "surgePower": -4,
+            "origin": "DOOM (1993) / DOOM II (1994) · before Divinity Machine empowerment",
+            "continuity": "DOOM classic games; same protagonist identified by DOOM Eternal flashbacks",
+            "source": "https://www.gamespot.com/articles/doom-eternal-what-the-hell-are-the-story-and-endin/1100-6475232/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Doomguy",
+          "Classic Doom Marine (Pre-Divinity Machine)",
+          "Classic BFG 9000",
+          "energy",
+          "",
+          "",
+          3,
+          "chaos",
+          "Weapon and ammunition dependent; classic marine not granted modern Praetor energy barrier or Divinity Machine enhancement."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Doomguy|Classic Doom Marine (Pre-Divinity Machine)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Earlier marine before supernatural enhancement.",
+          "source": "https://www.gamespot.com/articles/doom-eternal-what-the-hell-are-the-story-and-endin/1100-6475232/"
+        },
+        {
+          "key": "games:Doomguy|Classic Doom Marine (Pre-Divinity Machine)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Technological weapons and armor; no claim modern powered armor.",
+          "source": "https://www.xbox.com/en-us/games/store/DOOM/BW92N4DPF5K6"
+        }
+      ]
+    },
+    {
+      "key": "games:GLaDOS",
+      "runtimeId": "games:glados",
+      "status": "new variant(s) recommended",
+      "reason": "Portal 2 potato state is a sustained distinct depowerment, not cosmetic; retain AI cognition while removing facility control.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Potato GLaDOS",
+            "changes": {
+              "spd": -9,
+              "agi": -9,
+              "str": -39,
+              "siz": -69,
+              "lep": -4,
+              "end": -89,
+              "tch": -55,
+              "acc": -60,
+              "ref": -25,
+              "ldr": -35
+            },
+            "surgePower": -12,
+            "origin": "Portal 2 (2011) · PotatOS, chapters 5–7",
+            "continuity": "Portal 2 game continuity",
+            "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No separate signature attack; prohibit borrowing base typed move.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Remains AI in a technological module.",
+              "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Artificial intelligence, not a biological human.",
+              "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:GLaDOS|Potato GLaDOS",
+            "continuity": "Portal 2 game continuity",
+            "summary": "GLaDOS reduced to a tiny battery-powered AI module.",
+            "formDifferences": "No facility chassis, locomotion, weapon system, or control over neurotoxin delivery.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Minimal physical casing"
+              ]
+            },
+            "weaknesses": [
+              "Low energy supply; cannot independently locomote or fight."
+            ],
+            "limitations": [
+              "Potato battery and carried physical module; no neurotoxin, turret command or testing-facility control."
+            ],
+            "sources": [
+              {
+                "url": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29",
+                "supports": "In-game dialogue gives tiny voltage supply and severely constrained power."
+              },
+              {
+                "url": "https://combineoverwiki.net/wiki/GLaDOS/Quotes/Portal_2_single-player",
+                "supports": "Independent transcription corroborates low-power dialogue."
+              }
+            ],
+            "researchStatus": "provisional",
+            "offenseNote": "Canonical validator requires nonempty offense.domains; this placeholder is not evidence of an attack and must not be consumed until noncombatant support exists."
+          },
+          "attributeRationale": "Base size70/end99/str40 → size1/end10/str1; retain IQ97. Do not grant a signature or durability trait.",
+          "tests": [
+            "No typed attack",
+            "No base control move",
+            "No autonomous physical strike; check explicit noncombatant engine dependency"
+          ],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "noncombatant-form-attack-floor"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:GLaDOS",
+          "entry": {
+            "name": "Potato GLaDOS",
+            "changes": {
+              "spd": -9,
+              "agi": -9,
+              "str": -39,
+              "siz": -69,
+              "lep": -4,
+              "end": -89,
+              "tch": -55,
+              "acc": -60,
+              "ref": -25,
+              "ldr": -35
+            },
+            "surgePower": -12,
+            "origin": "Portal 2 (2011) · PotatOS, chapters 5–7",
+            "continuity": "Portal 2 game continuity",
+            "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:GLaDOS|Potato GLaDOS",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Remains AI in a technological module.",
+          "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+        },
+        {
+          "key": "games:GLaDOS|Potato GLaDOS",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Artificial intelligence, not a biological human.",
+          "source": "https://www.theportalwiki.com/wiki/GLaDOS_voice_lines_%28Portal_2%29"
+        }
+      ]
+    },
+    {
+      "key": "starwars:Darth Maul",
+      "runtimeId": "starwars:darth-maul",
+      "status": "new variant(s) recommended",
+      "reason": "Exile spider-bodied Maul is distinct from restored Sith. Restored cybernetic Maul already represented by base Clone Wars continuity. Mandalorian ruler Darksaber loadout has material leadership/weapon change and is source documented; captive vault is a restraint condition, not a self-contained playable form.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Lotho Minor Spider Maul",
+            "changes": {
+              "spd": -20,
+              "agi": -24,
+              "str": 5,
+              "siz": 12,
+              "lep": -36,
+              "end": -15,
+              "tch": -30,
+              "ref": -15,
+              "iq": -30,
+              "clu": -33,
+              "ldr": -42
+            },
+            "surgePower": -8,
+            "origin": "The Clone Wars S4E21 Brothers · before Talzin restoration",
+            "continuity": "Star Wars canon; Lotho Minor exile",
+            "source": "https://www.starwars.com/databank/maul"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No separate signature attack; prohibit borrowing base typed move.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Improvised mechanical limbs.",
+              "source": "https://www.starwars.com/databank/maul"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No piloting or unaided flight shown in this exile state.",
+              "source": "https://www.starwars.com/databank/maul"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Force-sensitive Zabrak with mechanical lower body.",
+              "source": "https://www.starwars.com/databank/maul"
+            }
+          ],
+          "researchRecord": {
+            "id": "starwars:Darth Maul|Lotho Minor Spider Maul",
+            "continuity": "Star Wars canon; Lotho Minor exile",
+            "summary": "Exiled Maul survives with scavenged spider-like limbs and severely impaired mental state.",
+            "formDifferences": "Alternate body and documented loss of mental coherence; not ordinary restored Maul.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Improvised mechanical lower body"
+              ]
+            },
+            "weaknesses": [
+              "Severe mental instability and improvised mechanical support."
+            ],
+            "limitations": [
+              "Unstable improvised limbs and severe loss of coherent reasoning; no standard lightsaber assumed."
+            ],
+            "sources": [
+              {
+                "url": "https://www.starwars.com/databank/maul",
+                "supports": "Official databank describes madness, identity loss and improvised spider legs."
+              },
+              {
+                "url": "https://www.starwars.com/databank/darth-maul-biography-gallery",
+                "supports": "Distinguishes later restoration of mind and mechanical limbs."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Darth_Maul",
+                "supports": "Force used to construct prostheses in exile."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Large negative control/skill/leadership offsets increased size; base str70 to75 and size64 to76 are bounded game estimates.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        },
+        {
+          "catalog": {
+            "name": "Darksaber Maul (Mandalore)",
+            "changes": {
+              "tch": 3,
+              "iq": 3,
+              "ldr": 14,
+              "clu": 3
+            },
+            "surgePower": 2.2,
+            "origin": "The Clone Wars S5E15 Shades of Reason · defeats Pre Vizsla and takes Darksaber",
+            "continuity": "Star Wars canon; Shadow Collective and Mandalore leadership",
+            "source": "https://www.starwars.com/databank/darth-maul-biography-gallery"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "starwars:Darth Maul",
+            "Darksaber Maul (Mandalore)",
+            "Darksaber Duel",
+            "energy,melee",
+            "energy",
+            "",
+            3,
+            "clutch",
+            "Darksaber and trained Force use; no automatic Mandalorian army or additional supernatural powers."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Cybernetic body and lightsaber technology.",
+              "source": "https://www.starwars.com/databank/darth-maul-biography-gallery"
+            }
+          ],
+          "researchRecord": {
+            "id": "starwars:Darth Maul|Darksaber Maul (Mandalore)",
+            "continuity": "Star Wars canon; Shadow Collective and Mandalore leadership",
+            "summary": "Maul wins Mandalorian leadership and uses the Darksaber.",
+            "formDifferences": "Different weapon loadout and command career stage, not restored cybernetic alias.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Darksaber sword combat",
+                "Force-assisted combat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Lightsaber deflection"
+              ]
+            },
+            "weaknesses": [
+              "Can be defeated by more powerful Force users and skilled duelists."
+            ],
+            "limitations": [
+              "Darksaber and trained Force use; no automatic Mandalorian army or additional supernatural powers."
+            ],
+            "sources": [
+              {
+                "url": "https://www.starwars.com/databank/darth-maul-biography-gallery",
+                "supports": "Official gallery documents conquest, duel and leadership."
+              },
+              {
+                "url": "https://www.starwars.com/databank/death-watch",
+                "supports": "Official Death Watch databank confirms Maul won command via duel."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Keep tier3 comparable to baseline double blade; modest skill and leadership gains, not amplified Force.",
+          "tests": [
+            "No innate army",
+            "Preserve Form identity and appropriate leadership"
+          ],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "form-aware-leadership-if-domain-changed"
+      ],
+      "catalogChanges": [
+        {
+          "key": "starwars:Darth Maul",
+          "entry": {
+            "name": "Lotho Minor Spider Maul",
+            "changes": {
+              "spd": -20,
+              "agi": -24,
+              "str": 5,
+              "siz": 12,
+              "lep": -36,
+              "end": -15,
+              "tch": -30,
+              "ref": -15,
+              "iq": -30,
+              "clu": -33,
+              "ldr": -42
+            },
+            "surgePower": -8,
+            "origin": "The Clone Wars S4E21 Brothers · before Talzin restoration",
+            "continuity": "Star Wars canon; Lotho Minor exile",
+            "source": "https://www.starwars.com/databank/maul"
+          }
+        },
+        {
+          "key": "starwars:Darth Maul",
+          "entry": {
+            "name": "Darksaber Maul (Mandalore)",
+            "changes": {
+              "tch": 3,
+              "iq": 3,
+              "ldr": 14,
+              "clu": 3
+            },
+            "surgePower": 2.2,
+            "origin": "The Clone Wars S5E15 Shades of Reason · defeats Pre Vizsla and takes Darksaber",
+            "continuity": "Star Wars canon; Shadow Collective and Mandalore leadership",
+            "source": "https://www.starwars.com/databank/darth-maul-biography-gallery"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "starwars:Darth Maul",
+          "Darksaber Maul (Mandalore)",
+          "Darksaber Duel",
+          "energy,melee",
+          "energy",
+          "",
+          3,
+          "clutch",
+          "Darksaber and trained Force use; no automatic Mandalorian army or additional supernatural powers."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "starwars:Darth Maul|Lotho Minor Spider Maul",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Improvised mechanical limbs.",
+          "source": "https://www.starwars.com/databank/maul"
+        },
+        {
+          "key": "starwars:Darth Maul|Lotho Minor Spider Maul",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No piloting or unaided flight shown in this exile state.",
+          "source": "https://www.starwars.com/databank/maul"
+        },
+        {
+          "key": "starwars:Darth Maul|Lotho Minor Spider Maul",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Force-sensitive Zabrak with mechanical lower body.",
+          "source": "https://www.starwars.com/databank/maul"
+        },
+        {
+          "key": "starwars:Darth Maul|Darksaber Maul (Mandalore)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Cybernetic body and lightsaber technology.",
+          "source": "https://www.starwars.com/databank/darth-maul-biography-gallery"
+        }
+      ]
+    },
+    {
+      "key": "games:Jin Kazama",
+      "runtimeId": "games:jin-kazama",
+      "status": "new variant(s) recommended",
+      "reason": "Devil Jin and Angel Jin already cataloged; no duplicate. Tekken 8 ending shows Devil Gene destroyed, producing sustained depowered state distinct from devil-gene roster. Do not import non-canon movie transformations.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Purified Jin Kazama (Tekken 8 Ending)",
+            "changes": {
+              "spd": -5,
+              "agi": -4,
+              "str": -8,
+              "end": -10,
+              "tch": 2,
+              "ref": -6,
+              "clu": 8
+            },
+            "surgePower": -2.5,
+            "origin": "Tekken 8 (2024) · The Dark Awakens final battle after Devil Gene destruction",
+            "continuity": "Tekken 8 main story",
+            "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No separate signature attack; prohibit borrowing base typed move.",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No wings after Devil Gene destruction.",
+              "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Both combatants lose devil powers and return to ordinary martial arts; no remaining supernatural feat established for this state.",
+              "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Jin Kazama|Purified Jin Kazama (Tekken 8 Ending)",
+            "continuity": "Tekken 8 main story",
+            "summary": "Jin continues final duel after loss of Devil Gene.",
+            "formDifferences": "Devil and Angel powers removed, martial arts and restored resolve retained.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Expert Kazama-style martial arts"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Martial arts defense and evasion"
+              ]
+            },
+            "weaknesses": [
+              "No Devil Gene or Angel power available."
+            ],
+            "limitations": [
+              "Retains martial-arts skill; no Devil/Angel lasers, wings or Devil Gene empowerment."
+            ],
+            "sources": [
+              {
+                "url": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript",
+                "supports": "Story transcript says Devil Gene explodes and renders fighters powerless; ending confirms removal."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Tekken_8",
+                "supports": "Final battle returns to Earth following Angel Jin confrontation."
+              },
+              {
+                "url": "https://tekken.com/fighters/devil-jin",
+                "supports": "Official Devil Jin profile distinguishes controlled body from devil-blood transformation."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Preserve elite skill and composure but reduce physical performance/endurance. No automatic electricity tag from visual martial arts effects.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 55,
+            "basis": "Three forms: Purified explicit -2.5, Devil Jin 1.25 from clamped base delta, Angel Jin 2.5 from clamped base delta. Current odds table 55/35/10; no ties."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Devil Jin",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Devil wings shown in Tekken 8 story.",
+              "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Devil blood controls mind and body.",
+              "source": "https://tekken.com/fighters/devil-jin"
+            }
+          ],
+          "odds": {
+            "conditionalPercent": 35,
+            "power": 1.25
+          }
+        },
+        {
+          "name": "Angel Jin",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Story depicts flight into space.",
+              "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Angel transformation uses Devil and Kazama power.",
+              "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+            }
+          ],
+          "odds": {
+            "conditionalPercent": 10,
+            "power": 2.5
+          }
+        }
+      ],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Jin Kazama",
+          "entry": {
+            "name": "Purified Jin Kazama (Tekken 8 Ending)",
+            "changes": {
+              "spd": -5,
+              "agi": -4,
+              "str": -8,
+              "end": -10,
+              "tch": 2,
+              "ref": -6,
+              "clu": 8
+            },
+            "surgePower": -2.5,
+            "origin": "Tekken 8 (2024) · The Dark Awakens final battle after Devil Gene destruction",
+            "continuity": "Tekken 8 main story",
+            "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:Jin Kazama|Purified Jin Kazama (Tekken 8 Ending)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No wings after Devil Gene destruction.",
+          "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+        },
+        {
+          "key": "games:Jin Kazama|Purified Jin Kazama (Tekken 8 Ending)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Both combatants lose devil powers and return to ordinary martial arts; no remaining supernatural feat established for this state.",
+          "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+        },
+        {
+          "key": "games:Jin Kazama|Devil Jin",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Devil wings shown in Tekken 8 story.",
+          "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+        },
+        {
+          "key": "games:Jin Kazama|Devil Jin",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Devil blood controls mind and body.",
+          "source": "https://tekken.com/fighters/devil-jin"
+        },
+        {
+          "key": "games:Jin Kazama|Angel Jin",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Story depicts flight into space.",
+          "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+        },
+        {
+          "key": "games:Jin Kazama|Angel Jin",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Angel transformation uses Devil and Kazama power.",
+          "source": "https://tekken.fandom.com/wiki/Tekken_8%3A_The_Dark_Awakens/Transcript"
+        }
+      ]
+    },
+    {
+      "key": "actionmovies:Neo",
+      "runtimeId": "actionmovies:neo",
+      "status": "new variant(s) recommended",
+      "reason": "Base awakened Neo already bends Matrix rules; The One is not a variant alias. Pre-awakening and early Resurrections loss of powers are mechanically distinct. Do not grant universal physical-world reality rewriting.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Pre-awakening Thomas Anderson",
+            "changes": {
+              "spd": -23,
+              "agi": -28,
+              "str": -24,
+              "siz": 0,
+              "lep": -30,
+              "end": -27,
+              "tch": -28,
+              "acc": -15,
+              "ref": -29,
+              "iq": 2,
+              "clu": -18,
+              "ldr": -18
+            },
+            "surgePower": -7,
+            "origin": "The Matrix (1999) · Thomas Anderson before red pill and training",
+            "continuity": "The Matrix (1999 film) · pre-awakening",
+            "source": "https://time.com/6129306/matrix-trilogy-recap/"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No separate signature attack; prohibit borrowing base typed move.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary pre-awakening human.",
+              "source": "https://time.com/6129306/matrix-trilogy-recap/"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            },
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            },
+            {
+              "tag": "psychic",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            },
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            },
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "No awakened powers in this form.",
+              "source": "https://www.sparknotes.com/film/matrix/summary/"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+            "continuity": "The Matrix (1999 film) · pre-awakening",
+            "summary": "Thomas Anderson before red pill and training.",
+            "formDifferences": "No awakened powers or downloaded combat mastery.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human limitations; no supernatural mobility, telekinesis or resurrection."
+            ],
+            "limitations": [
+              "Ordinary hacker before combat training and awakening; no Matrix-rule manipulation."
+            ],
+            "sources": [
+              {
+                "url": "https://time.com/6129306/matrix-trilogy-recap/",
+                "supports": "Recap establishes Anderson's initial life as ordinary hacker and subsequent role as One."
+              },
+              {
+                "url": "https://www.sparknotes.com/film/matrix/summary/",
+                "supports": "Plot describes awakening and resurrected Neo's later enhanced powers."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Large reductions to cosmic base agility/reflex99; retain intellect. Verify exact target attrs against archetype.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        },
+        {
+          "catalog": {
+            "name": "Power-Impaired Neo (Resurrections)",
+            "changes": {
+              "spd": -8,
+              "agi": -8,
+              "str": -6,
+              "lep": -17,
+              "end": -8,
+              "tch": -5,
+              "ref": -7,
+              "clu": -8
+            },
+            "surgePower": -2,
+            "origin": "The Matrix Resurrections (2021) · returned Neo before final scene",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Resurrections (2021 film)",
+            "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+          },
+          "classification": "Depowered",
+          "abilityRow": [
+            "actionmovies:Neo",
+            "Power-Impaired Neo (Resurrections)",
+            "Telekinetic Repulsion",
+            "energy",
+            "",
+            "",
+            2,
+            "clutch",
+            "Only Matrix-context force-like deflection/repulsion; no flight in this phase and no unconditional real-world manipulation."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Flight is unavailable in the defined pre-final-scene state.",
+              "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Still has Matrix-specific supernatural telekinetic abilities.",
+              "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Neo|Power-Impaired Neo (Resurrections)",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Resurrections (2021 film)",
+            "summary": "Recovered Neo deflects threats with constrained Matrix powers but cannot yet fly.",
+            "formDifferences": "Lower control and mobility relative to awakened trilogy baseline.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Telekinetic repulsion"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Deflects threats by force-like telekinesis"
+              ]
+            },
+            "weaknesses": [
+              "Incomplete recovery; Matrix-context dependency."
+            ],
+            "limitations": [
+              "Only Matrix-context force-like deflection/repulsion; no flight in this phase and no unconditional real-world manipulation."
+            ],
+            "sources": [
+              {
+                "url": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/",
+                "supports": "Explains gradual recovery and flight unavailable until ending."
+              },
+              {
+                "url": "https://www.digitalspy.com/movies/a38552423/the-matrix-resurrections-ending-explained/",
+                "supports": "Describes force-like repulsion and Trinity's flight."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Reduced speed/agility/reflex/endurance; lower signature tier than baseline 3.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "matrix-context-rules"
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:Neo",
+          "entry": {
+            "name": "Pre-awakening Thomas Anderson",
+            "changes": {
+              "spd": -23,
+              "agi": -28,
+              "str": -24,
+              "siz": 0,
+              "lep": -30,
+              "end": -27,
+              "tch": -28,
+              "acc": -15,
+              "ref": -29,
+              "iq": 2,
+              "clu": -18,
+              "ldr": -18
+            },
+            "surgePower": -7,
+            "origin": "The Matrix (1999) · Thomas Anderson before red pill and training",
+            "continuity": "The Matrix (1999 film) · pre-awakening",
+            "source": "https://time.com/6129306/matrix-trilogy-recap/"
+          }
+        },
+        {
+          "key": "actionmovies:Neo",
+          "entry": {
+            "name": "Power-Impaired Neo (Resurrections)",
+            "changes": {
+              "spd": -8,
+              "agi": -8,
+              "str": -6,
+              "lep": -17,
+              "end": -8,
+              "tch": -5,
+              "ref": -7,
+              "clu": -8
+            },
+            "surgePower": -2,
+            "origin": "The Matrix Resurrections (2021) · returned Neo before final scene",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Resurrections (2021 film)",
+            "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "actionmovies:Neo",
+          "Power-Impaired Neo (Resurrections)",
+          "Telekinetic Repulsion",
+          "energy",
+          "",
+          "",
+          2,
+          "clutch",
+          "Only Matrix-context force-like deflection/repulsion; no flight in this phase and no unconditional real-world manipulation."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary pre-awakening human.",
+          "source": "https://time.com/6129306/matrix-trilogy-recap/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "psychic",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Pre-awakening Thomas Anderson",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "No awakened powers in this form.",
+          "source": "https://www.sparknotes.com/film/matrix/summary/"
+        },
+        {
+          "key": "actionmovies:Neo|Power-Impaired Neo (Resurrections)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Flight is unavailable in the defined pre-final-scene state.",
+          "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+        },
+        {
+          "key": "actionmovies:Neo|Power-Impaired Neo (Resurrections)",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Still has Matrix-specific supernatural telekinetic abilities.",
+          "source": "https://thecinemaholic.com/neos-powers-in-the-matrix-resurrections-explained/"
+        }
+      ]
+    },
+    {
+      "key": "actionmovies:Agent Smith",
+      "runtimeId": "actionmovies:agent-smith",
+      "status": "new variant(s) recommended",
+      "reason": "Rogue replication and Oracle assimilation are distinct; Resurrections Smith lost replication and largely reverts to baseline Agent abilities, so do not add that as mere alias. Existing simulation has no documented Matrix-specific copy cap or host semantics.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Rogue Replicator Smith",
+            "changes": {
+              "end": 5,
+              "tch": 6,
+              "iq": 3,
+              "clu": -4
+            },
+            "surgePower": 2,
+            "origin": "The Matrix Reloaded (2003) · rogue program",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Reloaded (2003 film)",
+            "source": "https://time.com/6129306/matrix-trilogy-recap/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": null,
+          "signatureDecision": "Blocked: do not add a typed damage surrogate for copying or foresight. Resolve explicit mechanic or owner-approved abstraction first.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Rogue computer program.",
+              "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Agent Smith|Rogue Replicator Smith",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Reloaded (2003 film)",
+            "summary": "Smith copies himself into Matrix hosts after severing Agent constraints.",
+            "formDifferences": "Independent replication and infection of compatible programs/hosts.",
+            "offense": {
+              "domains": [
+                "control",
+                "physical"
+              ],
+              "techniques": [
+                "Host overwrite and replication",
+                "Martial arts"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Distributed copies within Matrix context"
+              ]
+            },
+            "weaknesses": [
+              "Host compatibility; deletion/reset and Matrix infrastructure dependencies."
+            ],
+            "limitations": [
+              "Replication only compatible connected Matrix hosts, not independent flesh-and-blood opponents or unlimited extra drafted fighters."
+            ],
+            "sources": [
+              {
+                "url": "https://time.com/6129306/matrix-trilogy-recap/",
+                "supports": "Describes Smith taking over Matrix population and programs."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Agent_Smith",
+                "supports": "Documents self-replication and host overwrite."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Moderate enhancements; no literal clone damage numbers unless engine support exists.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        },
+        {
+          "catalog": {
+            "name": "Oracle-Assimilated Smith",
+            "changes": {
+              "spd": 5,
+              "agi": 8,
+              "end": 7,
+              "tch": 7,
+              "iq": 8,
+              "ref": 3
+            },
+            "surgePower": 5,
+            "origin": "The Matrix Revolutions (2003) · after absorbing Oracle",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Revolutions (2003 film)",
+            "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+          },
+          "classification": "Ascended",
+          "abilityRow": null,
+          "signatureDecision": "Blocked: do not add a typed damage surrogate for copying or foresight. Resolve explicit mechanic or owner-approved abstraction first.",
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "After Oracle assimilation he flies in final duel.",
+              "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Program rather than ordinary human.",
+              "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+            }
+          ],
+          "researchRecord": {
+            "id": "actionmovies:Agent Smith|Oracle-Assimilated Smith",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Revolutions (2003 film)",
+            "summary": "Assimilated Oracle adds precognition and aerial mobility to rogue Smith.",
+            "formDifferences": "Gains foresight and reality-bending comparable to Neo inside Matrix.",
+            "offense": {
+              "domains": [
+                "psychic",
+                "control",
+                "physical"
+              ],
+              "techniques": [
+                "Foresight-assisted strikes",
+                "Host overwrite"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Foresight-assisted anticipation"
+              ]
+            },
+            "weaknesses": [
+              "Vulnerable to machine deletion/reset; no guarantee prophecy is interpreted correctly."
+            ],
+            "limitations": [
+              "Foresight and flight are Matrix-dependent; no universal omniscience or unlimited copy creation."
+            ],
+            "sources": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Agent_Smith",
+                "supports": "Identifies foresight and flight after assimilation."
+              },
+              {
+                "url": "https://www.thewrap.com/the-matrix-trilogy-ending-explained/",
+                "supports": "Explains Oracle absorption and eventual deletion."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Higher enhanced form than rogue stage; explicit power ordering avoids false cosmic Apex for simulation-dependent abilities.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Audited catalog count and explicit power ordering, 100% for sole form"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "matrix-context-rules",
+        "replication-and-host-overwrite",
+        "foresight-as-defense-not-direct-psychic-damage"
+      ],
+      "catalogChanges": [
+        {
+          "key": "actionmovies:Agent Smith",
+          "entry": {
+            "name": "Rogue Replicator Smith",
+            "changes": {
+              "end": 5,
+              "tch": 6,
+              "iq": 3,
+              "clu": -4
+            },
+            "surgePower": 2,
+            "origin": "The Matrix Reloaded (2003) · rogue program",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Reloaded (2003 film)",
+            "source": "https://time.com/6129306/matrix-trilogy-recap/"
+          }
+        },
+        {
+          "key": "actionmovies:Agent Smith",
+          "entry": {
+            "name": "Oracle-Assimilated Smith",
+            "changes": {
+              "spd": 5,
+              "agi": 8,
+              "end": 7,
+              "tch": 7,
+              "iq": 8,
+              "ref": 3
+            },
+            "surgePower": 5,
+            "origin": "The Matrix Revolutions (2003) · after absorbing Oracle",
+            "continuity": "The Matrix (1999 film) identity; The Matrix Revolutions (2003 film)",
+            "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "actionmovies:Agent Smith|Rogue Replicator Smith",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Rogue computer program.",
+          "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+        },
+        {
+          "key": "actionmovies:Agent Smith|Oracle-Assimilated Smith",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "After Oracle assimilation he flies in final duel.",
+          "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+        },
+        {
+          "key": "actionmovies:Agent Smith|Oracle-Assimilated Smith",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Program rather than ordinary human.",
+          "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+        }
+      ]
+    },
+    {
+      "key": "games:Ganondorf",
+      "runtimeId": "games:ganondorf",
+      "status": "needs manual research",
+      "reason": "Existing Demon King and Demon Dragon confirmed on both branches. Ocarina beast and Twilight Princess boar are materially distinct, not the same as dragon. Breath of the Wild Calamity incarnation/reincarnation boundaries need precise continuity check.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Triforce Beast Ganon (Ocarina of Time)",
+            "changes": {
+              "str": 3,
+              "siz": 15,
+              "end": 8,
+              "tch": 6,
+              "agi": -7,
+              "iq": -12,
+              "ldr": -8
+            },
+            "surgePower": 2,
+            "origin": "Ocarina of Time (1998) · Triforce of Power transformation",
+            "continuity": "Ocarina of Time game continuity",
+            "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Ganondorf",
+            "Triforce Beast Ganon (Ocarina of Time)",
+            "Twin-Blade Beast Assault",
+            "melee",
+            "",
+            "",
+            3,
+            "unbreakable",
+            "Beast form tail is exposed weak point; no base caster or flight automatically in this depicted stage."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Giant transformed beast.",
+              "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Grounded final battle.",
+              "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Ganondorf|Triforce Beast Ganon (Ocarina of Time)",
+            "continuity": "Ocarina of Time game continuity",
+            "summary": "Ganondorf transforms into a giant armed beast.",
+            "formDifferences": "Increased size and physical attacks, vulnerable tail.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Twin-blade melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Large durable body"
+              ]
+            },
+            "weaknesses": [
+              "Tail is documented weak point."
+            ],
+            "limitations": [
+              "Beast form tail is exposed weak point; no base caster or flight automatically in this depicted stage."
+            ],
+            "sources": [
+              {
+                "url": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29",
+                "supports": "Triforce transformation and tail vulnerability."
+              },
+              {
+                "url": "https://www.nintendolife.com/guides/are-ganondorf-and-ganon-the-same-person-zelda-villains-explained",
+                "supports": "Distinguishes Ganondorf and giant pig/beast Ganon."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base str96 cap99; size80→95 and end90→98; reduced agility and planning.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Deferred pending full form set, including two existing catalog forms; do not use new-forms-only odds."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Dark Beast Ganon (Twilight Princess)",
+            "changes": {
+              "str": 3,
+              "siz": 15,
+              "end": 9,
+              "spd": 9,
+              "agi": -4,
+              "tch": -12,
+              "iq": -15,
+              "ldr": -12
+            },
+            "surgePower": 2.6,
+            "origin": "Twilight Princess (2006) · giant boar boss",
+            "continuity": "Twilight Princess game continuity",
+            "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Ganondorf",
+            "Dark Beast Ganon (Twilight Princess)",
+            "Dark Beast Charge",
+            "melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "Ground charge with portal repositioning; weak head shard; no use of other incarnations' artifacts."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Giant boar.",
+              "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Grounded beast charge.",
+              "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+            },
+            {
+              "tag": "teleport",
+              "decision": "yes",
+              "reason": "Repositions through portals in boss fight.",
+              "source": "https://www.zeldaspalace.com/twilightprincess/soluce.php?p=24"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Ganondorf|Dark Beast Ganon (Twilight Princess)",
+            "continuity": "Twilight Princess game continuity",
+            "summary": "Ganon assumes enormous boar-like shape.",
+            "formDifferences": "Quadrupedal charge and portal reposition rather than sword-caster.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Beast charge"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Massive durable body"
+              ]
+            },
+            "weaknesses": [
+              "Head shard and exposed weak point."
+            ],
+            "limitations": [
+              "Ground charge with portal repositioning; weak head shard; no use of other incarnations' artifacts."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/",
+                "supports": "After possession phase Ganon shifts into giant boar-like beast."
+              },
+              {
+                "url": "https://www.zeldaspalace.com/twilightprincess/boss_guide.php",
+                "supports": "Head shard weak point and charging attacks."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Favor size/strength/endurance and straight-line speed; reduce weapon technique and command.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Deferred pending full form set, including two existing catalog forms; do not use new-forms-only odds."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Demon Dragon Ganondorf",
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Huge serpent fought by landing on its back.",
+              "source": "https://www.gamesradar.com/zelda-tears-of-the-kingdom-ganon-final-boss-fight-ganondorf/"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Aerial boss fight against Light Dragon.",
+              "source": "https://www.gamesradar.com/zelda-tears-of-the-kingdom-ganon-final-boss-fight-ganondorf/"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.gamesradar.com/zelda-tears-of-the-kingdom-ganon-final-boss-fight-ganondorf/",
+              "supports": "Multiple aerial weak points and final head target."
+            }
+          ]
+        },
+        {
+          "name": "Demon King Ganondorf",
+          "note": "Existing reviewed gloom profile; avoid duplicate."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Calamity / Dark Beast Ganon (Breath of the Wild); other timeline/reincarnation forms",
+          "reason": "Confirm same identity and exact variant scope rather than merging reincarnations; exclude Puppet Zelda as separately rostered body pending governance."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Ganondorf",
+          "entry": {
+            "name": "Triforce Beast Ganon (Ocarina of Time)",
+            "changes": {
+              "str": 3,
+              "siz": 15,
+              "end": 8,
+              "tch": 6,
+              "agi": -7,
+              "iq": -12,
+              "ldr": -8
+            },
+            "surgePower": 2,
+            "origin": "Ocarina of Time (1998) · Triforce of Power transformation",
+            "continuity": "Ocarina of Time game continuity",
+            "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+          }
+        },
+        {
+          "key": "games:Ganondorf",
+          "entry": {
+            "name": "Dark Beast Ganon (Twilight Princess)",
+            "changes": {
+              "str": 3,
+              "siz": 15,
+              "end": 9,
+              "spd": 9,
+              "agi": -4,
+              "tch": -12,
+              "iq": -15,
+              "ldr": -12
+            },
+            "surgePower": 2.6,
+            "origin": "Twilight Princess (2006) · giant boar boss",
+            "continuity": "Twilight Princess game continuity",
+            "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Ganondorf",
+          "Triforce Beast Ganon (Ocarina of Time)",
+          "Twin-Blade Beast Assault",
+          "melee",
+          "",
+          "",
+          3,
+          "unbreakable",
+          "Beast form tail is exposed weak point; no base caster or flight automatically in this depicted stage."
+        ],
+        [
+          "games:Ganondorf",
+          "Dark Beast Ganon (Twilight Princess)",
+          "Dark Beast Charge",
+          "melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "Ground charge with portal repositioning; weak head shard; no use of other incarnations' artifacts."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Ganondorf|Triforce Beast Ganon (Ocarina of Time)",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Giant transformed beast.",
+          "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+        },
+        {
+          "key": "games:Ganondorf|Triforce Beast Ganon (Ocarina of Time)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Grounded final battle.",
+          "source": "https://www.zeldadungeon.net/wiki/index.php?mobileaction=toggle_view_mobile&title=Walkthrough%3AGanondorf%27s_Castle_%28Ocarina_of_Time%29"
+        },
+        {
+          "key": "games:Ganondorf|Dark Beast Ganon (Twilight Princess)",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Giant boar.",
+          "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+        },
+        {
+          "key": "games:Ganondorf|Dark Beast Ganon (Twilight Princess)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Grounded beast charge.",
+          "source": "https://www.gamespot.com/articles/the-legend-of-zelda-twilight-princess-walkthrough/1100-6162248/"
+        },
+        {
+          "key": "games:Ganondorf|Dark Beast Ganon (Twilight Princess)",
+          "tag": "teleport",
+          "decision": "yes",
+          "reason": "Repositions through portals in boss fight.",
+          "source": "https://www.zeldaspalace.com/twilightprincess/soluce.php?p=24"
+        },
+        {
+          "key": "games:Ganondorf|Demon Dragon Ganondorf",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Huge serpent fought by landing on its back.",
+          "source": "https://www.gamesradar.com/zelda-tears-of-the-kingdom-ganon-final-boss-fight-ganondorf/"
+        },
+        {
+          "key": "games:Ganondorf|Demon Dragon Ganondorf",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Aerial boss fight against Light Dragon.",
+          "source": "https://www.gamesradar.com/zelda-tears-of-the-kingdom-ganon-final-boss-fight-ganondorf/"
+        }
+      ]
+    },
+    {
+      "key": "games:Kratos",
+      "runtimeId": "games:kratos",
+      "status": "needs manual research",
+      "reason": "Current V2 base explicitly includes Blade of Olympus and Greek/Norse composite abilities. Do not duplicate Greek blade alias; Norse loadout can be lateral. New official 2026 Sons of Sparta pre-demigod-awareness portrayal requires separate age and feat review; Hope and pre-Ares states also require evidence.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Norse Arsenal Kratos",
+            "changes": {
+              "tch": 5,
+              "acc": 5,
+              "ref": 2,
+              "iq": 2,
+              "clu": 3
+            },
+            "surgePower": 0.3,
+            "origin": "God of War Ragnarök (2022) · Leviathan Axe, Blades of Chaos, Draupnir Spear",
+            "continuity": "God of War Norse game saga",
+            "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+          },
+          "classification": "Lateral",
+          "abilityRow": [
+            "games:Kratos",
+            "Norse Arsenal Kratos",
+            "Runic Arsenal Assault",
+            "elemental,melee",
+            "",
+            "",
+            3,
+            "clutch",
+            "Specific Norse weapon loadout, finite Rage and runic use; not stack Greek Blade or Legacy Rage without separate equipment state."
+          ],
+          "signatureDecision": "Use exact typed form profile; tier is a game-design value, not canon.",
+          "eligibility": [
+            {
+              "tag": "fire",
+              "decision": "yes",
+              "reason": "Blades of Chaos channel fire.",
+              "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+            },
+            {
+              "tag": "ice",
+              "decision": "yes",
+              "reason": "Leviathan Axe channels frost.",
+              "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Kratos|Norse Arsenal Kratos",
+            "continuity": "God of War Norse game saga",
+            "summary": "Norse-era Kratos uses distinct frost/fire/spear loadout.",
+            "formDifferences": "Alternate equipment emphasis instead of default Blade of Olympus signature.",
+            "offense": {
+              "domains": [
+                "physical",
+                "elemental"
+              ],
+              "techniques": [
+                "Leviathan Axe frost strikes",
+                "Blades of Chaos fire chains",
+                "Draupnir Spear"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Guardian Shield and skilled combat defense"
+              ]
+            },
+            "weaknesses": [
+              "Weapon-dependent abilities and finite Rage resource."
+            ],
+            "limitations": [
+              "Specific Norse weapon loadout, finite Rage and runic use; not stack Greek Blade or Legacy Rage without separate equipment state."
+            ],
+            "sources": [
+              {
+                "url": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/",
+                "supports": "Official combat guide documents frost axe and chain fire attacks."
+              },
+              {
+                "url": "https://blog.playstation.com/2023/04/11/god-of-war-ragnarok-new-game-plus-build-guide/",
+                "supports": "Official guide describes distinct spear and runic loadout."
+              },
+              {
+                "url": "https://sms.playstation.com/stories/how-kratos-past-shaped-god-of-war-ragnarok-valhalla/media/1107",
+                "supports": "Developer explains Legacy Rage reintroducing Greek Blade of Olympus."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base strength98/end96 near cap; avoid inflated strength; modest technique/ranged handling changes. Explicit lateral power.",
+          "tests": [],
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Provisional only: currently listed forms, will recompute after remaining forms"
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Young Kratos (Sons of Sparta, 2026)",
+          "source": "https://blog.playstation.com/2026/02/16/god-of-war-sons-of-sparta-mega-cat-studios-discuss-origins-of-kratos-and-companys-name/",
+          "reason": "Official developer identifies early young demigod before self-awareness; verify age, weapons and exact feats before deltas."
+        },
+        {
+          "candidate": "Power of Hope / pre-Ares / other Greek career stages",
+          "reason": "Research exact distinct feats, no double-counting Greek blade baseline."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Kratos",
+          "entry": {
+            "name": "Norse Arsenal Kratos",
+            "changes": {
+              "tch": 5,
+              "acc": 5,
+              "ref": 2,
+              "iq": 2,
+              "clu": 3
+            },
+            "surgePower": 0.3,
+            "origin": "God of War Ragnarök (2022) · Leviathan Axe, Blades of Chaos, Draupnir Spear",
+            "continuity": "God of War Norse game saga",
+            "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Kratos",
+          "Norse Arsenal Kratos",
+          "Runic Arsenal Assault",
+          "elemental,melee",
+          "",
+          "",
+          3,
+          "clutch",
+          "Specific Norse weapon loadout, finite Rage and runic use; not stack Greek Blade or Legacy Rage without separate equipment state."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Kratos|Norse Arsenal Kratos",
+          "tag": "fire",
+          "decision": "yes",
+          "reason": "Blades of Chaos channel fire.",
+          "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+        },
+        {
+          "key": "games:Kratos|Norse Arsenal Kratos",
+          "tag": "ice",
+          "decision": "yes",
+          "reason": "Leviathan Axe channels frost.",
+          "source": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/"
+        }
+      ]
+    },
+    {
+      "key": "games:Sora",
+      "runtimeId": "games:sora",
+      "status": "needs manual research",
+      "reason": "Six KHII Drive Forms and ten KHIII form families identified. KHIII includes distinct weapon-specific Formchanges; a complete audit requires per-form mechanics, duration and exact negative eligibility decisions. Do not treat all magic/flight/healing as inherited in Valor, Anti or Rage.",
+      "forms": [],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "source": "https://www.khwiki.com/Drive_Form",
+          "forms": [
+            [
+              "Valor",
+              "Dual physical Keyblades, high jump, no magic; Goofy power"
+            ],
+            [
+              "Wisdom",
+              "Single magic-shot Keyblade, ground glide, faster spells; Donald power"
+            ],
+            [
+              "Limit",
+              "MP-funded special limits replace magic; dodge roll"
+            ],
+            [
+              "Master",
+              "Dual magic/physical Keyblades, telekinetic offhand, aerial dodge"
+            ],
+            [
+              "Final",
+              "Dual telekinetic Keyblades, magic, brief glide"
+            ],
+            [
+              "Antiform",
+              "Fast claw attacks; no magic, guard, items, Keyblade or HP recovery; consumes remaining drive"
+            ]
+          ],
+          "next": "Separate exact catalog deltas, signature rows, eligibility and odds."
+        },
+        {
+          "source": "https://www.khwiki.com/Formchange",
+          "forms": [
+            [
+              "Second",
+              "Earlier move set, Keychain-dependent finishers"
+            ],
+            [
+              "Guardian",
+              "Defensive form including Counter Shield"
+            ],
+            [
+              "Strike",
+              "Physical weapon forms including Hyper Hammer"
+            ],
+            [
+              "Element",
+              "Magic and ranged forms"
+            ],
+            [
+              "Blitz",
+              "Speed/mobility forms"
+            ],
+            [
+              "Rage",
+              "Darkness, Riskcharge consumes half current health"
+            ],
+            [
+              "Ultimate",
+              "Ultima Weapon, summoned swords"
+            ],
+            [
+              "Light",
+              "Oathkeeper light"
+            ],
+            [
+              "Dark",
+              "Oblivion darkness"
+            ],
+            [
+              "Double",
+              "Dual Oathkeeper/Oblivion light and dark"
+            ]
+          ],
+          "next": "Research form-specific attacks and negatives; do not merge separate actual weapons blindly."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-ability-suppression",
+        "rage-health-cost-and-form-duration"
+      ],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ]
+}

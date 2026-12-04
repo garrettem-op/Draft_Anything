@@ -1,0 +1,1908 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F07",
+  "purpose": "Isolated source-backed proposed records, no runtime edits. Explicit blockers prevent premature deployment.",
+  "validation": {
+    "executed": [
+      "Both branch roster and catalog checks",
+      "Frozen assignment, exact ID uniqueness, valid attribute keys and deltas, nine-column ability tuple, source claim mapping, odds tie rule"
+    ],
+    "notExecuted": [
+      "Canonical runtime schema validation; generator/CI/browser tests"
+    ],
+    "notes": "Only final dispositions counted as such; incomplete form sets and engine blockers not deployable."
+  },
+  "records": [
+    {
+      "key": "dc:Lobo",
+      "runtimeId": "dc:lobo",
+      "status": "needs manual research",
+      "reason": "Li'l Lobo is the original de-aged Lobo, not Slobo the separate clone. Injustice Green Lantern Lobo explicitly uses ring; mainline Red ring receipt does not establish use (exclude from playable forms unless a distinct game depiction is verified). New 52 impostor is separate identity, not an alias.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Li'l Lobo",
+            "changes": {
+              "str": -10,
+              "siz": -21,
+              "end": -3,
+              "agi": 6,
+              "clu": -5,
+              "ldr": -5
+            },
+            "surgePower": -1.6,
+            "origin": "Young Justice: Sins of Youth #2 (2000)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/355345/"
+          },
+          "classification": "Depowered",
+          "abilityRow": [
+            "dc:Lobo",
+            "Li'l Lobo",
+            "Li'l Lobo Brawl",
+            "melee",
+            "",
+            "",
+            2,
+            "clutch",
+            "No Slobo-specific weakness or independently controllable clone team."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [
+            {
+              "tag": "kids",
+              "decision": "yes",
+              "reason": "Magically changed into teenager.",
+              "source": "https://dcuguide.com/Slobo"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Still Czarnian.",
+              "source": "https://dcuguide.com/Slobo"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Lobo|Li'l Lobo",
+            "continuity": "DC Post-Crisis",
+            "summary": "Teenage original Lobo, retaining Czarnian capabilities.",
+            "formDifferences": "Teenage original Lobo, retaining Czarnian capabilities.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Czarnian physical brawling"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Regenerative physiology"
+              ]
+            },
+            "weaknesses": [
+              "Reduced size and physical reach; no assumption of ordinary human fragility"
+            ],
+            "limitations": [
+              "No Slobo-specific weakness or independently controllable clone team."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comics.org/issue/355345/",
+                "supports": "Lobo appears as Li'l Lobo."
+              },
+              {
+                "url": "https://dcuguide.com/Slobo",
+                "supports": "Original Lobo magically de-aged by Klarion; Slobo later distinct clone."
+              },
+              {
+                "url": "https://www.cosmicteams.com/legion/l-e-g-i-o-n/lobo.htm",
+                "supports": "Age-change story, survival and clone events."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base size88→67, strength99→89; preserve extreme regenerative evidence, not Slobo's stunted growth.",
+          "rationale": "Base size88→67, strength99→89; preserve extreme regenerative evidence, not Slobo's stunted growth.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Green Lantern Lobo (Injustice)",
+            "changes": {
+              "tch": 12,
+              "ref": 8,
+              "acc": 9,
+              "clu": -3
+            },
+            "surgePower": 4,
+            "origin": "Injustice 2 #31–32 (2018)",
+            "continuity": "Injustice comic alternate continuity",
+            "source": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "dc:Lobo",
+            "Green Lantern Lobo (Injustice)",
+            "Czarnian Hard-Light Assault",
+            "energy,melee",
+            "energy",
+            "",
+            4,
+            "chaos",
+            "Temporary ring state; no simultaneous Red ring or other unrelated continuity upgrades."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Wields power ring.",
+              "source": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Green Lantern ring permits flight.",
+              "source": "https://www.dc.com/characters/green-lantern"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Lobo|Green Lantern Lobo (Injustice)",
+            "continuity": "Injustice comic alternate continuity",
+            "summary": "Lobo equipped with Green Lantern ring.",
+            "formDifferences": "Lobo equipped with Green Lantern ring.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Hard-light offensive constructs",
+                "Physical combat"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring-generated constructs and Czarnian resilience"
+              ]
+            },
+            "weaknesses": [
+              "Power-ring dependence"
+            ],
+            "limitations": [
+              "Temporary ring state; no simultaneous Red ring or other unrelated continuity upgrades."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2",
+                "supports": "Writer explicitly confirms Lobo becomes Green Lantern."
+              },
+              {
+                "url": "https://www.looper.com/1105011/the-powers-and-abilities-of-dcs-lobo-explained/",
+                "supports": "Describes actual offensive ring construct use against Atrocitus."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base already near physical cap; new ranged artifact increases technique and reach; no regeneration double-counting.",
+          "rationale": "Base already near physical cap; new ranged artifact increases technique and reach; no regeneration double-counting.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Red Lantern Lobo game mission",
+          "source": "https://injustice.fandom.com/wiki/S.T.A.R._Labs_Missions",
+          "reason": "Mainline never shown using received red ring per corroborating profile. Game challenge mode may depict it; verify whether noncanonical mission counts under accepted continuity policy before adding."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "dc:Lobo",
+          "entry": {
+            "name": "Li'l Lobo",
+            "changes": {
+              "str": -10,
+              "siz": -21,
+              "end": -3,
+              "agi": 6,
+              "clu": -5,
+              "ldr": -5
+            },
+            "surgePower": -1.6,
+            "origin": "Young Justice: Sins of Youth #2 (2000)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/355345/"
+          }
+        },
+        {
+          "key": "dc:Lobo",
+          "entry": {
+            "name": "Green Lantern Lobo (Injustice)",
+            "changes": {
+              "tch": 12,
+              "ref": 8,
+              "acc": 9,
+              "clu": -3
+            },
+            "surgePower": 4,
+            "origin": "Injustice 2 #31–32 (2018)",
+            "continuity": "Injustice comic alternate continuity",
+            "source": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Lobo",
+          "Li'l Lobo",
+          "Li'l Lobo Brawl",
+          "melee",
+          "",
+          "",
+          2,
+          "clutch",
+          "No Slobo-specific weakness or independently controllable clone team."
+        ],
+        [
+          "dc:Lobo",
+          "Green Lantern Lobo (Injustice)",
+          "Czarnian Hard-Light Assault",
+          "energy,melee",
+          "energy",
+          "",
+          4,
+          "chaos",
+          "Temporary ring state; no simultaneous Red ring or other unrelated continuity upgrades."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Lobo|Li'l Lobo",
+          "tag": "kids",
+          "decision": "yes",
+          "reason": "Magically changed into teenager.",
+          "source": "https://dcuguide.com/Slobo"
+        },
+        {
+          "key": "dc:Lobo|Li'l Lobo",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Still Czarnian.",
+          "source": "https://dcuguide.com/Slobo"
+        },
+        {
+          "key": "dc:Lobo|Green Lantern Lobo (Injustice)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Wields power ring.",
+          "source": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2"
+        },
+        {
+          "key": "dc:Lobo|Green Lantern Lobo (Injustice)",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Green Lantern ring permits flight.",
+          "source": "https://www.dc.com/characters/green-lantern"
+        }
+      ]
+    },
+    {
+      "key": "dc:Martian Manhunter",
+      "runtimeId": "dc:martian-manhunter",
+      "status": "needs manual research",
+      "reason": "Existing Fernus the Burning is documented in JLA: Trial by Fire and reviewed in V2. John Jones disguise does not remove Martian powers. Absolute Martian Manhunter is distinct human host plus alien consciousness, not safe to combine with J'onn without same-identity verification. No additional classic forms substantiated; investigate Absolute alien identity before final closure.",
+      "forms": [],
+      "existingFormUpdates": [
+        {
+          "name": "Fernus the Burning",
+          "eligibility": [
+            {
+              "tag": "psychic",
+              "decision": "yes",
+              "reason": "Amplified telepathy confirmed in JLA #84–89.",
+              "source": "https://en.wikipedia.org/wiki/Martian_Manhunter"
+            }
+          ],
+          "note": "Existing source-backed tier4; no duplicate."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Absolute Martian Manhunter",
+          "sources": [
+            {
+              "url": "https://www.dc.com/blog/2025/03/25/absolute-interview-martian-manhunter-is-twice-the-hero-he-usually-is",
+              "supports": "Separate human John Jones and invading Martian consciousness."
+            },
+            {
+              "url": "https://www.dc.com/graphic-novels/absolute-martian-manhunter-2025/absolute-martian-manhunter-vol-1-martian-vision",
+              "supports": "New continuity, not merely J'onn's shape-shift."
+            }
+          ],
+          "reason": "Confirm the actual Martian's identity and distinct mechanics before accepting."
+        },
+        {
+          "candidate": "John Jones human disguise",
+          "source": "https://www.dc.com/blog/2026-10-22/seeing-isn-t-believing-dc-s-five-feistiest-shapeshifters",
+          "reason": "Rejected as appearance-only; baseline shapeshifter retains powers."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Martian Manhunter|Fernus the Burning",
+          "tag": "psychic",
+          "decision": "yes",
+          "reason": "Amplified telepathy confirmed in JLA #84–89.",
+          "source": "https://en.wikipedia.org/wiki/Martian_Manhunter"
+        }
+      ]
+    },
+    {
+      "key": "dc:Mister Mxyzptlk",
+      "runtimeId": "dc:mister-mxyzptlk",
+      "status": "new variant(s) recommended",
+      "reason": "Emperor Joker power theft and Day of Vengeance magic loss are documented distinct depowered states. Mere alternate disguises, home-dimensional appearance and separately named imps are not variants.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Power-Stolen Mxyzptlk (Emperor Joker)",
+            "changes": {
+              "str": -35,
+              "end": -35,
+              "tch": -35,
+              "acc": -18,
+              "spd": -28,
+              "ref": -20,
+              "lep": -30,
+              "siz": -8,
+              "iq": -8
+            },
+            "surgePower": -10,
+            "origin": "Emperor Joker (2000) · after Joker's theft",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2021/09/24/laughing-in-fear-twelve-moments-that-defined-the-joker"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Remains fifth-dimensional imp.",
+              "source": "https://www.supermanhomepage.com/comics/special-reports/mxyzptlk.php"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Mister Mxyzptlk|Power-Stolen Mxyzptlk (Emperor Joker)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Mxy retains only a tiny fraction of usual fifth-dimensional powers.",
+            "formDifferences": "Mxy retains only a tiny fraction of usual fifth-dimensional powers.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Residual limited fifth-dimensional power"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Residual imp physiology; full invulnerability not assumed"
+              ]
+            },
+            "weaknesses": [
+              "Most power stolen by Joker"
+            ],
+            "limitations": [
+              "Not an ordinary human; no automatic restoration or universal reality alteration."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2021/09/24/laughing-in-fear-twelve-moments-that-defined-the-joker",
+                "supports": "Joker acquires Mxyzptlk's powers and reshapes world."
+              },
+              {
+                "url": "https://www.supermanhomepage.com/comics/special-reports/mxyzptlk.php",
+                "supports": "Mxy explicitly describes losing nearly all his powers."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "active-form-ability-suppression",
+            "residual-reality-control"
+          ],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Current odds table and explicit ranking/tie logic."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Magic-Depleted Mxyzptlk (Day of Vengeance)",
+            "changes": {
+              "str": -38,
+              "end": -40,
+              "tch": -40,
+              "acc": -20,
+              "spd": -30,
+              "lep": -32,
+              "ref": -22,
+              "iq": -16
+            },
+            "surgePower": -11,
+            "origin": "Day of Vengeance aftermath (2005–06)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.supermansupersite.com/mxyzptlk.html"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "Cannot recall return name in this state.",
+              "source": "https://www.supermansupersite.com/mxyzptlk.html"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Mister Mxyzptlk|Magic-Depleted Mxyzptlk (Day of Vengeance)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Mxy nearly powerless and unable to pronounce return name.",
+            "formDifferences": "Mxy nearly powerless and unable to pronounce return name.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "No confirmed independent supernatural attack in defined state"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "No full cosmic durability assumed"
+              ]
+            },
+            "weaknesses": [
+              "Loss of access to magic and home return"
+            ],
+            "limitations": [
+              "No unconditional teleportation or reality manipulation; residual powers require exact evidence."
+            ],
+            "sources": [
+              {
+                "url": "https://www.supermansupersite.com/mxyzptlk.html",
+                "supports": "Nearly powerless after magic leaves Earth, cannot recall reverse name."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Mister_Mxyzptlk",
+                "supports": "Corroborates specific Day of Vengeance state."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "active-form-ability-suppression",
+            "noncombatant-form-attack-floor"
+          ],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Current odds table and explicit ranking/tie logic."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-ability-suppression",
+        "residual-reality-control",
+        "noncombatant-form-attack-floor"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Mister Mxyzptlk",
+          "entry": {
+            "name": "Power-Stolen Mxyzptlk (Emperor Joker)",
+            "changes": {
+              "str": -35,
+              "end": -35,
+              "tch": -35,
+              "acc": -18,
+              "spd": -28,
+              "ref": -20,
+              "lep": -30,
+              "siz": -8,
+              "iq": -8
+            },
+            "surgePower": -10,
+            "origin": "Emperor Joker (2000) · after Joker's theft",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2021/09/24/laughing-in-fear-twelve-moments-that-defined-the-joker"
+          }
+        },
+        {
+          "key": "dc:Mister Mxyzptlk",
+          "entry": {
+            "name": "Magic-Depleted Mxyzptlk (Day of Vengeance)",
+            "changes": {
+              "str": -38,
+              "end": -40,
+              "tch": -40,
+              "acc": -20,
+              "spd": -30,
+              "lep": -32,
+              "ref": -22,
+              "iq": -16
+            },
+            "surgePower": -11,
+            "origin": "Day of Vengeance aftermath (2005–06)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.supermansupersite.com/mxyzptlk.html"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Mister Mxyzptlk|Power-Stolen Mxyzptlk (Emperor Joker)",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Remains fifth-dimensional imp.",
+          "source": "https://www.supermanhomepage.com/comics/special-reports/mxyzptlk.php"
+        },
+        {
+          "key": "dc:Mister Mxyzptlk|Magic-Depleted Mxyzptlk (Day of Vengeance)",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "Cannot recall return name in this state.",
+          "source": "https://www.supermansupersite.com/mxyzptlk.html"
+        }
+      ]
+    },
+    {
+      "key": "dc:Ocean Master",
+      "runtimeId": "dc:ocean-master",
+      "status": "needs manual research",
+      "reason": "Baseline already Atlantean magic, trident and technology. Neron-trident variant has an explicitly different artifact and curse. Original Silver Age human tech-only Orm is a documented alternate continuity; require exact physiological/skill contrast before completion.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Neron-Trident Ocean Master",
+            "changes": {
+              "tch": 10,
+              "end": 5,
+              "acc": 7,
+              "clu": -8
+            },
+            "surgePower": 3,
+            "origin": "Underworld Unleashed (1995) · Neron's trident",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Ocean Master",
+            "Neron-Trident Ocean Master",
+            "Cursed Trident Power",
+            "magic,energy",
+            "",
+            "",
+            4,
+            "chaos",
+            "Wields Neron artifact only; conditional disarm penalty not a universal weakness to all magic."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "yes",
+              "reason": "Explicit magical trident.",
+              "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+            },
+            {
+              "tag": "aquatic",
+              "decision": "yes",
+              "reason": "Atlantean lineage in this continuity.",
+              "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Ocean Master|Neron-Trident Ocean Master",
+            "continuity": "DC Post-Crisis",
+            "summary": "Orm bound to cursed artifact.",
+            "formDifferences": "Orm bound to cursed artifact.",
+            "offense": {
+              "domains": [
+                "magic",
+                "energy"
+              ],
+              "techniques": [
+                "Trident energy projection and magic"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Magical artifact protection"
+              ]
+            },
+            "weaknesses": [
+              "Release of trident causes severe pain and scarring"
+            ],
+            "limitations": [
+              "Wields Neron artifact only; conditional disarm penalty not a universal weakness to all magic."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master",
+                "supports": "Publisher says Orm gains immense power from demonic trident."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Orm_Marius_%28New_Earth%29",
+                "supports": "Powerful trident causes excruciating pain when released."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "artifact-disarm-condition"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Silver Age technology-only human Orm",
+          "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master",
+          "reason": "DC describes different original human half-brother origin; verify independent underwater equipment and non-magical attack/eligibility."
+        }
+      ],
+      "integrationBlockers": [
+        "artifact-disarm-condition"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Ocean Master",
+          "entry": {
+            "name": "Neron-Trident Ocean Master",
+            "changes": {
+              "tch": 10,
+              "end": 5,
+              "acc": 7,
+              "clu": -8
+            },
+            "surgePower": 3,
+            "origin": "Underworld Unleashed (1995) · Neron's trident",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Ocean Master",
+          "Neron-Trident Ocean Master",
+          "Cursed Trident Power",
+          "magic,energy",
+          "",
+          "",
+          4,
+          "chaos",
+          "Wields Neron artifact only; conditional disarm penalty not a universal weakness to all magic."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Ocean Master|Neron-Trident Ocean Master",
+          "tag": "magic",
+          "decision": "yes",
+          "reason": "Explicit magical trident.",
+          "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+        },
+        {
+          "key": "dc:Ocean Master|Neron-Trident Ocean Master",
+          "tag": "aquatic",
+          "decision": "yes",
+          "reason": "Atlantean lineage in this continuity.",
+          "source": "https://www.dc.com/blog/2018/08/15/aquaman-who-is-ocean-master"
+        }
+      ]
+    },
+    {
+      "key": "dc:Perpetua",
+      "runtimeId": "dc:perpetua",
+      "status": "needs manual research",
+      "reason": "Base is multiverse-creating entity and already represents restored creator. Creator/restored aliases do not add power. Partially awakened Perpetua prior to final form is documented by creator and publisher. Fully imprisoned Source Wall state is not playable (not a combat-capable form).",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Partially Awakened Perpetua",
+            "changes": {
+              "tch": -25,
+              "end": -15,
+              "str": -15,
+              "ref": -14,
+              "ldr": -8,
+              "iq": 0
+            },
+            "surgePower": -7,
+            "origin": "Justice League #16–22 (2019) · progressive restoration before final form",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2019/01/23/totality-talk-scott-snyder-on-justice-league-16s-big-revelations"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Still cosmic entity.",
+              "source": "https://www.dc.com/blog/2019/01/23/totality-talk-scott-snyder-on-justice-league-16s-big-revelations"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Perpetua|Partially Awakened Perpetua",
+            "continuity": "DC Prime Earth",
+            "summary": "Perpetua before all seven negative forces restore her fully.",
+            "formDifferences": "Perpetua before all seven negative forces restore her fully.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Limited cosmic power, not full multiverse creation"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Partial cosmic entity resilience"
+              ]
+            },
+            "weaknesses": [
+              "Dependent on restoration of forces"
+            ],
+            "limitations": [
+              "No exact missing power percentage; no automatic full restoration during surge. Exact limits of partial state need engine gating."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2019/01/23/totality-talk-scott-snyder-on-justice-league-16s-big-revelations",
+                "supports": "Snyder states each unlocked force brings Perpetua closer to fully restored power."
+              },
+              {
+                "url": "https://www.dc.com/comics/justice-league-2018/justice-league-22",
+                "supports": "Publisher identifies final form taking shape in #22."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Keep intellect; reduce cosmic-derived combat attributes and explicit power rank. Do not invent exact proportion or grant full multiversal Apex.",
+          "integrationBlockers": [
+            "cosmic-power-stage-gating"
+          ],
+          "rationale": "Keep intellect; reduce cosmic-derived combat attributes and explicit power rank. Do not invent exact proportion or grant full multiversal Apex.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Partially awakened exact feats",
+          "reason": "Specific available negative forces and combat effects not yet established; cannot certify fully researched until mapped by issue."
+        }
+      ],
+      "integrationBlockers": [
+        "cosmic-power-stage-gating"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Perpetua",
+          "entry": {
+            "name": "Partially Awakened Perpetua",
+            "changes": {
+              "tch": -25,
+              "end": -15,
+              "str": -15,
+              "ref": -14,
+              "ldr": -8,
+              "iq": 0
+            },
+            "surgePower": -7,
+            "origin": "Justice League #16–22 (2019) · progressive restoration before final form",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2019/01/23/totality-talk-scott-snyder-on-justice-league-16s-big-revelations"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Perpetua|Partially Awakened Perpetua",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Still cosmic entity.",
+          "source": "https://www.dc.com/blog/2019/01/23/totality-talk-scott-snyder-on-justice-league-16s-big-revelations"
+        }
+      ]
+    },
+    {
+      "key": "dc:Power Girl",
+      "runtimeId": "dc:power-girl",
+      "status": "needs manual research",
+      "reason": "Base ordinary Kryptonian profile already includes physical/heat-vision powers. DC editorial explicitly separates Lazarus-rain full psychic phase and later astral-punch-only phase. Kandor Nightwing identity alone not sufficient; check distinct depowered gear.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Lazarus Psychic Power Girl",
+            "changes": {
+              "tch": 9,
+              "iq": 8,
+              "ref": 0,
+              "clu": 4
+            },
+            "surgePower": 3.5,
+            "origin": "Lazarus Planet: Assault on Krypton #1 (2023); Action Comics #1051–1053",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/graphic-novels/power-girl-returns"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Power Girl",
+            "Lazarus Psychic Power Girl",
+            "Lazarus Psychic Intervention",
+            "psychic",
+            "",
+            "magic",
+            3,
+            "clutch",
+            "No universal mind control or simultaneous post-loss psychic-only assumptions."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [
+            {
+              "tag": "psychic",
+              "decision": "yes",
+              "reason": "DC explicitly identifies telepathy.",
+              "source": "https://www.dc.com/blog/2024/03/29/leah-williams-reveals-the-meaning-of-power-girls-new-name"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Power Girl|Lazarus Psychic Power Girl",
+            "continuity": "DC Prime Earth",
+            "summary": "Lazarus rain temporarily grants psychic powers alongside Kryptonian ones.",
+            "formDifferences": "Lazarus rain temporarily grants psychic powers alongside Kryptonian ones.",
+            "offense": {
+              "domains": [
+                "psychic"
+              ],
+              "techniques": [
+                "Psychic intervention and telepathy",
+                "Kryptonian physical abilities"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Kryptonian durability"
+              ]
+            },
+            "weaknesses": [
+              "Mental abilities require management; ordinary Kryptonian weaknesses persist"
+            ],
+            "limitations": [
+              "No universal mind control or simultaneous post-loss psychic-only assumptions."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/graphic-novels/power-girl-returns",
+                "supports": "New psychic abilities used to combat threats in minds."
+              },
+              {
+                "url": "https://www.dc.com/blog/2024/03/29/leah-williams-reveals-the-meaning-of-power-girls-new-name",
+                "supports": "Omen helps manage temporary telepathy, which Power Girl later sacrifices."
+              },
+              {
+                "url": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch",
+                "supports": "Separates full psychic period from residual astral punch."
+              }
+            ],
+            "researchStatus": "provisional",
+            "support": [
+              "Psychic assistance in teammates' minds; Omen-guided telepathic intervention."
+            ]
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "support": [
+            "Psychic assistance in teammates' minds; Omen-guided telepathic intervention."
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Astral-Punch Power Girl",
+            "changes": {
+              "tch": 6,
+              "acc": 4,
+              "iq": 4
+            },
+            "surgePower": 2.2,
+            "origin": "Power Girl Special #1 (2023) aftermath / Power Girl (2023)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+          },
+          "classification": "Enhanced",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "teleport",
+              "decision": "yes",
+              "reason": "Explicitly teleports herself and others.",
+              "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+            },
+            {
+              "tag": "psychic",
+              "decision": "no",
+              "reason": "Other psychic abilities lost; astral punch only.",
+              "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Power Girl|Astral-Punch Power Girl",
+            "continuity": "DC Prime Earth",
+            "summary": "Power Girl retains a specific astral relocation punch after losing wider telepathy.",
+            "formDifferences": "Power Girl retains a specific astral relocation punch after losing wider telepathy.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Astral punch relocation",
+                "Kryptonian physical strikes"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Kryptonian durability"
+              ]
+            },
+            "weaknesses": [
+              "No general telepathy or unrestricted offensive psychic control"
+            ],
+            "limitations": [
+              "Teleport/extraction is positional effect, not arbitrary extra psychic damage."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch",
+                "supports": "Full psychic powers disappear except astral punch that teleports herself and others."
+              },
+              {
+                "url": "https://www.dc.com/blog/2024/01/17/powering-up-the-super-family",
+                "supports": "Instantly knocks someone to different part of universe."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "astral-punch-relocation",
+            "active-form-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Power Girl in Kandor as Nightwing",
+          "source": "https://www.cosmicteams.com/legion/profiles/supemans-extended-family.html",
+          "reason": "Confirm if depowered under dome and distinct gear in Supergirl #6–8; alias alone rejected."
+        }
+      ],
+      "integrationBlockers": [
+        "astral-punch-relocation",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Power Girl",
+          "entry": {
+            "name": "Lazarus Psychic Power Girl",
+            "changes": {
+              "tch": 9,
+              "iq": 8,
+              "ref": 0,
+              "clu": 4
+            },
+            "surgePower": 3.5,
+            "origin": "Lazarus Planet: Assault on Krypton #1 (2023); Action Comics #1051–1053",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/graphic-novels/power-girl-returns"
+          }
+        },
+        {
+          "key": "dc:Power Girl",
+          "entry": {
+            "name": "Astral-Punch Power Girl",
+            "changes": {
+              "tch": 6,
+              "acc": 4,
+              "iq": 4
+            },
+            "surgePower": 2.2,
+            "origin": "Power Girl Special #1 (2023) aftermath / Power Girl (2023)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Power Girl",
+          "Lazarus Psychic Power Girl",
+          "Lazarus Psychic Intervention",
+          "psychic",
+          "",
+          "magic",
+          3,
+          "clutch",
+          "No universal mind control or simultaneous post-loss psychic-only assumptions."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Power Girl|Lazarus Psychic Power Girl",
+          "tag": "psychic",
+          "decision": "yes",
+          "reason": "DC explicitly identifies telepathy.",
+          "source": "https://www.dc.com/blog/2024/03/29/leah-williams-reveals-the-meaning-of-power-girls-new-name"
+        },
+        {
+          "key": "dc:Power Girl|Astral-Punch Power Girl",
+          "tag": "teleport",
+          "decision": "yes",
+          "reason": "Explicitly teleports herself and others.",
+          "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+        },
+        {
+          "key": "dc:Power Girl|Astral-Punch Power Girl",
+          "tag": "psychic",
+          "decision": "no",
+          "reason": "Other psychic abilities lost; astral punch only.",
+          "source": "https://www.dc.com/blog/2024/03/01/power-girl-s-newest-series-packs-an-astral-punch"
+        }
+      ]
+    },
+    {
+      "key": "dc:Red Hood",
+      "runtimeId": "dc:red-hood",
+      "status": "needs manual research",
+      "reason": "Jason Todd as second Robin is same person, earlier training and age; All-Blades loadout adds specialized magic weapon, not universal magic. Joker Red Hood and other Robins distinct. Injustice Batman-cowl version needs equipment/continuity review.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Robin Jason Todd",
+            "changes": {
+              "str": -14,
+              "siz": -18,
+              "end": -10,
+              "tch": -10,
+              "acc": -12,
+              "ref": -5,
+              "ldr": -5
+            },
+            "surgePower": -2.5,
+            "origin": "Batman #408–428 (1987–88) · second Robin",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/red-hood"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "kids",
+              "decision": "yes",
+              "reason": "Teenage Robin before death.",
+              "source": "https://www.dc.com/blog/2019/09/17/leaving-the-nest-batman-and-a-life-beyond-robin"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human trainee.",
+              "source": "https://www.dc.com/characters/red-hood"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Red Hood|Robin Jason Todd",
+            "continuity": "DC Post-Crisis",
+            "summary": "Younger Jason Todd as second Robin.",
+            "formDifferences": "Younger Jason Todd as second Robin.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Martial arts and Robin equipment"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Conventional protective gear"
+              ]
+            },
+            "weaknesses": [
+              "Less mature combat experience; human vulnerability"
+            ],
+            "limitations": [
+              "No Red Hood firearms specialist feats imported into younger era."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/red-hood",
+                "supports": "Publisher confirms Jason was former Robin."
+              },
+              {
+                "url": "https://www.dc.com/blog/2019/09/17/leaving-the-nest-batman-and-a-life-beyond-robin",
+                "supports": "Describes younger Robin-era Jason before Lazarus return."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "proficiencyOverlay": {
+            "level": "trained",
+            "technique": "Robin martial arts"
+          },
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "All-Blades Red Hood",
+            "changes": {
+              "tch": 6,
+              "ref": 3,
+              "acc": -4,
+              "clu": -2
+            },
+            "surgePower": 2.5,
+            "origin": "Red Hood and the Outlaws #4 (2011); Red Hood: Outlaw #35 (2019)",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Red_Hood_and_the_Outlaws_Vol_1_4"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Red Hood",
+            "All-Blades Red Hood",
+            "All-Blade Strike",
+            "magic,melee",
+            "",
+            "",
+            3,
+            "clutch",
+            "No unrestricted sorcery; not every mundane enemy is a valid target for special blade interaction."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [],
+          "researchRecord": {
+            "id": "dc:Red Hood|All-Blades Red Hood",
+            "continuity": "DC Prime Earth",
+            "summary": "Mystical All-Caste weapon loadout.",
+            "formDifferences": "Mystical All-Caste weapon loadout.",
+            "offense": {
+              "domains": [
+                "magic",
+                "physical"
+              ],
+              "techniques": [
+                "All-Blades against magic-based threats"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Conventional body armor"
+              ]
+            },
+            "weaknesses": [
+              "Soul-dependent weapon and specific target context"
+            ],
+            "limitations": [
+              "No unrestricted sorcery; not every mundane enemy is a valid target for special blade interaction."
+            ],
+            "sources": [
+              {
+                "url": "https://dc.fandom.com/wiki/Red_Hood_and_the_Outlaws_Vol_1_4",
+                "supports": "Jason drops pistols and summons mystical swords."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Red_Hood%3A_Outlaw_Vol_1_35",
+                "supports": "All-Blades used against Essence."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Jason_Todd_%28Prime_Earth%29",
+                "supports": "Blades from soul, specialized against magic-based threats."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "target-specific-magic-weapon"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Injustice Batman Jason Todd",
+          "source": "https://www.dc.com/blog/2018/08/07/fighting-the-good-fight-tom-taylor-talks-injustice-2",
+          "reason": "Writer confirms Batman cowl; verify materially different equipment/combat rather than alias alone."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "target-specific-magic-weapon"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Red Hood",
+          "entry": {
+            "name": "Robin Jason Todd",
+            "changes": {
+              "str": -14,
+              "siz": -18,
+              "end": -10,
+              "tch": -10,
+              "acc": -12,
+              "ref": -5,
+              "ldr": -5
+            },
+            "surgePower": -2.5,
+            "origin": "Batman #408–428 (1987–88) · second Robin",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/red-hood"
+          }
+        },
+        {
+          "key": "dc:Red Hood",
+          "entry": {
+            "name": "All-Blades Red Hood",
+            "changes": {
+              "tch": 6,
+              "ref": 3,
+              "acc": -4,
+              "clu": -2
+            },
+            "surgePower": 2.5,
+            "origin": "Red Hood and the Outlaws #4 (2011); Red Hood: Outlaw #35 (2019)",
+            "continuity": "DC Prime Earth",
+            "source": "https://dc.fandom.com/wiki/Red_Hood_and_the_Outlaws_Vol_1_4"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Red Hood",
+          "All-Blades Red Hood",
+          "All-Blade Strike",
+          "magic,melee",
+          "",
+          "",
+          3,
+          "clutch",
+          "No unrestricted sorcery; not every mundane enemy is a valid target for special blade interaction."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Red Hood|Robin Jason Todd",
+          "tag": "kids",
+          "decision": "yes",
+          "reason": "Teenage Robin before death.",
+          "source": "https://www.dc.com/blog/2019/09/17/leaving-the-nest-batman-and-a-life-beyond-robin"
+        },
+        {
+          "key": "dc:Red Hood|Robin Jason Todd",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human trainee.",
+          "source": "https://www.dc.com/characters/red-hood"
+        }
+      ]
+    },
+    {
+      "key": "dc:Reverse-Flash (Eobard Thawne)",
+      "runtimeId": "dc:reverse-flash-eobard-thawne",
+      "status": "needs manual research",
+      "reason": "Pre-accident 25th-century scientist and historian is documented depowered state. Other identity aliases Professor Zoom and Reverse-Flash already base. Negative Speed Force itself included in baseline. Finish Line museum incarnation requires precise identity/continuity check.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Eobard Thawne (Pre-Speed Force Scientist)",
+            "changes": {
+              "spd": -42,
+              "agi": -25,
+              "str": -19,
+              "lep": -30,
+              "end": -25,
+              "tch": -14,
+              "acc": -8,
+              "ref": -35,
+              "clu": -8
+            },
+            "surgePower": -10,
+            "origin": "The Flash: Rebirth #4 (2009) and original origin · before recreating accident",
+            "continuity": "DC Comics, pre-speedster Eobard",
+            "source": "https://www.dc.com/characters/reverse-flash"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human before chemical accident.",
+              "source": "https://www.dc.com/characters/reverse-flash"
+            },
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "No Speed Force lightning yet.",
+              "source": "https://www.dc.com/characters/reverse-flash"
+            },
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "No power-based relocation.",
+              "source": "https://www.dc.com/characters/reverse-flash"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Reverse-Flash (Eobard Thawne)|Eobard Thawne (Pre-Speed Force Scientist)",
+            "continuity": "DC Comics, pre-speedster Eobard",
+            "summary": "Eobard before obtaining Speed Force powers.",
+            "formDifferences": "Eobard before obtaining Speed Force powers.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary human physical action"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Human body"
+              ]
+            },
+            "weaknesses": [
+              "No enhanced movement, time travel or paradox survival"
+            ],
+            "limitations": [
+              "No Negative Speed Force, phasing or speed lightning."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/reverse-flash",
+                "supports": "25th-century idol and researcher duplicates accident to gain speed."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Eobard_Thawne_%28New_Earth%29",
+                "supports": "Documents research before speed power."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Speedster-specific attributes reduced substantially, IQ97 retained. No automatic speed-derived defense.",
+          "rationale": "Speedster-specific attributes reduced substantially, IQ97 retained. No automatic speed-derived defense.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Finish Line museum guide Eobard (The Flash #762)",
+          "source": "https://en.wikipedia.org/wiki/Finish_Line_%28comics%29",
+          "reason": "Verify reset personhood and whether distinct from pre-accident state before counting; do not add duplicate depowered scientist."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Reverse-Flash (Eobard Thawne)",
+          "entry": {
+            "name": "Eobard Thawne (Pre-Speed Force Scientist)",
+            "changes": {
+              "spd": -42,
+              "agi": -25,
+              "str": -19,
+              "lep": -30,
+              "end": -25,
+              "tch": -14,
+              "acc": -8,
+              "ref": -35,
+              "clu": -8
+            },
+            "surgePower": -10,
+            "origin": "The Flash: Rebirth #4 (2009) and original origin · before recreating accident",
+            "continuity": "DC Comics, pre-speedster Eobard",
+            "source": "https://www.dc.com/characters/reverse-flash"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Reverse-Flash (Eobard Thawne)|Eobard Thawne (Pre-Speed Force Scientist)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human before chemical accident.",
+          "source": "https://www.dc.com/characters/reverse-flash"
+        },
+        {
+          "key": "dc:Reverse-Flash (Eobard Thawne)|Eobard Thawne (Pre-Speed Force Scientist)",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "No Speed Force lightning yet.",
+          "source": "https://www.dc.com/characters/reverse-flash"
+        },
+        {
+          "key": "dc:Reverse-Flash (Eobard Thawne)|Eobard Thawne (Pre-Speed Force Scientist)",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "No power-based relocation.",
+          "source": "https://www.dc.com/characters/reverse-flash"
+        }
+      ]
+    },
+    {
+      "key": "dc:Saint Walker",
+      "runtimeId": "dc:saint-walker",
+      "status": "new variant(s) recommended",
+      "reason": "Explicit documented loss of hope and power ring is distinct. Pre-ring saint is the same no-ring physical state and not separate without material difference. Blue ring near Green Lantern is baseline conditional power, not independent transformation.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Ringless Saint Walker",
+            "changes": {
+              "spd": -25,
+              "agi": -12,
+              "end": -25,
+              "tch": -35,
+              "ref": -15,
+              "ldr": -15,
+              "clu": -22
+            },
+            "surgePower": -6,
+            "origin": "Green Lantern: New Guardians #37 (2014) · after loss of hope",
+            "continuity": "DC New 52",
+            "source": "https://www.dc.com/comics/green-lantern-new-guardians-2011/green-lantern-new-guardians-37"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "signatureDecision": "No invented signature attack; do not inherit incompatible base ability.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "no",
+              "reason": "No ring in defined state.",
+              "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Ring-dependent flight absent.",
+              "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "Blue-ring healing unavailable.",
+              "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Saint Walker|Ringless Saint Walker",
+            "continuity": "DC New 52",
+            "summary": "Bro'Dee Walker without access to Blue Lantern ring.",
+            "formDifferences": "Bro'Dee Walker without access to Blue Lantern ring.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary alien physical actions"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "No Blue light shield"
+              ]
+            },
+            "weaknesses": [
+              "No ring, weakened hope, no Lantern energy"
+            ],
+            "limitations": [
+              "No Blue-ring healing, flight or ally amplification; no automatic ring recovery."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/green-lantern-new-guardians-2011/green-lantern-new-guardians-37",
+                "supports": "Publisher calls him erstwhile Blue Lantern."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Blue_Lantern_Ring",
+                "supports": "Ring leaves after loss of hope."
+              },
+              {
+                "url": "https://www.dc.com/blog/2017/08/22/all-will-be-well-meet-the-blue-lantern-corps",
+                "supports": "Blue Corps and loss of hope history."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Remove ring-dependent performance and support, preserve learned wisdom. Alien species not automatically ordinary human.",
+          "rationale": "Remove ring-dependent performance and support, preserve learned wisdom. Alien species not automatically ordinary human.",
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Current odds table and explicit ranking/tie logic."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Saint Walker",
+          "entry": {
+            "name": "Ringless Saint Walker",
+            "changes": {
+              "spd": -25,
+              "agi": -12,
+              "end": -25,
+              "tch": -35,
+              "ref": -15,
+              "ldr": -15,
+              "clu": -22
+            },
+            "surgePower": -6,
+            "origin": "Green Lantern: New Guardians #37 (2014) · after loss of hope",
+            "continuity": "DC New 52",
+            "source": "https://www.dc.com/comics/green-lantern-new-guardians-2011/green-lantern-new-guardians-37"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Saint Walker|Ringless Saint Walker",
+          "tag": "tech",
+          "decision": "no",
+          "reason": "No ring in defined state.",
+          "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+        },
+        {
+          "key": "dc:Saint Walker|Ringless Saint Walker",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Ring-dependent flight absent.",
+          "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+        },
+        {
+          "key": "dc:Saint Walker|Ringless Saint Walker",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "Blue-ring healing unavailable.",
+          "source": "https://dc.fandom.com/wiki/Blue_Lantern_Ring"
+        }
+      ]
+    },
+    {
+      "key": "dc:Sinestro",
+      "runtimeId": "dc:sinestro",
+      "status": "needs manual research",
+      "reason": "Existing White Lantern and Parallax retained. Green Lantern career and Ultraviolet spectrum documented distinct. Ringless exile and other short-lived ring states require exact issue-level evidence; no arbitrary odds before complete set.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Green Lantern Sinestro",
+            "changes": {
+              "clu": 5,
+              "ldr": -5,
+              "tch": 0,
+              "iq": 0
+            },
+            "surgePower": 0.1,
+            "origin": "Green Lantern #7 (1961); Green Lantern (2011) #1–2",
+            "continuity": "DC Comics, willpower ring career",
+            "source": "https://www.dc.com/characters/sinestro"
+          },
+          "classification": "Lateral",
+          "abilityRow": [
+            "dc:Sinestro",
+            "Green Lantern Sinestro",
+            "Willpower Constructs",
+            "energy",
+            "energy",
+            "",
+            3,
+            "unbreakable",
+            "No simultaneous yellow ring or Parallax."
+          ],
+          "signatureDecision": "Exact form-specific typed profile; tier is design estimate.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Green ring.",
+              "source": "https://www.dc.com/blog/2011/11/16/3-things-you-need-to-know-about-green-lantern"
+            },
+            {
+              "tag": "red",
+              "decision": "no",
+              "reason": "Green Lantern uniform.",
+              "source": "https://www.dc.com/blog/2011/11/16/3-things-you-need-to-know-about-green-lantern"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Sinestro|Green Lantern Sinestro",
+            "continuity": "DC Comics, willpower ring career",
+            "summary": "Sinestro wields willpower rather than fear ring.",
+            "formDifferences": "Sinestro wields willpower rather than fear ring.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Green hard-light constructs"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring energy shielding"
+              ]
+            },
+            "weaknesses": [
+              "Ring dependency; not Yellow Corps fear energy"
+            ],
+            "limitations": [
+              "No simultaneous yellow ring or Parallax."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/sinestro",
+                "supports": "Former greatest Green Lantern."
+              },
+              {
+                "url": "https://www.dc.com/blog/2011/11/16/3-things-you-need-to-know-about-green-lantern",
+                "supports": "Returns to wield Green Lantern ring in 2011."
+              },
+              {
+                "url": "https://www.comics.org/character/10826/",
+                "supports": "First green origin then yellow ring."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Ultraviolet Lantern Sinestro",
+            "changes": {
+              "tch": 8,
+              "iq": 3,
+              "ldr": 6,
+              "clu": -5
+            },
+            "surgePower": 5,
+            "origin": "Justice League #2–7 (2018) · Invisible Emotional Spectrum",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.comics.org/character/48397/"
+          },
+          "classification": "Ascended",
+          "abilityRow": null,
+          "signatureDecision": "Do not model conditional conversion as generic direct damage; engine support required.",
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Ultraviolet ring state.",
+              "source": "https://www.comics.org/character/48397/"
+            }
+          ],
+          "researchRecord": {
+            "id": "dc:Sinestro|Ultraviolet Lantern Sinestro",
+            "continuity": "DC Prime Earth",
+            "summary": "Sinestro taps Invisible Emotional Spectrum.",
+            "formDifferences": "Sinestro taps Invisible Emotional Spectrum.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ultraviolet influence/energy"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Spectrum-dependent protection"
+              ]
+            },
+            "weaknesses": [
+              "Depends on Umbrax/spectrum context"
+            ],
+            "limitations": [
+              "No automatic corruption of all enemies or universal access to every emotion."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comics.org/character/48397/",
+                "supports": "Sinestro becomes Ultraviolet Lantern in #2."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Ultraviolet_Lantern",
+                "supports": "Takes control of Invisible Emotional Spectrum and converts John Stewart."
+              },
+              {
+                "url": "https://www.dc.com/comics/justice-league-2018/justice-league-3",
+                "supports": "Publisher confirms ultraviolet-influenced John attacks teammates."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design delta reflecting documented distinction; no canonical numeric measurements.",
+          "integrationBlockers": [
+            "spectrum-host-control"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "White Lantern Sinestro",
+          "note": "Retain reviewed tier4 and life-energy profile."
+        },
+        {
+          "name": "Parallax Sinestro",
+          "note": "Retain reviewed tier4 and existing form, do not duplicate."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Ringless exile and other ring events",
+          "source": "https://www.dcuguide.com/Sinestro",
+          "reason": "Verify duration and material loss of capabilities versus ordinary ring disarm."
+        }
+      ],
+      "integrationBlockers": [
+        "spectrum-host-control"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Sinestro",
+          "entry": {
+            "name": "Green Lantern Sinestro",
+            "changes": {
+              "clu": 5,
+              "ldr": -5,
+              "tch": 0,
+              "iq": 0
+            },
+            "surgePower": 0.1,
+            "origin": "Green Lantern #7 (1961); Green Lantern (2011) #1–2",
+            "continuity": "DC Comics, willpower ring career",
+            "source": "https://www.dc.com/characters/sinestro"
+          }
+        },
+        {
+          "key": "dc:Sinestro",
+          "entry": {
+            "name": "Ultraviolet Lantern Sinestro",
+            "changes": {
+              "tch": 8,
+              "iq": 3,
+              "ldr": 6,
+              "clu": -5
+            },
+            "surgePower": 5,
+            "origin": "Justice League #2–7 (2018) · Invisible Emotional Spectrum",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.comics.org/character/48397/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Sinestro",
+          "Green Lantern Sinestro",
+          "Willpower Constructs",
+          "energy",
+          "energy",
+          "",
+          3,
+          "unbreakable",
+          "No simultaneous yellow ring or Parallax."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Sinestro|Green Lantern Sinestro",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Green ring.",
+          "source": "https://www.dc.com/blog/2011/11/16/3-things-you-need-to-know-about-green-lantern"
+        },
+        {
+          "key": "dc:Sinestro|Green Lantern Sinestro",
+          "tag": "red",
+          "decision": "no",
+          "reason": "Green Lantern uniform.",
+          "source": "https://www.dc.com/blog/2011/11/16/3-things-you-need-to-know-about-green-lantern"
+        },
+        {
+          "key": "dc:Sinestro|Ultraviolet Lantern Sinestro",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Ultraviolet ring state.",
+          "source": "https://www.comics.org/character/48397/"
+        }
+      ]
+    }
+  ]
+}

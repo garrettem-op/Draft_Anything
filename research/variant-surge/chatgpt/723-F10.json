@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F10",
+  "purpose": "Recovered checkpoint after tuple-index validation error. Two structured final research dispositions; eight explicitly preliminary and not deployable.",
+  "records": [
+    {
+      "key": "games:King Dedede",
+      "runtimeId": "games:king-dedede",
+      "status": "needs manual research",
+      "reason": "Actual Masked and Forgo forms distinct; clone/phantom excluded. Need review Giant/Waning Crescent and Dark Matter possession.",
+      "proposals": [
+        {
+          "name": "Masked Dedede",
+          "changes": {
+            "tch": 13,
+            "acc": 9,
+            "spd": 8,
+            "end": 5
+          },
+          "surgePower": 2.5,
+          "origin": "Kirby Super Star Ultra",
+          "sources": [
+            {
+              "url": "https://www.ssbwiki.com/Masked_Dedede",
+              "supports": "Weaponized hammer with jets and missiles."
+            }
+          ],
+          "reason": "Tech yes; equipment dependence"
+        },
+        {
+          "name": "Forgo Dedede",
+          "changes": {
+            "spd": 15,
+            "agi": 9,
+            "str": 7,
+            "end": 9,
+            "tch": 14,
+            "clu": -18,
+            "ldr": -16
+          },
+          "surgePower": 4,
+          "origin": "Kirby and the Forgotten Land",
+          "sources": [
+            {
+              "url": "https://kirby.fandom.com/wiki/King_Dedede",
+              "supports": "Dual hammers, fire tornadoes and mask-induced loss of control."
+            }
+          ],
+          "reason": "Fire yes; elemental/melee; possession dependence"
+        },
+        {
+          "candidate": "Giant Masked, Waning Crescent and Dark Matter possession",
+          "source": "https://wikirby.com/wiki/King_Dedede"
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Link",
+      "runtimeId": "games:link",
+      "status": "needs manual research",
+      "reason": "Existing Fierce Deity, Wolf and Ancient Hero's Aspect preserved. Developer confirms Deku/Goron/Zora; other forms and exact inventory exclusions remain.",
+      "proposals": [
+        {
+          "name": "Deku Link",
+          "changes": {
+            "siz": -28,
+            "str": -22,
+            "end": -15,
+            "agi": 5,
+            "tch": -5,
+            "acc": 5
+          },
+          "surgePower": -2,
+          "origin": "Majora's Mask",
+          "sources": [
+            {
+              "url": "https://iwataasks.nintendo.com/interviews/3ds/majoras-mask-3d/0/1/",
+              "supports": "Deku transformation and flower-assisted aerial travel."
+            }
+          ],
+          "reason": "Bubble attack and conditional glide; no human sword"
+        },
+        {
+          "name": "Goron Link",
+          "changes": {
+            "str": 19,
+            "siz": 24,
+            "end": 9,
+            "spd": 12,
+            "agi": -9,
+            "lep": -35,
+            "acc": -8
+          },
+          "surgePower": 2.2,
+          "origin": "Majora's Mask",
+          "sources": [
+            {
+              "url": "https://iwataasks.nintendo.com/interviews/3ds/majoras-mask-3d/0/1/",
+              "supports": "Goron rolling."
+            },
+            {
+              "url": "https://www.nintendo.com/en-gb/Games/Nintendo-64/The-Legend-of-Zelda-Majora-s-Mask-269525.html",
+              "supports": "Official mask description."
+            }
+          ],
+          "reason": "Spiked rolling; aquatic no; no giant claim without height"
+        },
+        {
+          "name": "Zora Link",
+          "changes": {
+            "agi": 6,
+            "spd": 4,
+            "tch": 5,
+            "acc": 4,
+            "end": 2
+          },
+          "surgePower": 1.5,
+          "origin": "Majora's Mask",
+          "sources": [
+            {
+              "url": "https://www.nintendo.com/en-gb/Games/Nintendo-64/The-Legend-of-Zelda-Majora-s-Mask-269525.html",
+              "supports": "Dolphin-like underwater movement."
+            }
+          ],
+          "reason": "Aquatic yes; fin attacks"
+        },
+        {
+          "candidate": "Minish, rabbit, other significant armor states",
+          "reason": "Check same-identity continuity and material mechanics."
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:M. Bison",
+      "runtimeId": "games:m-bison",
+      "status": "needs manual research",
+      "reason": "SF6 same body, lost memories, retains Psycho Power. Final Bison and other boss states require evidence.",
+      "proposals": [
+        {
+          "name": "Amnesiac M. Bison (SF6)",
+          "changes": {
+            "iq": -12,
+            "ldr": -27,
+            "clu": -6,
+            "tch": 5,
+            "ref": 2
+          },
+          "surgePower": -2,
+          "origin": "Street Fighter 6",
+          "sources": [
+            {
+              "url": "https://automaton-media.com/en/news/street-fighter-6s-m-bison-does-not-have-a-new-body-devs-reveal-he-is-physically-the-same-as-in-street-fighter-5/",
+              "supports": "Developer confirms same body."
+            },
+            {
+              "url": "https://streetfighter.fandom.com/wiki/M._Bison/Story",
+              "supports": "Amnesia."
+            }
+          ],
+          "reason": "Preserve Psycho Crusher; no automatic Shadaloo command"
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Marth",
+      "runtimeId": "games:marth",
+      "status": "needs manual research",
+      "reason": "Emblem Marth is called concept of hero, not necessarily same physical person; require identity policy and ring-dependent support.",
+      "proposals": [
+        {
+          "candidate": "Emblem Marth",
+          "sources": [
+            {
+              "url": "https://guide.fire-emblem-heroes.com/en-US/01001001001057-2/",
+              "supports": "Official describes concept of hero."
+            },
+            {
+              "url": "https://www.nintendo.com/us/store/products/70010000058802/",
+              "supports": "Summoned via Emblem Ring."
+            }
+          ]
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Meta Knight",
+      "runtimeId": "games:meta-knight",
+      "status": "needs manual research",
+      "reason": "Actual mechanized original and upgraded form; reject Stock Mecha Knight replica and Dark Meta Knight distinct. Review Mask of Dark Bonds.",
+      "proposals": [
+        {
+          "name": "Mecha Knight",
+          "changes": {
+            "str": 12,
+            "siz": 10,
+            "end": 8,
+            "tch": 7,
+            "agi": -10,
+            "clu": -20,
+            "ldr": -15
+          },
+          "surgePower": 2.5,
+          "origin": "Planet Robobot",
+          "sources": [
+            {
+              "url": "https://wikirby.com/wiki/Mecha_Knight",
+              "supports": "Mechanized, controlled original."
+            }
+          ],
+          "reason": "Tech yes; sword beam"
+        },
+        {
+          "name": "Mecha Knight+",
+          "changes": {
+            "str": 18,
+            "siz": 12,
+            "end": 10,
+            "tch": 8,
+            "agi": -12,
+            "clu": -22,
+            "ldr": -16
+          },
+          "surgePower": 3.8,
+          "origin": "Planet Robobot",
+          "sources": [
+            {
+              "url": "https://wikirby.com/wiki/Mecha_Knight",
+              "supports": "Upgraded giant claw."
+            }
+          ],
+          "reason": "Tech yes; claw and beam"
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Ms. Pac-Man",
+      "runtimeId": "games:ms-pac-man",
+      "status": "new variant(s) recommended",
+      "reason": "Arcade power pellet reversal; no evidence of Pac-Man's chrome/Mega powers for her.",
+      "proposals": [],
+      "forms": [
+        {
+          "catalog": {
+            "name": "Power-Pellet Ms. Pac-Man",
+            "changes": {
+              "tch": 8,
+              "clu": 8,
+              "ref": 2
+            },
+            "surgePower": 1.5,
+            "origin": "Ms. Pac-Man (1982) · active power pellet",
+            "continuity": "Namco arcade",
+            "source": "https://dlassets-ssl.xboxlive.com/public/content/91e7ec53-a6ca-416c-ab74-a917a3defab0/GameManual/67c28ede-cb35-48cc-8de7-8285fc6e517d/sv-SE/index.html"
+          },
+          "classification": "Enhanced",
+          "odds": {
+            "conditionalPercent": 100
+          },
+          "abilityRow": null,
+          "eligibility": [],
+          "researchRecord": {
+            "id": "games:Ms. Pac-Man|Power-Pellet Ms. Pac-Man",
+            "continuity": "Namco arcade",
+            "summary": "Temporary ability to eat frightened ghosts",
+            "formDifferences": "Reversal of matchup against compatible ghosts",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Contact with frightened arcade ghosts"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Temporary matchup advantage"
+              ]
+            },
+            "weaknesses": [
+              "Limited duration; other enemies not documented"
+            ],
+            "limitations": [
+              "No arbitrary opponent devouring or universal invulnerability."
+            ],
+            "sources": [
+              {
+                "url": "https://dlassets-ssl.xboxlive.com/public/content/91e7ec53-a6ca-416c-ab74-a917a3defab0/GameManual/67c28ede-cb35-48cc-8de7-8285fc6e517d/sv-SE/index.html",
+                "supports": "Official manual describes power pellet reversal."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "integrationBlockers": [
+            "contextual-power-pellet-vulnerability"
+          ],
+          "attributeRationale": "Small design technique/control gain; compatibility must be implemented instead of general attack bonus."
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Ms. Pac-Man",
+          "entry": {
+            "name": "Power-Pellet Ms. Pac-Man",
+            "changes": {
+              "tch": 8,
+              "clu": 8,
+              "ref": 2
+            },
+            "surgePower": 1.5,
+            "origin": "Ms. Pac-Man (1982) · active power pellet",
+            "continuity": "Namco arcade",
+            "source": "https://dlassets-ssl.xboxlive.com/public/content/91e7ec53-a6ca-416c-ab74-a917a3defab0/GameManual/67c28ede-cb35-48cc-8de7-8285fc6e517d/sv-SE/index.html"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [],
+      "integrationBlockers": [
+        "contextual-power-pellet-vulnerability"
+      ]
+    },
+    {
+      "key": "games:Pac-Man",
+      "runtimeId": "games:pac-man",
+      "status": "needs manual research",
+      "reason": "Mega and Metal forms publisher-confirmed. Other games and ordinary pellet reversal need full inventory.",
+      "proposals": [
+        {
+          "name": "Mega Pac-Man",
+          "changes": {
+            "siz": 30,
+            "str": 20,
+            "end": 5,
+            "tch": 10,
+            "acc": 4
+          },
+          "surgePower": 3,
+          "origin": "World Re-PAC",
+          "sources": [
+            {
+              "url": "https://en.bandainamcoent.eu/pac-man/pac-man-world-re-pac",
+              "supports": "Mega form chomps ghosts."
+            }
+          ],
+          "reason": "Compatible targets only"
+        },
+        {
+          "name": "Metal Pac-Man (Chrome Suit)",
+          "changes": {
+            "end": 7,
+            "str": 14,
+            "spd": -10,
+            "agi": -12,
+            "siz": 2
+          },
+          "surgePower": 2.5,
+          "origin": "World Re-PAC",
+          "sources": [
+            {
+              "url": "https://en.bandainamcoent.eu/pac-man/pac-man-world-re-pac",
+              "supports": "Temporary invincibility and underwater walking."
+            }
+          ],
+          "reason": "Aquatic yes; duration and game context; no permanent invulnerability"
+        },
+        {
+          "candidate": "Arcade pellet, Ghostly Adventures berries and other game forms"
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Professor Oak",
+      "runtimeId": "games:professor-oak",
+      "status": "new variant(s) recommended",
+      "reason": "Young Sam is the same person, materially younger trainer; no free Pokémon or innate fire powers.",
+      "proposals": [],
+      "forms": [
+        {
+          "catalog": {
+            "name": "Young Samuel Oak (Sam)",
+            "changes": {
+              "spd": 20,
+              "agi": 22,
+              "str": -8,
+              "siz": -17,
+              "lep": 18,
+              "end": 8,
+              "tch": -15,
+              "iq": -15,
+              "ldr": -25
+            },
+            "surgePower": -2,
+            "origin": "Pokémon 4Ever (2001/2002) · young Sam",
+            "continuity": "Pokémon animated film",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+          },
+          "classification": "Depowered",
+          "odds": {
+            "conditionalPercent": 100
+          },
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "kids",
+              "decision": "yes",
+              "reason": "Young boy Sam",
+              "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human",
+              "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+            }
+          ],
+          "researchRecord": {
+            "id": "games:Professor Oak|Young Samuel Oak (Sam)",
+            "continuity": "Pokémon animated film",
+            "summary": "Young trainer before professor career",
+            "formDifferences": "Reduced research experience and authority; younger physical body",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human injury, less experience"
+            ],
+            "limitations": [
+              "Charmeleon is separate; no free additional draft pick."
+            ],
+            "sources": [
+              {
+                "url": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak",
+                "supports": "Young Sam is Oak and trains Charmeleon."
+              },
+              {
+                "url": "https://bulbapedia.bulbagarden.net/wiki/Pokemon_4Ever_%28movie%29",
+                "supports": "Movie ending confirms identity."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "integrationBlockers": [
+            "active-form-body-and-traits"
+          ],
+          "attributeRationale": "Earlier age tradeoff, not a canon numeric measurement."
+        }
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Professor Oak",
+          "entry": {
+            "name": "Young Samuel Oak (Sam)",
+            "changes": {
+              "spd": 20,
+              "agi": 22,
+              "str": -8,
+              "siz": -17,
+              "lep": 18,
+              "end": 8,
+              "tch": -15,
+              "iq": -15,
+              "ldr": -25
+            },
+            "surgePower": -2,
+            "origin": "Pokémon 4Ever (2001/2002) · young Sam",
+            "continuity": "Pokémon animated film",
+            "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:Professor Oak|Young Samuel Oak (Sam)",
+          "tag": "kids",
+          "decision": "yes",
+          "reason": "Young boy Sam",
+          "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+        },
+        {
+          "key": "games:Professor Oak|Young Samuel Oak (Sam)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human",
+          "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Samuel_Oak"
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ]
+    },
+    {
+      "key": "games:Raiden",
+      "runtimeId": "games:raiden",
+      "status": "needs manual research",
+      "reason": "Metal Gear, not Mortal Kombat. Human MGS2 and Ripper distinct; body upgrade review pending.",
+      "proposals": [
+        {
+          "name": "Human Raiden (MGS2)",
+          "changes": {
+            "spd": -15,
+            "agi": -16,
+            "str": -17,
+            "end": -16,
+            "lep": -26,
+            "ref": -13,
+            "tch": -3
+          },
+          "surgePower": -4,
+          "origin": "MGS2",
+          "sources": [
+            {
+              "url": "https://www.platinumgames.com/works/metal-gear-rising-revengeance",
+              "supports": "Official developer contrasts earlier protagonist with cyborg."
+            }
+          ],
+          "reason": "Mortal yes; no cyborg attacks"
+        },
+        {
+          "name": "Ripper Mode Raiden",
+          "changes": {
+            "str": 10,
+            "tch": 9,
+            "spd": 5,
+            "ref": 3,
+            "clu": -12
+          },
+          "surgePower": 3.4,
+          "origin": "Metal Gear Rising",
+          "sources": [
+            {
+              "url": "https://www.trueachievements.com/game/Metal-Gear-Rising-Revengeance/walkthrough/2",
+              "supports": "Ripper changes cutting performance."
+            }
+          ],
+          "reason": "Temporary fuel-dependent; no universal defense bypass"
+        },
+        {
+          "candidate": "MGS4 and MGR initial/upgraded bodies"
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Rayman",
+      "runtimeId": "games:rayman",
+      "status": "needs manual research",
+      "reason": "Five Rayman 3 powerups distinct; Phantom Show Vortex/Rocket need separate duration/context review.",
+      "proposals": [
+        {
+          "name": "Heavy Metal Fist Rayman",
+          "changes": {
+            "str": 22,
+            "tch": 5,
+            "end": 3,
+            "acc": 3
+          },
+          "surgePower": 2.4,
+          "origin": "Rayman 3",
+          "sources": [
+            {
+              "url": "https://www.raymanpc.com/wiki/en/Heavy_Metal_Fist",
+              "supports": "Heavy fist."
+            }
+          ],
+          "reason": "Melee"
+        },
+        {
+          "name": "Vortex Rayman",
+          "changes": {
+            "tch": 4,
+            "acc": 9,
+            "agi": 3
+          },
+          "surgePower": 1.5,
+          "origin": "Rayman 3",
+          "sources": [
+            {
+              "url": "https://www.raymanpc.com/wiki/en/Vortex",
+              "supports": "Wind effect."
+            }
+          ],
+          "reason": "Elemental"
+        },
+        {
+          "name": "Lockjaw Rayman",
+          "changes": {
+            "tch": 5,
+            "acc": 8,
+            "ref": 5,
+            "agi": 5
+          },
+          "surgePower": 2.1,
+          "origin": "Rayman 3",
+          "sources": [
+            {
+              "url": "https://www.raymanpc.com/wiki/en/Vortex_Fist",
+              "supports": "Claws and electric shocks."
+            }
+          ],
+          "reason": "Electric yes; compatible grapples"
+        },
+        {
+          "name": "Shock Rocket Rayman",
+          "changes": {
+            "tch": 6,
+            "acc": 14,
+            "agi": -4
+          },
+          "surgePower": 2.8,
+          "origin": "Rayman 3",
+          "sources": [
+            {
+              "url": "https://raymanpc.com/wiki/en/Shock_Rocket",
+              "supports": "Short timed rocket."
+            }
+          ],
+          "reason": "Tech yes; energy"
+        },
+        {
+          "name": "Throttle Copter Rayman",
+          "changes": {
+            "lep": 10,
+            "agi": 7,
+            "spd": 5,
+            "ref": 2
+          },
+          "surgePower": 1.4,
+          "origin": "Rayman 3",
+          "sources": [
+            {
+              "url": "https://www.raymanpc.com/wiki/en/Throttle_Copter",
+              "supports": "Brief powered flight."
+            }
+          ],
+          "reason": "Flight yes"
+        },
+        {
+          "candidate": "Phantom Show Vortex and Rocket",
+          "sources": [
+            {
+              "url": "https://www.gamespot.com/articles/new-rayman-3-details/1100-2901642/",
+              "supports": "Contemporary guide confirms five forms."
+            },
+            {
+              "url": "https://news.ubisoft.com/en-gb/article/4JDfMAso2ilcTb5qRVtLeH/mario-rabbids-sparks-of-hope-rayman-in-the-phantom-show-dlc-available-now",
+              "supports": "Ubisoft describes distinct costume powers."
+            }
+          ]
+        }
+      ],
+      "forms": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    }
+  ],
+  "validation": {
+    "executed": [
+      "Frozen assignment membership and unique keys",
+      "Both branch roster/catalog check preceding this recovery"
+    ],
+    "notExecuted": [
+      "Canonical checkBatch, generator, CI/browser tests"
+    ],
+    "notes": "The original fuller batch failed validation because a Rayman tuple used eligibility array where URL was expected. No corrupted artifact written. This recovery preserves researched evidence; unresolved records deliberately do not masquerade as complete."
+  }
+}

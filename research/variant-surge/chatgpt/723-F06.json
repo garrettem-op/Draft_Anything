@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F06",
+  "purpose": "Isolated research proposals, no runtime edits; do not deploy unresolved or engine-blocked forms.",
+  "validation": {
+    "executed": [
+      "Both branch roster/catalog and existing research checks",
+      "Assignment membership, exact key uniqueness, known attribute keys/bounds, nine-column ability shape, source mappings"
+    ],
+    "notExecuted": [
+      "Canonical checkBatch, runtime generator, CI and browser tests"
+    ],
+    "notes": "Source-backed proposals are not independently validated. Final count excludes unresolved full form sets. No universal power assumptions; do not grant effects noted as engine dependencies."
+  },
+  "records": [
+    {
+      "key": "dc:Cyborg",
+      "runtimeId": "dc:cyborg",
+      "status": "needs manual research",
+      "reason": "Current Mother Box body already covers sonic cannon, cybernetic repair and boom tubes. Official DC documents earlier human Victor, Cyberion and Omegadrome bodies; Grid and Cyborg Superman are separate entities. Cyberion/Omegadrome require form-specific feats rather than stacking all later Mother Box powers.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Victor Stone (Pre-Accident Athlete)",
+            "changes": {
+              "str": -19,
+              "end": -18,
+              "tch": -20,
+              "acc": -12,
+              "ref": -8,
+              "siz": -10
+            },
+            "surgePower": -5,
+            "origin": "DC Comics Presents #26 (1980) · before cybernetic reconstruction",
+            "continuity": "DC Comics, pre-accident Victor Stone",
+            "source": "https://www.dc.com/characters/cyborg"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human before transformation.",
+              "source": "https://www.dc.com/characters/cyborg"
+            },
+            {
+              "tag": "tech",
+              "decision": "no",
+              "reason": "Cybernetic powers absent in this state.",
+              "source": "https://www.dc.com/characters/cyborg"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Cybernetic powers absent in this state.",
+              "source": "https://www.dc.com/characters/cyborg"
+            },
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "Cybernetic powers absent in this state.",
+              "source": "https://www.dc.com/characters/cyborg"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "Cybernetic powers absent in this state.",
+              "source": "https://www.dc.com/characters/cyborg"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+            "continuity": "DC Comics, pre-accident Victor Stone",
+            "summary": "Human Victor before cybernetic body.",
+            "formDifferences": "No Mother Box, cannon, self-repair, or boom tubes.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Athletic physical actions"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human vulnerability"
+            ],
+            "limitations": [
+              "No cybernetic weaponry or automatic armor."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/cyborg",
+                "supports": "Victor was an athlete and naturally intelligent before becoming part machine."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Reduce enhanced strength/endurance and technology-based skill; retain natural intelligence and athletic speed.",
+          "rationale": "Reduce enhanced strength/endurance and technology-based skill; retain natural intelligence and athletic speed.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Cyberion (Technis Cyborg)",
+            "changes": {
+              "iq": 3,
+              "tch": 9,
+              "end": 6,
+              "clu": -14,
+              "ldr": -10
+            },
+            "surgePower": 2.8,
+            "origin": "The New Titans #107/#127 (1994–95)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Cyborg",
+            "Cyberion (Technis Cyborg)",
+            "Technis Technology Interface",
+            "control",
+            "",
+            "",
+            3,
+            "chaos",
+            "Conversion and networks are conditional; no blanket control of organic opponents."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Sentient-computer body.",
+              "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Consciousness in computerized body.",
+              "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Cyborg|Cyberion (Technis Cyborg)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Victor's consciousness in alien Cyberion body.",
+            "formDifferences": "Technis-integrated alien computing and alien technology rather than later Mother Box.",
+            "offense": {
+              "domains": [
+                "control"
+              ],
+              "techniques": [
+                "Technological interfaces and conversion"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Alien computerized body"
+              ]
+            },
+            "weaknesses": [
+              "Loss of human perspective, Technis dependence"
+            ],
+            "limitations": [
+              "Conversion and networks are conditional; no blanket control of organic opponents."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan",
+                "supports": "Victor merges with sentient Technis computers and receives new Cyberion body."
+              },
+              {
+                "url": "https://dcuguide.com/Omegadrome",
+                "supports": "Cyberion becomes more technological and less human, seeking to convert the moon."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "integrationBlockers": [
+            "technology-compatible-conversion"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Golden Omegadrome Cyborg",
+            "changes": {
+              "agi": 6,
+              "tch": 7,
+              "end": 8,
+              "ref": 5,
+              "clu": 3
+            },
+            "surgePower": 3.3,
+            "origin": "JLA/Titans #3 (1999)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Cyborg",
+            "Golden Omegadrome Cyborg",
+            "Omegadrome Weapon Shaping",
+            "energy,melee",
+            "",
+            "",
+            3,
+            "unbreakable",
+            "No automatic later Mother Box power import."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Technological battlesuit.",
+              "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Computerized body.",
+              "source": "https://dcuguide.com/Omegadrome"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Cyborg|Golden Omegadrome Cyborg",
+            "continuity": "DC Post-Crisis",
+            "summary": "Golden adaptive metal battlesuit.",
+            "formDifferences": "Distinct Omegadrome body and restored cognition.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Adaptive body/weapon shaping"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Metal battlesuit"
+              ]
+            },
+            "weaknesses": [
+              "Dependence on Omegadrome body"
+            ],
+            "limitations": [
+              "No automatic later Mother Box power import."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan",
+                "supports": "Victor's soul moved to golden Omegadrome battlesuit."
+              },
+              {
+                "url": "https://dcuguide.com/Omegadrome",
+                "supports": "Restored human mind, all Omegadrome powers."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Cloned human Omegadrome form",
+          "source": "https://www.comics.org/character/6841/",
+          "reason": "Able to switch between human and cyborg forms; human appearance does not remove Omegadrome powers. Confirm exact mechanical differences from golden body before adding."
+        },
+        {
+          "candidate": "Other major Cyborg upgrades",
+          "reason": "Check specific current issue feats for material change rather than standard self-upgrading."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression",
+        "technology-compatible-conversion"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Cyborg",
+          "entry": {
+            "name": "Victor Stone (Pre-Accident Athlete)",
+            "changes": {
+              "str": -19,
+              "end": -18,
+              "tch": -20,
+              "acc": -12,
+              "ref": -8,
+              "siz": -10
+            },
+            "surgePower": -5,
+            "origin": "DC Comics Presents #26 (1980) · before cybernetic reconstruction",
+            "continuity": "DC Comics, pre-accident Victor Stone",
+            "source": "https://www.dc.com/characters/cyborg"
+          }
+        },
+        {
+          "key": "dc:Cyborg",
+          "entry": {
+            "name": "Cyberion (Technis Cyborg)",
+            "changes": {
+              "iq": 3,
+              "tch": 9,
+              "end": 6,
+              "clu": -14,
+              "ldr": -10
+            },
+            "surgePower": 2.8,
+            "origin": "The New Titans #107/#127 (1994–95)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+          }
+        },
+        {
+          "key": "dc:Cyborg",
+          "entry": {
+            "name": "Golden Omegadrome Cyborg",
+            "changes": {
+              "agi": 6,
+              "tch": 7,
+              "end": 8,
+              "ref": 5,
+              "clu": 3
+            },
+            "surgePower": 3.3,
+            "origin": "JLA/Titans #3 (1999)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Cyborg",
+          "Cyberion (Technis Cyborg)",
+          "Technis Technology Interface",
+          "control",
+          "",
+          "",
+          3,
+          "chaos",
+          "Conversion and networks are conditional; no blanket control of organic opponents."
+        ],
+        [
+          "dc:Cyborg",
+          "Golden Omegadrome Cyborg",
+          "Omegadrome Weapon Shaping",
+          "energy,melee",
+          "",
+          "",
+          3,
+          "unbreakable",
+          "No automatic later Mother Box power import."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human before transformation.",
+          "source": "https://www.dc.com/characters/cyborg"
+        },
+        {
+          "key": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+          "tag": "tech",
+          "decision": "no",
+          "reason": "Cybernetic powers absent in this state.",
+          "source": "https://www.dc.com/characters/cyborg"
+        },
+        {
+          "key": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Cybernetic powers absent in this state.",
+          "source": "https://www.dc.com/characters/cyborg"
+        },
+        {
+          "key": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "Cybernetic powers absent in this state.",
+          "source": "https://www.dc.com/characters/cyborg"
+        },
+        {
+          "key": "dc:Cyborg|Victor Stone (Pre-Accident Athlete)",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "Cybernetic powers absent in this state.",
+          "source": "https://www.dc.com/characters/cyborg"
+        },
+        {
+          "key": "dc:Cyborg|Cyberion (Technis Cyborg)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Sentient-computer body.",
+          "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+        },
+        {
+          "key": "dc:Cyborg|Cyberion (Technis Cyborg)",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Consciousness in computerized body.",
+          "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+        },
+        {
+          "key": "dc:Cyborg|Golden Omegadrome Cyborg",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Technological battlesuit.",
+          "source": "https://www.dc.com/blog/2023/05/16/get-to-know-cyborg-twenty-facts-about-the-technological-teen-titan"
+        },
+        {
+          "key": "dc:Cyborg|Golden Omegadrome Cyborg",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Computerized body.",
+          "source": "https://dcuguide.com/Omegadrome"
+        }
+      ]
+    },
+    {
+      "key": "dc:Death of the Endless",
+      "runtimeId": "dc:death-of-the-endless",
+      "status": "new variant(s) recommended",
+      "reason": "Didi is explicitly the same personification in one-day mortal embodiment, not just an alias; other depictions of Death do not constitute distinct powers without evidence. Noncombatant handling is necessary.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Didi (Mortal Death)",
+            "changes": {
+              "spd": -35,
+              "agi": -28,
+              "str": -25,
+              "siz": -30,
+              "lep": -40,
+              "end": -50,
+              "tch": -48,
+              "acc": -32,
+              "ref": -27,
+              "ldr": -17
+            },
+            "surgePower": -10,
+            "origin": "Death: The High Cost of Living #1–3 (1993)",
+            "continuity": "Vertigo / The Sandman",
+            "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Publisher expressly calls Didi a mortal girl.",
+              "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+            },
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "No spellcasting demonstrated in mortal portrayal.",
+              "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Death of the Endless|Didi (Mortal Death)",
+            "continuity": "Vertigo / The Sandman",
+            "summary": "Death in a one-day human embodiment.",
+            "formDifferences": "No demonstrated instant-death combat action or conventional invulnerability in this state.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": []
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary mortal embodiment"
+              ]
+            },
+            "weaknesses": [
+              "Human injury and finite duration"
+            ],
+            "limitations": [
+              "One day per century in human form; no death touch, resurrection or personification-level invulnerability."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living",
+                "supports": "Once per century Death walks Earth as a young mortal girl named Didi."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Large reductions to physical and supernatural-derived baseline attributes; retain insight and empathy without pretending to be a martial fighter.",
+          "integrationBlockers": [
+            "noncombatant-form-attack-floor",
+            "active-form-body-and-traits",
+            "active-form-ability-suppression"
+          ],
+          "rationale": "Large reductions to physical and supernatural-derived baseline attributes; retain insight and empathy without pretending to be a martial fighter.",
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "noncombatant-form-attack-floor",
+        "active-form-body-and-traits",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Death of the Endless",
+          "entry": {
+            "name": "Didi (Mortal Death)",
+            "changes": {
+              "spd": -35,
+              "agi": -28,
+              "str": -25,
+              "siz": -30,
+              "lep": -40,
+              "end": -50,
+              "tch": -48,
+              "acc": -32,
+              "ref": -27,
+              "ldr": -17
+            },
+            "surgePower": -10,
+            "origin": "Death: The High Cost of Living #1–3 (1993)",
+            "continuity": "Vertigo / The Sandman",
+            "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Death of the Endless|Didi (Mortal Death)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Publisher expressly calls Didi a mortal girl.",
+          "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+        },
+        {
+          "key": "dc:Death of the Endless|Didi (Mortal Death)",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "No spellcasting demonstrated in mortal portrayal.",
+          "source": "https://www.dc.com/graphic-novels/death-the-high-cost-of-living-1993/death-the-high-cost-of-living"
+        }
+      ]
+    },
+    {
+      "key": "dc:Doctor Manhattan",
+      "runtimeId": "dc:doctor-manhattan",
+      "status": "new variant(s) recommended",
+      "reason": "Pre-accident Jon Osterman and HBO tachyon-suppressed Cal embodiment are materially distinct. Doomsday Clock and cosmic feats are already part of broad Manhattan baseline; do not add a mere blue-body or timeline alias.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Jon Osterman (Before Intrinsic Field Accident)",
+            "changes": {
+              "spd": -39,
+              "agi": -32,
+              "str": -37,
+              "siz": -30,
+              "lep": -45,
+              "end": -48,
+              "tch": -35,
+              "acc": -30,
+              "ref": -30,
+              "clu": -12
+            },
+            "surgePower": -12,
+            "origin": "Watchmen (1986–87) · before 1959 accident",
+            "continuity": "Watchmen comic identity; pre-transformation Jon Osterman",
+            "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Human physicist before transformation.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            },
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No Manhattan powers before accident.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            },
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "No Manhattan powers before accident.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "No Manhattan powers before accident.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            },
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "No Manhattan powers before accident.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            },
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "No Manhattan powers before accident.",
+              "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+            "continuity": "Watchmen comic identity; pre-transformation Jon Osterman",
+            "summary": "Ordinary physicist Jon before transformation.",
+            "formDifferences": "None of the quantum body abilities.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary physical action"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Human body"
+              ]
+            },
+            "weaknesses": [
+              "Ordinary human injury"
+            ],
+            "limitations": [
+              "No quantum powers, precognition, self-reconstruction or time perception."
+            ],
+            "sources": [
+              {
+                "url": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap",
+                "supports": "Recaps the test-base accident transforming ordinary Jon into Doctor Manhattan."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Doctor_Manhattan",
+                "supports": "Documents Jon's origin as a physicist before intrinsic-field accident."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Tachyon-Suppressed Cal Abar",
+            "changes": {
+              "spd": -35,
+              "agi": -28,
+              "str": -35,
+              "siz": -25,
+              "lep": -40,
+              "end": -40,
+              "tch": -38,
+              "acc": -30,
+              "ref": -25,
+              "iq": -20,
+              "clu": -15
+            },
+            "surgePower": -10,
+            "origin": "Watchmen HBO (2019) S1E7–8",
+            "continuity": "HBO Watchmen alternate continuation; Jon in Cal identity",
+            "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "No conscious access in the defined suppressed state.",
+              "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+            },
+            {
+              "tag": "teleport",
+              "decision": "no",
+              "reason": "No conscious access in the defined suppressed state.",
+              "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "No conscious access in the defined suppressed state.",
+              "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+            },
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "No conscious access in the defined suppressed state.",
+              "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+            },
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "No conscious access in the defined suppressed state.",
+              "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+            "continuity": "HBO Watchmen alternate continuation; Jon in Cal identity",
+            "summary": "Manhattan living under Cal Abar identity with tachyon suppression.",
+            "formDifferences": "Suppressed awareness and access to powers, not actual original Calvin Abar.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary physical actions"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Suppressed quantum body; not assume fully human physiology"
+              ]
+            },
+            "weaknesses": [
+              "Tachyon device inhibits awareness and powers"
+            ],
+            "limitations": [
+              "Specific suppressed state, no free automatic reawakening; exceptional emergency power access requires explicit engine support."
+            ],
+            "sources": [
+              {
+                "url": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap",
+                "supports": "Tachyon device suppresses abilities and memory."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Jonathan_Osterman_%28Watchmen_TV_Series%29",
+                "supports": "Ring insertion causes amnesia; removal restores memory and power."
+              },
+              {
+                "url": "https://watchmen.fandom.com/wiki/Tachyon_Ring",
+                "supports": "Powers inhibited except in exceptional life-or-death circumstances."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "integrationBlockers": [
+            "conditional-power-reawakening",
+            "active-form-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression",
+        "conditional-power-reawakening"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Doctor Manhattan",
+          "entry": {
+            "name": "Jon Osterman (Before Intrinsic Field Accident)",
+            "changes": {
+              "spd": -39,
+              "agi": -32,
+              "str": -37,
+              "siz": -30,
+              "lep": -45,
+              "end": -48,
+              "tch": -35,
+              "acc": -30,
+              "ref": -30,
+              "clu": -12
+            },
+            "surgePower": -12,
+            "origin": "Watchmen (1986–87) · before 1959 accident",
+            "continuity": "Watchmen comic identity; pre-transformation Jon Osterman",
+            "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+          }
+        },
+        {
+          "key": "dc:Doctor Manhattan",
+          "entry": {
+            "name": "Tachyon-Suppressed Cal Abar",
+            "changes": {
+              "spd": -35,
+              "agi": -28,
+              "str": -35,
+              "siz": -25,
+              "lep": -40,
+              "end": -40,
+              "tch": -38,
+              "acc": -30,
+              "ref": -25,
+              "iq": -20,
+              "clu": -15
+            },
+            "surgePower": -10,
+            "origin": "Watchmen HBO (2019) S1E7–8",
+            "continuity": "HBO Watchmen alternate continuation; Jon in Cal identity",
+            "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Human physicist before transformation.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No Manhattan powers before accident.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "No Manhattan powers before accident.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "No Manhattan powers before accident.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "No Manhattan powers before accident.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Jon Osterman (Before Intrinsic Field Accident)",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "No Manhattan powers before accident.",
+          "source": "https://www.theringer.com/2019/12/08/tv/watchmen-episode-8-recap"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "No conscious access in the defined suppressed state.",
+          "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+          "tag": "teleport",
+          "decision": "no",
+          "reason": "No conscious access in the defined suppressed state.",
+          "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "No conscious access in the defined suppressed state.",
+          "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "No conscious access in the defined suppressed state.",
+          "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+        },
+        {
+          "key": "dc:Doctor Manhattan|Tachyon-Suppressed Cal Abar",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "No conscious access in the defined suppressed state.",
+          "source": "https://watchmen.fandom.com/wiki/Tachyon_Ring"
+        }
+      ]
+    },
+    {
+      "key": "dc:Etrigan",
+      "runtimeId": "dc:etrigan",
+      "status": "needs manual research",
+      "reason": "Jason Blood is a distinct soul sharing a bond, not automatically a variant under same-identity rule. Unbound Etrigan and King of Hell documented; need separate evidence of real authority and personal abilities, not just title or automatic army.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Unbound Etrigan",
+            "changes": {
+              "str": 0,
+              "tch": 5,
+              "clu": -13,
+              "ldr": -4
+            },
+            "surgePower": 0.4,
+            "origin": "Blood of the Demon #2 (2005)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/blood-of-the-demon-2005/blood-of-the-demon-2"
+          },
+          "classification": "Lateral",
+          "abilityRow": [
+            "dc:Etrigan",
+            "Unbound Etrigan",
+            "Unbound Hellfire",
+            "magic,elemental",
+            "magic",
+            "",
+            3,
+            "chaos",
+            "No inferred extra power solely from release."
+          ],
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "yes",
+              "reason": "Demon retains hellfire and supernatural powers.",
+              "source": "https://www.dc.com/comics/blood-of-the-demon-2005/blood-of-the-demon-2"
+            },
+            {
+              "tag": "fire",
+              "decision": "yes",
+              "reason": "Baseline documented hellfire persists when freed.",
+              "source": "https://www.dc.com/blog/2026-11-24/ask-this-once-but-not-again-what-s-the-deal-with-etrigan"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Etrigan|Unbound Etrigan",
+            "continuity": "DC Post-Crisis",
+            "summary": "Etrigan freed from Jason's control.",
+            "formDifferences": "Greater independent aggression; not an automatic increase in demonic rank.",
+            "offense": {
+              "domains": [
+                "magic",
+                "elemental"
+              ],
+              "techniques": [
+                "Hellfire",
+                "Demonic melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Supernatural durability"
+              ]
+            },
+            "weaknesses": [
+              "Reduced restraint; magical binding"
+            ],
+            "limitations": [
+              "No inferred extra power solely from release."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/blood-of-the-demon-2005/blood-of-the-demon-2",
+                "supports": "Etrigan is no longer under Jason Blood's control."
+              },
+              {
+                "url": "https://www.dc.com/blog/2026-11-24/ask-this-once-but-not-again-what-s-the-deal-with-etrigan",
+                "supports": "Explains the bond between distinct souls."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "King of Hell Etrigan",
+          "sources": [
+            {
+              "url": "https://www.dc.com/blog/2023/06/07/ask-the-question-which-super-villains-have-had-their-own-comic-book",
+              "supports": "Etrigan ascends through ranks and rules Hell before deposition."
+            },
+            {
+              "url": "https://www.dc.com/blog/2022/08/16/the-sandman-a-history-of-hell",
+              "supports": "Warns title alone not definitive authority."
+            }
+          ],
+          "reason": "Need personal power difference versus political title, and exact domain limitations."
+        },
+        {
+          "candidate": "Jason Blood host",
+          "reason": "Separate soul. Do not add as same-identity without owner policy for bound hosts."
+        },
+        {
+          "candidate": "Hell is Earth transformed Etrigan",
+          "source": "https://www.dc.com/comics/the-demon-hell-is-earth-2017/the-demon-hell-is-earth-1",
+          "reason": "Publisher identifies radical transformation; confirm specific combat differences in issues."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "dc:Etrigan",
+          "entry": {
+            "name": "Unbound Etrigan",
+            "changes": {
+              "str": 0,
+              "tch": 5,
+              "clu": -13,
+              "ldr": -4
+            },
+            "surgePower": 0.4,
+            "origin": "Blood of the Demon #2 (2005)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/comics/blood-of-the-demon-2005/blood-of-the-demon-2"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Etrigan",
+          "Unbound Etrigan",
+          "Unbound Hellfire",
+          "magic,elemental",
+          "magic",
+          "",
+          3,
+          "chaos",
+          "No inferred extra power solely from release."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Etrigan|Unbound Etrigan",
+          "tag": "magic",
+          "decision": "yes",
+          "reason": "Demon retains hellfire and supernatural powers.",
+          "source": "https://www.dc.com/comics/blood-of-the-demon-2005/blood-of-the-demon-2"
+        },
+        {
+          "key": "dc:Etrigan|Unbound Etrigan",
+          "tag": "fire",
+          "decision": "yes",
+          "reason": "Baseline documented hellfire persists when freed.",
+          "source": "https://www.dc.com/blog/2026-11-24/ask-this-once-but-not-again-what-s-the-deal-with-etrigan"
+        }
+      ]
+    },
+    {
+      "key": "dc:Giganta",
+      "runtimeId": "dc:giganta",
+      "status": "needs manual research",
+      "reason": "Doris Zuel baseline is size-changing strongwoman. Official DC distinguishes original scientist and temporary gorilla host. Golden Age original ape is a separate origin, not the same Doris identity; normal-sized modern Giganta retains size change so a mere reduced-size pose is not an independently depowered state.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Doris Zuel (Original Scientist)",
+            "changes": {
+              "str": -45,
+              "siz": -35,
+              "end": -45,
+              "tch": -22,
+              "acc": -8,
+              "ref": -12,
+              "iq": 20,
+              "clu": -8
+            },
+            "surgePower": -7,
+            "origin": "Wonder Woman #126 (1997) · before mind transfer",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/giganta"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Original human body before transfer.",
+              "source": "https://www.dc.com/characters/giganta"
+            },
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human scientist.",
+              "source": "https://www.dc.com/characters/giganta"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Giganta|Doris Zuel (Original Scientist)",
+            "continuity": "DC Post-Crisis",
+            "summary": "Human scientist before giant body.",
+            "formDifferences": "No giant-scale physiology; retains scientific knowledge.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Ordinary human action"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Human body"
+              ]
+            },
+            "weaknesses": [
+              "Fatal illness and human physical vulnerability"
+            ],
+            "limitations": [
+              "No growth power before transformation."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/giganta",
+                "supports": "Doris was a scientist who attempted a transfer to cure terminal illness."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Doris_Zuel_%28New_Earth%29",
+                "supports": "Fatal blood disease before mind transfer."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Gorilla-Body Doris Zuel",
+            "changes": {
+              "str": -13,
+              "siz": -14,
+              "end": -16,
+              "tch": -20,
+              "acc": -15,
+              "iq": 12,
+              "agi": 8
+            },
+            "surgePower": -3,
+            "origin": "Wonder Woman #136 (1998) · consciousness transferred into test gorilla",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/giganta"
+          },
+          "classification": "Depowered",
+          "abilityRow": [
+            "dc:Giganta",
+            "Gorilla-Body Doris Zuel",
+            "Gorilla Grapple",
+            "melee",
+            "",
+            "",
+            2,
+            "unbreakable",
+            "Gorilla form not automatically over eight feet; no growth until later body."
+          ],
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "No evidence of eight-foot size or size-change in this intermediate host.",
+              "source": "https://www.dc.com/characters/giganta"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Giganta|Gorilla-Body Doris Zuel",
+            "continuity": "DC Post-Crisis",
+            "summary": "Doris's consciousness in a gorilla body.",
+            "formDifferences": "Animal body before acquiring later size-changing strongwoman form.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Gorilla melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Large animal body"
+              ]
+            },
+            "weaknesses": [
+              "No demonstrated giant-size change or advanced human tool use"
+            ],
+            "limitations": [
+              "Gorilla form not automatically over eight feet; no growth until later body."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/giganta",
+                "supports": "Interrupted consciousness transfer leaves Doris in a test gorilla."
+              },
+              {
+                "url": "https://www.comics.org/character/5944/",
+                "supports": "Confirms exact issue and identity."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Gigantrix (Final Crisis Female Fury)",
+          "source": "https://dc.fandom.com/wiki/Doris_Zuel_%28New_Earth%29",
+          "reason": "Documented Darkseid coercion; assess material personal abilities beyond mind control and name."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Giganta",
+          "entry": {
+            "name": "Doris Zuel (Original Scientist)",
+            "changes": {
+              "str": -45,
+              "siz": -35,
+              "end": -45,
+              "tch": -22,
+              "acc": -8,
+              "ref": -12,
+              "iq": 20,
+              "clu": -8
+            },
+            "surgePower": -7,
+            "origin": "Wonder Woman #126 (1997) · before mind transfer",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/giganta"
+          }
+        },
+        {
+          "key": "dc:Giganta",
+          "entry": {
+            "name": "Gorilla-Body Doris Zuel",
+            "changes": {
+              "str": -13,
+              "siz": -14,
+              "end": -16,
+              "tch": -20,
+              "acc": -15,
+              "iq": 12,
+              "agi": 8
+            },
+            "surgePower": -3,
+            "origin": "Wonder Woman #136 (1998) · consciousness transferred into test gorilla",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.dc.com/characters/giganta"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Giganta",
+          "Gorilla-Body Doris Zuel",
+          "Gorilla Grapple",
+          "melee",
+          "",
+          "",
+          2,
+          "unbreakable",
+          "Gorilla form not automatically over eight feet; no growth until later body."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Giganta|Doris Zuel (Original Scientist)",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Original human body before transfer.",
+          "source": "https://www.dc.com/characters/giganta"
+        },
+        {
+          "key": "dc:Giganta|Doris Zuel (Original Scientist)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human scientist.",
+          "source": "https://www.dc.com/characters/giganta"
+        },
+        {
+          "key": "dc:Giganta|Gorilla-Body Doris Zuel",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "No evidence of eight-foot size or size-change in this intermediate host.",
+          "source": "https://www.dc.com/characters/giganta"
+        }
+      ]
+    },
+    {
+      "key": "dc:Green Lantern (Hal Jordan)",
+      "runtimeId": "dc:green-lantern-hal-jordan",
+      "status": "needs manual research",
+      "reason": "Existing Parallax, Spectre, White Lantern on both branches. Additional confirmed ringless, Red, Blue/Green, Black, Renegade gauntlet and God of Light. More exact ring events must be scoped before final odds; preserve all three existing variants.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Ringless Test Pilot Hal Jordan",
+            "changes": {
+              "spd": -25,
+              "str": -14,
+              "end": -24,
+              "tch": -22,
+              "ref": -8,
+              "lep": -35,
+              "clu": 0
+            },
+            "surgePower": -5,
+            "origin": "Green Lantern: Secret Origin (2008) · before Abin Sur's ring",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/characters/green-lantern"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary human before ring.",
+              "source": "https://www.dc.com/characters/green-lantern"
+            },
+            {
+              "tag": "tech",
+              "decision": "no",
+              "reason": "No powered ring or personal combat technology in this state.",
+              "source": "https://www.dc.com/characters/green-lantern"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|Ringless Test Pilot Hal Jordan",
+            "continuity": "DC Comics",
+            "summary": "Ordinary human pilot without power ring.",
+            "formDifferences": "No hard-light constructs, ring shields or self-powered flight.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conventional pilot training"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human vulnerability"
+            ],
+            "limitations": [
+              "Pilot qualification depends on user rule for aircraft; no aircraft automatically supplied."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/characters/green-lantern",
+                "supports": "Hal is a human test pilot before receiving ring."
+              },
+              {
+                "url": "https://www.dc.com/blog/2011/05/09/the-first-earthborn-green-lantern",
+                "supports": "Documents pilot career and ring origin."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Red Lantern Hal Jordan",
+            "changes": {
+              "str": 8,
+              "end": 3,
+              "clu": -20,
+              "iq": -8,
+              "tch": -9
+            },
+            "surgePower": -0.3,
+            "origin": "Green Lantern #38 (2009)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comicbookrevolution.com/comic-book-review-green-lantern-38/"
+          },
+          "classification": "Lateral",
+          "abilityRow": [
+            "dc:Green Lantern (Hal Jordan)",
+            "Red Lantern Hal Jordan",
+            "Red Lantern Rage",
+            "energy",
+            "",
+            "",
+            3,
+            "chaos",
+            "Do not stack fully functional green constructs while green ring inactive."
+          ],
+          "eligibility": [
+            {
+              "tag": "red",
+              "decision": "yes",
+              "reason": "Red Lantern uniform in defined state.",
+              "source": "https://dc.fandom.com/wiki/Green_Lantern_Vol_4_38"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Ring-driven mobility.",
+              "source": "https://www.comics.org/issue/900531/"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|Red Lantern Hal Jordan",
+            "continuity": "DC Post-Crisis",
+            "summary": "Hal under red ring rage.",
+            "formDifferences": "Rage-fueled combat with impaired control.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Red energy and corrosive rage discharge"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring-dependent protection"
+              ]
+            },
+            "weaknesses": [
+              "Impaired reasoning and ring dependence"
+            ],
+            "limitations": [
+              "Do not stack fully functional green constructs while green ring inactive."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comicbookrevolution.com/comic-book-review-green-lantern-38/",
+                "supports": "Depicts rage and inactive green ring."
+              },
+              {
+                "url": "https://www.comics.org/issue/900531/",
+                "supports": "Blue ring subsequently applied in same issue."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Blue-Green Lantern Hal Jordan",
+            "changes": {
+              "tch": 6,
+              "end": 4,
+              "clu": 7,
+              "ref": 4
+            },
+            "surgePower": 3,
+            "origin": "Green Lantern #38 (2009) and Agent Orange arc",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/900531/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Green Lantern (Hal Jordan)",
+            "Blue-Green Lantern Hal Jordan",
+            "Hope-Will Constructs",
+            "energy",
+            "energy",
+            "",
+            4,
+            "unbreakable",
+            "Only combined blue/green state; no permanent Red Lantern rage power."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Wields two rings.",
+              "source": "https://www.comics.org/issue/900531/"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Ring flight.",
+              "source": "https://www.comics.org/issue/900531/"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|Blue-Green Lantern Hal Jordan",
+            "continuity": "DC Post-Crisis",
+            "summary": "Hope ring supplements active willpower ring.",
+            "formDifferences": "Blue and green combined energy, not permanent triple-ring stacking.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Amplified ring constructs"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring energy shielding"
+              ]
+            },
+            "weaknesses": [
+              "Blue ring effectiveness depends on active green ring"
+            ],
+            "limitations": [
+              "Only combined blue/green state; no permanent Red Lantern rage power."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comics.org/issue/900531/",
+                "supports": "Saint Walker gives Hal blue ring."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/Green_Lantern_Vol_4_38",
+                "supports": "Hybrid uniform and red ring removal."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Black Lantern Hal Jordan",
+            "changes": {
+              "end": 5,
+              "tch": 4,
+              "clu": -5
+            },
+            "surgePower": 2,
+            "origin": "Green Lantern #20 (2013) · temporary Black Lantern",
+            "continuity": "DC New 52",
+            "source": "https://www.comics.org/character/7530/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Green Lantern (Hal Jordan)",
+            "Black Lantern Hal Jordan",
+            "Black Ring Energy",
+            "energy",
+            "",
+            "",
+            3,
+            "chaos",
+            "No blanket death control or unrestricted resurrection; verify specific #20 powers."
+          ],
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Temporary undead Black Lantern.",
+              "source": "https://www.comics.org/character/7530/"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|Black Lantern Hal Jordan",
+            "continuity": "DC New 52",
+            "summary": "Temporary Black Lantern state before resurrection.",
+            "formDifferences": "Black ring state separate from normal Green Lantern.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Black ring energy"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Undead ring-dependent form"
+              ]
+            },
+            "weaknesses": [
+              "Ring/context-dependent existence"
+            ],
+            "limitations": [
+              "No blanket death control or unrestricted resurrection; verify specific #20 powers."
+            ],
+            "sources": [
+              {
+                "url": "https://www.comics.org/character/7530/",
+                "supports": "Hal becomes Black Lantern in #20 before resurrection."
+              },
+              {
+                "url": "https://dcuguide.com/Green_Lantern_Vol._5_20",
+                "supports": "Lists Hal as Black Lantern in issue."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Renegade Gauntlet Hal Jordan",
+            "changes": {
+              "tch": 5,
+              "acc": 4,
+              "ref": 2,
+              "clu": -4
+            },
+            "surgePower": 1.5,
+            "origin": "DC Sneak Peek: Green Lantern (2015)",
+            "continuity": "DC New 52",
+            "source": "https://www.dc.com/comics/dc-sneak-peek-green-lantern-2015"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Green Lantern (Hal Jordan)",
+            "Renegade Gauntlet Hal Jordan",
+            "Power Gauntlet Constructs",
+            "energy",
+            "energy",
+            "",
+            3,
+            "unbreakable",
+            "No simultaneous unrelated ring powers."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Technological power gauntlet.",
+              "source": "https://www.dc.com/comics/dc-sneak-peek-green-lantern-2015"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|Renegade Gauntlet Hal Jordan",
+            "continuity": "DC New 52",
+            "summary": "Hal uses power gauntlet instead of standard ring.",
+            "formDifferences": "Different artifact/loadout.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Gauntlet-generated constructs"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Artifact energy protection"
+              ]
+            },
+            "weaknesses": [
+              "Gauntlet dependency"
+            ],
+            "limitations": [
+              "No simultaneous unrelated ring powers."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/dc-sneak-peek-green-lantern-2015",
+                "supports": "Publisher explicitly identifies new power gauntlet."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        },
+        {
+          "catalog": {
+            "name": "God of Light Hal Jordan",
+            "changes": {
+              "tch": 4,
+              "iq": 10,
+              "end": 0,
+              "ldr": 5
+            },
+            "surgePower": 10,
+            "origin": "Justice League: Darkseid War: Green Lantern #1 (2015)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+          },
+          "classification": "God-tier",
+          "abilityRow": [
+            "dc:Green Lantern (Hal Jordan)",
+            "God of Light Hal Jordan",
+            "God of Light Constructs",
+            "cosmic,energy",
+            "energy",
+            "",
+            5,
+            "unbreakable",
+            "Temporary fusion; no unsupported omnipotence."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Ring and Mother Box are enabling artifacts.",
+              "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "God of Light empowerment.",
+              "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Green Lantern (Hal Jordan)|God of Light Hal Jordan",
+            "continuity": "DC Prime Earth",
+            "summary": "Hal empowered by fusion of ring and Mother Box.",
+            "formDifferences": "Specific divine/light-state empowerment.",
+            "offense": {
+              "domains": [
+                "cosmic",
+                "energy"
+              ],
+              "techniques": [
+                "God of Light energy"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ring/Mother Box empowerment"
+              ]
+            },
+            "weaknesses": [
+              "Artifact and story-specific state"
+            ],
+            "limitations": [
+              "Temporary fusion; no unsupported omnipotence."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light",
+                "supports": "Hal combines ring with Mother Box to become God of Light."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Parallax Hal Jordan",
+          "note": "Existing flagship form; preserve typed profile and include power estimate in final odds."
+        },
+        {
+          "name": "The Spectre (Hal Jordan)",
+          "note": "Existing tier5 and separate Spectre roster identity: Hal host explicitly documented, do not duplicate."
+        },
+        {
+          "name": "White Lantern Hal Jordan",
+          "note": "Existing flagship form; preserve."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "Yellow ring Hal, pure Blue and mixed-ring event states; other sustained versions",
+          "reason": "Yellow ring use verified in Sinestro Corps War #23, exact attack and duration require direct issue review; do not duplicate hybrid stages. Review 2015 gauntlet effects and 2013 Black Lantern abilities precisely."
+        }
+      ],
+      "integrationBlockers": [
+        "active-form-body-and-traits",
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "Ringless Test Pilot Hal Jordan",
+            "changes": {
+              "spd": -25,
+              "str": -14,
+              "end": -24,
+              "tch": -22,
+              "ref": -8,
+              "lep": -35,
+              "clu": 0
+            },
+            "surgePower": -5,
+            "origin": "Green Lantern: Secret Origin (2008) · before Abin Sur's ring",
+            "continuity": "DC Comics",
+            "source": "https://www.dc.com/characters/green-lantern"
+          }
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "Red Lantern Hal Jordan",
+            "changes": {
+              "str": 8,
+              "end": 3,
+              "clu": -20,
+              "iq": -8,
+              "tch": -9
+            },
+            "surgePower": -0.3,
+            "origin": "Green Lantern #38 (2009)",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comicbookrevolution.com/comic-book-review-green-lantern-38/"
+          }
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "Blue-Green Lantern Hal Jordan",
+            "changes": {
+              "tch": 6,
+              "end": 4,
+              "clu": 7,
+              "ref": 4
+            },
+            "surgePower": 3,
+            "origin": "Green Lantern #38 (2009) and Agent Orange arc",
+            "continuity": "DC Post-Crisis",
+            "source": "https://www.comics.org/issue/900531/"
+          }
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "Black Lantern Hal Jordan",
+            "changes": {
+              "end": 5,
+              "tch": 4,
+              "clu": -5
+            },
+            "surgePower": 2,
+            "origin": "Green Lantern #20 (2013) · temporary Black Lantern",
+            "continuity": "DC New 52",
+            "source": "https://www.comics.org/character/7530/"
+          }
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "Renegade Gauntlet Hal Jordan",
+            "changes": {
+              "tch": 5,
+              "acc": 4,
+              "ref": 2,
+              "clu": -4
+            },
+            "surgePower": 1.5,
+            "origin": "DC Sneak Peek: Green Lantern (2015)",
+            "continuity": "DC New 52",
+            "source": "https://www.dc.com/comics/dc-sneak-peek-green-lantern-2015"
+          }
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)",
+          "entry": {
+            "name": "God of Light Hal Jordan",
+            "changes": {
+              "tch": 4,
+              "iq": 10,
+              "end": 0,
+              "ldr": 5
+            },
+            "surgePower": 10,
+            "origin": "Justice League: Darkseid War: Green Lantern #1 (2015)",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Green Lantern (Hal Jordan)",
+          "Red Lantern Hal Jordan",
+          "Red Lantern Rage",
+          "energy",
+          "",
+          "",
+          3,
+          "chaos",
+          "Do not stack fully functional green constructs while green ring inactive."
+        ],
+        [
+          "dc:Green Lantern (Hal Jordan)",
+          "Blue-Green Lantern Hal Jordan",
+          "Hope-Will Constructs",
+          "energy",
+          "energy",
+          "",
+          4,
+          "unbreakable",
+          "Only combined blue/green state; no permanent Red Lantern rage power."
+        ],
+        [
+          "dc:Green Lantern (Hal Jordan)",
+          "Black Lantern Hal Jordan",
+          "Black Ring Energy",
+          "energy",
+          "",
+          "",
+          3,
+          "chaos",
+          "No blanket death control or unrestricted resurrection; verify specific #20 powers."
+        ],
+        [
+          "dc:Green Lantern (Hal Jordan)",
+          "Renegade Gauntlet Hal Jordan",
+          "Power Gauntlet Constructs",
+          "energy",
+          "energy",
+          "",
+          3,
+          "unbreakable",
+          "No simultaneous unrelated ring powers."
+        ],
+        [
+          "dc:Green Lantern (Hal Jordan)",
+          "God of Light Hal Jordan",
+          "God of Light Constructs",
+          "cosmic,energy",
+          "energy",
+          "",
+          5,
+          "unbreakable",
+          "Temporary fusion; no unsupported omnipotence."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Ringless Test Pilot Hal Jordan",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary human before ring.",
+          "source": "https://www.dc.com/characters/green-lantern"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Ringless Test Pilot Hal Jordan",
+          "tag": "tech",
+          "decision": "no",
+          "reason": "No powered ring or personal combat technology in this state.",
+          "source": "https://www.dc.com/characters/green-lantern"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Red Lantern Hal Jordan",
+          "tag": "red",
+          "decision": "yes",
+          "reason": "Red Lantern uniform in defined state.",
+          "source": "https://dc.fandom.com/wiki/Green_Lantern_Vol_4_38"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Red Lantern Hal Jordan",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Ring-driven mobility.",
+          "source": "https://www.comics.org/issue/900531/"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Blue-Green Lantern Hal Jordan",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Wields two rings.",
+          "source": "https://www.comics.org/issue/900531/"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Blue-Green Lantern Hal Jordan",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Ring flight.",
+          "source": "https://www.comics.org/issue/900531/"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Black Lantern Hal Jordan",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Temporary undead Black Lantern.",
+          "source": "https://www.comics.org/character/7530/"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|Renegade Gauntlet Hal Jordan",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Technological power gauntlet.",
+          "source": "https://www.dc.com/comics/dc-sneak-peek-green-lantern-2015"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|God of Light Hal Jordan",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Ring and Mother Box are enabling artifacts.",
+          "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+        },
+        {
+          "key": "dc:Green Lantern (Hal Jordan)|God of Light Hal Jordan",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "God of Light empowerment.",
+          "source": "https://www.dc.com/blog/2015/11/13/this-just-happened-hal-jordan-sees-the-light"
+        }
+      ]
+    },
+    {
+      "key": "dc:Hawkgirl",
+      "runtimeId": "dc:hawkgirl",
+      "status": "needs manual research",
+      "reason": "Use Kendra Saunders as modern pool identity; DC expressly distinguishes her from Shayera and earlier reincarnations. Do not merge Shayera as an alternate body merely because of the legacy. Barbatos-corrupted Lady Blackhawk is documented, but exact powers need issue-level comparison with Nth-metal baseline.",
+      "forms": [],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Barbatos-corrupted Lady Blackhawk (Kendra)",
+          "sources": [
+            {
+              "url": "https://www.dc.com/blog/2018/01/03/moore-on-metal-darkly-dreaming",
+              "supports": "Official DC identifies transformed sinister Lady Blackhawk in Dark Nights: Metal #4."
+            },
+            {
+              "url": "https://www.dc.com/blog/2018/04/26/dc-comics-101-who-and-what-are-the-blackhawks",
+              "supports": "Kendra uses the Lady Blackhawk codename."
+            },
+            {
+              "url": "https://www.dc.com/blog/2023/07/18/kendra-saunders-is-nobodys-hawkwoman-so-who-is-she",
+              "supports": "Kendra is a distinct identity rather than Shayera."
+            }
+          ],
+          "reason": "Need documented new physical abilities and exact status after corruption; ordinary Blackhawk codename alone rejected."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "dc:John Constantine",
+      "runtimeId": "dc:john-constantine",
+      "status": "new variant(s) recommended",
+      "reason": "Demonic double is a separate entity, ordinary demon-blood abilities already part of baseline, and routine spells or borrowed short-term props do not automatically qualify. DCeased accumulated artifacts are materially distinct and explicitly documented; do not split them into unshown separate powers.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "DCeased Artifact-Empowered Constantine",
+            "changes": {
+              "tch": 4,
+              "end": 15,
+              "ref": 10,
+              "iq": 0,
+              "clu": 4
+            },
+            "surgePower": 10,
+            "origin": "DCeased: Dead Planet #7 (2021) · final Trigon confrontation",
+            "continuity": "DCeased alternate continuity",
+            "source": "https://www.dc.com/comics/dceased-dead-planet-2020/dceased-dead-planet-7"
+          },
+          "classification": "God-tier",
+          "abilityRow": [
+            "dc:John Constantine",
+            "DCeased Artifact-Empowered Constantine",
+            "Combined Artifact Sorcery",
+            "magic",
+            "magic",
+            "",
+            5,
+            "chaos",
+            "Only this depicted ensemble; no automatic Dr Fate identity or new powers beyond documented scene."
+          ],
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "yes",
+              "reason": "Explicit magical artifact use.",
+              "source": "https://www.dc.com/comics/dceased-dead-planet-2020/dceased-dead-planet-7"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Temporarily extraordinary magical empowerment.",
+              "source": "https://comicnewbies.com/2021/01/23/john-constantine-kills-trigon-dceased/"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:John Constantine|DCeased Artifact-Empowered Constantine",
+            "continuity": "DCeased alternate continuity",
+            "summary": "Constantine combines specific artifact and transferred powers to oppose Trigon.",
+            "formDifferences": "Exceptionally powerful temporary artifact ensemble, not ordinary occult preparation.",
+            "offense": {
+              "domains": [
+                "magic"
+              ],
+              "techniques": [
+                "Artifact-empowered spellcasting",
+                "Spear of Destiny confrontation"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Magical artifacts"
+              ]
+            },
+            "weaknesses": [
+              "Sacrifice and temporary artifact dependence; not immune to harm"
+            ],
+            "limitations": [
+              "Only this depicted ensemble; no automatic Dr Fate identity or new powers beyond documented scene."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/comics/dceased-dead-planet-2020/dceased-dead-planet-7",
+                "supports": "Official issue confirms Constantine confronts Trigon."
+              },
+              {
+                "url": "https://comicnewbies.com/2021/01/23/john-constantine-kills-trigon-dceased/",
+                "supports": "Identifies collected helmet, Deadman powers, wizard magic, crystal ball, Ragman's rag and Spear of Destiny."
+              },
+              {
+                "url": "https://dc.fandom.com/wiki/DCeased%3A_Dead_Planet_Vol_1_7",
+                "supports": "Item appearances include Helmet of Fate and Spear of Destiny."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Tier5 reflects exceptional Trigon confrontation, not base Constantine's usual ritual feats. Review precise artifact power and survival cost; no separate unlimited power.",
+          "rationale": "Tier5 reflects exceptional Trigon confrontation, not base Constantine's usual ritual feats. Review precise artifact power and survival cost; no separate unlimited power.",
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "artifact-dependency-and-sacrifice"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:John Constantine",
+          "entry": {
+            "name": "DCeased Artifact-Empowered Constantine",
+            "changes": {
+              "tch": 4,
+              "end": 15,
+              "ref": 10,
+              "iq": 0,
+              "clu": 4
+            },
+            "surgePower": 10,
+            "origin": "DCeased: Dead Planet #7 (2021) · final Trigon confrontation",
+            "continuity": "DCeased alternate continuity",
+            "source": "https://www.dc.com/comics/dceased-dead-planet-2020/dceased-dead-planet-7"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:John Constantine",
+          "DCeased Artifact-Empowered Constantine",
+          "Combined Artifact Sorcery",
+          "magic",
+          "magic",
+          "",
+          5,
+          "chaos",
+          "Only this depicted ensemble; no automatic Dr Fate identity or new powers beyond documented scene."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:John Constantine|DCeased Artifact-Empowered Constantine",
+          "tag": "magic",
+          "decision": "yes",
+          "reason": "Explicit magical artifact use.",
+          "source": "https://www.dc.com/comics/dceased-dead-planet-2020/dceased-dead-planet-7"
+        },
+        {
+          "key": "dc:John Constantine|DCeased Artifact-Empowered Constantine",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Temporarily extraordinary magical empowerment.",
+          "source": "https://comicnewbies.com/2021/01/23/john-constantine-kills-trigon-dceased/"
+        }
+      ]
+    },
+    {
+      "key": "dc:Killer Croc",
+      "runtimeId": "dc:killer-croc",
+      "status": "new variant(s) recommended",
+      "reason": "Mainline already includes congenital reptilian traits, enhanced strength, wrestling, swimming and hardened skin. Absolute Waylon is a documented same-name alternate-continuity MMA fighter and Ark M mutation, not a new invented species. Earlier mainline wrestler is ordinary baseline skill, not distinct state.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Absolute Waylon Jones (Pre-Ark M)",
+            "changes": {
+              "str": -22,
+              "siz": -18,
+              "end": -18,
+              "tch": 16,
+              "iq": 14,
+              "acc": 9,
+              "ref": 8
+            },
+            "surgePower": -2.5,
+            "origin": "Absolute Batman (2024–26) · before Ark M experiments",
+            "continuity": "DC Absolute Universe",
+            "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "mortal",
+              "decision": "yes",
+              "reason": "Ordinary alternate-universe human before experiments.",
+              "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "No mutant regeneration demonstrated.",
+              "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Killer Croc|Absolute Waylon Jones (Pre-Ark M)",
+            "continuity": "DC Absolute Universe",
+            "summary": "Human Waylon before experiments.",
+            "formDifferences": "MMA fighter without reptilian mutation.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "MMA and boxing"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary human body"
+              ]
+            },
+            "weaknesses": [
+              "Human injury, no mutant durability"
+            ],
+            "limitations": [
+              "No mainline congenital mutation or swimming advantage automatically imported."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman",
+                "supports": "Waylon was MMA fighter and gym owner before mutation."
+              },
+              {
+                "url": "https://www.dc.com/blog/2026-01-28/we-rank-absolute-batman-s-rogues-gallery",
+                "supports": "Earlier boxer and sparring partner to Bruce."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "proficiencyOverlay": {
+            "level": "expert",
+            "technique": "MMA and boxing"
+          },
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Ark M Absolute Killer Croc",
+            "changes": {
+              "str": 5,
+              "siz": 7,
+              "end": 1,
+              "agi": -9,
+              "iq": -10,
+              "clu": -16,
+              "tch": -6
+            },
+            "surgePower": 3.2,
+            "origin": "Absolute Batman #10/#16 (2025–26)",
+            "continuity": "DC Absolute Universe",
+            "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "dc:Killer Croc",
+            "Ark M Absolute Killer Croc",
+            "Ark M Crocodile Assault",
+            "melee",
+            "",
+            "",
+            3,
+            "unbreakable",
+            "No mainline powers automatically stacked; giant body only as depicted."
+          ],
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Publisher explicitly describes giant reptilian form.",
+              "source": "https://www.dc.com/blog/2026-01-28/we-rank-absolute-batman-s-rogues-gallery"
+            },
+            {
+              "tag": "mortal",
+              "decision": "no",
+              "reason": "Experimentally mutated monster.",
+              "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+            }
+          ],
+          "signatureDecision": "Explicit form-specific profile; tier and delta are game estimates.",
+          "researchRecord": {
+            "id": "dc:Killer Croc|Ark M Absolute Killer Croc",
+            "continuity": "DC Absolute Universe",
+            "summary": "Experimentally transformed monstrous Waylon.",
+            "formDifferences": "Larger crocodilian body and impaired control, alternate continuity.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Giant crocodile melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Mutated large body"
+              ]
+            },
+            "weaknesses": [
+              "Hunger and reduced control; no unsupported regeneration"
+            ],
+            "limitations": [
+              "No mainline powers automatically stacked; giant body only as depicted."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman",
+                "supports": "Ark M transforms Waylon."
+              },
+              {
+                "url": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-2024-16",
+                "supports": "Monstrous crocodile with deadly hunger."
+              },
+              {
+                "url": "https://www.dc.com/blog/2026-01-28/we-rank-absolute-batman-s-rogues-gallery",
+                "supports": "Explicit giant reptilian form in #10."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Audited catalog count; explicit relative power."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-body-and-traits"
+      ],
+      "catalogChanges": [
+        {
+          "key": "dc:Killer Croc",
+          "entry": {
+            "name": "Absolute Waylon Jones (Pre-Ark M)",
+            "changes": {
+              "str": -22,
+              "siz": -18,
+              "end": -18,
+              "tch": 16,
+              "iq": 14,
+              "acc": 9,
+              "ref": 8
+            },
+            "surgePower": -2.5,
+            "origin": "Absolute Batman (2024–26) · before Ark M experiments",
+            "continuity": "DC Absolute Universe",
+            "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+          }
+        },
+        {
+          "key": "dc:Killer Croc",
+          "entry": {
+            "name": "Ark M Absolute Killer Croc",
+            "changes": {
+              "str": 5,
+              "siz": 7,
+              "end": 1,
+              "agi": -9,
+              "iq": -10,
+              "clu": -16,
+              "tch": -6
+            },
+            "surgePower": 3.2,
+            "origin": "Absolute Batman #10/#16 (2025–26)",
+            "continuity": "DC Absolute Universe",
+            "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "dc:Killer Croc",
+          "Ark M Absolute Killer Croc",
+          "Ark M Crocodile Assault",
+          "melee",
+          "",
+          "",
+          3,
+          "unbreakable",
+          "No mainline powers automatically stacked; giant body only as depicted."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Killer Croc|Absolute Waylon Jones (Pre-Ark M)",
+          "tag": "mortal",
+          "decision": "yes",
+          "reason": "Ordinary alternate-universe human before experiments.",
+          "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+        },
+        {
+          "key": "dc:Killer Croc|Absolute Waylon Jones (Pre-Ark M)",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "No mutant regeneration demonstrated.",
+          "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+        },
+        {
+          "key": "dc:Killer Croc|Ark M Absolute Killer Croc",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Publisher explicitly describes giant reptilian form.",
+          "source": "https://www.dc.com/blog/2026-01-28/we-rank-absolute-batman-s-rogues-gallery"
+        },
+        {
+          "key": "dc:Killer Croc|Ark M Absolute Killer Croc",
+          "tag": "mortal",
+          "decision": "no",
+          "reason": "Experimentally mutated monster.",
+          "source": "https://www.dc.com/blog/2026-09-25/the-body-horror-redesigns-of-absolute-batman"
+        }
+      ]
+    },
+    {
+      "key": "dc:Krypto",
+      "runtimeId": "dc:krypto",
+      "status": "needs manual research",
+      "reason": "Red-sun depowerment is depicted with Kara in Woman of Tomorrow and supported by Kryptonian lore. Phantom Zone guardian is a separate documented form but requires phase/context rules; avoid assigning unrestricted intangibility and damage together.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Red-Sun Krypto",
+            "changes": {
+              "spd": -38,
+              "agi": -26,
+              "str": -43,
+              "lep": -37,
+              "end": -46,
+              "tch": -15,
+              "acc": -12,
+              "ref": -25
+            },
+            "surgePower": -10,
+            "origin": "Supergirl: Woman of Tomorrow #1 (2021) · red-sun planet",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2021/05/13/supergirl-woman-of-tomorrow-arrives-june-15"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "no",
+              "reason": "Red sun removes Kryptonian powers.",
+              "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+            },
+            {
+              "tag": "healing",
+              "decision": "no",
+              "reason": "No powered healing under red sun.",
+              "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+            }
+          ],
+          "signatureDecision": "No invented signature; do not borrow incompatible base powers.",
+          "researchRecord": {
+            "id": "dc:Krypto|Red-Sun Krypto",
+            "continuity": "DC Prime Earth",
+            "summary": "Krypto without yellow-sun powers.",
+            "formDifferences": "Ordinary canine capabilities rather than superstrength, flight and heat vision.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Normal canine bite"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary canine body"
+              ]
+            },
+            "weaknesses": [
+              "Ordinary physical injury"
+            ],
+            "limitations": [
+              "Red-sun depowered state; no super-bark shockwave or automatic yellow-sun recharge during surge."
+            ],
+            "sources": [
+              {
+                "url": "https://www.dc.com/blog/2021/05/13/supergirl-woman-of-tomorrow-arrives-june-15",
+                "supports": "Kara and Krypto travel to red-sun planet."
+              },
+              {
+                "url": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld",
+                "supports": "Kryptonians powerless under red sun."
+              },
+              {
+                "url": "https://www.dc.com/characters/krypto",
+                "supports": "Krypto possesses Kryptonian powers under yellow sun."
+              },
+              {
+                "url": "https://captaincomics.ning.com/forum/topics/supergirl-woman-of-tomorrow",
+                "supports": "Describes Krypto's vulnerability on red-sun planet."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Changes favor documented new capabilities or remove those absent from this state; no canon numeric measurements or stacking. Explicit surgePower expresses relative gameplay classification.",
+          "integrationBlockers": [
+            "active-form-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete form set; recompute after full catalog review."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Phantom Zone Krypto",
+          "sources": [
+            {
+              "url": "https://www.dc.com/comics/action-comics-2011/action-comics-13",
+              "supports": "Krypto returns from Phantom Zone."
+            },
+            {
+              "url": "https://www.comics.org/issue/1170766/",
+              "supports": "Trapped phantom Krypto follows Kal-El throughout life."
+            }
+          ],
+          "reason": "Verify ability to interact physically only within Phantom Zone and the existing simulator's phased-body rules."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "dc:Krypto",
+          "entry": {
+            "name": "Red-Sun Krypto",
+            "changes": {
+              "spd": -38,
+              "agi": -26,
+              "str": -43,
+              "lep": -37,
+              "end": -46,
+              "tch": -15,
+              "acc": -12,
+              "ref": -25
+            },
+            "surgePower": -10,
+            "origin": "Supergirl: Woman of Tomorrow #1 (2021) · red-sun planet",
+            "continuity": "DC Prime Earth",
+            "source": "https://www.dc.com/blog/2021/05/13/supergirl-woman-of-tomorrow-arrives-june-15"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "dc:Krypto|Red-Sun Krypto",
+          "tag": "flight",
+          "decision": "no",
+          "reason": "Red sun removes Kryptonian powers.",
+          "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+        },
+        {
+          "key": "dc:Krypto|Red-Sun Krypto",
+          "tag": "healing",
+          "decision": "no",
+          "reason": "No powered healing under red sun.",
+          "source": "https://www.dc.com/blog/2025/07/01/krypton-unclassified-everything-you-need-to-know-about-superman-s-homeworld"
+        }
+      ]
+    }
+  ]
+}

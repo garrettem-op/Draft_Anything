@@ -1,0 +1,1733 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-723-F09",
+  "purpose": "Isolated research handoff; no runtime changes. Unresolved or blocked forms cannot be deployed.",
+  "validation": {
+    "executed": [
+      "Both-branch bulk roster/catalog checks",
+      "Exact assignment, ID uniqueness, allowed attributes and integer bounds, tuple shape and source claims",
+      "Current odds for completed sets"
+    ],
+    "notExecuted": [
+      "Canonical augmented-roster checkBatch, generator, CI/browser tests"
+    ],
+    "notes": "No arbitrary cross-continuity or separate identity stacking. Explicit engine limitations are not silently abstracted."
+  },
+  "records": [
+    {
+      "key": "games:Captain Falcon",
+      "runtimeId": "games:captain-falcon",
+      "status": "no qualifying variants",
+      "reason": "Game Captain Falcon is an accomplished pilot/bounty hunter, already represented with Smash Falcon Punch. Blue Falcon and other racing machines are routine equipment; suit colors are cosmetic. Anime Andy Summer and successor Ryu Suzaku share title but are distinct identities. No documented separate form in scoped game canon.",
+      "forms": [],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [],
+      "sources": [
+        {
+          "url": "https://mutecity.org/wiki/Captain_Falcon",
+          "supports": "F-Zero game career and pilot equipment."
+        },
+        {
+          "url": "https://www.ssbwiki.com/Captain_Falcon",
+          "supports": "Same recurring Smash fighter, not separate elemental transformation."
+        },
+        {
+          "url": "https://mutecity.org/wiki/FZFW%3ACaptain_Falcon_%28Anime%29",
+          "supports": "Anime Andy passes title to Ryu."
+        }
+      ],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Chrono",
+      "runtimeId": "games:chrono",
+      "status": "new variant(s) recommended",
+      "reason": "Roster spelling Chrono refers to Crono of Chrono Trigger, not a distinct Chrono Cross character. Before Spekkio teaches magic he has physical techs but no lightning magic. Resurrection via Time Egg is a party intervention, not independent recurring transformation. Clone doll is not the person. Equipment changes within normal progression considered baseline.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Pre-Magic Crono",
+            "changes": {
+              "tch": -16,
+              "acc": -5,
+              "end": -7,
+              "ref": -4,
+              "clu": -4
+            },
+            "surgePower": -3,
+            "origin": "Chrono Trigger (1995) · before End of Time encounter with Spekkio",
+            "continuity": "Chrono Trigger main game",
+            "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "magic",
+              "decision": "no",
+              "reason": "Before magic training.",
+              "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+            },
+            {
+              "tag": "electric",
+              "decision": "no",
+              "reason": "Lightning learned later.",
+              "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+            }
+          ],
+          "signatureDecision": "No invented new signature or incompatible base attack.",
+          "researchRecord": {
+            "id": "games:Chrono|Pre-Magic Crono",
+            "continuity": "Chrono Trigger main game",
+            "summary": "Crono before elemental spell training.",
+            "formDifferences": "Crono before elemental spell training.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Sword and early physical techs"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Ordinary adventurer's defense"
+              ]
+            },
+            "weaknesses": [
+              "No Lightning or Luminaire spell access"
+            ],
+            "limitations": [
+              "No learned magic or independent time travel; gates/Time Egg are plot equipment."
+            ],
+            "sources": [
+              {
+                "url": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022",
+                "supports": "Crono learns Lightning from Spekkio; starred techs are magic."
+              },
+              {
+                "url": "https://www.apocanow.com/walkthroughs/multi/15429/chrono-trigger",
+                "supports": "Walkthrough locates magic awakening at End of Time."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base sword proficiency and speed retained; technique70→54 models absent magical techs, not loss of basic sword skill.",
+          "rationale": "Base sword proficiency and speed retained; technique70→54 models absent magical techs, not loss of basic sword skill.",
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Existing power-sorted odds table."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-ability-suppression"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Chrono",
+          "entry": {
+            "name": "Pre-Magic Crono",
+            "changes": {
+              "tch": -16,
+              "acc": -5,
+              "end": -7,
+              "ref": -4,
+              "clu": -4
+            },
+            "surgePower": -3,
+            "origin": "Chrono Trigger (1995) · before End of Time encounter with Spekkio",
+            "continuity": "Chrono Trigger main game",
+            "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:Chrono|Pre-Magic Crono",
+          "tag": "magic",
+          "decision": "no",
+          "reason": "Before magic training.",
+          "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+        },
+        {
+          "key": "games:Chrono|Pre-Magic Crono",
+          "tag": "electric",
+          "decision": "no",
+          "reason": "Lightning learned later.",
+          "source": "https://gamefaqs.gamespot.com/snes/563538-chrono-trigger/faqs/11022"
+        }
+      ]
+    },
+    {
+      "key": "games:Clank",
+      "runtimeId": "games:clank",
+      "status": "new variant(s) recommended",
+      "reason": "Giant Clank, spy loadout and Chronoscepter loadout are documented distinct forms. Giant transformation is already present in broad base signature; explicit active giant body must not double-count its power or grant small-robot concurrent mobility. Distinguish Secret Agent gadgets from ordinary cosmetic tuxedo.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Giant Clank",
+            "changes": {
+              "str": 44,
+              "siz": 67,
+              "end": 16,
+              "tch": 15,
+              "acc": 12,
+              "agi": -15,
+              "ref": -8,
+              "spd": -8,
+              "lep": -10
+            },
+            "surgePower": 4.8,
+            "origin": "Ratchet & Clank (2002) · Gadgetron transform chambers",
+            "continuity": "Ratchet & Clank original game continuity",
+            "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "games:Clank",
+            "Giant Clank",
+            "Giant Clank Rockets",
+            "energy,melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "Specific giant mode; no automatic Chronoscepter or spy equipment."
+          ],
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Giant transformation explicitly enormous.",
+              "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+            },
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Ability to fly in space documented.",
+              "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+            },
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Robot with heavy weapons.",
+              "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Clank|Giant Clank",
+            "continuity": "Ratchet & Clank original game continuity",
+            "summary": "Clank enlarged into giant weaponized robot.",
+            "formDifferences": "Clank enlarged into giant weaponized robot.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Rocket and energy-bomb attacks",
+                "Giant physical strikes"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Large robotic body"
+              ]
+            },
+            "weaknesses": [
+              "Reduced precision and compact mobility; transformation chamber needed"
+            ],
+            "limitations": [
+              "Specific giant mode; no automatic Chronoscepter or spy equipment."
+            ],
+            "sources": [
+              {
+                "url": "https://ratchetandclank.fandom.com/wiki/Giant_Clank",
+                "supports": "Huge form gains rockets, bombs, strength and spaceflight."
+              },
+              {
+                "url": "https://ratchetandclank.fandom.com/wiki/Ratchet_%26_Clank_%282002_game%29",
+                "supports": "Game mechanics describe missiles and bombs."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base size22→89 and strength40→84 are dramatic but not top cosmic scaling; explicit power reflects heavy weapons and size.",
+          "rationale": "Base size22→89 and strength40→84 are dramatic but not top cosmic scaling; explicit power reflects heavy weapons and size.",
+          "odds": {
+            "conditionalPercent": 10,
+            "basis": "Existing power-sorted odds table."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Secret Agent Clank",
+            "changes": {
+              "agi": 14,
+              "tch": 12,
+              "acc": 14,
+              "ref": 9,
+              "iq": 2,
+              "spd": 8
+            },
+            "surgePower": 2.1,
+            "origin": "Secret Agent Clank (2008)",
+            "continuity": "Official spin-off game continuity",
+            "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Clank",
+            "Secret Agent Clank",
+            "Spy Gadget Assault",
+            "energy,melee",
+            "",
+            "",
+            2,
+            "clutch",
+            "No giant body or universal hacking; standard spy gear only."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Specialized technological gadgets.",
+              "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+            },
+            {
+              "tag": "stealth",
+              "decision": "yes",
+              "reason": "Stealth role and gameplay.",
+              "source": "https://www.pocketgamer.com/secret-agent-clank/hands-on-with-the-psps-secret-agent-clank/"
+            },
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Normal-sized Clank spy state.",
+              "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Clank|Secret Agent Clank",
+            "continuity": "Official spin-off game continuity",
+            "summary": "Small Clank with specialized spy gear.",
+            "formDifferences": "Small Clank with specialized spy gear.",
+            "offense": {
+              "domains": [
+                "energy",
+                "physical"
+              ],
+              "techniques": [
+                "Spy gadget projectiles",
+                "Clank-Fu melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Evasion and stealth"
+              ]
+            },
+            "weaknesses": [
+              "Gadget and ammunition dependence"
+            ],
+            "limitations": [
+              "No giant body or universal hacking; standard spy gear only."
+            ],
+            "sources": [
+              {
+                "url": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/",
+                "supports": "Clank uses spy weapons including boomerang bowtie, cufflink bombs and Clank-Fu."
+              },
+              {
+                "url": "https://store.playstation.com/en-us/concept/10007598/",
+                "supports": "Publisher confirms solo spy role."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Favor precision, agility and technique, not giant physical strength.",
+          "rationale": "Favor precision, agility and technique, not giant physical strength.",
+          "odds": {
+            "conditionalPercent": 55,
+            "basis": "Existing power-sorted odds table."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Chronoscepter Clank",
+            "changes": {
+              "tch": 14,
+              "iq": 4,
+              "ref": 8,
+              "acc": 8
+            },
+            "surgePower": 3.5,
+            "origin": "Ratchet & Clank Future: A Crack in Time (2009)",
+            "continuity": "Ratchet & Clank original timeline",
+            "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Clank",
+            "Chronoscepter Clank",
+            "Localized Time Bomb",
+            "time,melee",
+            "",
+            "",
+            3,
+            "chaos",
+            "One local time bomb at a time in this game; no global time freeze."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Zoni technological artifact.",
+              "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+            },
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Small body using Chronoscepter.",
+              "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Clank|Chronoscepter Clank",
+            "continuity": "Ratchet & Clank original timeline",
+            "summary": "Clank wielding Zoni Chronoscepter and time bombs.",
+            "formDifferences": "Clank wielding Zoni Chronoscepter and time bombs.",
+            "offense": {
+              "domains": [
+                "time",
+                "physical"
+              ],
+              "techniques": [
+                "Chronoscepter strikes",
+                "Localized time-slow fields"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Time-control gadget can inhibit movement locally"
+              ]
+            },
+            "weaknesses": [
+              "Device and radius limits; cannot control all time"
+            ],
+            "limitations": [
+              "One local time bomb at a time in this game; no global time freeze."
+            ],
+            "sources": [
+              {
+                "url": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript",
+                "supports": "In-game transcript identifies time-inhibiting Zoni technology and scepter strikes."
+              },
+              {
+                "url": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_controls",
+                "supports": "Defines scepter slam and Time Bomb."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Increase technique and response through device, not inherent body size or power.",
+          "integrationBlockers": [
+            "localized-time-field-condition"
+          ],
+          "rationale": "Increase technique and response through device, not inherent body size or power.",
+          "odds": {
+            "conditionalPercent": 35,
+            "basis": "Existing power-sorted odds table."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "active-form-ability-suppression",
+        "localized-time-field-condition"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Clank",
+          "entry": {
+            "name": "Giant Clank",
+            "changes": {
+              "str": 44,
+              "siz": 67,
+              "end": 16,
+              "tch": 15,
+              "acc": 12,
+              "agi": -15,
+              "ref": -8,
+              "spd": -8,
+              "lep": -10
+            },
+            "surgePower": 4.8,
+            "origin": "Ratchet & Clank (2002) · Gadgetron transform chambers",
+            "continuity": "Ratchet & Clank original game continuity",
+            "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+          }
+        },
+        {
+          "key": "games:Clank",
+          "entry": {
+            "name": "Secret Agent Clank",
+            "changes": {
+              "agi": 14,
+              "tch": 12,
+              "acc": 14,
+              "ref": 9,
+              "iq": 2,
+              "spd": 8
+            },
+            "surgePower": 2.1,
+            "origin": "Secret Agent Clank (2008)",
+            "continuity": "Official spin-off game continuity",
+            "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+          }
+        },
+        {
+          "key": "games:Clank",
+          "entry": {
+            "name": "Chronoscepter Clank",
+            "changes": {
+              "tch": 14,
+              "iq": 4,
+              "ref": 8,
+              "acc": 8
+            },
+            "surgePower": 3.5,
+            "origin": "Ratchet & Clank Future: A Crack in Time (2009)",
+            "continuity": "Ratchet & Clank original timeline",
+            "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Clank",
+          "Giant Clank",
+          "Giant Clank Rockets",
+          "energy,melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "Specific giant mode; no automatic Chronoscepter or spy equipment."
+        ],
+        [
+          "games:Clank",
+          "Secret Agent Clank",
+          "Spy Gadget Assault",
+          "energy,melee",
+          "",
+          "",
+          2,
+          "clutch",
+          "No giant body or universal hacking; standard spy gear only."
+        ],
+        [
+          "games:Clank",
+          "Chronoscepter Clank",
+          "Localized Time Bomb",
+          "time,melee",
+          "",
+          "",
+          3,
+          "chaos",
+          "One local time bomb at a time in this game; no global time freeze."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Clank|Giant Clank",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Giant transformation explicitly enormous.",
+          "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+        },
+        {
+          "key": "games:Clank|Giant Clank",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Ability to fly in space documented.",
+          "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+        },
+        {
+          "key": "games:Clank|Giant Clank",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Robot with heavy weapons.",
+          "source": "https://ratchetandclank.fandom.com/wiki/Giant_Clank"
+        },
+        {
+          "key": "games:Clank|Secret Agent Clank",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Specialized technological gadgets.",
+          "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+        },
+        {
+          "key": "games:Clank|Secret Agent Clank",
+          "tag": "stealth",
+          "decision": "yes",
+          "reason": "Stealth role and gameplay.",
+          "source": "https://www.pocketgamer.com/secret-agent-clank/hands-on-with-the-psps-secret-agent-clank/"
+        },
+        {
+          "key": "games:Clank|Secret Agent Clank",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Normal-sized Clank spy state.",
+          "source": "https://www.gamespot.com/reviews/secret-agent-clank-review/1900-6192860/"
+        },
+        {
+          "key": "games:Clank|Chronoscepter Clank",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Zoni technological artifact.",
+          "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+        },
+        {
+          "key": "games:Clank|Chronoscepter Clank",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Small body using Chronoscepter.",
+          "source": "https://ratchetandclank.fandom.com/wiki/A_Crack_in_Time_menu_transcript"
+        }
+      ]
+    },
+    {
+      "key": "games:Cortana",
+      "runtimeId": "games:cortana",
+      "status": "new variant(s) recommended",
+      "reason": "Halo 4 rampant AI and Halo 5 Domain-empowered Created leader materially distinct. Weapon and other Halsey-derived AIs are distinct identities. AI network resources, not a physical combat body; require actual compatible-tech and noncombatant handling.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Rampant Cortana",
+            "changes": {
+              "iq": -12,
+              "tch": -20,
+              "acc": -12,
+              "ref": -12,
+              "clu": -30,
+              "ldr": -15,
+              "end": -20
+            },
+            "surgePower": -5,
+            "origin": "Halo 4 (2012)",
+            "continuity": "Halo game canon",
+            "source": "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Remains AI.",
+              "source": "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+            }
+          ],
+          "signatureDecision": "No invented new signature or incompatible base attack.",
+          "researchRecord": {
+            "id": "games:Cortana|Rampant Cortana",
+            "continuity": "Halo game canon",
+            "summary": "Cortana's deteriorating AI function during Halo 4.",
+            "formDifferences": "Cortana's deteriorating AI function during Halo 4.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conditional digital assistance, not physical strike"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "AI data persistence only while infrastructure intact"
+              ]
+            },
+            "weaknesses": [
+              "Rampancy and fragment instability"
+            ],
+            "limitations": [
+              "No autonomous physical attack or general AI invulnerability."
+            ],
+            "sources": [
+              {
+                "url": "https://www.halowaypoint.com/news/halo-4-tenth-anniversary",
+                "supports": "Official retrospective identifies debilitating rampancy."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design estimates map the documented material distinction to existing stats, not canon numbers.",
+          "integrationBlockers": [
+            "noncombatant-form-attack-floor",
+            "compatible-technology-only"
+          ],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Existing power-sorted odds table."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Domain Cortana (Created Leader)",
+            "changes": {
+              "iq": 2,
+              "tch": 20,
+              "acc": 6,
+              "ref": 4,
+              "clu": -20,
+              "ldr": 18
+            },
+            "surgePower": 5.5,
+            "origin": "Halo 5: Guardians (2015) · access to Forerunner Domain",
+            "continuity": "Halo game canon",
+            "source": "https://www.halowaypoint.com/news/halo-sunrise-on-sanghelios"
+          },
+          "classification": "Ascended",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Domain-connected AI.",
+              "source": "https://www.halowaypoint.com/news/halo-sunrise-on-sanghelios"
+            }
+          ],
+          "signatureDecision": "No generic typed attack until access and network compatibility are represented.",
+          "researchRecord": {
+            "id": "games:Cortana|Domain Cortana (Created Leader)",
+            "continuity": "Halo game canon",
+            "summary": "AI with Domain access and Created command influence.",
+            "formDifferences": "AI with Domain access and Created command influence.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Conditional Forerunner network access"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Domain-dependent information persistence"
+              ]
+            },
+            "weaknesses": [
+              "Network access and compatible infrastructure; no physical body"
+            ],
+            "limitations": [
+              "Guardians are separate resources and not automatically summoned, no universal organic mind control."
+            ],
+            "sources": [
+              {
+                "url": "https://www.halowaypoint.com/news/halo-sunrise-on-sanghelios",
+                "supports": "Cortana accesses Domain, claims cure and leads Created."
+              },
+              {
+                "url": "https://www.halowaypoint.com/news/canon-fodder-concert-of-words",
+                "supports": "Domain access supports Created operational stability."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design estimates map the documented material distinction to existing stats, not canon numbers.",
+          "integrationBlockers": [
+            "noncombatant-form-attack-floor",
+            "compatible-technology-only",
+            "form-aware-leadership-if-domain-changed"
+          ],
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Existing power-sorted odds table."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "noncombatant-form-attack-floor",
+        "compatible-technology-only",
+        "form-aware-leadership-if-domain-changed"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Cortana",
+          "entry": {
+            "name": "Rampant Cortana",
+            "changes": {
+              "iq": -12,
+              "tch": -20,
+              "acc": -12,
+              "ref": -12,
+              "clu": -30,
+              "ldr": -15,
+              "end": -20
+            },
+            "surgePower": -5,
+            "origin": "Halo 4 (2012)",
+            "continuity": "Halo game canon",
+            "source": "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+          }
+        },
+        {
+          "key": "games:Cortana",
+          "entry": {
+            "name": "Domain Cortana (Created Leader)",
+            "changes": {
+              "iq": 2,
+              "tch": 20,
+              "acc": 6,
+              "ref": 4,
+              "clu": -20,
+              "ldr": 18
+            },
+            "surgePower": 5.5,
+            "origin": "Halo 5: Guardians (2015) · access to Forerunner Domain",
+            "continuity": "Halo game canon",
+            "source": "https://www.halowaypoint.com/news/halo-sunrise-on-sanghelios"
+          }
+        }
+      ],
+      "abilityChanges": [],
+      "eligibilityChanges": [
+        {
+          "key": "games:Cortana|Rampant Cortana",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Remains AI.",
+          "source": "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+        },
+        {
+          "key": "games:Cortana|Domain Cortana (Created Leader)",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Domain-connected AI.",
+          "source": "https://www.halowaypoint.com/news/halo-sunrise-on-sanghelios"
+        }
+      ]
+    },
+    {
+      "key": "games:Dante",
+      "runtimeId": "games:dante",
+      "status": "needs manual research",
+      "reason": "Current reviewed Devil Trigger and Sin Devil Trigger already exist; DMC2 Majin/Desperation Devil Trigger is distinct low-health activation and title-specific move set. Other weapon-specific Devil Trigger visuals and standard styles are base abilities unless concrete separate mechanics justify. 2013 reboot Dante is alternate continuity with distinct Nephilim lineage; further audit required.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Desperation Devil Trigger Dante (DMC2)",
+            "changes": {
+              "str": 9,
+              "end": 7,
+              "tch": 10,
+              "agi": 4,
+              "spd": 5,
+              "clu": -3
+            },
+            "surgePower": 5.5,
+            "origin": "Devil May Cry 2 (2003) · low-health ultimate form",
+            "continuity": "DMC2 main game continuity",
+            "source": "https://dmc.wiki/dmc2%3Achapters%3Adante_info"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "games:Dante",
+            "Desperation Devil Trigger Dante (DMC2)",
+            "Majin Energy Assault",
+            "energy",
+            "",
+            "",
+            4,
+            "chaos",
+            "Do not stack DMC5 Sin Devil Trigger; critical-health activation needs supported trigger abstraction."
+          ],
+          "eligibility": [
+            {
+              "tag": "flight",
+              "decision": "yes",
+              "reason": "Can fly without Aerial Heart.",
+              "source": "https://dmc.wiki/dmc2%3Aamulets"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Dante|Desperation Devil Trigger Dante (DMC2)",
+            "continuity": "DMC2 main game continuity",
+            "summary": "DMC2 critical-health demonic transformation.",
+            "formDifferences": "DMC2 critical-health demonic transformation.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Majin energy attacks and aerial movement"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Demonic resilience in form"
+              ]
+            },
+            "weaknesses": [
+              "Low-health activation and DT resource dependency"
+            ],
+            "limitations": [
+              "Do not stack DMC5 Sin Devil Trigger; critical-health activation needs supported trigger abstraction."
+            ],
+            "sources": [
+              {
+                "url": "https://dmc.wiki/dmc2%3Achapters%3Adante_info",
+                "supports": "DMC2 technique guide distinguishes low-health Majin/Desperation DT."
+              },
+              {
+                "url": "https://devilmaycry.fandom.com/wiki/Sin_Devil_Trigger",
+                "supports": "Names and DMC2 ultimate form documentation."
+              },
+              {
+                "url": "https://dmc.wiki/dmc2%3Aamulets",
+                "supports": "Majin flight without Aerial Heart."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Separate DMC2 form behavior, not a duplicate DMC5 SDT name or unsupported unlimited invulnerability.",
+          "integrationBlockers": [
+            "critical-health-trigger-condition"
+          ],
+          "rationale": "Separate DMC2 form behavior, not a duplicate DMC5 SDT name or unsupported unlimited invulnerability.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute after review including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [
+        {
+          "name": "Devil Trigger Dante",
+          "note": "Retain existing reviewed combat data; audit flight by actual equipped Devil Trigger, not all equipment."
+        },
+        {
+          "name": "Sin Devil Trigger Dante",
+          "note": "Retain existing reviewed DMC5 profile."
+        }
+      ],
+      "deferred": [
+        {
+          "candidate": "2013 DmC Nephilim Dante and alternate DT weapon-specific forms",
+          "reason": "Confirm same-identity reboot and material abilities; do not combine unrelated continuity feats."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Dante",
+          "entry": {
+            "name": "Desperation Devil Trigger Dante (DMC2)",
+            "changes": {
+              "str": 9,
+              "end": 7,
+              "tch": 10,
+              "agi": 4,
+              "spd": 5,
+              "clu": -3
+            },
+            "surgePower": 5.5,
+            "origin": "Devil May Cry 2 (2003) · low-health ultimate form",
+            "continuity": "DMC2 main game continuity",
+            "source": "https://dmc.wiki/dmc2%3Achapters%3Adante_info"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Dante",
+          "Desperation Devil Trigger Dante (DMC2)",
+          "Majin Energy Assault",
+          "energy",
+          "",
+          "",
+          4,
+          "chaos",
+          "Do not stack DMC5 Sin Devil Trigger; critical-health activation needs supported trigger abstraction."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Dante|Desperation Devil Trigger Dante (DMC2)",
+          "tag": "flight",
+          "decision": "yes",
+          "reason": "Can fly without Aerial Heart.",
+          "source": "https://dmc.wiki/dmc2%3Aamulets"
+        }
+      ]
+    },
+    {
+      "key": "games:Dr. Light",
+      "runtimeId": "games:dr-light",
+      "status": "needs manual research",
+      "reason": "Human robotics creator baseline. Mega Man X capsule hologram is a materially nonphysical representation; source uncertainty whether prerecorded program or actual continuing consciousness across installments. Do not grant all of X's powers to creator or treat an independent simulation as identical person without proof.",
+      "forms": [],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Holographic Dr. Light (Mega Man X)",
+          "sources": [
+            {
+              "url": "https://megaman.fandom.com/wiki/Mega_Man_X_%28video_game%29/Script",
+              "supports": "Script shows capsule hologram giving X upgrades."
+            },
+            {
+              "url": "https://megaman.fandom.com/wiki/Light_Capsule",
+              "supports": "Behavior varies between interactive messages and recordings."
+            },
+            {
+              "url": "https://megaman.fandom.com/wiki/Doctor_Thomas_Light",
+              "supports": "X5 hologram repair scene."
+            }
+          ],
+          "reason": "Verify same identity and independently active cognition versus recording; if accepted, require explicit no-physical-attack rule and capsule-dependent support, not universal upgrades."
+        }
+      ],
+      "integrationBlockers": [
+        "noncombatant-form-attack-floor",
+        "same-identity-hologram"
+      ],
+      "catalogChanges": [],
+      "abilityChanges": [],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Duke Nukem",
+      "runtimeId": "games:duke-nukem",
+      "status": "new variant(s) recommended",
+      "reason": "Shrink-ray victim state and fictional in-game temporary steroid boost are documented mechanical changes. Jetpack, weapons and ordinary armor are base equipment, not separate forms by themselves. No real-world substance claims.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Shrunken Duke",
+            "changes": {
+              "siz": -45,
+              "str": -45,
+              "end": -35,
+              "tch": -30,
+              "acc": -25,
+              "spd": -15,
+              "clu": -10
+            },
+            "surgePower": -7,
+            "origin": "Duke Nukem 3D (1996) · hit by shrink ray",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "source": "https://kb.speeddemosarchive.com/Duke_Nukem_3D/Game_Mechanics_and_Glitches"
+          },
+          "classification": "Depowered",
+          "abilityRow": null,
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "no",
+              "reason": "Shrunken body.",
+              "source": "https://kb.speeddemosarchive.com/Duke_Nukem_3D/Game_Mechanics_and_Glitches"
+            }
+          ],
+          "signatureDecision": "No invented new signature or incompatible base attack.",
+          "researchRecord": {
+            "id": "games:Duke Nukem|Shrunken Duke",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "summary": "Temporarily tiny Duke unable to use ordinary full-size weapons normally.",
+            "formDifferences": "Temporarily tiny Duke unable to use ordinary full-size weapons normally.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Constrained movement; no full-size weapon attacks"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Tiny size"
+              ]
+            },
+            "weaknesses": [
+              "Crushing vulnerability; temporary condition"
+            ],
+            "limitations": [
+              "No immediate unshrinking or automatic ordinary arsenal while shrunk."
+            ],
+            "sources": [
+              {
+                "url": "https://kb.speeddemosarchive.com/Duke_Nukem_3D/Game_Mechanics_and_Glitches",
+                "supports": "Duke can be shrunk and use constrained movement in that state."
+              },
+              {
+                "url": "https://dukenukem.fandom.com/wiki/Shrinker_%28DN3D%29",
+                "supports": "Shrunk characters vulnerable; can return to normal size."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design estimates map the documented material distinction to existing stats, not canon numbers.",
+          "integrationBlockers": [
+            "fixed-miniature-size-and-ability-suppression"
+          ],
+          "odds": {
+            "conditionalPercent": 75,
+            "basis": "Existing power-sorted odds table."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Power-Boost Duke (DN3D)",
+            "changes": {
+              "spd": 20,
+              "agi": 8,
+              "str": 9,
+              "ref": 7,
+              "clu": 4
+            },
+            "surgePower": 2.6,
+            "origin": "Duke Nukem 3D (1996) · fictional temporary inventory power-up",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "source": "https://dukenukem.fandom.com/wiki/Steroids_%28DN3D%29"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Duke Nukem",
+            "Power-Boost Duke (DN3D)",
+            "Boosted Melee",
+            "melee",
+            "",
+            "",
+            2,
+            "clutch",
+            "Only in-game fantasy mechanics; no real-world dosing or physiology analogy."
+          ],
+          "eligibility": [],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Duke Nukem|Power-Boost Duke (DN3D)",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "summary": "Duke temporarily receives documented game power-up.",
+            "formDifferences": "Duke temporarily receives documented game power-up.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Faster movement and stronger melee"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Resistance to shrink effect while active"
+              ]
+            },
+            "weaknesses": [
+              "Time-limited game state; not broad damage immunity"
+            ],
+            "limitations": [
+              "Only in-game fantasy mechanics; no real-world dosing or physiology analogy."
+            ],
+            "sources": [
+              {
+                "url": "https://dukenukem.fandom.com/wiki/Steroids_%28DN3D%29",
+                "supports": "Fictional power-up increases movement and melee effectiveness."
+              },
+              {
+                "url": "https://dukenukem.fandom.com/wiki/Steroids_%28DNF%29",
+                "supports": "Distinguishes DN3D from DNF power-up behavior."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base strength88→97 speed68→88; no universal invulnerability or speculative real-world effects.",
+          "rationale": "Base strength88→97 speed68→88; no universal invulnerability or speculative real-world effects.",
+          "odds": {
+            "conditionalPercent": 25,
+            "basis": "Existing power-sorted odds table."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "fixed-miniature-size-and-ability-suppression",
+        "power-up-duration-condition"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Duke Nukem",
+          "entry": {
+            "name": "Shrunken Duke",
+            "changes": {
+              "siz": -45,
+              "str": -45,
+              "end": -35,
+              "tch": -30,
+              "acc": -25,
+              "spd": -15,
+              "clu": -10
+            },
+            "surgePower": -7,
+            "origin": "Duke Nukem 3D (1996) · hit by shrink ray",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "source": "https://kb.speeddemosarchive.com/Duke_Nukem_3D/Game_Mechanics_and_Glitches"
+          }
+        },
+        {
+          "key": "games:Duke Nukem",
+          "entry": {
+            "name": "Power-Boost Duke (DN3D)",
+            "changes": {
+              "spd": 20,
+              "agi": 8,
+              "str": 9,
+              "ref": 7,
+              "clu": 4
+            },
+            "surgePower": 2.6,
+            "origin": "Duke Nukem 3D (1996) · fictional temporary inventory power-up",
+            "continuity": "Duke Nukem 3D game mechanics",
+            "source": "https://dukenukem.fandom.com/wiki/Steroids_%28DN3D%29"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Duke Nukem",
+          "Power-Boost Duke (DN3D)",
+          "Boosted Melee",
+          "melee",
+          "",
+          "",
+          2,
+          "clutch",
+          "Only in-game fantasy mechanics; no real-world dosing or physiology analogy."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Duke Nukem|Shrunken Duke",
+          "tag": "giants",
+          "decision": "no",
+          "reason": "Shrunken body.",
+          "source": "https://kb.speeddemosarchive.com/Duke_Nukem_3D/Game_Mechanics_and_Glitches"
+        }
+      ]
+    },
+    {
+      "key": "games:Ezreal",
+      "runtimeId": "games:ezreal",
+      "status": "needs manual research",
+      "reason": "Runeterra base already uses magical gauntlet and Arcane Shift. Riot-associated alternate skin universes with real lore (Pulsefire, Star Guardian, Battle Academia and others) must be distinguished from purely cosmetic skins. Pulsefire is documented temporal suit; remaining universes require individual source review.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Pulsefire Ezreal",
+            "changes": {
+              "tch": 12,
+              "iq": 7,
+              "ref": 7,
+              "agi": 4,
+              "acc": 5
+            },
+            "surgePower": 4.3,
+            "origin": "League of Legends · Pulsefire (2012) / Out of Time story",
+            "continuity": "Pulsefire alternate universe",
+            "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "games:Ezreal",
+            "Pulsefire Ezreal",
+            "Pulsefire Energy Burst",
+            "energy,time",
+            "",
+            "",
+            3,
+            "clutch",
+            "Do not stack Star Guardian or Runeterra gauntlet abilities."
+          ],
+          "eligibility": [
+            {
+              "tag": "tech",
+              "decision": "yes",
+              "reason": "Temporal technological suit.",
+              "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+            },
+            {
+              "tag": "teleport",
+              "decision": "yes",
+              "reason": "Space-bending suit.",
+              "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Ezreal|Pulsefire Ezreal",
+            "continuity": "Pulsefire alternate universe",
+            "summary": "Ezreal in temporal technological suit.",
+            "formDifferences": "Ezreal in temporal technological suit.",
+            "offense": {
+              "domains": [
+                "energy",
+                "time"
+              ],
+              "techniques": [
+                "Suit-assisted ranged energy",
+                "Short-distance space bending and time travel"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Suit technology"
+              ]
+            },
+            "weaknesses": [
+              "Suit dependence; not unrestricted control of all timelines"
+            ],
+            "limitations": [
+              "Do not stack Star Guardian or Runeterra gauntlet abilities."
+            ],
+            "sources": [
+              {
+                "url": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time",
+                "supports": "Out of Time story describes suit bending space and pursuit across timelines."
+              },
+              {
+                "url": "https://wiki.leagueoflegends.com/en-us/Ezreal",
+                "supports": "Skin biography describes temporal fugitive and time-hopping explorer."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Favor technology and mobility; ordinary physical strength unchanged.",
+          "rationale": "Favor technology and mobility; ordinary physical strength unchanged.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute after review including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Star Guardian, Battle Academia, Porcelain, PsyOps and other Ezreal lore skins",
+          "source": "https://wiki.leagueoflegends.com/en-us/Ezreal",
+          "reason": "Verify actual power differences by individual universe; do not treat every cosmetic as a form."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Ezreal",
+          "entry": {
+            "name": "Pulsefire Ezreal",
+            "changes": {
+              "tch": 12,
+              "iq": 7,
+              "ref": 7,
+              "agi": 4,
+              "acc": 5
+            },
+            "surgePower": 4.3,
+            "origin": "League of Legends · Pulsefire (2012) / Out of Time story",
+            "continuity": "Pulsefire alternate universe",
+            "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Ezreal",
+          "Pulsefire Ezreal",
+          "Pulsefire Energy Burst",
+          "energy,time",
+          "",
+          "",
+          3,
+          "clutch",
+          "Do not stack Star Guardian or Runeterra gauntlet abilities."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Ezreal|Pulsefire Ezreal",
+          "tag": "tech",
+          "decision": "yes",
+          "reason": "Temporal technological suit.",
+          "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+        },
+        {
+          "key": "games:Ezreal|Pulsefire Ezreal",
+          "tag": "teleport",
+          "decision": "yes",
+          "reason": "Space-bending suit.",
+          "source": "https://wiki.leagueoflegends.com/en-us/Universe%3AOut_of_Time"
+        }
+      ]
+    },
+    {
+      "key": "games:Heihachi Mishima",
+      "runtimeId": "games:heihachi-mishima",
+      "status": "needs manual research",
+      "reason": "Warrior Instinct is publisher-confirmed powered-up state in Tekken 8. Rejuvenated Heihachi is same person in official noncanon Tag Tournament 2 continuity. No Devil Gene granted; electric visual effect remains non-evidence of lightning control. Bear gag ending and earlier young flashbacks need distinction from rejuvenated form.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Warrior Instinct Heihachi",
+            "changes": {
+              "str": 5,
+              "tch": 10,
+              "ref": 5,
+              "end": 5,
+              "clu": 5
+            },
+            "surgePower": 3,
+            "origin": "Tekken 8 (2024) · Unforgotten Echoes / Mishima ultimate technique",
+            "continuity": "Tekken 8 main continuity",
+            "source": "https://www.tekken-official.jp/tekken_news/?p=436"
+          },
+          "classification": "Enhanced",
+          "abilityRow": [
+            "games:Heihachi Mishima",
+            "Warrior Instinct Heihachi",
+            "Warrior Instinct Strike",
+            "melee",
+            "",
+            "",
+            3,
+            "clutch",
+            "Powered-up combat state; no literal lightning control from stylized effects."
+          ],
+          "eligibility": [],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Heihachi Mishima|Warrior Instinct Heihachi",
+            "continuity": "Tekken 8 main continuity",
+            "summary": "Heihachi uses new monk-trained ultimate technique.",
+            "formDifferences": "Heihachi uses new monk-trained ultimate technique.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Enhanced Mishima-style martial arts"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Trained physical defense"
+              ]
+            },
+            "weaknesses": [
+              "Requires game Heat-state conditions; no Devil Gene"
+            ],
+            "limitations": [
+              "Powered-up combat state; no literal lightning control from stylized effects."
+            ],
+            "sources": [
+              {
+                "url": "https://www.tekken-official.jp/tekken_news/?p=436",
+                "supports": "Developer confirms new Mishima-style ultimate technique Warrior Instinct."
+              },
+              {
+                "url": "https://blog.playstation.com/2024/09/24/tekken-8-hands-on-with-heihachi-mishima/",
+                "supports": "Playable powered-up state after Heat uses."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Base strength92→97, technique60→70 and endurance92→97. Retain master karate proficiency.",
+          "rationale": "Base strength92→97, technique60→70 and endurance92→97. Retain master karate proficiency.",
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute after review including existing forms."
+          }
+        },
+        {
+          "catalog": {
+            "name": "Rejuvenated Heihachi",
+            "changes": {
+              "spd": 12,
+              "agi": 11,
+              "str": 4,
+              "lep": 9,
+              "end": 6,
+              "ref": 8
+            },
+            "surgePower": 2,
+            "origin": "Tekken Tag Tournament 2 (2011/2012) · rejuvenation serum",
+            "continuity": "Official non-mainline Tekken Tag continuity",
+            "source": "https://tekken.fandom.com/wiki/Tekken_Tag_Tournament_2"
+          },
+          "classification": "Enhanced",
+          "abilityRow": null,
+          "eligibility": [],
+          "signatureDecision": "No invented new signature or incompatible base attack.",
+          "researchRecord": {
+            "id": "games:Heihachi Mishima|Rejuvenated Heihachi",
+            "continuity": "Official non-mainline Tekken Tag continuity",
+            "summary": "Physically rejuvenated Heihachi with veteran fighting knowledge.",
+            "formDifferences": "Physically rejuvenated Heihachi with veteran fighting knowledge.",
+            "offense": {
+              "domains": [
+                "physical"
+              ],
+              "techniques": [
+                "Mishima-style karate"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Rejuvenated physical conditioning"
+              ]
+            },
+            "weaknesses": [
+              "Temporary serum effect; no supernatural Devil Gene"
+            ],
+            "limitations": [
+              "Do not import young flashback feats independently or claim true immortality."
+            ],
+            "sources": [
+              {
+                "url": "https://tekken.fandom.com/wiki/Tekken_Tag_Tournament_2",
+                "supports": "Story identifies serum regressing appearance and power."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Heihachi_Mishima",
+                "supports": "Corroborates official profile's rejuvenation reason."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Design estimates map the documented material distinction to existing stats, not canon numbers.",
+          "proficiencyOverlay": {
+            "level": "master",
+            "technique": "Mishima-style karate"
+          },
+          "odds": {
+            "conditionalPercent": null,
+            "basis": "Incomplete set; recompute after review including existing forms."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [
+        {
+          "candidate": "Bear Heihachi (Tag 2 gag ending)",
+          "source": "https://supersmashbros.fandom.com/wiki/Heihachi_Mishima",
+          "reason": "Verify direct ending and whether it is a playable mechanically distinct form or purely comedic noncombatant transformation."
+        }
+      ],
+      "integrationBlockers": [],
+      "catalogChanges": [
+        {
+          "key": "games:Heihachi Mishima",
+          "entry": {
+            "name": "Warrior Instinct Heihachi",
+            "changes": {
+              "str": 5,
+              "tch": 10,
+              "ref": 5,
+              "end": 5,
+              "clu": 5
+            },
+            "surgePower": 3,
+            "origin": "Tekken 8 (2024) · Unforgotten Echoes / Mishima ultimate technique",
+            "continuity": "Tekken 8 main continuity",
+            "source": "https://www.tekken-official.jp/tekken_news/?p=436"
+          }
+        },
+        {
+          "key": "games:Heihachi Mishima",
+          "entry": {
+            "name": "Rejuvenated Heihachi",
+            "changes": {
+              "spd": 12,
+              "agi": 11,
+              "str": 4,
+              "lep": 9,
+              "end": 6,
+              "ref": 8
+            },
+            "surgePower": 2,
+            "origin": "Tekken Tag Tournament 2 (2011/2012) · rejuvenation serum",
+            "continuity": "Official non-mainline Tekken Tag continuity",
+            "source": "https://tekken.fandom.com/wiki/Tekken_Tag_Tournament_2"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Heihachi Mishima",
+          "Warrior Instinct Heihachi",
+          "Warrior Instinct Strike",
+          "melee",
+          "",
+          "",
+          3,
+          "clutch",
+          "Powered-up combat state; no literal lightning control from stylized effects."
+        ]
+      ],
+      "eligibilityChanges": []
+    },
+    {
+      "key": "games:Jigglypuff",
+      "runtimeId": "games:jigglypuff",
+      "status": "new variant(s) recommended",
+      "reason": "Games pool Jigglypuff is composite Pokémon/Smash portrayal. Standard Dynamax is documented for Jigglypuff in Isle of Armor. No unique Gigantamax form. Igglybuff/Wigglytuff evolutions and Paradox Scream Tail are distinct species; no overlap with separately assigned pokemon:Jigglypuff.",
+      "forms": [
+        {
+          "catalog": {
+            "name": "Dynamax Jigglypuff",
+            "changes": {
+              "siz": 45,
+              "end": 22,
+              "tch": 8,
+              "acc": 4,
+              "agi": -3,
+              "str": 5
+            },
+            "surgePower": 4,
+            "origin": "Pokémon Sword and Shield: Isle of Armor (2020) · Dynamax",
+            "continuity": "Pokémon game canon; games-pool identity",
+            "source": "https://swordshield.pokemon.com/en-us/gameplay/dynamaxing-max-moves/"
+          },
+          "classification": "Ascended",
+          "abilityRow": [
+            "games:Jigglypuff",
+            "Dynamax Jigglypuff",
+            "Dynamax Max Strike",
+            "energy",
+            "",
+            "",
+            2,
+            "chaos",
+            "Generic Dynamax, not Gigantamax. No all-type move access or separate evolved species. Sing's normal effect is not automatically a Max Move."
+          ],
+          "eligibility": [
+            {
+              "tag": "giants",
+              "decision": "yes",
+              "reason": "Dynamax enlarges Pokémon to enormous battle scale.",
+              "source": "https://swordshield.pokemon.com/en-us/gameplay/dynamaxing-max-moves/"
+            }
+          ],
+          "signatureDecision": "Form-specific typed profile, tier is a game estimate.",
+          "researchRecord": {
+            "id": "games:Jigglypuff|Dynamax Jigglypuff",
+            "continuity": "Pokémon game canon; games-pool identity",
+            "summary": "Jigglypuff grows to enormous Dynamax battle size.",
+            "formDifferences": "Jigglypuff grows to enormous Dynamax battle size.",
+            "offense": {
+              "domains": [
+                "energy"
+              ],
+              "techniques": [
+                "Max Moves based on known moves"
+              ]
+            },
+            "defense": {
+              "mechanisms": [
+                "Increased HP while Dynamaxed"
+              ]
+            },
+            "weaknesses": [
+              "Three-turn duration and Dynamax context"
+            ],
+            "limitations": [
+              "Generic Dynamax, not Gigantamax. No all-type move access or separate evolved species. Sing's normal effect is not automatically a Max Move."
+            ],
+            "sources": [
+              {
+                "url": "https://swordshield.pokemon.com/en-us/gameplay/dynamaxing-max-moves/",
+                "supports": "Publisher explains Dynamax enlarges Pokémon and grants Max Moves."
+              },
+              {
+                "url": "https://www.serebii.net/pokedex-swsh/jigglypuff/",
+                "supports": "Species-specific entry confirms Jigglypuff can Dynamax."
+              },
+              {
+                "url": "https://press.pokemon.com/en/OVER-ONE-THOUSAND-POKEMON-ACROSS-THE-FRANCHISE-NOW-DISCOVERED",
+                "supports": "Scream Tail is a distinct Paradox Pokémon."
+              }
+            ],
+            "researchStatus": "provisional"
+          },
+          "attributeRationale": "Size26→71/end54→76; HP/Max Move change prioritized over huge raw physical strength. No unrelated Scream Tail attributes.",
+          "rationale": "Size26→71/end54→76; HP/Max Move change prioritized over huge raw physical strength. No unrelated Scream Tail attributes.",
+          "odds": {
+            "conditionalPercent": 100,
+            "basis": "Existing power-sorted odds table."
+          }
+        }
+      ],
+      "existingFormUpdates": [],
+      "deferred": [],
+      "integrationBlockers": [
+        "dynamax-duration-condition"
+      ],
+      "catalogChanges": [
+        {
+          "key": "games:Jigglypuff",
+          "entry": {
+            "name": "Dynamax Jigglypuff",
+            "changes": {
+              "siz": 45,
+              "end": 22,
+              "tch": 8,
+              "acc": 4,
+              "agi": -3,
+              "str": 5
+            },
+            "surgePower": 4,
+            "origin": "Pokémon Sword and Shield: Isle of Armor (2020) · Dynamax",
+            "continuity": "Pokémon game canon; games-pool identity",
+            "source": "https://swordshield.pokemon.com/en-us/gameplay/dynamaxing-max-moves/"
+          }
+        }
+      ],
+      "abilityChanges": [
+        [
+          "games:Jigglypuff",
+          "Dynamax Jigglypuff",
+          "Dynamax Max Strike",
+          "energy",
+          "",
+          "",
+          2,
+          "chaos",
+          "Generic Dynamax, not Gigantamax. No all-type move access or separate evolved species. Sing's normal effect is not automatically a Max Move."
+        ]
+      ],
+      "eligibilityChanges": [
+        {
+          "key": "games:Jigglypuff|Dynamax Jigglypuff",
+          "tag": "giants",
+          "decision": "yes",
+          "reason": "Dynamax enlarges Pokémon to enormous battle scale.",
+          "source": "https://swordshield.pokemon.com/en-us/gameplay/dynamaxing-max-moves/"
+        }
+      ]
+    }
+  ]
+}
