@@ -538,6 +538,8 @@ function campaignPassesStats(c,conditions){
 function campaignHoldsAcceptedTag(c,acceptedTags){
   // null means no roster record; [] means reviewed with no qualifying tags.
   // Both fail closed unless a separate approved player appeal exists.
+  // All catalogued Ranger mantles rely on morphed armor, including magic-powered forms.
+  if(c.pool==='rangers' && typeof window!=='undefined' && Object.hasOwn(window.DA_RANGERS?.bases || {},c.n) && acceptedTags.includes('tech'))return true;
   const owned=typeof characterAbilityTags==='function'?characterAbilityTags(c):null;
   if(Array.isArray(owned))return acceptedTags.some(tag=>owned.includes(tag));
   if(owned&&typeof owned.has==='function')return acceptedTags.some(tag=>owned.has(tag));

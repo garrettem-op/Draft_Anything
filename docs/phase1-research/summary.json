@@ -24,10 +24,10 @@
     "base": 1204,
     "forms": 243,
     "cells": 23152,
-    "yes": 2046,
+    "yes": 2047,
     "no": 3291,
-    "needsReview": 17815,
-    "existingSourceYes": 990,
+    "needsReview": 17814,
+    "existingSourceYes": 991,
     "existingCarryoverYes": 263,
     "existingTraitYes": 530,
     "individualFormYes": 95,
@@ -85,9 +85,9 @@
       "starwars": {
         "characters": 98,
         "forms": 8,
-        "yes": 178,
+        "yes": 179,
         "no": 153,
-        "needsReview": 1365
+        "needsReview": 1364
       },
       "dc": {
         "characters": 104,

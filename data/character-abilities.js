@@ -5,6 +5,9 @@
    Evidence is deliberately NOT shown in the pre-submission picker, because Campaign
    is intended to test the player's knowledge. */
 const CHARACTER_ABILITY_RECORDS_CURATED = {
+  "starwars:Captain Rex": [
+    {tag:"tech", tags:["gadgets"], kind:"customized clone armor and DC-17 blaster pistols", feat:"Rex personally integrates Phase II sections into the Phase I clone trooper armor he relies on in combat.", source:"https://www.starwars.com/news/cosplay-command-center-clone-wars", continuity:"Star Wars: The Clone Wars"},
+  ],
   "mcu:Jean Grey": [
     {"tag":"flight","tags":["natural-flight"],"kind":"telekinetic-self-flight","feat":"Jean Grey can lift and propel herself with her own telekinesis in established Marvel/X-Men canon.","source":"https://www.marvel.com/characters/phoenix-jean-grey","continuity":"Marvel Comics / established X-Men incarnation","limitation":"V1 roster eligibility ruling; not a claim that the newest MCU film demonstrates flight.","verification":"owner-ruling","ruling":"Owner requested Skyborne correction on 2026-11-28."},
   ],
@@ -3880,7 +3883,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Greef Karga": [],
     "Kuiil": [],
     "Migs Mayfeld": [],
-    "Captain Rex": [],
+    "Captain Rex": ["tech", "gadgets"],
     "Commander Cody": [],
     "Hunter": [],
     "Wrecker": [],

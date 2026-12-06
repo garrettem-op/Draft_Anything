@@ -33,3 +33,14 @@ test('eligibility follows the current wearer while draft history keeps the mantl
   })()`);
   assert.deepEqual(Array.from(decisions), [false,true,true]);
 });
+
+test('Tech Titans accepts every Ranger mantle and its active forms', () => {
+  const app = loadApp();
+  const blocked = app.run(`getCands('rangers').flatMap(base => [
+    ...(campaignAllowed(base,'tech') ? [] : [base.n]),
+    ...variantOptions(base).filter(form =>
+      !campaignFormEligibility(base,campaignProjectForm(base,form),'tech').allowed
+    ).map(form => form.name)
+  ])`);
+  assert.deepEqual(Array.from(blocked), []);
+});
