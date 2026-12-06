@@ -43,6 +43,7 @@
   "index.html": "f50a523101dcd4224749bc19a2a25b4a0a14703986a4955c5a9bf4a08605e640"
  },
  "diverged": {
+  "data/character-abilities.js": "Captain Rex has a sourced advanced-equipment grant for the Tech Titans campaign challenge.",
   "data/new-pool-traits.js": "Owner-approved Young Guns standard Link classification and explicit Power Girl exclusion.",
   "data/variant-form-research.js": "Owner-approved Ancient Hero Aspect armor eligibility with exact form identity and sources.",
   "data/after-action.js": "Battle report states Version 2 research proficiency and documented weaknesses (#695).",
