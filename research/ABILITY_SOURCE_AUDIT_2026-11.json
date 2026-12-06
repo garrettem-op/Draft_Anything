@@ -1,12 +1,12 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8936f2476654e60864e4c7e3ea1656d71d578f2155d4a60321fec3fdf31c87b6",
- "grants": 1253,
+ "indexDigest": "99247ffb6e85c1a48110b143eb09498250b793b691ea531a4d3682608a50eb9b",
+ "grants": 1254,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 831,
+  "credible": 832,
   "needs-review": 125,
   "investigate": 0,
   "unsourced": 263
@@ -14,7 +14,7 @@
  "checkedBy": {
   "owner": 24,
   "review": 46,
-  "automated": 920,
+  "automated": 921,
   "none": 263
  },
  "byPool": {
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 76,
+   "credible": 77,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 22
@@ -159,7 +159,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 61,
+   "credible": 62,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -206,6 +206,7 @@
   "unsourced": 0
  },
  "hosts": {
+  "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
   "community\t*.fandom.com": 438,
   "community\tvimeo.com": 1,
@@ -213,7 +214,6 @@
   "official\tin.portal-pokemon.com": 3,
   "official\tprimagames.com": 2,
   "community\ten.uesp.net": 2,
-  "official\tstarwars.com": 31,
   "dialogue\timsdb.com": 1,
   "dialogue\tsellingyourscreenplay.com": 1,
   "game-data\tpokemondb.net": 223,
@@ -12853,6 +12853,19 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/ig-88"
+  },
+  {
+   "id": "starwars:Captain Rex",
+   "pool": "starwars",
+   "character": "Captain Rex",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.starwars.com/news/cosplay-command-center-clone-wars"
   },
   {
    "id": "starwars:Tech",

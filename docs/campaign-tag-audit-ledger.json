@@ -777,8 +777,8 @@
   "totals": {
     "characters": 1204,
     "forms": 243,
-    "abilityGranted": 1253,
-    "abilityMissing": 13195,
+    "abilityGranted": 1254,
+    "abilityMissing": 13194,
     "traitGranted": 670,
     "traitRejected": 5,
     "traitUnreviewed": 4141,
@@ -31509,7 +31509,9 @@
       },
       "Captain Rex": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -31518,7 +31520,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
