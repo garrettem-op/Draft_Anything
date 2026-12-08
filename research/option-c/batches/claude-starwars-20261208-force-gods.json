@@ -1,0 +1,1194 @@
+{
+ "batchId": "Claude manual-research batch starwars-force-gods (10 new identities)",
+ "schemaVersion": 1,
+ "pool": "starwars",
+ "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-08",
+ "method": "Facts taken from fetched pages and search-result snippets (Wookieepedia, starwars.com, Wikipedia, ComicVine, GiantBomb, TV Tropes); claims a source did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+ "characters": [
+  {
+   "id": "starwars:Abeloth",
+   "continuity": "Star Wars Legends (Fate of the Jedi novel series)",
+   "summary": "Abeloth is a Legends dark side entity, an immortal being who can share her essence across bodies, possess victims and feed on fear. Sources describe her devastating Coruscant groundquakes, and that she was killed and later destroyed only after her Force essence was depleted.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "energy",
+     "magic"
+    ],
+    "techniques": [
+     "Force lightning",
+     "Telepathic manipulation",
+     "Possession and body-swapping",
+     "Tentacle attacks",
+     "Illusions"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Immortality from the Font of Power and Pool of Knowledge",
+     "Reforms after being cut or crushed",
+     "Spreads her essence across several bodies"
+    ]
+   },
+   "weaknesses": [
+    "Held in the Maw by Centerpoint and Sinkhole Stations until they were damaged",
+    "The Dagger of Mortis is described as the only weapon against her immortality",
+    "Her Force essence was depleted and she was destroyed in the Jedi Temple computer core battle"
+   ],
+   "depictions": [
+    {
+     "title": "Fate of the Jedi (Star Wars Legends novel series)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Needs fear and terror to heal and strengthen herself",
+    "Essence can be depleted"
+   ],
+   "sources": [
+    {
+     "url": "https://starwars.fandom.com/wiki/Abeloth",
+     "supports": "Her possession of several victims, groundquakes on Coruscant, illusions on Pydyr, tentacles and Force lightning, immortality, the Maw imprisonment, and how she was killed and destroyed."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Possessed Callista Ming, Akanah, Dyon Stadd, Lydea Pagorski and Senator Rokari Kem and was elected Galactic Alliance Chief of State.",
+     "citation": "Wookieepedia Abeloth page, Maw and Coruscant arcs",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    },
+    {
+     "claim": "Unleashed groundquakes on Coruscant that produced volcanoes and killed billions.",
+     "citation": "Wookieepedia Abeloth page, Coruscant arc",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    },
+    {
+     "claim": "Annihilated the Sith capital city after Grand Lord Darish Vol escaped her.",
+     "citation": "Wookieepedia Abeloth page",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    },
+    {
+     "claim": "Used illusions to make Pydyr appear plague-stricken and quarantined.",
+     "citation": "Wookieepedia Abeloth page, Pydyr arc",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    },
+    {
+     "claim": "Suspended Vestara Khai in the air, threw her into a cavern wall and struck her with Force lightning (Khai deflected it back).",
+     "citation": "Wookieepedia Abeloth page",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Luke Skywalker",
+     "result": "loss",
+     "citation": "Wookieepedia Abeloth page, Pydyr arc",
+     "note": "Luke cut her apart in her true form on Pydyr after she was crushed by a collapsing beam.",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    },
+    {
+     "opponent": "Saba Sebatyne",
+     "result": "loss",
+     "citation": "Wookieepedia Abeloth page, Jedi Temple computer core",
+     "note": "Her Force essence was depleted in that battle, which destroyed her.",
+     "depiction": "Fate of the Jedi (Star Wars Legends novel series)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Telepathic manipulation and possession.",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Uses Force lightning.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals herself by feeding on the fear of Pydyr's population.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals herself by feeding on the fear of Pydyr's population.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The page's text does not name the individual novels, so each feat is attributed to the Fate of the Jedi series as a whole.",
+    "No comic depiction was found; none is claimed.",
+    "Provisional: built from one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Abeloth is a Legends dark side entity, an immortal being who can share her essence across bodies, possess victims and feed on fear. Sources describe her devastating Coruscant groundquakes, and that she was killed and later destroyed only after her Force essence was depleted."
+  },
+  {
+   "id": "starwars:The Father",
+   "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc); Legends article treats the same events",
+   "summary": "The Father is the keeper of the balance on Mortis, father of the Son and the Daughter. Sources show him flinging both children with a wave of his hand and deflecting the Son's lightning while weakened, and he ends the Mortis conflict by impaling himself with the Dagger of Mortis.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Telekinetic throws"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Deflected the Son's Force lightning while weakened",
+     "Dagger of Mortis is the weapon that can kill a Force wielder"
+    ]
+   },
+   "weaknesses": [
+    "Aging and weakened by the end",
+    "Killed himself with the Dagger of Mortis to stop the Son",
+    "Overwhelmed by the Son's lightning even after deflecting it"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Can grow wings at will (per the cited fan summary of the series)"
+   ],
+   "limitations": [
+    "Tied to Mortis and to keeping the family in balance"
+   ],
+   "sources": [
+    {
+     "url": "https://starwars.com/databank/father",
+     "supports": "Official databank: the Father kept balance between the Daughter and the Son."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Mortis/Legends",
+     "supports": "The aging Father drew Anakin to Mortis to replace him; he later stabbed himself with the Dagger of Mortis to weaken the Son."
+    },
+    {
+     "url": "https://www.starwars.com/tv-shows/clone-wars/ghosts-of-mortis-episode-guide",
+     "supports": "The Father impales himself, preventing the Son from stealing his power; the Son is then run through by Anakin."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Father_(Mortis)",
+     "supports": "Wookieepedia article on the Father: wings, instant teleporting, Force push, memory purge."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Sent the Daughter and the Son flying with a wave of his hand during an argument.",
+     "citation": "The Clone Wars, Mortis arc (as described in a ComicVine respect thread; not independently verified)",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 1
+    },
+    {
+     "claim": "Impaled himself with the Dagger of Mortis, which stopped the Son from taking his power.",
+     "citation": "The Clone Wars, 'Ghosts of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 2
+    },
+    {
+     "claim": "Sprouted wings from his back and flew to his fighting children.",
+     "citation": "The Clone Wars, 'Overlords' / 'Altar of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 3
+    },
+    {
+     "claim": "Sent the Son and the Daughter flying out of a window with a Force push and purged Anakin's memories with a touch of one finger.",
+     "citation": "The Clone Wars, Mortis arc",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 3
+    },
+    {
+     "claim": "Teleported instantly while testing Anakin on Mortis.",
+     "citation": "The Clone Wars, 'Overlords'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Son",
+     "result": "loss",
+     "citation": "The Clone Wars, 'Ghosts of Mortis'",
+     "note": "The Son overpowered him and tried to steal his power; the Father ended the conflict by impaling himself.",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Moves the Son and Daughter with a gesture.",
+     "source": 1
+    },
+    {
+     "tag": "flight",
+     "claim": "Sprouts wings and flies.",
+     "source": 3
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleports instantly on Mortis.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "The wing and deflection details come only from a fan respect thread's screenshots, not an official page.",
+    "No sequel or comic depiction was found; none is claimed.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "The Father is the keeper of the balance on Mortis, father of the Son and the Daughter. Sources show him flinging both children with a wave of his hand and deflecting the Son's lightning while weakened, and he ends the Mortis conflict by impaling himself with the Dagger of Mortis."
+  },
+  {
+   "id": "starwars:The Son",
+   "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc); Legends article treats the same events",
+   "summary": "The Son is the dark side made flesh on Mortis. Official pages describe him as stronger with the dark side than his father, able to show Anakin visions of the future, and he is ultimately killed by Anakin after the Father weakens him.",
+   "offense": {
+    "domains": [
+     "energy",
+     "psychic"
+    ],
+    "techniques": [
+     "Force lightning (as listed in a fan respect thread)",
+     "Visions of the future",
+     "Overpowering the Father"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Dark side strength overpowered the Father",
+     "Dagger of Mortis can kill him"
+    ]
+   },
+   "weaknesses": [
+    "Lost his powers and immortality when the Father impaled himself",
+    "Killed by Anakin",
+    "Held in check by the Daughter and Father until they died"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Creature form on Mortis (per the cited pages)"
+   ],
+   "limitations": [
+    "Tied to Mortis; his plan to leave depended on a ship"
+   ],
+   "sources": [
+    {
+     "url": "https://www.starwars.com/databank/son",
+     "supports": "Official databank: embodiment of the dark side on Mortis, his death with the Daughter and Father."
+    },
+    {
+     "url": "https://breezewiki.discard.no/starwars/wiki/Son",
+     "supports": "Canon article: the Son's powers grew with the dark side and he overpowered the Father; he accidentally caused his sister's death."
+    },
+    {
+     "url": "https://www.starwars.com/tv-shows/clone-wars/ghosts-of-mortis-episode-guide",
+     "supports": "The Father impales himself and the weakened Son is run through by Anakin."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/wollfmyth209/blog/the-father-respect-thread/102162/",
+     "supports": "Fan thread noting the Father deflected the Son's lightning while weakened."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Son",
+     "supports": "Wookieepedia article on the Son: flight without his gargoyle form, red Force lightning on the Father, telekinesis and Force push, visions, teleportation-like movement."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered the Father using dark side strength and tried to kill him with the Dagger of Mortis.",
+     "citation": "The Clone Wars, Mortis arc",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 1
+    },
+    {
+     "claim": "Showed Anakin Skywalker visions of his future.",
+     "citation": "The Clone Wars, 'Altar of Mortis' / 'Ghosts of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 1
+    },
+    {
+     "claim": "Used red Force lightning on his Father.",
+     "citation": "The Clone Wars, 'Altar of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 4
+    },
+    {
+     "claim": "Appeared and disappeared at will, entering secured structures and starships unnoticed (wiki calls it teleportation-like).",
+     "citation": "The Clone Wars, 'Altar of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 4
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Anakin Skywalker",
+     "result": "loss",
+     "citation": "The Clone Wars, 'Ghosts of Mortis'",
+     "note": "Run through by Anakin after the Father's sacrifice weakened him.",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Shows visions of the future.",
+     "source": 1
+    },
+    {
+     "tag": "flight",
+     "claim": "Flies without his gargoyle form.",
+     "source": 4
+    },
+    {
+     "tag": "electric",
+     "claim": "Red Force lightning on the Father.",
+     "source": 4
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleportation-like movement; needs review.",
+     "source": 4
+    }
+   ],
+   "unknowns": [
+    "No sequel or comic depiction was found; none is claimed.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "The Son is the dark side made flesh on Mortis. Official pages describe him as stronger with the dark side than his father, able to show Anakin visions of the future, and he is ultimately killed by Anakin after the Father weakens him."
+  },
+  {
+   "id": "starwars:The Daughter",
+   "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc); Legends article treats the same events",
+   "summary": "The Daughter is the light side made flesh on Mortis. She keeps the Son in check, leads Obi-Wan to the Altar of Mortis, sacrifices herself to save the Father, and uses her last energy to revive Ahsoka Tano through the Chosen One.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "energy"
+    ],
+    "techniques": [
+     "Force manipulation",
+     "Guiding visitors to the Dagger of Mortis"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Dagger of Mortis can kill her (it killed her)"
+    ]
+   },
+   "weaknesses": [
+    "Killed by the dagger meant for the Father",
+    "Her death strengthened the Sith influence on Mortis"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Creature form on Mortis (per the cited pages)"
+   ],
+   "limitations": [
+    "Tied to Mortis; her power is spent sacrificing herself"
+   ],
+   "sources": [
+    {
+     "url": "https://starwars.com/databank/daughter",
+     "supports": "Official databank: a Force-wielder aligned with the light side."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Mortis/Legends",
+     "supports": "She sacrificed herself to save the Father and spent her last energy reviving Ahsoka Tano."
+    },
+    {
+     "url": "https://starwars.com/explore/the-clone-wars/ep316",
+     "supports": "The Son steals the weapon and the Daughter places herself in front of the blade."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Daughter",
+     "supports": "Wookieepedia article on the Daughter: griffin-form flight, telekinesis and Force push, life transfer to Ahsoka."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Sacrificed herself by stepping in front of the Dagger of Mortis to save the Father.",
+     "citation": "The Clone Wars, 'Ghosts of Mortis'",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 2
+    },
+    {
+     "claim": "Spent the last of her energy to revive Ahsoka Tano through the Chosen One.",
+     "citation": "The Clone Wars, Mortis arc",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 1
+    },
+    {
+     "claim": "Lifted her brother into the air and held him in place; a Force push knocked the Son out of his gargoyle form.",
+     "citation": "The Clone Wars, Mortis arc",
+     "depiction": "Star Wars: The Clone Wars, Mortis arc (2010)",
+     "source": 3
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Revived Ahsoka Tano using her remaining energy.",
+     "source": 1
+    },
+    {
+     "tag": "flight",
+     "claim": "Flies in her griffin form.",
+     "source": 3
+    },
+    {
+     "tag": "psychic",
+     "claim": "Telekinesis and Force push.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "No combat victory is documented in the cited pages.",
+    "No sequel or comic depiction was found; none is claimed.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "The Daughter is the light side made flesh on Mortis. She keeps the Son in check, leads Obi-Wan to the Altar of Mortis, sacrifices herself to save the Father, and uses her last energy to revive Ahsoka Tano through the Chosen One."
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)",
+   "summary": "Revan is a Jedi Knight who became a hero in the Mandalorian Wars, fell to the dark side as Darth Revan and built a Sith empire on the Star Forge, and later returned to the light. Sources call him one of the most powerful Force users of all time and credit his military and battlefield record.",
+   "offense": {
+    "domains": [
+     "physical",
+     "psychic",
+     "energy"
+    ],
+    "techniques": [
+     "Force powers of both the light and dark side (individual powers not enumerated from a source)",
+     "Lightsaber combat",
+     "Force lightning",
+     "Force storm"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Not established by the cited sources"
+    ]
+   },
+   "weaknesses": [
+    "Lost his memory after Malak's betrayal",
+    "Malak broke from the Emperor's control and turned on him",
+    "Left without memories of his past by the betrayal"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: Knights of the Old Republic (2003)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars: Knights of the Old Republic II (2004)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: The Old Republic (2011) and Shadow of Revan (2014)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: The Old Republic: Revan (2011 novel)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: Knights of the Old Republic (Dark Horse comic, 2006-2010)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Which Force powers he uses in each game is not enumerated here."
+   ],
+   "sources": [
+    {
+     "url": "https://comicvine.gamespot.com/revan/4005-46930/",
+     "supports": "Revan across KOTOR, KOTOR II, the novel and The Old Republic; described as among the most powerful Force users."
+    },
+    {
+     "url": "https://www.giantbomb.com/wd/3005-959/",
+     "supports": "Revan was a Jedi hero of the Mandalorian wars who turned to the dark side and began the Jedi Civil War."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Battle_of_Rakata_Prime",
+     "supports": "Revan defeated Malak in a lightsaber duel on the Star Forge and prevented Malak siphoning Jedi Force-energy."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Revan",
+     "supports": "Community profile: seen as the strongest living Force user of the Jedi Civil War era, telekinesis, healing, drain, lightning to Force storm."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Became a hero of the Mandalorian Wars as a Jedi Knight.",
+     "citation": "Knights of the Old Republic backstory",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 1
+    },
+    {
+     "claim": "Built a Sith empire and a massive fleet with the Star Forge, beginning the Jedi Civil War.",
+     "citation": "Knights of the Old Republic backstory",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 1
+    },
+    {
+     "claim": "Appears as the main antagonist of the Shadow of Revan expansion.",
+     "citation": "The Old Republic: Shadow of Revan",
+     "depiction": "Star Wars: The Old Republic (2011) and Shadow of Revan (2014)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Darth Malak in a lightsaber duel on the Star Forge and stopped Malak siphoning the Force-energy of dead Jedi.",
+     "citation": "Knights of the Old Republic",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 2
+    },
+    {
+     "claim": "Used Force lightning lethal enough to reach Force storm level against groups (community wiki profile).",
+     "citation": "Heroes Wiki: Revan",
+     "depiction": "Star Wars: Knights of the Old Republic II (2004)",
+     "source": 3
+    },
+    {
+     "claim": "Seen by Jedi and Sith alike as the strongest living Force user of the Jedi Civil War (community wiki profile).",
+     "citation": "Heroes Wiki: Revan",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Darth Malak",
+     "result": "loss",
+     "citation": "Knights of the Old Republic backstory",
+     "note": "Malak betrayed him and he was left without his memories.",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Roster entry blends Jedi and Sith Revan; no separate Jedi-form record is made.",
+    "No individual duel feats were verified from pages; only backstory and power lists.",
+    "Provisional: built from search snippets and ComicVine, not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Revan is a Jedi Knight who became a hero in the Mandalorian Wars, fell to the dark side as Darth Revan and built a Sith empire on the Star Forge, and later returned to the light. Sources call him one of the most powerful Force users of all time and credit his military and battlefield record."
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "continuity": "Star Wars Legends (Darth Bane novel trilogy); only a few later canon references",
+   "summary": "Darth Bane is the Dark Lord of the Sith who ended the Sith infighting by creating the Rule of Two and training Darth Zannah. Novels describe his Force lightning, the orbalisks that protected him, and his decline from age and dark side use before Zannah defeated him.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "psychic"
+    ],
+    "techniques": [
+     "Force lightning",
+     "Lightsaber combat",
+     "Force deflection",
+     "Beast control"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Orbalisk armor (Rule of Two), not fully protective against five force pikes",
+     "Force deflection"
+    ]
+   },
+   "weaknesses": [
+    "Orbalisks could not fully protect him from five force pikes",
+    "Age and dark side use weakened him by Dynasty of Evil",
+    "Killed by his apprentice Darth Zannah in a fair fight"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: Darth Bane: Path of Destruction (2006)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars: Darth Bane: Rule of Two (2007)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: Darth Bane: Dynasty of Evil (2009)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: Jedi vs. Sith (2001 comic)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Health declined with age and lifelong use of the dark side"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Darth_Bane",
+     "supports": "Appearances: Jedi vs. Sith, the three Darth Bane novels, Rule of Two, apprentice Rain who became Darth Zannah."
+    },
+    {
+     "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarthBane",
+     "supports": "Orbalisks, five force pikes, Force lightning near-death scenes in Rule of Two."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsRiseOfTheEmpireEraSith",
+     "supports": "Bane's age and injury by Dynasty of Evil."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/nephthys17/forums/",
+     "supports": "Forum thread: Bane and other Sith conduct a ritual Force storm that destroys the Jedi and their forest hideout (not the Thought Bomb)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Created the Rule of Two so only two Sith exist at once, and took Darth Zannah as apprentice.",
+     "citation": "Darth Bane: Rule of Two",
+     "depiction": "Star Wars: Darth Bane: Rule of Two (2007)",
+     "source": 0
+    },
+    {
+     "claim": "Survived an attack by five force pikes using orbalisk protection, though not unharmed.",
+     "citation": "Darth Bane: Rule of Two",
+     "depiction": "Star Wars: Darth Bane: Rule of Two (2007)",
+     "source": 1
+    },
+    {
+     "claim": "Joined other Sith in a ritual Force storm that rolled over the forest hideout of the Jedi (per a community forum thread).",
+     "citation": "Comic Vine forum",
+     "depiction": "Star Wars: Darth Bane: Path of Destruction (2006)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Darth Zannah",
+     "result": "loss",
+     "citation": "Darth Bane: Dynasty of Evil",
+     "note": "His apprentice defeated him; the cited page notes he was already declining.",
+     "depiction": "Star Wars: Darth Bane: Dynasty of Evil (2009)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Force lightning appears in Rule of Two.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Specific duel results vs named Jedi are not verified from pages.",
+    "Provisional: built from search snippets; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Darth Bane is the Dark Lord of the Sith who ended the Sith infighting by creating the Rule of Two and training Darth Zannah. Novels describe his Force lightning, the orbalisks that protected him, and his decline from age and dark side use before Zannah defeated him."
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "continuity": "Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)",
+   "summary": "Darth Plagueis the Wise is the Sith Lord Palpatine describes in Revenge of the Sith as able to use the Force to influence the midi-chlorians, create life and keep others from dying. His apprentice killed him in his sleep.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "magic",
+     "energy"
+    ],
+    "techniques": [
+     "Force manipulation of midi-chlorians (as told by Palpatine)",
+     "Dark side control over life and death (as told)",
+     "Force wave",
+     "Force lightning",
+     "Telekinetic strangulation"
+    ],
+    "range": "Not established"
+   },
+   "defense": {
+    "mechanisms": [
+     "Claimed power to keep others from dying (as told); not shown to protect himself"
+    ]
+   },
+   "weaknesses": [
+    "Killed in his sleep by his apprentice Darth Sidious",
+    "The tale says he could save others from death but not himself"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: Episode III - Revenge of the Sith (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "On screen he appears only as a story told by Palpatine."
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.com/wiki/Vidar_Kim",
+     "supports": "Plagueis mentioned in Revenge of the Sith; ability to cheat death and create life; killed by Palpatine; novel details."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)",
+     "supports": "Quote of Palpatine's tale and the novel's account of his command over life and death."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends",
+     "supports": "Legends feats: killed Tenebrous, won duel with Venamis, resurrected Venamis repeatedly, Force wave atomizing six assailants, lightning from absorbed blaster bolts, Force bellow."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Described as influencing the midi-chlorians to create life and keep loved ones from dying.",
+     "citation": "Revenge of the Sith, opera scene (told by Palpatine)",
+     "depiction": "Star Wars: Episode III - Revenge of the Sith (2005)",
+     "source": 1
+    },
+    {
+     "claim": "Atomized six assailants with a Force wave at the Canted Circle attack and hit a few more.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Collapsed a cave ceiling on his master Darth Tenebrous with the Force and killed him.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Repeatedly killed and resurrected Venamis in 42 BBY; could hold death off at a distance and regenerate damaged or aged body parts.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Absorbed blaster bolts and redirected them as Force lightning.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Darth Sidious",
+     "result": "loss",
+     "citation": "Revenge of the Sith; Darth Plagueis novel",
+     "note": "Murdered in his sleep by his apprentice.",
+     "depiction": "Star Wars: Episode III - Revenge of the Sith (2005)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "No combat feats are documented in the cited sources; the power over life and death is a story told in-universe.",
+    "No comic depiction was found; none is claimed.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Darth Plagueis the Wise is the Sith Lord Palpatine describes in Revenge of the Sith as able to use the Force to influence the midi-chlorians, create life and keep others from dying. His apprentice killed him in his sleep."
+  },
+  {
+   "id": "starwars:Darth Nihilus",
+   "continuity": "Star Wars Legends (Knights of the Old Republic II and related Star Wars Tales comic)",
+   "summary": "Darth Nihilus is the Lord of Hunger, a wound in the Force who drained the life of the Miraluka colony world Katarr. Sources credit him with vast telekinesis, holding his ship the Ravager together, and Force drain; he was killed by the Exile.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "energy"
+    ],
+    "techniques": [
+     "Force drain",
+     "Telekinesis",
+     "Lightsaber (rarely shown)"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Feeds on the Force to sustain himself",
+     "Wound in the Force"
+    ]
+   },
+   "weaknesses": [
+    "Dependent on draining Force energy to survive",
+    "Killed by the Jedi Exile and Mandalorians"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: Knights of the Old Republic II - The Sith Lords (2004)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars Tales #24 (Dark Horse comic)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Telekinetically held together his ship, the Ravager"
+   ],
+   "limitations": [
+    "Must continue to drain Force energy"
+   ],
+   "sources": [
+    {
+     "url": "https://www.comicvine.gamespot.com/darth-nihilus/4005-47874/",
+     "supports": "Nihilus drained Katarr, lasted a year after, and held the Ravager together with telekinesis."
+    },
+    {
+     "url": "https://www.looper.com/1552052/star-wars-who-is-darth-nihilus-what-happened",
+     "supports": "First appeared in KOTOR II; Star Wars Tales #24 shows the attack on Katarr."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/forums/darth-nihilus-146644/force-misconceptions-force-drain-kotor-ii-1828641/",
+     "supports": "Force drain as depicted in KOTOR II."
+    },
+    {
+     "url": "https://www.sideshow.com/blog/star-wars-legends-figures-and-lore",
+     "supports": "Nihilus was slain by the exiled Jedi Meetra Surik and a group of Mandalorians."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Drained all life from the Miraluka colony world Katarr, leaving only Visas Marr alive.",
+     "citation": "Knights of the Old Republic II; Star Wars Tales #24",
+     "depiction": "Star Wars: Knights of the Old Republic II - The Sith Lords (2004)",
+     "source": 0
+    },
+    {
+     "claim": "Held his ship the Ravager together with vast telekinetic ability.",
+     "citation": "Knights of the Old Republic II",
+     "depiction": "Star Wars: Knights of the Old Republic II - The Sith Lords (2004)",
+     "source": 0
+    },
+    {
+     "claim": "Shown attacking Katarr in the Star Wars Tales #24 comic.",
+     "citation": "Star Wars Tales #24",
+     "depiction": "Star Wars Tales #24 (Dark Horse comic)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Meetra Surik (the Exile)",
+     "result": "loss",
+     "citation": "Knights of the Old Republic II",
+     "note": "Killed by the Exile and Mandalorians.",
+     "depiction": "Star Wars: Knights of the Old Republic II - The Sith Lords (2004)",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Vast telekinetic ability holds his ship together.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Only the cited snippets were read; the Wookieepedia page could not be fetched.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Darth Nihilus is the Lord of Hunger, a wound in the Force who drained the life of the Miraluka colony world Katarr. Sources credit him with vast telekinesis, holding his ship the Ravager together, and Force drain; he was killed by the Exile."
+  },
+  {
+   "id": "starwars:Exar Kun",
+   "continuity": "Star Wars Legends (Tales of the Jedi comics, Jedi Search/Dark Apprentice novels)",
+   "summary": "Exar Kun is a fallen Jedi who became a Dark Lord of the Sith, enslaved the Massassi and waged the Great Sith War. He destroyed the spirit of his own teacher Freedon Nadd with a Force blast, and thousands of years later his spirit returned to attack Luke Skywalker's students on Yavin 4.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "magic",
+     "physical"
+    ],
+    "techniques": [
+     "Force blast",
+     "Sith sorcery",
+     "Lightsaber combat",
+     "Spirit attacks on Yavin 4 after death"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Sith amulet boosted his power",
+     "Not established by the cited sources"
+    ]
+   },
+   "weaknesses": [
+    "Fought by a Jedi armada during the Great Sith War",
+    "His spirit was destroyed when light and dark energy collided at the Massassi temples"
+   ],
+   "depictions": [
+    {
+     "title": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars: Jedi Search / Dark Apprentice (novels)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Star Wars: Knights of the Old Republic II - The Sith Lords (2004), references",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "After death only his spirit remained, tied to Yavin 4"
+   ],
+   "sources": [
+    {
+     "url": "https://starwars.fandom.com/wiki/Exar_Kun/Legends",
+     "supports": "Exar Kun as a fallen Jedi who became Dark Lord of the Sith and waged a war on the Republic and Jedi."
+    },
+    {
+     "url": "https://starwars.archivum.wiki/article/freedon_nadd",
+     "supports": "Kun mortally wounded Freedon Nadd's spirit with a Force blast, his power enhanced by a Sith amulet."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/app.php/exar-kun/4005-48780/",
+     "supports": "His spirit returned to attack Luke Skywalker's students on Yavin 4."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Mortally wounded the spirit of Freedon Nadd with a burst of Force energy, powered by a Sith amulet.",
+     "citation": "Tales of the Jedi: Dark Lords of the Sith",
+     "depiction": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "source": 1
+    },
+    {
+     "claim": "Set up a Sith empire on Yavin 4, enslaved the Massassi and went to war with Ulic Qel-Droma.",
+     "citation": "Tales of the Jedi: Dark Lords of the Sith",
+     "depiction": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "source": 0
+    },
+    {
+     "claim": "His spirit returned thousands of years later to attack students at Luke Skywalker's Yavin 4 praxeum.",
+     "citation": "Dark Apprentice",
+     "depiction": "Star Wars: Jedi Search / Dark Apprentice (novels)",
+     "source": 2
+    },
+    {
+     "claim": "Pulled his lightsaber to his hand, tore the Dark Holocron from Odan-Urr's grasp and dominated Chancellor Sidrona's mind.",
+     "citation": "Tales of the Jedi: The Sith War",
+     "depiction": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "source": 0
+    },
+    {
+     "claim": "Used Sith magic to freeze the Senate onlookers and Sith alchemy to create terentateks and battle hydras.",
+     "citation": "Tales of the Jedi: The Sith War #3 and Dark Lords of the Sith #5",
+     "depiction": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Freedon Nadd (spirit)",
+     "result": "win",
+     "citation": "Tales of the Jedi: Dark Lords of the Sith",
+     "note": "Kun betrayed his teacher and wounded the Sith spirit.",
+     "depiction": "Tales of the Jedi: Dark Lords of the Sith and The Sith War (Dark Horse comics)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Force blast and spirit possession.",
+     "source": 1
+    },
+    {
+     "tag": "magic",
+     "claim": "Sith sorcery and alchemy.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Details of his duels with Ulic Qel-Droma and the Jedi Neti were not read from a page.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Exar Kun is a fallen Jedi who became a Dark Lord of the Sith, enslaved the Massassi and waged the Great Sith War. He destroyed the spirit of his own teacher Freedon Nadd with a Force blast, and thousands of years later his spirit returned to attack Luke Skywalker's students on Yavin 4."
+  },
+  {
+   "id": "starwars:Starkiller",
+   "continuity": "Star Wars Legends (The Force Unleashed games, novel and comics)",
+   "summary": "Starkiller, born Galen Marek, is Darth Vader's secret apprentice from The Force Unleashed. Sources credit him with pulling a Star Destroyer out of orbit using the Force, Force lightning, defeating notable Jedi and Sith, and a final Force explosion on the Emperor's tower.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "psychic"
+    ],
+    "techniques": [
+     "Force lightning",
+     "Telekinesis",
+     "Lightsaber combat",
+     "Force explosion"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Not established by the cited sources"
+    ]
+   },
+   "weaknesses": [
+    "Died on the Death Star after the final Force explosion",
+    "Manipulated by Vader and Palpatine"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars: The Force Unleashed II (2010)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Not established by the cited sources"
+   ],
+   "sources": [
+    {
+     "url": "https://www.giantbomb.com/starkiller/3005-1564/",
+     "supports": "Starkiller brought down a Star Destroyer using the Force; secret apprentice of Vader."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Galen_Marek?so=search",
+     "supports": "Galen Marek, born strong in the Force; abducted by Vader after reflexive telekinesis."
+    },
+    {
+     "url": "https://giantbomb.com/wiki/Characters/Starkiller",
+     "supports": "Unleashed all the Force lightning in his body in a massive explosion that leveled the Emperor's tower."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Galen_Marek",
+     "supports": "Wookieepedia article on Galen Marek: telekinesis duel with Rahm Kota, Force lightning on a rancor and on Palpatine's lightning, skilled pilot."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Pulled a Star Destroyer out of the sky with the Force.",
+     "citation": "The Force Unleashed",
+     "depiction": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "source": 0
+    },
+    {
+     "claim": "Unleashed all his Force lightning in an explosion that leveled the Emperor's tower.",
+     "citation": "The Force Unleashed, Emperor's tower",
+     "depiction": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "source": 2
+    },
+    {
+     "claim": "Killed a rancor with a bolt of Force lightning and redirected Palpatine's lightning back at him on the Death Star.",
+     "citation": "The Force Unleashed",
+     "depiction": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "source": 3
+    },
+    {
+     "claim": "Force-choked enemies and hurled debris and furniture in the duel with Rahm Kota.",
+     "citation": "The Force Unleashed",
+     "depiction": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Darth Vader",
+     "result": "loss",
+     "citation": "The Force Unleashed",
+     "note": "Vader and the Emperor survived the explosion; Galen died.",
+     "depiction": "Star Wars: The Force Unleashed (2008 video game, novel and comic)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Reflexive telekinesis as a child and pulling a Star Destroyer.",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Force lightning.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The Force Unleashed II features a clone, who is a separate identity not recorded here.",
+    "Provisional: not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "earlierSummary": "Starkiller, born Galen Marek, is Darth Vader's secret apprentice from The Force Unleashed. Sources credit him with pulling a Star Destroyer out of orbit using the Force, Force lightning, defeating notable Jedi and Sith, and a final Force explosion on the Emperor's tower."
+  }
+ ]
+}

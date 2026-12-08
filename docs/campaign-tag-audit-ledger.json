@@ -775,13 +775,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1204,
+    "characters": 1214,
     "forms": 243,
-    "abilityGranted": 1254,
-    "abilityMissing": 13194,
-    "traitGranted": 670,
+    "abilityGranted": 1274,
+    "abilityMissing": 13294,
+    "traitGranted": 672,
     "traitRejected": 5,
-    "traitUnreviewed": 4141,
+    "traitUnreviewed": 4179,
     "formTagsPending": 3888
   },
   "byPool": {
@@ -32087,6 +32087,358 @@
             "fire",
             "ice",
             "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Abeloth": {
+        "abilities": {
+          "granted": [
+            "psychic",
+            "electric",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Father": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "teleport"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Son": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "electric",
+            "teleport"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "tech",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Daughter": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darth Revan": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darth Bane": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darth Plagueis": {
+        "abilities": {
+          "granted": [
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darth Nihilus": {
+        "abilities": {
+          "granted": [
+            "psychic"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Exar Kun": {
+        "abilities": {
+          "granted": [
+            "magic",
+            "psychic"
+          ],
+          "notGranted": [
+            "flight",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Starkiller": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "electric"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
             "tech",
             "stealth",
             "teleport",

@@ -1113,6 +1113,11 @@
   "pokemon:Zubat": {
    "tier": 1
   },
+  "starwars:Abeloth": {
+   "tier": 4,
+   "domain": "psychic",
+   "feat": 1
+  },
   "starwars:Anakin Skywalker": {
    "tier": 3
   },
@@ -1127,12 +1132,40 @@
   "starwars:Chopper": {
    "tier": 1
   },
+  "starwars:Darth Bane": {
+   "tier": 3,
+   "domain": "energy",
+   "move": "Force lightning",
+   "feat": 2
+  },
   "starwars:Darth Maul": {
    "tier": 3
+  },
+  "starwars:Darth Nihilus": {
+   "tier": 3,
+   "feat": 0
+  },
+  "starwars:Darth Plagueis": {
+   "tier": 4,
+   "domain": "psychic",
+   "move": "Force wave",
+   "feat": 1
+  },
+  "starwars:Darth Revan": {
+   "tier": 3,
+   "domain": "energy",
+   "move": "Force storm",
+   "feat": 4
   },
   "starwars:Emperor Palpatine|Clone Emperor Palpatine": {
    "tier": 4,
    "domain": "magic"
+  },
+  "starwars:Exar Kun": {
+   "tier": 3,
+   "domain": "magic",
+   "move": "Sith sorcery",
+   "feat": 4
   },
   "starwars:Jango Fett": {
    "tier": 1
@@ -1166,11 +1199,29 @@
    "tier": 3,
    "feat": 1
   },
+  "starwars:Starkiller": {
+   "tier": 3,
+   "move": "Telekinesis",
+   "feat": 0,
+   "domain": "psychic"
+  },
   "starwars:Supreme Leader Snoke": {
    "tier": 3
   },
+  "starwars:The Daughter": {
+   "tier": 4,
+   "feat": 1
+  },
+  "starwars:The Father": {
+   "tier": 4,
+   "feat": 3
+  },
   "starwars:The Mandalorian": {
    "tier": 1
+  },
+  "starwars:The Son": {
+   "tier": 4,
+   "feat": 0
   },
   "toons:Aang": {
    "tier": 3,
@@ -2167,21 +2218,9 @@
    "level": "expert",
    "technique": "elven sword combat with Hadhafang"
   },
-  "lotr:Éomer": {
-   "level": "master",
-   "technique": "mounted spear charge"
-  },
-  "lotr:Éowyn": {
-   "level": "expert",
-   "technique": "sword and shield combat"
-  },
   "lotr:Faramir": {
    "level": "expert",
    "technique": "Swordsmanship with a sword of Gondor"
-  },
-  "lotr:Fëanor": {
-   "level": "master",
-   "technique": "Swordsmanship with his own blade"
   },
   "lotr:Fingolfin": {
    "level": "master",
@@ -2190,6 +2229,10 @@
   "lotr:Finrod Felagund": {
    "level": "expert",
    "technique": "Swordsmanship"
+  },
+  "lotr:Fëanor": {
+   "level": "master",
+   "technique": "Swordsmanship with his own blade"
   },
   "lotr:Gandalf": {
    "level": "expert",
@@ -2207,13 +2250,13 @@
    "level": "master",
    "technique": "Dwarf axe-fighter, valiant at Helm's Deep"
   },
-  "lotr:Glóin": {
-   "level": "expert",
-   "technique": "Dwarven axe fighting"
-  },
   "lotr:Glorfindel": {
    "level": "master",
    "technique": "Elven blade mastery"
+  },
+  "lotr:Glóin": {
+   "level": "expert",
+   "technique": "Dwarven axe fighting"
   },
   "lotr:Gothmog (Lord of Balrogs)": {
    "level": "expert",
@@ -2247,10 +2290,6 @@
    "level": "master",
    "technique": "Mastery of bow, spear, and hunting hounds"
   },
-  "lotr:Théoden": {
-   "level": "expert",
-   "technique": "Mounted sword charge"
-  },
   "lotr:Thingol": {
    "level": "expert",
    "technique": "Aranrúth sword combat"
@@ -2262,6 +2301,10 @@
   "lotr:Thranduil": {
    "level": "expert",
    "technique": "Elven swordplay"
+  },
+  "lotr:Théoden": {
+   "level": "expert",
+   "technique": "Mounted sword charge"
   },
   "lotr:Tulkas": {
    "level": "master",
@@ -2282,6 +2325,14 @@
   "lotr:Witch-king of Angmar": {
    "level": "expert",
    "technique": "Morgul-blade strike"
+  },
+  "lotr:Éomer": {
+   "level": "master",
+   "technique": "mounted spear charge"
+  },
+  "lotr:Éowyn": {
+   "level": "expert",
+   "technique": "sword and shield combat"
   },
   "mcu:Attuma": {
    "level": "expert",
@@ -2643,9 +2694,17 @@
    "level": "expert",
    "technique": "Sniper rifle long-range elimination"
   },
+  "starwars:Darth Bane": {
+   "level": "expert",
+   "technique": "Lightsaber combat"
+  },
   "starwars:Darth Maul": {
    "level": "master",
    "technique": "Double-bladed lightsaber combat"
+  },
+  "starwars:Darth Revan": {
+   "level": "expert",
+   "technique": "Lightsaber combat"
   },
   "starwars:Darth Vader": {
    "level": "master",
@@ -2657,6 +2716,10 @@
   },
   "starwars:Emperor Palpatine": {
    "level": "master",
+   "technique": "Lightsaber combat"
+  },
+  "starwars:Exar Kun": {
+   "level": "expert",
    "technique": "Lightsaber combat"
   },
   "starwars:Fennec Shand": {
@@ -2730,6 +2793,10 @@
   "starwars:Sabine Wren": {
    "level": "expert",
    "technique": "Blaster pistol and rifle marksmanship"
+  },
+  "starwars:Starkiller": {
+   "level": "expert",
+   "technique": "Lightsaber combat"
   },
   "starwars:The Mandalorian": {
    "level": "expert",
@@ -2859,6 +2926,12 @@
   "pokemon:Staryu": "Read on review: the wording names no fighting or weapon skill of this character.",
   "pokemon:Tentacool": "Read on review: the wording names no fighting or weapon skill of this character.",
   "pokemon:Wartortle": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "starwars:Abeloth": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
+  "starwars:Darth Nihilus": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
+  "starwars:Darth Plagueis": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
+  "starwars:The Daughter": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
+  "starwars:The Father": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
+  "starwars:The Son": "Read on review: the sources document Force power, not a fighting or weapon skill of this character.",
   "toons:Bart Simpson": "Read on review: the wording names no fighting or weapon skill of this character.",
   "toons:Beast": "Read on review: the wording names no fighting or weapon skill of this character.",
   "toons:Dexter": "Read on review: the wording names no fighting or weapon skill of this character.",
