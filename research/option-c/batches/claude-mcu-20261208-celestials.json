@@ -1,0 +1,959 @@
+{
+ "batchId": "Claude manual-research batch mcu-celestials-20261208",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude",
+ "method": "Marvel Fandom, Classic Marvel Forever, Marvel Codex, Wikipedia and Comic Vine pages opened during research; every feat names its depiction.",
+ "characters": [
+  {
+   "id": "mcu:Arishem the Judge",
+   "continuity": "Marvel Cinematic Universe (Eternals) and Marvel Comics (Eternals, Fourth Host)",
+   "summary": "Arishem is the Celestial who judges whether a planet lives or dies. In the comics he leads all four Celestial Hosts on Earth and outranks nearly every other Celestial; in Eternals he is the Prime Celestial who set off the Emergence and abducted the surviving Eternals.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Celestial judgment",
+     "Dimensional portal sealing",
+     "Creation of beings from cosmic energy"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Each Fourth Host Celestial withstood a full attack by the combined Eternals and Asgardians"
+    ]
+   },
+   "weaknesses": [
+    "No fight against a named opponent is documented in the cited pages",
+    "In the film, Sersi and the Eternals stopped Tiamut before he could finish the Emergence"
+   ],
+   "depictions": [
+    {
+     "title": "Eternals (2021 film)",
+     "kind": "source"
+    },
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Arishem_the_Judge",
+     "supports": "First appears in The Eternals #2 (1976); leads all four Celestial Hosts on Earth; the film version is the Prime Celestial credited with creating the first Sun."
+    },
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Landing-party head of the Fourth Host who holds the formula deciding if a race lives or dies and sealed dimensional portals to the godly realms; each Fourth Host member withstood the Eternals and Asgardians."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Celestials",
+     "supports": "In the MCU he sets off the Emergence, judges Earth, and abducts the remaining Eternals when Sersi stops Tiamut."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Led all four Celestial Hosts on Earth and decreed humanity worthy of survival in the Fourth Host.",
+     "citation": "Wikipedia: Arishem the Judge",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Held the formula that decides whether a race lives or dies, and sealed dimensional portals to the godly realms during the Fourth Host.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    },
+    {
+     "claim": "Withstood, with the rest of the Fourth Host, a full frontal attack by the combined Eternals and Asgardians.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    },
+    {
+     "claim": "Set off the Emergence and judged Earth, then abducted the remaining Eternals after Sersi stopped Tiamut.",
+     "citation": "Eternals (2021)",
+     "depiction": "Eternals (2021 film)",
+     "source": 2
+    },
+    {
+     "claim": "Is credited in the film with creating the first Sun and bringing light to the universe.",
+     "citation": "Wikipedia: Arishem the Judge",
+     "depiction": "Eternals (2021 film)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "The One Above All, who leads the Fourth Host, is not rostered; Arishem is the Celestial the cited pages show acting.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "continuity": "Marvel Cinematic Universe (Eternals) and Marvel Comics (the Dreaming Celestial)",
+   "summary": "Tiamut is the Celestial whose birth would destroy Earth. In the comics the Dreaming Celestial was framed by Arishem, fought him and was buried near San Francisco; in Eternals Tiamut grows inside Earth until Sersi turns it to stone.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Celestial Emergence",
+     "Language that drives listeners insane"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Planet-sized body"
+    ]
+   },
+   "weaknesses": [
+    "Sersi turned the film Tiamut to stone with the Uni-Mind",
+    "The comic Tiamut was buried and later left the plane with the Fulcrum"
+   ],
+   "depictions": [
+    {
+     "title": "Eternals (2021 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics: the Dreaming Celestial storyline",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Celestials",
+     "supports": "Comic Tiamut, the Dreaming Celestial, fought Arishem in the Second Host era and was buried near San Francisco; later became a Golden Celestial; the MCU one grows inside Earth and is turned to stone by Sersi."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Arishem framed the Dreaming Celestial as a traitor during the Second Host."
+    },
+    {
+     "url": "https://marvelcodex.com/_export/xhtml/the_celestials",
+     "supports": "The comic Tiamut is a renegade imprisoned beneath Earth whose awakening threatened the planet."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Arishem in the Second Host era and was buried near San Francisco.",
+     "citation": "Marvel Wiki: Celestials",
+     "depiction": "Marvel Comics: the Dreaming Celestial storyline",
+     "source": 0
+    },
+    {
+     "claim": "Its Celestial language is said to drive listeners insane.",
+     "citation": "Marvel Wiki: Celestials",
+     "depiction": "Marvel Comics: the Dreaming Celestial storyline",
+     "source": 0
+    },
+    {
+     "claim": "Grew inside Earth toward the Emergence that would have destroyed the planet.",
+     "citation": "Eternals (2021)",
+     "depiction": "Eternals (2021 film)",
+     "source": 0
+    },
+    {
+     "claim": "Was turned to stone by Sersi and joined the Uni-Mind.",
+     "citation": "Eternals (2021)",
+     "depiction": "Eternals (2021 film)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "Host membership is not stated in the cited pages.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "continuity": "Marvel Cinematic Universe (Guardians of the Galaxy recording) and Marvel Comics (Fourth Host)",
+   "summary": "Eson is the Celestial who visits a world before intelligence evolves to search for life. In Guardians of the Galaxy the Collector shows him using an Infinity Stone to wipe out a race; in the comics he gave En Sabah Nur the technology that made him Apocalypse.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Infinity Stone annihilation",
+     "Life detection (Class 5000)"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Each Fourth Host Celestial withstood a full attack by the combined Eternals and Asgardians"
+    ]
+   },
+   "weaknesses": [
+    "No defeat is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "Guardians of the Galaxy (2014 film)",
+     "kind": "source"
+    },
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Celestials",
+     "supports": "Appears in the Collector recording using an Infinity Stone to wipe out a race; in the comics he made a deal with En Sabah Nur."
+    },
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Visits a planet first, before intelligence evolves, with Class 5000 life detection."
+    },
+    {
+     "url": "https://marvelcodex.com/_export/xhtml/the_celestials",
+     "supports": "Scout who finds worlds for experimentation; his search began the experiment on humanity."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Used an Infinity Stone to wipe out a race, as shown in the Collector's recording.",
+     "citation": "Guardians of the Galaxy (2014)",
+     "depiction": "Guardians of the Galaxy (2014 film)",
+     "source": 0
+    },
+    {
+     "claim": "Gave En Sabah Nur technology and the title Apocalypse in a deal.",
+     "citation": "Marvel Wiki: Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Has Class 5000 life detection and visits a planet before intelligence evolves.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "Sources disagree on whether he belongs to the First or Fourth Host.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "continuity": "Marvel Comics (Thor, Fourth Host); no MCU depiction",
+   "summary": "Exitar is the 20,000-foot Celestial who exterminates a condemned world once Arishem passes sentence. He is described as exceeding Galactus and Odin, destroyed worlds, and was killed or ended in several comics.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Planetary extermination",
+     "Disintegration (Class 5000)",
+     "Force field around a condemned planet"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Nearly invulnerable: Thor's full-strength hammer blow only punched a small hole in his armor"
+    ]
+   },
+   "weaknesses": [
+    "Sue Storm destroyed his brain",
+    "Thor killed him with Jarnbjorn when he tried to destroy Earth",
+    "He controls his armor from hyperspace, through a dome in its head"
+   ],
+   "depictions": [
+    {
+     "title": "Thor (Marvel comics, 1966 series), Celestial storylines",
+     "kind": "source"
+    },
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Exitar_(Earth-616)",
+     "supports": "Controls cosmic energy, nearly invulnerable, described as exceeding Galactus and Odin; killed The One; Thor killed him with Jarnbjorn."
+    },
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Throws a force field around the condemned planet, exterminates the race, reshapes the world; Class 5000 Disintegration."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Celestial_(comics)",
+     "supports": "20,000-foot Celestial who carries out Arishem's sentence."
+    },
+    {
+     "url": "https://marvelcodex.com/_export/xhtml/the_celestials",
+     "supports": "Sent to destroy Earth after the Third Host but persuaded to spare it."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Exterminated condemned races by wrapping the planet in a force field and disintegrating them (Class 5000).",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    },
+    {
+     "claim": "Was unharmed by a full-strength Thor hammer blow beyond a small hole in his armor.",
+     "citation": "Marvel Wiki: Exitar",
+     "depiction": "Thor (Marvel comics, 1966 series), Celestial storylines",
+     "source": 0
+    },
+    {
+     "claim": "Killed The One, the Watcher who gathered information for the others.",
+     "citation": "Marvel Wiki: Exitar",
+     "depiction": "Thor (Marvel comics, 1966 series), Celestial storylines",
+     "source": 0
+    },
+    {
+     "claim": "Was sent to destroy Earth after the Third Host but was persuaded to spare it.",
+     "citation": "Marvel Codex: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 3
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 4
+    }
+   ],
+   "unknowns": [
+    "The cited pages disagree on how he died (Jarnbjorn, Sue Storm, a psionic attack).",
+    "The Marvel Wiki page gives no size; other pages give 20,000 feet.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "continuity": "Marvel Comics (Fourth Host, Thor #300); a Celestial in Eternals is not identified as him",
+   "summary": "Nezarr is the Celestial mathematician who predicts the futures of lifeforms from Hargen's data. In the Fourth Host he fought Odin in Destroyer armor, lost an arm and regenerated it instantly.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Future prediction (Class 5000)",
+     "Instant regeneration"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerated a lost arm instantly",
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No defeat is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "Thor (1966) #300, Fourth Host",
+     "kind": "source"
+    },
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcodex.com/_export/xhtml/the_celestials",
+     "supports": "First Host member who handles the equations; in the Fourth Host he fought Odin in the Destroyer armor, lost an arm and regenerated it instantly."
+    },
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Predicts probable futures from Hargen's data with Class 5000 accuracy."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Odin in the Destroyer armor, lost an arm and regenerated it instantly.",
+     "citation": "Marvel Codex: The Celestials",
+     "depiction": "Thor (1966) #300, Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Predicts the probable futures of lifeforms with Class 5000 accuracy.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The cited pages do not say who won the Odin fight.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "continuity": "Marvel Comics (Fourth Host); no MCU depiction",
+   "summary": "Ziran is the Celestial who tests how stable the genetic experiments are. He fought the Eternals' Uni-Mind in the Fourth Host and dispersed their collective consciousness.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Uni-Mind dispersal"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No defeat is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcodex.com/_export/xhtml/the_celestials",
+     "supports": "Tests the stability of the genetic experiments; fought the Eternals' Uni-Mind in the Fourth Host and dispersed their collective consciousness."
+    },
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Studies the chosen race, especially its reaction to the Celestials."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Eternals' Uni-Mind in the Fourth Host and dispersed their collective consciousness.",
+     "citation": "Marvel Codex: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Studies the chosen race and its reaction to the Celestials.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "continuity": "Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals (not named on screen)",
+   "summary": "Jemiah is the Celestial who analyzes every aspect of a lifeform sample, working with Gammenon. In Eternals a Celestial shown creating stars is identified as Jemiah only by visual resemblance.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Lifeform analysis (Class 3000)"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No individual fight is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "comic"
+    },
+    {
+     "title": "Eternals (2021 film)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Acts in concert with Gammenon and analyzes every possible aspect of a sample lifeform (Class 3000); standard Celestial powers."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Jemiah_(Earth-9997)",
+     "supports": "Member of the Second and Fourth Hosts who receives life-seed capsules from Gammenon to analyze."
+    },
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Jemiah_the_Analyzer",
+     "supports": "Shown with other Celestials creating stars in Eternals, identified per visual resemblance."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Analyzes every possible aspect of a lifeform sample (Class 3000).",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Analyzed the life-seed capsules Gammenon delivered during the Fourth Host.",
+     "citation": "Marvel Wiki: Jemiah (Earth-9997)",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "The Eternals identification rests on visual resemblance, not an on-screen name.",
+    "Marvel Wiki lists him under Earth-9997 as well as the main comics.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "continuity": "Marvel Comics (Fourth Host); not named in the MCU",
+   "summary": "Gammenon is the Celestial who collects specimens of each lifeform on a world. His staff reduces targets to life-seed capsules held in suspended animation, which he delivers to Jemiah to analyze.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Life-seed conversion (Class 3000)",
+     "Specimen collection"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "Ajak restored the SHIELD agents he had turned into life-seed capsules"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Collects specimens and turns targets into life-seed capsules (Class 3000) held in suspended animation."
+    },
+    {
+     "url": "https://marvelcodex.com/gammenon_the_gatherer",
+     "supports": "Non-combat archivist and cosmic scientist whose staff aids specimen collection; not named in the MCU."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Jemiah_(Earth-9997)",
+     "supports": "Delivered a rod of life-seed capsules to Jemiah and offered Ajak another sample of SHIELD agents."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned targets into life-seed capsules held in suspended animation (Class 3000).",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Delivered a rod of life-seed capsules to Jemiah during the Fourth Host.",
+     "citation": "Marvel Wiki: Jemiah (Earth-9997)",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 2
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "The Marvel Codex page says he has not been named in the MCU.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "continuity": "Marvel Comics (Fourth Host); not named in the MCU",
+   "summary": "Hargen is the Celestial who collects the data Nezarr uses to calculate the probable futures of the lifeforms under study. He is pictured beside Arishem and Eson.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Data measurement"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No individual fight is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Collects the data Nezarr uses to predict futures; has the standard Celestial statistics, powers and talents."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Arishem_the_Judge",
+     "supports": "Pictured with Arishem and Eson the Searcher."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Collects the data Nezarr uses to predict the probable futures of lifeforms.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Withstood, with the rest of the Fourth Host, a full frontal attack by the combined Eternals and Asgardians.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "Not on the Marvel Codex or Marvel Wiki pages read; sourced from Classic Marvel Forever alone.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "continuity": "Marvel Comics (Fourth Host); not named in the MCU",
+   "summary": "Oneg is the Celestial who explores the planet itself during a Host's visit.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Planetary exploration"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No individual fight is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Explores the planet itself; one of nine Fourth Host Celestials known by name and function."
+    },
+    {
+     "url": "https://marvelcodex.com/gammenon_the_gatherer",
+     "supports": "Mentions Oneg the Prober as another Celestial of the Host."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Explores the planet itself as part of the Fourth Host.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Withstood, with the rest of the Fourth Host, a full frontal attack by the combined Eternals and Asgardians.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "Sourced from Classic Marvel Forever alone for individual detail.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "continuity": "Marvel Comics (Fourth Host); not named in the MCU",
+   "summary": "Tefral is the Celestial who studies the surface features and the structures of the dominant race. Jemiah approached him to collect the information needed to understand the planet.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Surface and civilization survey"
+    ],
+    "range": "ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+    ]
+   },
+   "weaknesses": [
+    "No individual fight is documented in the cited pages"
+   ],
+   "depictions": [
+    {
+     "title": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Not established by the cited sources"
+   ],
+   "limitations": [
+    "Acts within the Celestial Host roles the sources describe"
+   ],
+   "sources": [
+    {
+     "url": "https://classicmarvelforever.com/cms/celestials.html",
+     "supports": "Studies surface features and the dominant race's structures."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Jemiah_(Earth-9997)",
+     "supports": "Jemiah approached Tefral to collect all the available information."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/",
+     "supports": "Each Celestial stands about 2000 feet tall; Exitar is a 20,000-foot Celestial."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Studies the surface features and dominant-race structures of the world under review.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    },
+    {
+     "claim": "Withstood, with the rest of the Fourth Host, a full frontal attack by the combined Eternals and Asgardians.",
+     "citation": "Classic Marvel Forever: The Celestials",
+     "depiction": "The Eternals (Marvel comics, 1976 series) and the Fourth Host",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "Sourced from Classic Marvel Forever and one fandom page only.",
+    "Provisional: built from the pages read; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  }
+ ]
+}

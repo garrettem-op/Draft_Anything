@@ -2914,9 +2914,45 @@ const CHARACTER_ABILITY_RECORDS_FORCE_GODS = {
     {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis", "feat": "Possesses vast telekinetic abilities in addition to feeding on the Force energy of the planet Katarr.", "source": "https://www.comicvine.gamespot.com/darth-nihilus/4005-47874/", "continuity": "Star Wars Legends: Knights of the Old Republic II: The Sith Lords", "verification": "credible", "audit": "2026-12-force-gods"}
   ]
 };
+/* ---- 2026-12 Celestials batch (Claude): MCU additions requested by Garrett (2026-12-08). Every Celestial is about 2000 feet tall per Comic Vine; only that size is tagged. */
+const CHARACTER_ABILITY_RECORDS_CELESTIALS = {
+  "mcu:Arishem the Judge": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Tiamut the Dreaming Celestial": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Eson the Searcher": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Exitar the Exterminator": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Nezarr the Calculator": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Ziran the Tester": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Jemiah the Analyzer": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Gammenon the Gatherer": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Hargen the Measurer": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Oneg the Prober": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ],
+  "mcu:Tefral the Surveyor": [
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "giant size", "feat": "Each Celestial stands about 2000 feet; Exitar is 20,000 feet tall.", "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/", "continuity": "Marvel Comics: Celestials (Eternals, Fourth Host)", "verification": "credible", "audit": "2026-12-celestials"}
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3327,6 +3363,17 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Franklin Richards": ["healing", "heals-others"],
     "Stick": [],
     "The Watcher": ["psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
+    "Arishem the Judge": ["giants", "giant-sized"],
+    "Tiamut the Dreaming Celestial": ["giants", "giant-sized"],
+    "Eson the Searcher": ["giants", "giant-sized"],
+    "Exitar the Exterminator": ["giants", "giant-sized"],
+    "Nezarr the Calculator": ["giants", "giant-sized"],
+    "Ziran the Tester": ["giants", "giant-sized"],
+    "Jemiah the Analyzer": ["giants", "giant-sized"],
+    "Gammenon the Gatherer": ["giants", "giant-sized"],
+    "Hargen the Measurer": ["giants", "giant-sized"],
+    "Oneg the Prober": ["giants", "giant-sized"],
+    "Tefral the Surveyor": ["giants", "giant-sized"],
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],

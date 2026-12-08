@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "996c7d089ff5923a6565712895ddf764cbc8f8563437729df14168fdfa8373ef",
- "grants": 1274,
+ "indexDigest": "f08145d9519d14dbdf2850192ba8d8a2a286068a3c3b2895ea593d4da93dd213",
+ "grants": 1285,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 850,
+  "credible": 861,
   "needs-review": 127,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 66,
+  "review": 77,
   "automated": 921,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 57,
+   "credible": 68,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -191,7 +191,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 30,
+   "credible": 41,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 589,
+  "credible": 600,
   "needs-review": 109,
   "investigate": 0,
   "unsourced": 0
@@ -260,7 +260,7 @@
   "editorial\ttcm.com": 5,
   "community\tdcuguide.com": 1,
   "community\tmultiversus.wiki.gg": 1,
-  "community\tcomicvine.gamespot.com": 1
+  "community\tcomicvine.gamespot.com": 12
  },
  "conditions": [
   {
@@ -3300,6 +3300,149 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Uatu"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
   },
   {
    "id": "toons:Bugs Bunny",
