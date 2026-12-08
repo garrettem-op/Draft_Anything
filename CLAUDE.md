@@ -30,7 +30,9 @@ Key inspected integration points: `index.html`: `teamScore`, `gameRatings`, `mat
 
 Claude merges its own PRs into `develop/v2-option-c` without asking the owner each time, once CI is green and the PR states what was and was not tested. This matches the review-and-merging rules in `docs/PROJECT_VISION.md` on `main`.
 
-Still reserved for the owner, never done without his explicit go-ahead in the conversation: merging to `main`, anything touching `releases/v1.0.0` or the live V1 game, deploying or releasing V2, production Pages/Supabase, credentials, secrets and repository security settings, new paid API spend, and force-pushes.
+**Main (owner, 2026-12-08):** Claude may also merge its own PRs into `main` once tests pass and the PR states what was and was not tested, without asking each time. Deploys and releases still need his explicit go-ahead.
+
+Still reserved for the owner, never done without his explicit go-ahead in the conversation: anything touching `releases/v1.0.0` or the live V1 game, deploying or releasing V2, production Pages/Supabase, credentials, secrets and repository security settings, new paid API spend, and force-pushes.
 
 ## Verification and delivery
 
