@@ -35,7 +35,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // stealth to 7 DC characters (Nightwing, Red Hood, Batgirl, Batwoman, Cassandra Cain, Huntress, Talia al Ghul),
 // giants to Durin's Bane and Gothmog, and flight to Hermione Granger (10 grants). Moved 2026-11-27 for PR #678:
 // the owner granted giants/giant-sized to Shelob and Carcharoth (the only two index changes since the last pin).
-const PINNED_INDEX_DIGEST = '99247ffb6e85c1a48110b143eb09498250b793b691ea531a4d3682608a50eb9b';
+const PINNED_INDEX_DIGEST = '996c7d089ff5923a6565712895ddf764cbc8f8563437729df14168fdfa8373ef';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

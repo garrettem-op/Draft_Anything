@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "99247ffb6e85c1a48110b143eb09498250b793b691ea531a4d3682608a50eb9b",
- "grants": 1254,
+ "indexDigest": "996c7d089ff5923a6565712895ddf764cbc8f8563437729df14168fdfa8373ef",
+ "grants": 1274,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 832,
-  "needs-review": 125,
+  "credible": 850,
+  "needs-review": 127,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 46,
+  "review": 66,
   "automated": 921,
   "none": 263
  },
@@ -69,8 +69,8 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 77,
-   "needs-review": 8,
+   "credible": 95,
+   "needs-review": 10,
    "investigate": 0,
    "unsourced": 22
   },
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 120,
+   "credible": 124,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 135,
+   "credible": 136,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +119,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 71,
+   "credible": 78,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -151,7 +151,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 69,
+   "credible": 72,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,16 +175,16 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 101,
-   "needs-review": 9,
+   "credible": 102,
+   "needs-review": 10,
    "investigate": 0,
    "unsourced": 13
   },
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 32,
-   "needs-review": 21,
+   "credible": 34,
+   "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
   },
@@ -200,15 +200,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 571,
-  "needs-review": 107,
+  "credible": 589,
+  "needs-review": 109,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 438,
+  "community\t*.fandom.com": 457,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -259,7 +259,8 @@
   "editorial\tnbclosangeles.com": 1,
   "editorial\ttcm.com": 5,
   "community\tdcuguide.com": 1,
-  "community\tmultiversus.wiki.gg": 1
+  "community\tmultiversus.wiki.gg": 1,
+  "community\tcomicvine.gamespot.com": 1
  },
  "conditions": [
   {
@@ -12958,6 +12959,268 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Toydarian"
+  },
+  {
+   "id": "starwars:Abeloth",
+   "pool": "starwars",
+   "character": "Abeloth",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Abeloth"
+  },
+  {
+   "id": "starwars:Abeloth",
+   "pool": "starwars",
+   "character": "Abeloth",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Abeloth"
+  },
+  {
+   "id": "starwars:Abeloth",
+   "pool": "starwars",
+   "character": "Abeloth",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Abeloth"
+  },
+  {
+   "id": "starwars:The Father",
+   "pool": "starwars",
+   "character": "The Father",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Father_(Mortis)"
+  },
+  {
+   "id": "starwars:The Father",
+   "pool": "starwars",
+   "character": "The Father",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Father_(Mortis)"
+  },
+  {
+   "id": "starwars:The Father",
+   "pool": "starwars",
+   "character": "The Father",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Father_(Mortis)"
+  },
+  {
+   "id": "starwars:The Son",
+   "pool": "starwars",
+   "character": "The Son",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Son"
+  },
+  {
+   "id": "starwars:The Son",
+   "pool": "starwars",
+   "character": "The Son",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Son"
+  },
+  {
+   "id": "starwars:The Son",
+   "pool": "starwars",
+   "character": "The Son",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Son"
+  },
+  {
+   "id": "starwars:The Son",
+   "pool": "starwars",
+   "character": "The Son",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "review",
+   "reviewReason": "unconfirmed-scene",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Son"
+  },
+  {
+   "id": "starwars:The Daughter",
+   "pool": "starwars",
+   "character": "The Daughter",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:The Daughter",
+   "pool": "starwars",
+   "character": "The Daughter",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:The Daughter",
+   "pool": "starwars",
+   "character": "The Daughter",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "pool": "starwars",
+   "character": "Darth Plagueis",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "review",
+   "reviewReason": "unconfirmed-scene",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Darth_Plagueis"
+  },
+  {
+   "id": "starwars:Darth Nihilus",
+   "pool": "starwars",
+   "character": "Darth Nihilus",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.comicvine.gamespot.com/darth-nihilus/4005-47874/"
+  },
+  {
+   "id": "starwars:Exar Kun",
+   "pool": "starwars",
+   "character": "Exar Kun",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+  },
+  {
+   "id": "starwars:Exar Kun",
+   "pool": "starwars",
+   "character": "Exar Kun",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+  },
+  {
+   "id": "starwars:Starkiller",
+   "pool": "starwars",
+   "character": "Starkiller",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Galen_Marek"
+  },
+  {
+   "id": "starwars:Starkiller",
+   "pool": "starwars",
+   "character": "Starkiller",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Galen_Marek"
+  },
+  {
+   "id": "starwars:Starkiller",
+   "pool": "starwars",
+   "character": "Starkiller",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Galen_Marek"
   },
   {
    "id": "dc:Superman",
