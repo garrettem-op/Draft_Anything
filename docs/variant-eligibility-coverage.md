@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 243 |
-| Forms with at least one reviewed decision | 84 |
-| Reviewed form decisions | 107 |
+| Catalog forms | 248 |
+| Forms with at least one reviewed decision | 89 |
+| Reviewed form decisions | 113 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -43,11 +43,15 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
 | dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
 | dc:Superman → Superman Blue | electric | red |
+| games:Akuma → Oni Akuma | electric | teleport |
+| games:Akuma → Shin Akuma | teleport | — |
 | games:Bowser → Fury Bowser | fire, giants | — |
 | games:Bowser → Giga Bowser | giants | — |
+| games:Cammy → Killer Bee | — | flight |
 | games:Charizard → Gigantamax Charizard | giants | — |
 | games:Charizard → Mega Charizard X | fire, flight | — |
 | games:Charizard → Mega Charizard Y | fire, flight | — |
+| games:Ken Masters → Violent Ken | teleport | — |
 | games:Link → Ancient Hero's Aspect Link | kids | — |
 | games:Luigi → Ice Luigi | ice | — |
 | games:Mario → Cat Mario | — | red |
@@ -58,6 +62,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Mewtwo → Armored Mewtwo | tech | — |
 | games:Mewtwo → Mega Mewtwo X | psychic | — |
 | games:Mewtwo → Mega Mewtwo Y | psychic | — |
+| games:Sakura Kasugano → Dark Sakura | teleport | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |

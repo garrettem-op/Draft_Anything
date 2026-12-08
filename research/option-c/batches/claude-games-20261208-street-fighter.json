@@ -1,0 +1,1522 @@
+{
+ "batchId": "Claude manual-research batch games-street-fighter (8 new identities and 5 forms)",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-08",
+ "method": "Facts taken from the Street Fighter Wiki (Fandom) and Wikipedia pages opened during research; claims a page did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+ "characters": [
+  {
+   "id": "games:Ken Masters",
+   "continuity": "Street Fighter series (Capcom, 1987-2023), Street Fighter II: The Animated Movie, Street Fighter Alpha: The Animation and UDON comics",
+   "summary": "Ken Masters is a rushdown fighter built around the Shoryuken and Tatsumaki Senpukyaku. He is a three-time U.S. Martial Arts champion, Ryu's rival and friend, and has been brainwashed by M. Bison. In Street Fighter V his Heat Rush V-Trigger wraps his body in flame.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "fire"
+    ],
+    "techniques": [
+     "Shoryuken",
+     "Hadoken",
+     "Tatsumaki Senpukyaku",
+     "Shinryuken",
+     "Shippu Jinraikyaku",
+     "Heat Rush (fire-imbued specials)"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fast footwork and Quick Step",
+     "Rushdown pressure",
+     "Absorbed a full-power Shoryuken from Zangief without toppling (SFIII)"
+    ]
+   },
+   "weaknesses": [
+    "Mediocre physical range; leans on close pressure that leaves him open",
+    "Brash and reckless, and open to mind control (Bison)"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter Alpha: The Animation (OVA)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Quick Step (Street Fighter V V-Skill)",
+    "Tatsumaki Senpukyaku"
+   ],
+   "limitations": [
+    "Heat Rush is a V-Trigger with a time limit",
+    "Hadoken is slightly weaker than Ryu's"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Ken_Masters",
+     "supports": "Alternate forms, signature moves, tournament wins, Zangief and Ryu results, weaknesses and other depictions."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Heat_Rush",
+     "supports": "Street Fighter V Heat Rush V-Trigger: channels flames through his body and adds flaming effects to his specials."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Won the premiere U.S. Martial Arts tournament, which Charlie Nash had won before, and later won three in a row, a record.",
+     "citation": "Ken Masters page, Alpha and SFIII: 3rd Strike endings",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Took a direct full-power Shoryuken from Zangief without toppling.",
+     "citation": "Ken Masters page, SFIII",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Allen Snider in the first round of the first Street Fighter EX tournament.",
+     "citation": "Ken Masters page, Street Fighter EX",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Took out three soldiers with one Shinryuken in the story.",
+     "citation": "Ken Masters page, SFV story",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Channels flames through his whole body with Heat Rush, turning his Hadoken into the Shakunetsu Hadoken and adding flames to his Tatsumaki and Shoryuken.",
+     "citation": "Heat Rush page, SFV",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 1
+    },
+    {
+     "claim": "Punched Ryu in the stomach to break the Satsui no Hado possession.",
+     "citation": "Ken Masters page, Alpha: The Animation",
+     "depiction": "Street Fighter Alpha: The Animation (OVA)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated M. Bison together with Ryu using a combined Hadoken after breaking his brainwashing.",
+     "citation": "Ken Masters page, Animated Movie",
+     "depiction": "Street Fighter II: The Animated Movie (1994)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ryu",
+     "result": "win",
+     "citation": "Ken Masters page, Alpha 2",
+     "note": "Ken defeated Ryu in his Alpha 2 ending.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ryu",
+     "result": "loss",
+     "citation": "Ken Masters page, SFIII: 3rd Strike",
+     "note": "Ryu won their New York rematch in 3rd Strike; the page says Ryu has won more fights overall.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Karin",
+     "result": "loss",
+     "citation": "Ken Masters page, Alpha 3",
+     "note": "Karin defeated Ken in Street Fighter Alpha 3.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Heat Rush imbues his specials with flame in Street Fighter V.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Crossover, novel and live-action depictions are separate continuities and carry no feats here.",
+    "The Ken page text was truncated, so UDON comic feats were not read.",
+    "Provisional: built from two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Ken Masters|Violent Ken",
+   "continuity": "SNK vs. Capcom: SVC Chaos, Ultra Street Fighter II, and Street Fighter II: The Animated Movie",
+   "summary": "Violent Ken is Ken brainwashed by M. Bison's Psycho Power. He is faster than Ken, with a teleport dash (Rasetsu Kyaku) and the super Shinbu Messatsu.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Rasetsu Kyaku (teleport dash)",
+     "Shinbu Messatsu",
+     "Shoryuken"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Psycho Power conditioning and aggression"
+    ]
+   },
+   "weaknesses": [
+    "Controlled by Bison; broken by Ryu and Ken in the Animated Movie",
+    "Lost his own judgment while brainwashed"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Teleport dash (Rasetsu Kyaku)"
+   ],
+   "limitations": [
+    "Psycho Power control does not outlast Bison's defeat"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Ken_Masters",
+     "supports": "Violent Ken: Bison-brainwashed form, debuted in SVC Chaos, returned in Ultra Street Fighter II, with a teleport dash and Shinbu Messatsu."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Faster than Ken, with a teleport dash (Rasetsu Kyaku) and the super Shinbu Messatsu.",
+     "citation": "Ken Masters page, Violent Ken entry",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Brainwashed by Bison in the Animated Movie, then defeated Bison with Ryu through a combined Hadoken.",
+     "citation": "Ken Masters page, Animated Movie",
+     "depiction": "Street Fighter II: The Animated Movie (1994)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Rasetsu Kyaku is a teleport dash.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Further feats for this form were not on the page text read.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Bison's Psycho Power replaces Ken's own judgment and makes him faster, with a teleport dash and a different super."
+  },
+  {
+   "id": "games:Akuma",
+   "continuity": "Street Fighter series (Capcom, 1994-2023), Street Fighter Alpha: The Animation and UDON comics",
+   "summary": "Akuma (Gouki) is the master of the Satsui no Hado and the series' strongest recurring fighter, known for the Shun Goku Satsu (Raging Demon). He killed his master Goutetsu and later M. Bison and Gill, but his playable version has very low stamina.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "magic",
+     "fire"
+    ],
+    "techniques": [
+     "Gohadoken",
+     "Zanku Hadoken",
+     "Shakunetsu Hadoken",
+     "Goshoryuken",
+     "Tatsumaki Zankukyaku",
+     "Ashura Senku",
+     "Shun Goku Satsu",
+     "Kongou Kokuretsuzan"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ashura Senku: glides across the field and cannot be hit during the glide",
+     "Aggression that ends fights fast"
+    ]
+   },
+   "weaknesses": [
+    "Very low stamina and stun in the playable version",
+    "Shun Goku Satsu can endanger the user",
+    "Poor range in the games before the 3D appearances",
+    "Holds back power to give opponents a chance"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter Alpha: The Animation (OVA)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Ashura Senku (invulnerable glide)"
+   ],
+   "limitations": [
+    "Banned or soft-banned in tournaments for balance reasons (not an in-universe limit)"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Akuma",
+     "supports": "Alternate forms, signature moves, named feats, results vs Goutetsu, Bison, Gill, Gouken and Ryu, weaknesses, other depictions."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Ashura_Senku",
+     "supports": "Users of Ashura Senku and its effect: a glide that cannot be hit, working as a teleport."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Used Kongou Kokuretsuzan to destroy Onigami Isle.",
+     "citation": "Akuma page, named feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Razed an entire forest with his power.",
+     "citation": "Akuma page, named feats, SFIV",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Destroyed the sunken ruins of a modern liner ship with the Tenshou Kaireki Jin.",
+     "citation": "Akuma page, named feats, SFIII: 3rd Strike",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Killed his master Goutetsu, M. Bison and Gill (Gill was resurrected later).",
+     "citation": "Akuma page, notable results",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Glides to another spot with Ashura Senku and cannot be hit during the glide, so it works as a teleport.",
+     "citation": "Ashura Senku page, Super Street Fighter II Turbo through Street Fighter 6",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Gouken",
+     "result": "loss",
+     "citation": "Akuma page, notable results",
+     "note": "Lost their first fight, then injured Gouken in a second fight.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ryu",
+     "result": "loss",
+     "citation": "Akuma page, notable results",
+     "note": "Lost to Ryu in Street Fighter Alpha 2 and in Ryu Final, where he dies.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ken Masters",
+     "result": "win",
+     "citation": "Akuma page, notable results",
+     "note": "Beat Ken.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Oro",
+     "result": "draw",
+     "citation": "Akuma page, notable results",
+     "note": "The fight was called off.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Ashura Senku, an untouchable glide that works as a teleport, is listed with Akuma as a user.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Marvel vs. Capcom 3 and Asura's Wrath feats are crossover depictions and are not counted.",
+    "Provisional: two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Akuma|Shin Akuma",
+   "continuity": "Super Street Fighter II Turbo, Street Fighter III: 2nd Impact, Capcom vs. SNK 2, SNK vs. Capcom: SVC Chaos, Tekken 7, and UDON comics",
+   "summary": "Shin Akuma is Akuma using his full power: faster, harder hitting, with almost no recovery, and merciless against strong fighters. He appears as a boss in several games.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "magic"
+    ],
+    "techniques": [
+     "Zanku Hadoken (two at once)",
+     "Shun Goku Satsu (faster, farther)",
+     "Tenma Gou Zanku",
+     "Tenma Shurettou",
+     "Ashura Senku"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Special moves with priority and almost no recovery",
+     "Regenerating health in the Tekken 7 version"
+    ]
+   },
+   "weaknesses": [
+    "The two Zanku Hadokens are slow",
+    "Tenma Gou Zanku is easy to dodge and punishable",
+    "Lowest stamina on the Capcom vs. SNK 2 roster"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Ashura Senku (in SvC Chaos)"
+   ],
+   "limitations": [
+    "Only fights as Shin Akuma when he finds an equal"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Shin_Akuma",
+     "supports": "Differences from Akuma, appearances, feats, results, weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "In Capcom vs. SNK 2's Orochi-powered form, destroyed a large asteroid with one attack and split the seas with one punch.",
+     "citation": "Shin Akuma page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Split the ocean's waves with a single blow in SNK vs. Capcom: SVC Chaos.",
+     "citation": "Shin Akuma page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Interrupted the final match of 2nd Impact and used Shun Goku Satsu on the player's final boss.",
+     "citation": "Shin Akuma page, results",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Devil Kazuya",
+     "result": "draw",
+     "citation": "Shin Akuma page, results",
+     "note": "The fight in the Tekken 7 story is left unknown.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Capcom Fighting Evolution and crossover forms were not counted as separate continuities.",
+    "The Orochi-powered feat is from a crossover game and was kept as a game-stated feat only.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Akuma at full power: faster, harder hitting, nearly no recovery, a Shun Goku Satsu that travels farther, and two Zanku Hadokens."
+  },
+  {
+   "id": "games:Akuma|Oni Akuma",
+   "continuity": "Super Street Fighter IV: Arcade Edition and UDON comics (Hyper Fighting, Street Fighter Unlimited, Street Fighter vs. Darkstalkers)",
+   "summary": "Oni is Akuma after he has cast off his humanity and warrior code: a larger, blue-skinned brute who fights anyone to the death. He keeps altered versions of Akuma's moves, loses the teleport, and can use Shun Goku Satsu in the air.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "magic",
+     "electric"
+    ],
+    "techniques": [
+     "Gorai Hadoken (electric)",
+     "Rakan Dantojin",
+     "Sekisei Jiraiken",
+     "Shun Goku Satsu (midair)",
+     "Meido Gohado",
+     "Tenchi Sokaigen"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Raw size and aggression instead of a martial art"
+    ]
+   },
+   "weaknesses": [
+    "Below-average stamina and stun",
+    "Short-range Focus Attack, so he has to get close",
+    "Gill froze him with an ice sphere in the UDON comics"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Rakan Dantojin (replaces the teleport)"
+   ],
+   "limitations": [
+    "Loses the teleport",
+    "Lost his power after the Gill encounter in the UDON comics"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Oni",
+     "supports": "Differences from Akuma, moves, games and comics, feats, results, weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "His intro kills a bird and explodes a tree.",
+     "citation": "Oni page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Emerges unharmed from a volcanic eruption in his ending.",
+     "citation": "Oni page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Shakunetsu Hadoken becomes the electric Gorai Hadoken.",
+     "citation": "Oni page, moves and powers",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ryu",
+     "result": "loss",
+     "citation": "Oni page, results",
+     "note": "Ryu (Shin Ryu) overpowered Oni in Street Fighter Unlimited and forced him back to Akuma.",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    },
+    {
+     "opponent": "Gill",
+     "result": "loss",
+     "citation": "Oni page, results",
+     "note": "Gill froze Oni with an ice sphere and knocked him down; Oni later lost his power.",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "The Gorai Hadoken is an electric version of the Hadoken.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Asura's Wrath is a crossover depiction and was not counted.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Akuma with humanity and warrior code discarded: bigger, blue-skinned, no teleport, an electric Hadoken, a midair Shun Goku Satsu."
+  },
+  {
+   "id": "games:Cammy",
+   "continuity": "Street Fighter series (Capcom, 1993-2023), Street Fighter II: The Animated Movie and UDON comics",
+   "summary": "Cammy White is a Delta Red special-forces agent and a clone of M. Bison who was once brainwashed as a Shadaloo \"Doll\". She is built on speed and kicks, broke free in Alpha 3 and later beat Bison in Alpha 2 Gold.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Spiral Arrow",
+     "Cannon Spike",
+     "Hooligan Combination",
+     "Cannon Strike"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Speed and evasion",
+     "Psycho Drive: freed the other Dolls from Shadaloo control"
+    ]
+   },
+   "weaknesses": [
+    "Open to Bison's mind control",
+    "Her body may be tied to Bison's survival",
+    "Juri's artificial-ki left eye overpowers her",
+    "Harsh with herself after mistakes"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Spiral Arrow dive-kick",
+    "Cannon Spike"
+   ],
+   "limitations": [
+    "Brainwashing could return her to Shadaloo"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Cammy",
+     "supports": "Alternate forms, moves, feats, results, weaknesses, other depictions (Animated Movie, UDON, anime, series)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Broke free of Shadaloo mind control and freed the other Dolls with the Psycho Drive.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated M. Bison in Alpha 2 Gold, though she was re-brainwashed afterward.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Vega several times, including in Street Fighter V.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Juli at the Shadaloo base.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Necro in a UDON comic.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    },
+    {
+     "claim": "Flew Guile's team as its pilot in the animated series.",
+     "citation": "Cammy page, other depictions",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "C. Viper",
+     "result": "loss",
+     "citation": "Cammy page, notable results",
+     "note": "Lost in Street Fighter IV, was electrocuted and tortured.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Juri",
+     "result": "loss",
+     "citation": "Cammy page, notable results",
+     "note": "Beaten and dropped from a plane in the Super Street Fighter IV OVA.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Vega",
+     "result": "loss",
+     "citation": "Cammy page, notable results",
+     "note": "Defeated by Vega in A Shadow Falls and at the Shadaloo base.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Zangief",
+     "result": "draw",
+     "citation": "Cammy page, notable results",
+     "note": "Stalemate in a manga with Sakura's help.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "pilot",
+     "claim": "Guile's team pilot in the Street Fighter animated series.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Cammy page text was cut off, so some later sections were not read.",
+    "Live-action film Cammy (Kylie Minogue) is not counted.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Cammy|Killer Bee",
+   "continuity": "Street Fighter Alpha 2 Gold, Street Fighter Alpha 3, X-Men vs. Street Fighter, and UDON comics (Killer Bee backstory)",
+   "summary": "Killer Bee is Cammy as Shadaloo's brainwashed Doll: the same fighter under M. Bison's Psycho Power, used as an assassin and enforcer.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Spiral Arrow",
+     "Cannon Spike",
+     "Hooligan Combination"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Shadaloo conditioning"
+    ]
+   },
+   "weaknesses": [
+    "Controlled by Bison; broke free with the Psycho Drive in Alpha 3"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Spiral Arrow"
+   ],
+   "limitations": [
+    "Mind control can be broken"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Cammy",
+     "supports": "Shadaloo Cammy / Killer Bee / Doll Cammy in Alpha 2 Gold, Alpha 3, X-Men vs. Street Fighter, and the Animated Movie assassination."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Assassinated the British Minister of Justice while brainwashed.",
+     "citation": "Cammy page, Animated Movie",
+     "depiction": "Street Fighter II: The Animated Movie (1994)",
+     "source": 0
+    },
+    {
+     "claim": "Under Shadaloo control until she broke free with the Psycho Drive in Alpha 3.",
+     "citation": "Cammy page, concrete feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Few distinct feats are recorded for the brainwashed form itself.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Cammy under Shadaloo mind control; the same body and moves, with Bison's conditioning in place of her own judgment."
+  },
+  {
+   "id": "games:Zangief",
+   "continuity": "Street Fighter series (Capcom, 1991-2023), Street Fighter II: The Animated Movie and UDON comics",
+   "summary": "Zangief, the Red Cyclone, is a Soviet wrestler who trains by wrestling bears. He is among the slowest high-tier fighters, built on grabs such as the Spinning Piledriver.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Spinning Piledriver",
+     "Final Atomic Buster",
+     "Double Lariat",
+     "Cyclone Lariat",
+     "Siberian Blizzard",
+     "Bolshoi Russian Suplex",
+     "Borscht Dynamite"
+    ],
+    "range": "grapple"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heavy frame and endurance",
+     "Trained by wrestling bears in Siberia"
+    ]
+   },
+   "weaknesses": [
+    "Little range and slow startup on many moves",
+    "Vulnerable to projectiles and a large target for faster fighters",
+    "Among the slowest characters"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Slow ground speed"
+   ],
+   "limitations": [
+    "Needs to close the distance to grab"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Zangief",
+     "supports": "Signature moves, feats, results vs Ryu, Ken, Blanka, R. Mika, Laura, weaknesses, other depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Wrestled bears in Siberia during training.",
+     "citation": "Zangief page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Reached the third match of the Second World Fighting Tournament after beating Dhalsim and Chun-Li, then placed tenth.",
+     "citation": "Zangief page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Beat Abel and El Fuerte in Street Fighter IV.",
+     "citation": "Zangief page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Overpowered Ken early in the UDON comics.",
+     "citation": "Zangief page, other depictions",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ryu",
+     "result": "loss",
+     "citation": "Zangief page, notable results",
+     "note": "Lost to Ryu in the Second World Fighting Tournament.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ken Masters",
+     "result": "win",
+     "citation": "Zangief page, notable results",
+     "note": "Beat Ken in Alpha 2.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Blanka",
+     "result": "loss",
+     "citation": "Zangief page, notable results",
+     "note": "Lost to Blanka in Alpha 3.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Laura",
+     "result": "win",
+     "citation": "Zangief page, notable results",
+     "note": "Beat Laura in their first fight in Russia.",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Mecha Zangief appears only in crossover games and is not counted as a form.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Dhalsim",
+   "continuity": "Street Fighter series (Capcom, 1991-2023), Street Fighter II V, Street Fighter animated series and UDON comics",
+   "summary": "Dhalsim is a yoga master from India who stretches his limbs, breathes fire and teleports. A pacifist who fights to raise money for his village, he mentored Ryu and Sagat in the UDON comics.",
+   "offense": {
+    "domains": [
+     "physical",
+     "fire"
+    ],
+    "techniques": [
+     "Yoga Fire",
+     "Yoga Flame",
+     "Yoga Strike (stretching grab)",
+     "Yoga Inferno",
+     "Yoga Catastrophe",
+     "Teleport",
+     "Yoga Float"
+    ],
+    "range": "ranged / stretching limbs"
+   },
+   "defense": {
+    "mechanisms": [
+     "Keeps distance with stretching limbs",
+     "Floating jump and teleport"
+    ]
+   },
+   "weaknesses": [
+    "Very low offense and defense; cannot take many hits",
+    "Slow on the ground and in the air",
+    "Pacifist: will not kill foes"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Teleport",
+    "Slow floating jump",
+    "Yoga Float (Street Fighter V)"
+   ],
+   "limitations": [
+    "Relies on distance",
+    "Large target when attacking"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Dhalsim",
+     "supports": "Moves, feats, results, weaknesses, other depictions."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Yoga_Fire",
+     "supports": "Yoga Fire: a small fireball Dhalsim breathes; in Street Fighter V he teleports to mix up opponents."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Freed his village's water by destroying S.I.N.'s dam base.",
+     "citation": "Dhalsim page, feats, SFIV",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Helped Ryu overcome the Satsui no Hado.",
+     "citation": "Dhalsim page, feats, SFV",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Made Cammy self-aware and freed her from Bison's control.",
+     "citation": "Dhalsim page, feats, Alpha 3",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Breathes a small fireball that burns the opponent (Yoga Fire).",
+     "citation": "Yoga Fire page",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 1
+    },
+    {
+     "claim": "Teleports to the other side of the opponent for a crossup.",
+     "citation": "Yoga Fire page, SFV",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 1
+    },
+    {
+     "claim": "Set Adon on fire harmlessly and knocked him out.",
+     "citation": "Dhalsim page, other depictions",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Rufus",
+     "result": "win",
+     "citation": "Dhalsim page, results",
+     "note": "Won the tournament bout against Rufus in SFIV.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Seth",
+     "result": "win",
+     "citation": "Dhalsim page, results",
+     "note": "Won the tournament bout against Seth in SFIV.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Zangief",
+     "result": "loss",
+     "citation": "Dhalsim page, results",
+     "note": "The page implies Zangief defeated him.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Karin",
+     "result": "draw",
+     "citation": "Dhalsim page, results",
+     "note": "A long match where neither gained the upper hand (SFV).",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Breathes a fireball with Yoga Fire.",
+     "source": 1
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleports to mix up opponents in Street Fighter V.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "No live-action depiction was found on the page; none is claimed.",
+    "Provisional: two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Sagat",
+   "continuity": "Street Fighter series (Capcom, 1991-2023), Street Fighter II V, Street Fighter II: The Animated Movie and UDON comics",
+   "summary": "Sagat, the Emperor of Muay Thai, is a towering fighter with a Tiger Shot, a Tiger Uppercut and the scar Ryu's Shoryuken left on his chest. His Alpha-era rematches with Ryu are driven by vengeance.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tiger Shot",
+     "Tiger Uppercut",
+     "Tiger Knee",
+     "Tiger Genocide",
+     "Tiger Destruction"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Huge frame",
+     "Anti-air Tiger Uppercut"
+    ]
+   },
+   "weaknesses": [
+    "Large size makes him an easy target",
+    "Many moves are unsafe on whiff or block",
+    "Below-average walk and run speed",
+    "Right eye permanently injured"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter II: The Animated Movie (1994)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Tiger Knee approach"
+   ],
+   "limitations": [
+    "Right eye permanently injured"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Sagat",
+     "supports": "Moves, feats, results vs Ryu, Go Hibiki, Dan, Adon and Nuakan, weaknesses, other depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Obliterated Go Hibiki with the Tiger Shot after Go gouged out his right eye.",
+     "citation": "Sagat page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Won the Emperor of Muay Thai title by defeating Nuakan.",
+     "citation": "Sagat page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Tore a large tree apart with a training punch after vowing to counter the Shoryuken.",
+     "citation": "Sagat page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Adon with Tiger Destruction in Street Fighter IV.",
+     "citation": "Sagat page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Easily defeated Hugo in Ryu Final.",
+     "citation": "Sagat page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Go Hibiki in the Chun-Li miniseries.",
+     "citation": "Sagat page, results",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ryu",
+     "result": "loss",
+     "citation": "Sagat page, results",
+     "note": "Ryu won Street Fighter with a Shoryuken that left Sagat's chest scar, and won Super Street Fighter II.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ryu",
+     "result": "win",
+     "citation": "Sagat page, results",
+     "note": "Sagat won in Alpha (retconned: Ryu held back), Alpha 2 (Ryu let him win) and Street Fighter EX.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Adon",
+     "result": "win",
+     "citation": "Sagat page, results",
+     "note": "Defeated Adon in Street Fighter IV.",
+     "depiction": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Ken Masters",
+     "result": "loss",
+     "citation": "Sagat page, results",
+     "note": "Ken knocked Sagat out in the live-action movie; this is a separate continuity.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The live-action result is a separate continuity and is only noted.",
+    "Provisional: one page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Blanka",
+   "continuity": "Street Fighter series (Capcom, 1991-2023), Street Fighter II: The Animated Movie and UDON comics",
+   "summary": "Blanka is a green, beast-like fighter from Brazil with a self-taught animal style. He rolls into a ball for his Rolling Attack and shocks anyone who touches him with Electric Thunder.",
+   "offense": {
+    "domains": [
+     "physical",
+     "electric"
+    ],
+    "techniques": [
+     "Rolling Attack",
+     "Vertical Rolling",
+     "Electric Thunder",
+     "Ground Shave Rolling",
+     "Lightning Cannonball"
+    ],
+    "range": "melee / short range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Electric Thunder: several thousand volts through his body, shocking anyone who touches him"
+    ]
+   },
+   "weaknesses": [
+    "Cannot move while Electric Thunder is active",
+    "Electric Thunder does not block projectiles",
+    "A small gap near his head and hands lets opponents hit him with less risk of a shock"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter V and Street Fighter 6 (Capcom games)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Rolling Attack",
+    "Vertical Rolling"
+   ],
+   "limitations": [
+    "Electric Thunder is close-range only"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Blanka",
+     "supports": "Blanka's self-taught animal style, Rolling Attack, Electric Thunder, origin story and film, series and comic depictions."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Electric_Thunder",
+     "supports": "Electric Thunder: several thousand volts, shocks anyone touching him, cannot move while active, no projectile protection."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Sends several thousand volts through his body, shocking anyone who touches him (Electric Thunder).",
+     "citation": "Electric Thunder page",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 1
+    },
+    {
+     "claim": "Tucks into a ball and propels himself through the air with his legs (Rolling Attack).",
+     "citation": "Wikipedia Blanka page",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Zangief in Street Fighter Alpha 3 after riding a truck to civilization for the first time.",
+     "citation": "Wikipedia Blanka page, Alpha 3",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Zangief",
+     "result": "win",
+     "citation": "Wikipedia Blanka page, Alpha 3",
+     "note": "Blanka defeats Zangief after the Alpha 3 truck ride.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Electric Thunder shocks anyone touching him with several thousand volts.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "The Blanka fan-wiki page failed to load; only Wikipedia and the Electric Thunder page were read.",
+    "UDON Blanka as a Shadaloo living weapon was only seen in a snippet and is not claimed as a feat.",
+    "Provisional: two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Sakura Kasugano",
+   "continuity": "Street Fighter series (Capcom, 1996-2023), Street Fighter Alpha: The Animation, Street Fighter IV: The Ties That Bind and UDON comics",
+   "summary": "Sakura Kasugano is a schoolgirl who taught herself Ryu's Ansatsuken moves after seeing him fight. Her versions are weaker than Ryu's, but she has stopped Ryu twice from killing under the Satsui no Hado.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Hadoken",
+     "Shunpukyaku",
+     "Shouoken",
+     "Shinku Hadoken",
+     "Midare Zakura",
+     "Haru Ichiban"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit and persistence rather than durability"
+    ]
+   },
+   "weaknesses": [
+    "Her Ryu-style moves are emulated and weaker than Ryu's",
+    "Low stamina and a weak projectile",
+    "Cannot throw Hadokens the full screen length"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter Alpha: The Animation (OVA)",
+     "kind": "comic"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Quick footwork"
+   ],
+   "limitations": [
+    "High-risk, high-reward style"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Sakura",
+     "supports": "Alternate forms, moves, feats, results vs Karin, Blanka, Ogre, weaknesses, other depictions."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Ashura_Senku",
+     "supports": "Dark Sakura listed as a user of Ashura Senku."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defended Ryu from M. Bison in Street Fighter Alpha 3.",
+     "citation": "Sakura page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Stopped Ryu from killing C. Viper while he was under Satsui no Hado control.",
+     "citation": "Sakura page, feats, The Ties That Bind",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated several Shadaloo spies with a Hadoken at Ken's wedding (Sakura Ganbaru manga).",
+     "citation": "Sakura page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "claim": "Helped defeat Ogre in Street Fighter X Tekken with Blanka.",
+     "citation": "Sakura page, feats",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Karin",
+     "result": "win",
+     "citation": "Sakura page, results",
+     "note": "Beat Karin in their first fight in the Sakura Ganbaru manga.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    },
+    {
+     "opponent": "Karin",
+     "result": "loss",
+     "citation": "Sakura page, results",
+     "note": "Karin beat her in the Alpha 3 rematch, though Karin later said she won only by luck.",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The page does not state results against Ryu, Blanka or Ken.",
+    "Marvel vs. Capcom feats are crossover and are not counted.",
+    "Provisional: two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Sakura Kasugano|Dark Sakura",
+   "continuity": "Marvel Super Heroes vs. Street Fighter and UDON Street Fighter Unlimited",
+   "summary": "Dark Sakura (Sunburned Sakura) is Sakura under the Satsui no Hado: her skin darkens and she fights with a stronger, flatter-flying Hadoken and the Ashura Senku glide. In Street Fighter Unlimited she fights Akuma, Bison and Ryu.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "magic"
+    ],
+    "techniques": [
+     "Dark Hadoken (horizontal)",
+     "Ashura Senku",
+     "Shun Goku Satsu (unpowered)"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ashura Senku: an untouchable glide that works as a teleport"
+    ]
+   },
+   "weaknesses": [
+    "Fell to the Satsui no Hado while fighting Akuma",
+    "Her style is unmastered, with odd effects"
+   ],
+   "depictions": [
+    {
+     "title": "Street Fighter series (Capcom games)",
+     "kind": "source"
+    },
+    {
+     "title": "Street Fighter (UDON comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Ashura Senku"
+   ],
+   "limitations": [
+    "Satsui no Hado is a corrupting power"
+   ],
+   "sources": [
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Sakura",
+     "supports": "Sunburned / Dark Sakura: Satsui no Hado, horizontal Hadokens, UDON Street Fighter Unlimited fights against Akuma, Bison and Ryu."
+    },
+    {
+     "url": "https://streetfighter.fandom.com/wiki/Ashura_Senku",
+     "supports": "Dark Sakura listed as an Ashura Senku user."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Uses the Dark Hado and fights Akuma, Bison and Ryu in Street Fighter Unlimited.",
+     "citation": "Sakura page, other depictions",
+     "depiction": "Street Fighter (UDON comics)",
+     "source": 0
+    },
+    {
+     "claim": "Ashura Senku glide: cannot be hit during the glide, so it works as a teleport.",
+     "citation": "Ashura Senku page",
+     "depiction": "Street Fighter series (Capcom games)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Dark Sakura is listed as a user of Ashura Senku.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Outcomes of the fights in Street Fighter Unlimited were not on the page text.",
+    "Provisional: two pages; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Sakura consumed by the Satsui no Hado: darkened skin, a flatter, stronger Hadoken, and the Ashura Senku glide."
+  }
+ ]
+}

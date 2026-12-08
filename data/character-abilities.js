@@ -2914,9 +2914,30 @@ const CHARACTER_ABILITY_RECORDS_FORCE_GODS = {
     {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis", "feat": "Possesses vast telekinetic abilities in addition to feeding on the Force energy of the planet Katarr.", "source": "https://www.comicvine.gamespot.com/darth-nihilus/4005-47874/", "continuity": "Star Wars Legends: Knights of the Old Republic II: The Sith Lords", "verification": "credible", "audit": "2026-12-force-gods"}
   ]
 };
+/* ---- 2026-12 Street Fighter batch (Claude): eight characters added at Garrett's request (2026-12-08).
+   Sources are the Street Fighter Wiki pages opened during research. Characters not listed here have no
+   sourced ability record; a missing record is not a ruling that they lack the power. */
+const CHARACTER_ABILITY_RECORDS_STREET_FIGHTER = {
+  "games:Ken Masters": [
+    {"tag": "fire", "tags": ["fire-control"], "kind": "v-trigger fire", "feat": "Heat Rush channels flames through Ken's whole body, turning his Hadoken into the Shakunetsu Hadoken and adding flames to his Tatsumaki Senpukyaku and Shoryuken.", "source": "https://streetfighter.fandom.com/wiki/Heat_Rush", "continuity": "Street Fighter V", "limitation": "Temporary V-Trigger state", "verification": "credible", "audit": "2026-12-street-fighter"}
+  ],
+  "games:Akuma": [
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "ashura-senku", "feat": "Ashura Senku: Akuma glides to another spot and cannot be hit during the glide, so it works as a teleport.", "source": "https://streetfighter.fandom.com/wiki/Ashura_Senku", "continuity": "Super Street Fighter II Turbo through Street Fighter 6", "verification": "credible", "audit": "2026-12-street-fighter"}
+  ],
+  "games:Dhalsim": [
+    {"tag": "fire", "tags": ["fire-control"], "kind": "yoga-fire", "feat": "Breathes a small fireball that burns the opponent (Yoga Fire).", "source": "https://streetfighter.fandom.com/wiki/Yoga_Fire", "continuity": "Street Fighter II through Street Fighter V", "verification": "credible", "audit": "2026-12-street-fighter"},
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "teleport", "feat": "In Street Fighter V he teleports to the other side of the opponent for crossups.", "source": "https://streetfighter.fandom.com/wiki/Yoga_Fire", "continuity": "Street Fighter V", "verification": "credible", "audit": "2026-12-street-fighter"}
+  ],
+  "games:Blanka": [
+    {"tag": "electric", "tags": ["electric-control"], "kind": "electric-thunder", "feat": "Electric Thunder sends several thousand volts through his body, shocking anyone who touches him.", "source": "https://streetfighter.fandom.com/wiki/Electric_Thunder", "continuity": "Street Fighter II through Street Fighter 6", "limitation": "Close range only; he cannot move while it is active and it does not stop projectiles", "verification": "credible", "audit": "2026-12-street-fighter"}
+  ],
+  "games:Cammy": [
+    {"tag": "flight", "tags": ["pilot"], "kind": "pilot", "feat": "Guile's team pilot in the Street Fighter animated series.", "source": "https://streetfighter.fandom.com/wiki/Cammy", "continuity": "Street Fighter animated series (1995)", "limitation": "Pilot only; no flight of her own", "verification": "credible", "audit": "2026-12-street-fighter"}
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3689,6 +3710,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Widowmaker": [],
     "Agent 47": ["stealth", "infiltration"],
     "Bayonetta": ["magic", "spellcaster"],
+    "Ken Masters": ["fire", "fire-control"],
+    "Akuma": ["teleport", "self-teleport"],
+    "Cammy": ["flight", "pilot"],
+    "Zangief": [],
+    "Dhalsim": ["fire", "fire-control", "teleport", "self-teleport"],
+    "Sagat": [],
+    "Blanka": ["electric", "electric-control"],
+    "Sakura Kasugano": [],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],

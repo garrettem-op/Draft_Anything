@@ -134,6 +134,14 @@ no('games:Mario','Cat Mario','red','The Super Bell cat suit is yellow rather tha
 yes('games:Mewtwo','Armored Mewtwo','tech','Giovanni\u2019s engineered armor; owner ruling 2026-11-10: armor alone counts for Tech Titans.','Pok\u00e9mon: The First Movie (1998)');
 yes('games:Charizard','Gigantamax Charizard','giants','Same form as the Pok\u00e9mon pool record: Gigantamax produces a towering, stadium-scale enlargement.','Pok\u00e9mon Sword and Shield (2019)');
 
+// Street Fighter additions (2026-12-08). Decisions rest on the Street Fighter Wiki pages cited in each batch record.
+yes('games:Ken Masters','Violent Ken','teleport','Violent Ken has a teleport dash, the Rasetsu Kyaku.','https://streetfighter.fandom.com/wiki/Ken_Masters');
+yes('games:Akuma','Shin Akuma','teleport','Shin Akuma uses Ashura Senku, a glide that cannot be hit and works as a teleport, in SNK vs. Capcom: SVC Chaos.','https://streetfighter.fandom.com/wiki/Ashura_Senku');
+no('games:Akuma','Oni Akuma','teleport','Oni loses Akuma\'s teleport and gets the Rakan Dantojin instead.','https://streetfighter.fandom.com/wiki/Oni');
+yes('games:Akuma','Oni Akuma','electric','Oni\'s Shakunetsu Hadoken becomes the electric Gorai Hadoken.','https://streetfighter.fandom.com/wiki/Oni');
+no('games:Cammy','Killer Bee','flight','The pilot role is documented only in the Street Fighter animated series; the Killer Bee form comes from the games and the Animated Movie, where no piloting is shown.','https://streetfighter.fandom.com/wiki/Cammy');
+yes('games:Sakura Kasugano','Dark Sakura','teleport','Dark Sakura is listed as a user of Ashura Senku, a glide that cannot be hit and works as a teleport.','https://streetfighter.fandom.com/wiki/Ashura_Senku');
+
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={
  decision:'yes',

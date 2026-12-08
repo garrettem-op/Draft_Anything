@@ -2519,6 +2519,66 @@
       "origin": "Lilo & Stitch (2002) · instinctive destructive state",
       "continuity": "Disney animation"
     }
+  ],
+  "games:Ken Masters": [
+    {
+      "name": "Violent Ken",
+      "changes": {
+        "spd": 8,
+        "str": 6,
+        "clu": -12
+      },
+      "origin": "SNK vs. Capcom: SVC Chaos · Ultra Street Fighter II · Bison brainwashing",
+      "continuity": "Capcom"
+    }
+  ],
+  "games:Akuma": [
+    {
+      "name": "Shin Akuma",
+      "changes": {
+        "spd": 6,
+        "str": 5,
+        "ref": 4,
+        "end": -8
+      },
+      "origin": "Super Street Fighter II Turbo · Capcom vs. SNK 2 · Akuma at full power",
+      "continuity": "Capcom"
+    },
+    {
+      "name": "Oni Akuma",
+      "changes": {
+        "siz": 10,
+        "str": 5,
+        "tch": -10,
+        "end": -4
+      },
+      "origin": "Super Street Fighter IV: Arcade Edition · Akuma without humanity",
+      "continuity": "Capcom"
+    }
+  ],
+  "games:Cammy": [
+    {
+      "name": "Killer Bee",
+      "changes": {
+        "iq": -10,
+        "clu": -10,
+        "ldr": -15
+      },
+      "origin": "Street Fighter Alpha 3 · Shadaloo Doll conditioning",
+      "continuity": "Capcom"
+    }
+  ],
+  "games:Sakura Kasugano": [
+    {
+      "name": "Dark Sakura",
+      "changes": {
+        "str": 8,
+        "tch": -6,
+        "clu": -10
+      },
+      "origin": "Marvel Super Heroes vs. Street Fighter · Street Fighter Unlimited · Satsui no Hado",
+      "continuity": "Capcom"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
