@@ -56,5 +56,37 @@ The rest are process and must be answered in the PR description.
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.
 
+## The standard: what the most complete records have (survey 2026-12-08)
+Measured across the 1,170 non-NBA identities. The best-covered characters (Witch-king of Angmar, Lord Voldemort, Gandalf, Dumbledore, McGonagall) have 15-16 of the 26 layers checked, the median has 8, and no one has all 26, because many layers apply only to some characters. So the standard is two parts.
+
+**Universal, every character gets these** (share of the roster that has them today):
+| Layer | Today |
+| --- | --- |
+| Research record, all-depictions scope (source, sequels, comics) | 99% |
+| Sourced feats naming their depiction | 96% |
+| Two or more independent sources | 65% (raise it) |
+| Campaign tag claims with a cited source | 75% |
+| 16 Phase 1 decisions | 100% |
+| Attack profile accounted for (profile, move, combat extra, or recorded review) | 100% |
+| Character Guide / lore (MCU, Toons, DC, Middle-earth, Harry Potter) | 100% in those pools; the other five pools have none yet |
+| Attributes with a reason and source | template pools only; hand-authored pools reviewed through documented results |
+
+**Situational, decide each one explicitly: add it, or write "does not apply, because...". Blank is not an answer.**
+| Layer | When it applies | Today |
+| --- | --- | --- |
+| Ability tags | any documented power | 57% |
+| Research move and reviewed power tier | a documented attack | 42% / 23% |
+| Fighting proficiency | documented weapon or martial skill | 25% |
+| Durability, anticipation | documented body or evasion beyond the ordinary | 7% / under 1% |
+| Individual V1 attack profile, power shield | iconic casters and exceptional powers | 4% / 1% |
+| Named counters, documented duels, prophecies | the record names one | 1% / 4% / under 1% |
+| Leadership domain | Leadership 84 or higher | 8% |
+| Sidekick or specialist role | known sidekick or supporter | 10% |
+| Archetype and tag chemistry groups | sourced membership | 20% |
+| Variants (all-or-nothing, section 7) | named forms | 12% have forms; 3% have every form reviewed |
+| Portrait | optional | under 1% |
+
+`tools/character-completeness.cjs` enforces the universal rows that are mechanical: record in all-depictions scope with at least one feat, a guide in the five guided pools, attack profile, and the variant rules. The situational rows are enforced by the PR description answering each one.
+
 ## Existing gaps
-`docs/character-completeness-baseline.json` lists characters that already had unfinished variants or records when this check landed. They are grandfathered; the test fails if a character is complete but still listed, so the list only shrinks. Work through it pool by pool.
+`docs/character-completeness-baseline.json` lists characters that already had unfinished variants, records, guides or feats when this check landed (extended once on 2026-12-08 when the record and guide rules were added). They are grandfathered; the test fails if a character is complete but still listed, so the list only shrinks. Work through it pool by pool.

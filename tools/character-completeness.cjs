@@ -28,21 +28,41 @@ const TIERS = require('../research/option-c/power-tiers.json');
    combat-transfer record instead and are exempt. */
 const PROFILED = new Set([...Object.keys(ATTACK.CORE), ...MOVES.rows.map(r => r[0]), ...MOVES.recorded,
   ...MOVES.combat.map(r => r[0]), ...Object.keys(TIERS.noMove || {})]);
+/* Pools that carry a Character Guide (lore, works, powers, feats, limits, sources) for every character. */
+const GUIDED_POOLS = new Set(['mcu', 'toons', 'dc', 'lotr', 'harrypotter']);
 const hasAttackProfile = id => id.startsWith('nba:') || PROFILED.has(id);
 
 const ROOT = path.resolve(__dirname, '..');
 const BASELINE = path.join(ROOT, 'docs/character-completeness-baseline.json');
 const isText = s => typeof s === 'string' && s.trim().length > 0;
 
+function recordBodies() {
+  const dir = path.join(ROOT, 'research/option-c/batches'), m = new Map();
+  for (const f of fs.readdirSync(dir)) for (const p of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).characters || []) m.set(p.id, p);
+  return m;
+}
+
 function gaps() {
   const game = loadGame({ extraPools: RESEARCH_EXTRA_POOL_IDS });
   const a = audit();
+  a.recordBodies = recordBodies();
+  const guideIds = new Set();
+  for (const [p, m] of Object.entries(game.ctx.window.DA_CHARACTER_GUIDES || {})) for (const n of Object.keys(m || {})) guideIds.add(p + ':' + n);
+  for (const [p, m] of Object.entries(game.ctx.window.DA_POOL_LORE || {})) for (const n of Object.keys(m || {})) guideIds.add(p + ':' + n);
   const out = new Map();           // base id -> list of gap strings
   const add = (id, g) => (out.get(id) || out.set(id, []).get(id)).push(g);
   for (const c of game.roster) {
     if (!Array.isArray(c.a) || c.a.length !== 12 || c.a.some(v => !Number.isInteger(v) || v < 0 || v > 99)) add(c.id, 'attributes: need 12 whole numbers 0-99');
     if (!isText(c.t)) add(c.id, 'roster blurb missing');
     if (!a.records.has(c.id)) add(c.id, 'research record missing');
+    if (c.pool !== 'nba') {
+      const rec = a.recordBodies && a.recordBodies.get(c.id);
+      if (rec) {
+        if (rec.depictionScope !== 'all') add(c.id, 'research record: not yet covering source, sequels and comics (depictionScope all)');
+        if (!Array.isArray(rec.feats) || !rec.feats.length) add(c.id, 'research record: no sourced feats');
+      }
+      if (GUIDED_POOLS.has(c.pool) && !guideIds.has(c.id)) add(c.id, 'character guide / lore entry missing');
+    }
     if (!hasAttackProfile(c.id)) add(c.id, 'attack profile: no individual profile, research move or recorded review');
   }
   const live = new Set(game.roster.map(c => c.id));
