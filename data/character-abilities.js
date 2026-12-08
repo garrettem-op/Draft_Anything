@@ -2872,9 +2872,51 @@ const CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN = Object.freeze({
     }
   ]
 });
+/* ---- 2026-12 Force gods batch (Claude): Star Wars additions requested by Garrett (2026-12-08).
+   Canon plus Legends, each record names its depiction. Sources are the StarWars Fandom (Wookieepedia)
+   pages opened during research. Revan and Bane are deliberately not tagged: no specific, sourced
+   power feat was confirmed, and a missing record is not a ruling that they lack the power. */
+const CHARACTER_ABILITY_RECORDS_FORCE_GODS = {
+  "starwars:Abeloth": [
+    {"tag": "psychic", "tags": ["telekinesis", "mind-control"], "kind": "telekinesis / possession", "feat": "Suspends Vestara Khai in the air, throws her into a cavern wall and repels attackers with a Force wave; possesses Callista Ming, Akanah and Dyon Stadd, sharing her Force essence among several bodies.", "source": "https://starwars.fandom.com/wiki/Abeloth", "continuity": "Star Wars Legends: Fate of the Jedi novels", "limitation": "Possession works through hosts she has taken or shared her essence with", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "electric", "tags": ["electric-control"], "kind": "Force lightning", "feat": "Strikes Vestara Khai with Force lightning; Khai deflects it back at her.", "source": "https://starwars.fandom.com/wiki/Abeloth", "continuity": "Star Wars Legends: Fate of the Jedi novels", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "self-regeneration", "feat": "Heals herself by feeding on the fear of Pydyr's population.", "source": "https://starwars.fandom.com/wiki/Abeloth", "continuity": "Star Wars Legends: Fate of the Jedi novels", "limitation": "Fed by fear and Force essence rather than constant", "verification": "credible", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:The Father": [
+    {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Sprouts wings from his back and flies to his fighting children.", "source": "https://starwars.fandom.com/wiki/Father_(Mortis)", "continuity": "The Clone Wars season 3 Mortis arc ('Overlords', 'Altar of Mortis', 'Ghosts of Mortis')", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "psychic", "tags": ["telekinesis", "mind-control"], "kind": "Force push / memory purge", "feat": "Unleashes a Force push that sends the Son and the Daughter flying out of a window, and purges Anakin's memories by touching his head with one finger.", "source": "https://starwars.fandom.com/wiki/Father_(Mortis)", "continuity": "The Clone Wars season 3 Mortis arc", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "self-teleport", "feat": "Teleports instantly while testing Anakin on Mortis.", "source": "https://starwars.fandom.com/wiki/Father_(Mortis)", "continuity": "The Clone Wars season 3 Mortis arc", "limitation": "Powers tied to the realm of Mortis", "verification": "credible", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:The Son": [
+    {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies without his gargoyle form.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "electric", "tags": ["electric-control"], "kind": "Force lightning", "feat": "Uses red Force lightning on his Father.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis / Force push", "feat": "Wields telekinesis and Force push; also shows Anakin a vision of his future in the Well of the Dark Side.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis' and 'Ghosts of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "self-teleport", "feat": "Appears and disappears at will, entering secured structures and starships unnoticed; the wiki calls it teleportation-like movement.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "limitation": "Described as teleportation-like rather than named teleportation", "verification": "needs-review", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:The Daughter": [
+    {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies in her griffin form.", "source": "https://starwars.fandom.com/wiki/Daughter", "continuity": "The Clone Wars season 3 Mortis arc", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "healing", "tags": ["heals-others"], "kind": "life transfer", "feat": "In her final moments she drains her remaining life force into Ahsoka Tano, using Anakin as a conduit, and restores Ahsoka to life.", "source": "https://starwars.fandom.com/wiki/Daughter", "continuity": "The Clone Wars 'Ghosts of Mortis'", "limitation": "One-time sacrifice that cost her life", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis / Force push", "feat": "Lifts her brother into the air and holds him in place; one Force push knocks the Son out of his gargoyle form.", "source": "https://starwars.fandom.com/wiki/Daughter", "continuity": "The Clone Wars season 3 Mortis arc", "verification": "credible", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:Exar Kun": [
+    {"tag": "psychic", "tags": ["telekinesis", "mind-control"], "kind": "telekinesis / domination", "feat": "Pulls his lightsaber to his hand, rips the Dark Holocron from Odan-Urr's grasp and flings Sylvar away; dominates Chancellor Sidrona's mind and makes him repeat his pronouncement.", "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends", "continuity": "Star Wars Legends: Tales of the Jedi comics (Dark Lords of the Sith, The Sith War)", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "Sith sorcery / alchemy", "feat": "Uses Sith magic to freeze the Senate onlookers, and Sith alchemy to create terentateks and battle hydras.", "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends", "continuity": "Star Wars Legends: Tales of the Jedi comics (The Sith War #3, Dark Lords of the Sith #5)", "verification": "credible", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:Starkiller": [
+    {"tag": "psychic", "tags": ["telekinesis", "mind-control"], "kind": "telekinesis / mind trick", "feat": "Hurls debris and furniture in the duel with Rahm Kota, Force-chokes enemies, and on Kashyyyk puts one trooper to sleep and convinces another he is authorized to be there.", "source": "https://starwars.fandom.com/wiki/Galen_Marek", "continuity": "Star Wars Legends: The Force Unleashed (game, novel, comic)", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "electric", "tags": ["electric-control"], "kind": "Force lightning", "feat": "Kills a rancor with a bolt on the way to the Felucian village and redirects Palpatine's lightning back at him on the Death Star.", "source": "https://starwars.fandom.com/wiki/Galen_Marek", "continuity": "Star Wars Legends: The Force Unleashed", "verification": "credible", "audit": "2026-12-force-gods"},
+    {"tag": "flight", "tags": ["pilot"], "kind": "pilot", "feat": "Described as a skilled pilot; flies the Rogue Shadow to Felucia and takes over piloting for the trip.", "source": "https://starwars.fandom.com/wiki/Galen_Marek", "continuity": "Star Wars Legends: The Force Unleashed", "limitation": "Pilot only; his Force jumps and leaps are not flight", "verification": "credible", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:Darth Plagueis": [
+    {"tag": "healing", "tags": ["heals-others"], "kind": "keeping others from death", "feat": "Palpatine says Plagueis could influence midi-chlorians to create life and keep the ones he cared about from dying.", "source": "https://starwars.fandom.com/wiki/Darth_Plagueis", "continuity": "Revenge of the Sith (2005); The Star Wars Book", "limitation": "Reported by Palpatine, not shown on screen in the sources reviewed; Plagueis could not save himself", "verification": "needs-review", "audit": "2026-12-force-gods"}
+  ],
+  "starwars:Darth Nihilus": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis", "feat": "Possesses vast telekinetic abilities in addition to feeding on the Force energy of the planet Katarr.", "source": "https://www.comicvine.gamespot.com/darth-nihilus/4005-47874/", "continuity": "Star Wars Legends: Knights of the Old Republic II: The Sith Lords", "verification": "credible", "audit": "2026-12-force-gods"}
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3900,6 +3942,16 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Wicket": [],
     "Jar Jar Binks": ["aquatic", "water-breathing", "swimmer"],
     "Watto": ["flight", "natural-flight"],
+    "Abeloth": ["psychic", "telekinesis", "mind-control", "electric", "electric-control", "healing", "self-regeneration"],
+    "The Father": ["flight", "natural-flight", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
+    "The Son": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "teleport", "self-teleport"],
+    "The Daughter": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "heals-others"],
+    "Darth Revan": [],
+    "Darth Bane": [],
+    "Darth Plagueis": ["healing", "heals-others"],
+    "Darth Nihilus": ["psychic", "telekinesis"],
+    "Exar Kun": ["magic", "spellcaster", "psychic", "telekinesis", "mind-control"],
+    "Starkiller": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control"],
   }),
   dc: Object.freeze({
     "Superman": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],

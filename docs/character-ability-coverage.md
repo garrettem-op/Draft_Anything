@@ -8,33 +8,33 @@ name lists or description keywords. Counts are characters holding each broad tag
 
 | Tag | nba | mcu | toons | muppets | games | pokemon | starwars | dc | lotr | harrypotter | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| flight | 0 | 34 | 20 | 4 | 37 | 30 | 38 | 36 | 11 | 26 | 236 |
-| magic | 0 | 10 | 9 | 4 | 20 | 1 | 0 | 15 | 25 | 77 | 161 |
-| psychic | 0 | 13 | 1 | 2 | 7 | 37 | 27 | 5 | 3 | 3 | 98 |
+| flight | 0 | 35 | 20 | 6 | 37 | 30 | 42 | 36 | 11 | 26 | 243 |
+| magic | 0 | 10 | 9 | 4 | 20 | 1 | 1 | 15 | 25 | 77 | 162 |
+| psychic | 0 | 13 | 1 | 2 | 7 | 37 | 34 | 5 | 3 | 3 | 105 |
 | aquatic | 0 | 2 | 13 | 0 | 1 | 42 | 3 | 7 | 4 | 0 | 72 |
 | fire | 0 | 1 | 8 | 0 | 21 | 47 | 3 | 3 | 8 | 5 | 96 |
 | ice | 0 | 0 | 5 | 0 | 12 | 60 | 0 | 6 | 0 | 0 | 83 |
-| electric | 0 | 5 | 2 | 0 | 16 | 58 | 4 | 4 | 0 | 0 | 89 |
-| tech | 0 | 34 | 13 | 1 | 26 | 1 | 21 | 14 | 0 | 0 | 110 |
+| electric | 0 | 5 | 2 | 0 | 16 | 58 | 7 | 4 | 0 | 0 | 92 |
+| tech | 0 | 34 | 13 | 1 | 26 | 1 | 22 | 14 | 0 | 0 | 111 |
 | stealth | 0 | 13 | 6 | 0 | 10 | 6 | 5 | 10 | 5 | 9 | 64 |
-| teleport | 0 | 17 | 5 | 2 | 17 | 32 | 0 | 11 | 0 | 15 | 99 |
-| healing | 0 | 14 | 3 | 0 | 11 | 8 | 4 | 17 | 5 | 3 | 65 |
-| giants | 0 | 8 | 6 | 6 | 4 | 2 | 1 | 3 | 9 | 7 | 46 |
+| teleport | 0 | 22 | 6 | 2 | 22 | 33 | 2 | 18 | 0 | 25 | 130 |
+| healing | 0 | 14 | 3 | 0 | 11 | 8 | 7 | 17 | 5 | 3 | 68 |
+| giants | 0 | 8 | 6 | 6 | 4 | 2 | 1 | 3 | 11 | 7 | 48 |
 
 ## Specific tags
 
 | Broad | Specific tag | Characters |
 | --- | --- | ---: |
-| flight | natural-flight | 109 |
+| flight | natural-flight | 115 |
 | flight | powered-flight | 59 |
 | flight | glide | 9 |
-| flight | pilot | 58 |
+| flight | pilot | 59 |
 | flight | mount | 9 |
-| magic | spellcaster | 155 |
+| magic | spellcaster | 156 |
 | magic | magic-item | 9 |
 | psychic | telepathy | 31 |
-| psychic | telekinesis | 73 |
-| psychic | mind-control | 26 |
+| psychic | telekinesis | 80 |
+| psychic | mind-control | 30 |
 | aquatic | water-breathing | 17 |
 | aquatic | swimmer | 65 |
 | aquatic | water-control | 7 |
@@ -42,21 +42,24 @@ name lists or description keywords. Counts are characters holding each broad tag
 | fire | fire-weapon | 6 |
 | ice | ice-control | 80 |
 | ice | ice-weapon | 3 |
-| electric | electric-control | 86 |
+| electric | electric-control | 89 |
 | electric | electric-weapon | 3 |
 | tech | powered-armor | 27 |
 | tech | robot-or-ai | 24 |
 | tech | cyborg | 10 |
-| tech | gadgets | 43 |
+| tech | gadgets | 44 |
 | tech | inventor | 34 |
 | stealth | invisibility | 19 |
 | stealth | infiltration | 49 |
-| teleport | self-teleport | 78 |
-| teleport | portals | 17 |
-| teleport | teleports-others | 15 |
-| healing | self-regeneration | 45 |
-| healing | heals-others | 27 |
-| giants | giant-sized | 30 |
+| teleport | self-teleport | 105 |
+| teleport | portals | 23 |
+| teleport | teleports-others | 24 |
+| teleport | magical-teleport | 11 |
+| teleport | digital-manifestation | 0 |
+| teleport | dimensional-transport | 5 |
+| healing | self-regeneration | 46 |
+| healing | heals-others | 29 |
+| giants | giant-sized | 32 |
 | giants | size-change | 17 |
 
 ## Provenance of every granted broad tag
@@ -64,19 +67,19 @@ name lists or description keywords. Counts are characters holding each broad tag
 | Pool | Evidence | Evidence (role-based) | Carry-over | Total |
 | --- | ---: | ---: | ---: | ---: |
 | nba | 0 | 0 | 0 | 0 |
-| mcu | 60 | 0 | 91 | 151 |
-| toons | 66 | 0 | 25 | 91 |
-| muppets | 17 | 0 | 2 | 19 |
-| games | 157 | 0 | 25 | 182 |
-| pokemon | 226 | 0 | 98 | 324 |
-| starwars | 84 | 0 | 22 | 106 |
-| dc | 131 | 0 | 0 | 131 |
-| lotr | 70 | 0 | 0 | 70 |
-| harrypotter | 137 | 8 | 0 | 145 |
+| mcu | 66 | 0 | 91 | 157 |
+| toons | 67 | 0 | 25 | 92 |
+| muppets | 19 | 0 | 2 | 21 |
+| games | 162 | 0 | 25 | 187 |
+| pokemon | 227 | 0 | 98 | 325 |
+| starwars | 105 | 0 | 22 | 127 |
+| dc | 138 | 0 | 0 | 138 |
+| lotr | 72 | 0 | 0 | 72 |
+| harrypotter | 147 | 8 | 0 | 155 |
 
 Carry-over origins: name-list 94, research-guide 46, roster-description 56, curated-aerial 30, pokemon-type 37.
 
-`CHARACTER_ABILITIES` holds 956 source-linked records for 543 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
+`CHARACTER_ABILITIES` holds 1011 source-linked records for 564 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
 
 ## Disputed grants (verdict incorrect: excluded from the index)
 
@@ -117,11 +120,8 @@ Carry-over origins: name-list 94, research-guide 46, roster-description 56, cura
 
 - `mcu:Smart Hulk` **healing**: Counter-evidence: Smart Hulk's arm, injured by the Snap in Endgame, never healed by itself. In She-Hulk ep 1 he needed an inhibitor and then Jen's synthesized blood to 'completely heal his arm'. No positive regeneration scene found for the Smart Hulk form.
 - `mcu:Gorr the God Butcher` **healing**: Wiki says the Necrosword grants a regenerative healing factor, but I found no specific on-screen healing scene.
-- `mcu:Electro` **teleport**: Wiki lists teleportation by dissolving into electricity; no specific scene confirmed.
 - `toons:Edna Mode` **tech**: She makes the tech for others; no source shows her personally relying on gadgets or armor. Designer is a job title, so this is the owner's call. Leaning no.
 - `muppets:Bernice` **flight**: The source never shows her flying (its only flying reference is a different bird). Not confirmed.
-- `muppets:Hoots the Owl` **flight**: Backstory wording only (possibly figurative); no on-screen flight found.
-- `muppets:Sam Eagle` **flight**: No source found showing him fly; Wikipedia mentions no flight, and Muppet Wiki's page would not load. Being a bird is not evidence.
 - `muppets:Slimey the Worm` **flight**: He is a crew member and astronaut, but no source shows him piloting. Under the brief, riding a spacecraft is not flight unless he pilots it.
 - `muppets:Uncle Deadly` **stealth**: He lurks as a phantom, but no source shows invisibility or notable stealth. Lean no.
 - `muppets:Uncle Deadly` **magic**: The source describes no supernatural powers (no vanishing, no spells). Lean no.
@@ -159,25 +159,18 @@ Carry-over origins: name-list 94, research-guide 46, roster-description 56, cura
 - `dc:Darkseid` **flight**: Round 3: only the Wikipedia infobox lists Flight; no article text, DC Database (Prime Earth) or dc.com page describes him flying or levitating. His documented movement is teleportation and Boom Tubes.
 - `dc:Trigon` **flight**: Round 3, re-queued after PR #56 review: Wikipedia lists flight only in a power summary ('can fly, generate energy blasts, teleport') and names no issue, story or episode. Needs a scene where Trigon himself flies or levitates.
 - `dc:Trigon` **psychic**: Seed-list grant removed pending a documented telepathy scene.
-- `dc:Trigon` **teleport**: Seed-list grant removed pending a documented teleport or portal scene.
 - `dc:The Spectre` **healing**: Seed-list grant removed pending a documented healing scene.
 - `dc:Death of the Endless` **magic**: Needs an owner ruling: Death is a personification, not a spellcaster.
 - `dc:Doctor Fate` **psychic**: Telepathy appears in some eras; a specific scene is needed.
 - `lotr:Quickbeam` **giants**: Round 3: Tolkien Gateway gives only 'Tall'; no page states a height or size comparison for Quickbeam. Treebeard's 14 ft does not carry over.
-- `lotr:Carcharoth` **giants**: Round 3: sources say only 'grew to great size' and 'huge'; no measurement or fixing comparison.
 - `lotr:Melian` **psychic**: Seed-list grant removed pending a telepathy scene; her documented powers are enchantment and foresight.
 - `lotr:Melian` **healing**: Seed-list grant removed pending a healing scene.
 - `harrypotter:Albus Dumbledore` **psychic**: Seed-list grant removed pending a specific on-page Legilimency scene; Wizarding World materials call him a skilled Legilimens.
 - `harrypotter:Albus Dumbledore` **healing**: Seed-list grant removed pending a scene of Dumbledore healing someone.
 - `harrypotter:Lord Voldemort` **fire**: The fire-serpent duel is a film scene; book support for Voldemort commanding fire was not confirmed.
 - `harrypotter:Minerva McGonagall` **teleport**: Apparition is standard for adult wizards, but no on-page McGonagall Apparition was confirmed.
-- `harrypotter:Sirius Black` **teleport**: No on-page Apparition by Sirius was confirmed.
-- `harrypotter:Remus Lupin` **teleport**: No on-page Apparition by Lupin was confirmed.
-- `harrypotter:Bellatrix Lestrange` **teleport**: At the Ministry she is taken by Voldemort's Apparition (OotP ch. 36); her own on-page Apparition was not confirmed.
-- `harrypotter:Kingsley Shacklebolt` **teleport**: No on-page Apparition by Kingsley was confirmed.
 - `harrypotter:Alastor Moody` **teleport**: No on-page Apparition by Moody was confirmed.
 - `harrypotter:Nymphadora Tonks` **teleport**: No on-page Apparition by Tonks was confirmed.
-- `harrypotter:Winky` **teleport**: No on-page Apparition by Winky was confirmed.
 - `harrypotter:Winky` **magic**: House-elves use magic, but no specific spell by Winky was confirmed.
 - `harrypotter:Obscurus` **magic**: An Obscurus is raw dark magic, not a spellcaster or item. Needs an owner ruling.
 - `harrypotter:Fawkes` **fire**: A phoenix bursts into flame and travels in fire, but no scene of Fawkes directing fire at anything was confirmed.
@@ -185,11 +178,11 @@ Carry-over origins: name-list 94, research-guide 46, roster-description 56, cura
 ## Non-NBA characters with no qualifying power
 
 - **mcu** (46): Captain America, Bruce Banner, Happy Hogan, Gamora, Drax, Taserface, Okoye, Ayo, M'Baku, Sif, Korg, Hercules, Red Skull, Ronan the Accuser, The Collector, Grandmaster, Shang-Chi, Katy, Red Guardian, Taskmaster, John Walker, Zemo, Maria Hill, Phil Coulson, Peggy Carter, Jimmy Woo, Darcy Lewis, MJ, Aunt May, Thena, Makkari, Gilgamesh, Kingo, Sersi, Kingpin, Daredevil, Jessica Jones, Luke Cage, The Punisher, Miek, Valentina Allegra de Fontaine, Mole Man, Stick, Captain Carter, Erik Selvig, Bullseye
-- **toons** (80): Bugs Bunny, Road Runner, Tasmanian Devil, Lola Bunny, Porky Pig, Speedy Gonzales, Sylvester, Foghorn Leghorn, Yosemite Sam, Pepé Le Pew, Elmer Fudd, Michigan J. Frog, Minnie Mouse, Donald Duck, Goofy, Pluto, Phil, Mulan, Simba, Baloo, Tarzan, Jasmine, Belle, Gaston, Quasimodo, Frollo, Phoebus, Scar, Mufasa, Timon, Pumbaa, Shan Yu, Anna, Olaf, Lilo, Captain Hook, Snow White, Cinderella, Woody, Mr. Incredible, Dash, Edna Mode, Sulley, Mike Wazowski, Lightning McQueen, Remy, Shrek, Donkey, Puss in Boots, Po, Master Shifu, Tigress, Homer Simpson, Bart Simpson, Lisa Simpson, Marge Simpson, Fred Flintstone, Barney Rubble, Scooby-Doo, Shaggy, Velma, Fred Jones, Yogi Bear, Popeye, Bluto, Master Splinter, Toph Beifong, Sokka, Johnny Bravo, Courage the Cowardly Dog, Charlie Brown, Lucy van Pelt, Peppermint Patty, Garfield, Tom, Jerry, Bandit, Bluey, Hank Hill, Bob Belcher
-- **muppets** (86): Kermit the Frog, Miss Piggy, Fozzie Bear, Gonzo, Swedish Chef, Rowlf the Dog, Beaker, Statler, Waldorf, Sam Eagle, Pepe the King Prawn, Scooter, Rizzo the Rat, Robin the Frog, Camilla the Chicken, Dr. Teeth, Floyd Pepper, Janice, Zoot, Lips, Lew Zealand, Crazy Harry, Sweetums, Uncle Deadly, Dr. Julius Strangepork, Marvin Suggs, Mahna Mahna, Bobo the Bear, Clifford, Walter, Constantine, Johnny Fiama, Sal Minella, Spa'am, Bean Bunny, Beauregard, Big Mean Carl, Doglion, Seymour, The Newsman, Pops, Hilda, Annie Sue, Mr. Snuffleupagus, Cookie Monster, Elmo, Oscar the Grouch, Bert, Ernie, Zoe, Rosita, Telly Monster, Herry Monster, Prairie Dawn, Baby Bear, Curly Bear, Two-Headed Monster, Guy Smiley, Mr. Johnson, Slimey the Worm, Honkers, Murray Monster, Frazzle, Gladys the Cow, Sherlock Hemlock, Roosevelt Franklin, Barkley, Hoots the Owl, Bernice, Forgetful Jones, Ji-Young, Lefty the Salesman, Grundgetta, Bruno the Trashman, Gobo Fraggle, Wembley Fraggle, Boober Fraggle, Mokey Fraggle, Red Fraggle, Uncle Traveling Matt, Sprocket, Doc, Cotterpin Doozer, Philo and Gunge, Emmet Otter, Ma Otter
+- **toons** (79): Road Runner, Tasmanian Devil, Lola Bunny, Porky Pig, Speedy Gonzales, Sylvester, Foghorn Leghorn, Yosemite Sam, Pepé Le Pew, Elmer Fudd, Michigan J. Frog, Minnie Mouse, Donald Duck, Goofy, Pluto, Phil, Mulan, Simba, Baloo, Tarzan, Jasmine, Belle, Gaston, Quasimodo, Frollo, Phoebus, Scar, Mufasa, Timon, Pumbaa, Shan Yu, Anna, Olaf, Lilo, Captain Hook, Snow White, Cinderella, Woody, Mr. Incredible, Dash, Edna Mode, Sulley, Mike Wazowski, Lightning McQueen, Remy, Shrek, Donkey, Puss in Boots, Po, Master Shifu, Tigress, Homer Simpson, Bart Simpson, Lisa Simpson, Marge Simpson, Fred Flintstone, Barney Rubble, Scooby-Doo, Shaggy, Velma, Fred Jones, Yogi Bear, Popeye, Bluto, Master Splinter, Toph Beifong, Sokka, Johnny Bravo, Courage the Cowardly Dog, Charlie Brown, Lucy van Pelt, Peppermint Patty, Garfield, Tom, Jerry, Bandit, Bluey, Hank Hill, Bob Belcher
+- **muppets** (84): Kermit the Frog, Miss Piggy, Fozzie Bear, Gonzo, Swedish Chef, Rowlf the Dog, Beaker, Statler, Waldorf, Pepe the King Prawn, Scooter, Rizzo the Rat, Robin the Frog, Camilla the Chicken, Dr. Teeth, Floyd Pepper, Janice, Zoot, Lips, Lew Zealand, Crazy Harry, Sweetums, Uncle Deadly, Dr. Julius Strangepork, Marvin Suggs, Mahna Mahna, Bobo the Bear, Clifford, Walter, Constantine, Johnny Fiama, Sal Minella, Spa'am, Bean Bunny, Beauregard, Big Mean Carl, Doglion, Seymour, The Newsman, Pops, Hilda, Annie Sue, Mr. Snuffleupagus, Cookie Monster, Elmo, Oscar the Grouch, Bert, Ernie, Zoe, Rosita, Telly Monster, Herry Monster, Prairie Dawn, Baby Bear, Curly Bear, Two-Headed Monster, Guy Smiley, Mr. Johnson, Slimey the Worm, Honkers, Murray Monster, Frazzle, Gladys the Cow, Sherlock Hemlock, Roosevelt Franklin, Barkley, Bernice, Forgetful Jones, Ji-Young, Lefty the Salesman, Grundgetta, Bruno the Trashman, Gobo Fraggle, Wembley Fraggle, Boober Fraggle, Mokey Fraggle, Red Fraggle, Uncle Traveling Matt, Sprocket, Doc, Cotterpin Doozer, Philo and Gunge, Emmet Otter, Ma Otter
 - **games** (31): Donkey Kong, Ash Ketchum, Professor Oak, Jigglypuff, Captain Falcon, Marth, Amy Rose, Marcus Fenix, Nathan Drake, Sully, Joel Miller, Ellie, Crash Bandicoot, Lara Croft, Garrus Vakarian, Mordin Solus, Pac-Man, Blinky, Ms. Pac-Man, Q*bert, Wreck-It Ralph, Chun-Li, Heihachi Mishima, Tifa Lockhart, Leon S. Kennedy, Jill Valentine, Pyramid Head, Creeper, Isabelle, Tom Nook, Widowmaker
 - **pokemon** (25): Bulbasaur, Ivysaur, Venusaur, Caterpie, Metapod, Weedle, Kakuna, Arbok, Sandshrew, Sandslash, Oddish, Gloom, Vileplume, Paras, Parasect, Diglett, Dugtrio, Bellsprout, Weepinbell, Victreebel, Hitmonlee, Tangela, Pinsir, Ditto, Eevee
-- **starwars** (37): Padmé Amidala, Mon Mothma, Bail Organa, Jyn Erso, Chirrut Îmwe, Baze Malbus, Saw Gerrera, Zeb Orrelios, Finn, Rose Tico, Admiral Holdo, Maz Kanata, Grand Moff Tarkin, Grand Admiral Thrawn, Director Krennic, Stormtrooper, Captain Phasma, General Hux, Aurra Sing, Bossk, Greedo, Cara Dune, Cobb Vanth, Greef Karga, Kuiil, Migs Mayfeld, Captain Rex, Commander Cody, Hunter, Wrecker, Crosshair, Qi'ra, Tobias Beckett, Dryden Vos, Jabba the Hutt, Wampa, Wicket
-- **dc** (26): Green Arrow, Black Canary, Plastic Man, Vixen, Robin (Damian Wayne), Red Robin (Tim Drake), Harley Quinn, Alfred Pennyworth, Commissioner James Gordon, Joker, Reverse-Flash (Eobard Thawne), Zoom (Hunter Zolomon), Cheetah, Ares (DC), Poison Ivy, Riddler, Penguin, Bane, Ra's al Ghul, Scarecrow, Two-Face, Deadshot, Peacemaker, Amanda Waller, Death of the Endless, Perpetua
-- **lotr** (70): Samwise Gamgee, Meriadoc Brandybuck, Peregrin Took, Boromir, Faramir, Denethor II, Arwen Undómiel, Celeborn, Legolas, Gimli, Thranduil, Glorfindel, Círdan the Shipwright, Gil-galad, Celebrimbor, Isildur, Elendil, Anárion, Théoden, Éowyn, Éomer, Gríma Wormtongue, Quickbeam, Shelob, Thorin Oakenshield, Balin, Dwalin, Dáin II Ironfoot, Glóin, Bard the Bowman, Azog, Bolg, Uglúk, Shagrat, Gorbag, Troll Chieftain, Fëanor, Fingolfin, Finwë, Finarfin, Maedhros, Maglor, Celegorm, Caranthir, Curufin, Amrod, Amras, Turgon, Aredhel, Idril Celebrindal, Tuor, Dior Eluchíl, Beren Erchamion, Húrin Thalion, Túrin Turambar, Nienor Níniel, Thingol, Beleg Cúthalion, Mablung, Huan the Hound, Carcharoth, Ecthelion of the Fountain, Ar-Pharazôn, Tar-Míriel, Amandil, Tar-Palantir, Tar-Aldarion, Oromë, Tulkas, Nessa
-- **harrypotter** (15): Jacob Kowalski, Seraphina Picquery, Nagini, Winky, Griphook, Argus Filch, The Grey Lady (Helena Ravenclaw), Nearly Headless Nick, Bloody Baron, Moaning Myrtle, Dementor, Crookshanks, Niffler, Bowtruckle (Pickett), Obscurus
+- **starwars** (38): Padmé Amidala, Mon Mothma, Bail Organa, Jyn Erso, Chirrut Îmwe, Baze Malbus, Saw Gerrera, Zeb Orrelios, Finn, Rose Tico, Admiral Holdo, Maz Kanata, Grand Moff Tarkin, Grand Admiral Thrawn, Director Krennic, Stormtrooper, Captain Phasma, General Hux, Aurra Sing, Bossk, Greedo, Cara Dune, Cobb Vanth, Greef Karga, Kuiil, Migs Mayfeld, Commander Cody, Hunter, Wrecker, Crosshair, Qi'ra, Tobias Beckett, Dryden Vos, Jabba the Hutt, Wampa, Wicket, Darth Revan, Darth Bane
+- **dc** (24): Green Arrow, Black Canary, Plastic Man, Vixen, Robin (Damian Wayne), Red Robin (Tim Drake), Harley Quinn, Alfred Pennyworth, Commissioner James Gordon, Joker, Reverse-Flash (Eobard Thawne), Zoom (Hunter Zolomon), Cheetah, Poison Ivy, Riddler, Penguin, Bane, Ra's al Ghul, Scarecrow, Two-Face, Deadshot, Peacemaker, Amanda Waller, Death of the Endless
+- **lotr** (68): Samwise Gamgee, Meriadoc Brandybuck, Peregrin Took, Boromir, Faramir, Denethor II, Arwen Undómiel, Celeborn, Legolas, Gimli, Thranduil, Glorfindel, Círdan the Shipwright, Gil-galad, Celebrimbor, Isildur, Elendil, Anárion, Théoden, Éowyn, Éomer, Gríma Wormtongue, Quickbeam, Thorin Oakenshield, Balin, Dwalin, Dáin II Ironfoot, Glóin, Bard the Bowman, Azog, Bolg, Uglúk, Shagrat, Gorbag, Troll Chieftain, Fëanor, Fingolfin, Finwë, Finarfin, Maedhros, Maglor, Celegorm, Caranthir, Curufin, Amrod, Amras, Turgon, Aredhel, Idril Celebrindal, Tuor, Dior Eluchíl, Beren Erchamion, Húrin Thalion, Túrin Turambar, Nienor Níniel, Thingol, Beleg Cúthalion, Mablung, Huan the Hound, Ecthelion of the Fountain, Ar-Pharazôn, Tar-Míriel, Amandil, Tar-Palantir, Tar-Aldarion, Oromë, Tulkas, Nessa
+- **harrypotter** (14): Jacob Kowalski, Seraphina Picquery, Nagini, Griphook, Argus Filch, The Grey Lady (Helena Ravenclaw), Nearly Headless Nick, Bloody Baron, Moaning Myrtle, Dementor, Crookshanks, Niffler, Bowtruckle (Pickett), Obscurus
