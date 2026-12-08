@@ -132,6 +132,12 @@
     'dc:Trigon': [2,730,2.7],
     'mcu:Franklin Richards': [2,730,2.7],
     'mcu:Galactus': [2,730,2.7],
+    "mcu:Arishem the Judge": [2,730,2.7],
+    "mcu:Tiamut the Dreaming Celestial": [1,570,2.3],
+    "mcu:Eson the Searcher": [1,570,2.3],
+    "mcu:Exitar the Exterminator": [2,730,2.7],
+    "mcu:Nezarr the Calculator": [1,570,2.3],
+    "mcu:Ziran the Tester": [1,570,2.3],
     'mcu:Odin': [1,570,2.3],
     'mcu:The Watcher': [1,570,2.3],
     // Owner ruling 2026-11-27: rank 1, not 2. Cosmic standing above Dream, but no fighting feats.

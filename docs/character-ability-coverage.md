@@ -19,7 +19,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 | stealth | 0 | 13 | 6 | 0 | 10 | 6 | 5 | 10 | 5 | 9 | 64 |
 | teleport | 0 | 22 | 6 | 2 | 22 | 33 | 2 | 18 | 0 | 25 | 130 |
 | healing | 0 | 14 | 3 | 0 | 11 | 8 | 7 | 17 | 5 | 3 | 68 |
-| giants | 0 | 8 | 6 | 6 | 4 | 2 | 1 | 3 | 11 | 7 | 48 |
+| giants | 0 | 19 | 6 | 6 | 4 | 2 | 1 | 3 | 11 | 7 | 59 |
 
 ## Specific tags
 
@@ -59,7 +59,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 | teleport | dimensional-transport | 5 |
 | healing | self-regeneration | 46 |
 | healing | heals-others | 29 |
-| giants | giant-sized | 32 |
+| giants | giant-sized | 43 |
 | giants | size-change | 17 |
 
 ## Provenance of every granted broad tag
@@ -67,7 +67,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 | Pool | Evidence | Evidence (role-based) | Carry-over | Total |
 | --- | ---: | ---: | ---: | ---: |
 | nba | 0 | 0 | 0 | 0 |
-| mcu | 66 | 0 | 91 | 157 |
+| mcu | 77 | 0 | 91 | 168 |
 | toons | 67 | 0 | 25 | 92 |
 | muppets | 19 | 0 | 2 | 21 |
 | games | 162 | 0 | 25 | 187 |
@@ -79,7 +79,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 
 Carry-over origins: name-list 94, research-guide 46, roster-description 56, curated-aerial 30, pokemon-type 37.
 
-`CHARACTER_ABILITIES` holds 1011 source-linked records for 564 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
+`CHARACTER_ABILITIES` holds 1022 source-linked records for 575 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
 
 ## Disputed grants (verdict incorrect: excluded from the index)
 
