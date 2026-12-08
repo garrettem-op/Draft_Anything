@@ -33,7 +33,7 @@
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
-   games:"Princess Peach|Zelda|Samus Aran|Amy Rose|Cortana|Ellie|Aloy|Lara Croft|Yennefer|Ciri|Jill Valentine|Tifa Lockhart|Aerith Gainsborough|Chun-Li|Cammy|Sakura Kasugano|Ms. Pac-Man|Bayonetta|Isabelle|Jinx|Tracer|Widowmaker|Sarah Kerrigan|Chell|Alyx Vance|GLaDOS",
+   games:"Princess Peach|Zelda|Samus Aran|Amy Rose|Cortana|Ellie|Aloy|Lara Croft|Yennefer|Ciri|Jill Valentine|Tifa Lockhart|Aerith Gainsborough|Chun-Li|Cammy|Sakura Kasugano|Kitana|Sonya Blade|Ms. Pac-Man|Bayonetta|Isabelle|Jinx|Tracer|Widowmaker|Sarah Kerrigan|Chell|Alyx Vance|GLaDOS",
    toons:"Lola Bunny|Minnie Mouse|Mulan|Moana|Elsa|Anna|Ariel|Ursula|Belle|Esmeralda|Lilo|Snow White|Cinderella|Maleficent|Jasmine|Violet|Elastigirl|Edna Mode|Tigress|Sandy Cheeks|Marge Simpson|Lisa Simpson|Velma|Katara|Toph Beifong|Blossom|Bubbles|Buttercup|Lucy van Pelt|Peppermint Patty|Bluey",
    pokemon:"Nidoran♀|Nidorina|Nidoqueen|Kangaskhan|Jynx|Chansey",
    starwars:"Leia Organa|Padmé Amidala|Rey|Ahsoka Tano|Aayla Secura|Asajj Ventress|Reva|Jyn Erso|Mon Mothma|Hera Syndulla|Sabine Wren|Rose Tico|Admiral Holdo|Maz Kanata|Bo-Katan Kryze|Fennec Shand|Aurra Sing|Cara Dune|Captain Phasma|Omega|Qi'ra|Enfys Nest|Abeloth|The Daughter"

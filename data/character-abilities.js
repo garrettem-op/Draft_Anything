@@ -2935,9 +2935,28 @@ const CHARACTER_ABILITY_RECORDS_STREET_FIGHTER = {
     {"tag": "flight", "tags": ["pilot"], "kind": "pilot", "feat": "Guile's team pilot in the Street Fighter animated series.", "source": "https://streetfighter.fandom.com/wiki/Cammy", "continuity": "Street Fighter animated series (1995)", "limitation": "Pilot only; no flight of her own", "verification": "credible", "audit": "2026-12-street-fighter"}
   ]
 };
+/* ---- 2026-12 Mortal Kombat batch (Claude): eight characters added at Garrett's request (2026-12-08).
+   Sources are the Mortal Kombat Wiki pages opened during research. A missing record is not a ruling that a character lacks the power. */
+const CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT = {
+  "games:Kitana": [
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "pixie-dust-teleport", "feat": "Pixie Dust Teleport: Kitana teleports, with a brief flight.", "source": "https://mortalkombat.fandom.com/wiki/Kitana", "continuity": "Mortal Kombat series", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ],
+  "games:Kano": [
+    {"tag": "tech", "tags": ["cyborg"], "kind": "cybernetic-eye", "feat": "Has a cybernetic eye implant with an Eye Laser, used from Deadly Alliance through Mortal Kombat X.", "source": "https://mortalkombat.fandom.com/wiki/Kano", "continuity": "Mortal Kombat series", "limitation": "Implant-dependent", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ],
+  "games:Sonya Blade": [
+    {"tag": "tech", "tags": ["gadgets"], "kind": "drone", "feat": "Calls in a drone in the Special Forces variation of Mortal Kombat X and a sentry gun in Mortal Kombat 11.", "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade", "continuity": "Mortal Kombat X and Mortal Kombat 11", "limitation": "Equipment-dependent", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ],
+  "games:Jax": [
+    {"tag": "tech", "tags": ["cyborg"], "kind": "bionic-arms", "feat": "Bionic armor plating covers both of his arms from Mortal Kombat 3 on.", "source": "https://mortalkombat.fandom.com/wiki/Jax_Briggs", "continuity": "Mortal Kombat series", "limitation": "Struggles without his enhancers in some depictions", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ],
+  "games:Shang Tsung": [
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "sorcery", "feat": "Outworld sorcerer who steals souls, morphs into his opponents and conjures Flaming Skulls.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series", "limitation": "Withers without souls", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3718,6 +3737,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sagat": [],
     "Blanka": ["electric", "electric-control"],
     "Sakura Kasugano": [],
+    "Johnny Cage": [],
+    "Kitana": ["teleport", "self-teleport"],
+    "Kano": ["tech", "cyborg"],
+    "Sonya Blade": ["tech", "gadgets"],
+    "Jax": ["tech", "cyborg"],
+    "Shang Tsung": ["magic", "spellcaster"],
+    "Goro": [],
+    "Shao Kahn": [],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],

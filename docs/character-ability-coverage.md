@@ -9,15 +9,15 @@ name lists or description keywords. Counts are characters holding each broad tag
 | Tag | nba | mcu | toons | muppets | games | pokemon | starwars | dc | lotr | harrypotter | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | flight | 0 | 35 | 20 | 6 | 38 | 30 | 42 | 36 | 11 | 26 | 244 |
-| magic | 0 | 10 | 9 | 4 | 20 | 1 | 1 | 15 | 25 | 77 | 162 |
+| magic | 0 | 10 | 9 | 4 | 21 | 1 | 1 | 15 | 25 | 77 | 163 |
 | psychic | 0 | 13 | 1 | 2 | 7 | 37 | 34 | 5 | 3 | 3 | 105 |
 | aquatic | 0 | 2 | 13 | 0 | 1 | 42 | 3 | 7 | 4 | 0 | 72 |
 | fire | 0 | 1 | 8 | 0 | 23 | 47 | 3 | 3 | 8 | 5 | 98 |
 | ice | 0 | 0 | 5 | 0 | 12 | 60 | 0 | 6 | 0 | 0 | 83 |
 | electric | 0 | 5 | 2 | 0 | 17 | 58 | 7 | 4 | 0 | 0 | 93 |
-| tech | 0 | 34 | 13 | 1 | 26 | 1 | 22 | 14 | 0 | 0 | 111 |
+| tech | 0 | 34 | 13 | 1 | 29 | 1 | 22 | 14 | 0 | 0 | 114 |
 | stealth | 0 | 13 | 6 | 0 | 10 | 6 | 5 | 10 | 5 | 9 | 64 |
-| teleport | 0 | 22 | 6 | 2 | 24 | 33 | 2 | 18 | 0 | 25 | 132 |
+| teleport | 0 | 22 | 6 | 2 | 25 | 33 | 2 | 18 | 0 | 25 | 133 |
 | healing | 0 | 14 | 3 | 0 | 11 | 8 | 7 | 17 | 5 | 3 | 68 |
 | giants | 0 | 8 | 6 | 6 | 4 | 2 | 1 | 3 | 11 | 7 | 48 |
 
@@ -30,7 +30,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 | flight | glide | 9 |
 | flight | pilot | 60 |
 | flight | mount | 9 |
-| magic | spellcaster | 156 |
+| magic | spellcaster | 157 |
 | magic | magic-item | 9 |
 | psychic | telepathy | 31 |
 | psychic | telekinesis | 80 |
@@ -46,12 +46,12 @@ name lists or description keywords. Counts are characters holding each broad tag
 | electric | electric-weapon | 3 |
 | tech | powered-armor | 27 |
 | tech | robot-or-ai | 24 |
-| tech | cyborg | 10 |
-| tech | gadgets | 44 |
+| tech | cyborg | 12 |
+| tech | gadgets | 45 |
 | tech | inventor | 34 |
 | stealth | invisibility | 19 |
 | stealth | infiltration | 49 |
-| teleport | self-teleport | 107 |
+| teleport | self-teleport | 108 |
 | teleport | portals | 23 |
 | teleport | teleports-others | 24 |
 | teleport | magical-teleport | 11 |
@@ -70,7 +70,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 | mcu | 66 | 0 | 91 | 157 |
 | toons | 67 | 0 | 25 | 92 |
 | muppets | 19 | 0 | 2 | 21 |
-| games | 168 | 0 | 25 | 193 |
+| games | 173 | 0 | 25 | 198 |
 | pokemon | 227 | 0 | 98 | 325 |
 | starwars | 105 | 0 | 22 | 127 |
 | dc | 138 | 0 | 0 | 138 |
@@ -79,7 +79,7 @@ name lists or description keywords. Counts are characters holding each broad tag
 
 Carry-over origins: name-list 94, research-guide 46, roster-description 56, curated-aerial 30, pokemon-type 37.
 
-`CHARACTER_ABILITIES` holds 1017 source-linked records for 569 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
+`CHARACTER_ABILITIES` holds 1022 source-linked records for 574 characters; `CHARACTER_ABILITY_CARRYOVER` holds 263 reviewed carry-overs.
 
 ## Disputed grants (verdict incorrect: excluded from the index)
 
@@ -180,7 +180,7 @@ Carry-over origins: name-list 94, research-guide 46, roster-description 56, cura
 - **mcu** (46): Captain America, Bruce Banner, Happy Hogan, Gamora, Drax, Taserface, Okoye, Ayo, M'Baku, Sif, Korg, Hercules, Red Skull, Ronan the Accuser, The Collector, Grandmaster, Shang-Chi, Katy, Red Guardian, Taskmaster, John Walker, Zemo, Maria Hill, Phil Coulson, Peggy Carter, Jimmy Woo, Darcy Lewis, MJ, Aunt May, Thena, Makkari, Gilgamesh, Kingo, Sersi, Kingpin, Daredevil, Jessica Jones, Luke Cage, The Punisher, Miek, Valentina Allegra de Fontaine, Mole Man, Stick, Captain Carter, Erik Selvig, Bullseye
 - **toons** (79): Road Runner, Tasmanian Devil, Lola Bunny, Porky Pig, Speedy Gonzales, Sylvester, Foghorn Leghorn, Yosemite Sam, Pepé Le Pew, Elmer Fudd, Michigan J. Frog, Minnie Mouse, Donald Duck, Goofy, Pluto, Phil, Mulan, Simba, Baloo, Tarzan, Jasmine, Belle, Gaston, Quasimodo, Frollo, Phoebus, Scar, Mufasa, Timon, Pumbaa, Shan Yu, Anna, Olaf, Lilo, Captain Hook, Snow White, Cinderella, Woody, Mr. Incredible, Dash, Edna Mode, Sulley, Mike Wazowski, Lightning McQueen, Remy, Shrek, Donkey, Puss in Boots, Po, Master Shifu, Tigress, Homer Simpson, Bart Simpson, Lisa Simpson, Marge Simpson, Fred Flintstone, Barney Rubble, Scooby-Doo, Shaggy, Velma, Fred Jones, Yogi Bear, Popeye, Bluto, Master Splinter, Toph Beifong, Sokka, Johnny Bravo, Courage the Cowardly Dog, Charlie Brown, Lucy van Pelt, Peppermint Patty, Garfield, Tom, Jerry, Bandit, Bluey, Hank Hill, Bob Belcher
 - **muppets** (84): Kermit the Frog, Miss Piggy, Fozzie Bear, Gonzo, Swedish Chef, Rowlf the Dog, Beaker, Statler, Waldorf, Pepe the King Prawn, Scooter, Rizzo the Rat, Robin the Frog, Camilla the Chicken, Dr. Teeth, Floyd Pepper, Janice, Zoot, Lips, Lew Zealand, Crazy Harry, Sweetums, Uncle Deadly, Dr. Julius Strangepork, Marvin Suggs, Mahna Mahna, Bobo the Bear, Clifford, Walter, Constantine, Johnny Fiama, Sal Minella, Spa'am, Bean Bunny, Beauregard, Big Mean Carl, Doglion, Seymour, The Newsman, Pops, Hilda, Annie Sue, Mr. Snuffleupagus, Cookie Monster, Elmo, Oscar the Grouch, Bert, Ernie, Zoe, Rosita, Telly Monster, Herry Monster, Prairie Dawn, Baby Bear, Curly Bear, Two-Headed Monster, Guy Smiley, Mr. Johnson, Slimey the Worm, Honkers, Murray Monster, Frazzle, Gladys the Cow, Sherlock Hemlock, Roosevelt Franklin, Barkley, Bernice, Forgetful Jones, Ji-Young, Lefty the Salesman, Grundgetta, Bruno the Trashman, Gobo Fraggle, Wembley Fraggle, Boober Fraggle, Mokey Fraggle, Red Fraggle, Uncle Traveling Matt, Sprocket, Doc, Cotterpin Doozer, Philo and Gunge, Emmet Otter, Ma Otter
-- **games** (34): Donkey Kong, Ash Ketchum, Professor Oak, Jigglypuff, Captain Falcon, Marth, Amy Rose, Marcus Fenix, Nathan Drake, Sully, Joel Miller, Ellie, Crash Bandicoot, Lara Croft, Garrus Vakarian, Mordin Solus, Pac-Man, Blinky, Ms. Pac-Man, Q*bert, Wreck-It Ralph, Chun-Li, Heihachi Mishima, Tifa Lockhart, Leon S. Kennedy, Jill Valentine, Pyramid Head, Creeper, Isabelle, Tom Nook, Widowmaker, Zangief, Sagat, Sakura Kasugano
+- **games** (37): Donkey Kong, Ash Ketchum, Professor Oak, Jigglypuff, Captain Falcon, Marth, Amy Rose, Marcus Fenix, Nathan Drake, Sully, Joel Miller, Ellie, Crash Bandicoot, Lara Croft, Garrus Vakarian, Mordin Solus, Pac-Man, Blinky, Ms. Pac-Man, Q*bert, Wreck-It Ralph, Chun-Li, Heihachi Mishima, Tifa Lockhart, Leon S. Kennedy, Jill Valentine, Pyramid Head, Creeper, Isabelle, Tom Nook, Widowmaker, Zangief, Sagat, Sakura Kasugano, Johnny Cage, Goro, Shao Kahn
 - **pokemon** (25): Bulbasaur, Ivysaur, Venusaur, Caterpie, Metapod, Weedle, Kakuna, Arbok, Sandshrew, Sandslash, Oddish, Gloom, Vileplume, Paras, Parasect, Diglett, Dugtrio, Bellsprout, Weepinbell, Victreebel, Hitmonlee, Tangela, Pinsir, Ditto, Eevee
 - **starwars** (38): Padmé Amidala, Mon Mothma, Bail Organa, Jyn Erso, Chirrut Îmwe, Baze Malbus, Saw Gerrera, Zeb Orrelios, Finn, Rose Tico, Admiral Holdo, Maz Kanata, Grand Moff Tarkin, Grand Admiral Thrawn, Director Krennic, Stormtrooper, Captain Phasma, General Hux, Aurra Sing, Bossk, Greedo, Cara Dune, Cobb Vanth, Greef Karga, Kuiil, Migs Mayfeld, Commander Cody, Hunter, Wrecker, Crosshair, Qi'ra, Tobias Beckett, Dryden Vos, Jabba the Hutt, Wampa, Wicket, Darth Revan, Darth Bane
 - **dc** (24): Green Arrow, Black Canary, Plastic Man, Vixen, Robin (Damian Wayne), Red Robin (Tim Drake), Harley Quinn, Alfred Pennyworth, Commissioner James Gordon, Joker, Reverse-Flash (Eobard Thawne), Zoom (Hunter Zolomon), Cheetah, Poison Ivy, Riddler, Penguin, Bane, Ra's al Ghul, Scarecrow, Two-Face, Deadshot, Peacemaker, Amanda Waller, Death of the Endless

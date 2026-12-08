@@ -142,6 +142,13 @@ yes('games:Akuma','Oni Akuma','electric','Oni\'s Shakunetsu Hadoken becomes the 
 no('games:Cammy','Killer Bee','flight','The pilot role is documented only in the Street Fighter animated series; the Killer Bee form comes from the games and the Animated Movie, where no piloting is shown.','https://streetfighter.fandom.com/wiki/Cammy');
 yes('games:Sakura Kasugano','Dark Sakura','teleport','Dark Sakura is listed as a user of Ashura Senku, a glide that cannot be hit and works as a teleport.','https://streetfighter.fandom.com/wiki/Ashura_Senku');
 
+// Mortal Kombat additions (2026-12-08). Decisions rest on the Mortal Kombat Wiki pages cited in each batch record.
+yes('games:Shang Tsung','Crowned Shang Tsung','magic','Wields Kronika\u2019s Crown, a relic of temporal magic, and keeps his sorcery.','https://mortalkombat.fandom.com/wiki/Kronika%27s_Crown');
+yes('games:Jax','Revenant Jax','tech','In the alternate timeline Ermac destroyed his organic arms and he wore metal ones before Sindel killed him and Quan Chi revived him.','https://mortalkombat.fandom.com/wiki/Jax_Briggs');
+no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead warrior, not an ordinary living human.','https://mortalkombat.fandom.com/wiki/Sonya_Blade');
+no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
+no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');
+
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={
  decision:'yes',

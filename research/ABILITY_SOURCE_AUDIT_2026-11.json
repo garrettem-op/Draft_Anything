@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "be20a30a1ad59d812e9305e3fecdf0bdcd842c5dcd78e659bea08ae3b4134f49",
- "grants": 1280,
+ "indexDigest": "6f78c653a355d2b47f2bc13d0ce1e43ef4f95ebbcb6f6ae8bef574d715a35cc6",
+ "grants": 1285,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 856,
+  "credible": 861,
   "needs-review": 127,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 72,
+  "review": 77,
   "automated": 921,
   "none": 263
  },
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 141,
+   "credible": 146,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 136,
+   "credible": 137,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -159,7 +159,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 62,
+   "credible": 65,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -175,7 +175,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 104,
+   "credible": 105,
    "needs-review": 10,
    "investigate": 0,
    "unsourced": 13
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 595,
+  "credible": 600,
   "needs-review": 109,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +208,7 @@
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 463,
+  "community\t*.fandom.com": 468,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -7408,6 +7408,71 @@
     "community"
    ],
    "source": "https://streetfighter.fandom.com/wiki/Electric_Thunder"
+  },
+  {
+   "id": "games:Kitana",
+   "pool": "games",
+   "character": "Kitana",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Kitana"
+  },
+  {
+   "id": "games:Kano",
+   "pool": "games",
+   "character": "Kano",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Kano"
+  },
+  {
+   "id": "games:Sonya Blade",
+   "pool": "games",
+   "character": "Sonya Blade",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade"
+  },
+  {
+   "id": "games:Jax",
+   "pool": "games",
+   "character": "Jax",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Jax_Briggs"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
   },
   {
    "id": "pokemon:Charmander",
