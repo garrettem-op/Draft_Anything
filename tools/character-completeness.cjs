@@ -28,8 +28,8 @@ const TIERS = require('../research/option-c/power-tiers.json');
    combat-transfer record instead and are exempt. */
 const PROFILED = new Set([...Object.keys(ATTACK.CORE), ...MOVES.rows.map(r => r[0]), ...MOVES.recorded,
   ...MOVES.combat.map(r => r[0]), ...Object.keys(TIERS.noMove || {})]);
-/* Pools that carry a Character Guide (lore, works, powers, feats, limits, sources) for every character. */
-const GUIDED_POOLS = new Set(['mcu', 'toons', 'dc', 'lotr', 'harrypotter']);
+/* Every non-NBA pool needs a Character Guide (lore, works, powers, feats, limits, sources) for each character (owner ruling 2026-12-08). */
+const GUIDED_POOLS = new Set(['mcu', 'toons', 'dc', 'lotr', 'harrypotter', 'games', 'starwars', 'pokemon', 'actionmovies', 'muppets']);
 const hasAttackProfile = id => id.startsWith('nba:') || PROFILED.has(id);
 
 const ROOT = path.resolve(__dirname, '..');
