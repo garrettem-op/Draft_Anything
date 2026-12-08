@@ -493,11 +493,14 @@
    "offense": {
     "domains": [
      "physical",
-     "psychic"
+     "psychic",
+     "energy"
     ],
     "techniques": [
      "Force powers of both the light and dark side (individual powers not enumerated from a source)",
-     "Lightsaber combat"
+     "Lightsaber combat",
+     "Force lightning",
+     "Force storm"
     ],
     "range": "melee / ranged"
    },
@@ -547,6 +550,14 @@
     {
      "url": "https://www.giantbomb.com/wd/3005-959/",
      "supports": "Revan was a Jedi hero of the Mandalorian wars who turned to the dark side and began the Jedi Civil War."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Battle_of_Rakata_Prime",
+     "supports": "Revan defeated Malak in a lightsaber duel on the Star Forge and prevented Malak siphoning Jedi Force-energy."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Revan",
+     "supports": "Community profile: seen as the strongest living Force user of the Jedi Civil War era, telekinesis, healing, drain, lightning to Force storm."
     }
    ],
    "feats": [
@@ -567,6 +578,24 @@
      "citation": "The Old Republic: Shadow of Revan",
      "depiction": "Star Wars: The Old Republic (2011) and Shadow of Revan (2014)",
      "source": 0
+    },
+    {
+     "claim": "Defeated Darth Malak in a lightsaber duel on the Star Forge and stopped Malak siphoning the Force-energy of dead Jedi.",
+     "citation": "Knights of the Old Republic",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 2
+    },
+    {
+     "claim": "Used Force lightning lethal enough to reach Force storm level against groups (community wiki profile).",
+     "citation": "Heroes Wiki: Revan",
+     "depiction": "Star Wars: Knights of the Old Republic II (2004)",
+     "source": 3
+    },
+    {
+     "claim": "Seen by Jedi and Sith alike as the strongest living Force user of the Jedi Civil War (community wiki profile).",
+     "citation": "Heroes Wiki: Revan",
+     "depiction": "Star Wars: Knights of the Old Republic (2003)",
+     "source": 3
     }
    ],
    "notableResults": [
@@ -654,6 +683,10 @@
     {
      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsRiseOfTheEmpireEraSith",
      "supports": "Bane's age and injury by Dynasty of Evil."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/nephthys17/forums/",
+     "supports": "Forum thread: Bane and other Sith conduct a ritual Force storm that destroys the Jedi and their forest hideout (not the Thought Bomb)."
     }
    ],
    "feats": [
@@ -668,6 +701,12 @@
      "citation": "Darth Bane: Rule of Two",
      "depiction": "Star Wars: Darth Bane: Rule of Two (2007)",
      "source": 1
+    },
+    {
+     "claim": "Joined other Sith in a ritual Force storm that rolled over the forest hideout of the Jedi (per a community forum thread).",
+     "citation": "Comic Vine forum",
+     "depiction": "Star Wars: Darth Bane: Path of Destruction (2006)",
+     "source": 3
     }
    ],
    "notableResults": [
@@ -702,11 +741,15 @@
    "offense": {
     "domains": [
      "psychic",
-     "magic"
+     "magic",
+     "energy"
     ],
     "techniques": [
      "Force manipulation of midi-chlorians (as told by Palpatine)",
-     "Dark side control over life and death (as told)"
+     "Dark side control over life and death (as told)",
+     "Force wave",
+     "Force lightning",
+     "Telekinetic strangulation"
     ],
     "range": "Not established"
    },
@@ -743,6 +786,10 @@
     {
      "url": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)",
      "supports": "Quote of Palpatine's tale and the novel's account of his command over life and death."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends",
+     "supports": "Legends feats: killed Tenebrous, won duel with Venamis, resurrected Venamis repeatedly, Force wave atomizing six assailants, lightning from absorbed blaster bolts, Force bellow."
     }
    ],
    "feats": [
@@ -751,6 +798,30 @@
      "citation": "Revenge of the Sith, opera scene (told by Palpatine)",
      "depiction": "Star Wars: Episode III - Revenge of the Sith (2005)",
      "source": 1
+    },
+    {
+     "claim": "Atomized six assailants with a Force wave at the Canted Circle attack and hit a few more.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Collapsed a cave ceiling on his master Darth Tenebrous with the Force and killed him.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Repeatedly killed and resurrected Venamis in 42 BBY; could hold death off at a distance and regenerate damaged or aged body parts.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
+    },
+    {
+     "claim": "Absorbed blaster bolts and redirected them as Force lightning.",
+     "citation": "Darth Plagueis",
+     "depiction": "Darth Plagueis (Star Wars Legends novel by James Luceno)",
+     "source": 2
     }
    ],
    "notableResults": [
