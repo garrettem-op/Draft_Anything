@@ -40,7 +40,7 @@ The rest are process and must be answered in the PR description.
 - Sidekick or lead status for bench chemistry; specialist and commander specialties where documented.
 
 ## 7. Variants (all-or-nothing)
-1. **Decide first**, and write it in the PR: does the character have named forms (power-up, transformation, alternate identity)? Eras alone are an open question; ask the owner. A form only matters where it changes ratings or fight profile (ruling 2026-11-10: form-dependent powers already count for the base).
+1. **Decide first**, and write it in the PR: does the character have named forms (power-up, transformation, alternate identity)? Eras alone (for example prime vs. legacy NBA players) do not count as variants (owner ruling 2026-12-08); only named forms do. A form only matters where it changes ratings or fight profile (ruling 2026-11-10: form-dependent powers already count for the base).
 2. If there are none, say "no qualifying variants" with the reason. Nothing more is required.
 3. If there are, **every form ships in the same PR** with:
    - a catalog entry: name, origin, continuity, bounded attribute `changes` **[test]**;
