@@ -31,6 +31,7 @@ The rest are process and must be answered in the PR description.
 - Numeric challenges (Speed, Game IQ, Strength, averages) come from the ratings; no separate tag.
 
 ## 5. Combat and power research
+- **Attack profile (required).** Every non-NBA character, and every variant form, needs one. Accounted for means one of: an individual sourced entry in `data/brawl-attack-profiles.js` (move, domain, tier, pierce, guards, source, limit); a research move in `data/option-c/research-moves-data.js` (regenerate with `node tools/build-research-moves.cjs`, reviewed tier in `research/option-c/power-tiers.json`); a combat extra (proficiency, durability, guards); or a recorded review saying the record was read and documents no attack. A power with no profile does nothing in a fight. **[test]** NBA players use the combat-transfer record instead.
 - Power tier only with a feat or technique cited in the record (`docs/option-c/POWER_TIERS.md`); combat profile, signature, guards, weaknesses and counters where documented (`COMBAT_PROFILES.md`, `FIGHT_RULES.md`).
 - Do not equate power tags with combat proficiency. Add regression duels for anything extreme.
 
@@ -46,6 +47,7 @@ The rest are process and must be answered in the PR description.
    - a catalog entry: name, origin, continuity, bounded attribute `changes` **[test]**;
    - its own research record, `pool:Name|Form`, with `formDifferences` **[test]**;
    - reviewed eligibility decisions in `data/variant-form-research.js` for the abilities and traits it gains or loses **[test]**;
+   - an attack profile for the form (its own, never inherited from the base) **[test]**;
    - 16 Phase 1 decisions for the form **[test]**.
 4. Regenerate `docs/variant-eligibility-coverage.md` (`node tools/variant-eligibility-coverage.cjs --write`).
 
