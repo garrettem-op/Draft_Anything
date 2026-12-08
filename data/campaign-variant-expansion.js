@@ -2579,6 +2579,44 @@
       "origin": "Marvel Super Heroes vs. Street Fighter · Street Fighter Unlimited · Satsui no Hado",
       "continuity": "Capcom"
     }
+  ],
+  "games:Kitana": [
+    {
+      "name": "Revenant Kitana",
+      "changes": {"end": 5, "clu": -10, "ldr": -6},
+      "origin": "Mortal Kombat 11 · Quan Chi revenant",
+      "continuity": "Midway / NetherRealm"
+    },
+    {
+      "name": "Kitana Kahn",
+      "changes": {"str": 4, "end": 4, "ldr": 8},
+      "origin": "Mortal Kombat 1 · fusion with General Shao",
+      "continuity": "Midway / NetherRealm"
+    }
+  ],
+  "games:Jax": [
+    {
+      "name": "Revenant Jax",
+      "changes": {"end": 6, "clu": -8},
+      "origin": "Mortal Kombat X · Quan Chi revenant",
+      "continuity": "Midway / NetherRealm"
+    }
+  ],
+  "games:Shang Tsung": [
+    {
+      "name": "Crowned Shang Tsung",
+      "changes": {"end": 6, "ldr": 6, "clu": 4},
+      "origin": "Mortal Kombat 11: Aftermath · Kronika's Crown",
+      "continuity": "Midway / NetherRealm"
+    }
+  ],
+  "games:Shao Kahn": [
+    {
+      "name": "General Shao",
+      "changes": {"str": -3, "ldr": -8},
+      "origin": "Mortal Kombat 1 · war god general",
+      "continuity": "Midway / NetherRealm"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
