@@ -68,7 +68,7 @@ Measured across the 1,170 non-NBA identities. The best-covered characters (Witch
 | Campaign tag claims with a cited source | 75% |
 | 16 Phase 1 decisions | 100% |
 | Attack profile accounted for (profile, move, combat extra, or recorded review) | 100% |
-| Character Guide / lore (MCU, Toons, DC, Middle-earth, Harry Potter) | 100% in those pools; the other five pools have none yet |
+| Character Guide / lore, in every non-NBA pool (owner ruling 2026-12-08) | 100% in MCU, Toons, DC, Middle-earth, Harry Potter; Games, Star Wars, Pokémon, Action Movies and Muppets have almost none, so those existing characters are grandfathered |
 | Attributes with a reason and source | template pools only; hand-authored pools reviewed through documented results |
 
 **Situational, decide each one explicitly: add it, or write "does not apply, because...". Blank is not an answer.**
@@ -86,7 +86,7 @@ Measured across the 1,170 non-NBA identities. The best-covered characters (Witch
 | Variants (all-or-nothing, section 7) | named forms | 12% have forms; 3% have every form reviewed |
 | Portrait | optional | under 1% |
 
-`tools/character-completeness.cjs` enforces the universal rows that are mechanical: record in all-depictions scope with at least one feat, a guide in the five guided pools, attack profile, and the variant rules. The situational rows are enforced by the PR description answering each one.
+`tools/character-completeness.cjs` enforces the universal rows that are mechanical: record in all-depictions scope with at least one feat, a guide in every non-NBA pool, attack profile, and the variant rules. The situational rows are enforced by the PR description answering each one.
 
 ## Existing gaps
 `docs/character-completeness-baseline.json` lists characters that already had unfinished variants, records, guides or feats when this check landed (extended once on 2026-12-08 when the record and guide rules were added). They are grandfathered; the test fails if a character is complete but still listed, so the list only shrinks. Work through it pool by pool.
