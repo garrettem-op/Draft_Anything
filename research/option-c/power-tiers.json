@@ -232,6 +232,18 @@
    "tier": 3,
    "move": "Holy"
   },
+  "games:Akuma": {
+   "tier": 3,
+   "feat": 0
+  },
+  "games:Akuma|Oni Akuma": {
+   "tier": 3,
+   "feat": 1
+  },
+  "games:Akuma|Shin Akuma": {
+   "tier": 3,
+   "feat": 0
+  },
   "games:Albert Wesker": {
    "tier": 2,
    "domain": "melee",
@@ -1858,6 +1870,10 @@
    "level": "master",
    "technique": "Hand-to-hand: kickboxing, Panantukan, Krav Maga, Eskrima, Jiu-Jitsu; disarms armed soldiers"
   },
+  "games:Akuma": {
+   "level": "master",
+   "technique": "Goshoryuken"
+  },
   "games:Aloy": {
    "level": "expert",
    "technique": "Precision archery"
@@ -1893,6 +1909,14 @@
   "games:Big Boss": {
    "level": "master",
    "technique": "CQC, matching The Boss's mastery in their final duel"
+  },
+  "games:Blanka": {
+   "level": "expert",
+   "technique": "Rolling Attack"
+  },
+  "games:Cammy": {
+   "level": "expert",
+   "technique": "Spiral Arrow"
   },
   "games:Captain Falcon": {
    "level": "expert",
@@ -1978,6 +2002,10 @@
    "level": "expert",
    "technique": "Enhanced Mishima karate strikes"
   },
+  "games:Ken Masters": {
+   "level": "master",
+   "technique": "Shoryuken"
+  },
   "games:Kratos": {
    "level": "master",
    "technique": "Blade of Olympus strikes"
@@ -2038,6 +2066,14 @@
    "level": "master",
    "technique": "Shoryuken"
   },
+  "games:Sagat": {
+   "level": "master",
+   "technique": "Tiger Knee"
+  },
+  "games:Sakura Kasugano": {
+   "level": "trained",
+   "technique": "Shouoken"
+  },
   "games:Sam Fisher": {
    "level": "expert",
    "technique": "Knife Combat"
@@ -2081,6 +2117,10 @@
   "games:Widowmaker": {
    "level": "expert",
    "technique": "Widow's Kiss sniper rifle"
+  },
+  "games:Zangief": {
+   "level": "expert",
+   "technique": "Spinning Piledriver"
   },
   "harrypotter:Alastor Moody": {
    "level": "expert",
@@ -2892,6 +2932,7 @@
   "dc:Amanda Waller": "Read on review: the wording names no fighting or weapon skill of this character.",
   "dc:Brainiac": "Read on review: the wording names no fighting or weapon skill of this character.",
   "dc:Lucifer Morningstar": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Dhalsim": "Read on review: the wording names no fighting skill; his offense is yoga fire and stretching grabs, and he is a pacifist.",
   "games:Diddy Kong": "Read on review: the wording names no fighting or weapon skill of this character.",
   "games:Dr. Neo Cortex": "Read on review: the wording names no fighting or weapon skill of this character.",
   "games:Kirby": "Read on review: the wording names no fighting or weapon skill of this character.",

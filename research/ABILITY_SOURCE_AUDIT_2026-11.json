@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "f08145d9519d14dbdf2850192ba8d8a2a286068a3c3b2895ea593d4da93dd213",
- "grants": 1285,
+ "indexDigest": "cec6b58f7e4b35137c27100318a9004aaba1547906b2e42c85d6f6ceb3c7d295",
+ "grants": 1291,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 861,
+  "credible": 867,
   "needs-review": 127,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 77,
+  "review": 83,
   "automated": 921,
   "none": 263
  },
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 135,
+   "credible": 141,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 124,
+   "credible": 125,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -135,7 +135,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 71,
+   "credible": 73,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -151,7 +151,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 72,
+   "credible": 73,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 102,
+   "credible": 104,
    "needs-review": 10,
    "investigate": 0,
    "unsourced": 13
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 600,
+  "credible": 606,
   "needs-review": 109,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +208,7 @@
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 457,
+  "community\t*.fandom.com": 463,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -7473,6 +7473,84 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Umbra Witch"
+  },
+  {
+   "id": "games:Ken Masters",
+   "pool": "games",
+   "character": "Ken Masters",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Heat_Rush"
+  },
+  {
+   "id": "games:Akuma",
+   "pool": "games",
+   "character": "Akuma",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Ashura_Senku"
+  },
+  {
+   "id": "games:Cammy",
+   "pool": "games",
+   "character": "Cammy",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Cammy"
+  },
+  {
+   "id": "games:Dhalsim",
+   "pool": "games",
+   "character": "Dhalsim",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Yoga_Fire"
+  },
+  {
+   "id": "games:Dhalsim",
+   "pool": "games",
+   "character": "Dhalsim",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Yoga_Fire"
+  },
+  {
+   "id": "games:Blanka",
+   "pool": "games",
+   "character": "Blanka",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Electric_Thunder"
   },
   {
    "id": "pokemon:Charmander",

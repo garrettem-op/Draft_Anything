@@ -32,7 +32,8 @@ test('every Version 1 test is present in Version 2', () => {
 test('scripts that differ from Version 1, and the Option C scripts, carry a cache token', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const srcs = [...html.matchAll(/<script src="([^"?]+)(?:\?v=([A-Za-z0-9._-]+))?"><\/script>/g)].map((m) => ({ src: m[1], v: m[2] || '' }));
-  for (const file of Object.keys(V1.diverged)) if (file !== 'index.html') assert.ok(srcs.find((s) => s.src === file).v, file + ' changed since Version 1 and needs a ?v= token');
+  // Audit-only files (.cjs, never loaded by index.html) have no script tag and so no token to check.
+  for (const file of Object.keys(V1.diverged)) if (file !== 'index.html' && !file.endsWith('.cjs')) assert.ok(srcs.find((s) => s.src === file).v, file + ' changed since Version 1 and needs a ?v= token');
   for (const s of srcs.filter((x) => x.src.startsWith('data/option-c/') || x.src === 'data/archetype-groups.js')) assert.ok(s.v, s.src + ' needs a ?v= token');
 });
 
