@@ -145,6 +145,7 @@ yes('games:Sakura Kasugano','Dark Sakura','teleport','Dark Sakura is listed as a
 // Mortal Kombat additions (2026-12-08). Decisions rest on the Mortal Kombat Wiki pages cited in each batch record.
 yes('games:Shang Tsung','Crowned Shang Tsung','magic','Wields Kronika\u2019s Crown, a relic of temporal magic, and keeps his sorcery.','https://mortalkombat.fandom.com/wiki/Kronika%27s_Crown');
 yes('games:Jax','Revenant Jax','tech','In the alternate timeline Ermac destroyed his organic arms and he wore metal ones before Sindel killed him and Quan Chi revived him.','https://mortalkombat.fandom.com/wiki/Jax_Briggs');
+no('games:Motaro','Minotaur Motaro','mortal','Motaro is an Outworld Centaurian cursed into a Minotaur, not an ordinary human.','https://mortalkombat.fandom.com/wiki/Minotaur');
 no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead warrior, not an ordinary living human.','https://mortalkombat.fandom.com/wiki/Sonya_Blade');
 no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
 no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');

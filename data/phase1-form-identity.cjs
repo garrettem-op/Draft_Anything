@@ -29,7 +29,7 @@ add('dc','male','Batman|Superman|The Flash (Barry Allen)|The Flash (Wally West)|
 
 add('games','female','Princess Peach|Zelda|Samus Aran|Bayonetta|Cammy|Sakura Kasugano|Kitana',
  'Nintendo and PlatinumGames portrayals of the named female protagonist in the specified transformation');
-add('games','male','Sonic the Hedgehog|Shadow the Hedgehog|Mario|Link|Bowser|Luigi|Ganondorf|Tails|Knuckles|Ryu|Ken Masters|Akuma|Jax|Shang Tsung|Shao Kahn|Jin Kazama|Liu Kang|Sephiroth|Dante|Arthas Menethil|Illidan Stormrage|Mega Man|Winston',
+add('games','male','Sonic the Hedgehog|Shadow the Hedgehog|Mario|Link|Bowser|Luigi|Ganondorf|Tails|Knuckles|Ryu|Ken Masters|Akuma|Jax|Shang Tsung|Shao Kahn|Motaro|Jin Kazama|Liu Kang|Sephiroth|Dante|Arthas Menethil|Illidan Stormrage|Mega Man|Winston',
  'Named video-game series identity persists through each specified in-game powerup or armor state');
 // Kirby deliberately omitted; Japanese source treats sex ambiguously.
 

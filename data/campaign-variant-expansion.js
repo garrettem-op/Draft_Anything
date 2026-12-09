@@ -2617,6 +2617,14 @@
       "origin": "Mortal Kombat 1 · war god general",
       "continuity": "Midway / NetherRealm"
     }
+  ],
+  "games:Motaro": [
+    {
+      "name": "Minotaur Motaro",
+      "changes": {"str": 3, "agi": -4, "spd": -3},
+      "origin": "Mortal Kombat: Armageddon · Shokan curse",
+      "continuity": "Midway / NetherRealm"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

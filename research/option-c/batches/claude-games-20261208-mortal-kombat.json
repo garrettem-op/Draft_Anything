@@ -1,5 +1,5 @@
 {
- "batchId": "Claude manual-research batch games-mortal-kombat (8 new identities and 5 forms)",
+ "batchId": "Claude manual-research batch games-mortal-kombat (9 new identities and 6 forms)",
  "schemaVersion": 1,
  "pool": "games",
  "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-08",
@@ -1213,6 +1213,189 @@
    "depictionScope": "all",
    "researchStatus": "provisional",
    "formDifferences": "A general in the Mortal Kombat 1 timeline who swings a battle axe instead of the Wrath Hammer."
+  },
+  {
+   "id": "games:Motaro",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm games), Centaurian timeline",
+   "summary": "Motaro is the Centaurian sub-boss of Mortal Kombat 3: a half-horse, half-man Outworld warrior with a metallic tail that fires energy blasts, a teleport, and great strength. Shao Kahn appointed him to lead his elite extermination squads against Earth's chosen warriors.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tail Projectile",
+     "Grab and Smack",
+     "Teleport",
+     "Charge"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reflects most projectiles back at the attacker in Mortal Kombat 3"
+    ]
+   },
+   "weaknesses": [
+    "Cursed into a Minotaur by the Shokan in the first timeline",
+    "Long feud with the Shokan"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat: Armageddon (2006)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat (2011)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleport (reappears behind the opponent)",
+    "Four-legged charge"
+   ],
+   "limitations": [
+    "Teleport can be interrupted before he reappears in Armageddon"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mortalkombatwarehouse.com/mko_/mk3/motaro/",
+     "supports": "Moves: Grab and Smack, Fireball, Teleport; extermination-squad bio from Trilogy."
+    },
+    {
+     "url": "https://neoencyclopedia.fandom.com/wiki/Motaro",
+     "supports": "Tail that fires energy blasts, teleport, great strength, projectile reflection as a sub-boss."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Minotaur",
+     "supports": "Shokan curse that turned him into a Minotaur."
+    },
+    {
+     "url": "https://srk.shib.live/w/Mortal_Kombat_1/Motaro_(Kameo)/Strategy",
+     "supports": "Mortal Kombat 1 Kameo Centaurian Warp teleport."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Teleports and reappears behind the opponent.",
+     "citation": "Mortal Kombat Warehouse and Neo Encyclopedia pages",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 0
+    },
+    {
+     "claim": "Fires energy blasts from the tip of his metallic tail.",
+     "citation": "Neo Encyclopedia page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 1
+    },
+    {
+     "claim": "Reflects most projectiles back at the player as the Mortal Kombat 3 sub-boss.",
+     "citation": "Neo Encyclopedia page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 1
+    },
+    {
+     "claim": "Appointed by Shao Kahn to head an elite extermination squad hunting Earth's warriors.",
+     "citation": "Mortal Kombat Trilogy biography on the Warehouse page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Motaro vanishes and reappears behind his opponent.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The 1997 film Annihilation (where he is a major antagonist) is live-action and not counted.",
+    "Mortal Kombat Wiki page for Motaro failed to load; facts come from the Warehouse, Neo Encyclopedia, Minotaur and SuperCombo pages found by search.",
+    "No source read states a result against a named opponent; the Mortal Kombat (2011) cameo shows him fighting Johnny Cage with no outcome given.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Motaro|Minotaur Motaro",
+   "continuity": "Mortal Kombat: Armageddon (2006), first timeline",
+   "summary": "Minotaur Motaro is the first-timeline Motaro, transformed into a Minotaur by a curse the Shokan placed on his people.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tail Projectile",
+     "Grab and Smack",
+     "Teleport",
+     "Power Charge"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heavy Minotaur body"
+    ]
+   },
+   "weaknesses": [
+    "Cursed form; bitter toward the Shokan"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat: Armageddon (2006)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleport",
+    "Power Charge"
+   ],
+   "limitations": [
+    "Teleport can be interrupted before he reappears"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Minotaur",
+     "supports": "Motaro transformed into a Minotaur by a Shokan curse."
+    },
+    {
+     "url": "https://neoencyclopedia.fandom.com/wiki/Motaro",
+     "supports": "Armageddon teleport and power-charge notes via Wikipedia mirror."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Transformed into a Minotaur by a curse the Shokan placed on his people.",
+     "citation": "Minotaur page",
+     "depiction": "Mortal Kombat: Armageddon (2006)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The page says little about this form beyond the curse; no feats claimed beyond it.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Minotaur body, the result of a Shokan curse, in place of the Centaurian build."
   }
  ]
 }

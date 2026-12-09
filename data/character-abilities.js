@@ -2986,6 +2986,9 @@ const CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT = {
   "games:Jax": [
     {"tag": "tech", "tags": ["cyborg"], "kind": "bionic-arms", "feat": "Bionic armor plating covers both of his arms from Mortal Kombat 3 on.", "source": "https://mortalkombat.fandom.com/wiki/Jax_Briggs", "continuity": "Mortal Kombat series", "limitation": "Struggles without his enhancers in some depictions", "verification": "credible", "audit": "2026-12-mortal-kombat"}
   ],
+  "games:Motaro": [
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "teleport", "feat": "Teleport: Motaro vanishes and reappears behind his opponent (Mortal Kombat 3 onward).", "source": "https://neoencyclopedia.fandom.com/wiki/Motaro", "continuity": "Mortal Kombat series", "limitation": "Can be interrupted before he reappears in Armageddon", "verification": "credible", "audit": "2026-12-mortal-kombat"}
+  ],
   "games:Shang Tsung": [
     {"tag": "magic", "tags": ["spellcaster"], "kind": "sorcery", "feat": "Outworld sorcerer who steals souls, morphs into his opponents and conjures Flaming Skulls.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series", "limitation": "Withers without souls", "verification": "credible", "audit": "2026-12-mortal-kombat"}
   ]
@@ -3792,6 +3795,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shang Tsung": ["magic", "spellcaster"],
     "Goro": [],
     "Shao Kahn": [],
+    "Motaro": ["teleport", "self-teleport"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],

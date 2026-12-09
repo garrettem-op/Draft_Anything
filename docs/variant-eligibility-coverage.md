@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 253 |
-| Forms with at least one reviewed decision | 94 |
-| Reviewed form decisions | 118 |
+| Catalog forms | 254 |
+| Forms with at least one reviewed decision | 95 |
+| Reviewed form decisions | 119 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -65,6 +65,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Mewtwo → Armored Mewtwo | tech | — |
 | games:Mewtwo → Mega Mewtwo X | psychic | — |
 | games:Mewtwo → Mega Mewtwo Y | psychic | — |
+| games:Motaro → Minotaur Motaro | — | mortal |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
