@@ -36,7 +36,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // giants to Durin's Bane and Gothmog, and flight to Hermione Granger (10 grants). Moved 2026-11-27 for PR #678:
 // the owner granted giants/giant-sized to Shelob and Carcharoth (the only two index changes since the last pin).
 // Moved 2026-12-08: Street Fighter additions (Ken Masters fire, Akuma teleport, Dhalsim fire and teleport, Blanka electric, Cammy pilot).
-const PINNED_INDEX_DIGEST = 'be20a30a1ad59d812e9305e3fecdf0bdcd842c5dcd78e659bea08ae3b4134f49';
+const PINNED_INDEX_DIGEST = 'cec6b58f7e4b35137c27100318a9004aaba1547906b2e42c85d6f6ceb3c7d295';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

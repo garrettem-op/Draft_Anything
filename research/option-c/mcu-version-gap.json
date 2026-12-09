@@ -1440,6 +1440,116 @@
    "comics": "Original to the MCU",
    "suggestedPrimary": "film",
    "primary": null
+  },
+  {
+   "id": "mcu:arishem-the-judge",
+   "name": "Arishem the Judge",
+   "gap": 1,
+   "direction": "side",
+   "film": "Eternals Prime Celestial who sets off the Emergence",
+   "comics": "Leader of the Celestial Hosts who judges whole worlds",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:tiamut-the-dreaming-celestial",
+   "name": "Tiamut the Dreaming Celestial",
+   "gap": 1,
+   "direction": "side",
+   "film": "Celestial growing inside Earth, turned to stone",
+   "comics": "The Dreaming Celestial framed by Arishem and buried near San Francisco",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:eson-the-searcher",
+   "name": "Eson the Searcher",
+   "gap": 1,
+   "direction": "side",
+   "film": "Celestial in the Collector recording using an Infinity Stone",
+   "comics": "Celestial scout who finds worlds to seed",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:exitar-the-exterminator",
+   "name": "Exitar the Exterminator",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not in the films",
+   "comics": "20,000-foot Celestial who executes condemned worlds",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:nezarr-the-calculator",
+   "name": "Nezarr the Calculator",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial mathematician who fought Odin in Destroyer armor",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:ziran-the-tester",
+   "name": "Ziran the Tester",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial who dispersed the Eternals' Uni-Mind",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:jemiah-the-analyzer",
+   "name": "Jemiah the Analyzer",
+   "gap": 1,
+   "direction": "side",
+   "film": "Celestial seen creating stars, named only by resemblance",
+   "comics": "Celestial who analyzes every lifeform sample",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:gammenon-the-gatherer",
+   "name": "Gammenon the Gatherer",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial who collects specimens as life-seed capsules",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:hargen-the-measurer",
+   "name": "Hargen the Measurer",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial who gathers data for the Host's calculations",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:oneg-the-prober",
+   "name": "Oneg the Prober",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial who explores the planet itself",
+   "suggestedPrimary": "comics",
+   "primary": null
+  },
+  {
+   "id": "mcu:tefral-the-surveyor",
+   "name": "Tefral the Surveyor",
+   "gap": 1,
+   "direction": "side",
+   "film": "Not named in the films",
+   "comics": "Celestial who surveys the dominant race",
+   "suggestedPrimary": "comics",
+   "primary": null
   }
  ],
  "ownerDecision": {

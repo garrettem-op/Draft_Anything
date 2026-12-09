@@ -21,13 +21,13 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1222,
+    "base": 1233,
     "forms": 248,
-    "cells": 23520,
-    "yes": 2083,
+    "cells": 23696,
+    "yes": 2094,
     "no": 3305,
-    "needsReview": 18132,
-    "existingSourceYes": 1017,
+    "needsReview": 18297,
+    "existingSourceYes": 1028,
     "existingCarryoverYes": 263,
     "existingTraitYes": 534,
     "individualFormYes": 99,
@@ -48,11 +48,11 @@
         "needsReview": 134
       },
       "mcu": {
-        "characters": 143,
+        "characters": 154,
         "forms": 64,
-        "yes": 267,
+        "yes": 278,
         "no": 302,
-        "needsReview": 2743
+        "needsReview": 2908
       },
       "toons": {
         "characters": 134,

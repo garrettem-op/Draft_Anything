@@ -168,6 +168,72 @@ const BRAWL_EXCEPTIONAL_POWER=Object.freeze({
     "https://www.marvel.com/tv-shows/animation/what-if/1",
     "Requires Stones and specific What If...? continuity."
   ],
+  "mcu:Arishem the Judge": [
+    55,
+    "Led all four Celestial Hosts on Earth and decreed humanity worthy of survival in the Fourth Host. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://en.wikipedia.org/wiki/Arishem_the_Judge",
+    "Comic Arishem judges and delegates the killing to Exitar; he does not duel, and the film version needs a Celestial Emergence to act."
+  ],
+  "mcu:Tiamut the Dreaming Celestial": [
+    50,
+    "Fought Arishem in the Second Host era and was buried near San Francisco. (Marvel Comics: the Dreaming Celestial storyline)",
+    "https://marvel.fandom.com/wiki/Celestials",
+    "Dormant for most of its history; the film version was stopped before it fully emerged, and the comic one was buried and left the plane."
+  ],
+  "mcu:Eson the Searcher": [
+    47,
+    "Used an Infinity Stone to wipe out a race, as shown in the Collector's recording. (Guardians of the Galaxy (2014 film))",
+    "https://marvel.fandom.com/wiki/Celestials",
+    "The MCU feat is a recording of him using an Infinity Stone; comic Eson is a scout and no fight is documented."
+  ],
+  "mcu:Exitar the Exterminator": [
+    52,
+    "Exterminated condemned races by wrapping the planet in a force field and disintegrating them (Class 5000). (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://marvel.fandom.com/wiki/Exitar_(Earth-616)",
+    "Acts only on Arishem's sentence; Thor killed or ended him with Jarnbjorn and the pages disagree on how he died."
+  ],
+  "mcu:Nezarr the Calculator": [
+    48,
+    "Fought Odin in the Destroyer armor, lost an arm and regenerated it instantly. (Thor (1966) #300, Fourth Host)",
+    "https://marvelcodex.com/_export/xhtml/the_celestials",
+    "Documented in one fight with Odin in Destroyer armor; his usual role is calculation, not combat."
+  ],
+  "mcu:Ziran the Tester": [
+    48,
+    "Fought the Eternals' Uni-Mind in the Fourth Host and dispersed their collective consciousness. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://marvelcodex.com/_export/xhtml/the_celestials",
+    "The documented feat is one clash with the Eternals' Uni-Mind; his usual role is testing, not fighting."
+  ],
+  "mcu:Jemiah the Analyzer": [
+    44,
+    "Analyzes every possible aspect of a lifeform sample (Class 3000). (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://classicmarvelforever.com/cms/celestials.html",
+    "No individual attack is documented; this is the standard Celestial power the sources assign to every Host member."
+  ],
+  "mcu:Gammenon the Gatherer": [
+    44,
+    "Turned targets into life-seed capsules held in suspended animation (Class 3000). (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://classicmarvelforever.com/cms/celestials.html",
+    "Documented as specimen collection; the capsules hold targets in suspended animation and Ajak restored the agents in the cited page."
+  ],
+  "mcu:Hargen the Measurer": [
+    42,
+    "Collects the data Nezarr uses to predict the probable futures of lifeforms. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://classicmarvelforever.com/cms/celestials.html",
+    "No individual attack is documented; this is the standard Celestial power the sources assign to every Host member."
+  ],
+  "mcu:Oneg the Prober": [
+    42,
+    "Explores the planet itself as part of the Fourth Host. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://classicmarvelforever.com/cms/celestials.html",
+    "No individual attack is documented; this is the standard Celestial power the sources assign to every Host member."
+  ],
+  "mcu:Tefral the Surveyor": [
+    42,
+    "Studies the surface features and dominant-race structures of the world under review. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",
+    "https://classicmarvelforever.com/cms/celestials.html",
+    "No individual attack is documented; this is the standard Celestial power the sources assign to every Host member."
+  ],
   "dc:The Darkest Knight": [
     61,
     "Dark Nights: Death Metal: Batman Who Laughs assumes Doctor Manhattan-class power.",
