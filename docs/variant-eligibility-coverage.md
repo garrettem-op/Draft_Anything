@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 248 |
-| Forms with at least one reviewed decision | 89 |
-| Reviewed form decisions | 113 |
+| Catalog forms | 254 |
+| Forms with at least one reviewed decision | 95 |
+| Reviewed form decisions | 119 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -51,7 +51,10 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Charizard → Gigantamax Charizard | giants | — |
 | games:Charizard → Mega Charizard X | fire, flight | — |
 | games:Charizard → Mega Charizard Y | fire, flight | — |
+| games:Jax → Revenant Jax | tech | — |
 | games:Ken Masters → Violent Ken | teleport | — |
+| games:Kitana → Kitana Kahn | — | mortal |
+| games:Kitana → Revenant Kitana | — | mortal |
 | games:Link → Ancient Hero's Aspect Link | kids | — |
 | games:Luigi → Ice Luigi | ice | — |
 | games:Mario → Cat Mario | — | red |
@@ -62,8 +65,11 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Mewtwo → Armored Mewtwo | tech | — |
 | games:Mewtwo → Mega Mewtwo X | psychic | — |
 | games:Mewtwo → Mega Mewtwo Y | psychic | — |
+| games:Motaro → Minotaur Motaro | — | mortal |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
+| games:Shang Tsung → Crowned Shang Tsung | magic | — |
+| games:Shao Kahn → General Shao | — | mortal |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |

@@ -465,6 +465,18 @@
    "tier": 3,
    "technique": "Dark Blast"
   },
+  "games:Shang Tsung": {
+   "tier": 3,
+   "feat": 0
+  },
+  "games:Shang Tsung|Crowned Shang Tsung": {
+   "tier": 3,
+   "feat": 0
+  },
+  "games:Shao Kahn": {
+   "tier": 3,
+   "feat": 0
+  },
   "games:Sonic the Hedgehog": {
    "tier": 3,
    "domain": "melee",
@@ -1974,6 +1986,10 @@
    "level": "master",
    "technique": "Steel and silver sword strikes"
   },
+  "games:Goro": {
+   "level": "master",
+   "technique": "Four-arm strikes"
+  },
   "games:Guile": {
    "level": "expert",
    "technique": "Flash Kick"
@@ -1990,6 +2006,10 @@
    "level": "master",
    "technique": "Slamming claw and melee attacks"
   },
+  "games:Jax": {
+   "level": "master",
+   "technique": "Back Breaker"
+  },
   "games:Jill Valentine": {
    "level": "expert",
    "technique": "Handgun and assault rifle precision marksmanship"
@@ -2002,9 +2022,21 @@
    "level": "expert",
    "technique": "Enhanced Mishima karate strikes"
   },
+  "games:Johnny Cage": {
+   "level": "expert",
+   "technique": "Shadow Kick"
+  },
+  "games:Kano": {
+   "level": "trained",
+   "technique": "Knife Throw"
+  },
   "games:Ken Masters": {
    "level": "master",
    "technique": "Shoryuken"
+  },
+  "games:Kitana": {
+   "level": "expert",
+   "technique": "Fan Throw"
   },
   "games:Kratos": {
    "level": "master",
@@ -2102,9 +2134,17 @@
    "level": "master",
    "technique": "Multiple Limb Strikes"
   },
+  "games:Shao Kahn": {
+   "level": "master",
+   "technique": "Wrath Hammer"
+  },
   "games:Solid Snake": {
    "level": "master",
    "technique": "Close-quarters combat and firearms"
+  },
+  "games:Sonya Blade": {
+   "level": "expert",
+   "technique": "Leg Grab"
   },
   "games:Thrall": {
    "level": "expert",
@@ -2936,6 +2976,8 @@
   "games:Diddy Kong": "Read on review: the wording names no fighting or weapon skill of this character.",
   "games:Dr. Neo Cortex": "Read on review: the wording names no fighting or weapon skill of this character.",
   "games:Kirby": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "games:Motaro": "Read on review: no source read names a trained fighting skill; his offense is Centaurian strength, a tail blast and teleport.",
+  "games:Shang Tsung": "Read on review: the wording names no fighting skill; his offense is sorcery, soul theft and morphing.",
   "games:Steve": "Read on review: the wording names no fighting or weapon skill of this character.",
   "games:Zelda|Light Dragon Zelda": "Read on review: restoring the Master Sword is not sword skill.",
   "harrypotter:Griphook": "Read on review: the wording names no fighting or weapon skill of this character.",

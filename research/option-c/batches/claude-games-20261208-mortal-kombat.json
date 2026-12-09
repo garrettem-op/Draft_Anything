@@ -1,0 +1,1401 @@
+{
+ "batchId": "Claude manual-research batch games-mortal-kombat (9 new identities and 6 forms)",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-08",
+ "method": "Facts taken from the Mortal Kombat Wiki (Fandom) pages opened during research and a web search for Jax; claims a page did not support were left out. No numeric tiers. All records provisional until a different contributor checks them.",
+ "characters": [
+  {
+   "id": "games:Johnny Cage",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1992-2023) and its comics",
+   "summary": "Johnny Cage is a Hollywood martial arts star turned Earthrealm champion, known for the Shadow Kick, the Nut Punch and green Forceball projectiles. In Mortal Kombat X he shielded himself in energy to survive a death blow from Shinnok.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Shadow Kick",
+     "Nut Punch",
+     "Forceball"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Energy shield that let him survive a Shinnok death blow unharmed (Mortal Kombat X)"
+    ]
+   },
+   "weaknesses": [
+    "Vulnerable while building Hype in Mortal Kombat 1",
+    "Showboating and overconfidence"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shadow Kick"
+   ],
+   "limitations": [
+    "Forceballs are short-range energy shots"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Johnny_Cage",
+     "supports": "Moves, feats in Mortal Kombat X and Mortal Kombat 11, weaknesses, results, alternate-timeline relatives."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Encased himself in energy and survived a death blow from Shinnok unharmed.",
+     "citation": "Johnny Cage page, Mortal Kombat X story",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated his past self, Erron Black, Sektor and Kano in the Mortal Kombat 11 story.",
+     "citation": "Johnny Cage page, Mortal Kombat 11 story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kano",
+     "result": "win",
+     "citation": "Johnny Cage page",
+     "note": "Cage beat Kano in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Erron Black",
+     "result": "win",
+     "citation": "Johnny Cage page",
+     "note": "Cage beat Erron Black in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Sektor",
+     "result": "win",
+     "citation": "Johnny Cage page",
+     "note": "Cage beat Sektor in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page says Cage beat Scorpion in the 1995 film; that is a separate continuity and is not counted.",
+    "Jonathan Cage and Janet Cage are alternate-timeline relatives, not forms of this character, and were not researched here.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Kitana",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1993-2023) and its comics",
+   "summary": "Kitana is an Edenian princess and assassin who fights with steel fans. She uses the Fan Throw, the Square Wave Punch, the Fan Lift and the Pixie Dust Teleport, and in Mortal Kombat 11 she defeated Shao Kahn.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Fan Throw",
+     "Square Wave Punch",
+     "Fan Lift",
+     "Pixie Dust Teleport"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fan blades used to block and turn aside strikes"
+    ]
+   },
+   "weaknesses": [
+    "Her original-timeline self was killed by Sindel",
+    "Emotional ties to Edenia and Shao Kahn clouded her judgment"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 1 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Pixie Dust Teleport (a teleport with a short flight)"
+   ],
+   "limitations": [
+    "Pixie Dust Teleport is a short-range step, not a free-roaming flight"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kitana",
+     "supports": "Moves, forms (Revenant Kitana, Kitana Kahn), Mortal Kombat 11 results vs Skarlet, Baraka, Kollector and Shao Kahn, and her death by Sindel."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Uses the Pixie Dust Teleport to vanish and reappear, with a brief flight.",
+     "citation": "Kitana page, moves",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Skarlet, Baraka, Kollector and Shao Kahn in the Mortal Kombat 11 story.",
+     "citation": "Kitana page, Mortal Kombat 11 story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Skarlet",
+     "result": "win",
+     "citation": "Kitana page",
+     "note": "Kitana beat Skarlet in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Baraka",
+     "result": "win",
+     "citation": "Kitana page",
+     "note": "Kitana beat Baraka in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Kollector",
+     "result": "win",
+     "citation": "Kitana page",
+     "note": "Kitana beat Kollector in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Shao Kahn",
+     "result": "win",
+     "citation": "Kitana page, Shao Kahn page",
+     "note": "Kitana beat Shao Kahn in the Mortal Kombat 11 story; the Shao Kahn page says she blinded him there rather than killing him.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Sindel",
+     "result": "loss",
+     "citation": "Kitana page",
+     "note": "Sindel killed the original-timeline Kitana.",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Pixie Dust Teleport is a teleport.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "Dark Kitana, Titan Kitana, Armageddon Kitana and Maze Hunter Kitana appear on the page; their details were not read, so they are not counted as researched forms.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Kitana|Revenant Kitana",
+   "continuity": "Mortal Kombat 11 (2019) and the Mortal Kombat series",
+   "summary": "Revenant Kitana is Kitana returned as an undead revenant. The Sonya Blade page names her as a Mortal Kombat 11 revenant; the details of her powers were not on a page that loaded.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Fan Throw",
+     "Square Wave Punch",
+     "Fan Lift"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fan blades used to block strikes"
+    ]
+   },
+   "weaknesses": [
+    "Undead and bound to her revivers' will"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Fan Lift"
+   ],
+   "limitations": [
+    "Revenant powers were not read"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kitana",
+     "supports": "Revenant Kitana is listed among her forms."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+     "supports": "Names Revenant Kitana as a Mortal Kombat 11 form."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Appears as a revenant in Mortal Kombat 11, listed beside Revenant Jax as the series' revived warriors.",
+     "citation": "Sonya Blade page, forms mention",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The Revenant Kitana page failed to load; only mentions on two other pages were read, so no feats beyond her existence are claimed.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Revived as an undead revenant, so her loyalty and judgment are no longer her own."
+  },
+  {
+   "id": "games:Kitana|Kitana Kahn",
+   "continuity": "Mortal Kombat 1 (2023)",
+   "summary": "Kitana Kahn is the Mortal Kombat 1 version of Kitana, a fusion with General Shao that carries a Kahn's rank and command.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Fan Throw",
+     "Fan Lift"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fan blades used to block strikes"
+    ]
+   },
+   "weaknesses": [
+    "Bound to General Shao's fused timeline"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 1 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Pixie Dust Teleport"
+   ],
+   "limitations": [
+    "Details of the fusion were not read"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kitana",
+     "supports": "Kitana Kahn: the Mortal Kombat 1 fusion with General Shao."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Exists in Mortal Kombat 1 as a fusion of Kitana and General Shao.",
+     "citation": "Kitana page, forms",
+     "depiction": "Mortal Kombat 1 (2023)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Only the page's one-line description was read; no feats or results are claimed.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "A Kahn's rank and command in the Mortal Kombat 1 timeline, fused with General Shao."
+  },
+  {
+   "id": "games:Kano",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1992-2023), its comics and Mortal Kombat Legends: Snow Blind",
+   "summary": "Kano is a Black Dragon mercenary with a cybernetic eye. He fights with the Cannon Ball, thrown knives and an Eye Laser, and in the Snow Blind film he killed the Titan Kronika.",
+   "offense": {
+    "domains": [
+     "physical",
+     "tech"
+    ],
+    "techniques": [
+     "Cannon Ball",
+     "Knife Throw",
+     "Eye Laser"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Cybernetic eye shield"
+    ]
+   },
+   "weaknesses": [
+    "Undisciplined, relies on weapons and implants",
+    "Lost his eye to Jax in a fight"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat Legends: Snow Blind (animated film, continues the Mortal Kombat 11 ending)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Cannon Ball"
+   ],
+   "limitations": [
+    "The Eye Laser needs line of sight"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kano",
+     "supports": "Cybernetic eye in the first game, Eye Laser in later games, Snow Blind result vs Kronika, and variations."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed the Titan Kronika.",
+     "citation": "Kano page, Snow Blind",
+     "depiction": "Mortal Kombat Legends: Snow Blind (animated film, continues the Mortal Kombat 11 ending)",
+     "source": 0
+    },
+    {
+     "claim": "Has a cybernetic eye with an Eye Laser, used from Deadly Alliance through Mortal Kombat X.",
+     "citation": "Kano page, moves",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kronika",
+     "result": "win",
+     "citation": "Kano page",
+     "note": "Kano killed Kronika in the Snow Blind film.",
+     "depiction": "Mortal Kombat Legends: Snow Blind (animated film, continues the Mortal Kombat 11 ending)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Kano has a cybernetic eye implant with an Eye Laser.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page places his loss to Sonya in the 1995 film and his loss to Jax in Mortal Kombat: Legacy; both are live-action and are not counted.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Sonya Blade",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1992-2023) and its comics",
+   "summary": "Sonya Blade is a U.S. Special Forces officer. She uses Energy Rings and a leg grab, calls in a drone in Mortal Kombat X, and in Mortal Kombat 11 blew up Shinnok's Bone Temple by detonating herself.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "tech"
+    ],
+    "techniques": [
+     "Energy Rings",
+     "Leg Grab",
+     "Drone"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Special Forces training and body armor"
+    ]
+   },
+   "weaknesses": [
+    "Human durability next to gods and sorcerers",
+    "Stubborn and reckless when rescuing teammates"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Leg Grab"
+   ],
+   "limitations": [
+    "The drone and sentry gun are deployed gear"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+     "supports": "Energy Rings, drone, Mortal Kombat X and Mortal Kombat 11 feats and variations."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed Shinnok's Bone Temple by detonating herself.",
+     "citation": "Sonya Blade page, Mortal Kombat 11 story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Scorpion in the Mortal Kombat X story.",
+     "citation": "Sonya Blade page, Mortal Kombat X story",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Kabal in the Mortal Kombat 11 story (past Sonya).",
+     "citation": "Sonya Blade page, Mortal Kombat 11 story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Calls in a drone in the Special Forces variation of Mortal Kombat X.",
+     "citation": "Sonya Blade page, moves",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Scorpion",
+     "result": "win",
+     "citation": "Sonya Blade page",
+     "note": "Sonya beat Scorpion in the Mortal Kombat X story.",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "opponent": "Kabal",
+     "result": "win",
+     "citation": "Sonya Blade page",
+     "note": "Sonya beat Kabal in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Sonya uses a drone in Mortal Kombat X and a sentry gun in Mortal Kombat 11.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page lists named variations and outfits but no separate form with its own feats, so none are counted as forms.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Jax",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1993-2023), its comics and Mortal Kombat Legends",
+   "summary": "Major Jackson \"Jax\" Briggs leads the Special Forces and has metal bionic arms from Mortal Kombat 3 on. His moves include the Ground Pound, the Gotcha Grab, the Back Breaker and an Energy Wave.",
+   "offense": {
+    "domains": [
+     "physical",
+     "tech"
+    ],
+    "techniques": [
+     "Ground Pound",
+     "Gotcha Grab",
+     "Back Breaker",
+     "Energy Wave",
+     "Dash Punch"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bionic arm plating"
+    ]
+   },
+   "weaknesses": [
+    "Leans on his bionic enhancers",
+    "Badly wounded shielding Sonya from a grenade in Legacy (live-action)"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Dash Punch"
+   ],
+   "limitations": [
+    "Strength is close range"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Jax_Briggs",
+     "supports": "Bionic arms, Revenant Jax, signature moves, Mortal Kombat X and Mortal Kombat 11 results, weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated the revenants Kung Lao and Liu Kang in Mortal Kombat X.",
+     "citation": "Jax Briggs page, Mortal Kombat X story",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Cetrion, Noob Saibot and his future self in the Mortal Kombat 11 story.",
+     "citation": "Jax Briggs page, Mortal Kombat 11 story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Bionic armor plating covers both arms from Mortal Kombat 3 on.",
+     "citation": "Jax Briggs page, forms",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kung Lao",
+     "result": "win",
+     "citation": "Jax Briggs page",
+     "note": "Jax beat revenant Kung Lao in Mortal Kombat X.",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "opponent": "Liu Kang",
+     "result": "win",
+     "citation": "Jax Briggs page",
+     "note": "Jax beat revenant Liu Kang in Mortal Kombat X.",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    },
+    {
+     "opponent": "Cetrion",
+     "result": "win",
+     "citation": "Jax Briggs page",
+     "note": "Jax beat Cetrion in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Jax has bionic arms from Mortal Kombat 3 on.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page says Jax beat Kano and struggled without his enhancers against Motaro in live-action works; these are not counted.",
+    "The page states no result against Goro or Shao Kahn.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Jax|Revenant Jax",
+   "continuity": "Mortal Kombat X (2015)",
+   "summary": "Revenant Jax is Jax killed by Sindel and revived by Quan Chi as an undead revenant in the alternate timeline. He was later freed and brought back to life, but the experience left him traumatized.",
+   "offense": {
+    "domains": [
+     "physical",
+     "tech"
+    ],
+    "techniques": [
+     "Ground Pound",
+     "Gotcha Grab",
+     "Back Breaker"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Revenant resilience"
+    ]
+   },
+   "weaknesses": [
+    "Bound to Quan Chi's will while revenant",
+    "Left traumatized after being freed"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Dash Punch"
+   ],
+   "limitations": [
+    "Revenant control ends when Quan Chi's hold is broken"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Jax_Briggs",
+     "supports": "Revenant Jax: killed by Sindel, revived by Quan Chi, later freed."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed by Sindel and revived by Quan Chi as a revenant in Mortal Kombat X.",
+     "citation": "Jax Briggs page, forms",
+     "depiction": "Mortal Kombat X (2015)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The page does not give separate feats for the revenant.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Dead and under Quan Chi's control, then freed and returned to life, but traumatized."
+  },
+  {
+   "id": "games:Shang Tsung",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1992-2023) and its comics",
+   "summary": "Shang Tsung is Outworld's soul-stealing sorcerer who morphs into his opponents. In Mortal Kombat 11 Aftermath he wielded Kronika's Crown and killed Shao Kahn and Kronika.",
+   "offense": {
+    "domains": [
+     "magic",
+     "energy"
+    ],
+    "techniques": [
+     "Soul Steal",
+     "Flaming Skulls",
+     "Morphing",
+     "Form Stealer"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Soul-fed vitality"
+    ]
+   },
+   "weaknesses": [
+    "Withers without souls",
+    "Arch-nemesis Liu Kang, who has beaten him"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 1 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Morphing into his opponent",
+    "Age Morph between young and old forms"
+   ],
+   "limitations": [
+    "His power depends on stolen souls"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Shang_Tsung",
+     "supports": "Soul Steal, morphing, Flaming Skulls, elder and young forms, Kronika's Crown, results vs Liu Kang."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kronika%27s_Crown",
+     "supports": "Kronika's Crown: temporal relic fed by souls from Shang Tsung's Well of Souls; broken when Liu Kang shattered it."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Used Kronika's Crown to kill Shao Kahn and Kronika.",
+     "citation": "Shang Tsung page, Mortal Kombat 11 Aftermath story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Morphs into his opponent with Soul Steal; the Mortal Kombat 11 version raises his damage 20% after a morph.",
+     "citation": "Shang Tsung page, moves",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Switches between young and old appearance with the Age Morph move.",
+     "citation": "Shang Tsung page, moves",
+     "depiction": "Mortal Kombat 1 (2023)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Shao Kahn",
+     "result": "win",
+     "citation": "Shang Tsung page",
+     "note": "Shang Tsung killed Shao Kahn with the Crown in Mortal Kombat 11 Aftermath.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Kronika",
+     "result": "win",
+     "citation": "Shang Tsung page",
+     "note": "Shang Tsung killed Kronika with the Crown in Mortal Kombat 11 Aftermath.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Liu Kang",
+     "result": "draw",
+     "citation": "Shang Tsung page, Mortal Kombat 1 story",
+     "note": "In Mortal Kombat 1, Titan Shang Tsung says their fight had two conclusions, one for each.",
+     "depiction": "Mortal Kombat 1 (2023)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "Shang Tsung is a sorcerer: Soul Steal, Flaming Skulls and morphing.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page tells of Liu Kang knocking him onto spikes in the 1995 film; that is live-action and is not counted.",
+    "The page was long; only its first part was read.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Shang Tsung|Crowned Shang Tsung",
+   "continuity": "Mortal Kombat 11: Aftermath (2020)",
+   "summary": "Crowned Shang Tsung is Shang Tsung wielding Kronika's Crown, the temporal relic he designed, which feeds on the souls kept in his Well of Souls.",
+   "offense": {
+    "domains": [
+     "magic",
+     "energy"
+    ],
+    "techniques": [
+     "Soul Steal",
+     "Flaming Skulls",
+     "Morphing",
+     "Crown's temporal power"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Soul-fed vitality"
+    ]
+   },
+   "weaknesses": [
+    "The Crown shattered when Kronika fell and Liu Kang broke it",
+    "Hourglass control needs the Crown"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Morphing into his opponent"
+   ],
+   "limitations": [
+    "Crown power ends with the Crown"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Shang_Tsung",
+     "supports": "Mortal Kombat 11 Aftermath: Shang Tsung kills Shao Kahn and Kronika with the Crown."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Kronika%27s_Crown",
+     "supports": "Kronika's Crown: a relic of temporal magic that feeds on souls; Shang Tsung retrieved it from his Well of Souls and it was revealed to be of his design."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Used Kronika's Crown to kill both Shao Kahn and Kronika.",
+     "citation": "Shang Tsung page, Mortal Kombat 11 Aftermath story",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "claim": "Retrieved the Crown from his Well of Souls before its destruction; it was later revealed to be his own design.",
+     "citation": "Kronika's Crown page",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Shao Kahn",
+     "result": "win",
+     "citation": "Shang Tsung page",
+     "note": "Killed Shao Kahn with the Crown.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Kronika",
+     "result": "win",
+     "citation": "Shang Tsung page",
+     "note": "Killed Kronika with the Crown.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The Crown page does not cover Shang Tsung's use of it in Aftermath, so the Crown's exact powers for him are not stated.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Wears Kronika's Crown, giving him her temporal power fed by the souls in his Well of Souls."
+  },
+  {
+   "id": "games:Goro",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1992-2023) and its comics",
+   "summary": "Goro is the four-armed Shokan prince, undefeated for about 500 years with nine tournament wins and the defeat of the Great Kung Lao. He fights with fireballs and the Shokan Stomp. Liu Kang beat him.",
+   "offense": {
+    "domains": [
+     "physical",
+     "fire"
+    ],
+    "techniques": [
+     "Fireball",
+     "Shokan Stomp",
+     "Four-arm strikes"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Massive Shokan body and four arms"
+    ]
+   },
+   "weaknesses": [
+    "Slow",
+    "Lost to Liu Kang"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat X (2015)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shokan Stomp"
+   ],
+   "limitations": [
+    "Slow and large"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Goro",
+     "supports": "Undefeated record, Great Kung Lao, Liu Kang defeat, MKX variations, weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Undefeated for about 500 years, with nine tournament wins.",
+     "citation": "Goro page, history",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated the Great Kung Lao.",
+     "citation": "Goro page, history",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Great Kung Lao",
+     "result": "win",
+     "citation": "Goro page",
+     "note": "Goro defeated the Great Kung Lao.",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "opponent": "Liu Kang",
+     "result": "loss",
+     "citation": "Goro page",
+     "note": "Liu Kang defeated Goro.",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "Shao Kahn healing and reviving Goro is on the Shao Kahn page without a named game.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm, 1993-2023) and its comics",
+   "summary": "Shao Kahn is the Emperor of Outworld, armed with the Light Spear and the Wrath Hammer and able to Ground Shatter the arena. He defeated Kung Lao in Mortal Kombat 3, resurrected Mileena in Trilogy, and was blinded by Kitana in Mortal Kombat 11.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Light Spear",
+     "Wrath Hammer",
+     "Ground Shatter",
+     "Shoulder Charge"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armored, massive body"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance",
+    "Bound by tournament rules",
+    "Barred from Earthrealm by Sindel's Ward"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019) and Aftermath",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat 1 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shoulder Charge"
+   ],
+   "limitations": [
+    "Held by tournament law"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Shao_Kahn",
+     "supports": "Weapons, results vs Kung Lao, Liu Kang, Raiden and Kitana, General Shao, weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Kung Lao with relative ease in Mortal Kombat 3.",
+     "citation": "Shao Kahn page, Mortal Kombat 3",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "claim": "Resurrected Mileena after Kitana killed her in Mortal Kombat Trilogy.",
+     "citation": "Shao Kahn page, Trilogy",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "claim": "Healed and revived a mortally wounded Goro (no game is named).",
+     "citation": "Shao Kahn page",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kung Lao",
+     "result": "win",
+     "citation": "Shao Kahn page",
+     "note": "Shao Kahn defeated Kung Lao with relative ease in Mortal Kombat 3.",
+     "depiction": "Mortal Kombat series (Midway and NetherRealm games)",
+     "source": 0
+    },
+    {
+     "opponent": "Liu Kang",
+     "result": "win",
+     "citation": "Shao Kahn page",
+     "note": "Shao Kahn defeated Liu Kang in the Mortal Kombat 11 story.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    },
+    {
+     "opponent": "Kitana",
+     "result": "loss",
+     "citation": "Shao Kahn page",
+     "note": "Kitana blinded him in the Mortal Kombat 11 story; the page says she did not kill him.",
+     "depiction": "Mortal Kombat 11 (2019) and Aftermath",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The page gives two conflicting Mortal Kombat 1 lines about Raiden beating or losing to him in a round; no result is claimed.",
+    "MK vs. DC Universe fusion Dark Kahn is a crossover and is not counted.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Shao Kahn|General Shao",
+   "continuity": "Mortal Kombat 1 (2023)",
+   "summary": "General Shao is the current-timeline Shao Kahn in Mortal Kombat 1, a war god whose Wrath Hammer is replaced by a double-sided battle axe. He has Light, Khaos and Dark variants.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Battle axe strikes",
+     "Light Spear",
+     "Ground Shatter"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armored, massive body"
+    ]
+   },
+   "weaknesses": [
+    "Is a general under another ruler rather than an emperor"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 1 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shoulder Charge"
+   ],
+   "limitations": [
+    "Held by the Mortal Kombat 1 timeline's rules"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Shao_Kahn",
+     "supports": "General Shao in Mortal Kombat 1: battle axe, War God Fatal Blow, Light, Khaos and Dark variants."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Carries a double-sided battle axe in place of the Wrath Hammer and has the War God: General Shao Fatal Blow.",
+     "citation": "Shao Kahn page, Mortal Kombat 1",
+     "depiction": "Mortal Kombat 1 (2023)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Results in Mortal Kombat 1 story lines about Raiden conflict on the page and are not claimed.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "A general in the Mortal Kombat 1 timeline who swings a battle axe instead of the Wrath Hammer."
+  },
+  {
+   "id": "games:Motaro",
+   "continuity": "Mortal Kombat series (Midway and NetherRealm games), Centaurian timeline",
+   "summary": "Motaro is the Centaurian sub-boss of Mortal Kombat 3: a half-horse, half-man Outworld warrior with a metallic tail that fires energy blasts, a teleport, and great strength. Shao Kahn appointed him to lead his elite extermination squads against Earth's chosen warriors.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tail Projectile",
+     "Grab and Smack",
+     "Teleport",
+     "Charge"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reflects most projectiles back at the attacker in Mortal Kombat 3"
+    ]
+   },
+   "weaknesses": [
+    "Cursed into a Minotaur by the Shokan in the first timeline",
+    "Long feud with the Shokan"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat: Armageddon (2006)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mortal Kombat (2011)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleport (reappears behind the opponent)",
+    "Four-legged charge"
+   ],
+   "limitations": [
+    "Teleport can be interrupted before he reappears in Armageddon"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mortalkombatwarehouse.com/mko_/mk3/motaro/",
+     "supports": "Moves: Grab and Smack, Fireball, Teleport; extermination-squad bio from Trilogy."
+    },
+    {
+     "url": "https://neoencyclopedia.fandom.com/wiki/Motaro",
+     "supports": "Tail that fires energy blasts, teleport, great strength, projectile reflection as a sub-boss."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Minotaur",
+     "supports": "Shokan curse that turned him into a Minotaur."
+    },
+    {
+     "url": "https://srk.shib.live/w/Mortal_Kombat_1/Motaro_(Kameo)/Strategy",
+     "supports": "Mortal Kombat 1 Kameo Centaurian Warp teleport."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Teleports and reappears behind the opponent.",
+     "citation": "Mortal Kombat Warehouse and Neo Encyclopedia pages",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 0
+    },
+    {
+     "claim": "Fires energy blasts from the tip of his metallic tail.",
+     "citation": "Neo Encyclopedia page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 1
+    },
+    {
+     "claim": "Reflects most projectiles back at the player as the Mortal Kombat 3 sub-boss.",
+     "citation": "Neo Encyclopedia page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 1
+    },
+    {
+     "claim": "Appointed by Shao Kahn to head an elite extermination squad hunting Earth's warriors.",
+     "citation": "Mortal Kombat Trilogy biography on the Warehouse page",
+     "depiction": "Mortal Kombat 3 (1995), Ultimate Mortal Kombat 3 and Trilogy",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Motaro vanishes and reappears behind his opponent.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Live-action film and web-series depictions (the 1995 and 1997 films, Mortal Kombat: Legacy) are separate continuities and carry no feats here.",
+    "The 1997 film Annihilation (where he is a major antagonist) is live-action and not counted.",
+    "Mortal Kombat Wiki page for Motaro failed to load; facts come from the Warehouse, Neo Encyclopedia, Minotaur and SuperCombo pages found by search.",
+    "No source read states a result against a named opponent; the Mortal Kombat (2011) cameo shows him fighting Johnny Cage with no outcome given.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "games:Motaro|Minotaur Motaro",
+   "continuity": "Mortal Kombat: Armageddon (2006), first timeline",
+   "summary": "Minotaur Motaro is the first-timeline Motaro, transformed into a Minotaur by a curse the Shokan placed on his people.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tail Projectile",
+     "Grab and Smack",
+     "Teleport",
+     "Power Charge"
+    ],
+    "range": "melee / short ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heavy Minotaur body"
+    ]
+   },
+   "weaknesses": [
+    "Cursed form; bitter toward the Shokan"
+   ],
+   "depictions": [
+    {
+     "title": "Mortal Kombat series (Midway and NetherRealm games)",
+     "kind": "source"
+    },
+    {
+     "title": "Mortal Kombat: Armageddon (2006)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleport",
+    "Power Charge"
+   ],
+   "limitations": [
+    "Teleport can be interrupted before he reappears"
+   ],
+   "sources": [
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Minotaur",
+     "supports": "Motaro transformed into a Minotaur by a Shokan curse."
+    },
+    {
+     "url": "https://neoencyclopedia.fandom.com/wiki/Motaro",
+     "supports": "Armageddon teleport and power-charge notes via Wikipedia mirror."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Transformed into a Minotaur by a curse the Shokan placed on his people.",
+     "citation": "Minotaur page",
+     "depiction": "Mortal Kombat: Armageddon (2006)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The page says little about this form beyond the curse; no feats claimed beyond it.",
+    "Provisional: built from one wiki page; not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Minotaur body, the result of a Shokan curse, in place of the Centaurian build."
+  }
+ ]
+}
