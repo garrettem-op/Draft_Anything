@@ -150,6 +150,8 @@ no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead war
 no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
 yes('games:Shao Kahn','General Shao','red','General Shao wears distinctive red armor in the Mortal Kombat 1 Rulers of Outworld reveal.','https://www.gematsu.com/2023/08/mortal-kombat-1-adds-sindel-general-shao');
 no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');
+// X-Men additions (2026-12-10). Decision rests on the Avengers vs. X-Men page cited in the batch record.
+no('mcu:Cyclops','Phoenix Five Cyclops','mortal','Cyclops hosts a fragment of the Phoenix Force and becomes the Dark Phoenix, so he is no longer an ordinary mortal human.','https://en.wikipedia.org/wiki/Avengers_vs._X-Men');
 
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={

@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "77fdc90beb01303302628eecad10d2127c4798b6d935816b734bc065cca7aa3b",
- "grants": 1297,
+ "indexDigest": "73253708ca05bc84992621795773897fbdedf9f9fe7df1192779c1c6aa6a0b02",
+ "grants": 1314,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 873,
+  "credible": 890,
   "needs-review": 127,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 89,
+  "review": 106,
   "automated": 921,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 68,
+   "credible": 85,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 125,
+   "credible": 129,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 137,
+   "credible": 138,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +119,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 80,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -143,7 +143,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 69,
+   "credible": 70,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -151,7 +151,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 73,
+   "credible": 75,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -167,7 +167,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 49,
+   "credible": 50,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -175,7 +175,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 106,
+   "credible": 108,
    "needs-review": 10,
    "investigate": 0,
    "unsourced": 13
@@ -183,7 +183,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 34,
+   "credible": 38,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 612,
+  "credible": 629,
   "needs-review": 109,
   "investigate": 0,
   "unsourced": 0
@@ -227,7 +227,7 @@
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
-  "community\ten.wikipedia.org": 187,
+  "community\ten.wikipedia.org": 204,
   "community\tautoassembly.org.uk": 1,
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
@@ -3443,6 +3443,227 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Rogue",
+   "pool": "mcu",
+   "character": "Rogue",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Nightcrawler",
+   "pool": "mcu",
+   "character": "Nightcrawler",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nightcrawler_(character)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mystique",
+   "pool": "mcu",
+   "character": "Mystique",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mystique",
+   "pool": "mcu",
+   "character": "Mystique",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Sabretooth",
+   "pool": "mcu",
+   "character": "Sabretooth",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sabretooth_(character)"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Juggernaut",
+   "pool": "mcu",
+   "character": "Juggernaut",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mister Sinister",
+   "pool": "mcu",
+   "character": "Mister Sinister",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Mister Sinister",
+   "pool": "mcu",
+   "character": "Mister Sinister",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
   },
   {
    "id": "toons:Bugs Bunny",

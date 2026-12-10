@@ -21,22 +21,22 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1242,
-    "forms": 254,
-    "cells": 23936,
-    "yes": 2106,
-    "no": 3316,
-    "needsReview": 18514,
-    "existingSourceYes": 1034,
+    "base": 1255,
+    "forms": 255,
+    "cells": 24160,
+    "yes": 2125,
+    "no": 3322,
+    "needsReview": 18713,
+    "existingSourceYes": 1051,
     "existingCarryoverYes": 263,
-    "existingTraitYes": 536,
-    "individualFormYes": 101,
-    "individualFormNo": 18,
+    "existingTraitYes": 537,
+    "individualFormYes": 102,
+    "individualFormNo": 19,
     "explicitDisputeNo": 31,
     "formIdentityYes": 32,
-    "formIdentityNo": 173,
+    "formIdentityNo": 174,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 278,
+    "positiveEvidenceDerivedNo": 282,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
     "byPool": {
@@ -48,11 +48,11 @@
         "needsReview": 134
       },
       "mcu": {
-        "characters": 154,
-        "forms": 64,
-        "yes": 278,
-        "no": 302,
-        "needsReview": 2908
+        "characters": 167,
+        "forms": 65,
+        "yes": 295,
+        "no": 308,
+        "needsReview": 3109
       },
       "toons": {
         "characters": 134,
@@ -71,9 +71,9 @@
       "games": {
         "characters": 135,
         "forms": 70,
-        "yes": 292,
+        "yes": 294,
         "no": 179,
-        "needsReview": 2809
+        "needsReview": 2807
       },
       "pokemon": {
         "characters": 151,

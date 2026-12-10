@@ -2625,6 +2625,14 @@
       "origin": "Mortal Kombat: Armageddon · Shokan curse",
       "continuity": "Midway / NetherRealm"
     }
+  ],
+  "mcu:Cyclops": [
+    {
+      "name": "Phoenix Five Cyclops",
+      "changes": {"str": 10, "end": 12, "tch": 12, "ldr": -4},
+      "origin": "Avengers vs. X-Men (2012) · Phoenix Force shard",
+      "continuity": "Marvel Comics"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

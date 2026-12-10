@@ -2993,9 +2993,249 @@ const CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT = {
     {"tag": "magic", "tags": ["spellcaster"], "kind": "sorcery", "feat": "Outworld sorcerer who steals souls, morphs into his opponents and conjures Flaming Skulls.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series", "limitation": "Withers without souls", "verification": "credible", "audit": "2026-12-mortal-kombat"}
   ]
 };
+/* ---- 2026-12 X-Men batch (Claude): MCU additions requested by Garrett (2026-12-10). Sources are the Wikipedia pages cited in the research batch. A missing record is not a ruling that a character lacks the power. */
+const CHARACTER_ABILITY_RECORDS_XMEN = {
+  "mcu:Storm": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Controls lightning as part of her weather control.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "Summons blizzards and controls temperature.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Summons wind currents strong enough to lift herself or others.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen"
+    }
+  ],
+  "mcu:Rogue": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Gains flight from the absorbed Carol Danvers powers.",
+      "source": "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Flight comes from absorbed Carol Danvers powers"
+    }
+  ],
+  "mcu:Nightcrawler": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport",
+        "teleports-others"
+      ],
+      "kind": "self-teleport",
+      "feat": "Teleports himself and carries passengers by stepping through another dimension.",
+      "source": "https://en.wikipedia.org/wiki/Nightcrawler_(character)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Short range; passengers exhaust both"
+    }
+  ],
+  "mcu:Magneto": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Controls electromagnetic fields and fires electromagnetic pulses.",
+      "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies using the electromagnetic energy around Earth.",
+      "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen"
+    }
+  ],
+  "mcu:Mystique": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Infiltrates offices and organizations by shapeshifting into other people.",
+      "source": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Accelerated healing, not regeneration of lost limbs"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Has accelerated healing.",
+      "source": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Accelerated healing, not regeneration of lost limbs"
+    }
+  ],
+  "mcu:Sabretooth": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Healing factor regenerates damaged tissue and grants immunity to most poisons and diseases.",
+      "source": "https://en.wikipedia.org/wiki/Sabretooth_(character)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Disabled by Scrambler and the Muramasa Blade"
+    }
+  ],
+  "mcu:Apocalypse": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from fatal injuries by controlling the atoms of his body.",
+      "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Listed among his powers on the page; no individual feat is named"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Teleportation is listed among his powers.",
+      "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Listed among his powers on the page; no individual feat is named"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flight is listed among his powers.",
+      "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Listed among his powers on the page; no individual feat is named"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis",
+        "telepathy"
+      ],
+      "kind": "telekinesis",
+      "feat": "Telekinesis and telepathy are listed among his powers.",
+      "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Listed among his powers on the page; no individual feat is named"
+    }
+  ],
+  "mcu:Juggernaut": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His power comes from the Crimson Gem of Cyttorak, a mystical gem.",
+      "source": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Power depends on the gem"
+    }
+  ],
+  "mcu:Mister Sinister": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Healing factor and regeneration from Apocalypse's genetic alteration.",
+      "source": "https://en.wikipedia.org/wiki/Mister_Sinister",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Powers declined in later stories"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "telekinesis"
+      ],
+      "kind": "telepathy",
+      "feat": "Telepathy and telekinesis gained from other mutants' genetic material.",
+      "source": "https://en.wikipedia.org/wiki/Mister_Sinister",
+      "continuity": "Marvel Comics: X-Men franchise",
+      "verification": "credible",
+      "audit": "2026-12-xmen",
+      "limitation": "Powers declined in later stories"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_XMEN]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3417,6 +3657,19 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Hargen the Measurer": ["giants", "giant-sized"],
     "Oneg the Prober": ["giants", "giant-sized"],
     "Tefral the Surveyor": ["giants", "giant-sized"],
+    "Cyclops": [],
+    "Storm": ["flight", "natural-flight", "ice", "ice-control", "electric", "electric-control"],
+    "Rogue": ["flight", "natural-flight"],
+    "Beast": [],
+    "Nightcrawler": ["teleport", "self-teleport", "teleports-others"],
+    "Gambit": [],
+    "Kitty Pryde": [],
+    "Magneto": ["flight", "natural-flight", "electric", "electric-control"],
+    "Mystique": ["stealth", "infiltration", "healing", "self-regeneration"],
+    "Sabretooth": ["healing", "self-regeneration"],
+    "Apocalypse": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Juggernaut": ["magic", "magic-item"],
+    "Mister Sinister": ["psychic", "telepathy", "telekinesis", "healing", "self-regeneration"],
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],

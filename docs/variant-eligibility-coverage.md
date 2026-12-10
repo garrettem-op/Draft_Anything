@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 254 |
-| Forms with at least one reviewed decision | 95 |
-| Reviewed form decisions | 120 |
+| Catalog forms | 255 |
+| Forms with at least one reviewed decision | 96 |
+| Reviewed form decisions | 121 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -79,6 +79,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
+| mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
 | mcu:Hulk → Immortal Hulk | healing | — |

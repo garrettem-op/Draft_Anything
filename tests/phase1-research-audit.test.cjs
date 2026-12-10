@@ -10,9 +10,9 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1242);
- assert.equal(r.summary.forms,254);
- assert.equal(r.summary.cells,(1242+254)*16);
+ assert.equal(r.summary.base,1255);
+ assert.equal(r.summary.forms,255);
+ assert.equal(r.summary.cells,(1255+255)*16);
  assert.equal(Object.keys(r.pools).length,10);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))
@@ -109,7 +109,7 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 17820 -> 17817 on 2026-11-29: V1 PR #707 (Skyborne for Jean Grey, Sam Eagle, Hoots the Owl) carried into V2.
  // 17817 -> 17815 on 2026-12-03: owner approved standard Link and Ancient Hero armor for Young Guns.
  // Captain Rex now has a sourced Tech Titans grant.
- assert.equal(load().summary.needsReview,18514);
+ assert.equal(load().summary.needsReview,18713);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

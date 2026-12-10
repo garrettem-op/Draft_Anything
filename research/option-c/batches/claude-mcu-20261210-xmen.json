@@ -1,0 +1,1675 @@
+{
+ "batchId": "Claude manual-research batch mcu-xmen (13 new identities and 1 form)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-10",
+ "method": "Facts taken from the Wikipedia character pages (and the Avengers vs. X-Men page for the Phoenix Five form) opened during research; claims a page did not support were left out. Film and animation fights the pages do not describe carry no feats. No numeric tiers. All records provisional until a different contributor checks them.",
+ "characters": [
+  {
+   "id": "mcu:Cyclops",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Scott Summers leads the X-Men with concussive optic blasts that he cannot switch off without his eyelids or ruby-quartz lenses. He is a master tactician and trained pilot and martial artist, and in Avengers vs. X-Men he carried a Phoenix fragment.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Optic blasts",
+     "Ruby-quartz visor aperture control",
+     "Tactical leadership",
+     "Martial arts and unarmed combat"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Immunity to his own beam and his brother Havok's energy waves",
+     "Self-trained psychic defenses"
+    ]
+   },
+   "weaknesses": [
+    "Beams cannot be stopped without his eyelids or ruby quartz",
+    "Not a telepath",
+    "Absorbing Storm's lightning caused him great pain",
+    "Possessed by Apocalypse"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Cyclops appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Beam is involuntary without ruby quartz"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)",
+     "supports": "Optic blasts and ruby-quartz visor, tactics and leadership, storylines, results, weaknesses and film/TV depictions."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Avengers_vs._X-Men",
+     "supports": "Phoenix Five: Cyclops bonds with a Phoenix fragment, defeats the Avengers, kills Professor X and is defeated by Hope and Scarlet Witch."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Captured by Mister Sinister with Jean in X-Cutioner's Song, then escaped and learned Cable is his son.",
+     "citation": "Cyclops page, X-Cutioner's Song (1992-1993)",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Became one of the Phoenix Five and used the Phoenix power to kill Professor X in Avengers vs. X-Men.",
+     "citation": "Cyclops page and Avengers vs. X-Men page",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Seized by Apocalypse in a later conflict, then freed when Jean and Cable separated them.",
+     "citation": "Cyclops page, Apocalypse: The Twelve",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Led the X-Men as Krakoa's military with the rank of Captain Commander in the Krakoan Age.",
+     "citation": "Cyclops page, Krakoan Age (2019-2024)",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Professor X",
+     "result": "win",
+     "citation": "Cyclops page",
+     "note": "Killed Xavier while possessed by the Phoenix Force in Avengers vs. X-Men.",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Storm",
+     "result": "loss",
+     "citation": "Cyclops page",
+     "note": "Absorbed one of her lightning bolts with great pain; the page does not say who won.",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Hope Summers and Scarlet Witch",
+     "result": "loss",
+     "citation": "Cyclops page",
+     "note": "Sent to the Moon and defeated as Dark Phoenix by Hope and Scarlet Witch in Avengers vs. X-Men #12.",
+     "depiction": "Marvel Comics (Cyclops appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (James Marsden (X-Men, X2, The Last Stand, Days of Future Past) and Tye Sheridan (Apocalypse, Dark Phoenix); X-Men '97 (Ray Chase)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Cyclops|Phoenix Five Cyclops",
+   "continuity": "Avengers vs. X-Men (2012), Marvel Comics",
+   "summary": "During Avengers vs. X-Men a fragment of the Phoenix Force bonds with Cyclops, who later absorbs Colossus's and Magik's shares. He defeats the Avengers, reshapes the world, kills Professor X and becomes the Dark Phoenix before Hope and Scarlet Witch end it.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "energy"
+    ],
+    "techniques": [
+     "Phoenix-boosted optic blasts",
+     "Absorbed Phoenix fragments"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Phoenix Force power surrounding the host"
+    ]
+   },
+   "weaknesses": [
+    "Defeated by Hope Summers and Scarlet Witch",
+    "The Phoenix left his body and was wished away"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Only holds the form during Avengers vs. X-Men"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Avengers_vs._X-Men",
+     "supports": "Phoenix Five: Cyclops absorbs Colossus's and Magik's portions, defeats the Avengers, kills Professor X and is defeated by Hope and Scarlet Witch."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)",
+     "supports": "Phoenix Five named form and Cyclops background."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "The Phoenix Five defeated the Avengers after Iron Man's disruptor attack.",
+     "citation": "Avengers vs. X-Men page",
+     "depiction": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Avengers in K'un-L'un and surprised them with his increased strength.",
+     "citation": "Avengers vs. X-Men page",
+     "depiction": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Professor X on Utopia with the Phoenix power and became the Dark Phoenix (issue #11).",
+     "citation": "Avengers vs. X-Men page",
+     "depiction": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Avengers",
+     "result": "win",
+     "citation": "Phoenix Five Cyclops page",
+     "note": "The Phoenix Five defeated the Avengers after the disruptor attack.",
+     "depiction": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Hope Summers and Scarlet Witch",
+     "result": "loss",
+     "citation": "Phoenix Five Cyclops page",
+     "note": "Defeated as Dark Phoenix in issue #12; the Phoenix left him.",
+     "depiction": "Marvel Comics (Cyclops (Phoenix Five) appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the pages).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Holds a share of the Phoenix Force in Avengers vs. X-Men, which multiplies his strength and energy output well past his normal optic blasts."
+  },
+  {
+   "id": "mcu:Storm",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Ororo Munroe controls all forms of weather, including lightning, tornadoes and blizzards, and flies on wind currents she summons. She is also an expert thief and hand-to-hand fighter who has led several X-Men teams.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "energy"
+    ],
+    "techniques": [
+     "Lightning",
+     "Tornadoes and blizzards",
+     "Wind flight",
+     "Hand-to-hand combat and knife work"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Environmental adaptation to temperature and pressure extremes"
+    ]
+   },
+   "weaknesses": [
+    "Claustrophobia",
+    "Emotions affect her weather",
+    "Powers limited by willpower and body strength",
+    "Lost her powers to Forge's weapon from 1984 to 1988"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Storm appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Wind-borne flight"
+   ],
+   "limitations": [
+    "Overwhelmed when her body temperature rose controlling an unnatural storm"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+     "supports": "Weather control, flight on wind currents, skills, feats and results, weaknesses and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Callisto in a duel for Morlock leadership while ill from Plague (Uncanny X-Men #169-170).",
+     "citation": "Storm page",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Beat Cyclops in a Danger Room duel to lead the X-Men (Uncanny X-Men #201, 1986).",
+     "citation": "Storm page",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Freed the captured X-Men from Magneto (Uncanny X-Men #113).",
+     "citation": "Storm page",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Gave her life force with the X-Men to defeat the Adversary in Fall of the Mutants (1988).",
+     "citation": "Storm page",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Resisted Dracula's commands after his bite through willpower (Uncanny X-Men #159).",
+     "citation": "Storm page",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Callisto",
+     "result": "win",
+     "citation": "Storm page",
+     "note": "Won the Morlock leadership duel in 1983.",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Cyclops",
+     "result": "win",
+     "citation": "Storm page",
+     "note": "Won the 1986 Danger Room leadership duel.",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Adversary",
+     "result": "win",
+     "citation": "Storm page",
+     "note": "Defeated with the X-Men at the cost of her life; Roma later resurrected her.",
+     "depiction": "Marvel Comics (Storm appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Controls lightning as part of her weather control.",
+     "source": 0
+    },
+    {
+     "tag": "ice",
+     "claim": "Summons blizzards and controls temperature.",
+     "source": 0
+    },
+    {
+     "tag": "flight",
+     "claim": "Summons wind currents strong enough to lift herself or others.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Halle Berry (X-Men, X2, The Last Stand, Days of Future Past) and Alexandra Shipp (Apocalypse, Deadpool 2, Dark Phoenix); X-Men '97 (Alison Sealy-Smith)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Rogue",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Rogue absorbs powers, energy and memories by touch, which drains the target's life energy. She permanently absorbed Carol Danvers' powers and psyche, giving her superhuman strength, speed, durability and flight.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Power absorption by touch",
+     "Absorbed Ms. Marvel strength and flight"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Absorbed Ms. Marvel durability"
+    ]
+   },
+   "weaknesses": [
+    "Long contact drains life energy and can kill",
+    "Cannot maintain close physical relationships",
+    "Absorbed Danvers' psyche, causing fear for her sanity",
+    "Film version has weakened powers"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Rogue appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight from absorbed powers"
+   ],
+   "limitations": [
+    "Needs skin contact to absorb"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)",
+     "supports": "Absorption by touch, permanently absorbed Carol Danvers' powers, storylines, weaknesses and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Permanently absorbed Carol Danvers' powers and psyche (Avengers Annual #10, 1981).",
+     "citation": "Rogue page",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Joined the X-Men in Uncanny X-Men #171 (1983).",
+     "citation": "Rogue page",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Fought the Danvers construct in the Savage Land; Magneto knocked out Rogue and the construct.",
+     "citation": "Rogue page",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    },
+    {
+     "claim": "In the Age of Apocalypse, absorbed Polaris's magnetic powers, which let her touch Magneto.",
+     "citation": "Rogue page",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Magneto",
+     "result": "loss",
+     "citation": "Rogue page",
+     "note": "Magneto knocked out Rogue and the Danvers construct in the Savage Land.",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Mister Sinister",
+     "result": "win",
+     "citation": "Rogue page",
+     "note": "Her touch killed Sinister in New X-Men #46 while her power was amplified (per the Mister Sinister page).",
+     "depiction": "Marvel Comics (Rogue appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Gains flight from the absorbed Carol Danvers powers.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Anna Paquin (X-Men, X2, The Last Stand, Days of Future Past cameo, The Rogue Cut); X-Men '97 (Lenore Zann)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Beast",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Hank McCoy is a blue-furred mutant with ape-like strength, agility and senses and genius-level intellect with doctorates in biophysics and genetics. Acrobatic fighting taught by Xavier and Captain America rounds out his skill set.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Acrobatic hand-to-hand combat",
+     "Superhuman strength and agility",
+     "Scientific expertise"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability",
+     "Accelerated healing after the feline mutation"
+    ]
+   },
+   "weaknesses": [
+    "Animalistic instincts and berserker rage after mutation",
+    "The feline mutation harms his health",
+    "Feline form loses superhuman dexterity",
+    "Fear of social rejection"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Beast appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Healing factor was lost after a later mutation"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)",
+     "supports": "Superhuman physique, genius scientist, feats, weaknesses, named forms and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Grey-fur mutation in Amazing Adventures #11-14 gave him a near-instant healing factor.",
+     "citation": "Beast page",
+     "depiction": "Marvel Comics (Beast appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Performed brain surgery on the Red Skull and removed Xavier's brain fragment (Uncanny Avengers vol. 3 #22).",
+     "citation": "Beast page",
+     "depiction": "Marvel Comics (Beast appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Used the mutant cure on Magneto at Alcatraz in X-Men: The Last Stand.",
+     "citation": "Beast page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    },
+    {
+     "claim": "Uncovered illegal human experimentation behind the mutant cure in Astonishing X-Men: Gifted.",
+     "citation": "Beast page",
+     "depiction": "Marvel Comics (Beast appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wolverine",
+     "result": "loss",
+     "citation": "Beast page",
+     "note": "In the Krakoa era Wolverine hunts Beast down and kills him; a clone army was later defeated.",
+     "depiction": "Marvel Comics (Beast appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Mesmero",
+     "result": "loss",
+     "citation": "Beast page",
+     "note": "Manipulated into the amnesiac servant Wildlife in X-Men Legends vol. 2.",
+     "depiction": "Marvel Comics (Beast appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Kelsey Grammer (The Last Stand, Days of Future Past, The Marvels) and Nicholas Hoult (First Class, Days of Future Past, Apocalypse, Dark Phoenix); X-Men '97 (George Buza)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Nightcrawler",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Kurt Wagner teleports by stepping through another dimension, about two to three miles under ideal conditions, and is an Olympic-class acrobat and master fencer with a prehensile tail. Carrying passengers exhausts both him and the passenger.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Teleportation",
+     "Fencing with sword and tail",
+     "Acrobatics and hand-to-hand combat"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Teleporting out of danger",
+     "Indigo fur that camouflages him in deep shadow"
+    ]
+   },
+   "weaknesses": [
+    "Teleport range limited and only to places seen",
+    "Materializing inside solid matter would likely be fatal",
+    "Passengers exhaust both him and the passenger",
+    "Demonic appearance draws hostility"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Nightcrawler appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Teleportation",
+    "Adhesive hands and feet"
+   ],
+   "limitations": [
+    "Arrives carrying his departure momentum"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Nightcrawler_(character)",
+     "supports": "Teleportation and its limits, agility, fencing, feats and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Under Stryker's brainwashing attacked the U.S. President in X2, then helped the X-Men infiltrate Stryker's base after Storm and Jean freed him.",
+     "citation": "Nightcrawler page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    },
+    {
+     "claim": "Teleported himself and Wolverine out of an orbital Sentinel-manufacturing station in its final moments (2019).",
+     "citation": "Nightcrawler page",
+     "depiction": "Marvel Comics (Nightcrawler appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Helped the X-Men defeat Apocalypse in X-Men: Apocalypse.",
+     "citation": "Nightcrawler page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    },
+    {
+     "claim": "Confronted the Lightning Force, a Nazi counterpart team from Earth-597, in the Excalibur era.",
+     "citation": "Nightcrawler page",
+     "depiction": "Marvel Comics (Nightcrawler appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Azazel",
+     "result": "win",
+     "citation": "Nightcrawler page",
+     "note": "Defeated by Nightcrawler with half-brothers Nils Styger and Kiwi Black.",
+     "depiction": "Marvel Comics (Nightcrawler appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Bastion",
+     "result": "loss",
+     "citation": "Nightcrawler page",
+     "note": "Killed while rescuing Hope Summers.",
+     "depiction": "Marvel Comics (Nightcrawler appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Apocalypse",
+     "result": "win",
+     "citation": "Nightcrawler page",
+     "note": "Helped defeat him in X-Men: Apocalypse.",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Teleports himself and carries passengers by stepping through another dimension.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Alan Cumming (X2) and Kodi Smit-McPhee (Apocalypse, Deadpool 2 cameo, Dark Phoenix); X-Men '97 (Adrian Hough)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Gambit",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Remy LeBeau charges the potential energy of objects into explosives, most famously playing cards and a bo staff. He is a skilled thief and street fighter whose static charge shields his mind from telepaths.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Charged playing cards",
+     "Charged bo staff",
+     "Savate and bojutsu",
+     "Hypnotic charm"
+    ],
+    "range": "ranged / melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Static charge shields his mind from telepaths",
+     "Enhanced speed, reflexes and agility"
+    ]
+   },
+   "weaknesses": [
+    "Charging takes time and scales with mass",
+    "Charging needs skin contact",
+    "Charm fails on aware, prepared targets",
+    "Was blinded by one of his own cards"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Gambit appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Lost his enhanced abilities after fighting New Son"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)",
+     "supports": "Kinetic charging, bo staff and card throwing, feats, results, forms and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Won a Danger Room duel against Wolverine using a robotic Lady Deathstrike double (Uncanny X-Men #273).",
+     "citation": "Gambit page",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Charged Sebastian Shaw so they could shatter the Cronus machine in Divided We Stand (2008).",
+     "citation": "Gambit page",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Brought a ceiling down on Bishop to stop him attacking the baby in Messiah Complex.",
+     "citation": "Gambit page",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    },
+    {
+     "claim": "As Death, defeated Input at H.A.M.M.E.R. headquarters and absorbed him into a card.",
+     "citation": "Gambit page",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wolverine",
+     "result": "win",
+     "citation": "Gambit page",
+     "note": "Won the Danger Room duel in Uncanny X-Men #273.",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Juggernaut",
+     "result": "win",
+     "citation": "Gambit page",
+     "note": "Tricked him into collapsing a building in Ultimate X-Men Annual #1, but was mortally wounded.",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Cable",
+     "result": "loss",
+     "citation": "Gambit page",
+     "note": "Cable destroyed Providence island and Gambit escaped empty-handed.",
+     "depiction": "Marvel Comics (Gambit appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Taylor Kitsch (X-Men Origins: Wolverine) and Channing Tatum (Deadpool & Wolverine); X-Men '97 (A.J. LoCascio)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Kitty Pryde",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Kitty Pryde passes through solid matter by phasing and is a computer and technology expert with martial-arts training from the demon Ogun. Dense materials like adamantium and magic can hurt her while she is phased.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Intangibility and phasing",
+     "Disrupting electronics",
+     "Ninja martial arts"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Phasing through attacks"
+    ]
+   },
+   "weaknesses": [
+    "Adamantium and dense materials disorient or pain her",
+    "Magic and magical beings can harm her while phased",
+    "Harpoon's blast left her stuck intangible for months"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Kitty Pryde appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Phasing through solid matter"
+   ],
+   "limitations": [
+    "Phasing can be overwhelmed by strain"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kitty_Pryde",
+     "supports": "Phasing, ninja training, technical skill, feats, results and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Singlehandedly defeated an N'Garai demon (Uncanny X-Men #143).",
+     "citation": "Kitty Pryde page",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Phased a ten-mile alien bullet through the Earth in the Astonishing X-Men climax.",
+     "citation": "Kitty Pryde page",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Resisted Ogun's control with Wolverine's help and defeated him (Kitty Pryde and Wolverine, 1984-85).",
+     "citation": "Kitty Pryde page",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Sent Logan's consciousness back in time and saved Magneto from Sentinels in X-Men: Days of Future Past.",
+     "citation": "Kitty Pryde page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ogun",
+     "result": "win",
+     "citation": "Kitty Pryde page",
+     "note": "Defeated with Wolverine's help.",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Emma Frost",
+     "result": "win",
+     "citation": "Kitty Pryde page",
+     "note": "Took down and imprisoned Emma Frost in the Torn arc, then fell under a telepathic delusion.",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Harpoon",
+     "result": "loss",
+     "citation": "Kitty Pryde page",
+     "note": "His energy spear left her stuck intangible after the Mutant Massacre.",
+     "depiction": "Marvel Comics (Kitty Pryde appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Sumela Kay (X-Men), Katie Stuart (X2) and Elliot Page (The Last Stand, Days of Future Past)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Magneto",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Erik Lehnsherr controls magnetic and electromagnetic fields, flies on the electromagnetic energy around Earth and shields his mind from telepaths with his helmet. He has led the Brotherhood, conquered San Marco and levitated a 30,000-ton nuclear submarine.",
+   "offense": {
+    "domains": [
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Magnetism",
+     "Electromagnetic pulses",
+     "Force fields",
+     "Flight on Earth's electromagnetic energy"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Force fields",
+     "Helmet against telepathy"
+    ]
+   },
+   "weaknesses": [
+    "Helmet can be defeated by only the strongest attacks",
+    "Heavy power use linked to paranoia and irrationality",
+    "Lost his powers in \"No more mutants\"",
+    "Magneto Protocols satellites block his powers"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Magneto appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Strenuous use can leave him comatose"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)",
+     "supports": "Magnetism, flight, feats, results, weaknesses, aliases and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Levitated a 30,000-ton nuclear submarine from the ocean depths (X-Men vol. 2 #1).",
+     "citation": "Magneto page",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Held off a squad of Nimrods in Second Coming by pulling iron shards from Utopia's core through them.",
+     "citation": "Magneto page",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Stabilized buildings, vehicles and the earth itself during a San Francisco earthquake.",
+     "citation": "Magneto page",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Briefly conquered San Marco before the X-Men foiled him.",
+     "citation": "Magneto page",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Red Skull during AXIS before being overwhelmed by Red Onslaught.",
+     "citation": "Magneto page",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "X-Men",
+     "result": "loss",
+     "citation": "Magneto page",
+     "note": "Driven off at Cape Citadel and foiled at San Marco.",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Charles Xavier and Wolverine",
+     "result": "loss",
+     "citation": "Magneto page",
+     "note": "Defeated in Genosha when Xavier cut off his powers and Wolverine crippled him.",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Red Skull",
+     "result": "win",
+     "citation": "Magneto page",
+     "note": "Killed him during AXIS.",
+     "depiction": "Marvel Comics (Magneto appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Controls electromagnetic fields and fires electromagnetic pulses.",
+     "source": 0
+    },
+    {
+     "tag": "flight",
+     "claim": "Flies using the electromagnetic energy around Earth.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Ian McKellen (X-Men, X2, The Last Stand, The Wolverine cameo, Days of Future Past) and Michael Fassbender (First Class, Days of Future Past, Apocalypse, Dark Phoenix); X-Men '97 (Matthew Waterson)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Mystique",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Raven Darkholme shapeshifts to mimic appearance and voice, with enhanced strength, speed and reflexes, slowed aging and accelerated healing. A martial artist and marksman, she infiltrates, leads the Brotherhood and has manipulated the X-Men for decades.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Shapeshifting",
+     "Martial arts and hand-to-hand combat",
+     "Marksmanship",
+     "Infiltration"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Accelerated healing",
+     "Enhanced durability and reflexes"
+    ]
+   },
+   "weaknesses": [
+    "Lost her powers during an office infiltration and was arrested",
+    "Repeated mental instability",
+    "Memory tampering distorted her understanding of her abilities"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Mystique appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Beaten by Ms. Marvel when powerless at the Pentagon (per the page)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)",
+     "supports": "Shapeshifting, combat skill, feats, results, identities and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Formed a new Brotherhood and tried to assassinate Senator Robert Kelly (Uncanny X-Men #141-142).",
+     "citation": "Mystique page",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Got Rogue to steal Ms. Marvel's powers (Avengers Annual #10, 1981).",
+     "citation": "Mystique page",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Manipulated Mister Sinister into a fatal skin contact with Rogue.",
+     "citation": "Mystique page",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Killed the Quiet Man.",
+     "citation": "Mystique page",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ms. Marvel",
+     "result": "loss",
+     "citation": "Mystique page",
+     "note": "Ms. Marvel, powerless at the time, defeated her at the Pentagon.",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Wolverine",
+     "result": "loss",
+     "citation": "Mystique page",
+     "note": "Wolverine wounded her in Afghanistan but spared her; he later killed her and the Hand resurrected her.",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Iceman",
+     "result": "loss",
+     "citation": "Mystique page",
+     "note": "Iceman froze her bomb on the Golden Gate Bridge.",
+     "depiction": "Marvel Comics (Mystique appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Infiltrates offices and organizations by shapeshifting into other people.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Has accelerated healing.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Rebecca Romijn (X-Men, X2, The Last Stand) and Jennifer Lawrence (First Class through Dark Phoenix); X-Men '97 (Randall Carpenter)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Sabretooth",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Victor Creed is a feral killer with a healing factor, retractable claws, superhuman strength and acute senses. An antisocial hunter and Wolverine's longtime rival, he has been killed by Wolverine more than once.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Claw slashing",
+     "Tracking and hunting",
+     "Brawling"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Healing factor",
+     "Immunity to most poisons and diseases",
+     "Adamantium skeleton from Weapon X"
+    ]
+   },
+   "weaknesses": [
+    "Scrambler's power disables his healing factor",
+    "The Muramasa Blade disrupts his healing",
+    "Explosive collar fitted when he joined X-Factor",
+    "Antisocial profile"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Sabretooth appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Beaten repeatedly by Iron Fist and Luke Cage"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sabretooth_(character)",
+     "supports": "Healing factor, claws, strength, feats, results, weaknesses and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Wolverine in the Marauders' attack on Madelyne Pryor (Uncanny X-Men #350 era).",
+     "citation": "Sabretooth page",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Captured Wolverine and massacred an Arctic base in the Sabretooth War.",
+     "citation": "Sabretooth page",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Broke Caliban's back; Caliban recovered after weeks.",
+     "citation": "Sabretooth page",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Wolverine in X-Men (2000) until Cyclops defeated him.",
+     "citation": "Sabretooth page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wolverine",
+     "result": "loss",
+     "citation": "Sabretooth page",
+     "note": "Killed by Wolverine at least twice, including the final Sabretooth War.",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Iron Fist",
+     "result": "loss",
+     "citation": "Sabretooth page",
+     "note": "Badly beaten in his first appearance in Iron Fist #14 (1977).",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Spider-Man",
+     "result": "win",
+     "citation": "Sabretooth page",
+     "note": "Defeated Spider-Man (page gives no issue).",
+     "depiction": "Marvel Comics (Sabretooth appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Cyclops",
+     "result": "loss",
+     "citation": "Sabretooth page",
+     "note": "Defeated by Cyclops in the X-Men film.",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Healing factor regenerates damaged tissue and grants immunity to most poisons and diseases.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Tyler Mane (X-Men, Deadpool & Wolverine) and Liev Schreiber (X-Men Origins: Wolverine); X-Men '97 (Darin De Paul)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "En Sabah Nur, possibly the first mutant, controls the atoms of his body to shapeshift and regenerate, manipulates energy and enhances others with Celestial technology. He has been killed and resurrected repeatedly and survives by transferring his mind into new hosts.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Molecular and shapeshifting control of his own body",
+     "Energy projection and absorption",
+     "Celestial technology",
+     "Consciousness transfer"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration from fatal injuries",
+     "Immortality",
+     "Force fields"
+    ]
+   },
+   "weaknesses": [
+    "Killed repeatedly (by Cable, Wolverine, Fantomex)",
+    "Physical form burned out by his own energy",
+    "Depends on Celestial technology and host bodies"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Apocalypse appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight and teleportation (listed)"
+   ],
+   "limitations": [
+    "Future body grew feeble"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)",
+     "supports": "Atomic control of his body, Celestial technology, feats, results, weaknesses and film depiction."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Vlad Tepes (later Dracula) in 1459 and again in 1897 with Van Helsing's help (Apocalypse vs. Dracula).",
+     "citation": "Apocalypse page",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Ikaris in battle, though Ikaris destroyed his ship.",
+     "citation": "Apocalypse page",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Was forced to retreat by a combined X-Men and Avengers assault (X-Men vol. 2 #186).",
+     "citation": "Apocalypse page",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Nearly killed by Stryfe, then betrayed by Mister Sinister and Ozymandias.",
+     "citation": "Apocalypse page",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Dracula",
+     "result": "win",
+     "citation": "Apocalypse page",
+     "note": "Defeated Vlad Tepes in 1459 and Dracula in 1897.",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Cable",
+     "result": "loss",
+     "citation": "Apocalypse page",
+     "note": "Defeated by Cable in the future, leading to his death there.",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Wolverine",
+     "result": "loss",
+     "citation": "Apocalypse page",
+     "note": "Killed through Wolverine's actions in a storyline and resurrected.",
+     "depiction": "Marvel Comics (Apocalypse appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Regenerates from fatal injuries by controlling the atoms of his body.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleportation is listed among his powers.",
+     "source": 0
+    },
+    {
+     "tag": "flight",
+     "claim": "Flight is listed among his powers.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Telekinesis and telepathy are listed among his powers.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Oscar Isaac (X-Men: Apocalypse)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Juggernaut",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Cain Marko is an avatar of Cyttorak whose Crimson Gem makes him physically unstoppable once in motion. His helmet protects his mind, and losing it exposes him to telepaths.",
+   "offense": {
+    "domains": [
+     "physical",
+     "magic"
+    ],
+    "techniques": [
+     "Unstoppable charge",
+     "Superhuman strength",
+     "Mystical force field"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mystical force field adds invulnerability to physical attacks",
+     "Does not tire",
+     "Helmet against mental attacks"
+    ]
+   },
+   "weaknesses": [
+    "Losing his helmet exposes him to telepathy",
+    "Opponents can redirect his momentum and strand him",
+    "Held in wet concrete for over a month"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Juggernaut appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Only the Hulk as War has stopped him in motion by strength"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)",
+     "supports": "Crimson Gem of Cyttorak, momentum, feats, results, weaknesses, forms and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Rampaged through the X-Men's headquarters in X-Men #12 (1965).",
+     "citation": "Juggernaut page",
+     "depiction": "Marvel Comics (Juggernaut appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Fought the Hulk in Incredible Hulk vol. 2 #172 until his helmet was removed.",
+     "citation": "Juggernaut page",
+     "depiction": "Marvel Comics (Juggernaut appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Held his own against the Hulk during World War Hulk.",
+     "citation": "Juggernaut page",
+     "depiction": "Marvel Comics (Juggernaut appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Fended off Deadpool, Cable and Domino in Deadpool 2 until Colossus, Negasonic and Yukio overpowered him.",
+     "citation": "Juggernaut page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    },
+    {
+     "claim": "Was thwarted by Kitty Pryde and Leech in X-Men: The Last Stand.",
+     "citation": "Juggernaut page",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hulk",
+     "result": "loss",
+     "citation": "Juggernaut page",
+     "note": "Defeated in Incredible Hulk #172 by Professor X, Cyclops and Marvel Girl after his helmet was removed.",
+     "depiction": "Marvel Comics (Juggernaut appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Colossus",
+     "result": "loss",
+     "citation": "Juggernaut page",
+     "note": "Overpowered by Colossus in Deadpool 2.",
+     "depiction": "20th Century Fox X-Men films (2000-2019)",
+     "source": 0
+    },
+    {
+     "opponent": "Nimrod",
+     "result": "loss",
+     "citation": "Juggernaut page",
+     "note": "Humiliated and defeated by Nimrod.",
+     "depiction": "Marvel Comics (Juggernaut appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "His power comes from the Crimson Gem of Cyttorak, a mystical gem.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (Vinnie Jones (X-Men: The Last Stand), Ryan Reynolds as CGI (Deadpool 2) and Aaron Reed (Deadpool & Wolverine)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Mister Sinister",
+   "continuity": "X-Men franchise: Marvel Cinematic Universe (X-Men '97, Deadpool & Wolverine), the 20th Century Fox X-Men films and Marvel Comics",
+   "summary": "Nathaniel Essex is a Victorian geneticist remade by Apocalypse who clones himself, shapeshifts and heals, and has telepathy and telekinesis from stolen genetic material. He engineered Madelyne Pryor and Nate Grey and releases the Legacy Virus.",
+   "offense": {
+    "domains": [
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Genetic engineering and cloning",
+     "Molecular shapeshifting",
+     "Telepathy and telekinesis"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Healing factor and regeneration",
+     "Clone backups"
+    ]
+   },
+   "weaknesses": [
+    "Powers declined in later stories",
+    "Relies on Marauders and clones that are often destroyed",
+    "Rogue's touch killed him",
+    "No clone is perfect at the cellular level"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "20th Century Fox X-Men films (2000-2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel Comics (Mister Sinister appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Weakened powers in later stories"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mister_Sinister",
+     "supports": "Genetic mastery, cloning, molecular control, feats, results, weaknesses and film/TV depictions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Ordered the Marauders to kill the Morlocks in the Mutant Massacre (Uncanny X-Men #212-213).",
+     "citation": "Mister Sinister page",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Created Madelyne Pryor by cloning Jean Grey in Inferno (1989) and survived Cyclops' blast.",
+     "citation": "Mister Sinister page",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Merged with the Dreaming Celestial and turned San Francisco's residents into copies of himself (Uncanny X-Men #544).",
+     "citation": "Mister Sinister page",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    },
+    {
+     "claim": "Engineered Nate Grey from Scott Summers' and Jean Grey's DNA in the Age of Apocalypse.",
+     "citation": "Mister Sinister page",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Cyclops",
+     "result": "loss",
+     "citation": "Mister Sinister page",
+     "note": "Apparently destroyed by Cyclops' blast in Inferno, but survived by faking his death.",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "Rogue",
+     "result": "loss",
+     "citation": "Mister Sinister page",
+     "note": "Her skin contact killed him in New X-Men #46 while his power was weakened.",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    },
+    {
+     "opponent": "X-Men",
+     "result": "loss",
+     "citation": "Mister Sinister page",
+     "note": "Defeated at the end of the Dreaming Celestial merger; he lost his enhanced power.",
+     "depiction": "Marvel Comics (Mister Sinister appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Healing factor and regeneration from Apocalypse's genetic alteration.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Telepathy and telekinesis gained from other mutants' genetic material.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No live-action film depiction on the page; Christopher Britton (X-Men: The Animated Series) and Clancy Brown (Wolverine and the X-Men)).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional"
+  }
+ ]
+}
