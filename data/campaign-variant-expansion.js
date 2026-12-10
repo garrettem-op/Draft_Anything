@@ -2633,6 +2633,74 @@
       "origin": "Avengers vs. X-Men (2012) · Phoenix Force shard",
       "continuity": "Marvel Comics"
     }
+  ],
+  "mcu:Gambit": [
+    {
+      "name": "Horseman Death",
+      "changes": {"tch": 8, "acc": 4, "end": 6, "ldr": -4},
+      "origin": "X-Men: Second Coming (2010) · Horseman of Apocalypse",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Juggernaut": [
+    {
+      "name": "Kuurth, Breaker of Stone",
+      "changes": {"str": 3, "end": 3},
+      "origin": "Fear Itself (2011) · Worthy's Hammer",
+      "continuity": "Marvel Comics"
+    },
+    {
+      "name": "Captain Universe",
+      "changes": {"spd": 14, "agi": 14, "tch": 10},
+      "origin": "Amazing Spider-Man #628-629 (2010) · Gauntlet",
+      "continuity": "Marvel Comics"
+    },
+    {
+      "name": "Trion Juggernaut",
+      "changes": {"spd": 12, "agi": 10, "ref": 10},
+      "origin": "Trion saga · Crimson Gem full access",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Beast": [
+    {
+      "name": "Cat-Beast",
+      "changes": {"spd": 5, "str": 4, "agi": -4},
+      "origin": "X-Treme X-Men #2-4 · feline mutation",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Kitty Pryde": [
+    {
+      "name": "Black Vortex Kitty",
+      "changes": {"spd": 14, "str": 15, "end": 15, "tch": 8},
+      "origin": "Black Vortex (2015) · cosmic augmentation",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Mister Sinister": [
+    {
+      "name": "Dreaming Celestial Sinister",
+      "changes": {"str": 10, "end": 10, "clu": -8},
+      "origin": "Uncanny X-Men #544 (2011) · Dreaming Celestial merger",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Mystique": [
+    {
+      "name": "Radiation Mystique",
+      "changes": {"str": 6, "end": 8, "lep": 10},
+      "origin": "X-Men Forever · radiation power-up",
+      "continuity": "Marvel Comics"
+    }
+  ],
+  "mcu:Sabretooth": [
+    {
+      "name": "Weapon X Sabretooth",
+      "changes": {"end": 4, "str": 4},
+      "origin": "Weapon X program · adamantium skeleton",
+      "continuity": "Marvel Comics"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
