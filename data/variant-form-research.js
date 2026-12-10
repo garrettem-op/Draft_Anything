@@ -148,6 +148,7 @@ yes('games:Jax','Revenant Jax','tech','In the alternate timeline Ermac destroyed
 no('games:Motaro','Minotaur Motaro','mortal','Motaro is an Outworld Centaurian cursed into a Minotaur, not an ordinary human.','https://mortalkombat.fandom.com/wiki/Minotaur');
 no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead warrior, not an ordinary living human.','https://mortalkombat.fandom.com/wiki/Sonya_Blade');
 no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
+yes('games:Shao Kahn','General Shao','red','General Shao wears distinctive red armor in the Mortal Kombat 1 Rulers of Outworld reveal.','https://www.gematsu.com/2023/08/mortal-kombat-1-adds-sindel-general-shao');
 no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');
 
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
