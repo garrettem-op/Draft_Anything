@@ -40,6 +40,14 @@ const inForm=(c,name,rule,v=fresh(),side='player')=>run('campaignFormEligibility
 const surged=(c,name,rule,v=fresh())=>run('campaignActivePickResult(__c,__r,__p,"player",__v)',
   {__c:c,__r:rule,__p:pos,__v:{...v,surge:[{id:c.id,name}]}});
 
+test('Seeing Red accepts Shao Kahn before and after surging to General Shao',()=>{
+  const shao=get('games','Shao Kahn');
+  assert.equal(base(shao,'red').allowed,true);
+  const active=surged(shao,'General Shao','red');
+  assert.equal(active.allowed,true);
+  assert.equal(active.source,'campaign-variant-evidence');
+});
+
 test('every reviewed form record names a real catalog form of a live character and a real Campaign rule',()=>{
   const variants=run('CAMPAIGN_VARIANTS');
   const rules=new Set(run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].map(s=>s.rule)'));

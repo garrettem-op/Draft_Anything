@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 254 |
 | Forms with at least one reviewed decision | 95 |
-| Reviewed form decisions | 119 |
+| Reviewed form decisions | 120 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -69,7 +69,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
-| games:Shao Kahn → General Shao | — | mortal |
+| games:Shao Kahn → General Shao | red | mortal |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
