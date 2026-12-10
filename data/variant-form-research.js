@@ -150,6 +150,17 @@ no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead war
 no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
 yes('games:Shao Kahn','General Shao','red','General Shao wears distinctive red armor in the Mortal Kombat 1 Rulers of Outworld reveal.','https://www.gematsu.com/2023/08/mortal-kombat-1-adds-sindel-general-shao');
 no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');
+// X-Men additions (2026-12-10). Decision rests on the Avengers vs. X-Men page cited in the batch record.
+no('mcu:Cyclops','Phoenix Five Cyclops','mortal','Cyclops hosts a fragment of the Phoenix Force and becomes the Dark Phoenix, so he is no longer an ordinary mortal human.','https://en.wikipedia.org/wiki/Avengers_vs._X-Men');
+no('mcu:Gambit','Horseman Death','mortal','Death is Apocalypse\'s Celestial-tech transformation, so Gambit is no longer an ordinary human.','https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)');
+yes('mcu:Juggernaut','Kuurth, Breaker of Stone','magic','Kuurth comes from lifting one of the Worthy\'s Hammers, a mystical source of power.','https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)');
+no('mcu:Juggernaut','Captain Universe','mortal','Captain Universe carries the Uni-Power, a cosmic force, so Marko is not an ordinary human.','https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)');
+yes('mcu:Juggernaut','Trion Juggernaut','magic','The thousandfold boost comes from fully accessing the mystical Crimson Gem of Cyttorak.','https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)');
+no('mcu:Beast','Cat-Beast','mortal','The feline secondary mutation leaves Hank McCoy a mutant with a cat-like head and feet, not an ordinary human.','https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)');
+no('mcu:Kitty Pryde','Black Vortex Kitty','mortal','The Black Vortex gives her cosmic power, so she is not an ordinary mortal human.','https://en.wikipedia.org/wiki/Kitty_Pryde');
+no('mcu:Mister Sinister','Dreaming Celestial Sinister','mortal','Merged with the Dreaming Celestial, so he is not an ordinary mortal.','https://en.wikipedia.org/wiki/Mister_Sinister');
+no('mcu:Mystique','Radiation Mystique','mortal','Radiation exposure gave her wings, talons and armor, so she is not an ordinary human.','https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)');
+no('mcu:Sabretooth','Weapon X Sabretooth','mortal','Adamantium skeleton and claws on top of his mutation, so he is not an ordinary human.','https://en.wikipedia.org/wiki/Sabretooth_(character)');
 
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={

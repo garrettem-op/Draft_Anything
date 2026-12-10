@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 254 |
-| Forms with at least one reviewed decision | 95 |
-| Reviewed form decisions | 120 |
+| Catalog forms | 264 |
+| Forms with at least one reviewed decision | 105 |
+| Reviewed form decisions | 130 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -78,16 +78,26 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
+| mcu:Beast → Cat-Beast | — | mortal |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
+| mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
+| mcu:Gambit → Horseman Death | — | mortal |
 | mcu:Hulk → Immortal Hulk | healing | — |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
 | mcu:Iron Man → Godbuster Iron Man | tech | — |
 | mcu:Iron Man → Model Prime Iron Man | tech | — |
 | mcu:Iron Man → Nanotech Mark L | tech | — |
 | mcu:Iron Man → Superior Iron Man | tech | — |
+| mcu:Juggernaut → Captain Universe | — | mortal |
+| mcu:Juggernaut → Kuurth, Breaker of Stone | magic | — |
+| mcu:Juggernaut → Trion Juggernaut | magic | — |
+| mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
+| mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
+| mcu:Mystique → Radiation Mystique | — | mortal |
 | mcu:Odin → Odin in Destroyer Armor | giants | — |
+| mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |

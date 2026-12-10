@@ -12,9 +12,9 @@ function add(pool,sex,names,reference){
   identities[key]={decision:sex==='female'?'yes':'no',identity:sex,reference};
  }
 }
-add('mcu','female','Jean Grey|Scarlet Witch|Captain Marvel',
+add('mcu','female','Jean Grey|Scarlet Witch|Captain Marvel|Kitty Pryde|Mystique',
  'Marvel Comics stories identifying Jean Grey, Wanda Maximoff and Carol Danvers');
-add('mcu','male','Thor|Hulk|Iron Man|Loki|Doctor Strange|Captain America|Spider-Man|Black Panther|War Machine|Falcon|Winter Soldier|Odin|Thanos|Doctor Doom|Wolverine|Sentry|Deadpool|Namor|Adam Warlock|Moon Knight',
+add('mcu','male','Gambit|Juggernaut|Beast|Mister Sinister|Sabretooth|Cyclops|Thor|Hulk|Iron Man|Loki|Doctor Strange|Captain America|Spider-Man|Black Panther|War Machine|Falcon|Winter Soldier|Odin|Thanos|Doctor Doom|Wolverine|Sentry|Deadpool|Namor|Adam Warlock|Moon Knight',
  'Marvel Comics / Marvel Studios stories identifying these characters and their alternate forms');
 // Ultron is not represented as a female character; his intelligence is an AI.
 add('mcu','male','Ultron','Marvel Comics / What If...? Infinity Ultron robotic identity');
