@@ -88,6 +88,16 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    assert.equal(await page.evaluate(()=>S.champ.sel),'bn',name+': a team portrait switches the slot');
    await page.locator('.picker.lobby .picker-head button[aria-label^="Close picker"]').click();
    assert.equal(await page.locator('.picker.open.lobby').count(),0,name+': Done closes the lobby');
+   // Coming back to a saved draft (a reload) shows the hero-select screen again, not the bare field.
+   await page.evaluate(()=>{saveChamp();});
+   await page.reload({waitUntil:'load'});
+   await page.waitForFunction(()=>typeof render==='function'&&window.DA_HERO_LOBBY);
+   await page.evaluate(()=>{S.mode='champ';render();});
+   if(await page.evaluate(()=>S.champ.stage==='draft'&&!rosterFull(S.champ.sport,S.champ.roster))){
+    await page.locator('.picker.open.lobby').waitFor({timeout:5000});
+    await page.locator('.picker.lobby .picker-head button[aria-label^="Close picker"]').click();
+    assert.equal(await page.locator('.picker.open.lobby').count(),0,name+': the lobby can still be closed to see the field');
+   }
    // A second tap on the previewed figure drafts it too.
    await page.evaluate(()=>{S.champ.sel='tk2';render();});
    await tiles.nth(6).click();

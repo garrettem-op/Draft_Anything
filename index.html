@@ -5122,9 +5122,13 @@ function champTaken() {
   for (const p of sp.pos) { const c = S.champ.roster[p.id]; if (c) m.set(c.id, 'Your ' + p.ab); }
   return m;
 }
+let champLobbyClosed = false; // the player closed the hero-select screen to see the field (this visit only)
 function renderChampDraft() {
   ensureDealtHand();
   const c = S.champ, sp = SPORTS[c.sport], pool = getPool(c.poolId);
+  // The draft page is the hero-select screen: while a slot is open it is shown, also after a reload or when coming
+  // back to a saved draft, until the player closes it to look at the field.
+  if (!handMode() && !c.sel && !c.surgeDialog && !c.result && !champLobbyClosed && !S.modal) c.sel = nextEmpty(c.sport, c.roster);
   const filled = sp.pos.filter(p => c.roster[p.id]).length, full = filled === sp.pos.length;
   const selectedHandCharacter = handMode() && c.handSel ? (c.hand || []).find(x => x.id === c.handSel) : null;
   const panel = handMode() ? `<div class="panel deal-placement-panel">
@@ -6687,7 +6691,7 @@ document.addEventListener('click', e => {
     case 'c-start':
       c.stage = 'draft';
       if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) { if (c.queue[c.pickIdx] === 0) dealHand(); else advanceDraft(); } }
-      else { c.sel = nextEmpty(c.sport, c.roster); } // the draft opens straight into the hero-select screen, on phones too
+      else { champLobbyClosed = false; c.sel = nextEmpty(c.sport, c.roster); } // the draft opens straight into the hero-select screen, on phones too
       window.scrollTo(0, 0); break;
     case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; c.surgeDialog=null;c.surgeReveal=null;break;
     case 'slot':
@@ -6709,7 +6713,7 @@ document.addEventListener('click', e => {
       }
       else { h.sel = t.dataset.slot; h.query = ''; }
       break;
-    case 'c-close': c.sel = null; break;
+    case 'c-close': c.sel = null; champLobbyClosed = true; break;
     case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
     case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = getCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
@@ -6808,7 +6812,7 @@ document.addEventListener('keydown', e => {
   if(e.key==='Escape'&&S.mode==='h2h'&&!S.h2h.surgeBusy&&(S.h2h.variantTarget||S.h2h.surgeReveal)){S.h2h.variantTarget=null;S.h2h.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && (S.campaign?.surgeDialog||S.campaign?.surgeReveal)) {S.campaign.surgeDialog=null;S.campaign.surgeReveal=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.infoId) { S.campaign.infoId=null; render(); return; }
-  if (e.key === 'Escape') { if (S.modal) { S.modal = null; render(); } else if (S.champ.sel || S.h2h.sel || S.champ.handSel) { S.champ.sel = null; S.h2h.sel = null; S.champ.handSel = null; render(); } }
+  if (e.key === 'Escape') { if (S.modal) { S.modal = null; render(); } else if (S.champ.sel || S.h2h.sel || S.champ.handSel) { if (S.champ.sel) champLobbyClosed = true; S.champ.sel = null; S.h2h.sel = null; S.champ.handSel = null; render(); } }
   if (e.key === 'Enter' && e.target.id === 'h-code') joinByCode();
   if (e.key === 'Enter' && e.target.id === 'gen-topic' && S.gen.topic.trim().length >= 2) generatePool();
   // Gauntlet feed shortcuts: arrows pick, T tie, S skip, U undo, Enter continues. Ignored while typing or with modifier keys.
