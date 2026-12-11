@@ -9,6 +9,9 @@ const records=Object.create(null);
 function yes(id,name,tag,reason,source){
  const key=id+'|'+name; (records[key]??={})[tag]={decision:'yes',reason,source};
 }
+function unverified(id,name,tag,reason,source){
+ const key=id+'|'+name; (records[key]??={})[tag]={decision:'unverified',reason,source};
+}
 function no(id,name,tag,reason,source){
  const key=id+'|'+name; (records[key]??={})[tag]={decision:'no',reason,source};
 }
@@ -148,7 +151,7 @@ yes('games:Jax','Revenant Jax','tech','In the alternate timeline Ermac destroyed
 no('games:Motaro','Minotaur Motaro','mortal','Motaro is an Outworld Centaurian cursed into a Minotaur, not an ordinary human.','https://mortalkombat.fandom.com/wiki/Minotaur');
 no('games:Kitana','Revenant Kitana','mortal','A revenant is a revived undead warrior, not an ordinary living human.','https://mortalkombat.fandom.com/wiki/Sonya_Blade');
 no('games:Kitana','Kitana Kahn','mortal','Kitana is an Edenian princess, not an ordinary human, and this form is a fusion with General Shao.','https://mortalkombat.fandom.com/wiki/Kitana');
-yes('games:Shao Kahn','General Shao','red','General Shao wears distinctive red armor in the Mortal Kombat 1 Rulers of Outworld reveal.','https://www.gematsu.com/2023/08/mortal-kombat-1-adds-sindel-general-shao');
+yes('games:Shao Kahn','General Shao','red','Owner ruling (PR #756): the active General Shao form qualifies for Seeing Red, as base Shao Kahn does. The earlier citation (a Gematsu announcement) does not describe the armor color, so the ruling is the evidence.','https://github.com/garrettem-op/Draft_Anything/pull/756');
 no('games:Shao Kahn','General Shao','mortal','Shao Kahn is an Outworld ruler, not an ordinary human; the form\u2019s Fatal Blow is titled War God: General Shao.','https://mortalkombat.fandom.com/wiki/Shao_Kahn');
 // X-Men additions (2026-12-10). Decision rests on the Avengers vs. X-Men page cited in the batch record.
 no('mcu:Cyclops','Phoenix Five Cyclops','mortal','Cyclops hosts a fragment of the Phoenix Force and becomes the Dark Phoenix, so he is no longer an ordinary mortal human.','https://en.wikipedia.org/wiki/Avengers_vs._X-Men');
@@ -161,6 +164,21 @@ no('mcu:Kitty Pryde','Black Vortex Kitty','mortal','The Black Vortex gives her c
 no('mcu:Mister Sinister','Dreaming Celestial Sinister','mortal','Merged with the Dreaming Celestial, so he is not an ordinary mortal.','https://en.wikipedia.org/wiki/Mister_Sinister');
 no('mcu:Mystique','Radiation Mystique','mortal','Radiation exposure gave her wings, talons and armor, so she is not an ordinary human.','https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)');
 no('mcu:Sabretooth','Weapon X Sabretooth','mortal','Adamantium skeleton and claws on top of his mutation, so he is not an ordinary human.','https://en.wikipedia.org/wiki/Sabretooth_(character)');
+
+// Campaign disposition rulings (2026-12-10). Each record restates the matching entry in data/campaign-dispositions; 'unverified' holds an inherited base grant until the open question is settled.
+no("games:Kitana","Kitana Kahn","flight","Neither Mortal Kombat 1 parent has flight: Kitana's Air Float is a Mortal Kombat X and 11 move and Shao's kit is axe strikes.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Kitana","Kitana Kahn","teleport","Kitana's teleports are Mortal Kombat 11 moves and General Shao has none of his own, so the Mortal Kombat 1 fusion has no teleport source.","https://mortalkombat.fandom.com/wiki/Kitana");
+unverified("games:Kitana","Kitana Kahn","magic","Both parents use magic in Mortal Kombat 1 (Kitana's wind traps, Shao's dark-magic axe), but the page does not describe what the fusion fighter can do.","https://mortalkombat.fandom.com/wiki/Kitana");
+yes("games:Kitana","Kitana Kahn","red","The Kitana page describes the Kitana Kahn fusion as red-clad, unlike her blue standard outfits.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Shao Kahn","General Shao","teleport","The only teleport in his Mortal Kombat 1 play is Away We Go, which comes from a Kameo partner, and Campaign rules do not count an ally's ability as his own; his own move list has no portal or blink.","https://srk.shib.live/w/Mortal_Kombat_1/General_Shao/Strategy");
+no("games:Shao Kahn","General Shao","healing","His Mortal Kombat 1 move list has no heal or revive, and the self-heal in Ridicule and the Goro and Mileena revivals are original-timeline feats of the emperor.","https://www.kamidogu.com/mortal-kombat-1/general-shao");
+unverified("games:Shang Tsung","Crowned Shang Tsung","red","His base outfits are crimson from Deadly Alliance on, but the page does not describe the clothing he wears in Aftermath with the Crown.","https://mortalkombat.fandom.com/wiki/Shang_Tsung");
+unverified("games:Ken Masters","Violent Ken","red","Ken's red gi is his signature, but the page does not describe what Violent Ken wears or his colors.","https://streetfighter.fandom.com/wiki/Ken_Masters");
+unverified("games:Akuma","Shin Akuma","aquatic","The underwater feat belongs to Akuma in Street Fighter III: 3rd Strike, and the page does not show Shin Akuma doing it.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+unverified("games:Akuma","Shin Akuma","fire","The Gou and Shakunetsu Hadoken are fire attacks for Akuma, and the page does not say whether Shin Akuma uses them.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+no("games:Akuma","Oni Akuma","aquatic","Nothing on the Oni page gives him a water ability, and the underwater feat is Akuma's from a different game.","https://streetfighter.fandom.com/wiki/Oni");
+no("games:Akuma","Oni Akuma","fire","His limbs glow superheated and he emerges unharmed from lava in his ending, which shows heat resistance and not a fire attack.","https://streetfighter.fandom.com/wiki/Oni");
+unverified("games:Cammy","Killer Bee","tech","Delta Red gear and Cannon Spike weapons are documented for Cammy, but the page does not say Killer Bee carries them.","https://streetfighter.fandom.com/wiki/Cammy");
 
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={
