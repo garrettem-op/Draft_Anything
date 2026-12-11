@@ -5,6 +5,8 @@
  *
  *  - The fight is the engine's opt-in debug trace (resolveBrawlCombat's `trace` option).
  *  - Troop counts are read from the army module's own state after every strike.
+ *  - A Reinforcement or Commander who never had to fight is still listed (waiting: true): both stand
+ *    behind the five from the start, and leaderless troops fall back to guard the Commander.
  *
  * Both are captured by wrapping two entry points for the length of one call and restoring them
  * afterwards, so the engine files are untouched and the random stream is consumed exactly as in
@@ -14,7 +16,7 @@
   'use strict';
 
   const EVENT_FIELDS = ['round', 'type', 'side', 'attacker', 'target', 'fighter', 'by', 'move', 'domain',
-    'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'finisher', 'counter'];
+    'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'finisher', 'counter', 'replaces', 'position', 'units', 'from', 'to'];
 
   function snapshot(states) {
     return states.map(s => ({
@@ -90,6 +92,16 @@
       });
       const cmd = team.rows.find(r => r.pos.coach && r.cand);
       const force = forces && forces[side];
+      // The Reinforcement and the Commander are on the field from the start, behind the five, even in a
+      // battle where they never have to fight.
+      for (const row of [team.rows.find(r => r.pos.bench && r.cand), cmd]) {
+        if (!row || fighters.some(f => f.id === row.cand.id)) continue;
+        const c = row.cand;
+        fighters.push({ id: c.id, name: c.n, role: row.pos.bench ? 'reinforcement' : 'commander', slot: 'reserve', waiting: true, maxHp: 1, endHp: 1, kos: 0, dmg: 0, powerMove: '',
+          pool: c.pool, size: c.a[3],
+          tags: app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
+          image: app.characterImage ? app.characterImage(c) : '', look: describe(app, c) });
+      }
       return {
         name: names[side],
         commander: cmd ? cmd.cand.n : '',

@@ -101,13 +101,22 @@ function startBattle(forces, teams, field, rng) {
   }
   function defeat(side,id) {
     if(id===troopIds[side])return null;
-    const prior=states[side].phase;
-    states[side]=resolveCompanyEvent(states[side],id,0,true);
-    const next=states[side].phase;
-    if(next===prior||next==='eliminated')return null;
-    if(next==='independent')return {row:troopRow(side),hp:states[side].independent*4,troops:true};
-    const row=reserves[side][next==='reinforcement'?0:1];
-    return {row:{...row,pos:{id:'d2'},fit:typeof globalThis.fitIn==='function'?globalThis.fitIn('brawl',row.cand,{...rows[side][0].pos}):row.fit}};
+    const before=states[side];
+    states[side]=resolveCompanyEvent(before,id,0,true);
+    const after=states[side];
+    const transfer=after.transfers[after.transfers.length-1];
+    const entered=after.companies.find(c=>c.active&&!before.companies.find(b=>b.id===c.id).active);
+    if(entered){
+      // The Reinforcement fights from the fallen hero's own slot; the Commander makes his stand in the centre.
+      const stepsIn=entered.role==='reinforcement';
+      const row=reserves[side][stepsIn?0:1];
+      const fallen=rows[side].find(r=>r.cand.id===id);
+      const pos=stepsIn&&fallen?{...fallen.pos}:{id:'d2'};
+      const fit=typeof globalThis.fitIn==='function'?globalThis.fitIn('brawl',row.cand,stepsIn&&fallen?pos:{...rows[side][0].pos}):row.fit;
+      return {row:{...row,pos,fit},role:entered.role,firstStrike:stepsIn,transfer};
+    }
+    if(after.phase==='independent'&&before.phase!=='independent')return {row:troopRow(side),hp:after.independent*4,troops:true,transfer};
+    return {transfer};
   }
   return {strike,defeat,isTroops,report:()=>({states,command,field:field.name})};
 }

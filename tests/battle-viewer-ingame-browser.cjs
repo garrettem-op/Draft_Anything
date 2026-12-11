@@ -5,7 +5,7 @@ const assert=require('node:assert/strict');
 const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
-const {chromium}=require('playwright');
+const {chromium,devices}=require('playwright');
 const root=path.resolve(__dirname,'..');
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.json':'application/json','.css':'text/css'};
 const server=http.createServer((req,res)=>{
@@ -52,8 +52,20 @@ const server=http.createServer((req,res)=>{
   // No attribute numbers or ability tags are part of the battle screen.
   assert.doesNotMatch(shown.text,/Strength|Agility|Leadership|rating|fit/i);
   // Skipping returns to the result, and the button plays it again.
-  await page.click('.da-theater [data-t="close"]');
-  assert.equal(await page.locator('.da-theater').count(),0);
+  await page.click('.da-theater-bar [data-t="close"]');
+  await page.locator('.da-theater.leaving').waitFor();
+  await page.locator('.da-theater').waitFor({state:'detached',timeout:5000});
+  // The report under the battle is the report as it was before the viewer: only the watch button is new.
+  const same=await page.evaluate(()=>{
+   const read=()=>document.querySelector('.da-results-screen').innerHTML;
+   const withButton=read(),button=DA_BATTLE_THEATER.button;
+   DA_BATTLE_THEATER.button=()=>'';render();
+   const plain=read();
+   DA_BATTLE_THEATER.button=button;render();
+   const stripped=withButton.replace(/<p class="da-battle-watch">.*?<\/p>/g,'');
+   return {same:stripped===plain,buttons:(withButton.match(/da-battle-watch/g)||[]).length,length:plain.length,story:/Battle Story/i.test(plain)};
+  });
+  assert.ok(same.same&&same.buttons>=1&&same.length>2000,'the after-action report is unchanged apart from the watch button: '+JSON.stringify(same));
   await page.evaluate(()=>render());
   await page.waitForTimeout(300);
   assert.equal(await page.locator('.da-theater').count(),0,'a result already watched does not reopen on its own');
@@ -69,8 +81,19 @@ const server=http.createServer((req,res)=>{
   if(options>1){
    await page.selectOption('#report-match','0');
    await page.locator('.da-theater canvas').waitFor({timeout:10000});
-   await page.click('.da-theater [data-t="close"]');
+   await page.click('.da-theater-bar [data-t="close"]');
+   await page.locator('.da-theater').waitFor({state:'detached',timeout:5000});
   }
+  // Left to play, the battle ends, fades out by itself and leaves the report on screen.
+  await page.locator('[data-battle-watch]').first().click();
+  await page.locator('.da-theater canvas').waitFor();
+  assert.equal(await page.locator('.da-theater-turn:visible').count(),0,'no turn prompt on a wide screen');
+  assert.equal(await page.locator('.da-theater.turned').count(),0);
+  await page.click('.da-theater [data-speed="4"]');
+  await page.evaluate(()=>{const r=document.querySelector('.da-theater input');r.value=990;r.dispatchEvent(new Event('input'));r.dispatchEvent(new Event('change'));});
+  await page.locator('.da-theater.leaving').waitFor({timeout:15000});
+  await page.locator('.da-theater').waitFor({state:'detached',timeout:5000});
+  assert.equal(await page.locator('.da-results-screen').count(),1);
   // Another sport never opens it.
   await page.evaluate(()=>{
    Object.assign(S.champ,{sport:'basketball',poolId:'nba',opps:3,format:'quick',stage:'draft',roster:randomRosters('basketball',getCands('nba'),1,rngFrom(3))[0]});
@@ -81,6 +104,46 @@ const server=http.createServer((req,res)=>{
   assert.equal(await page.locator('.da-theater').count(),0);
   assert.equal(await page.locator('[data-battle-watch]').count(),0);
   assert.deepEqual(errors,[]);
+  // A phone held upright is asked to turn sideways first; the battle then plays laid out along the long side.
+  const phone=await browser.newContext({...devices['iPhone 13']});
+  const mobile=await phone.newPage();
+  mobile.on('pageerror',error=>errors.push('phone: '+error.message));
+  await mobile.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'load',timeout:60000});
+  await mobile.waitForFunction(()=>window.DA_BATTLE_THEATER&&typeof playGame.original==='function',null,{timeout:60000});
+  await mobile.evaluate(()=>{
+   S.mode='deal';
+   Object.assign(S.champ,{sport:'brawl',poolId:'mcu',opps:3,format:'quick',stage:'draft',roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
+   runChampionship();render();
+  });
+  await mobile.locator('[data-act="army-select"]').first().click();
+  await mobile.locator('.da-theater-turn').waitFor({timeout:10000});
+  assert.match(await mobile.locator('.da-theater-turn').innerText(),/Turn your phone sideways/);
+  await mobile.waitForTimeout(700);
+  assert.equal(await mobile.locator('.da-theater-turn:visible').count(),1,'the battle waits while the phone is upright');
+  await mobile.locator('.da-theater-turn [data-t="start"]').tap();
+  await mobile.locator('.da-theater.turned').waitFor();
+  assert.equal(await mobile.locator('.da-theater-turn:visible').count(),0);
+  const box=await mobile.locator('.da-theater canvas').boundingBox(),view=mobile.viewportSize();
+  assert.ok(box.height>box.width*1.5&&box.height>view.height*.8&&box.x>=-1&&box.x+box.width<=view.width+1,'the battle fills the long side of the upright phone: '+JSON.stringify(box));
+  // Turning the phone gives the same battle the right way up, with no prompt.
+  // (Headless Chromium cannot resize a full-screen window, so leave full screen first, as an iPhone never enters it.)
+  await mobile.evaluate(()=>document.fullscreenElement?document.exitFullscreen():null);
+  await mobile.setViewportSize({width:view.height,height:view.width});
+  await mobile.waitForFunction(()=>!document.querySelector('.da-theater').classList.contains('turned'));
+  const wide=await mobile.locator('.da-theater canvas').boundingBox();
+  assert.ok(wide.width>wide.height*1.5&&wide.height>view.width*.75,'landscape fills the screen: '+JSON.stringify(wide));
+  await mobile.locator('.da-theater-bar [data-t="close"]').tap();
+  await mobile.locator('.da-theater').waitFor({state:'detached',timeout:5000});
+  await mobile.setViewportSize(view);
+  assert.equal(await mobile.locator('.da-results-screen').count(),1,'back on the report in portrait');
+  // Starting upright and then turning the phone starts the battle without the button.
+  await mobile.locator('[data-battle-watch]').first().tap();
+  await mobile.locator('.da-theater-turn:visible').waitFor();
+  await mobile.setViewportSize({width:view.height,height:view.width});
+  await mobile.locator('.da-theater-turn').waitFor({state:'hidden',timeout:5000});
+  await mobile.keyboard.press('Escape');
+  assert.deepEqual(errors,[]);
+  await phone.close();
   console.log('battle-viewer in-game check passed:',JSON.stringify({games:shown.games,matches:options}));
  }finally{await browser.close();server.close();}
 })().catch(error=>{console.error(error);process.exit(1);});

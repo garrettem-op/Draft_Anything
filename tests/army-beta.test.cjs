@@ -60,3 +60,59 @@ test('gear compatibility and finite shield coverage bound an elite force', async
   assert.ok(exchange([imp,sp]).state.casualties>0);
   assert.equal(exchange([imp,sp]).damage,80);
 });
+
+test('the Reinforcement replaces the first fallen hero at once and acts before anyone can attack it', async()=>{
+  const {fields,forceIds,startBattle,validateForce}=await import('../army-beta/battle.mjs');
+  const app=loadApp();
+  const combat=app.sandbox.DA_BRAWL_COMBAT;
+  const forces=forceIds.map(id=>validateForce(require('../army-beta/profiles/'+id+'.json')));
+  let entries=0,fallBacks=0,stands=0;
+  for(let seed=1;seed<=40;seed++){
+    const teams=app.run("randomRosters('brawl',getCands('mashup'),2,rngFrom("+(700+seed)+")).map(r=>teamScore('brawl',r))");
+    const rng=app.call('rngFrom',9000+seed);
+    const pair=[forces[seed%forces.length],forces[(seed*7+3)%forces.length]];
+    const army=startBattle(pair,teams,fields[seed%fields.length],rng);
+    const result=combat.resolveBrawlCombat(...teams,[80,80],rng,{army,trace:true});
+    const events=result.events;
+    for(let side=0;side<2;side++){
+      const bench=teams[side].rows.find(r=>r.pos.bench&&r.cand);
+      const coach=teams[side].rows.find(r=>r.pos.coach&&r.cand);
+      const heroes=new Map(teams[side].rows.filter(r=>r.cand&&!r.pos.bench&&!r.pos.coach).map(r=>[r.cand.id,r.pos.id]));
+      const firstKo=events.findIndex(e=>(e.type==='hit'&&e.ko&&e.side===1-side&&heroes.has(e.target))||(e.type==='rebound'&&e.ko&&e.side===1-side&&heroes.has(e.target)));
+      const at=events.findIndex(e=>e.type==='reinforce'&&e.side===side);
+      if(firstKo<0){assert.equal(at,-1);continue;}
+      if(!bench){assert.equal(at,-1);continue;}
+      entries++;
+      const entry=events[at];
+      assert.ok(at>=0,'a hero fell, so the Reinforcement enters');
+      assert.equal(entry.fighter,bench.cand.id);
+      assert.equal(entry.round,events[firstKo].round,'enters in the round the hero falls');
+      assert.equal(entry.position,heroes.get(entry.replaces),'takes the fallen hero\'s slot');
+      assert.equal(events.filter(e=>e.type==='reinforce'&&e.side===side).length,1);
+      // Nothing may be aimed at the Reinforcement before its own first action.
+      const acted=events.findIndex((e,i)=>i>at&&e.attacker===entry.fighter&&e.side===side&&(e.type==='hit'||e.type==='miss'));
+      const aimed=events.findIndex((e,i)=>i>at&&e.side===1-side&&e.target===entry.fighter);
+      if(aimed>=0)assert.ok(acted>=0&&acted<aimed,'first strike before being attacked');
+      if(acted>=0)assert.equal(events[acted].round,entry.round,'the first strike comes in the entry round');
+      for(const e of events.filter(e=>e.type==='fall-back'&&e.side===side)){
+        fallBacks++;
+        assert.equal(e.to,coach.cand.id,'leaderless units fall back to the Commander');
+        assert.ok(e.units>0);
+      }
+      const stand=events.filter(e=>e.type==='last-stand'&&e.side===side);
+      stands+=stand.length;
+      if(stand.length&&coach)assert.ok(events.indexOf(stand[0])>at,'the Commander stands only after the Reinforcement has entered');
+    }
+  }
+  assert.ok(entries>20&&fallBacks>10&&stands>0,'fixture must exercise entries, fall-backs and last stands: '+[entries,fallBacks,stands]);
+});
+
+test('battles without an army are unchanged by the Reinforcement entry rule',()=>{
+  const app=loadApp();
+  const out=app.run("(()=>{const t=randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r));const r=DA_BRAWL_COMBAT.resolveBrawlCombat(t[0],t[1],[80,80],rngFrom(521),{trace:true});return JSON.stringify([r.winner,r.rounds,r.events.some(e=>['reinforce','fall-back','last-stand'].includes(e.type)),r.sides.map(s=>s.fighters.length)]);})()");
+  const [winner,rounds,any,sizes]=JSON.parse(out);
+  assert.ok(winner===0||winner===1||winner===null);
+  assert.ok(rounds>=1&&rounds<=90);
+  assert.equal(any,false);
+  assert.deepEqual(sizes,[5,5]);
+});

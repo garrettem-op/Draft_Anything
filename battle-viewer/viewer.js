@@ -15,7 +15,7 @@
     { main: '#3fa7ff', dark: '#0f3a66', light: '#cfe9ff' },
     { main: '#ff5a48', dark: '#661a12', light: '#ffd9d3' },
   ];
-  const SLOTS = { tk1: [.385, .33], tk2: [.385, .67], d1: [.25, .17], d2: [.2, .5], d3: [.25, .83], reserve: [.3, .5], reinforcement: [.31, .5], commander: [.29, .41], troops: [.33, .6] };
+  const SLOTS = { tk1: [.385, .33], tk2: [.385, .67], d1: [.25, .17], d2: [.2, .5], d3: [.25, .83], reserve: [.3, .5], reinforcement: [.31, .5], commander: [.29, .41], rearCommander: [.075, .4], rearReinforcement: [.115, .64], troops: [.33, .6] };
   const FLY = ['natural-flight', 'powered-flight', 'self-flight'];
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
@@ -50,12 +50,15 @@
     replay.sides.forEach((s, side) => s.fighters.forEach(f => {
       const giant = f.tags.includes('giants') || f.tags.includes('giant-sized');
       const o = {
-        ...f, key: side + '|' + f.id, side, home: slotPos(f.slot === 'reserve' ? f.role : f.slot, side),
+        ...f, key: side + '|' + f.id, side,
+        // The Reinforcement and the Commander stand behind the five from the start.
+        early: f.role !== 'troops',
+        home: slotPos(f.slot !== 'reserve' ? f.slot : f.role === 'commander' ? 'rearCommander' : f.role === 'reinforcement' ? 'rearReinforcement' : f.role, side),
         giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
         r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
         figure: f.look && AV ? AV.spec(f.look) : null,
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
-        enterT: f.role === 'hero' ? 0 : Infinity, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [],
+        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [],
       };
       fighters.push(o); byKey.set(o.key, o);
     }));
@@ -64,10 +67,10 @@
     const n = replay.events.length || 1, step = clamp(45 / n, .14, .5);
     const events = [], rounds = [];
     let t = INTRO, lastRound = 0;
-    // The engine logs a reserve's entry just before the knockout that causes it; show the knockout first.
+    // The engine logs a reserve's entry (and a fall-back) just before the knockout that causes it; show the knockout first.
     const ordered = replay.events.slice();
     for (let i = 0; i < ordered.length - 1; i++) {
-      if (ordered[i].type !== 'last-stand') continue;
+      if (!ENTRY.has(ordered[i].type)) continue;
       let j = i + 1;
       while (j < ordered.length && j <= i + 3 && !ordered[j].ko) j++;
       if (j < ordered.length && j <= i + 3) { ordered.splice(j, 0, ordered.splice(i, 1)[0]); i = j; }
@@ -78,7 +81,7 @@
       const strike = e.type === 'hit' || e.type === 'miss' || e.type === 'rebound';
       e.t = t; e.d = strike ? (e.sig || e.finisher ? 1.3 : .62) : 1.2; e.ti = e.t + e.d * .55;
       if (e.round !== lastRound) { rounds.push([e.t, e.round]); lastRound = e.round; }
-      let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4
+      let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4 : e.type === 'reinforce' ? 2.6 : e.type === 'fall-back' ? 1.6
         : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
       if (strike) {
         e.A = get(e.side, e.attacker); e.T = get(1 - e.side, e.target);
@@ -91,13 +94,19 @@
         e.X = get(1 - e.side, e.fighter);
       } else {
         e.X = get(e.side, e.fighter || e.attacker);
-        if (e.X && typeof e.hp === 'number' && e.type !== 'last-stand') e.X.hp.push([e.ti, e.hp]);
-        if (e.X && e.type === 'last-stand') e.X.enterT = e.t;
+        if (e.X && typeof e.hp === 'number' && !ENTRY.has(e.type)) e.X.hp.push([e.ti, e.hp]);
+        if (e.X && (e.type === 'last-stand' || e.type === 'reinforce')) e.X.enterT = e.t;
+        // The Reinforcement fights from the slot of the hero it replaces.
+        if (e.X && e.type === 'reinforce' && SLOTS[e.position]) { e.X.slot = e.position; const h = slotPos(e.position, e.side); e.X.rear = e.X.home; e.X.home = { x: h.x + (e.side ? -1 : 1) * 30, y: h.y + 20 }; e.F = get(e.side, e.replaces); }
+        if (e.type === 'fall-back') { e.X = get(e.side, e.to); e.F = get(e.side, e.from); }
       }
       events.push(e);
       t += step * w;
     });
-    for (const f of fighters) if (f.enterT === Infinity) f.enterT = INTRO; // defensive: never hide a listed fighter
+    for (const f of fighters) {
+      if (!f.early) f.showT = f.enterT;
+      if (f.enterT === Infinity && !f.waiting) f.enterT = f.showT = INTRO; // defensive: never hide a listed fighter
+    }
     if (!rounds.length) rounds.push([0, 1]);
     const tEnd = t + 1.4, duration = tEnd + OUTRO;
 
@@ -109,6 +118,7 @@
     return { replay, fighters, byKey, events, rounds, armies, push, tEnd, duration, spread, midY, fieldH, laneGap, slotPos };
   }
 
+  const ENTRY = new Set(['last-stand', 'reinforce', 'fall-back']);
   function buildArmy(replay, side, events, byKey, geo) {
     const start = replay.armyStart[side];
     const total = Object.values(start.units).reduce((a, b) => a + b, 0) + start.independent;
@@ -124,14 +134,19 @@
     // Where a company forms up: ranks in front of its hero; reserves and leaderless troops gather mid-field.
     const SP = 15;
     const blockFor = (owner, count) => {
-      const f = byKey.get(owner), hero = f && f.role === 'hero';
+      const f = byKey.get(owner), hero = f && (f.role === 'hero' || f.role === 'reinforcement');
+      if (f && f.role === 'commander') {
+        // The Commander's guard: a block drawn up between him and the enemy.
+        const rows = Math.max(2, Math.min(count, Math.floor(geo.laneGap * 2.6 / SP))), cols = Math.ceil(count / rows);
+        return { rows, cols, front: f.home.x + dir * (44 + cols * SP), cy: f.home.y, guard: true };
+      }
       const rows = Math.max(2, Math.min(count, Math.floor((hero ? geo.laneGap * .84 : geo.laneGap * 2.3) / SP)));
       const cols = Math.ceil(count / rows);
       const back = hero ? (/^tk/.test(f.slot) ? 0 : 92) : 46;
       return { rows, cols, front: VW / 2 - dir * (30 + back), cy: f ? f.home.y : geo.slotPos('reserve', side).y };
     };
     const dots = [], lists = new Map(), next = new Map();
-    const assign = (d, owner, t) => { const k = next.get(owner) || 0; next.set(owner, k + 1); d.segs.push({ t, owner, k }); };
+    const assign = (d, owner, t) => { const k = next.get(owner) || 0; next.set(owner, k + 1); d.segs.push({ t, owner, k, slow: !!(byKey.get(owner) && byKey.get(owner).role === 'commander') }); };
     for (const [owner, count] of want(start)) {
       const list = [];
       for (let k = 0; k < count; k++) {
@@ -178,9 +193,11 @@
   function introShift(side, t) { return (side ? 1 : -1) * 430 * (1 - easeInOut(clamp(t / INTRO, 0, 1))); }
 
   function fighterBase(tl, f, t) {
-    const enter = f.role === 'hero' ? 0 : clamp((t - f.enterT) / 1.6, 0, 1);
-    const late = f.role === 'hero' ? introShift(f.side, t) : (f.side ? 1 : -1) * 520 * (1 - easeOut(enter));
-    return { x: f.home.x + late + tl.push(t) * .55, y: f.home.y };
+    const enter = f.early ? 0 : clamp((t - f.enterT) / 1.6, 0, 1);
+    const late = f.early ? introShift(f.side, t) : (f.side ? 1 : -1) * 520 * (1 - easeOut(enter));
+    // A reserve called forward runs from its place at the rear to where it fights.
+    const k = f.rear ? easeInOut(clamp((t - f.enterT) / 1.3, 0, 1)) : 1, from = f.rear || f.home;
+    return { x: lerp(from.x, f.home.x, k) + late + tl.push(t) * (f.rear ? k : f.slot === 'reserve' ? 0 : 1) * .55, y: lerp(from.y, f.home.y, k) };
   }
   function fighterPos(tl, f, t) {
     const p = fighterBase(tl, f, t);
@@ -215,7 +232,7 @@
     while (i > 0 && d.segs[i].t > tt) i--;
     const s = d.segs[i];
     let x = s.x, y = s.y;
-    if (i > 0) { const k = easeInOut(clamp((tt - s.t) / 1.5, 0, 1)), q = d.segs[i - 1]; x = lerp(q.x, x, k); y = lerp(q.y, y, k); }
+    if (i > 0) { const k = easeInOut(clamp((tt - s.t) / (s.slow ? 2.6 : 1.5), 0, 1)), q = d.segs[i - 1]; x = lerp(q.x, x, k); y = lerp(q.y, y, k); }
     const dir = d.side ? -1 : 1;
     x += introShift(d.side, tt) + tl.push(tt) + Math.sin(tt * 2.1 + d.ph) * 1.2 + dir * Math.abs(Math.sin(tt * 5.2 + d.ph)) * 9 * s.front * (tt > INTRO ? 1 : 0);
     y += Math.cos(tt * 1.7 + d.ph * 1.3) * 1.2;
@@ -235,13 +252,15 @@
       case 'break': return (e.counter || 'A counter') + ' breaks through';
       case 'extract': return e.by + ' pulls ' + x + ' out of the fight';
       case 'last-stand': return entryLine(e.X);
+      case 'reinforce': return e.X ? 'Reinforcement ' + e.X.name + ' takes ' + (e.F ? e.F.name + '’s' : 'the fallen hero’s') + ' place' : '';
+      case 'fall-back': return e.X && e.F ? e.F.name + '’s troops fall back to guard ' + e.X.name : '';
       default: return '';
     }
   }
   function entryLine(f) {
     if (!f) return '';
     return f.role === 'troops' ? 'The ' + f.name + ' fight on without a leader'
-      : (f.role === 'commander' ? 'Commander ' : 'Reinforcement ') + f.name + ' enters the battle';
+      : f.role === 'commander' ? 'Commander ' + f.name + ' makes a last stand' : 'Reinforcement ' + f.name + ' enters the battle';
   }
 
   // ---------------------------------------------------------------- drawing
@@ -325,7 +344,7 @@
   const poolHue = pool => Math.floor(hash([...pool].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7)) * 360);
 
   function drawFighter(c, tl, f, t, images) {
-    if (t < f.enterT) return;
+    if (t < f.showT) return;
     const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
     const lift = f.flyer && !dead ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
     const r = f.r * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
@@ -372,7 +391,7 @@
     else if (dead) {
       c.globalAlpha = 1; c.strokeStyle = '#ff3b30'; c.lineWidth = 6; c.lineCap = 'round'; const k = r * .55;
       c.beginPath(); c.moveTo(p.x - k, y - k); c.lineTo(p.x + k, y + k); c.moveTo(p.x + k, y - k); c.lineTo(p.x - k, y + k); c.stroke();
-    } else {
+    } else if (t >= f.enterT) {
       const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13, frac = clamp(hp / f.maxHp, 0, 1);
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
       c.fillStyle = frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
@@ -412,7 +431,7 @@
   }
 
   function drawSupport(c, tl, e, t) {
-    const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || e.type === 'last-stand') return;
+    const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
     const p = fighterPos(tl, e.X, t), s = v / 1.6, r = e.X.r;
     const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
     if (!look || !look[1]) return;
@@ -491,13 +510,13 @@
     lines.forEach(([s, e], j) => {
       c.globalAlpha = j === 0 ? 1 : .7 - j * .15;
       const side = e.type === 'held' || e.type === 'rebound' ? e.side : e.side;
-      text(c, s, 24, VH - 22 - j * 22, 16, e.ko ? '#ffd0cb' : e.type === 'last-stand' ? '#ffe9a8' : '#eef1f7', { align: 'left', weight: j ? 500 : 700 });
+      text(c, s, 24, VH - 22 - j * 22, 16, e.ko ? '#ffd0cb' : ENTRY.has(e.type) ? '#ffe9a8' : '#eef1f7', { align: 'left', weight: j ? 500 : 700 });
       c.fillStyle = TEAM[side] ? TEAM[side].main : '#fff'; c.fillRect(12, VH - 30 - j * 22, 5, 16);
     });
     c.globalAlpha = 1;
     // entry banners
     for (const e of tl.events) {
-      if (e.type !== 'last-stand' || !e.X) continue;
+      if ((e.type !== 'last-stand' && e.type !== 'reinforce') || !e.X) continue;
       const v = t - e.t; if (v < 0 || v > 3) continue;
       const k = v < .3 ? v / .3 : v > 2.6 ? (3 - v) / .4 : 1, team = TEAM[e.X.side];
       c.globalAlpha = clamp(k, 0, 1) * .92; c.fillStyle = team.dark; c.fillRect(0, HUD + 26, VW, 62);

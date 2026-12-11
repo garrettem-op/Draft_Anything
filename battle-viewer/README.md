@@ -36,3 +36,9 @@ Known limits of the prototype:
 Checks: `node --test tests/battle-viewer.test.cjs` and `node tests/battle-viewer-browser.cjs`.
 
 No character numbers are shown anywhere in the viewer: no attributes, ability tags, ratings or slot fit. Players are expected to know the characters. The in-game check is `node tests/battle-viewer-ingame-browser.cjs`.
+
+## Reserves and the phone layout
+
+- The Reinforcement and the Commander are on the field from the start, behind the five, in every battle. One that never has to fight is listed in the replay with `waiting: true`.
+- In an army battle the Reinforcement takes the first fallen hero's place and company in the same round, and nobody can attack it before it has had its first turn (engine events `reinforce`, `fall-back` and `last-stand`; the rule lives in `army-beta/core.js`, `army-beta/battle.js` and `data/brawl-combat.js`). Troops who lose their hero after that fall back to guard the Commander, who fights only when nobody is left in front of him. Battles without an army are not changed: there the Reinforcement supports from the rear and does not fight.
+- In the game a phone held upright is first asked to turn sideways. The battle then plays full screen in landscape (real full screen and an orientation lock where the browser allows them, otherwise the battle is laid out along the long side of the screen). When it ends it fades out to the after-action report, which is the same report as before the viewer.
