@@ -30,3 +30,22 @@ for (const [pool,name,kind] of [
 test('Pomfrey restores actual health in an active slot',()=>{
   assert.ok(battle('harrypotter','Madam Poppy Pomfrey',1).some(e=>e.type==='heal'&&e.by==='Madam Poppy Pomfrey'&&e.amount>0));
 });
+test('Grodd attacks psychically on control attempts and between cooldowns',()=>{
+  const events=battle('dc','Gorilla Grodd',4);
+  const casts=events.filter(e=>e.type==='control'&&e.by==='Gorilla Grodd');
+  assert.ok(casts.length>=2);
+  for(const [i,cast] of casts.entries()){
+    if(i)assert.ok(cast.round-casts[i-1].round>=2);
+    assert.ok(events.some(e=>e.round===cast.round&&e.attacker===cast.attacker&&e.move==='Psychic attack'));
+  }
+  assert.ok(events.some(e=>e.type==='hit'&&e.domain==='psychic'&&e.move==='Psychic attack'&&e.absorbed>0&&!casts.some(c=>c.round===e.round)));
+});
+test('a lone opponent takes psychic damage and is never selected for control',()=>{
+  const events=app.run(`(()=>{
+    const a=ocTeam('brawl',{tk1:['dc','Gorilla Grodd']});
+    const b=ocTeam('brawl',{tk1:['dc','Superman']});
+    return DA_BRAWL_COMBAT.resolveBrawlCombat(a,b,[80,80],rngFrom(4),{trace:true}).events;
+  })()`);
+  assert.ok(!events.some(e=>e.type==='control'));
+  assert.ok(events.some(e=>e.move==='Psychic attack'&&e.domain==='psychic'&&e.absorbed>0));
+});
