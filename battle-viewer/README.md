@@ -69,4 +69,4 @@ The army module reports what happened in each exchange (`tactic()`); the recorde
 
 Troops whose hero falls go back to guard the Commander. While any of that guard stands, every blow aimed at the Commander falls on the guard and he takes no damage; a small army's guards each soak more than a large army's. The viewer aims those strikes at the soldiers and says how many were cut down. Because the Commander now outlasts his guard, a full roster never leaves a leaderless remnant, and the viewer never draws a stand-in figure for troops: leaderless soldiers (only possible without a Commander) are shown as the soldiers themselves.
 
-With this rule army win rates over the same 15,180 battles range from 43% (Na’vi ikran riders) to 58% (300 Spartans): large armies gain, the smallest lose a little.
+With this rule army win rates over the same 15,180 battles range from 43% (Na’vi ikran riders) to 60% (Last Alliance): large armies gain, the smallest lose a little.
