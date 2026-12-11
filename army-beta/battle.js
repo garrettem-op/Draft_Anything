@@ -169,7 +169,7 @@ function startBattle(forces, teams, field, rng) {
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
     const diverted=screen?4*Math.min(defending.units,Math.floor(damage*(theirs?.screen||0.20)/4)):0;
     // A line that absorbs a melee blow cuts down some of those who struck it.
-    const riposte=!ranged&&!flanking&&theirs?.riposte&&defending.units>0?Math.floor(hits*theirs.riposte*enemy.ratings.meleeOffense/100):0;
+    const riposte=!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0?Math.floor(hits*theirs.riposte*enemy.ratings.meleeOffense/100):0;
     lastTactic=tactic;
     if(isTroops(target)){
       // Each casualty removes four HP. A soldier-only force has no separate hero health.
