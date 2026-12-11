@@ -2,8 +2,8 @@
  *
  * One short line per character, in the vocabulary avatars.js draws: colours, hair, headgear,
  * masks, capes, what they carry. These are original toy caricatures built from general cues
- * (palette, silhouette, the kind of helmet or hat). No logos, emblems, lettering or traced
- * artwork, and human figures keep the same neutral toy-yellow face.
+ * (palette, silhouette, the kind of helmet or hat). No copied logos, lettering or traced
+ * artwork (a chest mark is at most a plain shape of our own, like a simple spider), and human figures keep the same neutral toy-yellow face.
  *
  * Line format: space-separated key=value pairs; a bare word is a flag. Colours are names from PAL.
  */
@@ -16,7 +16,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'hornCol']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'hornCol']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -41,7 +41,7 @@
       'yelena-belova': 'hair=blond hs=ponytail out=white chest=olive belt=dark gloves=dark boots=dark',
       'hawkeye': 'hair=dkbrown hs=short out=dark chest=purple sleeveless=1 gloves=dark boots=dark prop=bow',
       'kate-bishop': 'hair=black hs=ponytail out=purple belt=dark gloves=dark boots=dark prop=bow',
-      'spider-man': 'hg=fullmask helm=red out=red chest=red sleeves=red legs=blue gloves=red boots=red patch=black',
+      'spider-man': 'hg=fullmask helm=red out=red sleeves=red legs=blue gloves=red boots=red patch=black emblem=spider acc=black',
       'doctor-strange': 'hair=dkbrown hs=side face=beard out=blue belt=brown cape=red back=cape boots=dark aura=fire',
       'wong': 'bald face=plain out=crimson belt=brown sleeves=maroon',
       'the-ancient-one': 'bald out=yellow sleeves=amber belt=brown aura=fire',
@@ -170,7 +170,7 @@
       'juggernaut': 'hg=helmet helm=crimson visor=black vs=dots out=crimson chest=crimson gloves=brown boots=brown belt=brown bulk=1.55 h=1.25',
       'mister-sinister': 'skin=white hair=black hs=side out=navy chest=navy cape=crimson back=cape face=angry',
       'erik-selvig': 'hair=grey hs=short face=glasses out=olive',
-      'doctor-doom': 'hg=hood helm=dkgreen face=metalmask mask=silver out=dkgreen sleeves=steel legs=steel gloves=steel boots=steel belt=gold cape=dkgreen back=cape chest=dkgreen',
+      'doctor-doom': 'skin=steel hg=hood helm=dkgreen face=metalmask mask=silver out=dkgreen sleeves=steel legs=steel gloves=steel boots=steel belt=gold cape=dkgreen back=cape chest=dkgreen',
       'mister-fantastic': 'hair=dkbrown hs=side out=blue chest=blue gloves=white boots=white belt=white',
       'invisible-woman': 'hair=blond hs=long out=blue chest=blue gloves=white boots=white belt=white ghostly',
       'human-torch': 'skin=orange hair=amber hs=spiky bare out=orange aura=fire',
@@ -261,7 +261,7 @@
       'harley-quinn': 'skin=white hair=blond hs=pigtails face=clown out=red sleeves=black legs=black chest=red prop=club',
       'joker': 'skin=white hair=green hs=side face=clown out=purple chest=green legs=purple gloves=purple',
       'lex-luthor': 'bald out=dark chest=white',
-      'darkseid': 'skin=#7d8591 hg=cowl helm=navy out=navy chest=navy gloves=navy boots=navy face=angry bulk=1.45 h=1.25 aura=fire',
+      'darkseid': 'skin=#8a8478 hg=cowl helm=#5f5a7a face=angry eyes=#ff5a30 cracks out=#5f5a7a chest=#7a7496 sleeves=#8a8478 legs=#8a8478 gloves=#5f5a7a boots=#5f5a7a belt=#4a4560 bulk=1.55 h=1.25',
       'doomsday': 'skin=#9aa0a8 hair=white hs=long spikes helm=bone bare out=dkgreen face=angry bulk=1.55 h=1.25',
       'brainiac': 'skin=green bald out=purple chest=dark aura=psychic',
       'deathstroke': 'hg=fullmask helm=orange patch=black out=navy chest=steel gloves=steel boots=steel belt=brown prop=sword',
@@ -315,7 +315,7 @@
       'kylo-ren': 'hg=helmet helm=black visor=silver vs=wide out=black cape=black back=cape gloves=black boots=black prop=saber saber=#ff4b4b',
       'leia-organa': 'hair=dkbrown hs=buns out=white chest=white belt=silver prop=gun',
       'padme-amidala': 'hair=dkbrown hs=bun out=white chest=white belt=silver prop=gun',
-      'darth-vader': 'hg=helmet helm=black visor=dark vs=grill out=black chest=dark cape=black back=cape belt=steel gloves=black boots=black acc=red emblem=stripe prop=saber saber=#ff4b4b h=1.2',
+      'darth-vader': 'skin=black hg=hood helm=black face=metalmask mask=#4a4e5e out=black chest=dark cape=black back=cape belt=steel gloves=black boots=black acc=red emblem=stripe prop=saber saber=#ff4b4b h=1.2',
       'emperor-palpatine': 'skin=#e8e0d0 hg=hood helm=black out=black cape=black back=cape face=angry aura=electric',
       'darth-maul': 'skin=red bald ears=horns patch=black face=angry out=black cape=black back=cape prop=saber2 saber=#ff4b4b',
       'savage-opress': 'skin=yellow bald ears=horns patch=black face=angry out=black chest=steel prop=saber2 saber=#ff4b4b bulk=1.35',
