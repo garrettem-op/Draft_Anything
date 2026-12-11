@@ -91,3 +91,9 @@ test('retroactive open items are committed and match the live ledger', () => {
   const committed = JSON.parse(fs.readFileSync(lib.OPEN_FILE, 'utf8')).open;
   assert.deepEqual(committed, open);
 });
+
+test('the generated in-game disposition notes are current with the ledger (run tools/campaign-disposition-runtime.cjs --write)',()=>{
+  const {spawnSync}=require('node:child_process');
+  const r=spawnSync(process.execPath,[require('node:path').join(__dirname,'..','tools','campaign-disposition-runtime.cjs'),'--check'],{encoding:'utf8'});
+  assert.equal(r.status,0,r.stdout+r.stderr);
+});

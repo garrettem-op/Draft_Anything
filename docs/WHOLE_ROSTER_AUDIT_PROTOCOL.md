@@ -108,3 +108,8 @@ on Claude usage or availability.
 Batch changes by talent pool; don't make a separate PR for each character.
 New roster additions and new Campaign challenges must automatically fail
 coverage checks until included in the research ledger.
+
+
+## Campaign tag dispositions (2026-12-10)
+
+The Phase 1 audit now reads the disposition ledger (`data/campaign-dispositions/`). Where a record exists, its yes, no or open decision overrides the generic classification for that identity (status `disposition-ledger` or `unresolved-open`), and the audit throws if the ledger and the game disagree. Open entries count as needs-review and are listed in `docs/campaign-tag-retro-open.json`. See `docs/ADDING_A_CHARACTER.md` section 4 for what a new character must supply.
