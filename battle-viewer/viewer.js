@@ -553,11 +553,19 @@
     if (kind === 'burst') return [-2, -1, 0, 1, 2].map(k => at(x + dir * 120, y0 + k * g * .85));
     return [at(VW / 2 - dir * VW * .30, y0)];
   }
+  // Beasts and flyers are offensive: they keep charging the enemy line, strike, and wheel back.
+  function runnerRun(tl, side, w, i, t) {
+    if (w.kind !== 'beast' && w.kind !== 'air') return { dx: 0, e: 0, phase: 0 };
+    const dir = tl.armies[side].dir, P = w.kind === 'air' ? 3.2 : 3.8, ph = (((t + i * 1.15 + side * .6) % P) + P) % P / P;
+    const far = (VW / 2 + dir * VW * .12) - w.x;
+    const e = ph < .4 ? Math.sin(ph / .4 * Math.PI / 2) : ph < .5 ? 1 : ph < .86 ? 1 - Math.sin((ph - .5) / .36 * Math.PI / 2) : 0;
+    return { dx: far * e, e, phase: ph, out: ph < .5 };
+  }
   function drawSupport(c, tl, t) {
     for (const side of [0, 1]) {
       const army = tl.armies[side], team = TEAM[side], dir = army.dir;
       for (const [i, w] of supportSpots(tl, side).entries()) {
-        const x = w.x + introShift(side, t) * 1.1 + tl.push(t) * .3, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
+        const run = runnerRun(tl, side, w, i, t), x = w.x + introShift(side, t) * 1.1 + tl.push(t) * (run.e ? .9 : .3) + run.dx, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
         const fired = tl.tactics.find(f => f.side === side && f.walker && t >= f.t - .25 && t < f.t + .2);
         c.save(); c.lineJoin = 'round'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
         if (w.kind === 'shield') {
@@ -567,7 +575,7 @@
           c.beginPath(); c.ellipse(x - dir * 100 + tl.push(t) * .2, w.y, 190, tl.laneGap * 3.4, 0, 0, 7); c.fill(); c.stroke();
           c.restore(); continue;
         }
-        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 10 : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
+        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 6 - Math.sin(run.e * Math.PI) * 26 + (run.out && run.e > .9 ? 26 : 0) : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
         c.translate(x - (fired ? dir * 5 : 0), w.y + bob); c.scale(k, k);
         c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(4, 30 - bob / k * (w.kind === 'air' ? -1 : 0) * 0, 44 * (w.kind === 'burst' ? .3 : 1), 12 * (w.kind === 'burst' ? .3 : 1), 0, 0, 7); c.fill();
         c.fillStyle = '#8b929e'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
@@ -578,7 +586,7 @@
           c.beginPath(); c.moveTo(dir * 28, 0); c.lineTo(-dir * 12, -22); c.lineTo(-dir * 4, 0); c.lineTo(-dir * 12, 22); c.closePath(); c.fillStyle = w.heavy ? '#b89b5a' : '#9aa7b8'; c.fill(); c.stroke();
           c.beginPath(); c.arc(dir * 8, 0, 5, 0, 7); c.fillStyle = team.main; c.fill();
         } else if (w.kind === 'beast') {
-          const gal = Math.sin(t * 4 + i) * 3;
+          const gal = Math.sin(t * (run.e > 0 && run.e < 1 ? 14 : 4) + i) * (run.e > 0 && run.e < 1 ? 6 : 3), lean = run.e > 0 && run.e < 1 ? run.out ? -.1 : .08 : 0; c.rotate(lean * dir);
           c.fillStyle = w.heavy ? '#7d7466' : '#5b5b66';
           for (const lx of [-20, -8, 10, 22]) { c.beginPath(); c.roundRect(lx - 4, 12, 8, 16 + (lx > 0 ? gal : -gal), 3); c.fill(); c.stroke(); }
           c.beginPath(); c.ellipse(0, 4, 34, 17, 0, 0, 7); c.fill(); c.stroke();
@@ -636,10 +644,10 @@
         } else if (kind === 'walker') {
           const spots = supportSpots(tl, f.side), w = spots[f.seed % Math.max(1, spots.length)];
           if (w) {
-            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank' || w.kind === 'air';
+            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank', runner = w.kind === 'beast' || w.kind === 'air';
             const k = clamp((t - f.t + .25) / .25, 0, 1), sx = w.x + dir * (heavy ? 80 : 30) + introShift(f.side, t) * 1.1, sy = w.y - (w.kind === 'air' ? 34 : heavy ? 6 : 22), tx = f.to.cx + shift;
             if (shoots && k > 0 && k < 1) { c.globalAlpha = 1; c.strokeStyle = '#ff5b4a'; c.lineWidth = heavy ? 7 : 4.5; c.beginPath(); c.moveTo(lerp(sx, tx, Math.max(0, k - .3)), lerp(sy, by, Math.max(0, k - .3))); c.lineTo(lerp(sx, tx, k), lerp(sy, by, k)); c.stroke(); }
-            if (!shoots && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
+            if (!shoots && !runner && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
             if (hit > 0 && hit < 1) { c.globalAlpha = 1 - hit; c.fillStyle = w.kind === 'burst' ? '#9be05a' : '#ffb347'; c.beginPath(); c.arc(tx, by, (heavy ? 26 : 16) + hit * (heavy ? 60 : 36), 0, 7); c.fill(); c.strokeStyle = '#fff3c4'; c.lineWidth = 3; c.beginPath(); c.arc(tx, by, (heavy ? 34 : 22) + hit * (heavy ? 80 : 48), 0, 7); c.stroke(); }
           }
         }
