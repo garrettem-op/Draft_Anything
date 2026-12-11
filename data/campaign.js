@@ -494,6 +494,15 @@ const CAMPAIGN_TRAIT_LABELS=Object.freeze({
 const CAMPAIGN_LEGACY_POOLS=new Set(['mcu','toons','muppets','games','pokemon','starwars']);
 // Legacy lists stay as a compatibility layer until each legacy grant has been
 // individually promoted to a universe-scoped, documented taxonomy entry.
+// Reviewed Campaign dispositions (data/campaign-disposition-notes.js, generated from the disposition ledger).
+// Only decisions that are not a yes are listed; the text is the rationale or the open question a player reads.
+function campaignDispositionNote(c,tag,form){
+  const notes=typeof window!=='undefined'?window.DA_CAMPAIGN_DISPOSITIONS:null;
+  if(!notes||!c?.pool||!c?.n)return null;
+  const entry=notes[c.pool+':'+c.n+(form?'|'+form:'')]?.[tag];
+  if(!entry)return null;
+  return (entry[0]==='unresolved'?'Open research question: ':'Reviewed: ')+entry[1];
+}
 function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
   if(c.pool==='rangers'){
@@ -557,7 +566,8 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
     if(record?.allowed===false)
       return fail(record.reason||'Documented exclusion from this trait.',record.source||'curated-trait-exclusion');
     if(record?.allowed!==true)
-      return fail('No verified '+(CAMPAIGN_TRAIT_LABELS[criteria.trait]||criteria.trait)+' classification is recorded for this character and universe. Missing data is not proof the character fails the theme.','missing-trait-evidence');
+      return fail(campaignDispositionNote(c,criteria.trait)||'No verified '+(CAMPAIGN_TRAIT_LABELS[criteria.trait]||criteria.trait)+' classification is recorded for this character and universe. Missing data is not proof the character fails the theme.',
+        campaignDispositionNote(c,criteria.trait)?'reviewed-disposition':'missing-trait-evidence');
   }
   if(criteria.stats){
     for(const condition of criteria.stats){
@@ -584,7 +594,8 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
         CHARACTER_ABILITY_DISPUTES.some(d=>d.verdict==='incorrect'&&d.id===c.pool+':'+c.n&&d.tag===rule);
       if(isDisputed)return fail('A reviewed ability ruling explicitly rejects this tag.','reviewed-ability-dispute');
       if(!(rule&&typeof KnowledgeEngine!=='undefined'&&KnowledgeEngine.has(c,rule)))
-        return fail('No verified '+rule+' ability tag or approved appeal is recorded for this character.','missing-ability-evidence');
+        return fail(campaignDispositionNote(c,rule)||'No verified '+rule+' ability tag or approved appeal is recorded for this character.',
+          campaignDispositionNote(c,rule)?'reviewed-disposition':'missing-ability-evidence');
     }
   }
   return {allowed:true,reason:'Verified against the Campaign criteria.',source:'campaign-eligibility'};
@@ -638,11 +649,11 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   const formKey=base.pool+':'+base.n+'|'+active.n;
   const reviewed=CAMPAIGN_FORM_RESEARCH[formKey]?.[rule];
   if((criteria?.trait||criteria?.acceptedTags)&&reviewed?.decision==='unverified')
-    return {allowed:false,reason:reviewed.reason,source:'missing-form-evidence'};
+    return {allowed:false,reason:campaignDispositionNote(base,rule,active.n)||reviewed.reason,source:'missing-form-evidence'};
   const evidence=CAMPAIGN_FORM_RULES[formKey];
   if((criteria?.trait||criteria?.acceptedTags)&&typeof evidence?.[rule]==='boolean'){
     const allowed=evidence[rule];
-    return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.'),source:'campaign-variant-evidence'};
+    return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.')+(allowed?'':' '+(campaignDispositionNote(base,rule,active.n)||reviewed?.reason||'')).trimEnd(),source:'campaign-variant-evidence'};
   }
   return initial;
 }
