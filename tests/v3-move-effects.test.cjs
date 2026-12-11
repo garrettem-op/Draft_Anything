@@ -75,3 +75,18 @@ test('every research-backed active move resolves an explicit V3 effect in the li
   assert.ok(unique.size>=925);
   for(const [identity,effect] of unique)assert.ok(effect,identity);
 });
+test('Katara heals a living teammate while retaining Water Whip',()=>{
+  const events=battle('toons','Katara',4);
+  assert.ok(events.some(e=>e.move==='Water whip'));
+  const uses=events.filter(e=>e.by==='Katara'&&e.move==='Healing water');
+  assert.ok(uses.length);
+  for(const [i,cast] of uses.entries()){
+    assert.notEqual(cast.fighter,'toons:katara');
+    if(i)assert.ok(cast.round-uses[i-1].round>=4);
+  }
+});
+test('Doomsday uses both his primary and his named charging tackle',()=>{
+  const events=battle('dc','Doomsday',4);
+  assert.ok(events.some(e=>e.move==='Adaptive brutal force'));
+  assert.ok(events.some(e=>e.move==='Charging tackle'));
+});
