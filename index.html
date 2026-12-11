@@ -4514,14 +4514,15 @@ function armyChoices(action,field,excluded=[],heading='Choose your army',command
 function armyCpu(score,field,excluded=[]){
   const cmd=score.rows.find(r=>r.pos.coach)?.cand?.id;
   // The CPU weighs the same commander relationships the player is shown.
-  const edge=f=>({affinity:1.3,rival:.8})[DA_ARMY_COMMAND.relation(f,cmd).kind]||1;
+  const edge=f=>({affinity:1.3,rival:.5})[DA_ARMY_COMMAND.relation(f,cmd).kind]||1;
   return DA_ARMY_BATTLE.cpuPick(armyCatalog.filter(f=>!excluded.includes(f.id)),field,edge,()=>1).id;
 }
 // ----- Version 3 items: one roll per side per fight, equip to one drafted hero or decline -----
 let itemSelection=null;
 function itemChoices(action,itemId,roster,sportKey='brawl'){
   const item=DA_ITEMS.get(itemId);
-  if(!item)return '';
+  // A roll this copy of the game does not know (an older cached page): the fight can still go on without it.
+  if(!item)return '<section class="panel item-roll" style="padding:16px"><span class="eyebrow">Your item for this fight</span><h2 class="h">Item not available</h2><p>This copy of the game does not know the item that was rolled. Reload to get the latest version, or carry on without it.</p><button class="btn" data-act="'+action+'" data-hero="">Play without the item</button></section>';
   const heroes=SPORTS[sportKey].pos.filter(p=>roster[p.id]);
   return '<section class="panel item-roll" style="padding:16px"><span class="eyebrow">Your item for this fight · '+esc(item.universe)+' · '+esc(item.kind)+'</span><h2 class="h">'+esc(item.name)+'</h2>'+
     '<p>'+esc(item.effectText)+'</p><p class="note">Limits: '+esc(item.limits)+'</p><p class="note">'+esc(item.intrinsic)+'</p>'+
@@ -5659,7 +5660,7 @@ async function pickH2HArmy(id){
     // left to roll has nothing to decide.
     const itemRolls=h2hItemRolls(d),items={};
     for(const s of ['host','guest'])if(itemRolls[s]==null)items[s]={id:null,hero:null};
-    await ref.update({armies,itemRolls,items,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
+    await ref.update({armies,itemRolls,itemsVersion:DA_ITEMS.VERSION,items,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
   });}catch(e){toast(dbErr(e));}
 }
 // The contest id names the fight, and the drafted forms are locked by now, so both players and any
@@ -5667,6 +5668,13 @@ async function pickH2HArmy(id){
 function h2hItemRolls(d){
   const [host,guest]=DA_ITEMS.rollFight((d.id||S.h2h.cid)+':items',[h2hRoster(d,'host'),h2hRoster(d,'guest')]);
   return {host,guest};
+}
+// The roll every screen and the replay use. It is worked out again from the contest id and the drafted
+// teams, never read from what a client stored, so a stored item id cannot be swapped for another one.
+// The stored copy is used only for a contest rolled by a different catalog version, so old replays keep.
+function h2hRolls(d){
+  if(d.itemRolls&&d.itemsVersion&&d.itemsVersion!==DA_ITEMS.VERSION)return d.itemRolls;
+  return h2hItemRolls(d);
 }
 async function pickH2HItem(hero){
   const room=S.h2h.contest,side=mySide(room);
@@ -5676,10 +5684,10 @@ async function pickH2HItem(hero){
     const d=(await ref.get()).data();
     // The first decision stands: a retry, a double tap or a second device changes nothing.
     if(!d||d.status!=='items'||mySide(d)!==side||d.items?.[side])return;
-    const rolls=d.itemRolls||h2hItemRolls(d);
+    const rolls=h2hRolls(d);
     if(hero&&!Object.values(h2hRoster(d,side)).some(c=>c.id===hero))return;
     const items={...(d.items||{}),[side]:{id:rolls[side]??null,hero:rolls[side]?hero||null:null}};
-    await ref.update({items,itemRolls:rolls,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
+    await ref.update({items,itemRolls:rolls,itemsVersion:d.itemsVersion||DA_ITEMS.VERSION,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
   });}catch(e){toast(dbErr(e));}
 }
 // Clock: updates the countdown and auto-picks when time runs out
@@ -5760,7 +5768,7 @@ function renderRoom() {
     return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks),'Choose your army',armyCommanderOf(h2hRoster(d,me))):'<div class="panel" style="padding:16px">Battlefield: '+esc(field.name)+' · Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>');
   }
   if(d.status==='items'){
-    const rolls=d.itemRolls||h2hItemRolls(d),other=me==='host'?'guest':'host';
+    const rolls=h2hRolls(d),other=me==='host'?'guest':'host';
     const theirs=me&&rolls[other]?'<div class="panel" style="padding:12px 16px">'+esc(contestName(d,other))+' rolled '+esc(DA_ITEMS.get(rolls[other])?.name||'an item')+(d.items?.[other]?' and has decided.':' and is deciding.')+'</div>':'';
     return head('')+(me&&!d.items?.[me]?itemChoices('h-item-pick',rolls[me],h2hRoster(d,me)):'<div class="panel" style="padding:16px">Waiting for both players to decide on their items.</div>')+theirs;
   }
@@ -5823,7 +5831,11 @@ function renderH2HResult(d) {
   if(d.sport==='brawl'&&d.armies?.host&&d.armies?.guest){
     A.armyId=d.armies.host;B.armyId=d.armies.guest;A.armyField=armyField(rngFrom(d.id+':army-field'));
     // The stored equip or decline decisions replay with the fight.
-    if(d.items){A.item=d.items.host||null;B.item=d.items.guest||null;}
+    // Only the hero comes from the stored decision; the item is always the one that was rolled.
+    if(d.items){
+      const rolls=h2hRolls(d),of=side=>d.items[side]?{id:rolls[side]??null,hero:rolls[side]?d.items[side].hero||null:null}:null;
+      A.item=of('host');B.item=of('guest');
+    }
   }
   const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
   if(g.winner===null)return '<section class="da-results-screen"><h2>Unresolved battle</h2>'+armyReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])+'<button class="btn" data-act="h-rematch">Rematch</button></section>';

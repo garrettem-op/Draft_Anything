@@ -726,8 +726,8 @@
         if(!finisher&&!bodily&&!options.army?.isTroops(f)&&target.protection&&target.protection.against.includes(f.researchId)){
           rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
         }
-        if(gear)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
         if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
+        if(gear)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
         if(finisher)f.finishers++;
         const dealt=Math.min(target.hp,incoming);
         target.hp-=dealt;
@@ -754,6 +754,7 @@
         }
         if(rebound>0){
           f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
+          if(gear&&f.hp===0)gear.settle(target,f,0,{round});
           if(f.hp===0){armyDefeat(f);target.kos++;f.koRound=round;f.koBy=target.name;}
           log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
         }

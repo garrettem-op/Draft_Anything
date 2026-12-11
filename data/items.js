@@ -126,7 +126,7 @@ const CATALOG=[
     basis:'unbound',users:['Horace Slughorn (brewer)','Harry Potter','Ron Weasley','Hermione Granger','Ginny Weasley','Neville Longbottom'],
     evidence:[src('felix','Half-Blood Prince, Felix Felicis and Flight of the Prince','en.wikipedia.org/wiki/Magical_objects_in_Harry_Potter','A brewed potion: Slughorn gives Harry a vial and Harry shares it out before the battle of the Astronomy Tower','unchecked')],
     effect:{evade:{every:2,untilRound:6}},
-    effectText:'Liquid luck: for the first six rounds, every second blow aimed at the drinker goes astray.',
+    effectText:'Liquid luck: for the first six rounds the drinker is in the fight, every second blow aimed at the drinker goes astray.',
     limits:'Wears off after round six.',intrinsic:'A potion, not a unique object.',weight:1},
   {id:'helmet-of-fate',artifacts:['helmet-of-fate'],name:'Helmet of Fate',kind:'relic',universe:'DC',continuity:'DC comics (main continuity)',
     basis:'shared',users:['Kent Nelson','Eric and Linda Strauss','Inza Nelson','Hector Hall','Kent V. Nelson','Khalid Nassour'],
@@ -144,7 +144,7 @@ const CATALOG=[
     basis:'unbound',users:['Mario','Luigi','Peach','Toad','Yoshi','every Mario Kart racer'],
     evidence:[src('star','Super Mario Bros. (1985) onward; Mario Kart series','www.mariowiki.com/Super_Star','An item anyone can pick up for a few seconds of invincibility','unchecked')],
     effect:{ward:{share:.40,untilRound:3}},
-    effectText:'Brief invincibility: a large amount of harm simply bounces off in the first three rounds.',
+    effectText:'Brief invincibility: a large amount of harm simply bounces off in the first three rounds the holder is in the fight.',
     limits:'Gone after round three, used or not.',intrinsic:'A pick-up, not a unique object. Starman Mario and Super Star Luigi keep their own forms.',weight:1},
   {id:'chaos-emerald',artifacts:[],name:'Chaos Emerald',kind:'relic',universe:'Sonic the Hedgehog',continuity:'Sonic games',
     basis:'shared',users:['Sonic','Shadow','Knuckles','Tails','Dr. Eggman'],
@@ -262,13 +262,14 @@ function draw(pool,rng){
 // The sides roll in a seeded order and the second never sees an item that shares an identity with the first.
 // An exhausted pool gives that side null: no item this fight, no substitute and no second roll.
 function rollFight(seed,rosters,options={}){
-  const catalog=options.catalog||CATALOG,fixed=options.fixed||[];
+  // `reserve` lists further teams whose own gear must stay out of the pool (the second rival of a two-fight finale).
+  const catalog=options.catalog||CATALOG,fixed=options.fixed||[],all=[...rosters,...(options.reserve||[])];
   const rolls=rosters.map((_,side)=>fixed[side]===undefined?undefined:fixed[side]);
   const order=rosters.map((_,side)=>side);
   if(stream(seed+':item-order')()<.5)order.reverse();
   for(const side of order){
     if(rolls[side]!==undefined)continue;
-    const pool=legalPool(rosters,rolls.filter(Boolean),catalog);
+    const pool=legalPool(all,rolls.filter(Boolean),catalog);
     rolls[side]=draw(pool,stream(seed+':item:'+side))?.id??null;
   }
   return rolls;
@@ -319,7 +320,7 @@ function attach(teams,fighters,log){
       exhausted:decision.id==null,void:why,effectText:item?.effectText||'',fought:false,triggers:0,firstRound:0,lastRound:0,
       added:0,prevented:0,cost:0,healed:0,saved:0,timeline:[]};
     records.push(record);
-    if(item&&hero&&!why)carried.set(side+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,saved:false,seen:new Set()});
+    if(item&&hero&&!why)carried.set(side+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,saved:false,from:0,seen:new Set()});
   });
   const gearOf=f=>f?carried.get(f.side+'|'+f.id)||null:null;
   function note(g,f,round,effect,amount,extra){
@@ -333,6 +334,8 @@ function attach(teams,fighters,log){
     const g=gearOf(f);
     if(!g||g.record.fought)return;
     g.record.fought=true;
+    // Round limits count from the round the holder enters, so a late Commander or Reinforcement still gets them.
+    g.from=Math.max(0,round-1);
     if(g.item.effect.ward)g.ward=Math.round(f.maxHp*g.item.effect.ward.share);
     log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0,hp:f.hp});
   }
@@ -348,7 +351,8 @@ function attach(teams,fighters,log){
   }
   // A blow has landed and its damage is settled; the items of both parties adjust it.
   function strike(f,target,incoming,ctx){
-    if(ctx.finisher)return incoming;
+    // A blow the army layer stopped outright (a guarded Commander) never reaches the hero or the item.
+    if(ctx.finisher||incoming<=0)return incoming;
     const a=gearOf(f),t=gearOf(target);
     if(a){
       a.hits++;
@@ -362,7 +366,7 @@ function attach(teams,fighters,log){
       t.taken++;
       const e=t.item.effect;
       const aimed=!(ctx.signature&&UNAIMED.includes(ctx.domain));
-      if(e.evade&&t.taken%e.evade.every===0&&(!e.evade.untilRound||ctx.round<=e.evade.untilRound)&&(!e.evade.aimedOnly||aimed)&&incoming>1){
+      if(e.evade&&t.taken%e.evade.every===0&&(!e.evade.untilRound||ctx.round-t.from<=e.evade.untilRound)&&(!e.evade.aimedOnly||aimed)&&incoming>1){
         const avoided=incoming-1;incoming=1;t.record.prevented+=avoided;note(t,target,ctx.round,'evade',avoided,{attacker:f.id});
       }
       if(e.armor&&e.armor.against.includes(ctx.domain)&&incoming>1){
@@ -370,7 +374,7 @@ function attach(teams,fighters,log){
         const turned=Math.min(incoming-1,Math.round(incoming*Math.max(0,e.armor.share-native)));
         if(turned>0){incoming-=turned;t.record.prevented+=turned;note(t,target,ctx.round,'armor',turned,{attacker:f.id});}
       }
-      if(e.ward&&t.ward>0&&(!e.ward.untilRound||ctx.round<=e.ward.untilRound)&&incoming>1){
+      if(e.ward&&t.ward>0&&(!e.ward.untilRound||ctx.round-t.from<=e.ward.untilRound)&&incoming>1){
         const caught=Math.min(t.ward,incoming-1);
         t.ward-=caught;incoming-=caught;t.record.prevented+=caught;note(t,target,ctx.round,'ward',caught,{attacker:f.id});
       }
@@ -410,7 +414,8 @@ function validateCatalog(catalog=CATALOG){
   return true;
 }
 
-const api={CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
+const VERSION='2026-12-11';
+const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
 if(root)root.DA_ITEMS=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

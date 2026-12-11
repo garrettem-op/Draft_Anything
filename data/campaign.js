@@ -417,7 +417,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{}});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -1009,7 +1009,11 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   if(v.sport==='brawl'&&typeof DA_ITEMS!=='undefined'){
     const attempt=(Number(v.attempts?.[v.step])||0)+1,key=v.step+':'+attempt;
     if(!v.itemRolls?.[key]){
-      const [mine,cpu]=DA_ITEMS.rollFight(campaignCombatSeed(v,0,attempt)+':items',[activeRoster,campaignCpuActiveRoster(v,st,first.roster,0)]);
+      // A roll revealed before any fight was played survives a restart (itemCarry), and the second rival of a
+      // two-fight finale is reserved against too, so the item cannot be cancelled in the deciding fight.
+      const held=v.step===0&&attempt===1&&v.itemCarry!==undefined?v.itemCarry:undefined;
+      const reserve=encounters.slice(1).map((e,i)=>campaignCpuActiveRoster(v,st,e.opponent.roster,i+1));
+      const [mine,cpu]=DA_ITEMS.rollFight(campaignCombatSeed(v,0,attempt)+':items',[activeRoster,campaignCpuActiveRoster(v,st,first.roster,0)],{fixed:[held,undefined],reserve});
       v.itemRolls={[key]:{mine,cpu}};saveCampaign();
     }
     itemRoll=v.itemRolls[key];
@@ -1069,7 +1073,11 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
       breakdownHTML,report,reportVersion:2,opponentReport:'',
       note:game.line[2]||'',ourRating:+score.rating.toFixed(1),theirRating:+oppScore.rating.toFixed(1)};
   });
-  if(rounds.some(round=>!round)){saveCampaign();return toast('Battle unresolved. Retry the challenge.');}
+  if(rounds.some(round=>!round)){
+    // Nothing was decided, so the retry is the same fight: it keeps the same roll.
+    if(itemRoll)v.itemRolls={[v.step+':'+(attempt+1)]:{mine:itemRoll.mine,cpu:itemRoll.cpu}};
+    saveCampaign();return toast('Battle unresolved. Retry the challenge.');
+  }
   const success=rounds.every(round=>round.win);
   const deciding=rounds.find(round=>!round.win)||rounds[rounds.length-1];
   v.result={...deciding,win:success,opponent:deciding.name,
@@ -1262,7 +1270,15 @@ function renderCampaign(){
   const status=S.campaign.status;
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
-function campaignReset(){const {sport,teamName,singleUse,rotatingBoard}=S.campaign;S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();}
+function campaignReset(){
+  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,old=S.campaign;
+  // No rerolls: an item revealed for the first challenge before any fight was played comes along to the new run.
+  const shown=old.step===0&&!old.attempts?.[0]?old.itemRolls?.['0:1']:null;
+  const itemCarry=shown?shown.mine:old.step===0&&!old.attempts?.[0]?old.itemCarry:undefined;
+  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};
+  if(itemCarry!==undefined)S.campaign.itemCarry=itemCarry;
+  S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();
+}
 function campaignAdvance(){
   const v=S.campaign;
   if(v.status!=='results'||!v.result?.win)return;

@@ -121,12 +121,60 @@ test('each effect family fires in a real fight and stays within its limits',()=>
   assert.ok(run('space-stone').prevented>0);
   assert.ok(run('super-star').prevented>0);
   assert.ok(run('super-star').lastRound<=3);
-  assert.ok(run('soul-stone').healed>=0);
+  assert.ok(run('soul-stone').healed>0);
+  const helmet=run('helmet-of-fate');
+  assert.ok(helmet.prevented>0&&helmet.added>0);
+  const felix=run('felix-felicis');
+  assert.ok(felix.prevented>0&&felix.lastRound<=6);
   assert.ok(run('darksaber').added>0);
   const ring=run('one-ring');
   assert.ok(ring.prevented>0&&ring.cost>0);
   // Kryptonite does nothing unless a Kryptonian is across the field.
   assert.equal(run('kryptonite').added,0);
+});
+test('the Time Stone rescues its holder once, and round limits count from the round a late hero enters',()=>{
+  let saved=null;
+  for(let i=0;i<12&&!saved;i++){
+    const seed='v3-item-save-'+i,base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+    for(const hero of base.ids[0].slice(0,5)){
+      const r=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'time-stone',hero:${JSON.stringify(hero)}},null])`).items[0];
+      if(r.saved>0){saved=r;break;}
+    }
+  }
+  assert.ok(saved,'a seeded fight in which the Time Stone holder is knocked out');
+  assert.equal(saved.timeline.filter(t=>t.effect==='save').length,1);
+  // The Commander is the last to enter; Felix Felicis still gives its six rounds from that moment.
+  let late=null;
+  for(let i=0;i<12&&!late;i++){
+    const seed='v3-item-late-'+i;
+    const r=app.run(`(seed=>{const [A,B]=randomRosters('brawl',getCands('toons'),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
+      A.armyId='rebel-troopers';B.armyId='gungan-grand-army';A.armyField=DA_ARMY_BATTLE.fields[1];
+      A.item={id:'felix-felicis',hero:A.rows.find(r=>r.pos.coach).cand.id};
+      return playGame('brawl',A,B,0,rngFrom(seed+':fight'),true).combat.items[0];})`)(seed);
+    if(r.fought&&r.prevented>0)late=r;
+  }
+  assert.ok(late,'a late Commander still gets the luck');
+  assert.ok(late.firstRound>6&&late.lastRound-late.firstRound<6);
+});
+test('a two-fight finale reserves the second rival\'s own gear when the item is rolled',()=>{
+  const frodo=roster.find(c=>c.n==='Frodo Baggins');
+  assert.ok(frodo);
+  for(let i=0;i<300;i++){
+    const [mine]=ITEMS.rollFight('finale-'+i,[[],[]],{reserve:[[frodo]]});
+    assert.notEqual(mine,'one-ring');
+  }
+  assert.ok(Array.from({length:300},(_,i)=>ITEMS.rollFight('finale-'+i,[[],[]])[0]).includes('one-ring'));
+});
+test('the CPU avoids an army whose researched rival is its own Commander',()=>{
+  const out=app.run(`(()=>{let rival=0,total=0;
+    for(const [force,list] of Object.entries(DA_ARMY_COMMAND.RIVALS))for(const {id} of list){
+      const cand=candById('mashup',id);if(!cand)continue;
+      for(const field of DA_ARMY_BATTLE.fields){total++;
+        const picked=armyCpu({rows:[{pos:{coach:true},cand}]},field);
+        if(DA_ARMY_COMMAND.relation(armyCatalog.find(f=>f.id===picked),id).kind==='rival')rival++;}}
+    return {rival,total};})()`);
+  assert.ok(out.total>50);
+  assert.equal(out.rival,0);
 });
 test('CPU plays by the same rules: one legal item, on its own drafted hero, or a reasoned decline',()=>{
   const checked=app.run(`(()=>{
@@ -185,6 +233,19 @@ test('Campaign: the roll is saved when revealed and survives reload, backing out
   assert.ok(result.report.includes(result.name)&&result.report.includes(result.hero));
   assert.equal(Object.values(result.stored)[0].decision.hero.length>0,true);
 });
+test('Campaign: restarting before the first fight does not give a new roll',()=>{
+  const a=loadApp();
+  const out=a.run(`(()=>{
+    const order=[8,0,1,2,3,4,5,6,7,9];
+    const reveal=()=>{const v=S.campaign;v.status='draft';v.stageOrder=order;const c=getCands('mashup');v.roster={tk1:c[0],tk2:c[1],d1:c[2]};
+      campaignPlay();const army=armySelection;armySelection=null;if(!army)return 'no-army';
+      campaignPlay(armyCatalog[0].id,army.field,army.cpuId);const roll=itemSelection?.roll;itemSelection=null;return roll;};
+    S.campaign={...campaignDefault(),sport:'brawl',teamName:'Restart test'};const rolls=[reveal()];
+    for(let i=0;i<4;i++){campaignReset();if(i===2)S.campaign=loadCampaign();rolls.push(reveal());}
+    return rolls;})()`);
+  assert.ok(out[0]&&out[0]!=='no-army');
+  assert.deepEqual([...out],Array(5).fill(out[0]));
+});
 test('Head-to-Head: rolls are stored with the contest, simultaneous decisions from two devices both land, and a retry cannot change one',async()=>{
   // Two separate page instances (two devices) sharing one contest document behind an exclusive lease.
   const host=loadApp(),guest=loadApp();
@@ -208,6 +269,13 @@ test('Head-to-Head: rolls are stored with the contest, simultaneous decisions fr
   const screen=await call('h',`()=>renderRoom()`);
   assert.match(screen,/Decline the item/);
   const hostHero=picks.find(p=>p.s==='host'&&p.slot==='tk1').cid,guestHero=picks.find(p=>p.s==='guest'&&p.slot==='d1').cid;
+  // A hero from the other team is refused while the decision is still open.
+  const before=updates;
+  await call('h',`h=>pickH2HItem(h)`,picks.find(p=>p.s==='guest'&&p.slot==='tk1').cid);
+  assert.equal(updates,before);
+  assert.equal(d.items?.host,undefined);
+  // A copy of the game that does not know the rolled item can still carry on without it.
+  assert.match(host.run(`()=>itemChoices('h-item-pick','not-in-this-catalog',{})`)(),/Play without the item/);
   // Both players decide at the same moment.
   for(const app of [host,guest])app.run(`d=>{S.h2h.contest=d;}`)(d);
   await Promise.all([host.run(`h=>pickH2HItem(h)`)(hostHero),guest.run(`()=>pickH2HItem(null)`)()]);
@@ -231,4 +299,9 @@ test('Head-to-Head: rolls are stored with the contest, simultaneous decisions fr
   assert.equal(report(one),report(theirs));
   assert.ok(report(one).includes(JSON.parse(host.run(`id=>JSON.stringify(DA_ITEMS.get(id).name)`)(rolls.host))));
   assert.match(report(one),/declined it/);
+  // A stored item id swapped for a stronger one is ignored: the replay uses the item that was rolled.
+  const honest=one,other=ITEMS.CATALOG.find(i=>i.id!==rolls.host&&i.id!==rolls.guest).id;
+  d={...d,items:{...d.items,host:{id:other,hero:hostHero}},itemRolls:{...d.itemRolls,host:other}};
+  assert.equal(await call('g',`()=>renderH2HResult(S.h2h.contest)`),theirs);
+  assert.equal(await call('h',`()=>renderH2HResult(S.h2h.contest)`),honest);
 });

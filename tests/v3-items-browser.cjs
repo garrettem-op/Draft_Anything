@@ -22,7 +22,7 @@ const server=http.createServer((req,res)=>{
 const setup=()=>{
  S.mode='champ';S.champ.campaignMode=true;
  const pool=getCands('mashup'),by=id=>pool.find(c=>c.id===id);
- const v=S.campaign={...campaignDefault(),sport:'brawl',status:'draft',step:9,stageOrder:[0,1,2,3,4,5,6,7,8,9],seed:'v3-item-browser',teamName:'The Long Shots'};
+ const v=S.campaign={...campaignDefault(),sport:'brawl',status:'draft',step:9,stageOrder:[0,1,2,3,4,5,6,7,8,9],seed:'v3-item-browser-c',teamName:'The Long Shots'};
  const want=['toons:spongebob-squarepants','lotr:samwise-gamgee','starwars:han-solo','harrypotter:neville-longbottom','games:luigi','mcu:hawkeye','actionmovies:xerxes'];
  SPORTS.brawl.pos.forEach((p,i)=>{v.roster[p.id]=by(want[p.coach?6:i]);});
  saveCampaign();campaignPlay();render();
