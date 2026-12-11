@@ -26,3 +26,10 @@ Focused strikes receive five additional percentage points of accuracy up to 98%.
 The ledger now records the exact continuity, the primary assignment and, where justified, a separate named cooldown technique. The background inputs are the Option C character records and the individual US TV Ranger forms in data/ranger-mantles.js. The Ranger source and equipment restrictions travel with each row. Older research is provisional. These assignments translate it into gameplay; they do not independently verify every cited feat.
 
 A supplemental heal only targets a living wounded teammate, and recovery affects the user. Support techniques have independent four-round cooldowns. A damaging alternative uses every second signature opportunity and leaves the ordinary base attack available between uses. The primary and alternative retain separate names in the replay. Formation effects are arena interpretations, including areas of effect sized to an occupied rank. A control specialty, ordinary disruption and a damaging area attack are distinct outcomes. Deployment still requires playtesting and balance review.
+
+## Army rules for individual moves (follow-up to #772)
+
+- A backline beam (`targeting: 'backline'`) is a hero strike: it does not engage the target hero's own troops. A guarded Commander still has his guard soak it.
+- An area impact on a company still meets that company's defences: a holding line wards part of it (unless flanked), a dispersed force slips part, and a Commander's item steadies the rest. Penetration versus resistance is not applied, because hero powers are not issued weapons.
+- A controlled hero's friendly-fire knockout is credited to the hero's controller, so it counts for the controller's side.
+- Tests: `tests/v3-army-mechanics.test.cjs`. Army win rates after the change: about 46% to 59% (15,180-battle sweep).
