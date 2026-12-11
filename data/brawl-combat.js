@@ -227,6 +227,7 @@
     ['harrypotter:Seamus Finnigan|Pyrotechnics and explosive charms','splash'],
     ['mcu:Juggernaut|Unstoppable charge','trample'],
     ['dc:Gorilla Grodd|Mind control and telepathic domination','control'],
+    ['pokemon:Zubat|Confuse Ray','confusion'],
     ['mcu:Cassandra Nova|Mind control and persuasion','control'],
     ['harrypotter:Madam Poppy Pomfrey|Spellcasting','heal']
   ]);
@@ -613,6 +614,8 @@
         const cooldown=highOrder&&(f.physicalTier===1||f.intrinsicRank===2)?Math.min(2,p.cooldown):p?.cooldown;
         const redirected=!!f.controlledBy;
         const controller=f.controlledBy;
+        const confused=f.confused;
+        f.confused=false;
         f.controlledBy=null;
         const signature=!redirected&&!!p&&action===0&&((round-1)%cooldown===0);
         let target,targeting='weighted';
@@ -630,7 +633,7 @@
         if(redirected){
           const allies=fighters[f.side].filter(x=>x!==f&&x.hp>0&&!x.entering&&!options.army?.isTroops(x)).sort(byIdentity);
           if(!allies.length)continue;
-          target=formationTarget(f,allies,rng,'lowestHp');targeting='controlled';
+          target=formationTarget(f,allies,rng,confused?'random':'lowestHp');targeting=confused?'confused':'controlled';
         }else if(effect==='backline'&&formation){
           target=formationTarget(f,enemies,rng,'backline');targeting='backline';
         }else if(formation){
@@ -692,11 +695,11 @@
           f.hits++;
           // Version 2: a landed overcome power, or a named counter on its cadence, can end this opponent's
           // fight outright. Each is rolled only where the reviewed data provides it.
-          if(effect==='control'){
+          if(effect==='control'||effect==='confusion'){
             const eligible=!target.machine&&!target.guard.includes('psychic')&&!options.army?.isTroops(target);
             const success=eligible&&rng()<clamp(.50+(f.will-target.will)/160,.15,.80);
-            if(success)target.controlledBy=f.name;
-            log({round,type:'control',side:f.side,attacker:f.id,target:target.id,by:f.name,victim:target.name,move:p.move,success});
+            if(success){target.controlledBy=f.name;target.confused=effect==='confusion';}
+            log({round,type:effect==='confusion'?'confusion':'control',side:f.side,attacker:f.id,target:target.id,by:f.name,victim:target.name,move:p.move,success});
             continue;
           }
           let finisher='',finisherMove='';
@@ -731,6 +734,7 @@
           const domain=signature?p.domain:'physical';
           const interaction=powerInteraction(f,target,signature);
           raw=Math.round(raw*interaction.counterMultiplier*interaction.peerScale*interaction.hpScale);
+          if(carry!==null)raw=Math.min(raw,carry);
           let block=defense(target)*(.88+.24*rng())*(signature?1-p.pierce:1);
           // Keep the established defense against conventional empowered strikes,
           // but never halve a cosmic peer's offense merely because it is a form.

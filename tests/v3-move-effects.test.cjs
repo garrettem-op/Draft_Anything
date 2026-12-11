@@ -11,14 +11,14 @@ function battle(pool, name, seed) {
 }
 for (const [pool,name,kind] of [
   ['games','Bowser','area'], ['muppets','Crazy Harry','splash'],
-  ['mcu','Juggernaut','trample'], ['dc','Gorilla Grodd','controlled']
+  ['pokemon','Zubat','confused'], ['mcu','Juggernaut','trample'], ['dc','Gorilla Grodd','controlled']
 ]) {
   test(name+' produces '+kind+' through the live roster and resolver', () => {
     let seen;
     for(let seed=1;seed<=24&&!seen;seed++){
       const trace=battle(pool,name,seed);
       seen=trace.find(e=>e.type==='hit'&&e.targeting===kind);
-      if(kind==='controlled'&&seen){
+      if((kind==='controlled'||kind==='confused')&&seen){
         assert.equal(seen.friendlyFire,true);
         assert.notEqual(seen.attacker,seen.target);
         assert.equal(seen.controller,name);

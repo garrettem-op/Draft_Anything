@@ -324,6 +324,7 @@
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
       case 'shield': return e.by + ' shields ' + x;
+      case 'confusion': return e.by + (e.success ? ' confuses ' : ' fails to confuse ') + e.victim;
       case 'control': return e.by + (e.success ? ' takes control of ' : ' fails to control ') + e.victim;
       case 'held': return e.by + ' holds ' + x + ' in place';
       case 'break': return (e.counter || 'A counter') + ' breaks through';
