@@ -229,7 +229,7 @@
       const list = [];
       for (let k = 0; k < count; k++) {
         const id = dots.length;
-        const d = { side, jx: hash(id * 7 + side * 9173 + 11) - .5, jy: hash(id * 13 + side * 3301 + 5) - .5, ph: hash(id * 31 + 3) * 6.283, segs: [], dieT: Infinity };
+        const d = { id: id + side * 100000, sx: hash(id * 3 + side * 77 + 1), side, jx: hash(id * 7 + side * 9173 + 11) - .5, jy: hash(id * 13 + side * 3301 + 5) - .5, ph: hash(id * 31 + 3) * 6.283, segs: [], dieT: Infinity };
         assign(d, owner, -1); dots.push(d); list.push(d);
       }
       lists.set(owner, list);
@@ -276,7 +276,13 @@
     }
     for (const b of blocks.values()) { b.cx = b.ring ? b.ring.x : b.front - dir * b.cols * b.spx / 2; b.edge = b.ring ? b.ring.x + dir * 60 : b.front; }
     const unitsAt = t => at(alive, t)[1];
-    return { side, dir, total, scale, dots, alive, unitsAt, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
+    // Style decides what the soldiers do. Offensive armies are not tied to a hero: waves of them cross the
+    // centre line and fight the enemy's heroes and line. Flankers swing round the ENEMY front and hit from
+    // behind. Defensive armies hold their ground with shields up or weapons levelled.
+    const foe = 1 - side, targets = ['d1', 'd2', 'd3', 'tk1', 'tk2'].map(sl => geo.slotPos(sl, foe));
+    const sortie = ({ charge: { frac: .55, period: 7, mode: 'cross' }, swarm: { frac: .7, period: 6, mode: 'cross' }, guerrilla: { frac: .65, period: 8.5, mode: 'flank' }, armour: { frac: .3, period: 9, mode: 'cross' } })[style] || null;
+    const stance = { phalanx: 'brace', bodyguard: 'brace', gunline: 'aim' }[style] || null;
+    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)
@@ -316,7 +322,7 @@
     p.alpha = alpha;
     return p;
   }
-  function dotPos(tl, d, t) {
+  function dotBase(tl, d, t) {
     const tt = Math.min(t, d.dieT);
     let i = d.segs.length - 1;
     while (i > 0 && d.segs[i].t > tt) i--;
@@ -329,7 +335,49 @@
     if (s.loose && tt > INTRO) { x += Math.sin(tt * .9 + d.ph * 2.3) * 13 * s.loose; y += Math.cos(tt * .7 + d.ph * 1.9) * 13 * s.loose; }
     // A charge: the whole company surges into contact and falls back into its ranks.
     if (s.b) for (const T of s.b.lunges) { const u = (tt - T + .45) / .9; if (u > 0 && u < 1) x += dir * 54 * Math.sin(u * Math.PI) * (1 - Math.min(.6, Math.abs(d.jx))); }
-    return { x, y };
+    return { x, y, s, tt, dir };
+  }
+  // Where a soldier is and what it is doing at time t (a pure function of t).
+  function dotState(tl, d, t) {
+    const b = dotBase(tl, d, t), army = tl.armies[d.side], so = army.sortie, tt = b.tt;
+    let x = b.x, y = b.y, act = tt > INTRO ? army.stance : null, face = b.dir;
+    if (so && tt > INTRO + 1 && !b.s.b.guard && !b.s.b.ring && d.sx < so.frac) {
+      const P = so.period * (.9 + .2 * d.jx), u0 = (tt - INTRO - 1 + d.ph / 6.283 * P) / P, cyc = Math.floor(u0), u = u0 - cyc;
+      const r1 = hash(d.id * 17 + cyc * 7 + 3), r2 = hash(d.id * 29 + cyc * 11 + 5), dir = b.dir;
+      // Target: mostly an enemy hero, sometimes the enemy line (their troops).
+      let tx, ty, way = null;
+      const hero = army.targets[Math.floor(r1 * army.targets.length) % army.targets.length], push = tl.push(tt) * .5;
+      if (r2 < .8 || so.mode === 'flank') {
+        if (so.mode === 'flank') {
+          // Out along the edge of the field, past the ENEMY's front line, then in from behind their hero.
+          const edge = r1 < .5 ? HUD + 46 : VH - 46, up = edge < tl.midY ? 1 : -1;
+          tx = hero.x + dir * 62 + (r2 - .5) * 24; ty = hero.y + (edge < hero.y ? -1 : 1) * (8 + r2 * 22);
+          way = [{ x: VW / 2 - dir * 20, y: edge }, { x: hero.x + dir * 120, y: edge }];
+        } else { tx = hero.x - dir * (36 + r1 * 14); ty = hero.y + (r2 - .36) * 70; }
+      } else { tx = army.foeLine + dir * 10 + r1 * 24; ty = tl.midY + (r1 - .5) * tl.fieldH * .6; }
+      tx += push; if (way) for (const q of way) q.x += push;
+      const pts = [{ x: b.x, y: b.y }].concat(way || [], [{ x: tx, y: ty }]);
+      const lens = [0]; for (let j = 1; j < pts.length; j++) lens.push(lens[j - 1] + Math.hypot(pts[j].x - pts[j - 1].x, pts[j].y - pts[j - 1].y));
+      const along = w => { const L = lens[lens.length - 1] * w; let j = 1; while (j < pts.length - 1 && lens[j] < L) j++; const k = clamp((L - lens[j - 1]) / ((lens[j] - lens[j - 1]) || 1), 0, 1); return { x: lerp(pts[j - 1].x, pts[j].x, k), y: lerp(pts[j - 1].y, pts[j].y, k), dx: pts[j].x - pts[j - 1].x }; };
+      const out1 = so.mode === 'flank' ? .62 : .5, back0 = so.mode === 'flank' ? .78 : .68, back1 = so.mode === 'flank' ? .97 : .78;
+      if (u > .1 && u < back1) {
+        let w = 0, mode = 'run', going = true;
+        if (u < out1) w = easeInOut((u - .1) / (out1 - .1)); else if (u < back0) { w = 1; mode = 'fight'; } else { w = 1 - easeInOut((u - back0) / (back1 - back0)); going = false; }
+        const q = along(w);
+        let px = q.x, py = q.y;
+        if (mode === 'fight') { px += Math.sin(tt * 9 + d.ph) * 3; py += Math.cos(tt * 7 + d.ph) * 2; }
+        face = mode === 'fight' ? Math.sign(hero.x - px) || dir : (Math.sign(q.dx) * (going ? 1 : -1) || dir);
+        x = px; y = py; act = mode === 'fight' ? 'fight' : 'run';
+      }
+    }
+    return { x, y, act, face, tt };
+  }
+  function dotPos(tl, d, t) {
+    const a = dotState(tl, d, t), b = dotState(tl, d, t - .08);
+    a.mv = Math.hypot(a.x - b.x, a.y - b.y) / .08;
+    if (a.act === 'run' && a.face === 0) a.face = 1;
+    else if (a.act !== 'fight' && a.mv > 8 && a.act === 'run') a.face = Math.sign(a.x - b.x) || a.face;
+    return a;
   }
   function hpAt(f, t) { return at(f.hp, t)[1]; }
 
@@ -754,6 +802,64 @@
   }
 
   // Soldiers in their army's colours and kit, batched by part so hundreds stay cheap to draw.
+  const GENERIC_LOOK = ['#7d8696', '#d9dde5', 'blade', 1];
+  // One small humanoid: head, torso, swinging legs, and the kit in its hands. Walks when it moves, swings
+  // when it fights, braces or aims when its army's style is defensive.
+  function drawSoldier(c, p, look, team, t) {
+    const [fill, trim, gear, size] = look, k = size, f = p.face || 1, d = p.d;
+    const mv = p.mv > 8 || p.act === 'run', rate = p.act === 'run' ? 15 : 9, ph = t * rate + d.ph, sw = Math.sin(ph), fight = p.act === 'fight';
+    const x = p.x, y = p.y;
+    c.save(); c.translate(x, y); c.scale(k * 1.4, k * 1.4); c.lineJoin = 'round'; c.lineCap = 'round';
+    // shadow and a team ring at the feet
+    c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(0, 1, 6.5, 2.6, 0, 0, 7); c.fill();
+    c.strokeStyle = team.main; c.lineWidth = 1.4; c.beginPath(); c.ellipse(0, 1, 6.2, 2.4, 0, 0, 7); c.stroke();
+    if (gear === 'rider') {
+      const gal = mv ? Math.sin(ph * 1.2) * 2.4 : 0;
+      c.fillStyle = '#6b4a2e'; c.strokeStyle = '#14161d'; c.lineWidth = 1.2;
+      for (const lx of [-7, -3, 3, 7]) { c.beginPath(); c.moveTo(lx * f, -3); c.lineTo(lx * f + (lx > 0 ? gal : -gal) * f, 1); c.lineWidth = 2; c.stroke(); }
+      c.lineWidth = 1.2; c.beginPath(); c.ellipse(0, -5, 9, 4.2, 0, 0, 7); c.fill(); c.stroke();
+      c.beginPath(); c.ellipse(f * 9, -9, 3.2, 2.6, 0, 0, 7); c.fill(); c.stroke();
+      c.fillStyle = fill; c.beginPath(); c.roundRect(-2.2, -14, 4.4, 8, 2); c.fill(); c.stroke();
+      c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(0, -16, 2.7, 0, 7); c.fill(); c.stroke();
+      c.strokeStyle = trim; c.lineWidth = 1.5; c.beginPath(); c.moveTo(f * 1, -11); c.lineTo(f * (fight ? 10 + sw * 3 : 9), -16 - (fight ? 0 : 2)); c.stroke();
+      c.fillStyle = team.main; c.fillRect(-2.2, -9.5, 4.4, 1.8);
+      c.restore(); return;
+    }
+    const step = mv ? sw * 3.4 : sw * .25, bob = mv ? Math.abs(sw) * -1.2 : 0;
+    c.strokeStyle = '#14161d'; c.lineWidth = 3.3;
+    for (const sgn of [-1, 1]) { c.beginPath(); c.moveTo(sgn * 1.2, -5 + bob); c.lineTo(sgn * 1.2 + step * sgn * f, 0.5); c.stroke(); }
+    c.strokeStyle = fill; c.lineWidth = 2;
+    for (const sgn of [-1, 1]) { c.beginPath(); c.moveTo(sgn * 1.2, -5 + bob); c.lineTo(sgn * 1.2 + step * sgn * f, 0.5); c.stroke(); }
+    // torso with a team armband
+    const lean = mv ? f * 1.2 : 0;
+    c.fillStyle = fill; c.strokeStyle = '#14161d'; c.lineWidth = 1.2;
+    c.beginPath(); c.roundRect(-3.3 + lean * .3, -12 + bob, 6.6, 8, 2.4); c.fill(); c.stroke();
+    c.fillStyle = team.main; c.fillRect(-3.3 + lean * .3, -9 + bob, 6.6, 1.9);
+    // head
+    if (gear === 'bot') { c.fillStyle = '#c9ced8'; c.beginPath(); c.roundRect(-2.6 + lean, -17 + bob, 5.2, 5, 1); c.fill(); c.stroke(); c.fillStyle = trim; c.fillRect(-1.2 + lean + f * .8, -15.2 + bob, 2.4, 1.2); }
+    else { c.fillStyle = gear === 'claw' ? fill : '#d9b99a'; c.beginPath(); c.arc(lean, -14.6 + bob, 3, 0, 7); c.fill(); c.stroke(); c.fillStyle = trim; c.beginPath(); c.arc(lean, -15.4 + bob, 3, Math.PI, 0); c.fill(); }
+    // kit
+    const hx = f * 4.4 + lean * .3, hy = -8 + bob, swing = fight ? Math.sin(ph * 1.4) : p.act === 'brace' ? 0 : mv ? sw * .25 : 0;
+    c.strokeStyle = trim; c.fillStyle = trim; c.lineWidth = 1.6;
+    if (gear === 'shield' || p.act === 'brace' && gear !== 'rifle') {
+      c.fillStyle = trim; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.ellipse(f * (p.act === 'brace' ? 5.4 : 4.6), -8 + bob, 2.2, 4.6, 0, 0, 7); c.fill(); c.stroke();
+      if (gear !== 'shield') { c.strokeStyle = fill; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-f * 2, -9 + bob); c.lineTo(f * 9, -11 + bob); c.stroke(); }
+      else { c.strokeStyle = trim; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-f * 3, -8 + bob); c.lineTo(f * (fight ? 8 + swing * 3 : 7), -11 + bob - (fight ? swing * 2 : 0)); c.stroke(); }
+    } else if (gear === 'spear') {
+      c.beginPath(); c.moveTo(-f * 2.5, -4 + bob); c.lineTo(f * (fight ? 10 + swing * 4 : 8), -12 + bob - (fight ? swing * 1.5 : 0)); c.stroke();
+    } else if (gear === 'rifle') {
+      c.lineWidth = 2; c.beginPath(); c.moveTo(f * 1, hy); c.lineTo(f * 8, hy - (p.act === 'aim' || fight ? 1 : -1)); c.stroke();
+      if ((p.act === 'aim' || fight) && Math.sin(t * 9 + d.ph * 3) > .8) { c.fillStyle = '#ffe9a0'; c.beginPath(); c.arc(f * 10, hy - 1, 1.8, 0, 7); c.fill(); }
+    } else if (gear === 'blade') {
+      const a = fight ? -1.1 + swing * 1.1 : -.7; c.beginPath(); c.moveTo(hx, hy); c.lineTo(hx + f * Math.cos(a) * 6, hy + Math.sin(a) * 6); c.stroke();
+    } else if (gear === 'claw') {
+      const o = fight ? swing * 1.6 : 0; c.lineWidth = 1.3; c.beginPath(); c.moveTo(hx, hy - 1); c.lineTo(hx + f * 4, hy - 3 + o); c.moveTo(hx, hy + 1); c.lineTo(hx + f * 4, hy + 2 - o); c.stroke();
+    } else if (gear === 'bot') {
+      c.lineWidth = 2; c.beginPath(); c.moveTo(f * 1, hy); c.lineTo(f * 7, hy - (fight ? swing * 2 : 0)); c.stroke();
+    }
+    if (fight && Math.sin(ph * 1.4 + 1) > .93) { c.strokeStyle = '#fff3c4'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(f * 10, hy - 4); c.lineTo(f * 14, hy - 7); c.moveTo(f * 10, hy - 1); c.lineTo(f * 15, hy - 1); c.stroke(); }
+    c.restore();
+  }
   function drawSoldiers(c, pts, look, team, dir) {
     const [fill, trim, gear, size] = look, r = 5.5 * size;
     c.lineCap = 'round';
@@ -908,26 +1014,19 @@
       const team = TEAM[army.side];
       for (const d of army.dots) {
         const p = dotPos(tl, d, t);
+        p.d = d; p.side = army.side;
         if (t >= d.dieT) {
           const age = t - d.dieT; c.globalAlpha = lerp(.85, .4, clamp(age / 6, 0, 1));
-          c.fillStyle = team.dark; c.beginPath(); c.ellipse(p.x, p.y, 6, 3.4, d.ph, 0, 7); c.fill();
+          // a fallen soldier lies where he dropped
+          c.fillStyle = team.dark; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.roundRect(p.x - 7, p.y - 2.5, 11, 5, 2); c.fill(); c.stroke();
+          c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(p.x + 7, p.y, 2.8, 0, 7); c.fill(); c.stroke();
           if (age < .35) { c.globalAlpha = 1 - age / .35; c.fillStyle = '#fff'; c.beginPath(); c.arc(p.x, p.y, 5 + age * 14, 0, 7); c.fill(); }
         } else live[army.side].push(p);
       }
     }
     c.globalAlpha = 1;
-    for (const side of [0, 1]) {
-      const team = TEAM[side];
-      c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); for (const p of live[side]) { c.moveTo(p.x + 7.5, p.y + 3.5); c.arc(p.x + 2, p.y + 3.5, 5.5, 0, 7); } c.fill();
-      const look = tl.armies[side].look;
-      if (!look) {
-        c.fillStyle = team.main; c.strokeStyle = team.dark; c.lineWidth = 1.6;
-        c.beginPath(); for (const p of live[side]) { c.moveTo(p.x + 5.5, p.y); c.arc(p.x, p.y, 5.5, 0, 7); } c.fill(); c.stroke();
-        c.fillStyle = team.light; c.beginPath(); for (const p of live[side]) { c.moveTo(p.x, p.y - 1.5); c.arc(p.x - 1.5, p.y - 1.5, 1.8, 0, 7); } c.fill();
-        continue;
-      }
-      drawSoldiers(c, live[side], look, team, side ? -1 : 1);
-    }
+    const all = live[0].concat(live[1]).sort((a, b) => a.y - b.y);
+    for (const p of all) drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t);
     drawSupport(c, tl, t);
     // Ambient skirmish: tracers and sparks along the line while both armies still stand.
     if (t > INTRO && t < tl.tEnd && live[0].length && live[1].length) {
