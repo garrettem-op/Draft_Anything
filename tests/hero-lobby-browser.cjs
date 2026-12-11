@@ -51,6 +51,22 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    assert.ok(figures.count>=6&&figures.ink,name+': figures are drawn: '+JSON.stringify(figures));
    await page.locator('.hero-preview .hero-lock').click();
    assert.equal(await page.evaluate(()=>S.champ.roster.tk1?.id),fourth,name+': Lock in drafts the previewed character');
+   // The picker is the full-screen lobby: it covers the page, the team is listed beside the grid,
+   // Lock in moves on to the next open slot, and a team portrait switches the slot being picked.
+   const lobby=await page.evaluate(()=>{const box=document.querySelector('.picker.open.lobby')?.getBoundingClientRect();
+    const shell=document.querySelector('.picker.lobby .picker-list-shell').getBoundingClientRect();
+    return box&&{covers:box.left<=1&&box.top<=1&&box.right>=document.documentElement.clientWidth-1&&box.bottom>=innerHeight-1,box:[box.left,box.top,box.right,box.bottom,innerWidth,innerHeight],listInside:shell.bottom<=innerHeight+1&&shell.height>120,
+     slots:document.querySelectorAll('.picker.lobby .lobby-team.mine .lobby-slot').length,figures:document.querySelectorAll('.picker.lobby .lobby-team.mine canvas.hero-fig').length,
+     letters:[...document.querySelectorAll('.picker.lobby .az-letter')].filter(x=>x.getBoundingClientRect().bottom<=innerHeight).length};});
+   assert.ok(lobby&&lobby.covers&&lobby.listInside,name+': the lobby fills the screen and the grid scrolls inside it: '+JSON.stringify(lobby));
+   assert.equal(lobby.slots,await page.evaluate(()=>SPORTS.brawl.pos.length),name+': every team slot is listed in the lobby');
+   assert.ok(lobby.figures>=1,name+': the locked-in figure shows in the team list');
+   assert.equal(lobby.letters,26,name+': the whole A to Z rail is on screen');
+   assert.ok(await page.evaluate(()=>S.champ.sel&&S.champ.sel!=='tk1'),name+': Lock in moves to the next open slot');
+   await page.locator('.picker.lobby .lobby-team.mine .lobby-slot[data-slot="bn"]').click();
+   assert.equal(await page.evaluate(()=>S.champ.sel),'bn',name+': a team portrait switches the slot');
+   await page.locator('.picker.lobby .picker-head button[aria-label^="Close picker"]').click();
+   assert.equal(await page.locator('.picker.open.lobby').count(),0,name+': Done closes the lobby');
    // A second tap on the previewed figure drafts it too.
    await page.evaluate(()=>{S.champ.sel='tk2';render();});
    await tiles.nth(6).click();
@@ -86,6 +102,17 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    await page.evaluate(()=>document.querySelector('.field button[data-act="slot"]:not([disabled])').click());
    await page.locator('#camp-plist.hero-grid .cand').first().waitFor();
    assert.doesNotMatch(await page.locator('.picker').innerText(),NUMBERS);
+   assert.ok(await page.locator('.picker.open.lobby .lobby-team.mine .lobby-slot').count()>=5,name+': Campaign lists the team in the lobby');
+   assert.ok(await page.locator('.picker.open.lobby .lobby-team.theirs .lobby-slot').count()>=5,name+': Campaign lists the rival team in the lobby');
+   // The character guide opens above the lobby and can be closed.
+   await page.locator('#camp-plist.hero-grid .cand:not([disabled])').nth(3).click();
+   await page.locator('.hero-preview [data-act="camp-info"]').click();
+   await page.locator('.modal button[data-act="camp-info-close"]').click();
+   assert.equal(await page.locator('.modal').count(),0,name+': the guide closes over the lobby');
+   await page.locator('.hero-preview .hero-lock').click();
+   assert.equal(await page.evaluate(()=>Object.keys(S.campaign.roster).length),1,name+': Campaign Lock in drafts');
+   assert.equal(await page.locator('.picker.open.lobby').count(),1,name+': the lobby stays open for the next pick');
+   await page.evaluate(()=>{S.campaign.roster={};render();});
    await page.locator('[data-act="camp-close"]').first().click();
    const filled=await page.evaluate(()=>{
     const v=S.campaign,st=campaignStage(),taken=new Set(),limit=campaignLimit(v.sport,st.rule);

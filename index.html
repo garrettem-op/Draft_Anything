@@ -1242,6 +1242,73 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 .picker .needs { display: none; }
 .hero-preview-hint { margin: 0; padding: 4px 0; color: var(--muted); font-size: 13px; }
 .camp-exit-row { display: flex; margin: 0 0 10px; }
+
+/* The hero-select lobby as a full screen: team portraits down the sides, the pick in the centre. */
+.picker.open.lobby { --bg: #0b0c1c; --panel: #141834; --panel2: #1b2046; --ink: #ffffff; --muted: #9aa3c7; --line: #2b3163; --accent: #f2c81e; --accent-strong: #ffd84a; --accent-ink: #1b1b24;
+  position: fixed; inset: 0; left: 0; right: 0; top: 0; bottom: 0; z-index: 40; width: auto; height: auto; max-height: none; min-height: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none;
+  display: grid; grid-template-columns: minmax(190px, 250px) minmax(0, 1fr) minmax(190px, 250px); grid-template-rows: minmax(0, 1fr); gap: 14px;
+  padding: 14px max(14px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+  background: radial-gradient(ellipse at 50% -10%, #252a66 0, #0b0c1c 62%); color: var(--ink); overflow: hidden; }
+.picker.open.lobby:not(:has(.lobby-team.theirs)) { grid-template-columns: minmax(190px, 250px) minmax(0, 1fr); }
+html.draft-active .picker.open.lobby, .picker.open.lobby.camp-keyboard { height: auto; max-height: none; min-height: 0; }
+.picker:not(.lobby) .lobby-main { display: contents; }
+.picker.lobby .lobby-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; height: 100%; max-height: 100%; align-self: stretch; background: rgba(20, 24, 52, .82); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.picker.lobby .lobby-main .picker-head { background: none; border-bottom: 1px solid var(--line); }
+.picker.lobby .lobby-main .picker-head .h { color: var(--ink); }
+.picker.lobby .lobby-main .picker-tools input { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+.picker.lobby .lobby-main .btn { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+.picker.lobby .lobby-main .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.picker.lobby .lobby-main .picker-current.hero-preview { min-height: 150px; padding: 12px 18px; gap: 18px; background: none; border-bottom: 1px solid var(--line); }
+.picker.lobby .lobby-main .hero-preview .hero-stage { width: 136px; height: 136px; }
+.picker.lobby .lobby-main .hero-preview .who small:first-child { text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: #7f8cff; font-size: 12px; }
+.picker.lobby .lobby-main .hero-preview .who b { font-size: 28px; line-height: 1.1; color: var(--ink); }
+.picker.lobby .lobby-main .hero-preview .who small { font-size: 14px; color: var(--muted); }
+.picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 17px; padding: 12px 20px; }
+.picker.lobby .lobby-main .hero-grid .cand .who b { color: var(--muted); }
+.picker.lobby .lobby-main .hero-grid .cand.sel .who b { color: #fff; }
+.picker.lobby .lobby-main .hero-grid .cand:not([disabled]):hover { background: rgba(255,255,255,.06); }
+.picker.lobby .lobby-main .az-letter { color: var(--accent-strong); }
+.lobby-team { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.lobby-team-name { margin: 0 0 8px; font: 800 20px var(--f-display, system-ui); letter-spacing: .02em; color: #4da3ff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lobby-team.theirs .lobby-team-name { color: #ff5a4d; text-align: right; }
+.lobby-slots { display: flex; flex-direction: column; gap: 6px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px; }
+.lobby-slot { display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; padding: 5px 8px; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--ink); text-align: left; font: inherit; }
+button.lobby-slot { cursor: pointer; }
+.lobby-team.theirs .lobby-slot { justify-content: flex-end; text-align: right; }
+.lobby-slot.active { background: rgba(120, 132, 255, .16); border-color: #7f8cff; box-shadow: 0 0 14px rgba(110, 124, 255, .35); }
+.lobby-slot[disabled] { opacity: .45; }
+.lobby-hex { flex: none; width: 58px; height: 64px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(#3f7fe0, #12406e); display: grid; place-items: center; }
+.lobby-team.theirs .lobby-hex { background: linear-gradient(#e0594a, #661a12); }
+.lobby-hex .lobby-fig, .lobby-hex > i { width: 52px; height: 58px; clip-path: inherit; background: #20254f; display: grid; place-items: center; font-style: normal; font-weight: 800; color: #5d66b0; font-size: 18px; }
+.lobby-hex .lobby-fig .hero-fig { width: 50px; height: 50px; }
+.lobby-who { display: grid; gap: 1px; min-width: 0; }
+.lobby-who small { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.lobby-who b { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lobby-slot:not(.filled) .lobby-who b { color: var(--muted); font-weight: 600; }
+.picker.open.lobby ~ .sheet-backdrop { display: none; }
+@media (max-width: 899px) {
+  /* Phone: the teams become two rows of portraits across the top. */
+  .picker.open.lobby, .picker.open.lobby:not(:has(.lobby-team.theirs)) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); gap: 6px; padding: max(8px, env(safe-area-inset-top)) 8px max(6px, env(safe-area-inset-bottom)); }
+  .picker.open.lobby:not(:has(.lobby-team.theirs)) { grid-template-rows: auto minmax(0, 1fr); }
+  .picker.open.lobby .lobby-team.mine { order: 0; } .picker.open.lobby .lobby-team.theirs { order: 1; } .picker.open.lobby .picker:not(.lobby) .lobby-main { display: contents; }
+.picker.lobby .lobby-main { order: 2; }
+  .lobby-team { flex-direction: row; align-items: center; gap: 6px; }
+  .lobby-team-name { flex: none; margin: 0; width: 52px; font-size: 11px; white-space: normal; line-height: 1.1; text-align: left !important; }
+  .lobby-slots { flex-direction: row; overflow-x: auto; overflow-y: hidden; gap: 2px; padding: 0; scrollbar-width: none; }
+  .lobby-slot, .lobby-team.theirs .lobby-slot { flex: none; flex-direction: column; width: 56px; gap: 1px; padding: 3px 1px; text-align: center; justify-content: flex-start; }
+  .lobby-team.theirs .lobby-slot { flex-direction: column-reverse; }
+  .lobby-hex { width: 44px; height: 49px; } .lobby-hex .lobby-fig, .lobby-hex > i { width: 39px; height: 44px; font-size: 13px; } .lobby-hex .lobby-fig .hero-fig { width: 38px; height: 38px; }
+  .lobby-who small { display: none; } .lobby-who b { font-size: 9.5px; font-weight: 600; max-width: 54px; }
+  .lobby-team.theirs .lobby-hex { width: 34px; height: 38px; } .lobby-team.theirs .lobby-hex .lobby-fig, .lobby-team.theirs .lobby-hex > i { width: 30px; height: 34px; } .lobby-team.theirs .lobby-hex .lobby-fig .hero-fig { width: 29px; height: 29px; }
+  .picker.lobby .lobby-main .picker-current.hero-preview { min-height: 96px; padding: 8px 10px; gap: 10px; }
+  .picker.lobby .lobby-main .hero-preview .who b { overflow-wrap: normal; word-break: normal; }
+  .picker.lobby .lobby-main .hero-preview .info-button { flex-basis: 34px; width: 34px; min-width: 34px; height: 34px; }
+  .picker.lobby .lobby-main .hero-preview .hero-stage { width: 84px; height: 84px; }
+  .picker.lobby .lobby-main .hero-preview .who b { font-size: 19px; }
+  .picker.lobby .lobby-main .hero-preview .who small { font-size: 12px; }
+  .picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 15px; padding: 10px 14px; }
+  .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
+}
 </style>
 </head>
 <body>
@@ -4846,6 +4913,20 @@ function renderDealPopup() {
 function pickerIndexHTML(listId) {
   return `<div class="az-index" role="group" aria-label="Jump to a character by first letter" data-az-list="${listId}">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(letter=>`<button type="button" class="az-letter" data-az-letter="${letter}" aria-label="Jump to ${letter}">${letter}</button>`).join('')}</div>`;
 }
+// One team's column in the hero-select lobby: a portrait, the role and the name for every roster spot.
+// For your own team each spot is the game's ordinary slot button, so tapping it chooses what to fill next.
+function lobbyTeamHTML(sportKey, roster, o = {}) {
+  const sp = SPORTS[sportKey];
+  const spots = sp.pos.filter(p => !o.slots || o.slots.has(p.id));
+  const rows = spots.map(p => {
+    const c = roster?.[p.id];
+    const hex = `<span class="lobby-hex">${c ? heroFigure(c, { cls: 'lobby-fig' }) || '<i>' + esc(p.ab) + '</i>' : '<i>?</i>'}</span>`;
+    const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
+    if (o.theirs) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="slot" data-slot="${esc(p.id)}" ${o.readOnly ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+  }).join('');
+  return `<div class="lobby-team ${o.theirs ? 'theirs' : 'mine'}"><h4 class="lobby-team-name">${esc(o.name || (o.theirs ? 'Opponent' : 'Your team'))}</h4><div class="lobby-slots">${rows}</div></div>`;
+}
 function pickerCurrentHTML(candidate, position, lobby) {
   // The hero-select preview: the character tapped in the grid, or the one already in this slot.
   const preview = lobby && window.DA_HERO_LOBBY ? DA_HERO_LOBBY.previewHTML({ ...lobby, slot: position.id, slotName: position.nm, current: candidate || null }) : '';
@@ -4858,12 +4939,15 @@ function pickerHTML(o) {
   const sp = SPORTS[o.sportKey];
   if (!o.sel) return '';
   const pos = sp.pos.find(p => p.id === o.sel);
-  return `<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
+  // Head-to-Head keeps the sheet (its pick clock must stay in view); everywhere else this is the full-screen lobby.
+  return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName }) : ''}
+    <div class="lobby-main"><div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
-    <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${getCands(o.poolId).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
     ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly})}
-    <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div>`;
+    <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${getCands(o.poolId).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
+    <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div></div>
+    ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName }) : ''}`;
 }
 function plistHTML(o) {
   const sp = SPORTS[o.sportKey], pos = sp.pos.find(p => p.id === o.sel);
@@ -4893,7 +4977,7 @@ function renderChampDraft() {
     <p class="note">${selectedHandCharacter ? 'Tap any open position on the field. Your pick is only final once placed.' : full ? 'Ready to simulate your championship.' : 'Your three cards are ready in the selection popup.'}</p>
     ${selectedHandCharacter ? '<button class="btn" data-act="hand-reselect">Change character</button>' : ''}
   </div>` : c.sel
-    ? `<div class="panel picker open">${pickerHTML({ sportKey: c.sport, poolId: c.poolId, sel: c.sel, roster: c.roster, taken: champTaken(), showRatings: c.showRatings, query: c.query, canRemove: !!c.roster[c.sel], closeAct: 'c-close', pickAct: 'c-pick' })}</div><div class="sheet-backdrop open" data-act="c-close"></div>`
+    ? `<div class="panel picker open lobby">${pickerHTML({ lobby: true, sportKey: c.sport, poolId: c.poolId, sel: c.sel, roster: c.roster, teamName: c.teamName, taken: champTaken(), showRatings: c.showRatings, query: c.query, canRemove: !!c.roster[c.sel], closeAct: 'c-close', pickAct: 'c-pick' })}</div><div class="sheet-backdrop open" data-act="c-close"></div>`
     : `<div class="panel" style="padding:14px"><b>${full?'Roster ready':'Build your lineup on the field'}</b><p class="note" style="margin:7px 0">${filled}/${sp.pos.length} selected. Tap a field position to draft or replace; hold a filled position to drag and swap.</p>${full?'':`<button class="linkish" data-act="c-random">Fill the rest at random</button>`}</div>`;
   return `<div class="board-head"><div class="title"><span class="eyebrow">${handMode() ? 'Dealt Hand' : 'Championship · fan-cast'} · ${esc(sp.name)} · ${esc(pool ? pool.short || pool.name : '')}</span><h2 class="h">${esc(c.teamName || (handMode() ? suggestedTeamName(c.poolId) : 'Your team'))}</h2></div>
       <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}` : ""}
@@ -6314,7 +6398,7 @@ document.addEventListener('click', e => {
       campaignSnakeOpponent(v,campaignStage());
       v.validationOpen=false;if(campaignQualified())v.validation='';v.query='';
       const remaining=campaignSlots(v.sport,campaignStage().rule).find(p=>!v.roster[p.id]);
-      v.selected=window.innerWidth<900?null:remaining?.id||null;
+      v.selected=remaining?.id||null;
       break;
     }
     case 'camp-random': {
@@ -6411,7 +6495,7 @@ document.addEventListener('click', e => {
       else { h.sel = t.dataset.slot; h.query = ''; }
       break;
     case 'c-close': c.sel = null; break;
-    case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = window.innerWidth < 900 ? null : nextEmpty(c.sport, c.roster, c.sel); break; }
+    case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
     case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = getCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
     case 'c-surge-close': c.surgeDialog=null;c.surgeReveal=null;break;
