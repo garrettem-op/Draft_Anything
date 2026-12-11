@@ -327,14 +327,14 @@ function attach(teams,fighters,log){
     r.triggers++;if(!r.firstRound)r.firstRound=round;r.lastRound=round;
     if(r.timeline.length<12)r.timeline.push({round,effect,amount});
     // The trace gets the first trigger of each kind and every rescue; totals are in the report.
-    if(!g.seen.has(effect)||effect==='save'){g.seen.add(effect);log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,...extra});}
+    if(!g.seen.has(effect)||effect==='save'){g.seen.add(effect);log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...extra});}
   }
   function join(f,round=0){
     const g=gearOf(f);
     if(!g||g.record.fought)return;
     g.record.fought=true;
     if(g.item.effect.ward)g.ward=Math.round(f.maxHp*g.item.effect.ward.share);
-    log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0});
+    log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0,hp:f.hp});
   }
   for(const team of fighters)for(const f of team)join(f,0);
   // Start of a round: what the item costs its holder.
