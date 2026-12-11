@@ -57,7 +57,8 @@ const server=http.createServer((req,res)=>{
   await page.locator('.da-theater').waitFor({state:'detached',timeout:5000});
   // The report under the battle is the report as it was before the viewer: only the watch button is new.
   const same=await page.evaluate(()=>{
-   const read=()=>document.querySelector('.da-results-screen').innerHTML;
+   // (Figure canvases are marked once painted; that marker is not report content.)
+   const read=()=>document.querySelector('.da-results-screen').innerHTML.replace(/ data-(done|watch)="1"/g,'');
    const withButton=read(),button=DA_BATTLE_THEATER.button;
    DA_BATTLE_THEATER.button=()=>'';render();
    const plain=read();

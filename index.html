@@ -1210,6 +1210,38 @@ html.draft-active.h2h-scrollable .field-wrap .node,
 html.draft-active.h2h-scrollable .field-wrap .side-node{
   touch-action:pan-y;
 }
+
+/* Hero-select lobby: a grid of stand-in figures, a large preview, Lock in. No character numbers. */
+.av-fig { padding: 0; overflow: hidden; }
+.hero-fig { display: block; width: 100%; height: 100%; }
+.disc-fig { background: none !important; border: 0 !important; border-radius: 0 !important; }
+.disc-fig .hero-fig { position: absolute; width: 132%; height: 132%; left: -16%; top: -20%; }
+.trading-card .tc-figure { position: absolute; inset: 0; width: auto; height: auto; display: grid; place-items: center; overflow: hidden; }
+.trading-card .tc-figure .hero-fig { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: auto; height: 100%; aspect-ratio: 1; filter: drop-shadow(0 4px 4px rgba(0,0,0,.3)); }
+.picker-list-shell .plist.hero-grid { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px 2px; grid-auto-rows: max-content; align-content: start; justify-items: center; }
+.hero-grid .talent-entry { display: contents; }
+.hero-grid .talent-entry[hidden] { display: none; }
+.hero-grid .talent-entry .info-button { display: none; }
+.hero-grid .cand, .picker .hero-grid .cand { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: start; gap: 2px; width: 100%; min-height: 92px; padding: 4px 1px; border-radius: 10px; text-align: center; }
+.hero-grid .cand .av, .picker .hero-grid .cand .av { width: 60px; height: 66px; border: 0; border-radius: 0; padding: 0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(#5a63b8, #2a2f70); display: grid; place-items: center; }
+.hero-grid .cand .av .hero-fig { width: 54px; height: 54px; }
+.hero-grid .cand .who { display: block; min-width: 0; max-width: 100%; }
+.hero-grid .cand .who b, .picker .hero-grid .cand .who b { display: block; font-size: 11px; line-height: 1.15; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-grid .cand .who small, .hero-grid .cand .sig { display: none; }
+.hero-grid .cand .meta { font-size: 9px; line-height: 1.1; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hero-grid .cand .meta:empty { display: none; }
+.hero-grid .cand[disabled] { opacity: .38; }
+.hero-grid .cand.sel .av { background: linear-gradient(#fff, var(--accent)); }
+.hero-grid .cand.sel .who b { color: var(--accent-strong); font-weight: 800; }
+.hero-grid .empty-state { grid-column: 1 / -1; }
+.picker-current.hero-preview { min-height: 84px; }
+.hero-preview .hero-stage { flex: none; width: 76px; height: 76px; display: block; }
+.hero-preview .who b { font-size: 17px; }
+.hero-preview-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+.hero-preview .hero-lock { font-weight: 800; padding: 10px 14px; }
+.picker .needs { display: none; }
+.hero-preview-hint { margin: 0; padding: 4px 0; color: var(--muted); font-size: 13px; }
+.camp-exit-row { display: flex; margin: 0 0 10px; }
 </style>
 </head>
 <body>
@@ -1247,7 +1279,14 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 <script src="data/brawl-combat.js?v=20261211-reinforcement"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261209-motaro"></script>
-<script src="data/campaign.js?v=20261208-mortal-kombat"></script>
+<script src="data/campaign.js?v=20261211-lobby"></script>
+<!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
+<script src="battle-viewer/looks.js?v=20261211c"></script>
+<script src="battle-viewer/avatars.js?v=20261211c"></script>
+<script src="battle-viewer/effects.js?v=20261211c"></script>
+<script src="battle-viewer/viewer.js?v=20261211c"></script>
+<script src="battle-viewer/record.js?v=20261211c"></script>
+<script src="battle-viewer/lobby.js?v=20261211c"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js"></script>
@@ -4311,7 +4350,11 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDaily
 
 // ----- Shared render bits -----
 function characterImage(c) { return (window.DA_CHARACTER_IMAGES && c && window.DA_CHARACTER_IMAGES[c.id]) || ''; }
+// Every character portrait in the game is its stand-in toy figure (battle-viewer/avatars.js).
+function heroFigure(c, o) { return window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready() ? DA_HERO_LOBBY.hex(c, o) : ''; }
 function avatar(c, cls = 'av') {
+  const figure = heroFigure(c, { cls: cls + ' av-fig' });
+  if (figure) return figure;
   const src = characterImage(c);
   if (src) return `<span class="${cls} av-img"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" draggable="false"></span>`;
   return `<span class="${cls}">${tokenSVG(c)}</span>`;
@@ -4338,7 +4381,7 @@ function renderField(sportKey, roster, o = {}) {
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
     const gr = '';
-    const disc = c ? `<span class="disc">${tokenSVG(c, { team: true })}</span>` : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" style="left:${p.x}%;top:${p.y}%" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}${c ? `<span class="tag"><b>${p.ab}</b> <span class="nm">${esc(c.n)}</span></span>` : ''}${gr}</button>`;
   };
   const side = p => {
@@ -4346,7 +4389,7 @@ function renderField(sportKey, roster, o = {}) {
     const cls = ['side-node', c ? 'filled' : '', o.sel === p.id ? 'active' : '', o.invalidSlots?.has(p.id) ? 'invalid' : '', o.forced === p.id || (o.targets && !c) ? 'forced' : '', o.variantSlots?.has(p.id) ? 'variant-ready' : '', o.variantShakeSlot===p.id?'campaign-surge-shake':''].join(' ');
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
-    const disc = c ? `<span class="disc">${tokenSVG(c, { team: true })}</span>` : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c?': '+esc(c.n):' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}<span class="lbl"><small>${esc(p.nm)}${p.id === 'mb2' ? ' · subs for libero' : p.bench ? ' · lifts the whole squad' : ''}</small><b>${c ? esc(c.n) : 'Open'}</b></span></button>`;
   };
   const sides=sp.pos.filter(p=>p.side);
@@ -4712,6 +4755,8 @@ const HAND_CARD_PORTRAITS = {
   "games|Mario": `<svg viewBox="0 0 160 155"><path d="M38 66q-6-51 44-52 45 0 47 52z" fill="#bd2b26" stroke="#66201e" stroke-width="4"/><path d="M27 66q52-18 106 0v15H27z" fill="#d6362c" stroke="#72271d" stroke-width="3"/><circle cx="82" cy="39" r="15" fill="#f8eddb"/><text x="82" y="46" font-size="20" font-weight="bold" fill="#d63428" text-anchor="middle">M</text><ellipse cx="81" cy="98" rx="43" ry="38" fill="#e9ad7c"/><ellipse cx="112" cy="101" rx="21" ry="17" fill="#e8a775"/><path d="M56 112q15-15 27 0 16-15 30 0-18 19-30 4-14 15-27-4" fill="#42281e"/><ellipse cx="66" cy="87" rx="6" ry="11" fill="#fff"/><ellipse cx="96" cy="87" rx="6" ry="11" fill="#fff"/><circle cx="68" cy="88" r="3"/><circle cx="94" cy="88" r="3"/><path d="M44 134h72l15 21H29z" fill="#2763ab"/><circle cx="62" cy="148" r="5" fill="#eccb57"/><circle cx="100" cy="148" r="5" fill="#eccb57"/></svg>`
 };
 function handCardIllustration(x) {
+  const figure = heroFigure(x, { cls: 'tc-illustration tc-figure', px: 240 });
+  if (figure) return figure;
   const src = characterImage(x);
   if (src) return '<span class="tc-illustration" aria-hidden="true"><img src="' + esc(src) + '" alt="" decoding="async" draggable="false"></span>';
   const illustration = HAND_CARD_PORTRAITS[x.pool + '|' + x.n];
@@ -4801,7 +4846,10 @@ function renderDealPopup() {
 function pickerIndexHTML(listId) {
   return `<div class="az-index" role="group" aria-label="Jump to a character by first letter" data-az-list="${listId}">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(letter=>`<button type="button" class="az-letter" data-az-letter="${letter}" aria-label="Jump to ${letter}">${letter}</button>`).join('')}</div>`;
 }
-function pickerCurrentHTML(candidate, position) {
+function pickerCurrentHTML(candidate, position, lobby) {
+  // The hero-select preview: the character tapped in the grid, or the one already in this slot.
+  const preview = lobby && window.DA_HERO_LOBBY ? DA_HERO_LOBBY.previewHTML({ ...lobby, slot: position.id, slotName: position.nm, current: candidate || null }) : '';
+  if (preview) return preview;
   if (!candidate) return '';
   return `<div class="picker-current" aria-label="Currently assigned character">${avatar(candidate)}<span class="who"><small>Currently at ${esc(position.nm)}</small><b>${esc(candidate.n)}</b></span><span class="note">Selected</span></div>`;
 }
@@ -4814,8 +4862,8 @@ function pickerHTML(o) {
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
     <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${getCands(o.poolId).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
-    ${pickerCurrentHTML(o.roster?.[o.sel],pos)}
-    <div class="picker-list-shell"><div class="plist" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div>`;
+    ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly})}
+    <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div>`;
 }
 function plistHTML(o) {
   const sp = SPORTS[o.sportKey], pos = sp.pos.find(p => p.id === o.sel);
@@ -4826,7 +4874,7 @@ function plistHTML(o) {
   return list.map(c => {
     const t = o.taken.get(c.id);
     const meta = t ? `<span class="muted">${esc(t)}</span>` : '';
-    return `<button class="cand" data-act="${o.pickAct}" data-cid="${esc(c.id)}" ${t || o.readOnly ? 'disabled' : ''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span><span class="meta">${meta}</span></button>`;
+    return `<button class="cand" data-act="${o.pickAct}" data-cid="${esc(c.id)}" ${t || (o.readOnly && !(window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready())) ? 'disabled' : ''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span><span class="meta">${meta}</span></button>`;
   }).join('');
 }
 function champTaken() {
@@ -5789,7 +5837,8 @@ function jumpTalentPoolLetter(listId, labelId, letter) {
   if (!entries.length) return;
   const nameOf = el => (el.querySelector('.who b')?.textContent || '').trim().toUpperCase();
   const target = entries.find(el => nameOf(el).charAt(0) >= letter) || entries[entries.length - 1];
-  const row = target.closest('.talent-entry') || target.closest('.row') || target;
+  // In the figure grid the entry wrapper has no box of its own, so measure the tile.
+  const row = target.closest('.hero-grid') ? target : target.closest('.talent-entry') || target.closest('.row') || target;
   list.scrollTop += row.getBoundingClientRect().top - list.getBoundingClientRect().top;
   const label = labelId && document.getElementById(labelId);
   if (label) label.textContent = letter;
@@ -6502,11 +6551,6 @@ function handleJoinLink() {
 
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
-<script src="battle-viewer/looks.js?v=20261211b"></script>
-<script src="battle-viewer/avatars.js?v=20261211b"></script>
-<script src="battle-viewer/effects.js?v=20261211b"></script>
-<script src="battle-viewer/viewer.js?v=20261211b"></script>
-<script src="battle-viewer/record.js?v=20261211b"></script>
-<script src="battle-viewer/ingame.js?v=20261211b"></script>
+<script src="battle-viewer/ingame.js?v=20261211c"></script>
 </body>
 </html>
