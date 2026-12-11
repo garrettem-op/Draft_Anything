@@ -5,6 +5,8 @@ const { loadApp } = require('./helpers/option-c-app-harness.cjs');
 const { record } = require('../battle-viewer/record.js');
 const viewer = require('../battle-viewer/viewer.js');
 const effects = require('../battle-viewer/effects.js');
+const avatars = require('../battle-viewer/avatars.js');
+const { describe } = require('../battle-viewer/record.js');
 
 const app = loadApp();
 const env = app.run('({playGame,teamScore,rngFrom,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage})');
@@ -118,4 +120,28 @@ test('every attack in a recorded battle resolves to a known animation', () => {
     for (const e of tl.events) if (e.A && e.T) { assert.ok(known.has(e.style) && e.color && e.impact, e.move + ' -> ' + e.style); seen.add(e.style); }
   }
   assert.ok(seen.size >= 10, 'a spread of animations appears across ordinary battles: ' + [...seen].join(','));
+});
+
+test('every roster character gets a drawable stand-in figure, and famous ones look the part', () => {
+  const game = app.run('({characterAbilityTags,kitFor,jerseyNum})');
+  const all = app.run(`[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()]`);
+  assert.ok(all.length > 1000);
+  // A canvas stand-in that accepts any call, so draw() runs end to end in Node.
+  const ctx = new Proxy({}, { get: (t, k) => k in t ? t[k] : (() => ({ addColorStop() {} })), set: (t, k, v) => { t[k] = v; return true; } });
+  const hexish = v => typeof v === 'string' && /^(#[0-9a-f]{6}|rgb\()/i.test(v);
+  for (const c of all) {
+    const s = avatars.spec(describe(game, c));
+    assert.ok(['human', 'creature', 'robot'].includes(s.species), c.id);
+    assert.ok(hexish(s.skin) && hexish(s.outfit), c.id + ' colours');
+    assert.ok(s.bulk > .5 && s.bulk < 2 && s.height > .5 && s.height < 1.5, c.id + ' proportions');
+    avatars.draw(ctx, s, 0, 0, 100); avatars.draw(ctx, s, 0, 0, 40, { bust: true });
+  }
+  const look = id => avatars.spec(describe(game, all.find(c => c.id === id)));
+  const hulk = look('mcu:hulk'), yoda = look('starwars:yoda'), jordan = look('nba:michael-jordan');
+  assert.equal(hulk.skin, '#5fae3e'); assert.ok(hulk.bulk > 1.4); assert.equal(hulk.face, 'angry');
+  assert.ok(yoda.height < .8); assert.equal(yoda.prop, 'saber');
+  assert.ok(jordan.number !== '' && jordan.prop === 'ball');
+  for (const id of Object.keys(avatars.LOOKS)) assert.ok(all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  // The same character always gets the same figure.
+  assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
 });

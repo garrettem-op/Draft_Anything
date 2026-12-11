@@ -17,6 +17,7 @@
   ];
   const SLOTS = { tk1: [.385, .33], tk2: [.385, .67], d1: [.25, .17], d2: [.2, .5], d3: [.25, .83], reserve: [.3, .5], reinforcement: [.31, .5], commander: [.29, .41], troops: [.33, .6] };
   const FLY = ['natural-flight', 'powered-flight', 'self-flight'];
+  const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
 
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -52,6 +53,8 @@
         ...f, key: side + '|' + f.id, side, home: slotPos(f.slot === 'reserve' ? f.role : f.slot, side),
         giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
         r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
+        figure: f.look && AV ? AV.spec(f.look) : null,
+        figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
         enterT: f.role === 'hero' ? 0 : Infinity, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [],
       };
       fighters.push(o); byKey.set(o.key, o);
@@ -315,6 +318,9 @@
     c.fillStyle = bg; c.beginPath(); c.roundRect(x - w / 2, y - h / 2, w, h, h / 2); c.fill();
     c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = fg; c.fillText(s, x, y + 1);
   }
+  // A knocked-out figure is the same figure in greys. (Recolouring the spec is far cheaper than a canvas filter on every frame.)
+  const grey = v => { if (typeof v !== 'string' || !/^#[0-9a-f]{6}$/i.test(v)) return v; const n = parseInt(v.slice(1), 16), l = Math.round((((n >> 16) & 255) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11) * .7 + 20).toString(16).padStart(2, '0'); return '#' + l + l + l; };
+  function greyed(spec) { const o = {}; for (const k in spec) o[k] = Array.isArray(spec[k]) ? spec[k].map(grey) : grey(spec[k]); o.aura = null; return o; }
   const initials = name => name.replace(/[^A-Za-z0-9 ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || '?';
   const poolHue = pool => Math.floor(hash([...pool].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7)) * 360);
 
@@ -333,10 +339,23 @@
       c.fillStyle = team.dark; c.strokeStyle = team.main; c.lineWidth = 4;
       c.beginPath(); c.moveTo(p.x, y - r); c.lineTo(p.x + r, y); c.lineTo(p.x, y + r); c.lineTo(p.x - r, y); c.closePath(); c.fill(); c.stroke();
       text(c, '⚔', p.x, y + 1, r, '#fff', { stroke: false });
+    } else if (f.figure) {
+      // Stand-in figure: a whole toy figure standing on a ring in its team's colour. A knocked-out figure tips over and greys out.
+      const H = Math.max(86, r * 3.1), tip = dead ? clamp(since / .45, 0, 1) : 0;
+      if (!dead) {
+        c.lineWidth = f.role === 'commander' ? 5 : 3.5; c.strokeStyle = team.main; c.fillStyle = team.dark; c.globalAlpha *= .9;
+        c.beginPath(); c.ellipse(p.x, p.y + H * .46, r * 1.05, r * .4, 0, 0, 7); c.fill(); c.stroke();
+        if (f.role === 'commander') { c.strokeStyle = '#ffd766'; c.lineWidth = 2; c.beginPath(); c.ellipse(p.x, p.y + H * .46, r * 1.05 + 6, r * .4 + 4, 0, 0, 7); c.stroke(); }
+        c.globalAlpha = p.alpha;
+      }
+      c.save(); c.translate(p.x, y + tip * H * .3); c.rotate(tip * (f.side ? -1 : 1) * 1.45); if (f.side) c.scale(-1, 1);
+      AV.draw(c, dead ? f.figureOut : f.figure, 0, 0, H); c.restore();
+      if (flash) { c.save(); c.globalAlpha = flash * .55; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(p.x, y, r * 1.1, H * .5, 0, 0, 7); c.fill(); c.restore(); flash = 0; }
     } else {
       c.beginPath(); c.arc(p.x, y, r, 0, 7);
       const img = images && images.get(f.key);
       if (img && img.complete && img.naturalWidth) { c.save(); c.clip(); c.fillStyle = '#ddd'; c.fill(); c.drawImage(img, p.x - r, y - r, r * 2, r * 2); c.restore(); }
+      else if (f.figure) { /* drawn below as a standing figure */ }
       else {
         const g = c.createRadialGradient(p.x - r * .35, y - r * .4, r * .1, p.x, y, r);
         const hue = poolHue(f.pool); g.addColorStop(0, 'hsl(' + hue + ' 45% 62%)'); g.addColorStop(1, 'hsl(' + hue + ' 50% 26%)');
@@ -348,16 +367,18 @@
       if (f.flyer && !dead) { c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 3; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(p.x + s * r * .9, y - r * .2); c.quadraticCurveTo(p.x + s * r * 1.9, y - r * .9, p.x + s * r * 1.5, y + r * .15); c.stroke(); } }
     }
     if (flash) { c.globalAlpha = flash * .8; c.fillStyle = '#fff'; c.beginPath(); c.arc(p.x, y, r, 0, 7); c.fill(); c.globalAlpha = 1; }
-    if (dead) {
+    const fig = f.role !== 'troops' && f.figure, top = fig ? Math.max(86, r * 3.1) * .52 : r;
+    if (dead && fig) { /* the fallen figure says it */ }
+    else if (dead) {
       c.globalAlpha = 1; c.strokeStyle = '#ff3b30'; c.lineWidth = 6; c.lineCap = 'round'; const k = r * .55;
       c.beginPath(); c.moveTo(p.x - k, y - k); c.lineTo(p.x + k, y + k); c.moveTo(p.x + k, y - k); c.lineTo(p.x - k, y + k); c.stroke();
     } else {
-      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - r - 15, frac = clamp(hp / f.maxHp, 0, 1);
+      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13, frac = clamp(hp / f.maxHp, 0, 1);
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
       c.fillStyle = frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
     }
     c.globalAlpha = dead ? .6 : 1;
-    text(c, f.name, p.x, y + r + 14, 15, dead ? '#bbb' : '#fff', { weight: 700 });
+    text(c, f.name, p.x, (fig ? p.y + Math.max(86, r * 3.1) * .6 : y + r) + 14, 15, dead ? '#bbb' : '#fff', { weight: 700 });
     c.restore();
     return { x: p.x, y };
   }

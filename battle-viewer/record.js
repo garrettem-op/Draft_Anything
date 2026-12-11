@@ -23,6 +23,13 @@
     }));
   }
 
+  // The roster facts a stand-in figure is drawn from (see avatars.js). Plain data, no art.
+  function describe(app, c) {
+    return { id: c.id, n: c.n, e: c.e || '', t: c.t || '', pool: c.pool, g: c.g || [], taxonomy: c.taxonomy || [], archetype: c.archetype || null, a: c.a,
+      tags: app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
+      kit: c.pool === 'nba' && app.kitFor ? app.kitFor(c) : null, number: c.pool === 'nba' && app.jerseyNum ? app.jerseyNum(c) : '' };
+  }
+
   /* app: the game's own functions and data ({playGame, teamScore, rngFrom, armyCatalog,
    *      DA_ARMY_BATTLE, DA_BRAWL_COMBAT, characterAbilityTags, characterImage}).
    * setup: {rosters:[{tk1,tk2,d1,d2,d3,bn,cmd}, ...], names:[a,b], armyIds:[a,b]|null,
@@ -86,6 +93,7 @@
           pool: c ? c.pool : 'army', size: c ? c.a[3] : 50,
           tags: c && app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
           image: c && app.characterImage ? app.characterImage(c) : '',
+          look: c ? describe(app, c) : null,
         };
       });
       const cmd = team.rows.find(r => r.pos.coach && r.cand);
@@ -109,7 +117,7 @@
     };
   }
 
-  const api = { record, snapshot };
+  const api = { record, snapshot, describe };
   if (root) root.DA_BATTLE_RECORDER = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

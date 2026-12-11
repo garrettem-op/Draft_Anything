@@ -1,7 +1,7 @@
 # Battle Viewer (prototype)
 
-A 2D top-down spectator view for Battle Royale: open `battle-viewer/` next to the game, set up two
-sides (five fighters, a reinforcement, a commander and optionally an army each), and watch the fight.
+A 2D top-down spectator view for Battle Royale: open `battle-viewer/` next to the game, draft two
+sides in the lobby (five fighters, a reinforcement, a commander and optionally an army each), and watch the fight.
 
 **The engine decides everything.** The page loads the real game in a hidden frame and plays one
 battle through `playGame`, with the combat engine's own debug trace switched on and the army
@@ -14,9 +14,10 @@ pacing are staging only.
 | `record.js` | Runs one battle through the game and returns a plain-data replay. Wraps two engine entry points for the length of the call, then restores them. No engine file is edited. |
 | `viewer.js` | Turns a replay into a timeline (`build`) and draws it on a canvas (`create`). Every frame is a pure function of time, so scrubbing works. |
 | `effects.js` | Attack animations. Picks a look from the move's name, damage type and attacker (about 30 families: lightning, flame, eye beams, sabers, spells, telekinetic grip, swarms, sky pillars and so on) and draws it. |
-| `index.html` | Setup form, playback controls, box score, and a shareable link (sides + armies + field + seed). |
+| `avatars.js` | Stand-in figures. Builds a small toy-style caricature for any character from plain roster data (pool, groups, colour tags, ability tags, attributes, emoji) plus a table of hand-written looks for famous faces, and draws it. These are original stand-ins, not likenesses: the Hulk is a big green angry figure in purple shorts. |
+| `index.html` | Draft lobby (team slots down each side, a large preview with stats and slot fit, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
 
-What is shown: heroes as large tokens (giants larger, flyers hovering, teleporters blinking), each
+What is shown: heroes as standing toy figures on a ring in their team's colour (giants larger, flyers hovering, teleporters blinking), each
 hero's company as ranked soldiers that fall as the engine reports casualties and fall back to the
 reinforcement or commander when their hero goes down, signature moves animated by what they are (see `effects.js`), knockouts, reinforcement and commander entries, and leaderless
 troops fighting on.
@@ -24,7 +25,8 @@ troops fighting on.
 Known limits of the prototype:
 
 - Base forms only; variants and surges are not selectable.
-- Only five characters have portraits, so most tokens show initials.
+- About 45 famous characters have a hand-written figure; everyone else gets one derived from roster data, so some are generic and a few will be off. Add a line to `LOOKS` in `avatars.js` to fix one.
+- The lobby is the viewer's own picker. The main game's draft screens are unchanged.
 - Sound, a free camera and terrain that affects movement are not built.
 - The hidden game frame starts the whole app, including its online connection.
 - A trace longer than 1,500 events is cut by the engine; the page says so when it happens.

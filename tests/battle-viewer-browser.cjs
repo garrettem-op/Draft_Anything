@@ -55,13 +55,28 @@ const battle='#t0=mcu:hulk,lotr:treebeard,mcu:iron-man,dc:superman,mcu:thor,star
   assert.equal(drawn,61);
   await page.waitForFunction(()=>!DA_BATTLE_PLAYER.playing&&DA_BATTLE_PLAYER.time>=DA_BATTLE_PLAYER.duration,{timeout:15000});
   assert.equal(await page.textContent('#play'),'Replay');
-  // A plain 5-on-5 with no armies, and a setup mistake, both behave.
+  // Back in the draft lobby: every slot shows a stand-in figure, and a pick made by
+  // searching, selecting a tile and locking in is the fighter the next battle uses.
+  await page.click('#back');
+  assert.equal(await page.isVisible('#lobby'),true);
+  assert.equal(await page.locator('button.slot canvas').count(),14);
+  await page.click('#slot0d1');
+  await page.fill('#search','wolverine');
+  await page.waitForFunction(()=>document.querySelectorAll('#grid .tile').length>0&&document.querySelectorAll('#grid .tile').length<20);
+  await page.locator('#grid .tile').first().click();
+  assert.match(await page.textContent('#preview'),/Wolverine/);
+  await page.click('#lock');
+  assert.match(await page.textContent('#slot0d1'),/Wolverine/);
+  // A plain 5-on-5 with no armies also plays.
   await page.selectOption('#army0','');await page.selectOption('#army1','');
   await page.click('#fight');
-  assert.equal(await page.evaluate(()=>DA_BATTLE_REPLAY.field===null&&DA_BATTLE_REPLAY.armyStart===null&&DA_BATTLE_REPLAY.winner!==null),true);
-  await page.fill('#s0tk1','Nobody In Particular');
-  await page.click('#fight');
-  assert.match(await page.textContent('#status'),/pick a tank/);
+  await page.waitForFunction(()=>!document.getElementById('battle').hidden);
+  assert.equal(await page.evaluate(()=>DA_BATTLE_REPLAY.field===null&&DA_BATTLE_REPLAY.armyStart===null&&DA_BATTLE_REPLAY.winner!==null&&
+   DA_BATTLE_REPLAY.sides[0].fighters.some(f=>/Wolverine/.test(f.name)&&f.look&&f.look.id)),true);
+  // A link that leaves a slot empty says which one, instead of starting a battle.
+  await page.goto('http://127.0.0.1:'+server.address().port+'/battle-viewer/'+battle.replace('mcu:hulk','nobody:in-particular'),{waitUntil:'load',timeout:60000});
+  await page.reload({waitUntil:'load'});
+  await page.waitForFunction(()=>/still needs a tank/.test(document.getElementById('status').textContent),null,{timeout:60000});
   assert.deepEqual(errors,[]);
   console.log('battle-viewer browser check passed:',JSON.stringify(first));
  }finally{await browser.close();server.close();}
