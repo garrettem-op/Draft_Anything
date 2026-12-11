@@ -1345,7 +1345,7 @@ canvas.lobby-lineup.strip { display: none; }
 .v3-actions .btn[disabled] { opacity: .4; }
 .v3-emblem { flex: none; width: 112px; height: 124px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(var(--e1, #f2c81e), var(--e2, #8a5a12)); display: grid; place-items: center; }
 .v3-emblem > i { width: 100px; height: 112px; clip-path: inherit; background: #141834; display: grid; place-items: center; font-style: normal; font: 800 34px var(--f-display, system-ui); color: var(--e1, #f2c81e); }
-.v3-emblem svg { width: 62px; height: 62px; }
+.v3-emblem svg { display: block; width: 78%; height: auto; aspect-ratio: 1; margin: auto; }
 .v3-body { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 12px 18px 16px; }
 .v3-body p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
 .v3-body p b { color: var(--ink); }
@@ -1363,7 +1363,7 @@ canvas.lobby-lineup.strip { display: none; }
 @media (max-width: 760px) {
   .v3-preview { min-height: 0; padding: 8px 10px; gap: 10px; flex-wrap: wrap; }
   .v3-preview .who b { font-size: 20px; } .v3-preview .who p { font-size: 13.5px; }
-  .v3-preview .hero-stage { width: 72px; height: 72px; } .v3-preview > .v3-emblem { width: 66px; height: 73px; } .v3-preview > .v3-emblem > i { width: 58px; height: 65px; font-size: 20px; } .v3-preview > .v3-emblem svg { width: 36px; height: 36px; }
+  .v3-preview .hero-stage { width: 72px; height: 72px; } .v3-preview > .v3-emblem { width: 66px; height: 73px; } .v3-preview > .v3-emblem > i { width: 58px; height: 65px; font-size: 20px; }
   .v3-actions { flex-direction: row; width: 100%; } .v3-actions .btn { flex: 1 1 0; } .v3-actions .hero-lock { font-size: 15px; padding: 10px 12px; }
   .v3-grid { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); }
   .v3-lobby .v3-head { padding: 8px 10px 6px; } .v3-lobby .v3-head .h { font-size: 16px; } .v3-body { padding: 8px 10px 12px; }
@@ -4590,8 +4590,8 @@ let itemSelection=null;
 // Item drawings: our own simple shapes in each item's well-known colours (general cues only: no logos,
 // lettering or traced art). `ITEM_LOOK[id]` = [shape, main colour, second colour, glow].
 const ITEM_LOOK={
-  'power-stone':['gem','#9b4dff','#5a1fb0','#c9a0ff'],'space-stone':['gem','#3f8cff','#1746b0','#a8d0ff'],'mind-stone':['gem','#ffd92e','#c08a00','#fff3a8'],
-  'reality-stone':['gem','#ff3b3b','#9c1010','#ffb0a8'],'time-stone':['gem','#2fd35a','#0c7a30','#b6ffc4'],'soul-stone':['gem','#ff9a2e','#b55400','#ffd9a0'],
+  'power-stone':['stone','#9b4dff','#5a1fb0','#c9a0ff'],'space-stone':['stone','#3f8cff','#1746b0','#a8d0ff'],'mind-stone':['stone','#ffd92e','#c08a00','#fff3a8'],
+  'reality-stone':['stone','#ff3b3b','#9c1010','#ffb0a8'],'time-stone':['stone','#2fd35a','#0c7a30','#b6ffc4'],'soul-stone':['stone','#ff9a2e','#b55400','#ffd9a0'],
   'ten-rings':['rings','#8d97a8','#4a5262','#58b6ff'],'pym-particles':['vial','#e0362c','#f4f4f4','#ff9c94'],'felix-felicis':['vial','#f5c93a','#f4f4f4','#fff0a8'],
   'one-ring':['band','#f2c230','#a87400','#ff7a2e'],'mithril-coat':['mail','#dfe6f2','#8d9ab0','#ffffff'],'beskar-armor':['plate','#aeb7c4','#5c6675','#e8edf5'],
   'sting':['blade','#cfe6ff','#8a6a3a','#5fb4ff'],'sword-of-gryffindor':['blade','#e3e7ee','#c9a24a','#e02a3c'],'green-destiny':['blade','#7fd6a8','#2f7a55','#d8b24a'],
@@ -4599,6 +4599,7 @@ const ITEM_LOOK={
   'helmet-of-fate':['helm','#f2c230','#a87400','#2a4fb0'],'kryptonite':['shard','#3ee06a','#0f8a34','#c4ffd2'],'chaos-emerald':['cut','#2fd37a','#0c7a44','#c8ffe0'],
   'super-star':['star','#ffd92e','#d99a00','#fff6b8'],'spinach':['can','#3f9a45','#e8e8e0','#1f5a28']};
 const ITEM_SHAPE={
+  stone:(a,b,g)=>'<ellipse cx="32" cy="32" rx="25" ry="27" fill="'+g+'" opacity=".22"/><ellipse cx="32" cy="32" rx="20" ry="22" fill="'+b+'"/><ellipse cx="32" cy="30.5" rx="18" ry="19.5" fill="'+a+'"/><path d="M15.500 36a17 18 0 0 0 33 0a20 16 0 0 1-33 0z" fill="'+b+'" opacity=".55"/><ellipse cx="32" cy="27" rx="11" ry="10" fill="'+g+'" opacity=".35"/><ellipse cx="25.500" cy="21.500" rx="5" ry="3.200" fill="#ffffff" opacity=".85" transform="rotate(-32 25.500 21.500)"/><circle cx="39" cy="40" r="1.600" fill="#ffffff" opacity=".6"/>',
   gem:(a,b,g)=>'<path d="M32 6 54 26 32 58 10 26z" fill="'+a+'"/><path d="M32 6 54 26H10z" fill="'+g+'" opacity=".55"/><path d="M32 58 22 26h20z" fill="'+b+'" opacity=".6"/><path d="M32 6 22 26 32 58 42 26z" fill="none" stroke="'+g+'" stroke-width="1.2" opacity=".7"/>',
   cut:(a,b,g)=>'<path d="M18 12h28l12 14-26 30L6 26z" fill="'+a+'"/><path d="M18 12h28l12 14H6z" fill="'+g+'" opacity=".5"/><path d="M32 56 20 26h24z" fill="'+b+'" opacity=".6"/><path d="M18 12l2 14M46 12l-2 14M6 26h52" stroke="'+g+'" stroke-width="1.2" fill="none" opacity=".8"/>',
   shard:(a,b,g)=>'<path d="M24 58 10 34 20 8l12 10 8-12 14 30-12 22z" fill="'+a+'"/><path d="M20 8l12 10-8 40zM40 6l14 30-12 22z" fill="'+b+'" opacity=".55"/><path d="M32 18l-8 40M32 18l10 40" stroke="'+g+'" stroke-width="1.3" fill="none" opacity=".8"/>',
@@ -4614,9 +4615,11 @@ const ITEM_SHAPE={
   helm:(a,b,g)=>'<path d="M32 2c3 5 4 9 4 12h-8c0-3 1-7 4-12z" fill="'+b+'"/><path d="M14 58V30C14 18 22 10 32 10s18 8 18 20v28l-10-4-8 6-8-6z" fill="'+a+'" stroke="'+b+'" stroke-width="2"/><path d="M20 30q6-5 10 0v5q-5 3-10 0zM34 30q4-5 10 0v5q-5 3-10 0z" fill="#141834"/><path d="M32 12v20M32 40v14" stroke="'+b+'" stroke-width="2"/><path d="M19 22q4-7 10-9" fill="none" stroke="#fff6c8" stroke-width="1.8" opacity=".8"/>',
   star:(a,b,g)=>'<path d="M32 4l8.5 17.5 19.5 2.5-14.5 13.500 4 19.500L32 47.500 14.500 57l4-19.500L4 24l19.500-2.500z" fill="'+a+'" stroke="'+b+'" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 26l8-1.500L32 16" fill="none" stroke="'+g+'" stroke-width="2.5" stroke-linecap="round"/>',
   can:(a,b,g)=>'<rect x="16" y="12" width="32" height="44" rx="4" fill="'+b+'"/><rect x="16" y="20" width="32" height="28" fill="'+a+'"/><ellipse cx="32" cy="12" rx="16" ry="4.5" fill="#c4c4bc" stroke="#8d8d85" stroke-width="1.2"/><path d="M32 44c-9-3-10-13-2-18 2 5 8 5 6 12 4-3 4-7 3-10 6 6 3 14-7 16z" fill="'+g+'"/><path d="M32 44v-12" stroke="'+a+'" stroke-width="1.2"/>'};
+// Each shape's own square frame, measured from the drawing, so every item sits in the middle of its hexagon.
+const ITEM_FRAME={'stone':'2 2 60 60','gem':'3 3 58 58','cut':'3 5 58 58','shard':'3 3 58 58','rings':'2 2 60 60','band':'1 2.5 62 62','vial':'2.49 1 59 59','mail':'5 5 54 54','plate':'3 5 58 58','blade':'-2 -1 65 65','saber':'4.5 0 59 59','prongs':'6 3 58 58','wand':'6 -4 62 62','helm':'0 -1 64 64','star':'1 -0.5 62 62','can':'4.75 4.5 54.5 54.5'};
 function itemEmblem(item){
   const [shape,a,b,g]=ITEM_LOOK[item.id]||['gem','#f2c81e','#8a5a12','#fff0a8'];
-  return '<span class="v3-emblem item-emblem" data-shape="'+shape+'" style="--e1:'+a+';--e2:'+b+'"><i><svg viewBox="0 0 64 64" aria-hidden="true">'+ITEM_SHAPE[shape](a,b,g)+'</svg></i></span>';
+  return '<span class="v3-emblem item-emblem" data-shape="'+shape+'" style="--e1:'+a+';--e2:'+b+'"><i><svg viewBox="'+(ITEM_FRAME[shape]||'0 0 64 64')+'" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+ITEM_SHAPE[shape](a,b,g)+'</svg></i></span>';
 }
 function itemChoices(action,itemId,roster,o={}){
   const sportKey=o.sport||'brawl',item=DA_ITEMS.get(itemId),frame={...o,roster,sport:sportKey};
