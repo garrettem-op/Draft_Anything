@@ -208,6 +208,48 @@ test('second batch: the Gauntlet and its stones never meet, owners reserve their
   const html=app.run(`r=>itemReportHTML({items:[r]},['Us','Them'])`)(poison);
   assert.match(html,/<b>Us<\/b> used Poison Mushroom on /);
 });
+test('every item has its own kind of effect: no two share the same rule shape, and the signature twists act in real fights',()=>{
+  const shape=i=>JSON.stringify(Object.entries(i.effect).map(([k,v])=>[k,Object.keys(v).sort().join(),v.on||'',(v.against||[]).join(),!!v.versus]).sort());
+  const seen=new Map();
+  for(const i of ITEMS.CATALOG){assert.ok(!seen.has(shape(i)),i.id+' has the same rule shape as '+seen.get(shape(i)));seen.set(shape(i),i.id);}
+  assert.equal(new Set(ITEMS.CATALOG.map(i=>i.effectText)).size,ITEMS.CATALOG.length);
+  const seed='v3-item-families';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+  const kinds=id=>{const out=new Set();for(const hero of base.ids[0].slice(0,5))for(const t of app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(hero)}},null])`).items[0].timeline)out.add(t.effect);return out;};
+  assert.ok(kinds('mjolnir').has('stun'),'Mjolnir stuns');
+  assert.ok(kinds('green-destiny').has('sunder'),'Green Destiny sunders');
+  assert.ok(kinds('energy-sword').has('strike'),'the energy sword lunges');
+  assert.ok(kinds('sword-of-gryffindor').has('strike'));
+  // Engine-level checks of the rules that depend on the moment.
+  const unit=app.run(`(()=>{
+    const mk=(id,side,hp=1000)=>({id,side,hp,maxHp:1000,name:id});
+    const run=(itemId,script)=>{const A=mk('a',0),B=mk('b',1),C=mk('c',1);
+      const teams=[{item:{id:itemId,hero:'a'},rows:[{cand:{id:'a',n:'A'}}]},{rows:[{cand:{id:'b',n:'B'}},{cand:{id:'c',n:'C'}}]}];
+      const gear=DA_ITEMS.attach(teams,[[A],[B,C]],()=>{});return script(gear,A,B,C);};
+    const hit=(gear,f,t,n,ctx={})=>gear.strike(f,t,n,{round:1,signature:false,domain:'physical',finisher:'',...ctx});
+    return {
+      ramp:run('sword-of-gryffindor',(g,A,B)=>[1,2,3,4,5,6,7,8].map(()=>hit(g,A,B,100))),
+      lunge:run('energy-sword',(g,A,B,C)=>[hit(g,A,B,100),hit(g,A,B,100),hit(g,A,C,100),hit(g,A,C,100)]),
+      wandPlain:run('elder-wand',(g,A,B)=>hit(g,A,B,100)),
+      wandSig:run('elder-wand',(g,A,B)=>hit(g,A,B,100,{signature:true,domain:'magic'})),
+      spinach:run('spinach',(g,A,B)=>{const out=[hit(g,A,B,100)];A.hp=400;for(let i=0;i<5;i++)out.push(hit(g,A,B,100));return out;}),
+      stun:run('mjolnir',(g,A,B)=>{hit(g,A,B,100);hit(g,A,B,100);return [hit(g,B,A,100),hit(g,B,A,100)];}),
+      sunder:run('green-destiny',(g,A,B)=>{for(let i=0;i<9;i++)hit(g,A,B,100);return hit(g,B,A,100);}),
+      trophy:run('darksaber',(g,A,B,C)=>{const first=hit(g,A,B,100);B.hp=0;g.settle(A,B,100,{round:1});return [first,hit(g,A,C,100)];}),
+      tempo:run('chaos-emerald',(g,A,B)=>[hit(g,A,B,100,{round:1}),hit(g,A,B,100,{round:5}),hit(g,A,B,100,{round:20})]),
+      recoil:run('noisy-cricket',(g,A,B)=>{for(let i=0;i<4;i++)hit(g,A,B,100);return A.hp;}),
+    };})()`);
+  assert.deepEqual([...unit.ramp],[108,112,116,120,124,128,132,132]);
+  assert.deepEqual([...unit.lunge],[155,110,155,110]);
+  assert.equal(unit.wandPlain,100);
+  assert.equal(unit.wandSig,135);
+  assert.deepEqual([...unit.spinach],[100,160,160,160,160,100]);
+  assert.deepEqual([...unit.stun],[60,100]);
+  assert.equal(unit.sunder,80);
+  assert.deepEqual([...unit.trophy],[120,132]);
+  assert.deepEqual([...unit.tempo],[104,116,128]);
+  assert.equal(unit.recoil,960);
+});
 test('CPU plays by the same rules: one legal item, on its own drafted hero, or a reasoned decline',()=>{
   const checked=app.run(`(()=>{
     const out=[];

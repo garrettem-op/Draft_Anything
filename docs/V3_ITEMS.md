@@ -31,7 +31,23 @@ Evidence status: 30 entries cite a page returned by a web search on 2026-12-11 (
 
 Kept out (`EXCLUDED`, with reasons): Lasso of Truth, Stormbreaker, Captain America's shield, Iron Man armour, Master Sword, Andúril/Narsil, Glamdring, Blade of Olympus, BFG 9000, Triton's trident, Pokémon held items.
 
-Drawings: every item has its own simple drawing in its well-known colours (`ITEM_LOOK`, `ITEM_SHAPE` in `index.html`); they are our own shapes, with no logos or traced art.
+Drawings: every item has its own simple drawing in its well-known colours (`LOOK`, `SHAPE`, `FRAME` in `battle-viewer/item-art.js`, shared by the item cards and the battle viewer); they are our own shapes, with no logos or traced art.
+
+### One item, one job (follow-up, 2026-12-11)
+
+Owner: every item needs a distinct use, and the twist "can be something as simple as most effective against [blank]".
+
+- No two items share the same rule shape (tested). Signature twists added on top of the first primitives: `strike.ramp` (Sword of Gryffindor grows with each blow), `strike.tempo` (Chaos Emerald builds each round), `strike.recoil` (Noisy Cricket kicks its holder), `strike.on:'signature'` (Elder Wand), `bane` (Sting against orcs and great spiders), `trophy` (Darksaber grows with each knockout), `lunge` (energy sword against each new opponent), `sunder` (Green Destiny blunts the target's blows), `stun` (Mjolnir weakens the target's next blow), `burst` (spinach below half health), `ward.recharge` (Green Lantern ring).
+- Every item has a `best` field, shown on its card as "Most effective against: ...". It describes the rule the item really has; it is not a separate bonus.
+- Every time an item comes into play the fight logs an `item` event (up to 60 per item), so the battle can animate each use. A strike event carries `twist` (`bane`, `lunge`, `burst`, `trophy`) when that is why the blow was bigger. `vigor` is now logged too.
+
+### In the battle viewer
+
+- The item drops in when its hero enters and then floats behind the hero's shoulder for the rest of the fight (an item used on an enemy hangs over that enemy's head). It pulses on every use.
+- Every use is drawn in the item's own colours. The kind of item sets the move for its added blow: blades and sabers slash, Mjolnir drops from above with lightning, the Noisy Cricket fires one huge shot, stones fire a beam, the Gauntlet fires all six colours, the Ten Rings fly as rings, the Green Lantern ring throws a construct fist, kryptonite erupts in spikes, Pandora's Box sends dark wisps, wands and the palantír cast a bolt, and potions, herbs and the like flare on their holder.
+- The kind of effect sets the rest: shield bubble (`ward`), deflecting plate with sparks (`armor`), after-images (`evade`), a clock running backwards (`save`), burning motes (`drain`), plus signs (`regen`), motes drawn from the target (`lifesteal`), circling stars (`stun`), cracks (`sunder`), a power-up flare (`burst`), a rising trophy (`trophy`).
+- Super Mushroom and the serum make the holder visibly bigger; the Poison Mushroom makes its target smaller. The size change lasts the fight.
+- Pacing: the first time an effect shows it gets a short beat and a caption; repeats play over the blow they belong to, so items do not lengthen the battle.
 
 ## Pool rules
 
