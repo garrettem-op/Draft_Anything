@@ -28,7 +28,7 @@ test('a recorded battle is the same battle playGame plays for that seed', () => 
         fighters:g.combat.sides.map(x=>x.fighters.map(f=>[f.id,f.hp,f.maxHp,f.dmg,f.kos])),
         army:g.combat.army?g.combat.army.states.map(x=>[x.casualties,x.independent,x.phase]):null,events:g.combat.events===undefined});})()`);
     const mine = JSON.stringify({ winner: replay.winner, rounds: replay.rounds, line: replay.line,
-      fighters: replay.sides.map(x => x.fighters.map(f => [f.id, f.endHp, f.maxHp, f.dmg, f.kos])),
+      fighters: replay.sides.map(x => x.fighters.filter(f => !f.waiting).map(f => [f.id, f.endHp, f.maxHp, f.dmg, f.kos])),
       army: replay.armyEnd ? replay.armyEnd.map(x => [x.casualties, x.independent, x.phase]) : null, events: true });
     assert.equal(mine, plain, 'seed ' + s);
   }
@@ -69,13 +69,34 @@ test('the playback timeline ends where the engine ended', () => {
     if (replay.truncated) continue;
     const tl = viewer.build(replay);
     assert.ok(tl.duration > viewer.INTRO && Number.isFinite(tl.duration));
+    for (const side of [0, 1]) {
+      // The Reinforcement and the Commander are always on the field, fighting or not.
+      const roles = tl.fighters.filter(f => f.side === side).map(f => f.role);
+      assert.equal(roles.filter(r => r === 'reinforcement').length, 1, 'seed ' + s);
+      assert.equal(roles.filter(r => r === 'commander').length, 1, 'seed ' + s);
+    }
     for (const f of tl.fighters) {
+      if (f.role !== 'troops') assert.equal(f.showT, 0, f.name + ' is on the field from the start');
+      if (f.waiting) {
+        // A reserve that never had to fight stands behind the five and takes no part.
+        assert.equal(f.enterT, Infinity); assert.equal(f.attacks.length + f.hitsTaken.length, 0);
+        assert.ok(f.role === 'reinforcement' || f.role === 'commander');
+        assert.ok(f.side ? f.home.x > tl.fighters.find(g => g.side === f.side && g.slot === 'd2').home.x : f.home.x < tl.fighters.find(g => g.side === f.side && g.slot === 'd2').home.x);
+        continue;
+      }
       assert.equal(viewer.hpAt(f, tl.duration), f.endHp, f.name + ' seed ' + s);
       assert.equal(f.koT < Infinity, f.endHp === 0, f.name + ' seed ' + s);
       assert.ok(f.enterT <= tl.tEnd && f.koT > f.enterT);
       for (const e of f.hitsTaken.concat(f.attacks)) assert.ok(e.t >= f.enterT, f.name + ' acts only after entering, seed ' + s);
-      // A reserve steps in only once everyone already on its side is down.
-      if (f.role !== 'hero') for (const g of tl.fighters) if (g.side === f.side && g !== f && g.enterT < f.enterT) assert.ok(g.koT <= f.enterT + 1, f.name + ' seed ' + s);
+      const mates = tl.fighters.filter(g => g.side === f.side && g !== f && !g.waiting && g.enterT < f.enterT);
+      // The Reinforcement steps in as soon as one hero on its side is down, from that hero's slot.
+      if (f.role === 'reinforcement') {
+        assert.ok(mates.some(g => g.koT <= f.enterT + 1), f.name + ' seed ' + s);
+        assert.ok(!mates.some(g => g.koT < f.enterT - 8), f.name + ' enters right after the first fall, seed ' + s);
+        assert.ok(['tk1', 'tk2', 'd1', 'd2', 'd3'].includes(f.slot) && f.rear, f.name + ' seed ' + s);
+      }
+      // The Commander and leaderless troops stand only once everyone in front of them is down.
+      if (f.role === 'commander' || f.role === 'troops') for (const g of mates) assert.ok(g.koT <= f.enterT + 1, f.name + ' seed ' + s);
       if (f.role !== 'hero') assert.ok(f.enterT >= viewer.INTRO, 'reserves enter during the fight');
     }
     let previous = 0;

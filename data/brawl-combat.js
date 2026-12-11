@@ -486,10 +486,16 @@
     });
     const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
     const supportActive=[true,true];
+    // Army battles: the Reinforcement steps into the first fallen hero's place in the same round and
+    // cannot be attacked until it has taken its first turn. Leaderless units fall back to the Commander.
+    let roundActions=null;
     function armyDefeat(f){
       if(!options.army)return;
       const next=options.army.defeat(f.side,f.id);
       if(!next)return;
+      if(next.transfer&&next.transfer.units>0&&next.transfer.to&&!next.row)
+        log({round,type:'fall-back',side:f.side,from:f.id,to:next.transfer.to,units:next.transfer.units});
+      if(!next.row)return;
       supportActive[f.side]=false;
       const entrant=fighter(next.row,f.side);
       if(next.troops){
@@ -498,7 +504,11 @@
       }
       fighters[f.side].push(entrant);
       names[f.side].set(entrant.id,entrant.name);
-      log({round,type:'last-stand',side:f.side,fighter:entrant.id});
+      if(next.firstStrike){
+        entrant.entering=true;
+        if(roundActions)roundActions.push({f:entrant,initiative:-1,entry:true});
+        log({round,type:'reinforce',side:f.side,fighter:entrant.id,replaces:f.id,position:entrant.position,units:next.transfer?next.transfer.units:0});
+      }else log({round,type:'last-stand',side:f.side,fighter:entrant.id});
     }
     let round=0,attacks=0;
     const limit=options.army?600:90;
@@ -554,15 +564,20 @@
       // preserving an opportunity for enemies to respond or counterattack.
       const actions=ordered.concat(ordered.filter(x=>combatRank(x.f))
         .map(x=>({...x,action:1})));
-      for(const {f,action=0} of actions) {
+      roundActions=actions;
+      for(const {f,action=0,entry=false} of actions) {
         if(f.hp<=0)continue;
+        if(f.entering)f.entering=false;
         if(f.heldRound===round){f.heldRound=0;continue;}
         // The intrinsic second action is Apex parity; it is not taken when every opponent left
         // is an unranked high-order peer.
         if(action&&!f.apexRank&&fighters[1-f.side].every(o=>o.hp<=0||unrankedHighOrderPeer(f,o)))continue;
-        const enemies=fighters[1-f.side].filter(x=>x.hp>0).sort(byIdentity);
-        if(!enemies.length)break;
-        if(formation&&rangeBlocked(f,fighters[f.side])){
+        const standing=fighters[1-f.side].filter(x=>x.hp>0);
+        if(!standing.length)break;
+        const enemies=standing.filter(x=>!x.entering).sort(byIdentity);
+        if(!enemies.length)continue;
+        // The Reinforcement's entry is a charge into the fallen hero's place, so the range rule waits a turn.
+        if(formation&&!entry&&rangeBlocked(f,fighters[f.side])){
           f.rangeSkips++;
           log({round,type:'range',attacker:f.id,side:f.side});
           continue;

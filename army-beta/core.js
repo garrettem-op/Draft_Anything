@@ -36,12 +36,18 @@ function resolveCompanyEvent(state,id,losses,heroDefeated=false) {
   c.units-=actual; next.casualties+=actual;
   if(heroDefeated) {
     c.alive=false; c.active=false;
-    const recipient=next.companies.find(x=>x.alive&&x.role==='reinforcement')||next.companies.find(x=>x.alive&&x.role==='commander');
+    // The Reinforcement takes the first fallen hero's place and company at once. Every later leaderless
+    // company falls back to guard the Commander, who fights only when nobody is left in front of him.
+    const reinforcement=next.companies.find(x=>x.alive&&x.role==='reinforcement');
+    const commander=next.companies.find(x=>x.alive&&x.role==='commander');
+    const stepsIn=!!reinforcement&&!reinforcement.active;
+    const recipient=stepsIn?reinforcement:commander||reinforcement;
     if(recipient) recipient.units+=c.units; else next.independent+=c.units;
     next.transfers.push({from:id,to:recipient?.id||null,units:c.units});
     c.units=0;
-    if(!next.companies.some(x=>x.active&&x.alive)){
-      if(recipient){next.phase=recipient.role;recipient.active=true;}
+    if(stepsIn)reinforcement.active=true;
+    else if(!next.companies.some(x=>x.active&&x.alive)){
+      if(commander){next.phase='commander';commander.active=true;}
       else next.phase=next.independent?'independent':'eliminated';
     }
   }
