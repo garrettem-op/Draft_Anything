@@ -66,7 +66,9 @@ const SUPPORT = Object.freeze({
 const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
 // What a commander is worth to the troops: their own leader lifts them, a researched rival
 // (army-beta/command.js) holds them back by the same amount. Game values, not research claims.
-const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08});
+//   rivalScreen  troops led by their enemy do not throw themselves in front of his heroes: the share of
+//                a blow they take for a hero is multiplied by this. Measured in docs/V3_ARMY_MATCHUP_AUDIT.md.
+const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08, rivalScreen:0.5});
 // The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
 function supportFor(force, field) {
   const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range;
@@ -120,14 +122,17 @@ function startBattle(forces, teams, field, rng) {
   }
   const command = teams.map((team,i)=>{
     const leader = team.rows.find(r=>r.pos.coach&&r.cand);
-    const affinity = leader?.cand.id === forces[i].commanderId;
-    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand.id)||{kind:affinity?'affinity':'neutral',basis:''};
-    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity,
+    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand.id)||
+      {kind:leader&&leader.cand.id===forces[i].commanderId?'affinity':'neutral',basis:''};
+    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity:relation.kind==='affinity',
       rival:relation.kind==='rival',basis:relation.basis,edge:COMMAND_EDGE[relation.kind]||0};
   });
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
-  const doctrine=forces.map(f=>doctrineOf(f.id));
+  const doctrine=forces.map((f,i)=>{
+    const d=doctrineOf(f.id);
+    return command[i].rival?{...(d||{}),screen:(d?.screen||0.20)*COMMAND_EDGE.rivalScreen}:d;
+  });
   const walker=forces.map(f=>supportFor(f,field));
   const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
   // What the last strike looked like, for the battle viewer. It changes nothing.
