@@ -79,8 +79,8 @@
     }));
     const get = (side, id) => byKey.get(side + '|' + id) || null;
 
-    const seenFx = new Set(), fxKey = e => e.side + '|' + e.fighter + '|' + e.item + '|' + (e.twist || e.effect);
-    const paced = replay.events.filter(e => e.type !== 'item' || e.effect === 'equip').length;
+    const seenFx = new Set(), fxKey = e => e.side + '|' + e.fighter + '|' + e.item + '|' + (e.say || e.twist || e.effect);
+    const paced = replay.events.filter(e => e.type !== 'item' || e.effect === 'equip' || e.effect === 'army').length;
     const n = paced || 1, step = clamp(45 / n, .14, .5);
     const events = [], rounds = [];
     let t = INTRO, lastRound = 0;
@@ -104,7 +104,7 @@
       if (e.type === 'item') {
         e.look = ART ? ART.look(e.item) : ITEM_FALLBACK;
         e.first = !seenFx.has(fxKey(e)); seenFx.add(fxKey(e));
-        if (e.effect !== 'equip') w = e.first ? .5 : .1;
+        if (e.effect === 'army') w = 2.2; else if (e.effect !== 'equip') w = e.first ? (e.say ? .9 : .5) : .1;
       }
       if (strike) {
         e.A = get(e.side, e.attacker); e.T = get(1 - e.side, e.target);
@@ -125,7 +125,7 @@
         if (e.type === 'item' && e.X) {
           e.Y = get(1 - e.side, e.target || e.attacker);
           const slot = e.onEnemy ? 'curse' : 'item';
-          if (e.effect === 'equip') e.X[slot] = { id: e.item, name: e.name, look: e.look, t: e.t, uses: [] };
+          if (e.effect === 'equip' || e.effect === 'army') e.X[slot] = { id: e.item, name: e.name, look: e.look, t: e.t, uses: [] };
           else if (e.X[slot]) e.X[slot].uses.push(e.t);
           // A hero made bigger or smaller by an item stands bigger or smaller from then on.
           if (e.effect === 'vigor') e.X.scales.push([e.t + .2, 1 + clamp(e.amount / Math.max(1, e.hp - e.amount), .12, .3)]);
@@ -401,8 +401,11 @@
         if (!e.X || (!e.first && !['save', 'trophy', 'burst'].includes(e.effect))) return '';
         const y = e.Y ? e.Y.name : 'the enemy';
         if (e.effect === 'equip') return e.onEnemy ? e.name + ' is used on ' + e.X.name : e.X.name + ' is equipped with ' + e.name;
+        // A Commander's item changes the army; role-based jobs describe themselves (data/items.js).
+        if (e.effect === 'army') return (e.onEnemy ? e.name + ' is used on Commander ' + e.X.name : 'Commander ' + e.X.name + ' carries ' + e.name) + '. ' + (e.say || '');
+        if (e.say) return e.X.name + '’s ' + e.name + ' ' + e.say;
         if (e.onEnemy) return e.name + (e.effect === 'sap' ? ' shrinks ' + e.X.name : ' takes ' + e.amount + ' off ' + e.X.name + '’s blow');
-        const twist = { bane: ' bites deep into ' + y, lunge: ' lunges at ' + y, burst: ' powers the blow', trophy: ' hits harder after the knockout' }[e.twist];
+        const twist = { once: ' is spent on one great blow', bane: ' bites deep into ' + y, lunge: ' lunges at ' + y, burst: ' powers the blow', trophy: ' hits harder after the knockout' }[e.twist];
         return e.X.name + '’s ' + e.name + (twist || { strike: ' adds ' + e.amount + ' to the blow', evade: ' slips the blow', armor: ' turns ' + e.amount + ' aside', ward: ' swallows ' + e.amount,
           save: ' rewinds the knockout', drain: ' burns its holder for ' + e.amount, lifesteal: ' restores ' + e.amount, regen: ' mends ' + e.amount, weaken: ' takes ' + e.amount + ' off the blow',
           vigor: ' makes them bigger and tougher', burst: ' kicks in', stun: ' staggers ' + y, sunder: ' blunts ' + y + '’s blows', trophy: ' grows stronger with the knockout' }[e.effect] || '');
@@ -561,9 +564,9 @@
   // into play it gets an animation in its own colours: the kind of item sets the move (a blade slashes, a
   // hammer drops, a stone fires a beam), the kind of effect sets the rest (shield, dodge, rewind, burn...).
   const STRIKE_STYLE = { blade: 'slash', saber: 'slash', prongs: 'slash', beam: 'slash', hammer: 'smash', pistol: 'blast', wand: 'bolt', orb: 'bolt', helm: 'bolt',
-    stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
+    stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', triad: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
   const STONES = ['#9b4dff', '#3f8cff', '#ff3b3b', '#ff9a2e', '#2fd35a', '#ffd92e'];
-  const ITEM_LABEL = { bane: 'BANE!', lunge: 'LUNGE!', burst: 'POWER UP!', stun: 'STUNNED', sunder: 'WEAKENED', trophy: 'STRONGER', vigor: 'BIGGER', sap: 'SHRUNK', evade: 'DODGE', save: 'SAVED', ward: 'SHIELD', armor: 'DEFLECT' };
+  const ITEM_LABEL = { once: 'SINGLE USE!', bane: 'BANE!', lunge: 'LUNGE!', burst: 'POWER UP!', stun: 'STUNNED', sunder: 'WEAKENED', trophy: 'STRONGER', vigor: 'BIGGER', sap: 'SHRUNK', evade: 'DODGE', save: 'SAVED', ward: 'SHIELD', armor: 'DEFLECT' };
   const figH = f => Math.max(86, f.r * 3.1);
   // How big a fighter stands at a moment: a Super Mushroom grows its holder, a Poison Mushroom shrinks its target.
   function sizeAt(f, t) {
@@ -693,7 +696,7 @@
     const v = t - e.t; if (!e.X || v < 0 || v > 1.5) return;
     const D = 1.5, s = v / D, fade = 1 - s, p = fighterPos(tl, e.X, t), q = e.Y ? fighterPos(tl, e.Y, t) : null;
     const [shape, A, B, G] = e.look, r = e.X.r, bright = A === '#15151c' || A === '#1b1b2a' ? G : A;
-    const kind = e.effect, top = p.y - (e.X.figure ? figH(e.X) * .5 : r) * sizeAt(e.X, t);
+    const kind = e.effect === 'army' ? 'equip' : e.effect, top = p.y - (e.X.figure ? figH(e.X) * .5 : r) * sizeAt(e.X, t);
     c.save();
     if (kind === 'equip') {
       // the item drops in, spinning, and settles where it will float for the rest of the fight

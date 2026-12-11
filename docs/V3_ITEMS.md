@@ -19,7 +19,7 @@ Code: `data/items.js` (catalog, pool rules, combat layer). Tests: `tests/v3-item
 
 37 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
 
-The owner's second list (2026-12-11), all 14 added: Green Lantern power ring, a Silmaril, Light of the Evenstar, super-soldier serum, Wakandan heart-shaped herb, Palantír, Super Mushroom, Poison Mushroom, Pandora's Box, Mjolnir, Infinity Gauntlet, lightsaber, the Noisy Cricket, Aku Aku mask.
+The owner's second list (2026-12-11), all 14 added: Green Lantern power ring, a Silmaril (now all three Silmarils, at the owner's request), Light of the Evenstar, super-soldier serum, Wakandan heart-shaped herb, Palantír, Super Mushroom, Poison Mushroom, Pandora's Box, Mjolnir, Infinity Gauntlet, lightsaber, the Noisy Cricket, Aku Aku mask.
 
 - **Mjolnir and the Infinity Gauntlet** were excluded in the first pass (Mjolnir by the owner's own earlier ruling) and are in the pool by his later instruction. Anyone can lift Mjolnir here: there are no worthiness checks. The Gauntlet contains all six Stones, so it is never rolled when any Stone is on the field and no Stone is rolled beside it; it is rare (weight 0.2) and burns its wearer hard.
 - **Poison Mushroom** is the one item used on the other team (`target:'enemy'`): the player picks one opposing hero, who enters with less health and lands lighter blows. In a two-fight finale it is used on whoever stands in the same roster spot for the second rival.
@@ -40,6 +40,38 @@ Owner: every item needs a distinct use, and the twist "can be something as simpl
 - No two items share the same rule shape (tested). Signature twists added on top of the first primitives: `strike.ramp` (Sword of Gryffindor grows with each blow), `strike.tempo` (Chaos Emerald builds each round), `strike.recoil` (Noisy Cricket kicks its holder), `strike.on:'signature'` (Elder Wand), `bane` (Sting against orcs and great spiders), `trophy` (Darksaber grows with each knockout), `lunge` (energy sword against each new opponent), `sunder` (Green Destiny blunts the target's blows), `stun` (Mjolnir weakens the target's next blow), `burst` (spinach below half health), `ward.recharge` (Green Lantern ring).
 - Every item has a `best` field, shown on its card as "Most effective against: ...". It describes the rule the item really has; it is not a separate bonus.
 - Every time an item comes into play the fight logs an `item` event (up to 60 per item), so the battle can animate each use. A strike event carries `twist` (`bane`, `lunge`, `burst`, `trophy`) when that is why the blow was bigger. `vigor` is now logged too.
+
+### Durations, a job per position and best users (owner design, 2026-12-11)
+
+Approved by the owner from the item tracker ("no notes"). The rules live in `ROLE_RULES` in `data/items.js`; the kinds of hero live in `data/item-users.js`.
+
+- **Duration.** Every item is one of: lasts the whole battle; lasts the whole battle at a cost; single use (the six Infinity Stones, the Gauntlet's snap, Pandora's Box, Super Star, Felix Felicis, the spinach, the Poison Mushroom); whole battle with a job that changes by position; a few charges (Aku Aku).
+- **A job per position.** The same item does a different thing on a Tank, on a Damage dealer and on the Commander. The Green Lantern ring on a Tank makes shield constructs that cover the holder and the other tank and rebuild each round; on a Damage dealer it strikes as before. The Reinforcement does the Damage dealer job.
+- **The Commander's item changes the army, not the heroes.** `DA_ITEMS.armyEffects` is read by `army-beta/battle.js` when the battle starts: more troop damage, fewer troop losses, a harder first charge, an untouchable opening, fear on the enemy army, the enemy support piece or fighting style removed, a weaker enemy Commander, a storm, the snap. The Silmarils are the largest boost. The heart-shaped herb gives the Dora Milaje a much larger boost than any other army; Sting does the same against orc armies. Six items have no army effect and say so.
+- **Best users are kinds of hero, never lists.** `fitOf` tests the hero against buckets built from reviewed ability tags, documented weapons and moves, and body attributes: blade wielders, martial artists, marksmen, spellcasters, psychics, teleporters, small heroes, heroes with no powers, and so on. A best user gets one and a half times the effect (or a second use, for the Space and Mind Stones). A hero who already has what the item gives gets two fifths of it: beskar on the Hulk, the serum on a superhuman. Everyone may still use everything.
+- **Three new buckets** (blade wielders, martial artists, marksmen) are read from the documented technique and signature move in each research record. NBA players and Pokémon are not read this way. Five characters with no technique text are named in `SUPPLEMENT`.
+- **Players see words, never numbers.** The card shows the duration, the three jobs with the chosen slot's job highlighted, "Best in the hands of", "Adds little for", and one plain line when the chosen hero is a best user or gains little.
+
+Defaults chosen where the owner left a question open, each a one-line change: single-use items fire automatically at their moment (no button during the fight); the CPU gives its item to the position and hero that use it best, and to its Commander when an army is on the field and nobody fits better; the three new buckets are derived as above.
+
+Where the build is simpler than the tracker's wording (same intent, plainer rule):
+
+| Tracker | Built as |
+| --- | --- |
+| Space Stone on a Tank swaps places with a falling teammate | that teammate's knockout is undone once |
+| Space Stone blow "ignores their tanks" | one blow at more than double force |
+| Space, Time, Soul, Reality Stones, Evenstar, Helmet of Fate on the Commander (redeploy, troops returned, magic ward) | the army loses fewer troops, or hits a little harder |
+| Pym Particles on a Tank also "draws the enemy's blows" | more health only |
+| One Ring on the Commander: "the army cannot break" | the army hits clearly harder |
+| Darksaber and Sword of Gryffindor army bonus grows during the fight | a flat bonus |
+| Spinach on the Commander: one surge below half strength | a flat damage bonus |
+| Chaos Emerald: the army strikes first | a harder first charge |
+| Poison Mushroom on a Tank: "cannot guard their side" | much less health |
+| Pandora's Box on the Commander also unsettles your own army | fear on the enemy army only |
+| Kryptonite on the Commander weakens Kryptonians near the troops | weakens Kryptonians who reach the Commander |
+| Super Star on a Damage dealer: blows cannot be blocked | blows hit harder for three rounds |
+
+Measured over 60 seeded mixed-universe battles with a Commander item on one side only (`node` script in the PR): the win rate moved from 57% to 65% with the Silmarils, to 60 to 62% with the defensive army items, and by about one point with the attack-only ones. Army damage changes troop losses much more than it changes who wins; that is how the army layer works today, not something these items can fix alone.
 
 ### In the battle viewer
 

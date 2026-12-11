@@ -54,7 +54,11 @@ async function flow(browser,name,context){
  assert.equal(await page.locator('.v3-lobby [data-act="item-slot"]:not([disabled])').count(),7);
  assert.equal(await page.locator('.item-decline').count(),1);
  assert.ok(await page.locator('.hero-lock').isDisabled(),'Lock in waits for a hero');
- assert.match(await card.textContent(),/Limits\./);
+ // The card says how long the item lasts and what it does in each position, before any hero is chosen.
+ assert.equal(await card.locator('.item-jobs p').count(),3);
+ assert.match(await card.locator('.item-jobs').textContent(),/On a Tank:.*On a Damage dealer:.*On the Commander:/s);
+ assert.equal(await card.locator('.item-jobs p.on').count(),0);
+ assert.match(await card.locator('.v3-preview .who small').first().textContent(),/Single use|whole battle|charges/);
  assert.match(await card.textContent(),/Most effective against: \S/);
  assert.match(await card.textContent(),/game rule, not a claim about canon/);
  assert.equal(await page.locator('button',{hasText:/reroll/i}).count(),0);
@@ -69,6 +73,18 @@ async function flow(browser,name,context){
  // Equip it on SpongeBob, a hero from another universe than the item or not: every hero is offered.
  await page.locator('.v3-lobby [data-act="item-slot"]',{hasText:'SpongeBob'}).click();
  assert.match(await card.textContent(),/Goes to SpongeBob SquarePants/);
+ // The job for the slot SpongeBob holds is the one highlighted, and it is the text beside the item.
+ assert.equal(await card.locator('.item-jobs p.on').count(),1);
+ const onJob=(await card.locator('.item-jobs p.on').textContent()).replace(/^[^:]+:\s*/,'');
+ assert.equal((await card.locator('.v3-preview .item-job').textContent()).trim(),onJob.trim());
+ // Players never see numbers for a hero: the fit line, when there is one, is words only.
+ assert.doesNotMatch(await card.locator('.v3-preview').textContent(),/\d+%|x\d|\d\.\d/);
+ // The Commander's slot shows the army job.
+ const cmdSlot=page.locator('.v3-lobby [data-act="item-slot"]',{hasText:'Xerxes'});
+ await cmdSlot.click();
+ assert.match(await card.locator('.item-jobs p.on').textContent(),/^On the Commander:/);
+ await shot('2c-item-commander');
+ await page.locator('.v3-lobby [data-act="item-slot"]',{hasText:'SpongeBob'}).click();
  await shot('2b-item-hero-chosen');
  await page.locator('.hero-lock[data-act="item-select"][data-hero="toons:spongebob-squarepants"]').click();
  await page.locator('.da-results-screen').first().waitFor({timeout:30000});

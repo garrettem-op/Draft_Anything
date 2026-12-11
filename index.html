@@ -1351,6 +1351,10 @@ canvas.lobby-lineup.strip { display: none; }
 .v3-body p b { color: var(--ink); }
 .v3-body p.item-best { color: var(--accent-strong); font-size: 15px; } .v3-body p.item-best b { color: var(--accent-strong); }
 .v3-body .v3-hint { color: var(--accent-strong); font-weight: 700; }
+.item-jobs { margin: 0 0 10px; display: grid; gap: 6px; }
+.item-jobs p { margin: 0; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; }
+.item-jobs p.on { border-color: var(--accent-strong); background: color-mix(in srgb, var(--accent-strong) 14%, transparent); color: var(--ink); }
+.v3-preview .item-fit { margin: 4px 0 0; font-weight: 700; font-size: 13px; } .v3-preview .item-fit.best { color: #7fdc8a; } .v3-preview .item-fit.less { color: #e0a45c; }
 .v3-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px 6px; }
 .v3-tile { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 6px 2px; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--muted); cursor: pointer; font: inherit; text-align: center; }
 .v3-tile:hover { background: rgba(255,255,255,.06); }
@@ -1404,8 +1408,9 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="army-beta/command.js?v=20261211-v3b"></script>
 <script src="army-beta/battle.js?v=20261211-v3"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
-<script src="data/items.js?v=20261211-v3d"></script>
-<script src="battle-viewer/item-art.js?v=20261211-v3d"></script>
+<script src="data/item-users.js?v=20261211-v3f"></script>
+<script src="data/items.js?v=20261211-v3f"></script>
+<script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
 <script src="data/brawl-combat.js?v=20261211-v3"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261211-dispositions"></script>
@@ -1416,7 +1421,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="battle-viewer/avatars.js?v=20261211c"></script>
 <script src="battle-viewer/effects.js?v=20261211c"></script>
 <script src="battle-viewer/viewer.js?v=20261211-humanoids"></script>
-<script src="battle-viewer/record.js?v=20261211-v3d"></script>
+<script src="battle-viewer/record.js?v=20261211-v3f"></script>
 <script src="battle-viewer/lobby.js?v=20261211-live"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -4603,14 +4608,23 @@ function itemChoices(action,itemId,roster,o={}){
   // An item with target 'enemy' (the Poison Mushroom) is used on a hero of the other team.
   const foe=item.target==='enemy',pickFrom=foe?o.theirs||{}:roster;
   const slot=SPORTS[sportKey].pos.find(p=>p.id===itemPickSlot&&pickFrom[p.id])||null,hero=slot?pickFrom[slot.id]:null;
+  // What the item does depends on the position it goes to; best users are kinds of hero, never a list (data/item-users.js).
+  const info=DA_ITEMS.describe(item),job=hero?DA_ITEMS.jobFor(item,slot,hero):null,U=window.DA_ITEM_USERS;
+  const roleName={tank:foe?'On an enemy Tank':'On a Tank',damage:foe?'On an enemy Damage dealer':'On a Damage dealer',commander:foe?'On the enemy Commander':'On the Commander'};
+  const fitLine=!job||!job.bucket||!U?'':job.fit==='best'?esc(hero.n)+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it works better on them.':'they get more out of it than most.')
+    :esc(hero.n)+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it does less to them.':'it adds little for them.');
+  const jobs=info?'<div class="item-jobs">'+['tank','damage','commander'].map(r=>'<p class="'+(job&&job.role===r?'on':'')+'"><b>'+roleName[r]+':</b> '+esc(info[r])+'</p>').join('')+'</div>'+
+    (info.best.length?'<p><b>'+(foe?'Works best on':'Best in the hands of')+':</b> '+esc(info.best.join(', '))+(info.half?' (others get half)':'')+'.</p>':'')+
+    (info.less.length?'<p><b>'+(foe?'Does less to':'Adds little for')+':</b> '+esc(info.less.join(', '))+'.</p>':''):'';
   const main='<div class="item-roll" style="display:contents"><div class="v3-head"><h2 class="h">Your item for this fight</h2><small>One roll per fight. No rerolls.</small></div>'+
     '<div class="v3-preview">'+itemEmblem(item)+(hero?heroFigure(hero,{cls:'hero-stage',full:true,px:240}):'')+
-      '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+'</small><b>'+esc(item.name)+'</b><p>'+esc(item.effectText)+'</p>'+
-      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(hero.n)+' · '+esc(slot.nm):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
+      '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+(info?' · '+esc(info.durationText):'')+'</small><b>'+esc(item.name)+'</b><p class="item-job">'+esc(job?job.text:info?'Its job depends on the position you give it to.':item.effectText)+'</p>'+
+      (fitLine?'<p class="item-fit '+job.fit+'">'+fitLine+'</p>':'')+
+      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(hero.n)+' · '+esc(slot.nm)+(slot.bench?' (does the Damage dealer job)':''):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
       '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero?'':'disabled')+'>Lock in</button>'+
       '<button type="button" class="btn item-decline" data-act="'+action+'" data-hero="">Decline the item</button></span></div>'+
     '<div class="v3-body">'+(hero?'':'<p class="v3-hint">'+(foe?'This one is for the other team: pick any of their heroes.':'Any hero on your team can use it.')+'</p>')+
-      '<p class="item-best"><b>Most effective against:</b> '+esc(item.best)+'.</p><p><b>Limits.</b> '+esc(item.limits)+'</p><p><b>With a hero\'s own gear.</b> '+esc(item.intrinsic)+'</p>'+
+      jobs+'<p class="item-best"><b>Most effective against:</b> '+esc(info?info.against:item.best)+'.</p>'+(job&&job.base?'<p><b>Limits.</b> '+esc(item.limits)+'</p>':'')+'<p><b>With a hero\'s own gear.</b> '+esc(item.intrinsic)+'</p>'+
       '<p><b>In its own story:</b> '+esc(item.users.slice(0,5).join(', '))+'. What it does here is a game rule, not a claim about canon.</p>'+
       '<p>This item stays the same if you leave and come back.</p>'+(o.extra||'')+
       (o.back?'<p style="margin-top:14px"><button class="btn" data-act="'+o.back+'">Back to roster</button></p>':'')+'</div></div>';
@@ -4624,11 +4638,14 @@ function itemReportHTML(combat,names){
     if(r.void)return who+' rolled '+item+', but it could not be used ('+esc(r.void)+').';
     if(r.declined)return who+' rolled '+item+' and declined it.';
     const gave=r.onEnemy?' used '+item+' on '+esc(r.heroName):' gave '+item+' to '+esc(r.heroName);
-    if(!r.fought)return who+gave+', who never entered the fight.';
+    const where=r.role==='commander'?' (Commander)':r.role==='tank'?' (Tank)':'';
+    const fit=r.fit==='best'?' '+esc(r.heroName)+' is one of its best users.':r.fit==='less'?' It adds little for a hero like '+esc(r.heroName)+'.':'';
+    const army=r.army?'<br>With the army: '+([r.army.added?r.army.added+' more enemy troops down':'',r.army.prevented?r.army.prevented+' of their own troops kept standing':''].filter(Boolean).join(', ')||'its effect held through the battle')+'.':'';
+    if(!r.fought)return who+gave+where+(r.army?'. '+esc(r.effectText)+army:r.role==='commander'?', who never had to fight: '+esc(r.effectText):', who never entered the fight.');
     const did=[r.added?'added '+r.added+' damage':'',r.prevented?'turned aside '+r.prevented+' damage':'',r.healed?'restored '+r.healed+' health':'',
       r.saved?'pulled '+esc(r.heroName)+' back from a knockout':'',r.sapped?'took '+r.sapped+' health from '+esc(r.heroName):'',r.cost?'cost its holder '+r.cost+' health':''].filter(Boolean);
-    return who+gave+'. '+esc(r.effectText)+'<br>'+
-      (r.triggers?'It came into play '+r.triggers+' time'+(r.triggers===1?'':'s')+', first in round '+r.firstRound+(r.lastRound!==r.firstRound?' and last in round '+r.lastRound:'')+': '+did.join(', ')+'.':'It never came into play.');
+    return who+gave+where+'. '+esc(r.effectText)+fit+army+'<br>'+
+      (r.triggers?'It came into play '+r.triggers+' time'+(r.triggers===1?'':'s')+', first in round '+r.firstRound+(r.lastRound!==r.firstRound?' and last in round '+r.lastRound:'')+': '+did.join(', ')+'.':r.army?'':'It never came into play.');
   };
   return '<section class="panel item-report" style="padding:12px"><h3 class="h">Items</h3>'+items.map(r=>'<p>'+line(r)+'</p>').join('')+'<p class="note">Item effects are game rules, not claims about canon.</p></section>';
 }
