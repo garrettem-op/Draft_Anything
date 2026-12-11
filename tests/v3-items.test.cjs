@@ -73,7 +73,7 @@ const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-arm
     moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
 }`;
 test('seeded fight: SpongeBob with the Power Stone turns a loss into a win, and the report says how',()=>{
-  const seed='v3-item-flip-16';
+  const seed='v3-item-flip-24';
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
   const hero='toons:spongebob-squarepants';
   assert.ok(base.ids[0].includes(hero));

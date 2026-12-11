@@ -47,7 +47,7 @@ Kept out (`EXCLUDED`, with reasons): Mjolnir (owner ruling), Lasso of Truth, Sto
 
 | What | How to reproduce |
 |---|---|
-| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-16`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on SpongeBob side 1 wins |
+| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-24`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on SpongeBob side 1 wins |
 | Decline changes nothing | seed `v3-item-decline` |
 | Duplicate, reserved, other team's hero refused | seed `v3-item-illegal` |
 | Each effect family | seed `v3-item-families`; Time Stone rescue `v3-item-save-*`; late Commander `v3-item-late-*` |
