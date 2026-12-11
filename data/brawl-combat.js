@@ -217,6 +217,17 @@
   const tacticsFor=c=>TACTICS[String(c.pool)+':'+String(c.n)]||{};
   // Exact selected form + active move. Magnitudes are arena tuning values.
   const MOVE_EFFECTS=new Map([
+    ["dc:The Flash (Barry Allen)|Future Flash (Barry Allen)|Lethal Speed Force lightning strikes","haste"],
+    ["dc:Reverse-Flash (Eobard Thawne)|Negative Speed Force lightning","haste"],
+    ["dc:Krypto|Super-bark shockwaves","area"],
+    ["harrypotter:Credence Barebone|Obscurus destructive energy wave","area"],
+    ["harrypotter:Obscurus|Destructive energy shockwaves","area"],
+    ["mcu:Hulk|World Breaker Hulk|World Breaker Shockwave","area"],
+    ["mcu:Hulk|Green Scar Hulk|Calculated shockwave stomps","area"],
+    ["mcu:Makkari|Sonic boom shockwaves","area"],
+    ["mcu:Druig|Mass mind control","control"],
+    ["games:Knuckles|Hyper Knuckles|Wall-Glitch Earthquake Shockwave","area"],
+    ["games:Dante|Sin Devil Trigger Dante|Demonic shockwaves","area"],
     ['dc:The Flash (Barry Allen)|Speed Force lightning throws','haste'],
     ['dc:The Flash (Wally West)|Kinetic energy theft','haste'],
     ['dc:Zoom (Hunter Zolomon)|Time-dilation punches','haste'],

@@ -49,3 +49,17 @@ test('a lone opponent takes psychic damage and is never selected for control',()
   assert.ok(!events.some(e=>e.type==='control'));
   assert.ok(events.some(e=>e.move==='Psychic attack'&&e.domain==='psychic'&&e.absorbed>0));
 });
+test('Druig uses his researched control move and keeps a damaging base attack',()=>{
+  const events=battle('mcu','Druig',4);
+  const cast=events.find(e=>e.by==='Druig'&&e.type==='control');
+  assert.ok(cast);
+  assert.ok(events.some(e=>e.attacker===cast.attacker&&e.move==='Psychic attack'&&e.absorbed>0));
+});
+test('Hyper Knuckles triggers area impacts on his selected form',()=>{
+  const events=app.run(`(()=>{
+    const a=ocTeam('brawl',{tk1:['games','Knuckles','Hyper Knuckles']},'nba');
+    const b=ocTeam('brawl',{},'muppets');
+    return DA_BRAWL_COMBAT.resolveBrawlCombat(a,b,[80,80],rngFrom(7),{trace:true}).events;
+  })()`);
+  assert.ok(events.some(e=>e.targeting==='area'&&e.move==='Wall-Glitch Earthquake Shockwave'));
+});
