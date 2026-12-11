@@ -17,9 +17,7 @@
   ];
   const SLOTS = { tk1: [.385, .33], tk2: [.385, .67], d1: [.25, .17], d2: [.2, .5], d3: [.25, .83], reserve: [.3, .5], reinforcement: [.31, .5], commander: [.29, .41], troops: [.33, .6] };
   const FLY = ['natural-flight', 'powered-flight', 'self-flight'];
-  const KIND = { melee: 'slash', physical: 'slash', toxin: 'slash', energy: 'beam', tech: 'beam', elemental: 'bolt',
-    magic: 'orb', psychic: 'wave', control: 'wave', cosmic: 'nova', reality: 'nova', time: 'nova' };
-  const KIND_COLOR = { slash: '#ffe9a8', beam: '#7df9ff', bolt: '#ff9a3c', orb: '#c58bff', wave: '#ff8fd8', nova: '#fff3b0', volley: '#ffe08a' };
+  const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
 
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -36,16 +34,6 @@
     while (lo < hi) { const m = (lo + hi + 1) >> 1; if (list[m][0] <= t) lo = m; else hi = m - 1; }
     return list[lo];
   }
-  function elementColor(move) {
-    const m = (move || '').toLowerCase();
-    if (/ice|frost|snow|cold|freez/.test(m)) return '#9be7ff';
-    if (/lightning|thunder|electr|shock|volt/.test(m)) return '#fff36b';
-    if (/water|tidal|wave|aqua|hydro/.test(m)) return '#5fb4ff';
-    if (/poison|toxi|venom|acid/.test(m)) return '#9cff6b';
-    if (/shadow|dark|death|necro/.test(m)) return '#b08cff';
-    return '#ff9a3c';
-  }
-
   // ---------------------------------------------------------------- timeline
   function build(replay) {
     const frontage = replay.field ? replay.field.frontage : 24;
@@ -85,15 +73,14 @@
       const e = { ...src, i };
       e.sig = e.type === 'hit' && !!e.move && e.move !== 'Standard attack';
       const strike = e.type === 'hit' || e.type === 'miss' || e.type === 'rebound';
-      e.t = t; e.d = strike ? (e.sig || e.finisher ? 1.05 : .62) : 1.2; e.ti = e.t + e.d * .55;
+      e.t = t; e.d = strike ? (e.sig || e.finisher ? 1.3 : .62) : 1.2; e.ti = e.t + e.d * .55;
       if (e.round !== lastRound) { rounds.push([e.t, e.round]); lastRound = e.round; }
-      let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 1.7 : 1) : e.type === 'last-stand' ? 3.4
+      let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4
         : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
       if (strike) {
         e.A = get(e.side, e.attacker); e.T = get(1 - e.side, e.target);
         if (e.A && e.T) {
-          e.kind = e.type === 'rebound' ? 'nova' : e.A.role === 'troops' ? 'volley' : e.sig ? (KIND[e.domain] || 'bolt') : 'slash';
-          e.color = e.kind === 'bolt' ? elementColor(e.move) : KIND_COLOR[e.kind];
+          Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: e.move, domain: e.domain, seed: i, by: e.A }));
           e.A.attacks.push(e); e.T.hitsTaken.push(e);
           if (e.type !== 'miss') { e.T.hp.push([e.ti, e.hp]); if (e.ko) { e.T.koT = e.ti; w += 1.8; } }
         }
@@ -196,15 +183,21 @@
     const p = fighterBase(tl, f, t);
     let alpha = 1;
     if (t < f.koT) for (const e of f.attacks) {
-      if (t < e.t || t > e.t + e.d || e.kind !== 'slash') continue;
+      if (t < e.t || t > e.t + e.d || !e.lunge) continue;
       const u = (t - e.t) / e.d, q = fighterBase(tl, e.T, t);
       const dx = q.x - p.x, dy = q.y - p.y, len = Math.hypot(dx, dy) || 1, reach = Math.max(0, len - (f.r + e.T.r) * .9);
       const k = u < .55 ? easeOut(u / .55) : 1 - easeInOut((u - .55) / .45);
       if (f.blink) { const there = u > .22 && u < .8; alpha = Math.abs(u - .22) < .08 || Math.abs(u - .8) < .08 ? .25 : 1; if (there) { p.x += dx / len * reach; p.y += dy / len * reach; } }
-      else { p.x += dx / len * reach * k; p.y += dy / len * reach * k; }
+      else {
+        p.x += dx / len * reach * k; p.y += dy / len * reach * k;
+        // A flyer swoops in on a curve instead of running straight at the target.
+        if (e.style === 'swoop') { const bend = Math.sin(k * Math.PI) * 70 * (e.i % 2 ? 1 : -1); p.x += -dy / len * bend; p.y += dx / len * bend; }
+      }
     }
     for (const e of f.hitsTaken) {
       const v = t - e.ti;
+      // Held in the air by a telekinetic grip, then dropped as the blow lands.
+      if (e.style === 'grip' && e.type !== 'miss' && t > e.t + e.d * .15 && v < .12) p.y -= 20 * easeOut(clamp((t - e.t - e.d * .15) / (e.d * .3), 0, 1)) * (v > 0 ? 1 - v / .12 : 1);
       if (e.type === 'miss' || v < 0 || v > .28 || !e.A) continue;
       const a = fighterBase(tl, e.A, t), dx = p.x - a.x, dy = p.y - a.y, len = Math.hypot(dx, dy) || 1;
       const kick = Math.min(16, 4 + (e.absorbed || 0) / 14) * (1 - v / .28);
@@ -372,57 +365,29 @@
   function drawStrike(c, tl, e, t) {
     if (!e.A || !e.T) return;
     const u = (t - e.t) / e.d, v = t - e.ti, miss = e.type === 'miss';
-    if (u < 0 || v > 1.3) return;
+    if (u < 0 || v > 1.5) return;
     const a = fighterPos(tl, e.A, t), b = fighterPos(tl, e.T, t);
     const ay = a.y - (e.A.flyer ? 12 : 0), by = b.y - (e.T.flyer ? 12 : 0);
-    const col = e.color, big = e.sig || e.finisher, power = clamp((e.incoming || 40) / 160, .5, 2.2);
+    const big = e.sig || !!e.finisher, power = clamp((e.incoming || 40) / 160, .6, 2);
     const off = miss ? { x: (hash(e.i * 5) - .5) * 90, y: (hash(e.i * 5 + 1) - .5) * 90 - 40 } : { x: 0, y: 0 };
     const tx = b.x + off.x, ty = by + off.y;
-    c.save(); c.lineCap = 'round';
-    if (u <= 1) {
-      const k = clamp(u / .55, 0, 1);
-      if (e.kind === 'beam') {
-        const on = u > .25 && u < .8 ? 1 : 0;
-        if (u <= .25) { c.globalAlpha = u / .25; c.fillStyle = col; c.beginPath(); c.arc(a.x, ay, 8 + u * 60, 0, 7); c.fill(); }
-        if (on) { for (const [w, al, cl] of [[22 * power, .25, col], [10 * power, .7, col], [4 * power, 1, '#fff']]) { c.globalAlpha = al; c.strokeStyle = cl; c.lineWidth = w * (1 + Math.sin(t * 60) * .12); c.beginPath(); c.moveTo(a.x, ay); c.lineTo(tx, ty); c.stroke(); } }
-      } else if (e.kind === 'bolt' || e.kind === 'orb') {
-        if (k < 1) {
-          const arc = Math.sin(k * Math.PI) * (e.kind === 'orb' ? 60 : 24), px = lerp(a.x, tx, easeInOut(k)), py = lerp(ay, ty, easeInOut(k)) - arc;
-          for (let j = 0; j < 9; j++) { const kk = Math.max(0, k - j * .03), qx = lerp(a.x, tx, easeInOut(kk)), qy = lerp(ay, ty, easeInOut(kk)) - Math.sin(kk * Math.PI) * (e.kind === 'orb' ? 60 : 24); c.globalAlpha = (1 - j / 9) * .5; c.fillStyle = col; c.beginPath(); c.arc(qx + (hash(e.i * 9 + j) - .5) * 8, qy + (hash(e.i * 9 + j + 50) - .5) * 8, (12 - j) * power * .7, 0, 7); c.fill(); }
-          c.globalAlpha = 1; c.fillStyle = '#fff'; c.beginPath(); c.arc(px, py, 6 * power, 0, 7); c.fill();
-          if (e.kind === 'orb') { c.strokeStyle = col; c.lineWidth = 2; c.beginPath(); c.arc(px, py, 14 * power + Math.sin(t * 30) * 3, 0, 7); c.stroke(); }
-        }
-      } else if (e.kind === 'wave') {
-        for (let j = 0; j < 4; j++) { const kk = clamp(k * 1.2 - j * .12, 0, 1); if (!kk || kk >= 1) continue; const px = lerp(a.x, tx, kk), py = lerp(ay, ty, kk); c.globalAlpha = .8 * (1 - kk * .5); c.strokeStyle = col; c.lineWidth = 4; c.beginPath(); c.arc(px, py, 10 + kk * 26, 0, 7); c.stroke(); }
-      } else if (e.kind === 'nova') {
-        if (k < 1) { c.globalAlpha = .5 + k * .5; c.fillStyle = col; c.beginPath(); c.arc(a.x, ay, e.A.r + 6 + Math.sin(k * 40) * 4 + k * 14, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 3; c.beginPath(); c.moveTo(a.x, ay); c.lineTo(lerp(a.x, tx, k), lerp(ay, ty, k)); c.stroke(); }
-      } else if (e.kind === 'volley') {
-        for (let j = 0; j < 12; j++) { const kk = clamp(k * 1.3 - hash(e.i * 7 + j) * .3, 0, 1); if (!kk || kk >= 1) continue; const sx = a.x + (hash(e.i + j * 3) - .5) * 150, sy = ay + (hash(e.i + j * 3 + 1) - .5) * 150; const px = lerp(sx, tx, kk), py = lerp(sy, ty, kk), qx = lerp(sx, tx, kk - .08), qy = lerp(sy, ty, kk - .08); c.globalAlpha = .9; c.strokeStyle = col; c.lineWidth = 2.5; c.beginPath(); c.moveTo(qx, qy); c.lineTo(px, py); c.stroke(); }
-      } else if (u > .4 && u < .75) {
-        // slash: an arc at the point of contact
-        const ang = Math.atan2(ty - ay, tx - a.x), s = (u - .4) / .35;
-        c.globalAlpha = 1 - s; c.strokeStyle = col; c.lineWidth = (big ? 9 : 5) * power; c.beginPath(); c.arc(tx, ty, e.T.r + 8, ang + Math.PI - 1.1 + s * .5, ang + Math.PI + 1.1 + s * .5); c.stroke();
-      }
-    }
+    // Cast attacks leave from where the attacker stands; lunging ones are drawn at the target.
+    const home = e.lunge ? a : fighterBase(tl, e.A, t);
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp(u / .55, 0, 1), t, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer ? 12 : 0),
+      bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
-      // impact: ring, sparks, number
-      const s = clamp(v / .45, 0, 1), R = (e.kind === 'nova' ? 150 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1);
-      if (s < 1) {
-        c.globalAlpha = (1 - s) * .9; c.strokeStyle = col; c.lineWidth = (big ? 8 : 5) * (1 - s) + 1; c.beginPath(); c.arc(b.x, by, e.T.r * .6 + R * easeOut(s), 0, 7); c.stroke();
-        if (e.kind === 'nova' || e.ko) { c.globalAlpha = (1 - s) * .35; c.fillStyle = e.ko ? '#fff' : col; c.beginPath(); c.arc(b.x, by, R * easeOut(s), 0, 7); c.fill(); }
-        const count = big ? 16 : 8;
-        for (let j = 0; j < count; j++) { const ang = hash(e.i * 11 + j) * 6.283, sp = (40 + hash(e.i * 11 + j + 99) * R) * easeOut(s); c.globalAlpha = 1 - s; c.fillStyle = j % 3 ? col : '#fff'; c.beginPath(); c.arc(b.x + Math.cos(ang) * sp, by + Math.sin(ang) * sp, 3.2 * (1 - s) + 1, 0, 7); c.fill(); }
-      }
+      const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1);
+      FX.drawImpact(c, { impact: e.impact, style: e.style, color: e.color, s: clamp(v / .45, 0, 1), v, t, bx: b.x, by, R, rT: e.T.r, seed: e.i * 17 + 3, big, ko: e.ko });
       if (v < 1.2) {
         const s2 = v / 1.2, size = 18 + Math.min(24, (e.absorbed || 0) / 12);
-        c.globalAlpha = 1 - s2 * s2;
+        c.save(); c.globalAlpha = 1 - s2 * s2;
         text(c, e.ko ? 'KO!' : '-' + (e.absorbed != null ? e.absorbed : e.amount), b.x + (hash(e.i) - .5) * 30, by - e.T.r - 26 - s2 * 46, e.ko ? 44 : size, e.ko ? '#ff4a3d' : big ? '#ffe066' : '#fff', { weight: 900 });
+        c.restore();
       }
     } else if (v >= 0 && v < .8) {
-      c.globalAlpha = 1 - v / .8; text(c, 'miss', tx, ty - 10 - v * 20, 17, '#d7d7d7', { italic: true, weight: 600 });
+      c.save(); c.globalAlpha = 1 - v / .8; text(c, 'miss', tx, ty - 10 - v * 20, 17, '#d7d7d7', { italic: true, weight: 600 }); c.restore();
     }
-    c.restore();
-    if (big && u >= 0 && t < e.t + e.d + .7 && e.type === 'hit') pill(c, e.move, a.x, ay - e.A.r - 40, 17, 'rgba(10,10,20,.82)', col);
+    if (e.sig && u >= 0 && t < e.t + e.d + .7 && e.type === 'hit') pill(c, e.move, a.x, ay - e.A.r - 40, 17, 'rgba(10,10,20,.82)', e.color);
   }
 
   function drawSupport(c, tl, e, t) {

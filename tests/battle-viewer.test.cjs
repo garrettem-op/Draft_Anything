@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const { loadApp } = require('./helpers/option-c-app-harness.cjs');
 const { record } = require('../battle-viewer/record.js');
 const viewer = require('../battle-viewer/viewer.js');
+const effects = require('../battle-viewer/effects.js');
 
 const app = loadApp();
 const env = app.run('({playGame,teamScore,rngFrom,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage})');
@@ -84,4 +85,37 @@ test('the playback timeline ends where the engine ended', () => {
       assert.equal(army.dots.filter(d => d.dieT === Infinity).length, expected, 'soldiers left standing, seed ' + s);
     }
   }
+});
+
+test('special moves get an animation that fits what the engine says they are', () => {
+  const look = (move, domain, by = {}) => effects.styleOf({ type: 'hit', sig: true, move, domain, seed: 1, by: { id: 'x', role: 'hero', ...by } }).style;
+  const expected = [
+    ['God of Thunder lightning strike', 'energy', 'lightning'], ['Force lightning', 'energy', 'lightning'], ['Heat vision', 'energy', 'eyebeam'],
+    ['Omega Beams', 'cosmic', 'eyebeam'], ['Repulsor blast', 'energy', 'beam'], ['Lightsaber combat', 'energy', 'saber'], ['Flamethrower', 'elemental', 'flame'],
+    ['Ice Beam', 'elemental', 'ice'], ['Hydro Pump', 'elemental', 'water'], ['Earthquake', 'elemental', 'quake'], ['Canary Cry sonic blast', 'energy', 'sonic'],
+    ['Stunning Spells', 'magic', 'spell'], ['Wand casting', 'magic', 'spell'], ['Mystic arts', 'magic', 'rune'], ['Telekinesis', 'psychic', 'grip'],
+    ['Hypnosis', 'control', 'mind'], ['Controls ants', 'control', 'swarm'], ['Infinity Stone annihilation', 'cosmic', 'cosmic'],
+    ['Fifth-dimensional revision', 'reality', 'reality'], ['Feral claw slashing', 'melee', 'claw'], ['Spin Dash', 'melee', 'spin'],
+    ['Fear toxin gas dispersal', 'control', 'toxin'], ['RYNO missile barrage', 'tech', 'missile'], ['Vine Whip', 'elemental', 'whip'],
+  ];
+  for (const [move, domain, style] of expected) assert.equal(look(move, domain), style, move);
+  // A physical move never turns into a projectile because of a word in its name.
+  assert.equal(effects.LUNGE.has(look('Gamma-powered strikes and shockwaves', 'melee')), true);
+  assert.equal(look('Fire punch', 'physical'), 'smash');
+  // Standard attacks vary with the attacker, and troops always fire a volley.
+  const plain = by => effects.styleOf({ type: 'hit', sig: false, move: 'Standard attack', domain: 'physical', seed: 4, by }).style;
+  assert.equal(plain({ role: 'hero', giant: true }), 'stomp');
+  assert.equal(plain({ role: 'hero', flyer: true }), 'swoop');
+  assert.equal(plain({ role: 'troops' }), 'volley');
+  assert.ok(new Set([1, 2, 3, 4, 5, 6, 7, 8].map(seed => effects.styleOf({ type: 'hit', sig: false, seed, by: { role: 'hero' } }).style)).size > 1);
+});
+
+test('every attack in a recorded battle resolves to a known animation', () => {
+  const known = new Set([...effects.RULES.map(r => r[0]), 'stomp', 'swoop', 'jab', 'cross', 'combo', 'volley', 'rebound']);
+  const seen = new Set();
+  for (const { s, armyIds } of cases) {
+    const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    for (const e of tl.events) if (e.A && e.T) { assert.ok(known.has(e.style) && e.color && e.impact, e.move + ' -> ' + e.style); seen.add(e.style); }
+  }
+  assert.ok(seen.size >= 10, 'a spread of animations appears across ordinary battles: ' + [...seen].join(','));
 });
