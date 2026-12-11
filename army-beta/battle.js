@@ -64,6 +64,9 @@ const SUPPORT = Object.freeze({
   'dora-milaje':[{kind:'beast',heavy:true,name:'War rhinos',minFrontage:16,every:3,kills:2,basis:'Wakanda: the border tribe rides rhinos'}],
 });
 const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
+// What a commander is worth to the troops: their own leader lifts them, a researched rival
+// (army-beta/command.js) holds them back by the same amount. Game values, not research claims.
+const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08});
 // The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
 function supportFor(force, field) {
   const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range;
@@ -118,7 +121,9 @@ function startBattle(forces, teams, field, rng) {
   const command = teams.map((team,i)=>{
     const leader = team.rows.find(r=>r.pos.coach&&r.cand);
     const affinity = leader?.cand.id === forces[i].commanderId;
-    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity};
+    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand.id)||{kind:affinity?'affinity':'neutral',basis:''};
+    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity,
+      rival:relation.kind==='rival',basis:relation.basis,edge:COMMAND_EDGE[relation.kind]||0};
   });
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
@@ -148,7 +153,7 @@ function startBattle(forces, teams, field, rng) {
     const defense=ranged?enemy.ratings.rangedDefense:enemy.ratings.meleeDefense;
     const reach=mine?.surround?Math.ceil(field.frontage*mine.surround):field.frontage;
     const active=Math.min(company.units,reach);
-    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+(command[side].affinity?0.08:0);
+    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+command[side].edge;
     const mobileContact=0.75+r.mobility/400;
     let hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
     // The attackers' style.
@@ -252,5 +257,5 @@ function startBattle(forces, teams, field, rng) {
     report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
 }
 
-root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
+root.DA_ARMY_BATTLE={COMMAND_EDGE,forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
 })(globalThis);

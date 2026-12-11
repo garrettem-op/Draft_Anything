@@ -1,0 +1,234 @@
+// Version 3 equippable items: catalog, pool rules, real-fight effects, Campaign and Head-to-Head persistence.
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {loadApp}=require('./helpers/option-c-app-harness.cjs');
+const ITEMS=require('../data/items.js');
+const app=loadApp();
+const roster=JSON.parse(app.run(`JSON.stringify(getCands('mashup').map(c=>({id:c.id,n:c.n,forms:(variantOptions(c)||[]).map(f=>f.name)})))`));
+const byId=new Map(roster.map(c=>[c.id,c]));
+
+test('catalog is complete, sourced and spans several universes; signature gear is kept out',()=>{
+  assert.ok(ITEMS.validateCatalog());
+  assert.ok(ITEMS.CATALOG.length>=20);
+  assert.ok(new Set(ITEMS.CATALOG.map(i=>i.universe)).size>=8);
+  for(const kind of ['weapon','armor','accessory','relic','artifact'])assert.ok(ITEMS.CATALOG.some(i=>i.kind===kind),kind);
+  assert.ok(!ITEMS.CATALOG.some(i=>/mjolnir|lasso|master sword/i.test(i.name+i.id)));
+  assert.ok(ITEMS.EXCLUDED.some(x=>x.name==='Mjolnir'));
+  assert.equal(ITEMS.CATALOG.filter(i=>i.id.endsWith('-stone')).length,6);
+});
+test('every reservation and matchup id names a real roster entry and form',()=>{
+  for(const entry of ITEMS.INTRINSIC){
+    const c=byId.get(entry.id);
+    assert.ok(c,entry.id);
+    if(entry.form)assert.ok(c.n===entry.form||c.forms.includes(entry.form),entry.id+' form '+entry.form);
+  }
+  for(const id of ITEMS.get('kryptonite').effect.strike.versus)assert.ok(byId.has(id),id);
+});
+test('a drafted form that already carries an artifact reserves it, including stones inside a Gauntlet',()=>{
+  const ids=pool=>pool.map(i=>i.id);
+  assert.ok(!ids(ITEMS.legalPool([[{id:'mcu:vision',n:'Vision'}],[]])).includes('mind-stone'));
+  assert.ok(ids(ITEMS.legalPool([[{id:'mcu:thanos',n:'Thanos'}],[]])).includes('power-stone'));
+  const gauntlet=ids(ITEMS.legalPool([[],[{id:'mcu:thanos',n:'Infinity Gauntlet Thanos'}]]));
+  assert.ok(!gauntlet.some(id=>id.endsWith('-stone')));
+  assert.ok(gauntlet.includes('one-ring'));
+  assert.ok(!ids(ITEMS.legalPool([[{id:'lotr:frodo-baggins',n:'Frodo Baggins'}],[]])).includes('one-ring'));
+  assert.ok(ids(ITEMS.legalPool([[{id:'lotr:gollum-smeagol',n:'Sméagol (Before the Ring)'}],[]])).includes('one-ring'));
+  assert.ok(!ids(ITEMS.legalPool([[{id:'harrypotter:lord-voldemort',n:'Voldemort with Elder Wand'}],[]])).includes('elder-wand'));
+  // A composite in the pool is blocked by a part already rolled, and blocks its parts.
+  const whole={id:'gauntlet-test',artifacts:['infinity-gauntlet'],weight:1};
+  const catalog=[...ITEMS.CATALOG,whole];
+  assert.ok(!ids(ITEMS.legalPool([[],[]],['power-stone'],catalog)).includes('gauntlet-test'));
+  assert.ok(!ids(ITEMS.legalPool([[],[]],[whole],catalog)).some(id=>id.endsWith('-stone')));
+});
+test('one roll per side: seeded, repeatable, never the same artifact on both sides, deterministic when the pool runs out',()=>{
+  const rosters=[[{id:'mcu:vision',n:'Vision'}],[{id:'lotr:frodo-baggins',n:'Frodo Baggins'}]];
+  const seen=new Set();
+  for(let i=0;i<400;i++){
+    const [a,b]=ITEMS.rollFight('fight-'+i,rosters);
+    assert.deepEqual(ITEMS.rollFight('fight-'+i,rosters),[a,b]);
+    assert.notEqual(a,b);
+    assert.ok(a!=='mind-stone'&&b!=='mind-stone'&&a!=='one-ring'&&b!=='one-ring');
+    seen.add(a);seen.add(b);
+  }
+  assert.equal(seen.size,ITEMS.CATALOG.length-2);
+  // A roll that was already revealed is kept; only the open side is rolled.
+  assert.equal(ITEMS.rollFight('fight-1',rosters,{fixed:['sting',undefined]})[0],'sting');
+  assert.notEqual(ITEMS.rollFight('fight-1',rosters,{fixed:['sting',undefined]})[1],'sting');
+  const one=[ITEMS.get('darksaber')];
+  for(let i=0;i<20;i++){
+    const rolls=ITEMS.rollFight('thin-'+i,[[],[]],{catalog:one});
+    assert.deepEqual([...rolls].sort(),['darksaber',null].sort());
+    assert.deepEqual(ITEMS.rollFight('thin-'+i,[[],[]],{catalog:one}),rolls);
+  }
+  assert.deepEqual(ITEMS.rollFight('empty',[[],[]],{catalog:[]}),[null,null]);
+});
+
+const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-army'])=>{
+  const [A,B]=randomRosters('brawl',getCands(pool),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
+  A.armyId=armies[0];B.armyId=armies[1];A.armyField=DA_ARMY_BATTLE.fields[1];
+  if(items[0])A.item=items[0];if(items[1])B.item=items[1];
+  const g=playGame('brawl',A,B,0,rngFrom(seed+':fight'),true);
+  return {winner:g.winner,line:g.line,items:g.combat.items||null,rounds:g.combat.rounds,
+    ids:[A,B].map(t=>t.rows.map(r=>r.cand.id)),names:[A,B].map(t=>t.rows.map(r=>r.cand.n)),
+    moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
+}`;
+test('seeded fight: SpongeBob with the Power Stone turns a loss into a win, and the report says how',()=>{
+  const seed='v3-item-flip-16';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+  const hero='toons:spongebob-squarepants';
+  assert.ok(base.ids[0].includes(hero));
+  const equipped=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'power-stone',hero:${JSON.stringify(hero)}},null])`);
+  assert.equal(base.winner,1);
+  assert.equal(equipped.winner,0);
+  const r=equipped.items[0];
+  assert.equal(r.heroName,'SpongeBob SquarePants');
+  assert.equal(r.universe,'Marvel');
+  assert.ok(r.fought&&r.added>0&&r.cost>0&&r.triggers>0&&r.firstRound>=1&&r.lastRound>=r.firstRound);
+  // Native kit preserved: the hero's own signature move is unchanged by the item.
+  const move=x=>x.moves[0].find(m=>m[0]===hero);
+  assert.equal(move(equipped)[1],move(base)[1]);
+  assert.equal(move(equipped)[2],'power-stone');
+  // Same seed, same decision: the same fight every time (replay).
+  assert.deepEqual(app.run(`(${fight})(${JSON.stringify(seed)},[{id:'power-stone',hero:${JSON.stringify(hero)}},null])`),equipped);
+});
+test('declining changes nothing in the fight and is reported',()=>{
+  const seed='v3-item-decline';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+  const declined=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'elder-wand',hero:null},{id:null,hero:null}])`);
+  assert.deepEqual({...declined,items:null,moves:null},{...base,items:null,moves:null});
+  assert.equal(declined.items[0].declined,true);
+  assert.equal(declined.items[0].fought,false);
+  assert.equal(declined.items[1].exhausted,true);
+});
+test('the resolver itself refuses a duplicate artifact, a reserved artifact and a hero from the other team',()=>{
+  const seed='v3-item-illegal';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null],'mcu')`);
+  const [a,b]=base.ids;
+  const dup=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'darksaber',hero:${JSON.stringify(a[0])}},{id:'darksaber',hero:${JSON.stringify(b[0])}}],'mcu')`);
+  assert.equal(dup.items[0].void,'');
+  assert.equal(dup.items[1].void,'already in this fight');
+  const stolen=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'sting',hero:${JSON.stringify(b[0])}},null],'mcu')`);
+  assert.equal(stolen.items[0].void,'hero is not on this team');
+  assert.equal(stolen.winner,base.winner);
+  assert.equal(ITEMS.illegal({id:'mind-stone',hero:'mcu:vision'},[{id:'mcu:vision',n:'Vision'}],[[{id:'mcu:vision',n:'Vision'}],[]]),'already carried by a drafted hero');
+});
+test('each effect family fires in a real fight and stays within its limits',()=>{
+  const seed='v3-item-families';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+  const hero=base.ids[0][0];
+  const run=id=>app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(hero)}},null])`).items[0];
+  assert.ok(run('mithril-coat').prevented>0);
+  assert.ok(run('space-stone').prevented>0);
+  assert.ok(run('super-star').prevented>0);
+  assert.ok(run('super-star').lastRound<=3);
+  assert.ok(run('soul-stone').healed>=0);
+  assert.ok(run('darksaber').added>0);
+  const ring=run('one-ring');
+  assert.ok(ring.prevented>0&&ring.cost>0);
+  // Kryptonite does nothing unless a Kryptonian is across the field.
+  assert.equal(run('kryptonite').added,0);
+});
+test('CPU plays by the same rules: one legal item, on its own drafted hero, or a reasoned decline',()=>{
+  const checked=app.run(`(()=>{
+    const out=[];
+    for(let i=0;i<60;i++){
+      const seed='v3-cpu-'+i;
+      const [A,B]=randomRosters('brawl',getCands('mashup'),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
+      const rosters=[A,B].map(t=>t.rows.map(r=>r.cand));
+      const [mine,cpu]=DA_ITEMS.rollFight(seed,rosters);
+      const d=DA_ITEMS.cpuEquip(cpu,B.rows,rosters[0]);
+      out.push({cpu,d,own:B.rows.filter(r=>!r.pos.coach&&!r.pos.bench).some(r=>r.cand.id===d.hero),why:DA_ITEMS.illegal(d,rosters[1],rosters,[mine]),mine});
+    }
+    return out;})()`);
+  for(const x of checked){
+    assert.equal(x.d.id,x.cpu);
+    assert.equal(x.why,'');
+    assert.notEqual(x.cpu,x.mine);
+    if(x.d.hero===null)assert.equal(x.cpu,'kryptonite');else assert.ok(x.own);
+  }
+  assert.ok(checked.some(x=>x.d.hero));
+});
+test('Campaign: the roll is saved when revealed and survives reload, backing out and a roster change; the decision reaches the report',()=>{
+  const a=loadApp();
+  const result=a.run(`(()=>{
+    const v=S.campaign={...campaignDefault(),sport:'brawl',status:'draft',step:0,stageOrder:[8],seed:'v3-item-campaign',teamName:'Item test'};
+    const candidates=getCands('mashup');
+    v.roster={tk1:candidates[0],tk2:candidates[1],d1:candidates[2]};
+    campaignPlay();
+    const army=armySelection;armySelection=null;
+    campaignPlay(armyCatalog[0].id,army.field,army.cpuId);
+    const first=itemSelection?.roll,stage=v.status;
+    const saved=JSON.parse(localStorage.getItem('da.campaign.v1')).itemRolls;
+    // Leave, reload from storage, change the roster and come back: still the same item.
+    itemSelection=null;
+    S.campaign=loadCampaign();
+    const w=S.campaign;
+    w.stageOrder=[8]; // the one-stage fixture order is not a saved shape; everything else comes from storage
+    w.roster={tk1:candidates[0],tk2:candidates[1],d1:candidates[3]};
+    campaignPlay();const army2=armySelection;armySelection=null;
+    campaignPlay(armyCatalog[0].id,army2.field,army2.cpuId);
+    const second=itemSelection?.roll;
+    const screen=itemChoices('item-select',second,campaignVariantRoster(w));
+    const pending=itemSelection;itemSelection=null;
+    campaignPlay(pending.armyId,pending.field,pending.cpuId,{hero:candidates[0].id});
+    return {first,second,stage,saved,screen,phase:w.status,report:w.result?.report||'',hero:candidates[0].n,name:DA_ITEMS.get(first).name,stored:w.itemRolls};
+  })()`);
+  assert.ok(result.first);
+  assert.equal(result.stage,'draft');
+  assert.equal(result.second,result.first);
+  assert.equal(Object.values(result.saved)[0].mine,result.first);
+  assert.match(result.screen,/Decline the item/);
+  assert.match(result.screen,/No rerolls/);
+  assert.doesNotMatch(result.screen,/reroll<\/button>/i);
+  assert.equal(result.phase,'results');
+  assert.match(result.report,/class="panel item-report"/);
+  assert.ok(result.report.includes(result.name)&&result.report.includes(result.hero));
+  assert.equal(Object.values(result.stored)[0].decision.hero.length>0,true);
+});
+test('Head-to-Head: rolls are stored with the contest, simultaneous decisions from two devices both land, and a retry cannot change one',async()=>{
+  // Two separate page instances (two devices) sharing one contest document behind an exclusive lease.
+  const host=loadApp(),guest=loadApp();
+  const picks=JSON.parse(host.run(`(()=>{const pool=getCands('mcu'),picks=[];SPORTS.brawl.pos.forEach((p,i)=>{picks.push({s:'host',slot:p.id,cid:pool[i*2].id});picks.push({s:'guest',slot:p.id,cid:pool[i*2+1].id});});return JSON.stringify(picks);})()`));
+  let d={id:'v3-item-room',sport:'brawl',poolId:'mcu',status:'armies',host:'h',guest:'g',picks,rules:{upsets:'off'}};
+  let held=false,updates=0,contended=0;
+  const ref={get:async()=>({data:()=>d}),update:async delta=>{updates++;d={...d,...JSON.parse(JSON.stringify(delta))};held=false;},
+    acquire:async()=>{if(held)contended++;while(held)await new Promise(r=>setImmediate(r));held=true;return {acquired:true};}};
+  const devices={h:host,g:guest};
+  for(const [uid,app] of Object.entries(devices))app.run(`(ref,uid,id)=>{S.cap.db={doc:()=>ref};S.cap.uid=uid;S.h2h.cid=id;}`)(ref,uid,d.id);
+  const call=async(uid,code,...args)=>{const app=devices[uid];app.run(`d=>{S.h2h.contest=d;}`)(d);const r=await app.run(code)(...args);held=false;return r;};
+  const first=host.run(`armyFirstSide('v3-item-room')`),second=first==='host'?'guest':'host';
+  const armies=JSON.parse(host.run(`JSON.stringify(armyCatalog.slice(0,2).map(f=>f.id))`));
+  await call(d[first],`id=>pickH2HArmy(id)`,armies[0]);
+  await call(d[second],`id=>pickH2HArmy(id)`,armies[1]);
+  assert.equal(d.status,'items');
+  const rolls={...d.itemRolls};
+  assert.ok(rolls.host&&rolls.guest&&rolls.host!==rolls.guest);
+  // Each device computes the same rolls on its own.
+  for(const app of [host,guest])assert.deepEqual(JSON.parse(app.run(`d=>JSON.stringify(h2hItemRolls(d))`)(d)),rolls);
+  const screen=await call('h',`()=>renderRoom()`);
+  assert.match(screen,/Decline the item/);
+  const hostHero=picks.find(p=>p.s==='host'&&p.slot==='tk1').cid,guestHero=picks.find(p=>p.s==='guest'&&p.slot==='d1').cid;
+  // Both players decide at the same moment.
+  for(const app of [host,guest])app.run(`d=>{S.h2h.contest=d;}`)(d);
+  await Promise.all([host.run(`h=>pickH2HItem(h)`)(hostHero),guest.run(`()=>pickH2HItem(null)`)()]);
+  held=false;
+  assert.ok(contended>=1,'the two decisions really overlapped');
+  const after=JSON.parse(JSON.stringify(d.items));
+  assert.deepEqual(after,{host:{id:rolls.host,hero:hostHero},guest:{id:rolls.guest,hero:null}});
+  assert.equal(d.status,'complete');
+  // Retries, a changed mind, a hero from the other team: nothing moves.
+  const count=updates;
+  await call('h',`()=>pickH2HItem(null)`);
+  await call('g',`h=>pickH2HItem(h)`,guestHero);
+  await call('g',`h=>pickH2HItem(h)`,hostHero);
+  assert.equal(updates,count);
+  assert.deepEqual(JSON.parse(JSON.stringify(d.items)),after);
+  // Replay: every render re-runs the fight from the stored decisions and gets the same report on both devices.
+  const one=await call('h',`()=>renderH2HResult(S.h2h.contest)`),two=await call('h',`()=>renderH2HResult(S.h2h.contest)`);
+  const theirs=await call('g',`()=>renderH2HResult(S.h2h.contest)`);
+  assert.equal(one,two);
+  const report=x=>x.match(/<section class="panel item-report"[\s\S]*?<\/section>/)[0];
+  assert.equal(report(one),report(theirs));
+  assert.ok(report(one).includes(JSON.parse(host.run(`id=>JSON.stringify(DA_ITEMS.get(id).name)`)(rolls.host))));
+  assert.match(report(one),/declined it/);
+});

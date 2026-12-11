@@ -486,6 +486,9 @@
     });
     const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
     const supportActive=[true,true];
+    // Version 3: one equippable item per side (data/items.js). It adjusts settled blows through the
+    // hooks marked `gear` below and never edits a fighter's own kit. Absent items leave the fight untouched.
+    const gear=root?.DA_ITEMS?.attach?.(teams,fighters,log)||null;
     // Army battles: the Reinforcement steps into the first fallen hero's place in the same round and
     // cannot be attacked until it has taken its first turn. Leaderless units fall back to the Commander.
     let roundActions=null;
@@ -504,6 +507,7 @@
       }
       fighters[f.side].push(entrant);
       names[f.side].set(entrant.id,entrant.name);
+      gear?.join(entrant,round);
       if(next.firstStrike){
         entrant.entering=true;
         if(roundActions)roundActions.push({f:entrant,initiative:-1,entry:true});
@@ -513,6 +517,7 @@
     let round=0,attacks=0;
     const limit=options.army?600:90;
     for(round=1;round<=limit;round++) {
+      gear?.round(round);
       if(round>=MEDIC_FIRST_ROUND&&(round-MEDIC_FIRST_ROUND)%MEDIC_EVERY===0)for(let side=0;side<2;side++){
         const medic=medics[side];
         if(!medic||!supportActive[side])continue;
@@ -721,6 +726,7 @@
         if(!finisher&&!bodily&&!options.army?.isTroops(f)&&target.protection&&target.protection.against.includes(f.researchId)){
           rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
         }
+        if(gear)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
         if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
         if(finisher)f.finishers++;
         const dealt=Math.min(target.hp,incoming);
@@ -733,6 +739,7 @@
         target.receivedHits++;
         const t=f.targets[target.id]||(f.targets[target.id]={name:target.name,hits:0,dmg:0});
         t.hits++;t.dmg+=incoming;
+        if(gear)gear.settle(f,target,dealt,{round,finisher});
         // Extraction: once a fight, the side's Reinforcement pulls a fallen ally out and back in.
         const ext=supports[target.side];
         if(target.hp===0&&!options.army&&ext&&ext.kind==='extraction'&&!ext.extracted){
@@ -785,7 +792,7 @@
           apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',
           powerLimit:f.ability?.limit||'',powerContinuity:f.ability?.continuity||'',
-          wear:f.wear,koRound:f.koRound,targets:f.targets
+          wear:f.wear,koRound:f.koRound,targets:f.targets,...(gear?gear.fighterReport(f):{})
         }))
       };
     };
@@ -807,6 +814,7 @@
     result.storyEvents=[...new Map([...storyFirst,...storyBig,...storyPower,storyGuard,...storyKOs]
       .filter(Boolean).map(e=>[e.seq,e])).values()].sort((a,b)=>a.seq-b.seq);
     if(events)result.events=events;
+    if(gear)result.items=gear.report();
     return result;
   }
   // apexRankOf is exported read-only so the Option C shadow evaluator reports the

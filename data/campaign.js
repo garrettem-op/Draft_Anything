@@ -417,7 +417,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{}});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -976,7 +976,7 @@ function renderCampaignDraft(){
     <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>${renderCampaignSurgeDialog(v)}
   </section>`;
 }
-function campaignPlay(armyId,field,cpuArmyId){
+function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   const v=S.campaign,st=campaignStage();
   if(v.status!=='draft'||v.defeat)return;
   if(campaignCheckExhaustion(v,st))return;
@@ -1002,6 +1002,22 @@ function campaignPlay(armyId,field,cpuArmyId){
     const field=armyField(rng);
     const cpuId=attempt%2===0?armyCpu(teamScore(v.sport,campaignCpuActiveRoster(v,st,first.roster,0)),field):null;
     armySelection={kind:'campaign',field,cpuId,excluded:cpuId?[cpuId]:[]};return;
+  }
+  // Version 3: one item roll per side for this attempt. The roll is saved the moment it is revealed, so
+  // a reload, backing out or changing the roster cannot produce a different one. No rerolls.
+  let itemRoll=null;
+  if(v.sport==='brawl'&&typeof DA_ITEMS!=='undefined'){
+    const attempt=(Number(v.attempts?.[v.step])||0)+1,key=v.step+':'+attempt;
+    if(!v.itemRolls?.[key]){
+      const [mine,cpu]=DA_ITEMS.rollFight(campaignCombatSeed(v,0,attempt)+':items',[activeRoster,campaignCpuActiveRoster(v,st,first.roster,0)]);
+      v.itemRolls={[key]:{mine,cpu}};saveCampaign();
+    }
+    itemRoll=v.itemRolls[key];
+    if(itemDecision===undefined&&itemRoll.mine&&!itemRoll.decision){itemSelection={armyId,field,cpuId:cpuArmyId,roll:itemRoll.mine};return;}
+    if(!itemRoll.decision){
+      const hero=itemRoll.mine&&itemDecision?.hero||null;
+      itemRoll.decision={hero:Object.values(activeRoster).some(c=>c.id===hero)?hero:null};
+    }
   }
   const variants=variantForms(v);
   const variant=variants[0]||null;
@@ -1030,6 +1046,12 @@ function campaignPlay(armyId,field,cpuArmyId){
     if(v.sport==='brawl'){
       score.armyId=armyId;score.armyField=index===0?field:armyField(rngFrom(gameSeed+':field'));
       oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      if(itemRoll){
+        // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
+        score.item={id:itemRoll.mine,hero:itemRoll.decision.hero};
+        const cpuItem=index===0?itemRoll.cpu:DA_ITEMS.rollFight(gameSeed+':items',[activeRoster,rivalRoster],{fixed:[itemRoll.mine,undefined]})[1];
+        oppScore.item=DA_ITEMS.cpuEquip(cpuItem,oppScore.rows,activeRoster);
+      }
     }
     const game=playGame(v.sport,score,oppScore,SEASONS[v.sport].sigma*1.1,rngFrom(gameSeed),true);
     if(game.winner===null)return null;
@@ -1039,7 +1061,7 @@ function campaignPlay(armyId,field,cpuArmyId){
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
       ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc(x.n)).join('')}</p>`;
-    const report=armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
+    const report=itemReportHTML(game.combat,[v.teamName||'Your team',name])+armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
       note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary
     });
     return {win,name,ourPoints,theirPoints,commander,tactics,muppetTeam:score.muppetTeam,

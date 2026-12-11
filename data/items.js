@@ -1,0 +1,416 @@
+// Draft Anything V3: equippable items (issue #725, pillar 5; owner decisions 2026-12-11).
+//
+// One random item roll per side per fight. The side may equip it on any one drafted hero or decline.
+// Every hero can use every item: there are no universe, class, species, morality, strength or
+// worthiness restrictions, and no rerolls.
+//
+// Two kinds of statement live in this file and they are kept apart on purpose:
+//   * CANON  (universe, continuity, users, basis, evidence): what the sources say about the object.
+//   * GAME   (effect, effectText, limits, weight): arena tuning chosen for this game. These numbers are
+//            not research claims and nothing in the sources supports a cross-universe result.
+//
+// Pool eligibility is about the item's own history: it is in the pool when it is ordinarily unbound
+// (issued, found, brewed, mined) or has a genuinely shared history of holders. Personal signature
+// gear stays with its owner and is listed in EXCLUDED with the reason.
+(function(root){
+'use strict';
+
+const V='https://';
+// verified: 'search' = the URL was returned by a web search on 2026-12-11; 'unchecked' = a standard
+// reference URL that was not opened in this pass. The primary work in `ref` is the evidence either way.
+const src=(id,ref,url,supports,verified='search')=>({id,ref,url:V+url,supports,verified});
+
+// Physical delivery, as the combat resolver names it: plain attacks are 'physical'.
+const PHYSICAL=['physical','melee','tech','toxin'];
+// Powers that need no aim (the resolver's own list): a wearer who cannot be seen can still be hit by them.
+const UNAIMED=['reality','cosmic','magic','psychic','control','time'];
+const KRYPTONIANS=['dc:superman','dc:supergirl-kara-zor-el','dc:power-girl','dc:general-zod','dc:superboy-conner-kent','dc:krypto','dc:bizarro','dc:doomsday'];
+
+const STONE_NOTE='One of six Infinity Stones. A drafted form that already holds it, or a Gauntlet that contains it, reserves it before the roll.';
+const CATALOG=[
+  {id:'power-stone',artifacts:['infinity-stone:power'],name:'Power Stone',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Ronan the Accuser','Star-Lord and the Guardians (shared grip)','Thanos','Eson the Searcher (recording)'],
+    evidence:[src('gotg','Guardians of the Galaxy (2014): the Orb changes hands five times; Ronan sets it in his hammer; the Guardians share its power','en.wikipedia.org/wiki/Infinity_Stones','Holders of the Power Stone and that it destroys most who touch it')],
+    effect:{strike:{share:.30,every:1},drain:{rate:.03,from:2}},
+    effectText:'Every blow that lands hits much harder. The stone burns its holder a little each round.',
+    limits:'The burn never finishes the holder on its own. A knockout blow gains nothing.',intrinsic:STONE_NOTE+' Adds to the hero\'s own attacks; their signature move is unchanged.',weight:.6},
+  {id:'space-stone',artifacts:['infinity-stone:space'],name:'Space Stone (Tesseract)',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Red Skull and HYDRA','S.H.I.E.L.D.','Loki','Thanos'],
+    evidence:[src('tess','Captain America: The First Avenger (2011), The Avengers (2012), Avengers: Infinity War (2018)','en.wikipedia.org/wiki/Infinity_Stones','The Tesseract passes between HYDRA, S.H.I.E.L.D., Loki, Asgard and Thanos and opens portals')],
+    effect:{evade:{every:4}},
+    effectText:'Every fourth blow aimed at the holder is slipped through a fold in space.',
+    limits:'A slipped blow still grazes. Outright finishers are not slipped.',intrinsic:STONE_NOTE,weight:.6},
+  {id:'mind-stone',artifacts:['infinity-stone:mind'],name:'Mind Stone',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Loki (in the scepter)','Ultron','Vision','Thanos'],
+    evidence:[src('mind','The Avengers (2012), Avengers: Age of Ultron (2015), Avengers: Infinity War (2018)','whatculture.com/film/mcu-what-happened-to-everyone-who-held-the-mind-stone','The stone moves from Loki\'s scepter to Ultron, Vision and Thanos')],
+    effect:{strike:{share:.35,every:3},armor:{share:.35,against:['psychic','control']}},
+    effectText:'Every third blow carries a blast from the stone, and attacks on the mind are blunted.',
+    limits:'Does nothing against ordinary weapons.',intrinsic:STONE_NOTE+' Vision keeps his own Mind Stone move; the roll never hands out a second one.',weight:.6},
+  {id:'reality-stone',artifacts:['infinity-stone:reality'],name:'Reality Stone (Aether)',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Malekith','Jane Foster (host)','The Collector','Thanos'],
+    evidence:[src('aether','Thor: The Dark World (2013), Avengers: Infinity War (2018)','en.wikipedia.org/wiki/Infinity_Stones','The Aether bonds to Jane Foster, is taken by Malekith, stored with the Collector and taken by Thanos')],
+    effect:{ward:{share:.30},drain:{rate:.015,from:3}},
+    effectText:'Reality bends around the holder and swallows the first blows. Hosting it slowly sickens them.',
+    limits:'The protection is a fixed amount and does not refill.',intrinsic:STONE_NOTE+' Sits on top of the hero\'s own shields, which keep working as before.',weight:.6},
+  {id:'time-stone',artifacts:['infinity-stone:time'],name:'Time Stone (Eye of Agamotto)',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Agamotto','The Ancient One','Doctor Strange','Thanos'],
+    evidence:[src('eye','Doctor Strange (2016), Avengers: Infinity War (2018), Avengers: Endgame (2019)','en.wikipedia.org/wiki/Infinity_Stones','Kept by the Masters of the Mystic Arts in the Eye of Agamotto; used by Strange and Thanos to reverse events')],
+    effect:{save:{share:.35}},
+    effectText:'Once in the fight, the blow that would knock the holder out is rewound and they fight on.',
+    limits:'Works once. It does not undo an outright finisher.',intrinsic:STONE_NOTE,weight:.6},
+  {id:'soul-stone',artifacts:['infinity-stone:soul'],name:'Soul Stone',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Thanos','Hawkeye and the Avengers (time heist)','Red Skull (keeper, not holder)'],
+    evidence:[src('vormir','Avengers: Infinity War (2018), Avengers: Endgame (2019): Vormir','en.wikipedia.org/wiki/Infinity_Stones','Won on Vormir by Thanos and later by Clint Barton; no fixed owner')],
+    effect:{lifesteal:{share:.20}},
+    effectText:'Part of every wound the holder deals comes back to them as health.',
+    limits:'Never heals above full health.',intrinsic:STONE_NOTE+' The game does not model the sacrifice it demands in the films.',weight:.6},
+  {id:'ten-rings',artifacts:['ten-rings'],name:'The Ten Rings',kind:'weapon',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Xu Wenwu (about a thousand years)','Shang-Chi'],
+    evidence:[src('rings','Shang-Chi and the Legend of the Ten Rings (2021)','collider.com/shang-chi-ten-rings-powers-origin-explained/','Unknown origin; Wenwu found them and Shang-Chi takes command of them in the final duel'),
+      src('rings-owner','Owner example in issue #725, pillar 5','en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe','Listed among MCU objects with more than one bearer')],
+    effect:{strike:{share:.18,every:1},armor:{share:.10,against:PHYSICAL}},
+    effectText:'Blows hit harder and the rings turn aside part of physical attacks.',
+    limits:'A modest edge on both sides of the exchange.',intrinsic:'Reserved when Xu Wenwu or Shang-Chi is drafted: their own ring moves stay theirs.',weight:1},
+  {id:'pym-particles',artifacts:[],name:'Pym Particles',kind:'accessory',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'unbound',users:['Hank Pym','Scott Lang','Hope van Dyne','Janet van Dyne','The Avengers (time heist)'],
+    evidence:[src('pym','Ant-Man (2015), Avengers: Endgame (2019): vials are issued to the whole team','en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe','A manufactured substance used by anyone with a regulator')],
+    effect:{evade:{every:5},strike:{share:.25,every:3}},
+    effectText:'The holder shrinks out of the way of every fifth blow and grows into every third of their own.',
+    limits:'A slipped blow still grazes.',intrinsic:'A supply, not a unique object: heroes who already shrink keep their own moves.',weight:1},
+  {id:'one-ring',artifacts:['one-ring'],name:'The One Ring',kind:'artifact',universe:'Middle-earth',continuity:'The Hobbit and The Lord of the Rings (books)',
+    basis:'shared',users:['Sauron','Isildur','Déagol','Gollum','Bilbo Baggins','Frodo Baggins','Samwise Gamgee'],
+    evidence:[src('bearers','The Lord of the Rings, The Shadow of the Past and The Council of Elrond','tolkiengateway.net/wiki/Ring-bearers','The line of Ring-bearers from Sauron to Sam')],
+    effect:{evade:{every:3,aimedOnly:true},drain:{rate:.02,from:2}},
+    effectText:'The wearer fades from sight: every third aimed blow misses them. The Ring wears them down each round.',
+    limits:'Powers that need no aim (magic, mind, reality) still find the wearer. The burden never finishes them on its own.',
+    intrinsic:'Reserved when a drafted form already bears it (Frodo, Bilbo, Gollum, Isildur, Sauron with the One Ring).',weight:1},
+  {id:'mithril-coat',artifacts:['mithril-coat'],name:'Mithril coat',kind:'armor',universe:'Middle-earth',continuity:'The Hobbit and The Lord of the Rings (books)',
+    basis:'shared',users:['Made for a young elf-prince','Thorin (owner of the hoard)','Bilbo Baggins','Frodo Baggins'],
+    evidence:[src('mithril','The Hobbit, Not at Home; The Fellowship of the Ring, The Ring Goes South and The Bridge of Khazad-dûm','tolkiengateway.net/wiki/Mithril-coat','Given by Thorin to Bilbo and by Bilbo to Frodo; turns a spear thrust in Moria')],
+    effect:{armor:{share:.35,against:PHYSICAL,nativeMax:true}},
+    effectText:'Turns aside a large share of every physical blow.',
+    limits:'No help against magic, mind or cosmic powers.',intrinsic:'Does not stack with armour the hero already wears: the better of the two counts.',weight:1},
+  {id:'sting',artifacts:['sting'],name:'Sting',kind:'weapon',universe:'Middle-earth',continuity:'The Hobbit and The Lord of the Rings (books)',
+    basis:'shared',users:['Forged in Gondolin','Bilbo Baggins','Frodo Baggins','Samwise Gamgee'],
+    evidence:[src('sting','The Hobbit, Roast Mutton and Flies and Spiders; The Two Towers, Shelob\'s Lair','tolkiengateway.net/wiki/Sting','An Elvish blade found in a troll-hoard and carried by three hobbits in turn')],
+    effect:{strike:{share:.15,every:1,on:'standard'}},
+    effectText:'The hero\'s ordinary attacks bite deeper.',
+    limits:'Adds nothing to a signature move.',intrinsic:'A side weapon: the hero keeps their own weapon and signature.',weight:1},
+  {id:'darksaber',artifacts:['darksaber'],name:'Darksaber',kind:'weapon',universe:'Star Wars',continuity:'Canon (The Clone Wars, Rebels, The Mandalorian)',
+    basis:'shared',users:['Tarre Vizsla','Pre Vizsla','Maul','Sabine Wren','Bo-Katan Kryze','Moff Gideon','Din Djarin'],
+    evidence:[src('darksaber','The Clone Wars (The Mandalore Plot), Rebels (Trials of the Darksaber), The Mandalorian seasons 1 to 3','starwars.com/news/what-is-the-darksaber','Passed by combat or gift through at least seven holders')],
+    effect:{strike:{share:.25,every:1,on:'standard'}},
+    effectText:'The hero\'s ordinary attacks become lightsaber cuts.',
+    limits:'Adds nothing to a signature move.',intrinsic:'Reserved when Bo-Katan Kryze or Moff Gideon is drafted, whose own move is the Darksaber.',weight:1},
+  {id:'beskar-armor',artifacts:[],name:'Beskar armour',kind:'armor',universe:'Star Wars',continuity:'Canon (The Mandalorian)',
+    basis:'unbound',users:['Mandalorian warriors in general','Din Djarin','Bo-Katan Kryze','Boba Fett'],
+    evidence:[src('beskar','The Mandalorian, Chapter 3: The Sin: beskar is forged into armour for whoever earns it','starwars.com/news/mandalorian-history','Mandalorian iron is a material worked into armour for many wearers')],
+    effect:{armor:{share:.30,against:PHYSICAL,nativeMax:true}},
+    effectText:'Turns aside a good share of every physical blow.',
+    limits:'No help against magic, mind or cosmic powers.',intrinsic:'Does not stack with armour the hero already wears: the better of the two counts.',weight:1},
+  {id:'elder-wand',artifacts:['elder-wand'],name:'Elder Wand',kind:'weapon',universe:'Wizarding World',continuity:'Harry Potter (books)',
+    basis:'shared',users:['Antioch Peverell','Emeric the Evil','Egbert the Egregious','Gregorovitch','Gellert Grindelwald','Albus Dumbledore','Draco Malfoy (master)','Lord Voldemort (holder)','Harry Potter'],
+    evidence:[src('wand','Harry Potter and the Deathly Hallows, The Tale of the Three Brothers and The Wandmaker','www.harrypotter.com/features/everything-we-know-about-the-elder-wand','A bloody trail of masters across centuries')],
+    effect:{strike:{share:.25,every:2}},
+    effectText:'Every second blow that lands is far stronger.',
+    limits:'The game ignores the wand\'s allegiance: whoever is handed it is treated as its master.',
+    intrinsic:'Reserved when a drafted form already holds it (the four "with Elder Wand" forms).',weight:1},
+  {id:'sword-of-gryffindor',artifacts:['sword-of-gryffindor'],name:'Sword of Gryffindor',kind:'weapon',universe:'Wizarding World',continuity:'Harry Potter (books)',
+    basis:'shared',users:['Godric Gryffindor','Harry Potter','Ron Weasley','Albus Dumbledore','Griphook','Neville Longbottom'],
+    evidence:[src('sword','Chamber of Secrets, The Heir of Slytherin; Deathly Hallows, The Silver Doe and The Battle of Hogwarts','www.harrypotter.com/writing-by-jk-rowling/the-sword-of-gryffindor','Goblin-made; has presented itself to several wielders and was taken by Griphook')],
+    effect:{strike:{share:.20,every:1,on:'standard'}},
+    effectText:'The hero\'s ordinary attacks land with a goblin-made blade.',
+    limits:'Adds nothing to a signature move. The game drops the canon rule that it comes only to a worthy Gryffindor (owner decision: no worthiness tests).',
+    intrinsic:'A side weapon: the hero keeps their own weapon and signature.',weight:1},
+  {id:'felix-felicis',artifacts:[],name:'Felix Felicis',kind:'accessory',universe:'Wizarding World',continuity:'Harry Potter (books)',
+    basis:'unbound',users:['Horace Slughorn (brewer)','Harry Potter','Ron Weasley','Hermione Granger','Ginny Weasley','Neville Longbottom'],
+    evidence:[src('felix','Half-Blood Prince, Felix Felicis and Flight of the Prince','en.wikipedia.org/wiki/Magical_objects_in_Harry_Potter','A brewed potion: Slughorn gives Harry a vial and Harry shares it out before the battle of the Astronomy Tower','unchecked')],
+    effect:{evade:{every:2,untilRound:6}},
+    effectText:'Liquid luck: for the first six rounds, every second blow aimed at the drinker goes astray.',
+    limits:'Wears off after round six.',intrinsic:'A potion, not a unique object.',weight:1},
+  {id:'helmet-of-fate',artifacts:['helmet-of-fate'],name:'Helmet of Fate',kind:'relic',universe:'DC',continuity:'DC comics (main continuity)',
+    basis:'shared',users:['Kent Nelson','Eric and Linda Strauss','Inza Nelson','Hector Hall','Kent V. Nelson','Khalid Nassour'],
+    evidence:[src('fate','More Fun Comics #55 (1940) onward; JSA (1999) for Hector Hall; Doctor Fate (2015) for Khalid Nassour','dc.fandom.com/wiki/Helmet_of_Fate','The helmet makes whoever wears it Doctor Fate; it has had many hosts')],
+    effect:{ward:{share:.20},strike:{share:.20,every:3}},
+    effectText:'Nabu\'s wards swallow the first blows and every third strike carries the magic of Order.',
+    limits:'The protection is a fixed amount and does not refill.',intrinsic:'Reserved when Doctor Fate is drafted: the helmet is already on his head.',weight:1},
+  {id:'kryptonite',artifacts:[],name:'Kryptonite',kind:'relic',universe:'DC',continuity:'DC comics (main continuity)',
+    basis:'unbound',users:['Lex Luthor','Batman','Metallo','anyone who finds a piece'],
+    evidence:[src('kryptonite','Superman #61 (1949) onward; The Dark Knight Returns; Batman keeps a ring of it','en.wikipedia.org/wiki/Kryptonite','A mineral, not a possession: it weakens Kryptonians and is harmless to most others','unchecked')],
+    effect:{strike:{share:.60,every:1,versus:KRYPTONIANS}},
+    effectText:'Against a Kryptonian, every blow the holder lands hits far harder. Against anyone else it is a green rock.',
+    limits:'Only matters when the other side drafted a Kryptonian.',intrinsic:'A mineral, not a unique object. A Kryptonian handed it gains nothing and is not harmed by carrying it in this game.',weight:1},
+  {id:'super-star',artifacts:[],name:'Super Star',kind:'accessory',universe:'Super Mario',continuity:'Super Mario games',
+    basis:'unbound',users:['Mario','Luigi','Peach','Toad','Yoshi','every Mario Kart racer'],
+    evidence:[src('star','Super Mario Bros. (1985) onward; Mario Kart series','www.mariowiki.com/Super_Star','An item anyone can pick up for a few seconds of invincibility','unchecked')],
+    effect:{ward:{share:.40,untilRound:3}},
+    effectText:'Brief invincibility: a large amount of harm simply bounces off in the first three rounds.',
+    limits:'Gone after round three, used or not.',intrinsic:'A pick-up, not a unique object. Starman Mario and Super Star Luigi keep their own forms.',weight:1},
+  {id:'chaos-emerald',artifacts:[],name:'Chaos Emerald',kind:'relic',universe:'Sonic the Hedgehog',continuity:'Sonic games',
+    basis:'shared',users:['Sonic','Shadow','Knuckles','Tails','Dr. Eggman'],
+    evidence:[src('emerald','Sonic the Hedgehog (1991) onward; Sonic Adventure 2 (Chaos Control with a single emerald)','sonic.fandom.com/wiki/Chaos_Emerald','Seven gems that heroes and villains fight over and use in turn','unchecked')],
+    effect:{strike:{share:.15,every:1},evade:{every:6}},
+    effectText:'A single emerald quickens the holder: blows hit a little harder and every sixth blow against them is outrun.',
+    limits:'One emerald only. Super forms need all seven and are not granted.',intrinsic:'One of seven like gems, so it is not treated as unique.',weight:1},
+  {id:'energy-sword',artifacts:[],name:'Energy sword',kind:'weapon',universe:'Halo',continuity:'Halo games',
+    basis:'unbound',users:['Sangheili warriors in general','The Arbiter','Master Chief'],
+    evidence:[src('sword-halo','Halo 2 (2004) onward: the sword is a standard weapon any player character can pick up','www.halopedia.org/Energy_sword','Standard-issue Sangheili weapon, also wielded by humans','unchecked')],
+    effect:{strike:{share:.22,every:1,on:'standard'}},
+    effectText:'The hero\'s ordinary attacks become plasma-blade strikes.',
+    limits:'Adds nothing to a signature move.',intrinsic:'Standard issue, not a unique object. The Arbiter keeps his own sword move.',weight:1},
+  {id:'green-destiny',artifacts:['green-destiny'],name:'Green Destiny',kind:'weapon',universe:'Action Movies',continuity:'Crouching Tiger, Hidden Dragon (2000)',
+    basis:'shared',users:['Li Mu Bai','Sir Te (keeper)','Jen Yu','Yu Shu Lien'],
+    evidence:[src('destiny','Crouching Tiger, Hidden Dragon (2000): Li Mu Bai gives the sword away, Jen steals it, Shu Lien fights for it','en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon','The plot is the sword changing hands','unchecked')],
+    effect:{strike:{share:.20,every:1,on:'standard'}},
+    effectText:'The hero\'s ordinary attacks are made with a four-hundred-year-old blade that cuts other weapons apart.',
+    limits:'Adds nothing to a signature move.',intrinsic:'A side weapon: the hero keeps their own weapon and signature.',weight:1},
+  {id:'spinach',artifacts:[],name:'Can of spinach',kind:'accessory',universe:'Cartoons',continuity:'Popeye theatrical cartoons',
+    basis:'unbound',users:['Popeye','Bluto (on occasion)','Olive Oyl (on occasion)'],
+    evidence:[src('spinach','Popeye the Sailor theatrical shorts (Fleischer and Famous Studios)','en.wikipedia.org/wiki/Popeye','Anyone who eats the spinach gets the strength','unchecked')],
+    effect:{strike:{share:.30,every:2}},
+    effectText:'Every second blow that lands has spinach behind it.',
+    limits:'One can.',intrinsic:'Food, not a unique object. Popeye keeps his own spinach move.',weight:1},
+];
+
+// Signature gear that stays out of the pool, with the reason. Mjolnir and the Lasso of Truth are the
+// owner's own examples (issue #725 and the 2026-12-11 decisions).
+const EXCLUDED=Object.freeze([
+  {name:'Mjolnir',reason:'Owner decision: excluded even though others have lifted it. It is Thor\'s signature weapon.'},
+  {name:'Lasso of Truth',reason:'Owner example (#725): Wonder Woman\'s signature gear.'},
+  {name:'Stormbreaker',reason:'Forged for Thor.'},
+  {name:'Captain America\'s shield',reason:'Personal signature gear even though it was later handed on.'},
+  {name:'Iron Man armour',reason:'Built by and for Tony Stark.'},
+  {name:'Master Sword',reason:'Link\'s signature weapon; it chooses its hero.'},
+  {name:'Andúril / Narsil',reason:'The heirloom of Elendil\'s line; Aragorn\'s and Elendil\'s signature sword.'},
+  {name:'Glamdring',reason:'Gandalf\'s signature sword in the roster\'s continuity.'},
+  {name:'Blade of Olympus, BFG 9000, Triton\'s trident',reason:'Each is the recorded signature move of a drafted character.'},
+  {name:'Infinity Gauntlet (assembled)',reason:'Not rolled in this pass. Its identity and the six stones it contains are defined so a drafted Gauntlet form reserves them all.'},
+  {name:'Pokémon held items',reason:'Waiting on the offline Pokémon research.'},
+]);
+
+// Composite artifacts: an identity that contains others.
+const CONTAINS=Object.freeze({'infinity-gauntlet':['infinity-stone:power','infinity-stone:space','infinity-stone:mind','infinity-stone:reality','infinity-stone:time','infinity-stone:soul']});
+// Artifacts a drafted form already carries. `form` limits the entry to that exact form name;
+// without it every form of that roster id counts. Read from the forms' own recorded moves on main.
+const INTRINSIC=Object.freeze([
+  {id:'mcu:thanos',form:'Infinity Gauntlet Thanos',artifacts:['infinity-gauntlet']},
+  {id:'mcu:black-panther',form:'Black Panther with Infinity Gauntlet',artifacts:['infinity-gauntlet']},
+  {id:'mcu:vision',artifacts:['infinity-stone:mind']},
+  {id:'mcu:red-skull',artifacts:['infinity-stone:space']},
+  {id:'mcu:eson-the-searcher',artifacts:['infinity-stone:power']},
+  {id:'mcu:xu-wenwu',artifacts:['ten-rings']},
+  {id:'mcu:shang-chi',artifacts:['ten-rings']},
+  {id:'lotr:sauron',form:'Sauron with the One Ring',artifacts:['one-ring']},
+  {id:'lotr:frodo-baggins',artifacts:['one-ring']},
+  {id:'lotr:bilbo-baggins',artifacts:['one-ring']},
+  {id:'lotr:gollum-smeagol',form:'Gollum (Sméagol)',artifacts:['one-ring']},
+  {id:'lotr:isildur',artifacts:['one-ring']},
+  {id:'harrypotter:harry-potter',form:'Harry Potter with Elder Wand',artifacts:['elder-wand']},
+  {id:'harrypotter:albus-dumbledore',form:'Dumbledore with Elder Wand',artifacts:['elder-wand']},
+  {id:'harrypotter:lord-voldemort',form:'Voldemort with Elder Wand',artifacts:['elder-wand']},
+  {id:'harrypotter:gellert-grindelwald',form:'Grindelwald with Elder Wand',artifacts:['elder-wand']},
+  {id:'starwars:bo-katan-kryze',artifacts:['darksaber']},
+  {id:'starwars:moff-gideon',artifacts:['darksaber']},
+  {id:'dc:doctor-fate',artifacts:['helmet-of-fate']},
+]);
+
+const byId=new Map(CATALOG.map(item=>[item.id,item]));
+const get=id=>byId.get(id)||null;
+// Every identity an artifact stands for, including what a composite contains. Two artifacts clash when
+// these sets overlap, so a stone blocks the Gauntlet that holds it and the Gauntlet blocks its stones,
+// while two different stones never block each other.
+function expand(identities){
+  const out=new Set();
+  for(const id of identities||[]){out.add(id);for(const part of CONTAINS[id]||[])out.add(part);}
+  return out;
+}
+const identitiesOf=item=>expand(item?.artifacts||[]);
+const candidatesOf=roster=>Array.isArray(roster)?roster.filter(Boolean):Object.values(roster||{}).filter(Boolean);
+// Identities already on the field in the drafted forms of every side.
+function reserved(rosters){
+  const held=[];
+  for(const roster of rosters||[])for(const c of candidatesOf(roster)){
+    for(const entry of INTRINSIC)if(entry.id===c.id&&(!entry.form||entry.form===c.n))held.push(...entry.artifacts);
+  }
+  return expand(held);
+}
+const clash=(item,taken)=>[...identitiesOf(item)].some(id=>taken.has(id));
+function legalPool(rosters,takenItems=[],catalog=CATALOG){
+  const taken=reserved(rosters);
+  const used=new Set();
+  for(const id of takenItems){const item=typeof id==='string'?get(id)||catalog.find(x=>x.id===id):id;if(!item)continue;used.add(item.id);for(const x of identitiesOf(item))taken.add(x);}
+  return catalog.filter(item=>!used.has(item.id)&&!clash(item,taken));
+}
+
+// A private seeded stream (xmur3 + mulberry32), so a roll never touches the fight's own dice.
+function stream(seed){
+  let h=1779033703^String(seed).length;
+  for(let i=0;i<String(seed).length;i++){h=Math.imul(h^String(seed).charCodeAt(i),3432918353);h=h<<13|h>>>19;}
+  h=Math.imul(h^(h>>>16),2246822507);h=Math.imul(h^(h>>>13),3266489909);let t=(h^=h>>>16)>>>0;
+  return()=>{t=(t+0x6d2b79f5)>>>0;let x=Math.imul(t^(t>>>15),1|t);x^=x+Math.imul(x^(x>>>7),61|x);return((x^(x>>>14))>>>0)/4294967296;};
+}
+function draw(pool,rng){
+  if(!pool.length)return null;
+  const total=pool.reduce((sum,item)=>sum+(item.weight||1),0);
+  let roll=rng()*total;
+  for(const item of pool){roll-=item.weight||1;if(roll<0)return item;}
+  return pool[pool.length-1];
+}
+// One roll per side for one fight. `seed` names the fight; the same seed and rosters always give the
+// same rolls, so a reload or a replay cannot change them. `fixed[side]` keeps a roll that was already
+// revealed (a string id, or null for "nothing was available"); only undefined sides are rolled.
+// The sides roll in a seeded order and the second never sees an item that shares an identity with the first.
+// An exhausted pool gives that side null: no item this fight, no substitute and no second roll.
+function rollFight(seed,rosters,options={}){
+  const catalog=options.catalog||CATALOG,fixed=options.fixed||[];
+  const rolls=rosters.map((_,side)=>fixed[side]===undefined?undefined:fixed[side]);
+  const order=rosters.map((_,side)=>side);
+  if(stream(seed+':item-order')()<.5)order.reverse();
+  for(const side of order){
+    if(rolls[side]!==undefined)continue;
+    const pool=legalPool(rosters,rolls.filter(Boolean),catalog);
+    rolls[side]=draw(pool,stream(seed+':item:'+side))?.id??null;
+  }
+  return rolls;
+}
+// Is this decision legal for this fight? Returns '' when it is, otherwise the reason.
+function illegal(decision,roster,rosters,otherItems=[]){
+  if(!decision||decision.id==null)return '';
+  const item=get(decision.id);
+  if(!item)return 'unknown item';
+  if(clash(item,reserved(rosters)))return 'already carried by a drafted hero';
+  for(const other of otherItems){const o=get(other);if(o&&(o.id===item.id||clash(item,identitiesOf(o))))return 'already in this fight';}
+  if(decision.hero!=null&&!candidatesOf(roster).some(c=>c.id===decision.hero))return 'hero is not on this team';
+  return '';
+}
+const DEFENSIVE=['armor','ward','save','evade'];
+// The CPU plays by the same rules: one roll, one drafted hero of its own, or decline. It gives a
+// protective item to its best front-line hero and anything else to its best attacker, and it
+// declines only an item that can do nothing in this fight.
+function cpuEquip(itemId,rows,enemyRoster){
+  const item=get(itemId);
+  if(!item)return {id:itemId??null,hero:null};
+  const versus=item.effect.strike?.versus;
+  if(versus&&Object.keys(item.effect).length===1&&!candidatesOf(enemyRoster).some(c=>versus.includes(c.id)))return {id:item.id,hero:null};
+  const active=rows.filter(r=>r.cand&&!r.pos?.coach&&!r.pos?.bench);
+  const protective=!item.effect.strike&&!item.effect.lifesteal&&DEFENSIVE.some(k=>item.effect[k]);
+  const order=(a,b)=>(Number(b.fit)||0)-(Number(a.fit)||0)||String(a.cand.id).localeCompare(String(b.cand.id));
+  const front=active.filter(r=>r.pos?.tank).sort(order),back=active.filter(r=>!r.pos?.tank).sort(order);
+  const pick=(protective?front[0]||back[0]:back[0]||front[0])||null;
+  return {id:item.id,hero:pick?pick.cand.id:null};
+}
+
+// ---- Combat layer -------------------------------------------------------------------------------
+// attach() is called once by resolveBrawlCombat. It never edits a fighter's own kit: every effect is
+// applied in the four hooks below, on top of what the hero already does, and uses no dice.
+function attach(teams,fighters,log){
+  const decisions=teams.map(team=>team?.item||null);
+  if(!decisions.some(Boolean))return null;
+  const rosters=teams.map(team=>(team?.rows||[]).filter(r=>r.cand).map(r=>r.cand));
+  const records=[],carried=new Map();
+  decisions.forEach((decision,side)=>{
+    if(!decision)return;
+    const item=get(decision.id);
+    const others=decisions.filter((d,i)=>i<side&&d?.id!=null&&d.hero!=null).map(d=>d.id);
+    const why=illegal(decision,rosters[side],rosters,others);
+    const hero=rosters[side].find(c=>c.id===decision.hero)||null;
+    const record={side,itemId:decision.id??null,name:item?.name||'',kind:item?.kind||'',universe:item?.universe||'',
+      heroId:hero&&!why?hero.id:null,heroName:hero&&!why?hero.n:'',declined:decision.id!=null&&decision.hero==null,
+      exhausted:decision.id==null,void:why,effectText:item?.effectText||'',fought:false,triggers:0,firstRound:0,lastRound:0,
+      added:0,prevented:0,cost:0,healed:0,saved:0,timeline:[]};
+    records.push(record);
+    if(item&&hero&&!why)carried.set(side+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,saved:false,seen:new Set()});
+  });
+  const gearOf=f=>f?carried.get(f.side+'|'+f.id)||null:null;
+  function note(g,f,round,effect,amount,extra){
+    const r=g.record;
+    r.triggers++;if(!r.firstRound)r.firstRound=round;r.lastRound=round;
+    if(r.timeline.length<12)r.timeline.push({round,effect,amount});
+    // The trace gets the first trigger of each kind and every rescue; totals are in the report.
+    if(!g.seen.has(effect)||effect==='save'){g.seen.add(effect);log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,...extra});}
+  }
+  function join(f,round=0){
+    const g=gearOf(f);
+    if(!g||g.record.fought)return;
+    g.record.fought=true;
+    if(g.item.effect.ward)g.ward=Math.round(f.maxHp*g.item.effect.ward.share);
+    log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0});
+  }
+  for(const team of fighters)for(const f of team)join(f,0);
+  // Start of a round: what the item costs its holder.
+  function round(n){
+    for(const team of fighters)for(const f of team){
+      const g=gearOf(f),drain=g?.item.effect.drain;
+      if(!drain||f.hp<=1||n<drain.from)continue;
+      const amount=Math.min(f.hp-1,Math.max(1,Math.round(f.maxHp*drain.rate)));
+      f.hp-=amount;g.record.cost+=amount;note(g,f,n,'drain',amount);
+    }
+  }
+  // A blow has landed and its damage is settled; the items of both parties adjust it.
+  function strike(f,target,incoming,ctx){
+    if(ctx.finisher)return incoming;
+    const a=gearOf(f),t=gearOf(target);
+    if(a){
+      a.hits++;
+      const s=a.item.effect.strike;
+      if(s&&a.hits%(s.every||1)===0&&(s.on!=='standard'||!ctx.signature)&&(!s.versus||s.versus.includes(target.id))){
+        const bonus=Math.max(1,Math.round(incoming*s.share));
+        incoming+=bonus;a.record.added+=bonus;note(a,f,ctx.round,'strike',bonus,{target:target.id});
+      }
+    }
+    if(t){
+      t.taken++;
+      const e=t.item.effect;
+      const aimed=!(ctx.signature&&UNAIMED.includes(ctx.domain));
+      if(e.evade&&t.taken%e.evade.every===0&&(!e.evade.untilRound||ctx.round<=e.evade.untilRound)&&(!e.evade.aimedOnly||aimed)&&incoming>1){
+        const avoided=incoming-1;incoming=1;t.record.prevented+=avoided;note(t,target,ctx.round,'evade',avoided,{attacker:f.id});
+      }
+      if(e.armor&&e.armor.against.includes(ctx.domain)&&incoming>1){
+        const native=e.armor.nativeMax?Math.max(Number(target.armorPhysicalGuard)||0,Number(target.wornArmor)||0):0;
+        const turned=Math.min(incoming-1,Math.round(incoming*Math.max(0,e.armor.share-native)));
+        if(turned>0){incoming-=turned;t.record.prevented+=turned;note(t,target,ctx.round,'armor',turned,{attacker:f.id});}
+      }
+      if(e.ward&&t.ward>0&&(!e.ward.untilRound||ctx.round<=e.ward.untilRound)&&incoming>1){
+        const caught=Math.min(t.ward,incoming-1);
+        t.ward-=caught;incoming-=caught;t.record.prevented+=caught;note(t,target,ctx.round,'ward',caught,{attacker:f.id});
+      }
+    }
+    return incoming;
+  }
+  // After the damage is taken: what the attacker's item gives back, and the one rescue.
+  function settle(f,target,dealt,ctx){
+    const a=gearOf(f),t=gearOf(target);
+    const steal=a?.item.effect.lifesteal;
+    if(steal&&dealt>0&&f.hp>0&&f.hp<f.maxHp){
+      const back=Math.min(f.maxHp-f.hp,Math.max(1,Math.round(dealt*steal.share)));
+      f.hp+=back;a.record.healed+=back;note(a,f,ctx.round,'lifesteal',back,{target:target.id});
+    }
+    const save=t?.item.effect.save;
+    if(save&&!t.saved&&target.hp===0&&!ctx.finisher){
+      t.saved=true;target.hp=Math.max(1,Math.round(target.maxHp*save.share));
+      t.record.saved=target.hp;note(t,target,ctx.round,'save',target.hp,{attacker:f.id});
+    }
+  }
+  const fighterReport=f=>{const g=gearOf(f);return g?{item:g.item.id,itemName:g.item.name}:{};};
+  return {join,round,strike,settle,fighterReport,report:()=>records.map(r=>({...r,timeline:r.timeline.slice()}))};
+}
+
+// Catalog self-check, used by the tests and safe to run in the page.
+function validateCatalog(catalog=CATALOG){
+  const kinds=new Set(['weapon','armor','accessory','relic','artifact']),seen=new Set();
+  for(const item of catalog){
+    if(!item.id||seen.has(item.id))throw new Error('Duplicate or missing item id: '+item.id);
+    seen.add(item.id);
+    if(!kinds.has(item.kind)||!item.name||!item.universe||!item.continuity)throw new Error('Incomplete item: '+item.id);
+    if(!['unbound','shared'].includes(item.basis)||!Array.isArray(item.users)||item.users.length<(item.basis==='shared'?2:1))throw new Error('Missing users or basis: '+item.id);
+    if(!item.evidence?.length||!item.evidence.every(e=>e.ref&&e.supports&&new URL(e.url).protocol==='https:'))throw new Error('Missing evidence: '+item.id);
+    if(!item.effectText||!item.limits||!item.intrinsic||!Object.keys(item.effect||{}).length)throw new Error('Missing effect, limits or intrinsic-gear note: '+item.id);
+    if(!Array.isArray(item.artifacts))throw new Error('Missing artifact identities: '+item.id);
+  }
+  return true;
+}
+
+const api={CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
+if(root)root.DA_ITEMS=api;
+if(typeof module!=='undefined'&&module.exports)module.exports=api;
+})(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);
