@@ -1326,6 +1326,48 @@ canvas.lobby-lineup.strip { display: none; }
   .picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 15px; padding: 10px 14px; }
   .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
 }
+
+/* Version 3 army and item screens: the hero-select lobby's frame, colours and Lock in. */
+.picker.lobby.v3-lobby .lobby-main { overflow: hidden; }
+.v3-lobby .v3-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 12px 18px 8px; border-bottom: 1px solid var(--line); }
+.v3-lobby .v3-head .h { margin: 0; color: var(--ink); font-size: 20px; }
+.v3-lobby .v3-head small { color: var(--muted); font-size: 13px; text-align: right; }
+.v3-preview { display: flex; align-items: center; gap: 18px; min-height: 150px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.v3-preview .who { display: grid; gap: 3px; flex: 1 1 auto; min-width: 0; }
+.v3-preview .who small:first-child { text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: #7f8cff; font-size: 12px; }
+.v3-preview .who b { font-size: 28px; line-height: 1.1; color: var(--ink); }
+.v3-preview .who small { font-size: 14px; color: var(--muted); }
+.v3-preview .who p { margin: 2px 0 0; font-size: 15px; color: var(--ink); }
+.v3-preview .hero-stage { flex: none; width: 120px; height: 120px; display: block; }
+.v3-preview .hero-stage canvas { width: 100%; height: 100%; }
+.v3-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; flex: none; }
+.v3-actions .hero-lock { font-size: 17px; padding: 12px 20px; }
+.v3-actions .btn[disabled] { opacity: .4; }
+.v3-emblem { flex: none; width: 112px; height: 124px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(var(--e1, #f2c81e), var(--e2, #8a5a12)); display: grid; place-items: center; }
+.v3-emblem > i { width: 100px; height: 112px; clip-path: inherit; background: #141834; display: grid; place-items: center; font-style: normal; font: 800 34px var(--f-display, system-ui); color: var(--e1, #f2c81e); }
+.v3-emblem svg { display: block; width: 78%; height: auto; aspect-ratio: 1; margin: auto; }
+.v3-body { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 12px 18px 16px; }
+.v3-body p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.v3-body p b { color: var(--ink); }
+.v3-body .v3-hint { color: var(--accent-strong); font-weight: 700; }
+.v3-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px 6px; }
+.v3-tile { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 6px 2px; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--muted); cursor: pointer; font: inherit; text-align: center; }
+.v3-tile:hover { background: rgba(255,255,255,.06); }
+.v3-tile.sel { background: rgba(120, 132, 255, .16); border-color: #7f8cff; box-shadow: 0 0 14px rgba(110, 124, 255, .35); color: #fff; }
+.v3-tile .v3-emblem { width: 62px; height: 69px; }
+.v3-tile .v3-emblem > i { width: 55px; height: 62px; font-size: 18px; }
+.v3-tile b { font-size: 12.5px; font-weight: 600; line-height: 1.15; }
+.v3-tile em { font-style: normal; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.v3-tile[data-relation="affinity"] em { color: #5fd38a; } .v3-tile[data-relation="rival"] em { color: #ff7a6e; }
+.v3-wait { display: grid; place-items: center; height: 100%; padding: 24px; text-align: center; color: var(--muted); font-size: 17px; }
+@media (max-width: 760px) {
+  .v3-preview { min-height: 0; padding: 8px 10px; gap: 10px; flex-wrap: wrap; }
+  .v3-preview .who b { font-size: 20px; } .v3-preview .who p { font-size: 13.5px; }
+  .v3-preview .hero-stage { width: 72px; height: 72px; } .v3-preview > .v3-emblem { width: 66px; height: 73px; } .v3-preview > .v3-emblem > i { width: 58px; height: 65px; font-size: 20px; }
+  .v3-actions { flex-direction: row; width: 100%; } .v3-actions .btn { flex: 1 1 0; } .v3-actions .hero-lock { font-size: 15px; padding: 10px 12px; }
+  .v3-grid { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); }
+  .v3-lobby .v3-head { padding: 8px 10px 6px; } .v3-lobby .v3-head .h { font-size: 16px; } .v3-body { padding: 8px 10px 12px; }
+}
 </style>
 </head>
 <body>
@@ -1358,19 +1400,21 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
-<script src="army-beta/battle.js?v=20261211-styles"></script>
+<script src="army-beta/command.js?v=20261211-v3b"></script>
+<script src="army-beta/battle.js?v=20261211-v3"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
-<script src="data/brawl-combat.js?v=20261211-reinforcement"></script>
+<script src="data/items.js?v=20261211-v3c"></script>
+<script src="data/brawl-combat.js?v=20261211-v3"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261211-dispositions"></script>
 <script src="data/campaign-disposition-notes.js?v=20261211-dispositions"></script>
-<script src="data/campaign.js?v=20261211-dispositions"></script>
+<script src="data/campaign.js?v=20261211-v3c"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261211c"></script>
 <script src="battle-viewer/avatars.js?v=20261211c"></script>
 <script src="battle-viewer/effects.js?v=20261211c"></script>
-<script src="battle-viewer/viewer.js?v=20261211-runners"></script>
-<script src="battle-viewer/record.js?v=20261211-styles"></script>
+<script src="battle-viewer/viewer.js?v=20261211-v3c"></script>
+<script src="battle-viewer/record.js?v=20261211-v3c"></script>
 <script src="battle-viewer/lobby.js?v=20261211-live"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -4490,13 +4534,145 @@ const armyCatalog=DA_ARMY_CATALOG.map(DA_ARMY_BATTLE.validateForce);
 let armySelection=null;
 function armyField(rng){return DA_ARMY_BATTLE.fields[Math.floor(rng()*DA_ARMY_BATTLE.fields.length)];}
 function armyFirstSide(id){return rngFrom(id+':army-first')()<.5?'host':'guest';}
-function armyChoices(action,field,excluded=[],heading='Choose your army'){
-  return '<section class="panel" style="padding:16px"><h2 class="h">'+esc(heading)+'</h2>'+ (field?'<p>Battlefield: '+esc(field.name)+'</p>':'<p>Your army remains with you for this tournament.</p>')+
-    armyCatalog.filter(f=>!excluded.includes(f.id)).map(f=>'<button class="btn" style="margin:4px" data-act="'+action+'" data-id="'+esc(f.id)+'">'+esc(f.name)+' · '+f.deployment.units+' troops</button>').join('')+'</section>';
+function armyCommanderOf(roster){const slot=SPORTS.brawl.pos.find(p=>p.coach)?.id;return slot&&roster?.[slot]||null;}
+// What the player can know before picking: how the army fights, what it brings to this ground, and
+// how it stands with the Commander they drafted. Words only; the numbers stay in the engine.
+function armyNotes(force,field,commander){
+  const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null;
+  const relation=commander?DA_ARMY_COMMAND.relation(force,commander.id):{kind:'neutral'};
+  return [doctrine?doctrine.name+'. '+doctrine.summary:'',
+    support?'Brings '+support.name+' on this ground.':'',
+    field&&!force.equipment.airTargets?'Cannot reach flying heroes.':'',
+    relation.kind==='affinity'?commander.n+' is their own commander. They fight harder under '+commander.n+'.':
+    relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':''].filter(Boolean);
+}
+// Both Version 3 screens use the hero-select lobby's frame: your team down the side, a large preview in
+// the centre, a grid to choose from and Lock in. `o`: {roster, sport, name, theirs, theirName, back}.
+let armyPreview=null,itemPickSlot=null;
+function v3Lobby(main,o={},slots={},theirSlots={}){
+  const sport=o.sport||'brawl';
+  const mine=o.roster?lobbyTeamHTML(sport,o.roster,{name:o.name,key:'v3:'+sport,...slots}):'';
+  const theirs=o.theirs?lobbyTeamHTML(sport,o.theirs,{theirs:true,name:o.theirName,key:'v3:'+sport,...theirSlots}):'';
+  return '<section class="picker open lobby v3-lobby">'+mine+'<div class="lobby-main">'+main+'</div>'+theirs+'</section>';
+}
+const ARMY_BANNER={'spartans-300-film':['#b3262b','#c9a24a'],'achaeans':['#8a6a3a','#d9b25a'],'last-alliance':['#c9a24a','#3b6fb6'],'host-of-valinor':['#f2f2ee','#e0b82e'],'dora-milaje':['#b5362c','#e0b82e'],'crazy-88':['#f2f2ee','#1c1c24'],'rebel-troopers':['#e07a2c','#8a7a55'],'moria-orcs':['#7a9a5a','#2a2018'],'imperial-stormtroopers':['#f4f4f4','#55555e'],'first-order':['#f4f4f4','#b63b3b'],'trade-federation-b1':['#c9b48a','#6b5a3c'],'zergling-brood':['#c98a2b','#7a3b5a'],'putty-patrol':['#9a9aa5','#55555e'],'angband-host':['#d63a34','#3a2a2a'],'morgul-host':['#7fe0a8','#2f4a3a'],'ultron-sentries':['#9aa7b8','#d63a34'],'rohirrim':['#e0c27a','#3f7a45'],'pandoran-riders':['#3fa7e0','#f2c81e']};
+function armyEmblem(force){
+  const [a,b]=ARMY_BANNER[force.id]||['#f2c81e','#8a5a12'];
+  const letters=force.name.replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(w=>w&&!/^(of|the|and)$/i.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+  return '<span class="v3-emblem" style="--e1:'+a+';--e2:'+b+'"><i>'+esc(letters)+'</i></span>';
+}
+function armyChoices(action,field,excluded=[],heading='Choose your army',commander=null,o={}){
+  const forces=armyCatalog.filter(f=>!excluded.includes(f.id));
+  const shown=forces.find(f=>f.id===armyPreview)||null;
+  const relationOf=f=>commander?DA_ARMY_COMMAND.relation(f,commander.id).kind:'neutral';
+  const tag={affinity:'Own commander',rival:'Rival commander'};
+  const preview=shown?'<div class="v3-preview army-choice" data-relation="'+relationOf(shown)+'" data-id="'+esc(shown.id)+'">'+armyEmblem(shown)+
+      '<span class="who"><small>'+esc(shown.continuity)+'</small><b>'+esc(shown.name)+'</b><small>'+shown.deployment.units+' troops · '+esc(shown.deployment.unitType)+'</small></span>'+
+      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-id="'+esc(shown.id)+'">Lock in</button></span></div>'
+    :'<div class="v3-preview"><span class="who"><small>'+(field?'Battlefield · '+esc(field.name):'Season army')+'</small><b>'+esc(heading)+'</b><small>Tap an army to see how it fights, then lock in.</small></span></div>';
+  const notes=shown?armyNotes(shown,field,commander).map(n=>'<p class="note">'+esc(n)+'</p>').join(''):'';
+  const grid='<div class="v3-grid">'+forces.map(f=>{
+    const relation=relationOf(f);
+    return '<button type="button" class="v3-tile army-tile'+(shown===f?' sel':'')+'" data-act="army-preview" data-id="'+esc(f.id)+'" data-relation="'+relation+'" aria-pressed="'+(shown===f)+'">'+armyEmblem(f)+'<b>'+esc(f.name)+'</b>'+(tag[relation]?'<em>'+tag[relation]+'</em>':'')+'</button>';
+  }).join('')+'</div>';
+  const main='<div class="v3-head"><h2 class="h">'+esc(heading)+'</h2><small>'+(field?'Battlefield: '+esc(field.name):'Your army remains with you for this tournament.')+'</small></div>'+
+    preview+'<div class="v3-body">'+notes+grid+(o.back?'<p style="margin-top:14px"><button class="btn" data-act="'+o.back+'">Back to roster</button></p>':'')+'</div>';
+  return v3Lobby(main,o,{readOnly:true});
 }
 function armyCpu(score,field,excluded=[]){
   const cmd=score.rows.find(r=>r.pos.coach)?.cand?.id;
-  return DA_ARMY_BATTLE.cpuPick(armyCatalog.filter(f=>!excluded.includes(f.id)),field,f=>f.commanderId===cmd?1.3:1,()=>1).id;
+  // The CPU weighs the same commander relationships the player is shown.
+  const edge=f=>({affinity:1.3,rival:.5})[DA_ARMY_COMMAND.relation(f,cmd).kind]||1;
+  return DA_ARMY_BATTLE.cpuPick(armyCatalog.filter(f=>!excluded.includes(f.id)),field,edge,()=>1).id;
+}
+// ----- Version 3 items: one roll per side per fight, equip to one drafted hero or decline -----
+let itemSelection=null;
+// Item drawings: our own simple shapes in each item's well-known colours (general cues only: no logos,
+// lettering or traced art). `ITEM_LOOK[id]` = [shape, main colour, second colour, glow].
+const ITEM_LOOK={
+  'power-stone':['stone','#9b4dff','#5a1fb0','#c9a0ff'],'space-stone':['stone','#3f8cff','#1746b0','#a8d0ff'],'mind-stone':['stone','#ffd92e','#c08a00','#fff3a8'],
+  'reality-stone':['stone','#ff3b3b','#9c1010','#ffb0a8'],'time-stone':['stone','#2fd35a','#0c7a30','#b6ffc4'],'soul-stone':['stone','#ff9a2e','#b55400','#ffd9a0'],
+  'ten-rings':['rings','#8d97a8','#4a5262','#58b6ff'],'pym-particles':['vial','#e0362c','#f4f4f4','#ff9c94'],'felix-felicis':['vial','#f5c93a','#f4f4f4','#fff0a8'],
+  'one-ring':['band','#f2c230','#a87400','#ff7a2e'],'mithril-coat':['mail','#dfe6f2','#8d9ab0','#ffffff'],'beskar-armor':['plate','#aeb7c4','#5c6675','#e8edf5'],
+  'sting':['blade','#cfe6ff','#8a6a3a','#5fb4ff'],'sword-of-gryffindor':['blade','#e3e7ee','#c9a24a','#e02a3c'],'green-destiny':['blade','#7fd6a8','#2f7a55','#d8b24a'],
+  'darksaber':['saber','#15151c','#f4f4f4','#8d97a8'],'energy-sword':['prongs','#6fe4ff','#2a9ed6','#e8fbff'],'elder-wand':['wand','#d9cdb4','#8a7a5c','#fff6dc'],
+  'helmet-of-fate':['helm','#f2c230','#a87400','#2a4fb0'],'kryptonite':['shard','#3ee06a','#0f8a34','#c4ffd2'],'chaos-emerald':['cut','#2fd37a','#0c7a44','#c8ffe0'],
+  'super-star':['star','#ffd92e','#d99a00','#fff6b8'],'spinach':['can','#3f9a45','#e8e8e0','#1f5a28'],
+  'green-lantern-ring':['signet','#2fd35a','#0c7a30','#b6ffc4'],'silmaril':['radiant','#ffffff','#bfe3ff','#fff3b8'],'evenstar':['pendant','#e6edf7','#9aa7b8','#ffffff'],
+  'super-soldier-serum':['vial','#3f8cff','#f4f4f4','#a8d0ff'],'heart-shaped-herb':['herb','#9b4dff','#3f9a45','#e0c4ff'],'palantir':['orb','#1b1b2a','#6b5a3c','#ff7a2e'],
+  'super-mushroom':['mushroom','#e0362c','#fff4e0','#ffffff'],'poison-mushroom':['mushroom','#7a3bb0','#e8dcf5','#d9b8ff'],'pandoras-box':['box','#c9a24a','#6b4a1c','#ff9a2e'],
+  'mjolnir':['hammer','#aeb7c4','#6b4a2c','#e8edf5'],'infinity-gauntlet':['gauntlet','#f2c230','#a87400','#fff0a8'],'lightsaber':['beam','#6fb4ff','#8d97a8','#e8f4ff'],
+  'noisy-cricket':['pistol','#dfe6f2','#8d9ab0','#ffffff'],'aku-aku-mask':['mask','#b5763a','#5c3414','#e0362c']};
+const ITEM_SHAPE={
+  signet:(a,b,g)=>'<ellipse cx="32" cy="40" rx="17" ry="16" fill="none" stroke="'+b+'" stroke-width="7"/><ellipse cx="32" cy="39" rx="17" ry="16" fill="none" stroke="'+a+'" stroke-width="4"/><circle cx="32" cy="20" r="13" fill="'+g+'" opacity=".3"/><circle cx="32" cy="20" r="10" fill="'+b+'"/><circle cx="32" cy="19.500" r="8" fill="'+a+'"/><ellipse cx="29" cy="16.500" rx="3" ry="2" fill="#ffffff" opacity=".8"/>',
+  radiant:(a,b,g)=>[0,45,90,135,180,225,270,315].map(d=>'<path d="M32 2 34.500 20h-5z" fill="'+(d%90?b:g)+'" opacity="'+(d%90?.6:.9)+'" transform="rotate('+d+' 32 32)"/>').join('')+'<circle cx="32" cy="32" r="16" fill="'+g+'" opacity=".4"/><circle cx="32" cy="32" r="12" fill="'+b+'"/><circle cx="32" cy="31" r="10" fill="'+a+'"/><ellipse cx="28.500" cy="27.500" rx="3.500" ry="2.200" fill="#ffffff" transform="rotate(-30 28.500 27.500)"/><path d="M26 36a7 7 0 0 0 12 0" fill="none" stroke="'+b+'" stroke-width="1.500"/>',
+  pendant:(a,b,g)=>'<path d="M14 6q18 16 36 0" fill="none" stroke="'+b+'" stroke-width="1.800"/><path d="M32 14v6" stroke="'+b+'" stroke-width="2"/>'+[-40,-20,0,20,40].map(d=>'<path d="M32 22c5 8 5 22 0 34c-5-12-5-26 0-34z" fill="'+a+'" stroke="'+b+'" stroke-width="1" transform="rotate('+d+' 32 22)"/>').join('')+'<circle cx="32" cy="27" r="5.500" fill="'+g+'" stroke="'+b+'" stroke-width="1.200"/><circle cx="30.500" cy="25.500" r="1.600" fill="#ffffff"/>',
+  herb:(a,b,g)=>'<path d="M32 60c-1-10 0-18 2-26" fill="none" stroke="'+b+'" stroke-width="3.500" stroke-linecap="round"/><path d="M33 48c8-1 12-5 13-11c-7 0-11 4-13 11zM31 52c-8 0-12-4-14-9c7-1 11 3 14 9z" fill="'+b+'"/><path d="M34 34c-16-9-17-24-8-27c5-1.500 8 2 8 6c0-4 3-7.500 8-6c9 3 8 18-8 27z" fill="'+a+'"/><path d="M34 34c-2-8-2-14 0-21" fill="none" stroke="'+g+'" stroke-width="1.500"/><path d="M25 13c-2 3-1.500 7 1 10" fill="none" stroke="'+g+'" stroke-width="2" stroke-linecap="round" opacity=".8"/>',
+  orb:(a,b,g)=>'<path d="M18 58h28l-4-9H22z" fill="'+b+'"/><circle cx="32" cy="29" r="23" fill="'+g+'" opacity=".22"/><circle cx="32" cy="29" r="20" fill="'+a+'" stroke="#4a4a66" stroke-width="1.500"/><path d="M32 40c-7-3-8-10-4-15c1 4 4 4 4 0c0-4 2-7 5-9c-1 5 5 8 4 15c-1 5-5 8-9 9z" fill="'+g+'"/><path d="M32 39c-3-2-3-6-1-8c1 2 3 1 3-2c3 3 2 8-2 10z" fill="#ffd92e"/><path d="M19 21a15 15 0 0 1 10-9" fill="none" stroke="#ffffff" stroke-width="2.200" stroke-linecap="round" opacity=".6"/>',
+  mushroom:(a,b,g)=>'<path d="M21 36h22v14a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8z" fill="'+b+'" stroke="#8a7a6a" stroke-width="1.500"/><circle cx="28" cy="46" r="2" fill="#2a2018"/><circle cx="36" cy="46" r="2" fill="#2a2018"/><path d="M6 34C6 16 18 6 32 6s26 10 26 28c0 4-12 6-26 6S6 38 6 34z" fill="'+a+'" stroke="#2a2018" stroke-width="1.500"/><circle cx="32" cy="18" r="8" fill="'+g+'"/><path d="M8 30a8 8 0 0 0 9-10c-5 2-8 5-9 10zM56 30a8 8 0 0 1-9-10c5 2 8 5 9 10z" fill="'+g+'"/>',
+  box:(a,b,g)=>'<path d="M14 26l18-20 18 20z" fill="'+g+'" opacity=".45"/><path d="M26 26l6-16 6 16z" fill="#fff6c8" opacity=".8"/><rect x="8" y="30" width="48" height="28" rx="3" fill="'+b+'"/><rect x="8" y="30" width="48" height="28" rx="3" fill="none" stroke="'+a+'" stroke-width="3"/><path d="M6 30l6-8h40l6 8z" fill="'+a+'" stroke="'+b+'" stroke-width="1.500"/><path d="M20 30v28M44 30v28" stroke="'+a+'" stroke-width="3"/><rect x="27" y="37" width="10" height="12" rx="2" fill="'+a+'"/><circle cx="32" cy="42" r="2" fill="'+b+'"/>',
+  hammer:(a,b,g)=>'<path d="M32 30v28" stroke="'+b+'" stroke-width="7" stroke-linecap="round"/><path d="M28.500 36l7 3M28.500 43l7 3M28.500 50l7 3" stroke="#3a2614" stroke-width="1.600"/><circle cx="32" cy="59" r="3.500" fill="'+a+'"/><path d="M10 10l4-4h36l4 4v18l-4 4H14l-4-4z" fill="'+a+'" stroke="#5c6675" stroke-width="2"/><path d="M14 6v26M50 6v26" stroke="#5c6675" stroke-width="1.500"/><path d="M19 11h26" stroke="'+g+'" stroke-width="2.500" stroke-linecap="round"/>',
+  gauntlet:(a,b,g)=>'<path d="M18 60V38l-6-8V18a3.500 3.500 0 0 1 7 0v8h1V10a3.500 3.500 0 0 1 7 0v14h1V7a3.500 3.500 0 0 1 7 0v17h1V10a3.500 3.500 0 0 1 7 0v20l5-6a3.600 3.600 0 0 1 6 4l-8 14v16z" fill="'+a+'" stroke="'+b+'" stroke-width="2" stroke-linejoin="round"/><path d="M18 50h28" stroke="'+b+'" stroke-width="2"/><circle cx="32" cy="40" r="5.500" fill="#ffd92e" stroke="'+b+'" stroke-width="1.200"/><circle cx="15.500" cy="27" r="2.600" fill="#9b4dff"/><circle cx="23.500" cy="27" r="2.600" fill="#3f8cff"/><circle cx="31.500" cy="27" r="2.600" fill="#ff3b3b"/><circle cx="39.500" cy="27" r="2.600" fill="#ff9a2e"/><circle cx="49" cy="36" r="2.600" fill="#2fd35a"/>',
+  beam:(a,b,g)=>'<path d="M49 6 23 38" stroke="'+a+'" stroke-width="10" stroke-linecap="round" opacity=".35"/><path d="M49 6 23 38" stroke="'+a+'" stroke-width="6" stroke-linecap="round"/><path d="M49 6 23 38" stroke="'+g+'" stroke-width="2.500" stroke-linecap="round"/><path d="M25 36 11 53" stroke="'+b+'" stroke-width="7.500" stroke-linecap="round"/><path d="M20 39l5 4M15 45l5 4" stroke="#3a4250" stroke-width="2"/><circle cx="22" cy="44" r="1.800" fill="#e0362c"/>',
+  pistol:(a,b,g)=>'<path d="M12 22h30a6 6 0 0 1 6 6v4H30l-3 6h-7l-2 12h-8l2-18a8 8 0 0 1 0-10z" fill="'+a+'" stroke="'+b+'" stroke-width="2" stroke-linejoin="round"/><path d="M48 26h6v4h-6z" fill="'+b+'"/><path d="M27 38a5 5 0 0 0 6-6" fill="none" stroke="'+b+'" stroke-width="2"/><path d="M16 27h22" stroke="'+g+'" stroke-width="2.500" stroke-linecap="round"/><circle cx="58" cy="28" r="2" fill="#6fe4ff"/>',
+  mask:(a,b,g)=>'<path d="M20 12 14 0l12 8zM32 9 32-3l6 12zM44 12l6-12-12 8z" fill="'+g+'" transform="translate(0 4)"/><path d="M26 14l-4-10 8 8zM38 14l4-10-8 8z" fill="#ffd92e"/><path d="M16 16h32c4 12 2 30-16 44C14 46 12 28 16 16z" fill="'+a+'" stroke="'+b+'" stroke-width="2.500" stroke-linejoin="round"/><path d="M20 26q6-5 10 1q-5 4-10-1zM44 26q-6-5-10 1q5 4 10-1z" fill="#ffffff" stroke="'+b+'" stroke-width="1.500"/><circle cx="26" cy="26.500" r="1.800" fill="#15151c"/><circle cx="38" cy="26.500" r="1.800" fill="#15151c"/><path d="M32 28v10l-3 2h6l-3-2" fill="none" stroke="'+b+'" stroke-width="2"/><path d="M24 44q8 7 16 0q-8 3-16 0z" fill="'+g+'" stroke="'+b+'" stroke-width="1.500"/><path d="M32 52q3 4 0 7q-3-3 0-7z" fill="'+b+'"/>',
+  stone:(a,b,g)=>'<ellipse cx="32" cy="32" rx="25" ry="27" fill="'+g+'" opacity=".22"/><ellipse cx="32" cy="32" rx="20" ry="22" fill="'+b+'"/><ellipse cx="32" cy="30.5" rx="18" ry="19.5" fill="'+a+'"/><path d="M15.500 36a17 18 0 0 0 33 0a20 16 0 0 1-33 0z" fill="'+b+'" opacity=".55"/><ellipse cx="32" cy="27" rx="11" ry="10" fill="'+g+'" opacity=".35"/><ellipse cx="25.500" cy="21.500" rx="5" ry="3.200" fill="#ffffff" opacity=".85" transform="rotate(-32 25.500 21.500)"/><circle cx="39" cy="40" r="1.600" fill="#ffffff" opacity=".6"/>',
+  gem:(a,b,g)=>'<path d="M32 6 54 26 32 58 10 26z" fill="'+a+'"/><path d="M32 6 54 26H10z" fill="'+g+'" opacity=".55"/><path d="M32 58 22 26h20z" fill="'+b+'" opacity=".6"/><path d="M32 6 22 26 32 58 42 26z" fill="none" stroke="'+g+'" stroke-width="1.2" opacity=".7"/>',
+  cut:(a,b,g)=>'<path d="M18 12h28l12 14-26 30L6 26z" fill="'+a+'"/><path d="M18 12h28l12 14H6z" fill="'+g+'" opacity=".5"/><path d="M32 56 20 26h24z" fill="'+b+'" opacity=".6"/><path d="M18 12l2 14M46 12l-2 14M6 26h52" stroke="'+g+'" stroke-width="1.2" fill="none" opacity=".8"/>',
+  shard:(a,b,g)=>'<path d="M24 58 10 34 20 8l12 10 8-12 14 30-12 22z" fill="'+a+'"/><path d="M20 8l12 10-8 40zM40 6l14 30-12 22z" fill="'+b+'" opacity=".55"/><path d="M32 18l-8 40M32 18l10 40" stroke="'+g+'" stroke-width="1.3" fill="none" opacity=".8"/>',
+  rings:(a,b,g)=>[14,23,32,41,50].map((y,i)=>'<ellipse cx="32" cy="'+y+'" rx="'+(20-Math.abs(i-2)*2)+'" ry="5" fill="none" stroke="'+g+'" stroke-width="6" opacity=".35"/><ellipse cx="32" cy="'+y+'" rx="'+(20-Math.abs(i-2)*2)+'" ry="5" fill="none" stroke="'+(i%2?b:a)+'" stroke-width="3.5"/>').join(''),
+  band:(a,b,g)=>'<ellipse cx="32" cy="34" rx="22" ry="20" fill="none" stroke="'+g+'" stroke-width="10" opacity=".3"/><ellipse cx="32" cy="34" rx="22" ry="20" fill="none" stroke="'+b+'" stroke-width="7"/><ellipse cx="32" cy="33" rx="22" ry="20" fill="none" stroke="'+a+'" stroke-width="4.5"/><path d="M14 26c6-8 18-11 28-7" fill="none" stroke="#fff6c8" stroke-width="1.6" opacity=".8"/>',
+  vial:(a,b,g)=>'<path d="M26 6h12v6h-2v12l12 24a6 6 0 0 1-5 9H21a6 6 0 0 1-5-9l12-24V12h-2z" fill="'+b+'" opacity=".25" stroke="'+b+'" stroke-width="2"/><path d="M23 36h18l7 13a5 5 0 0 1-5 7H21a5 5 0 0 1-5-7z" fill="'+a+'"/><circle cx="27" cy="46" r="2.5" fill="'+g+'"/><circle cx="36" cy="42" r="1.8" fill="'+g+'"/><rect x="25" y="4" width="14" height="5" rx="1.5" fill="#8a6a3a"/>',
+  mail:(a,b,g)=>'<path d="M20 8l8 5h8l8-5 12 10-7 9-5-3v32H20V24l-5 3-7-9z" fill="'+a+'" stroke="'+b+'" stroke-width="1.5"/>'+[22,29,36,43,50].map(y=>'<path d="M21 '+y+'q3 4 5.5 0q3 4 5.5 0q3 4 5.5 0q3 4 5.5 0" fill="none" stroke="'+b+'" stroke-width="1.3"/>').join('')+'<path d="M28 13q4 6 8 0" fill="none" stroke="'+g+'" stroke-width="2"/>',
+  plate:(a,b,g)=>'<path d="M14 12l12-4 6 4 6-4 12 4 4 16-6 4v22l-16 6-16-6V32l-6-4z" fill="'+a+'" stroke="'+b+'" stroke-width="2"/><path d="M32 12v48M20 34l12 6 12-6" fill="none" stroke="'+b+'" stroke-width="2"/><path d="M19 16l8-2.5" stroke="'+g+'" stroke-width="2.5" stroke-linecap="round"/>',
+  blade:(a,b,g)=>'<path d="M49 5l6 0 0 6-27 31-6-6z" fill="'+g+'" opacity=".35" transform="translate(-1.5 1.5)"/><path d="M50 4l6 1-1 6-26 30-5-5z" fill="'+a+'"/><path d="M53 6 26 38" stroke="#ffffff" stroke-width="1" opacity=".7"/><path d="M16 34l14 14" stroke="'+b+'" stroke-width="5" stroke-linecap="round"/><path d="M21 43 11 53" stroke="'+b+'" stroke-width="5" stroke-linecap="round"/><circle cx="9" cy="55" r="4" fill="'+g+'"/>',
+  saber:(a,b,g)=>'<path d="M52 3l7 5-27 33-7-6z" fill="'+b+'"/><path d="M52 6l4 3-25 30-4-3z" fill="'+a+'"/><path d="M27 34l5 5-16 17-7-7z" fill="'+g+'"/><path d="M18 40l8 8M22 36l8 8" stroke="#15151c" stroke-width="2"/><path d="M30 30l8 8" stroke="'+g+'" stroke-width="4" stroke-linecap="square"/>',
+  prongs:(a,b,g)=>'<path d="M22 44C22 26 38 10 58 6 46 14 36 28 34 42z" fill="'+a+'"/><path d="M26 50C40 52 54 44 60 28 58 44 44 58 28 58z" fill="'+a+'"/><path d="M26 42C28 28 40 14 54 9M30 54c12 0 22-8 27-18" fill="none" stroke="'+g+'" stroke-width="1.6"/><path d="M10 58 28 40l6 6-14 16z" fill="'+b+'" transform="translate(0 -6)"/>',
+  wand:(a,b,g)=>'<path d="M54 8 14 52" stroke="'+b+'" stroke-width="6" stroke-linecap="round"/><path d="M54 8 14 52" stroke="'+a+'" stroke-width="3.5" stroke-linecap="round"/>'+[[22,43],[30,34],[38,25]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4.2" fill="'+a+'" stroke="'+b+'" stroke-width="1.4"/>').join('')+'<path d="M56 3v8M52 7h8M49 2l2 2" stroke="'+g+'" stroke-width="1.6" stroke-linecap="round"/>',
+  helm:(a,b,g)=>'<path d="M32 2c3 5 4 9 4 12h-8c0-3 1-7 4-12z" fill="'+b+'"/><path d="M14 58V30C14 18 22 10 32 10s18 8 18 20v28l-10-4-8 6-8-6z" fill="'+a+'" stroke="'+b+'" stroke-width="2"/><path d="M20 30q6-5 10 0v5q-5 3-10 0zM34 30q4-5 10 0v5q-5 3-10 0z" fill="#141834"/><path d="M32 12v20M32 40v14" stroke="'+b+'" stroke-width="2"/><path d="M19 22q4-7 10-9" fill="none" stroke="#fff6c8" stroke-width="1.8" opacity=".8"/>',
+  star:(a,b,g)=>'<path d="M32 4l8.5 17.5 19.5 2.5-14.5 13.500 4 19.500L32 47.500 14.500 57l4-19.500L4 24l19.500-2.500z" fill="'+a+'" stroke="'+b+'" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 26l8-1.500L32 16" fill="none" stroke="'+g+'" stroke-width="2.5" stroke-linecap="round"/>',
+  can:(a,b,g)=>'<rect x="16" y="12" width="32" height="44" rx="4" fill="'+b+'"/><rect x="16" y="20" width="32" height="28" fill="'+a+'"/><ellipse cx="32" cy="12" rx="16" ry="4.5" fill="#c4c4bc" stroke="#8d8d85" stroke-width="1.2"/><path d="M32 44c-9-3-10-13-2-18 2 5 8 5 6 12 4-3 4-7 3-10 6 6 3 14-7 16z" fill="'+g+'"/><path d="M32 44v-12" stroke="'+a+'" stroke-width="1.2"/>'};
+// Each shape's own square frame, measured from the drawing, so every item sits in the middle of its hexagon.
+const ITEM_FRAME={'stone':'2 2 60 60','gem':'3 3 58 58','cut':'3 5 58 58','shard':'3 3 58 58','rings':'2 2 60 60','band':'1 2.5 62 62','vial':'2.49 1 59 59','mail':'5 5 54 54','plate':'3 5 58 58','blade':'-2 -1 65 65','saber':'4.5 0 59 59','prongs':'6 3 58 58','wand':'6 -4 62 62','helm':'0 -1 64 64','star':'1 -0.5 62 62','can':'4.75 4.5 54.5 54.5','signet':'0.5 0 63 63','radiant':'-1 -1 66 66','pendant':'4 3 56 56','herb':'2.67 3.65 59.35 59.35','orb':'3 3 58 58','mushroom':'3 3 58 58','box':'3 3 58 58','hammer':'0.75 3 62.5 62.5','gauntlet':'2.05 0.5 62.5 62.5','beam':'-0.5 -1 61 61','pistol':'4 5 62 62','mask':'-0.5 -2 65 65'};
+function itemEmblem(item){
+  const [shape,a,b,g]=ITEM_LOOK[item.id]||['gem','#f2c81e','#8a5a12','#fff0a8'];
+  return '<span class="v3-emblem item-emblem" data-shape="'+shape+'" style="--e1:'+a+';--e2:'+b+'"><i><svg viewBox="'+(ITEM_FRAME[shape]||'0 0 64 64')+'" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+ITEM_SHAPE[shape](a,b,g)+'</svg></i></span>';
+}
+function itemChoices(action,itemId,roster,o={}){
+  const sportKey=o.sport||'brawl',item=DA_ITEMS.get(itemId),frame={...o,roster,sport:sportKey};
+  // A roll this copy of the game does not know (an older cached page): the fight can still go on without it.
+  if(!item)return v3Lobby('<div class="v3-head item-roll"><h2 class="h">Item not available</h2></div><div class="v3-body"><p>This copy of the game does not know the item that was rolled. Reload to get the latest version, or carry on without it.</p><button class="btn primary" data-act="'+action+'" data-hero="">Play without the item</button></div>',frame,{readOnly:true});
+  // An item with target 'enemy' (the Poison Mushroom) is used on a hero of the other team.
+  const foe=item.target==='enemy',pickFrom=foe?o.theirs||{}:roster;
+  const slot=SPORTS[sportKey].pos.find(p=>p.id===itemPickSlot&&pickFrom[p.id])||null,hero=slot?pickFrom[slot.id]:null;
+  const main='<div class="item-roll" style="display:contents"><div class="v3-head"><h2 class="h">Your item for this fight</h2><small>One roll per fight. No rerolls.</small></div>'+
+    '<div class="v3-preview">'+itemEmblem(item)+(hero?heroFigure(hero,{cls:'hero-stage',full:true,px:240}):'')+
+      '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+'</small><b>'+esc(item.name)+'</b><p>'+esc(item.effectText)+'</p>'+
+      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(hero.n)+' · '+esc(slot.nm):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
+      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero?'':'disabled')+'>Lock in</button>'+
+      '<button type="button" class="btn item-decline" data-act="'+action+'" data-hero="">Decline the item</button></span></div>'+
+    '<div class="v3-body">'+(hero?'':'<p class="v3-hint">'+(foe?'This one is for the other team: pick any of their heroes.':'Any hero on your team can use it.')+'</p>')+
+      '<p><b>Limits.</b> '+esc(item.limits)+'</p><p><b>With a hero\'s own gear.</b> '+esc(item.intrinsic)+'</p>'+
+      '<p><b>In its own story:</b> '+esc(item.users.slice(0,5).join(', '))+'. What it does here is a game rule, not a claim about canon.</p>'+
+      '<p>This item stays the same if you leave and come back.</p>'+(o.extra||'')+
+      (o.back?'<p style="margin-top:14px"><button class="btn" data-act="'+o.back+'">Back to roster</button></p>':'')+'</div></div>';
+  return foe?v3Lobby(main,frame,{readOnly:true},{act:'item-slot',sel:slot?slot.id:''}):v3Lobby(main,frame,{act:'item-slot',sel:slot?slot.id:'',filledOnly:true});
+}
+function itemReportHTML(combat,names){
+  const items=combat?.items;if(!items?.length)return '';
+  const line=r=>{
+    const who='<b>'+esc(names[r.side])+'</b>',item=esc(r.name);
+    if(r.exhausted)return who+': no item was left to roll for this fight.';
+    if(r.void)return who+' rolled '+item+', but it could not be used ('+esc(r.void)+').';
+    if(r.declined)return who+' rolled '+item+' and declined it.';
+    const gave=r.onEnemy?' used '+item+' on '+esc(r.heroName):' gave '+item+' to '+esc(r.heroName);
+    if(!r.fought)return who+gave+', who never entered the fight.';
+    const did=[r.added?'added '+r.added+' damage':'',r.prevented?'turned aside '+r.prevented+' damage':'',r.healed?'restored '+r.healed+' health':'',
+      r.saved?'pulled '+esc(r.heroName)+' back from a knockout':'',r.sapped?'took '+r.sapped+' health from '+esc(r.heroName):'',r.cost?'cost its holder '+r.cost+' health':''].filter(Boolean);
+    return who+gave+'. '+esc(r.effectText)+'<br>'+
+      (r.triggers?'It came into play '+r.triggers+' time'+(r.triggers===1?'':'s')+', first in round '+r.firstRound+(r.lastRound!==r.firstRound?' and last in round '+r.lastRound:'')+': '+did.join(', ')+'.':'It never came into play.');
+  };
+  return '<section class="panel item-report" style="padding:12px"><h3 class="h">Items</h3>'+items.map(r=>'<p>'+line(r)+'</p>').join('')+'<p class="note">Item effects are game rules, not claims about canon.</p></section>';
 }
 function assignSeasonArmies(teams,id,rng){
   teams[0].score.armyId=id;
@@ -4504,7 +4680,7 @@ function assignSeasonArmies(teams,id,rng){
 }
 function armyReportHTML(combat,names){
   const a=combat?.army;if(!a)return '';
-  return '<section class="panel" style="padding:12px"><h3 class="h">'+esc(a.field)+'</h3>'+a.states.map((s,i)=>'<p><b>'+esc(names[i])+' · '+esc(a.forces[i])+'</b><br>'+s.casualties+' / '+s.initial+' casualties · '+(s.initial-s.casualties)+' survivors</p><ul>'+s.companies.map(c=>'<li>'+esc(a.names[i][c.id]||c.id)+' · '+esc(c.role)+' · '+(c.active?'standing':c.alive?'reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (s.transfers.some(t=>t.units)?'<p>'+s.transfers.filter(t=>t.units).map(t=>t.units+' from '+esc(a.names[i][t.from])+' to '+esc(t.to?a.names[i][t.to]:'independent resistance')).join('<br>')+'</p>':'')).join('')+'</section>';
+  return '<section class="panel" style="padding:12px"><h3 class="h">'+esc(a.field)+'</h3>'+a.states.map((s,i)=>'<p><b>'+esc(names[i])+' · '+esc(a.forces[i])+'</b><br>'+s.casualties+' / '+s.initial+' casualties · '+(s.initial-s.casualties)+' survivors'+(a.command?.[i]?.affinity?'<br>Led by their own commander, '+esc(a.command[i].name)+'.':a.command?.[i]?.rival?'<br>Fought worse under '+esc(a.command[i].name)+'. '+esc(a.command[i].basis)+'.':'')+'</p><ul>'+s.companies.map(c=>'<li>'+esc(a.names[i][c.id]||c.id)+' · '+esc(c.role)+' · '+(c.active?'standing':c.alive?'reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (s.transfers.some(t=>t.units)?'<p>'+s.transfers.filter(t=>t.units).map(t=>t.units+' from '+esc(a.names[i][t.from])+' to '+esc(t.to?a.names[i][t.to]:'independent resistance')).join('<br>')+'</p>':'')).join('')+'</section>';
 }
 function renderTop() {
   return `<header class="top">
@@ -4940,8 +5116,9 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
     const c = roster?.[p.id];
     const hex = `<span class="lobby-hex">${c ? heroFigure(c, { cls: 'lobby-fig' }) || '<i>' + esc(p.ab) + '</i>' : '<i>?</i>'}</span>`;
     const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
-    if (o.theirs) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
-    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="slot" data-slot="${esc(p.id)}" ${o.readOnly ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+    if (o.theirs && !o.act) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
+    if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
   }).join('');
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
@@ -5606,7 +5783,40 @@ async function pickH2HArmy(id){
     const picks=d.armies||{},first=armyFirstSide(d.id||S.h2h.cid),turn=picks[first]?(first==='host'?'guest':'host'):first;
     if(turn!==side||picks[side]||Object.values(picks).includes(id))return;
     const armies={...picks,[side]:id};
-    await ref.update({armies,status:armies.host&&armies.guest?'complete':'armies',updatedAt:Date.now()});
+    if(!(armies.host&&armies.guest))return ref.update({armies,status:'armies',updatedAt:Date.now()});
+    // Both armies are in: roll each side's item once and store it with the contest. A side with nothing
+    // left to roll has nothing to decide.
+    const itemRolls=h2hItemRolls(d),items={};
+    for(const s of ['host','guest'])if(itemRolls[s]==null)items[s]={id:null,hero:null};
+    await ref.update({armies,itemRolls,itemsVersion:DA_ITEMS.VERSION,items,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
+  });}catch(e){toast(dbErr(e));}
+}
+// The contest id names the fight, and the drafted forms are locked by now, so both players and any
+// later replay compute the same two rolls. They are also stored with the contest when first revealed.
+function h2hItemRolls(d){
+  const [host,guest]=DA_ITEMS.rollFight((d.id||S.h2h.cid)+':items',[h2hRoster(d,'host'),h2hRoster(d,'guest')]);
+  return {host,guest};
+}
+// The roll every screen and the replay use. It is worked out again from the contest id and the drafted
+// teams, never read from what a client stored, so a stored item id cannot be swapped for another one.
+// The stored copy is used only for a contest rolled by a different catalog version, so old replays keep.
+function h2hRolls(d){
+  if(d.itemRolls&&d.itemsVersion&&d.itemsVersion!==DA_ITEMS.VERSION)return d.itemRolls;
+  return h2hItemRolls(d);
+}
+async function pickH2HItem(hero){
+  const room=S.h2h.contest,side=mySide(room);
+  if(!room||!side)return;
+  const ref=S.cap.db.doc('contests/'+S.h2h.cid);
+  try{await withLease(ref,async()=>{
+    const d=(await ref.get()).data();
+    // The first decision stands: a retry, a double tap or a second device changes nothing.
+    if(!d||d.status!=='items'||mySide(d)!==side||d.items?.[side])return;
+    const rolls=h2hRolls(d);
+    const onSide=DA_ITEMS.get(rolls[side])?.target==='enemy'?(side==='host'?'guest':'host'):side;
+    if(hero&&!Object.values(h2hRoster(d,onSide)).some(c=>c.id===hero))return;
+    const items={...(d.items||{}),[side]:{id:rolls[side]??null,hero:rolls[side]?hero||null:null}};
+    await ref.update({items,itemRolls:rolls,itemsVersion:d.itemsVersion||DA_ITEMS.VERSION,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
   });}catch(e){toast(dbErr(e));}
 }
 // Clock: updates the countdown and auto-picks when time runs out
@@ -5684,7 +5894,14 @@ function renderRoom() {
   if(d.status==='armies'){
     const first=armyFirstSide(d.id),picks=d.armies||{},turn=picks[first]?(first==='host'?'guest':'host'):first;
     const field=armyField(rngFrom(d.id+':army-field'));
-    return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks)):'<div class="panel" style="padding:16px">Battlefield: '+esc(field.name)+' · Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>');
+    const other=me==='host'?'guest':'host',frame=me?{roster:h2hRoster(d,me),name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other)}:{roster:h2hRoster(d,'host'),name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
+    return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks),'Choose your army',armyCommanderOf(h2hRoster(d,me)),frame):v3Lobby('<div class="v3-head"><h2 class="h">Armies</h2><small>Battlefield: '+esc(field.name)+'</small></div><div class="v3-wait">Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>',frame,{readOnly:true}));
+  }
+  if(d.status==='items'){
+    const rolls=h2hRolls(d),other=me==='host'?'guest':'host';
+    const theirs=me&&rolls[other]?'<p>'+esc(contestName(d,other))+' rolled <b>'+esc(DA_ITEMS.get(rolls[other])?.name||'an item')+'</b>'+(d.items?.[other]?' and has decided.':' and is deciding.')+'</p>':'';
+    const frame=me?{name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other),extra:theirs}:{name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
+    return head('')+(me&&!d.items?.[me]?itemChoices('h-item-pick',rolls[me],h2hRoster(d,me),frame):v3Lobby('<div class="v3-head"><h2 class="h">Items</h2></div><div class="v3-wait">Waiting for both players to decide on their items.</div>'+(theirs?'<div class="v3-body" style="flex:none">'+theirs+'</div>':''),{...frame,roster:h2hRoster(d,me||'host')},{readOnly:true}));
   }
   // drafting
   const k = d.picks.length, onSide = sideForPick(k, d), myTurn = onSide === me, forced = forcedSlot(k, d);
@@ -5744,6 +5961,12 @@ function renderH2HResult(d) {
   const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
   if(d.sport==='brawl'&&d.armies?.host&&d.armies?.guest){
     A.armyId=d.armies.host;B.armyId=d.armies.guest;A.armyField=armyField(rngFrom(d.id+':army-field'));
+    // The stored equip or decline decisions replay with the fight.
+    // Only the hero comes from the stored decision; the item is always the one that was rolled.
+    if(d.items){
+      const rolls=h2hRolls(d),of=side=>d.items[side]?{id:rolls[side]??null,hero:rolls[side]?d.items[side].hero||null:null}:null;
+      A.item=of('host');B.item=of('guest');
+    }
   }
   const g = hostRules(() => simH2H(d.sport, A, B, d.rules.upsets, d.id));
   if(g.winner===null)return '<section class="da-results-screen"><h2>Unresolved battle</h2>'+armyReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])+'<button class="btn" data-act="h-rematch">Rematch</button></section>';
@@ -5764,6 +5987,7 @@ function renderH2HResult(d) {
     <div class="cta-row">${mySide(d)?'<button class="btn primary" data-act="h-rematch">Rematch</button>':''}<button class="btn" data-act="h-lobby">Back to lobby</button></div>
     ${sc[me].muppetTeam?.percent?`<div class="panel" style="padding:12px 16px;margin:12px 0"><b>MuppetForce camaraderie · +${sc[me].muppetTeam.percent.toFixed(2)}% team rating</b><p class="note">${sc[me].muppetTeam.performers} Muppet(s) increased team rating by ${sc[me].muppetTeam.points.toFixed(2)} points beyond their personal role-fit multipliers.</p></div>`:''}
     ${benchChemPanel(sc[me])}
+    ${itemReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])}
     ${armyReportHTML(g.combat,[contestName(d,'host'),contestName(d,'guest')])}
     ${daComparison(d.sport,sc[me],sc[opp],yours,theirs,contestName(d,me),contestName(d,opp),d.id,{note:g.line[2],leftSide:g.winner===(me==='host'?0:1)?0:1,rightSide:g.winner===(opp==='host'?0:1)?0:1,stableSideKeys:[me,opp],combat,breakdown,summaryHTML:summary})}
   </section>`;
@@ -6075,14 +6299,15 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army')+'<button class="btn" data-act="army-cancel">Back to roster</button>';
+  if (itemSelection) main = itemChoices('item-select',itemSelection.roll,campaignVariantRoster(S.campaign),{name:S.campaign.teamName,back:'item-cancel',theirs:itemSelection.rival||null,theirName:itemSelection.rivalName});
+  else if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army',armyCommanderOf(armySelection.kind==='season'?S.champ.roster:campaignVariantRoster(S.campaign)),armySelection.kind==='season'?{roster:S.champ.roster,sport:S.champ.sport,name:S.champ.teamName,back:'army-cancel'}:{roster:campaignVariantRoster(S.campaign),name:S.campaign.teamName,back:'army-cancel'});
   else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
   else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
   else if (S.mode === 'champ' && S.champ.campaignMode) main = renderCampaign();
   else if (S.mode !== 'h2h') main = S.champ.stage === 'setup' ? renderChampSetup() : S.champ.stage === 'draft' ? renderChampDraft() : S.champ.result && S.champ.result.cross ? renderPerfectResults() : renderChampResults();
   else main = renderH2H();
-  const draftActive = (armySelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
+  const draftActive = (armySelection || itemSelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
@@ -6279,15 +6504,26 @@ document.addEventListener('click', e => {
     case 'army-select': {
       const selection=armySelection;
       if(!selection||selection.excluded?.includes(t.dataset.id)||!armyCatalog.some(f=>f.id===t.dataset.id))return;
-      armySelection=null;
+      armySelection=null;armyPreview=null;
       if(selection.kind==='season'){
         try{runChampionship(t.dataset.id);}catch(error){toast(error.message);}
       }else {try{campaignPlay(t.dataset.id,selection.field,selection.cpuId);}catch(error){toast(error.message);}}
       window.scrollTo(0,0);break;
     }
-    case 'army-cancel': armySelection=null;break;
-    case 'h-army-pick': void pickH2HArmy(t.dataset.id);return;
-    case 'mode': armySelection=null; S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
+    case 'army-preview': armyPreview=t.dataset.id;break;
+    case 'item-slot': itemPickSlot=t.dataset.slot;break;
+    case 'army-cancel': armySelection=null;armyPreview=null;break;
+    case 'item-select': {
+      const selection=itemSelection;
+      if(!selection)return;
+      itemSelection=null;itemPickSlot=null;
+      try{campaignPlay(selection.armyId,selection.field,selection.cpuId,{hero:t.dataset.hero||null});}catch(error){toast(error.message);}
+      window.scrollTo(0,0);break;
+    }
+    case 'item-cancel': itemSelection=null;itemPickSlot=null;break;
+    case 'h-army-pick': armyPreview=null;void pickH2HArmy(t.dataset.id);return;
+    case 'h-item-pick': itemPickSlot=null;void pickH2HItem(t.dataset.hero||null);return;
+    case 'mode': armySelection=null; itemSelection=null; S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
     case 'tap-pick': {
       if (!S.tapone) S.tapone = TapOne.newState();
       if (S.tapone.busy) return;
@@ -6369,7 +6605,7 @@ document.addEventListener('click', e => {
       }
       break;
     }
-    case 'camp-close': S.campaign.selected = null; break;
+    case 'camp-close': S.campaign.selected = null; campaignLobbyClosed = S.campaign.seed + ':' + S.campaign.step; break;
     case 'camp-reject-close': S.campaign.validationOpen=false; break;
     case 'camp-dispute-open': {
       const v=S.campaign,slot=t.dataset.slot;
@@ -6493,7 +6729,7 @@ document.addEventListener('click', e => {
     case 'c-start':
       c.stage = 'draft';
       if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) { if (c.queue[c.pickIdx] === 0) dealHand(); else advanceDraft(); } }
-      else { c.sel = nextEmpty(c.sport, c.roster); if (window.innerWidth < 900) c.sel = null; }
+      else { c.sel = nextEmpty(c.sport, c.roster); } // the draft opens straight into the hero-select screen, on phones too
       window.scrollTo(0, 0); break;
     case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; c.surgeDialog=null;c.surgeReveal=null;break;
     case 'slot':

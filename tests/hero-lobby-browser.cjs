@@ -112,6 +112,9 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
 
    // Campaign: an exit at the top of the draft, the same grid, and the battle plays in the viewer.
    await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign.sport='brawl';S.campaign.stageOrder=campaignNewOrder('brawl');S.campaign.status='draft';S.campaign.roster={};render();});
+   // A fresh challenge opens straight into the hero-select screen; closing it shows the field and the exit.
+   await page.locator('.picker.open.lobby #camp-plist.hero-grid .cand').first().waitFor();
+   await page.locator('[data-act="camp-close"]').first().click();
    const exit=page.locator('.camp-exit-row [data-act="camp-setup"]');
    await exit.waitFor();
    const exitBox=await exit.boundingBox(),progress=await page.locator('.camp-exit-row + *').boundingBox();
@@ -148,8 +151,9 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    });
    if(filled&&await page.locator('[data-act="camp-play"]:not([disabled])').count()){
     await page.locator('[data-act="camp-play"]').click();
-    if(await page.locator('[data-act="army-select"]').count()){
-     await page.locator('[data-act="army-select"]').first().click();
+    if(await page.locator('[data-act="army-preview"]').count()){
+     await page.locator('[data-act="army-preview"]').first().click();
+     await page.locator('[data-act="army-select"]').click();
      if(await page.evaluate(()=>S.campaign.status==='results')){
       // On a phone the viewer first asks for landscape; on a wide screen it plays at once.
       await page.locator('.da-theater').waitFor({timeout:10000});

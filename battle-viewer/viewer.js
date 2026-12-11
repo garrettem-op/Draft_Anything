@@ -329,6 +329,10 @@
       case 'last-stand': return entryLine(e.X);
       case 'reinforce': return e.X ? 'Reinforcement ' + e.X.name + ' takes ' + (e.F ? e.F.name + '’s' : 'the fallen hero’s') + ' place' : '';
       case 'fall-back': return e.X && e.F ? e.F.name + '’s troops fall back to guard ' + e.X.name : '';
+      // Version 3 items (data/items.js): who carries what, and the first time each effect comes into play.
+      case 'item': return !e.X ? '' : e.onEnemy && e.effect !== 'equip' ? e.name + (e.effect === 'sap' ? ' shrinks ' + e.X.name : ' takes ' + e.amount + ' off ' + e.X.name + '’s blow') : e.effect === 'equip' ? (e.onEnemy ? e.name + ' is used on ' + e.X.name : e.X.name + ' is equipped with ' + e.name)
+        : e.X.name + '’s ' + e.name + ({ strike: ' adds ' + e.amount + ' to the blow', evade: ' slips the blow', armor: ' turns ' + e.amount + ' aside', ward: ' swallows ' + e.amount,
+          save: ' rewinds the knockout', drain: ' burns its holder for ' + e.amount, lifesteal: ' restores ' + e.amount, regen: ' mends ' + e.amount, sap: ' shrinks them by ' + e.amount, weaken: ' takes ' + e.amount + ' off the blow' })[e.effect];
       default: return '';
     }
   }
@@ -508,7 +512,7 @@
   function drawSupport(c, tl, e, t) {
     const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
     const p = fighterPos(tl, e.X, t), s = v / 1.6, r = e.X.r;
-    const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
+    const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], item: ['#ffd766', e.effect === 'equip' || e.effect === 'drain' ? '' : String(e.name || '').toUpperCase()], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
     if (!look || !look[1]) return;
     c.save(); c.globalAlpha = 1 - s; c.strokeStyle = look[0]; c.lineWidth = 4;
     c.beginPath(); c.arc(p.x, p.y, r + 6 + (e.type === 'held' ? Math.sin(v * 20) * 3 : s * 16), 0, 7); c.stroke();

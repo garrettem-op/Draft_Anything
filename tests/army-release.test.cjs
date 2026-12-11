@@ -36,6 +36,9 @@ test('Campaign short-handed draft reveals battlefield then applies both armies',
   if(!armySelection)return {phase:v.status,ready:campaignReady(),qualified:campaignQualified()};
   const selection=armySelection;armySelection=null;
   campaignPlay(armyCatalog[0].id,selection.field,selection.cpuId);
+  // Version 3: the item roll follows the army pick; declining it plays the fight.
+  const item=itemSelection;itemSelection=null;
+  if(item)campaignPlay(item.armyId,item.field,item.cpuId,{hero:null});
   return {phase:v.status,report:v.result?.report};
  })()`);
  assert.equal(result.phase,'results');
@@ -59,5 +62,5 @@ test('H2H army stage locks exclusive picks under the existing room lease',async(
   return {stage,blocked,duplicateBlocked,complete:d.status,armies:d.armies};
  })()`);
  assert.equal(result.stage,'armies');assert.ok(result.blocked&&result.duplicateBlocked);
- assert.equal(result.complete,'complete');assert.notEqual(result.armies.host,result.armies.guest);
+ assert.equal(result.complete,'items'); /* Version 3: the item step follows the armies (tests/v3-items.test.cjs) */assert.notEqual(result.armies.host,result.armies.guest);
 });

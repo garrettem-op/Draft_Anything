@@ -34,7 +34,8 @@ const server=http.createServer((req,res)=>{
     roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
    runChampionship();render();
   });
-  await page.locator('[data-act="army-select"]').first().click();
+  await page.locator('[data-act="army-preview"]').first().click();
+  await page.locator('[data-act="army-select"]').click();
   await page.locator('.da-results-screen').waitFor();
   // The battle opens on its own and plays.
   await page.locator('.da-theater canvas').waitFor({timeout:10000});
@@ -116,7 +117,8 @@ const server=http.createServer((req,res)=>{
    Object.assign(S.champ,{sport:'brawl',poolId:'mcu',opps:3,format:'quick',stage:'draft',roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
    runChampionship();render();
   });
-  await mobile.locator('[data-act="army-select"]').first().click();
+  await mobile.locator('[data-act="army-preview"]').first().click();
+  await mobile.locator('[data-act="army-select"]').click();
   await mobile.locator('.da-theater-turn').waitFor({timeout:10000});
   assert.match(await mobile.locator('.da-theater-turn').innerText(),/Turn your phone sideways/);
   await mobile.waitForTimeout(700);
