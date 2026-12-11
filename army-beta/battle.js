@@ -10,6 +10,52 @@ const fields = [
   {name:'Aiur', frontage:36, range:0.35}
 ];
 
+// How each army fights (owner direction, 2026-12-11). A doctrine is a fighting style, not a rating: it
+// changes how the army's troops trade with the enemy's troops and how well they cover their heroes.
+// The numbers are game design values chosen to keep every style a modest edge; they are not research claims.
+//   ward     share of troop losses a holding line turns aside (the line holds while it still fills the frontage)
+//   riposte  troops the attackers lose per hit the defenders absorb in a melee exchange
+//   screen   share of a physical blow on a hero that the troops take instead (20% without a doctrine)
+//   flank    chance a strike comes from the flank: it hits harder and ignores the enemy's formation and ward
+//   evade    share of troop losses avoided by staying dispersed
+//   aim      multiplier on ranged fire
+//   volley   multiplier on ranged fire and its price in a melee exchange
+//   surround extra frontage the army can bring to bear, and its edge while it outnumbers the company it attacks
+//   charge   multiplier on each company's first contact
+//   walkers  armoured support that joins on open ground only (never in close quarters)
+const DOCTRINES = Object.freeze({
+  phalanx:   {id:'phalanx',   name:'Phalanx',          ward:0.30, riposte:0.22, screen:0.25, summary:'Holds a shield line: wards off enemy troops and cuts down those who strike it.'},
+  bodyguard: {id:'bodyguard', name:'Bodyguards',       ward:0.12, riposte:0.14, screen:0.38, summary:'Each fighter shields one hero and punishes whoever gets close.'},
+  guerrilla: {id:'guerrilla', name:'Flankers',         flank:0.40, flankGain:1.6, flankMiss:0.8, evade:0.12, summary:'Unpredictable: strikes from the flanks and never stands still.'},
+  armour:    {id:'armour',    name:'Walker support',   aim:0.82, walkers:true, summary:'Poor aim, but armoured walkers join the line on open ground.'},
+  swarm:     {id:'swarm',     name:'Swarm',            surround:1.5, summary:'Floods the field and overwhelms a smaller company.'},
+  charge:    {id:'charge',    name:'Shock charge',     charge:1.8, after:0.95, summary:'Each company hits hardest on first contact.'},
+  gunline:   {id:'gunline',   name:'Firing line',      volley:1.18, melee:0.85, summary:'Disciplined ranged volleys; weaker when the fight closes in.'},
+});
+const ARMY_DOCTRINE = Object.freeze({
+  'spartans-300-film':'phalanx', 'achaeans':'phalanx', 'last-alliance':'phalanx', 'host-of-valinor':'phalanx',
+  'dora-milaje':'bodyguard', 'crazy-88':'bodyguard',
+  'rebel-troopers':'guerrilla', 'moria-orcs':'guerrilla',
+  'imperial-stormtroopers':'armour', 'first-order':'armour', 'trade-federation-b1':'armour',
+  'zergling-brood':'swarm', 'putty-patrol':'swarm', 'angband-host':'swarm', 'morgul-host':'swarm', 'ultron-sentries':'swarm',
+  'rohirrim':'charge', 'pandoran-riders':'charge', 'protoss-zealots':'charge', 'xerxes-infantry':'charge',
+  'raynors-raiders':'gunline', 'chitauri':'gunline', 'gungan-grand-army':'gunline',
+});
+// Armoured support by army: what joins on open ground. First Order troopers are trained shots; the rest are not.
+const WALKERS = Object.freeze({
+  'imperial-stormtroopers':{heavy:'AT-AT walker', light:'AT-ST walker'},
+  'first-order':{heavy:'AT-M6 walker', light:'AT-ST walker', aim:1},
+  'trade-federation-b1':{heavy:'AAT battle tank', light:'AAT battle tank'},
+});
+const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
+// Close-quarters ground (a narrow pass) has no room for walkers; very open ground brings the heavy ones.
+function walkerFor(force, field) {
+  const d=doctrineOf(force.id), kit=WALKERS[force.id];
+  if(!d?.walkers || !kit || field.frontage<12) return null;
+  const heavy=field.range>=0.8;
+  return {name:heavy?kit.heavy:kit.light, heavy, every:2, kills:heavy?2:1};
+}
+
 function validateForce(force) {
   validateRatings(force.ratings);
   if (!forceIds.includes(force.id) || !Number.isSafeInteger(force.deployment.units) || force.deployment.units < 1 ||
@@ -60,27 +106,76 @@ function startBattle(forces, teams, field, rng) {
   });
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
+  const doctrine=forces.map(f=>doctrineOf(f.id));
+  const walker=forces.map(f=>walkerFor(f,field));
+  const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
+  // What the last strike looked like, for the battle viewer. It changes nothing.
+  let lastTactic=null;
+  function lose(side,id,units){
+    if(units<=0)return 0;
+    const c=current(id,side);
+    if(!c?.alive)return 0;
+    const actual=Math.min(c.units,units);
+    if(id===troopIds[side])states[side]=loseIndependent(states[side],actual);
+    else states[side]=resolveCompanyEvent(states[side],id,actual);
+    return actual;
+  }
   function strike(attacker,target,damage,domain,finisher) {
     const side=attacker.side, other=1-side, force=forces[side], enemy=forces[other];
     const company=current(attacker.id,side);
     const defending=current(target.id,other);
     if(!company?.alive || !defending?.alive) throw new Error('Inactive army target');
+    const mine=doctrine[side], theirs=doctrine[other];
+    const tactic={side,doctrine:mine?.id||null};
     const ranged=rng()<field.range, r=force.ratings;
     const proficiency=ranged?r.rangedOffense:r.meleeOffense;
     const defense=ranged?enemy.ratings.rangedDefense:enemy.ratings.meleeDefense;
-    const active=Math.min(company.units,field.frontage);
+    const reach=mine?.surround?Math.ceil(field.frontage*mine.surround):field.frontage;
+    const active=Math.min(company.units,reach);
     const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+(command[side].affinity?0.08:0);
     const mobileContact=0.75+r.mobility/400;
-    const hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
-    const formation=enemy.abilities?.some(a=>a.id==='shield_formation') &&
+    let hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
+    // The attackers' style.
+    let flanking=false;
+    if(mine?.flank){flanking=rng()<mine.flank;hits*=flanking?mine.flankGain:mine.flankMiss;if(flanking)tactic.flank=true;}
+    if(mine?.aim&&ranged)hits*=WALKERS[force.id]?.aim??mine.aim;
+    if(mine?.volley){hits*=ranged?mine.volley:mine.melee;if(ranged)tactic.volley=true;}
+    if(mine?.surround&&company.units>defending.units&&defending.units>0)tactic.surround=true;
+    if(mine?.charge){
+      const first=!charged[side].has(attacker.id);
+      charged[side].add(attacker.id);
+      hits*=first?mine.charge:mine.after;
+      if(first)tactic.charge=true;
+    }
+    const formation=!flanking && enemy.abilities?.some(a=>a.id==='shield_formation') &&
       defending.units>=field.frontage && force.equipment.penetration===1;
     const resistance=formation?enemy.equipment.resistance:enemy.equipment.bodyResistance;
     const compatible=force.equipment.penetration>=resistance;
-    const unitLoss=compatible ? Math.floor(hits+rng()) : 0;
+    let unitLoss=compatible ? Math.floor(hits+rng()) : 0;
+    // The defenders' style: a holding line wards off part of the blow, a dispersed force slips part of it.
+    const lineHolds=defending.units>=Math.min(field.frontage,8);
+    if(unitLoss&&theirs?.ward&&lineHolds&&!flanking&&!isTroops(target)){
+      const warded=Math.floor(unitLoss*theirs.ward);
+      if(warded){unitLoss-=warded;tactic.warded=warded;}
+    }
+    if(unitLoss&&theirs?.evade)unitLoss-=Math.floor(unitLoss*theirs.evade);
+    // Armoured support fires on every second exchange while a quarter of the army still stands.
+    const support2=walker[side];
+    if(support2&&states[side].initial-states[side].casualties>=states[side].initial/4&&++walkerShots[side]%support2.every===0){
+      unitLoss+=support2.kills;tactic.walker=support2.name;tactic.heavy=support2.heavy;
+    }
     // Only explicitly registered area moves reach the company as well as its hero.
     const area=domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
-    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*0.20/4)):0;
+    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*(theirs?.screen||0.20)/4)):0;
+    // A line that absorbs a melee blow cuts down some of those who struck it.
+    let riposte=0;
+    if(!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0){
+      // Part-kills carry over, so a narrow front still takes its toll over a few exchanges.
+      owed[other]+=hits*theirs.riposte*enemy.ratings.meleeOffense/100;
+      riposte=Math.floor(owed[other]);owed[other]-=riposte;
+    }
+    lastTactic=tactic;
     if(isTroops(target)){
       // Each casualty removes four HP. A soldier-only force has no separate hero health.
       const heroLoss=isTroops(attacker)?0:Math.max(1,Math.floor(damage/4));
@@ -88,8 +183,20 @@ function startBattle(forces, teams, field, rng) {
       states[other]=loseIndependent(states[other],actual);
       return actual*4;
     }
+    // The Commander's guard: while any of the troops drawn up around him still stand, every blow
+    // aimed at him falls on them. He can be hurt only once the last of them is down.
+    if(defending.role==='commander'&&defending.units>0){
+      // A small elite force guards as well as a large levy: each guard soaks more when the army is few.
+      const soak=Math.max(2,Math.min(14,480/states[other].initial));
+      const fallen=Math.min(defending.units,Math.max(1,Math.floor((unitLoss*4+(isTroops(attacker)?0:damage))/soak)));
+      states[other]=resolveCompanyEvent(states[other],target.id,fallen);
+      tactic.guard=fallen;
+      if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
+      return 0;
+    }
     const losses=unitLoss+(isTroops(attacker)?0:Math.floor((area?damage:diverted)/4));
     states[other]=resolveCompanyEvent(states[other],target.id,losses);
+    if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
     // Companies reach an exposed hero only after the defending company's line falls.
     const exposed=defending.units===0 && !(target.shieldHp>0 || target.wardHp>0);
     const canHurt=force.equipment.penetration>=Math.max(1,target.guardTier) && !target.apexRank && !target.intrinsicRank;
@@ -118,8 +225,9 @@ function startBattle(forces, teams, field, rng) {
     if(after.phase==='independent'&&before.phase!=='independent')return {row:troopRow(side),hp:after.independent*4,troops:true,transfer};
     return {transfer};
   }
-  return {strike,defeat,isTroops,report:()=>({states,command,field:field.name})};
+  return {strike,defeat,isTroops,tactic:()=>lastTactic,
+    report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null)})};
 }
 
-root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle};
+root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,DOCTRINES};
 })(globalThis);

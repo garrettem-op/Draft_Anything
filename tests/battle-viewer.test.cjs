@@ -174,3 +174,34 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   // The same character always gets the same figure.
   assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
 });
+
+test('army styles reach the replay: each side names its style, and staged tactics are ones the engine reported', () => {
+  const flipRep = require('../battle-viewer/record.js').flip;
+  let staged = 0;
+  for (const [a, b, fieldName] of [['spartans-300-film', 'zergling-brood', 'Thermopylae'], ['imperial-stormtroopers', 'rebel-troopers', 'Hoth'], ['dora-milaje', 'rohirrim', 'Wakanda'], ['imperial-stormtroopers', 'raynors-raiders', 'Thermopylae']]) {
+    const replay = record(env, { rosters: rosters(4), armyIds: [a, b], fieldName, seed: 77 });
+    replay.sides.forEach((side, i) => {
+      assert.ok(side.army.style && side.army.style.name && side.army.style.summary, 'style missing for ' + side.army.id);
+      assert.equal(side.army.style.id, env.DA_ARMY_BATTLE.doctrineOf(side.army.id).id);
+    });
+    assert.equal(replay.sides[0].army.walker, a === 'imperial-stormtroopers' && fieldName === 'Hoth' ? 'AT-AT walker' : null);
+    const withTactic = replay.events.filter(e => e.tactic);
+    assert.ok(withTactic.every(e => e.type === 'hit' && e.tactic.side === e.side));
+    const tl = viewer.build(replay);
+    assert.ok(tl.tactics.length <= withTactic.length);
+    for (const f of tl.tactics) {
+      assert.ok(f.kinds.length && f.label && Number.isFinite(f.from.cx) && Number.isFinite(f.to.cx), JSON.stringify(f.kinds));
+      if (f.kinds.includes('walker')) assert.ok(replay.sides[f.side].army.walker);
+      if (f.kinds.includes('flank')) assert.equal(replay.sides[f.side].army.style.id, 'guerrilla');
+      if (f.kinds.includes('warded') || f.kinds.includes('guarded') || f.kinds.includes('riposte')) assert.ok(['phalanx', 'bodyguard'].includes(replay.sides[1 - f.side].army.style.id));
+    }
+    staged += tl.tactics.length;
+    // Seen from the other bench, a tactic still belongs to the army that used it.
+    const other = flipRep(replay), back = other.events.filter(e => e.tactic);
+    assert.ok(back.every(e => e.tactic.side === e.side));
+    assert.equal(other.sides[1].army.style.id, replay.sides[0].army.style.id);
+    // Every soldier has a finite place to stand in its formation at any moment.
+    for (const army of tl.armies) for (const d of army.dots) for (const seg of d.segs) assert.ok(Number.isFinite(seg.x) && Number.isFinite(seg.y));
+  }
+  assert.ok(staged > 20, 'tactics staged: ' + staged);
+});

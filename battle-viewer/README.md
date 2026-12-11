@@ -46,3 +46,27 @@ No character numbers are shown anywhere in the viewer: no attributes, ability ta
 ## The hero-select lobby in the game
 
 `lobby.js` (`DA_HERO_LOBBY`) gives the game's own draft screens the lobby from this page. Every character portrait in the game (`avatar()`, the field, Dealt Hand cards) is the stand-in figure. The pickers in Championship, Campaign and Head-to-Head are a grid of figures: the first tap shows the character large with its name, and Lock in (or a second tap) drafts it through the game's own pick action. The picker shows no numbers and no attribute names. The Campaign draft has an exit button at the top. Check: `node tests/hero-lobby-browser.cjs`.
+
+## Army styles
+
+Each army fights in its own style, and the style changes how its exchanges resolve (`army-beta/battle.js`, `DOCTRINES` and `ARMY_DOCTRINE`):
+
+| Style | Armies | What it does |
+| --- | --- | --- |
+| Phalanx | 300 Spartans, Achaeans, Last Alliance, Host of Valinor | A holding line wards off part of every blow from enemy troops, screens its hero more, and cuts down attackers who strike it in melee. |
+| Bodyguards | Dora Milaje, Crazy 88 | Like a phalanx but around single heroes: a smaller ward and riposte, the strongest hero screen. |
+| Flankers | Rebel troopers, Moria orcs | Unpredictable: some attacks come from the flank and hit much harder (and get around shield lines), the rest hit softer; they lose fewer troops by staying dispersed. |
+| Walker support | Imperial stormtroopers, First Order, B1 droids | Poor aim (not the First Order), but armoured support fires on open ground: light walkers from frontage 12, heavy ones on very open ground, none in close quarters. |
+| Swarm | Zerglings, Putties, Angband, Morgul, Ultron sentries | Brings more of its numbers to bear than the frontage normally allows. |
+| Shock charge | Rohirrim, Pandoran riders, Protoss zealots, Xerxes' infantry | Each company hits hardest on first contact. |
+| Firing line | Raynor's Raiders, Chitauri, Gungans | Stronger ranged volleys, weaker in melee. |
+
+Measured over 15,180 battles (every ordered pair, every field, three rosters) the styles by themselves keep army win rates between 47% and 56%, the same spread as before them.
+
+The army module reports what happened in each exchange (`tactic()`); the recorder copies it onto the hit event (`event.tactic`) and names each side's style (`sides[].army.style`, `.walker`). The viewer draws soldiers in their army's colours and kit (`ARMY_LOOK`), forms them up by style (tight wall, rings around heroes, loose skirmishers, crescent swarm, wedges, long firing lines), parks walkers behind their army, and stages each reported tactic with a call-out. It stages only what the engine reported.
+
+### The Commander's guard
+
+Troops whose hero falls go back to guard the Commander. While any of that guard stands, every blow aimed at the Commander falls on the guard and he takes no damage; a small army's guards each soak more than a large army's. The viewer aims those strikes at the soldiers and says how many were cut down. Because the Commander now outlasts his guard, a full roster never leaves a leaderless remnant, and the viewer never draws a stand-in figure for troops: leaderless soldiers (only possible without a Commander) are shown as the soldiers themselves.
+
+With this rule army win rates over the same 15,180 battles range from 42% (Crazy 88) to 58% (300 Spartans): large armies gain, the smallest lose a little.

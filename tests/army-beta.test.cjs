@@ -40,7 +40,9 @@ test('every ordered army matchup resolves on every battlefield with reproducible
     }
     assert.deepEqual(play(),play());
   }
-  assert.ok(independentBattles>0,"fixture must exercise independent resistance");
+  // With a Commander on the field, leaderless troops fall back to guard him and must all be beaten
+  // before he can be hurt, so no leaderless remnant is ever left to fight on by itself.
+  assert.equal(independentBattles,0,"a full roster never leaves a leaderless remnant");
 });
 
 test('gear compatibility and finite shield coverage bound an elite force', async()=>{
@@ -115,4 +117,68 @@ test('battles without an army are unchanged by the Reinforcement entry rule',()=
   assert.ok(rounds>=1&&rounds<=90);
   assert.equal(any,false);
   assert.deepEqual(sizes,[5,5]);
+});
+
+test('every army has a fighting style, and the style shows up in how its exchanges resolve', async()=>{
+  const {fields,forceIds,startBattle}=await import('../army-beta/battle.mjs');
+  const {doctrineOf,walkerFor,DOCTRINES}=globalThis.DA_ARMY_BATTLE;
+  for(const id of forceIds)assert.ok(doctrineOf(id)&&DOCTRINES[doctrineOf(id).id]&&doctrineOf(id).summary,'no style for '+id);
+  const force=id=>require('../army-beta/profiles/'+id+'.json'),field=name=>fields.find(f=>f.name===name);
+  // Walkers need open ground: none in the pass, light ones in the forest, heavy ones on the open plain.
+  assert.equal(walkerFor(force('imperial-stormtroopers'),field('Thermopylae')),null);
+  assert.deepEqual([walkerFor(force('imperial-stormtroopers'),field('Endor forest moon')).name,walkerFor(force('imperial-stormtroopers'),field('Hoth')).name],['AT-ST walker','AT-AT walker']);
+  assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')),null);
+  const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
+  const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r))");
+  const seen=(a,b,fieldName)=>{
+    const out={};
+    for(const seed of [3,11,29]){
+      const rng=app.call('rngFrom',seed),army=startBattle([force(a),force(b)],teams,field(fieldName),rng);
+      const strike=army.strike;
+      const watched={...army,strike:(...args)=>{const v=strike(...args);const t=army.tactic();for(const k of Object.keys(t))if(t[k]&&k!=='side'&&k!=='doctrine')out[k+':'+t.side]=(out[k+':'+t.side]||0)+1;return v;}};
+      combat.resolveBrawlCombat(...teams,[80,80],rng,{army:watched});
+    }
+    return out;
+  };
+  const pass=seen('spartans-300-film','zergling-brood','Thermopylae');
+  assert.ok(pass['warded:1']>0,'the phalanx wards off blows aimed at it: '+JSON.stringify(pass));
+  assert.ok(pass['riposte:1']>0,'the phalanx cuts down attackers who strike it: '+JSON.stringify(pass));
+  assert.ok(!pass['warded:0']&&!pass['riposte:0'],'a swarm has no shield line');
+  const hoth=seen('imperial-stormtroopers','rebel-troopers','Hoth');
+  assert.ok(hoth['walker:0']>0&&!hoth['walker:1'],'walkers fire for the army that brings them: '+JSON.stringify(hoth));
+  assert.ok(hoth['flank:1']>0&&!hoth['flank:0'],'the rebels flank: '+JSON.stringify(hoth));
+  const narrow=seen('imperial-stormtroopers','rebel-troopers','Thermopylae');
+  assert.ok(!narrow['walker:0'],'no walkers in close quarters');
+  const riders=seen('rohirrim','raynors-raiders','Wakanda');
+  assert.ok(riders['charge:0']>0&&riders['volley:1']>0,'riders charge and a firing line volleys: '+JSON.stringify(riders));
+});
+
+test('the Commander cannot be hurt while any of his guard still stands', async()=>{
+  const {fields,startBattle}=await import('../army-beta/battle.mjs');
+  const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
+  const force=id=>require('../army-beta/profiles/'+id+'.json');
+  let guarded=0,exposed=0;
+  for(const [a,b] of [['spartans-300-film','zergling-brood'],['imperial-stormtroopers','rebel-troopers'],['rohirrim','dora-milaje']])for(const seed of [3,11,29,57]){
+    const teams=app.run("randomRosters('brawl',getCands('mashup'),2,rngFrom("+seed+")).map(r=>teamScore('brawl',r))");
+    const rng=app.call('rngFrom',seed*5),army=startBattle([force(a),force(b)],teams,fields[seed%fields.length],rng);
+    const watched={...army,strike:(attacker,target,...rest)=>{
+      const company=army.report().states[target.side].companies.find(c=>c.id===target.id);
+      const before=company?{role:company.role,units:company.units}:null;
+      const dealt=army.strike(attacker,target,...rest);
+      if(before&&before.role==='commander'){
+        if(before.units>0){
+          guarded++;
+          assert.equal(dealt,0,'a guarded Commander takes no damage');
+          const after=army.report().states[target.side].companies.find(c=>c.id===target.id).units;
+          assert.ok(after<before.units,'the blow falls on his guard');
+          assert.equal(army.tactic().guard,before.units-after);
+        } else exposed++;
+      }
+      return dealt;
+    }};
+    const result=combat.resolveBrawlCombat(...teams,[80,80],rng,{army:watched});
+    assert.ok(result.rounds>=1&&result.rounds<=600);
+    assert.ok(!result.sides.some(s=>s.fighters.some(f=>f.id.startsWith('army-resistance:'))),'no survivors stand-in fights');
+  }
+  assert.ok(guarded>5&&exposed>0,'fixture must reach guarded and unguarded Commanders: '+guarded+'/'+exposed);
 });
