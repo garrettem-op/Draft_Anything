@@ -1,12 +1,12 @@
 identity,active_move,record_source,review_status,effect
 dc:Superman,Kryptonian power,https://www.dc.com/characters/superman,awaiting review,
 dc:Superman|Superman Prime One Million,Solar Apex,,awaiting review,
-dc:Superman|Kingdom Come Superman,Precision heat vision,https://en.wikipedia.org/wiki/Kingdom_Come_(comics),awaiting review,
+dc:Superman|Kingdom Come Superman,Precision heat vision,https://en.wikipedia.org/wiki/Kingdom_Come_(comics),mapped,backline
 dc:Superman|Superman Blue,Electric Superman,,awaiting review,
 dc:Superman|Superman Red,Red Energy Surge,,awaiting review,
 dc:Superman|Superman Doomed,Doomsday-virus energy breath,https://en.wikipedia.org/wiki/Superman:_Doomed,awaiting review,
 dc:Batman|The Darkest Knight,Dark Multiverse Rewrite,,awaiting review,
-dc:Batman|Red Death Batman,Red Death Speed Blitz,,awaiting review,
+dc:Batman|Red Death Batman,Red Death Speed Blitz,,mapped,haste
 dc:Batman|Dawnbreaker Batman,Dawnbreaker Blackout,,awaiting review,
 dc:Batman|Murder Machine Batman,Energy blast projections,https://en.wikipedia.org/wiki/Dark_Nights:_Metal,awaiting review,
 dc:Batman|Devastator Batman,Brutal physical strikes…,https://en.wikipedia.org/wiki/Dark_Nights:_Metal,awaiting review,
@@ -33,9 +33,9 @@ dc:Martian Manhunter|Fernus the Burning,Amplified telepathy,https://en.wikipedia
 dc:Shazam,Magical lightning strike invocation,https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics),awaiting review,
 dc:Shazam|King Shazam,Dark magical lightning strikes,https://en.wikipedia.org/wiki/Shazam_(DC_Comics),awaiting review,
 dc:Black Adam,Living lightning bolts,https://en.wikipedia.org/wiki/Black_Adam,awaiting review,
-dc:Black Canary,Canary Cry sonic blast,https://en.wikipedia.org/wiki/Black_Canary,awaiting review,
-dc:Hawkgirl,Nth-metal mace strikes,https://en.wikipedia.org/wiki/Hawkgirl,awaiting review,
-dc:Hawkman,Nth-metal mace bludgeoning,https://en.wikipedia.org/wiki/Hawkman,awaiting review,
+dc:Black Canary,Canary Cry sonic blast,https://en.wikipedia.org/wiki/Black_Canary,mapped,area
+dc:Hawkgirl,Nth-metal mace strikes,https://en.wikipedia.org/wiki/Hawkgirl,retain existing targeting,standard single target
+dc:Hawkman,Nth-metal mace bludgeoning,https://en.wikipedia.org/wiki/Hawkman,retain existing targeting,standard single target
 dc:Zatanna,Backwards spellcasting,https://www.dc.com/characters/zatanna,awaiting review,
 dc:Doctor Fate,Magic of Order,https://en.wikipedia.org/wiki/Nabu_(DC_Comics),awaiting review,
 dc:John Constantine,Occult ritual casting,https://en.wikipedia.org/wiki/John_Constantine,awaiting review,
@@ -48,9 +48,9 @@ dc:Blue Beetle (Jaime Reyes),Scarab plasma cannons,https://en.wikipedia.org/wiki
 dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle,Unrestricted plasma barrages,https://en.wikipedia.org/wiki/Blue_Beetle_(Jaime_Reyes),awaiting review,
 dc:Red Tornado,High-speed wind blasts,https://en.wikipedia.org/wiki/Red_Tornado,awaiting review,
 dc:Captain Atom,Quantum energy blasts,https://en.wikipedia.org/wiki/Captain_Atom,awaiting review,
-dc:Supergirl (Kara Zor-El),Heat vision,https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El),awaiting review,
+dc:Supergirl (Kara Zor-El),Heat vision,https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El),mapped,backline
 dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl,Acidic plasma vomit,https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El),awaiting review,
-dc:Power Girl,Heat Vision,https://en.wikipedia.org/wiki/Power_Girl,awaiting review,
+dc:Power Girl,Heat Vision,https://en.wikipedia.org/wiki/Power_Girl,mapped,backline
 dc:Starfire,All-out starbolt energy release,https://en.wikipedia.org/wiki/Starfire_(character),awaiting review,
 dc:Raven,Dark Magic Blasts,https://en.wikipedia.org/wiki/Raven_(DC_Comics),awaiting review,
 dc:Raven|White Raven,Holy Light Projection,https://en.wikipedia.org/wiki/Raven_(DC_Comics),awaiting review,
@@ -64,7 +64,7 @@ dc:Lex Luthor|Superman-Lex in Apokolips Armor,Apokoliptian plasma fire,https://e
 dc:Darkseid|Infinite Frontier Darkseid,Omega Dominion,,awaiting review,
 dc:Doomsday,Adaptive brutal force,https://www.dc.com/characters/doomsday,awaiting review,
 dc:Brainiac,City shrinking and bottling beam,https://en.wikipedia.org/wiki/Brainiac_(character),awaiting review,
-dc:General Zod,Heat vision,https://en.wikipedia.org/wiki/General_Zod,awaiting review,
+dc:General Zod,Heat vision,https://en.wikipedia.org/wiki/General_Zod,mapped,backline
 dc:Bizarro,Flame breath,https://en.wikipedia.org/wiki/Bizarro,awaiting review,
 dc:Deathstroke|Godkiller Deathstroke,Godkiller sword strikes,https://en.wikipedia.org/wiki/Deathstroke,awaiting review,
 dc:Reverse-Flash (Eobard Thawne),Negative Speed Force lightning,https://en.wikipedia.org/wiki/Reverse-Flash,mapped,haste
@@ -76,37 +76,37 @@ dc:Larfleeze,Orange light construct army generation,https://en.wikipedia.org/wik
 dc:Saint Walker,Blue light energy blasts,https://en.wikipedia.org/wiki/Saint_Walker,awaiting review,
 dc:Black Manta,Helmet optic laser blasts,https://en.wikipedia.org/wiki/Black_Manta,awaiting review,
 dc:Ocean Master,Trident energy projection,https://en.wikipedia.org/wiki/Ocean_Master,awaiting review,
-dc:Cheetah,Feral claw slashing,https://en.wikipedia.org/wiki/Cheetah_(DC_Comics),awaiting review,
+dc:Cheetah,Feral claw slashing,https://en.wikipedia.org/wiki/Cheetah_(DC_Comics),retain existing targeting,standard single target
 dc:Ares (DC),God of War strike,https://www.dc.com/characters/ares,awaiting review,
 dc:Circe,Beast transmutation spells,https://en.wikipedia.org/wiki/Circe_(character),awaiting review,
 dc:Giganta,Giant-scale physical strikes,https://en.wikipedia.org/wiki/Giganta,awaiting review,
-dc:Solomon Grundy,Brute force strikes,https://en.wikipedia.org/wiki/Solomon_Grundy_(comics),awaiting review,
+dc:Solomon Grundy,Brute force strikes,https://en.wikipedia.org/wiki/Solomon_Grundy_(comics),retain existing targeting,standard single target
 dc:Poison Ivy,Pheromone Mind Control,https://en.wikipedia.org/wiki/Poison_Ivy_(character),awaiting review,
 dc:Mr. Freeze,Ice wall creation,https://en.wikipedia.org/wiki/Mr._Freeze,awaiting review,
 dc:Penguin,Flamethrower Umbrella,https://en.wikipedia.org/wiki/Penguin_(character),awaiting review,
-dc:Bane,Venom-pumped strikes,https://en.wikipedia.org/wiki/Bane_(DC_Comics),awaiting review,
+dc:Bane,Venom-pumped strikes,https://en.wikipedia.org/wiki/Bane_(DC_Comics),retain existing targeting,standard single target
 dc:Scarecrow,Fear toxin gas dispersal,https://en.wikipedia.org/wiki/Scarecrow_(DC_Comics),awaiting review,
 dc:Peacemaker,Sonic blast projection via helmet,https://dc.fandom.com/wiki/Christopher_Smith_(New_Earth),awaiting review,
 dc:Superboy (Conner Kent),Telekinetic force blasts,https://en.wikipedia.org/wiki/Superboy_(Conner_Kent),awaiting review,
-dc:Jon Kent,Heat vision beams,https://en.wikipedia.org/wiki/Jonathan_Kent_(DC_Comics),awaiting review,
+dc:Jon Kent,Heat vision beams,https://en.wikipedia.org/wiki/Jonathan_Kent_(DC_Comics),mapped,backline
 dc:Krypto,Super-bark shockwaves,https://en.wikipedia.org/wiki/Krypto,mapped,area
-dc:Lobo,Brutal hand-to-hand combat,https://en.wikipedia.org/wiki/Lobo_(DC_Comics),awaiting review,
+dc:Lobo,Brutal hand-to-hand combat,https://en.wikipedia.org/wiki/Lobo_(DC_Comics),retain existing targeting,standard single target
 dc:Etrigan,Mystical energy blasts,https://en.wikipedia.org/wiki/Etrigan_the_Demon,awaiting review,
 dc:Trigon,Azarathic soul power,https://www.dc.com/characters/trigon,awaiting review,
-dc:Anti-Monitor,Antimatter wave,https://www.dc.com/characters/anti-monitor,awaiting review,
+dc:Anti-Monitor,Antimatter wave,https://www.dc.com/characters/anti-monitor,mapped,area
 dc:The Spectre,Spectral judgment,https://www.dc.com/graphic-novels/dc-finest-the-spectre-the-wrath-of-the-spectre,awaiting review,
 dc:Mister Mxyzptlk,Fifth-dimensional revision,https://www.dc.com/blog/2024/05/02/invasion-of-the-imps-five-magical-pranksters-from-the-fifth-dimension,awaiting review,
 dc:Doctor Manhattan,Matter reconstitution,https://www.dc.com/blog/2024/08/28/we-may-have-been-entirely-wrong-about-why-doctor-manhattan-goes-to-mars,awaiting review,
 dc:Lucifer Morningstar,Creation-shaping will,https://www.dc.com/characters/lucifer,awaiting review,
 dc:Dream of the Endless,Dream manifestation,https://www.dc.com/characters,awaiting review,
 dc:Death of the Endless,The Endless presence,https://www.dc.com/blog/2022/08/26/the-sandman-deaths-among-us,awaiting review,
-dc:Perpetua,Multiversal creation surge,https://www.dcuniverseinfinite.com/comics/book/justice-league-2018-38/caabff58-ead0-460e-9572-46c7482745f4,awaiting review,
+dc:Perpetua,Multiversal creation surge,https://www.dcuniverseinfinite.com/comics/book/justice-league-2018-38/caabff58-ead0-460e-9572-46c7482745f4,mapped,area
 dc:Static,Ball lightning,https://en.wikipedia.org/wiki/Static_(DC_Comics),awaiting review,
 dc:Black Lightning,Bioelectric lightning bolts,https://en.wikipedia.org/wiki/Black_Lightning,awaiting review,
-dc:King Shark,Crushing bite,https://en.wikipedia.org/wiki/King_Shark,awaiting review,
+dc:King Shark,Crushing bite,https://en.wikipedia.org/wiki/King_Shark,retain existing targeting,standard single target
 dc:Killer Frost,Ice bolt projection,https://en.wikipedia.org/wiki/Killer_Frost,awaiting review,
 dc:Captain Cold,Absolute zero cold beam,https://en.wikipedia.org/wiki/Captain_Cold,awaiting review,
-lotr:Meriadoc Brandybuck,Westernesse blade thrust,https://en.wikipedia.org/wiki/Merry_Brandybuck,awaiting review,
+lotr:Meriadoc Brandybuck,Westernesse blade thrust,https://en.wikipedia.org/wiki/Merry_Brandybuck,retain existing targeting,standard single target
 lotr:Gandalf,Wizard's fire and staff,https://tolkiengateway.net/wiki/The_Bridge_of_Khazad-d%C3%BBm,awaiting review,
 lotr:Gandalf|Gandalf the White,White Wizard Return,,awaiting review,
 lotr:Gandalf|Olórin (Uncloaked Maia),Unveiled Maia,,awaiting review,
@@ -117,8 +117,8 @@ lotr:Arwen Undómiel,Invocation of river torrents and water…,https://en.wikipe
 lotr:Elrond,River-control spells,https://en.wikipedia.org/wiki/Elrond,awaiting review,
 lotr:Galadriel,Magical fortress demolition,https://en.wikipedia.org/wiki/Galadriel,awaiting review,
 lotr:Glorfindel,Elven blade mastery,https://en.wikipedia.org/wiki/Glorfindel,awaiting review,
-lotr:Gil-galad,Spear thrusts with Aeglos,https://en.wikipedia.org/wiki/Gil-galad,awaiting review,
-lotr:Elendil,Sword strikes with Narsil,https://en.wikipedia.org/wiki/Elendil,awaiting review,
+lotr:Gil-galad,Spear thrusts with Aeglos,https://en.wikipedia.org/wiki/Gil-galad,retain existing targeting,standard single target
+lotr:Elendil,Sword strikes with Narsil,https://en.wikipedia.org/wiki/Elendil,retain existing targeting,standard single target
 lotr:Treebeard,Arboreal crushing and smashing,https://en.wikipedia.org/wiki/Ent,awaiting review,
 lotr:Quickbeam,Rending masonry and metal with giant…,https://en.wikipedia.org/wiki/Ent#Quickbeam,awaiting review,
 lotr:Sauron,Dark Lord's might,https://en.wikipedia.org/wiki/Sauron,awaiting review,
@@ -128,24 +128,24 @@ lotr:Khamûl the Easterling,Black breath induction,https://en.wikipedia.org/wiki
 lotr:Mouth of Sauron,Dark sorcery and command of foul creatures,https://en.wikipedia.org/wiki/Mouth_of_Sauron,awaiting review,
 lotr:Shelob,Paralyzing stinger venom,https://en.wikipedia.org/wiki/Shelob,awaiting review,
 lotr:Durin's Bane,Fiery whip strikes,https://en.wikipedia.org/wiki/Balrog,awaiting review,
-lotr:Smaug,Torrents of dragon-fire,https://en.wikipedia.org/wiki/Smaug,awaiting review,
-lotr:Thorondor,Talon strikes,https://en.wikipedia.org/wiki/Eagle_(Middle-earth),awaiting review,
+lotr:Smaug,Torrents of dragon-fire,https://en.wikipedia.org/wiki/Smaug,mapped,area
+lotr:Thorondor,Talon strikes,https://en.wikipedia.org/wiki/Eagle_(Middle-earth),retain existing targeting,standard single target
 lotr:Beorn|Beorn (Bear Form),Colossal paw swipes,https://en.wikipedia.org/wiki/Beorn,awaiting review,
 lotr:Morgoth (Melkor),Primordial corruption,https://tolkiengateway.net/wiki/Morgoth,awaiting review,
 lotr:Morgoth (Melkor)|Melkor Unbound,First Dark Power,,awaiting review,
 lotr:Ungoliant,Energy and light draining venom,https://en.wikipedia.org/wiki/Ungoliant,awaiting review,
-lotr:Fëanor,Swordsmanship with his own blade,https://en.wikipedia.org/wiki/F%C3%ABanor,awaiting review,
-lotr:Fingolfin,Swordsmanship with Ringil,https://en.wikipedia.org/wiki/Fingolfin,awaiting review,
+lotr:Fëanor,Swordsmanship with his own blade,https://en.wikipedia.org/wiki/F%C3%ABanor,retain existing targeting,standard single target
+lotr:Fingolfin,Swordsmanship with Ringil,https://en.wikipedia.org/wiki/Fingolfin,retain existing targeting,standard single target
 lotr:Finrod Felagund,Songs of Power,https://en.wikipedia.org/wiki/Finrod_Felagund,awaiting review,
-lotr:Tuor,Axe strikes with Dramborleg,https://en.wikipedia.org/wiki/Tuor,awaiting review,
+lotr:Tuor,Axe strikes with Dramborleg,https://en.wikipedia.org/wiki/Tuor,retain existing targeting,standard single target
 lotr:Eärendil,Radiant light emission from the Silmaril,https://en.wikipedia.org/wiki/E%C3%A4rendil,awaiting review,
 lotr:Lúthien Tinúviel,Song of enchantment and sleep,https://en.wikipedia.org/wiki/L%C3%BAthien,awaiting review,
-lotr:Húrin Thalion,Heavy battle-axe strikes,https://en.wikipedia.org/wiki/H%C3%BArin,awaiting review,
-lotr:Túrin Turambar,Swordsmanship with Gurthang,https://en.wikipedia.org/wiki/T%C3%BArin_Turambar,awaiting review,
-lotr:Huan the Hound,Fang and claw combat,https://en.wikipedia.org/wiki/Huan,awaiting review,
-lotr:Carcharoth,Crushing bite,https://en.wikipedia.org/wiki/Carcharoth,awaiting review,
-lotr:Glaurung,Torrential fire-breath,https://en.wikipedia.org/wiki/Glaurung,awaiting review,
-lotr:Ancalagon the Black,Devastating dragon-fire,https://en.wikipedia.org/wiki/Ancalagon_the_Black,awaiting review,
+lotr:Húrin Thalion,Heavy battle-axe strikes,https://en.wikipedia.org/wiki/H%C3%BArin,retain existing targeting,standard single target
+lotr:Túrin Turambar,Swordsmanship with Gurthang,https://en.wikipedia.org/wiki/T%C3%BArin_Turambar,retain existing targeting,standard single target
+lotr:Huan the Hound,Fang and claw combat,https://en.wikipedia.org/wiki/Huan,retain existing targeting,standard single target
+lotr:Carcharoth,Crushing bite,https://en.wikipedia.org/wiki/Carcharoth,retain existing targeting,standard single target
+lotr:Glaurung,Torrential fire-breath,https://en.wikipedia.org/wiki/Glaurung,mapped,area
+lotr:Ancalagon the Black,Devastating dragon-fire,https://en.wikipedia.org/wiki/Ancalagon_the_Black,mapped,area
 lotr:Gothmog (Lord of Balrogs),Command of fire and shadow,https://en.wikipedia.org/wiki/Balrog,awaiting review,
 lotr:Ecthelion of the Fountain,Helmet-spike ramming attack,https://en.wikipedia.org/wiki/Gondolin,awaiting review,
 lotr:Manwë,Lord of Winds,https://tolkiengateway.net/wiki/Manw%C3%AB,awaiting review,
@@ -154,7 +154,7 @@ lotr:Ulmo,Oceanic command,https://tolkiengateway.net/wiki/Ulmo,awaiting review,
 lotr:Aulë,Earthcraft shaping,https://tolkiengateway.net/wiki/Aul%C3%AB,awaiting review,
 lotr:Oromë,Mastery of bow,https://en.wikipedia.org/wiki/Oromë,awaiting review,
 lotr:Tulkas,Champion of the Valar,https://tolkiengateway.net/wiki/Tulkas,awaiting review,
-lotr:Ossë,Summoning violent tempests and massive…,https://lotr.fandom.com/wiki/Oss%C3%AB,awaiting review,
+lotr:Ossë,Summoning violent tempests and massive…,https://lotr.fandom.com/wiki/Oss%C3%AB,mapped,area
 lotr:Uinen,Water manipulation,https://lotr.fandom.com/wiki/Uinen,awaiting review,
 lotr:Arien,Maia spirit of fire who steers the vessel…,https://en.wikipedia.org/wiki/Arien,awaiting review,
 lotr:Tilion,Celestial illumination,https://lotr.fandom.com/wiki/Tilion,awaiting review,
@@ -169,10 +169,10 @@ harrypotter:Lord Voldemort|Voldemort with Elder Wand,Elder Wand Curse,,awaiting 
 harrypotter:Severus Snape,Sectumsempra,https://harrypotter.fandom.com/wiki/Severus_Snape,awaiting review,
 harrypotter:Severus Snape|Snape as Half-Blood Prince,Self-invented curses,https://harrypotter.fandom.com/wiki/Severus_Snape,awaiting review,
 harrypotter:Minerva McGonagall,Statue animation,https://harrypotter.fandom.com/wiki/Minerva_McGonagall,awaiting review,
-harrypotter:Rubeus Hagrid,Raw physical striking,https://harrypotter.fandom.com/wiki/Rubeus_Hagrid,awaiting review,
+harrypotter:Rubeus Hagrid,Raw physical striking,https://harrypotter.fandom.com/wiki/Rubeus_Hagrid,retain existing targeting,standard single target
 harrypotter:Sirius Black,Duelling spells,https://harrypotter.fandom.com/wiki/Sirius_Black,awaiting review,
 harrypotter:Remus Lupin,Offensive and defensive duel spellcasting,https://harrypotter.fandom.com/wiki/Remus_Lupin,awaiting review,
-harrypotter:Remus Lupin|Werewolf Remus Lupin,Feral biting,https://harrypotter.fandom.com/wiki/Remus_Lupin,awaiting review,
+harrypotter:Remus Lupin|Werewolf Remus Lupin,Feral biting,https://harrypotter.fandom.com/wiki/Remus_Lupin,retain existing targeting,standard single target
 harrypotter:James Potter,Charm work,https://en.wikipedia.org/wiki/Order_of_the_Phoenix_(fictional_organisation),awaiting review,
 harrypotter:Lily Potter,Advanced charms and defensive magic,https://harrypotter.fandom.com/wiki/Lily_Potter,awaiting review,
 harrypotter:Neville Longbottom,Disarming Charm and Impediment Jinx…,https://harrypotter.fandom.com/wiki/Neville_Longbottom,awaiting review,
@@ -239,9 +239,9 @@ harrypotter:Gregory Goyle,Uncontrolled Fiendfyre curse,https://harrypotter.fando
 harrypotter:Salazar Slytherin,Parseltongue,https://harrypotter.fandom.com/wiki/Salazar_Slytherin,awaiting review,
 harrypotter:Godric Gryffindor,Advanced medieval spellcasting,https://harrypotter.fandom.com/wiki/Godric_Gryffindor,awaiting review,
 harrypotter:Basilisk,Instant death gaze,https://harrypotter.fandom.com/wiki/Basilisk,awaiting review,
-harrypotter:Aragog,Mandible bite,https://harrypotter.fandom.com/wiki/Aragog,awaiting review,
+harrypotter:Aragog,Mandible bite,https://harrypotter.fandom.com/wiki/Aragog,retain existing targeting,standard single target
 harrypotter:Fawkes,Fire-flash dive attacks,https://harrypotter.fandom.com/wiki/Fawkes,awaiting review,
-harrypotter:Norbert (Norberta),Fire breath,https://harrypotter.fandom.com/wiki/Norbert,awaiting review,
+harrypotter:Norbert (Norberta),Fire breath,https://harrypotter.fandom.com/wiki/Norbert,mapped,area
 harrypotter:Hungarian Horntail,Flamethrower breath,https://en.wikipedia.org/wiki/Magical_creatures_in_Harry_Potter#Dragons,awaiting review,
 harrypotter:Dementor,Aura of despair,https://harrypotter.fandom.com/wiki/Dementor,awaiting review,
 harrypotter:Thunderbird (Frank),Storm and lightning generation with wings,https://harrypotter.fandom.com/wiki/Thunderbird,awaiting review,
@@ -433,7 +433,7 @@ mcu:Cosmo the Spacedog,Telekinetic lifting and throwing,https://en.wikipedia.org
 mcu:Adam Warlock,Cosmic energy projection,https://www.marvel.com/comics/discover/731/adam-warlock,awaiting review,
 mcu:Adam Warlock|Magus (Corrupted Warlock),Magus Dominion,,awaiting review,
 mcu:Shuri,Vibranium energy-blast gauntlets,https://en.wikipedia.org/wiki/Shuri_(Marvel_Cinematic_Universe),awaiting review,
-mcu:Namor,Vibranium spear strikes,https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever,awaiting review,
+mcu:Namor,Vibranium spear strikes,https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever,retain existing targeting,standard single target
 mcu:Namor|Phoenix Five Namor,Phoenix Tide,,awaiting review,
 mcu:Ironheart,Wrist-mounted energy blasters,https://en.wikipedia.org/wiki/Ironheart,awaiting review,
 mcu:Loki,Energy blasts via scepter or magical…,https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe),awaiting review,
@@ -481,13 +481,13 @@ mcu:Phastos,Cosmic energy construct generation,https://en.wikipedia.org/wiki/Pha
 mcu:Sersi,Atomic matter transmutation,https://en.wikipedia.org/wiki/Eternals_(film),awaiting review,
 mcu:Sprite,Complex holographic illusions,https://en.wikipedia.org/wiki/Eternals_(film),awaiting review,
 mcu:Monica Rambeau,Energy absorption and redirection,https://en.wikipedia.org/wiki/The_Marvels,awaiting review,
-mcu:Luke Cage,Superhuman punch,https://en.wikipedia.org/wiki/Luke_Cage_(TV_series),awaiting review,
+mcu:Luke Cage,Superhuman punch,https://en.wikipedia.org/wiki/Luke_Cage_(TV_series),retain existing targeting,standard single target
 mcu:Iron Fist,Iron Fist punch,https://en.wikipedia.org/wiki/Iron_Fist_(character),awaiting review,
-mcu:Wolverine,Adamantium claw slashing and stabbing,https://en.wikipedia.org/wiki/Wolverine,awaiting review,
-mcu:Wolverine|Old Man Logan,Adamantium claw slashing,https://en.wikipedia.org/wiki/Old_Man_Logan,awaiting review,
+mcu:Wolverine,Adamantium claw slashing and stabbing,https://en.wikipedia.org/wiki/Wolverine,retain existing targeting,standard single target
+mcu:Wolverine|Old Man Logan,Adamantium claw slashing,https://en.wikipedia.org/wiki/Old_Man_Logan,retain existing targeting,standard single target
 mcu:Wolverine|Hellverine (Logan),Hellfire Claws,,awaiting review,
 mcu:Wolverine|Phoenix Wolverine,Phoenix Claws,,awaiting review,
-mcu:Wolverine|Weapon X Wolverine,Adamantium claw strikes,https://en.wikipedia.org/wiki/Wolverine_(character),awaiting review,
+mcu:Wolverine|Weapon X Wolverine,Adamantium claw strikes,https://en.wikipedia.org/wiki/Wolverine_(character),retain existing targeting,standard single target
 mcu:Professor X,Telepathic mind insertion,https://en.wikipedia.org/wiki/Professor_X_in_other_media#Marvel_Cinematic_Universe,awaiting review,
 mcu:Sentry,Overwhelming superhuman strength,https://en.wikipedia.org/wiki/Thunderbolts*_(film),awaiting review,
 mcu:Sentry|The Void (Sentry),The Void Unleashed,,awaiting review,
@@ -504,7 +504,7 @@ mcu:Doctor Doom|Doom 2099,Futuristic plasma blasters,https://en.wikipedia.org/wi
 mcu:Doctor Doom|Beyonder-Powered Doom,Beyonder Power Siphon,https://www.marvel.com/articles/comics/secret-wars-official-marvel-guide,awaiting review,
 mcu:Invisible Woman,Invisible force field crush,https://en.wikipedia.org/wiki/Invisible_Woman,awaiting review,
 mcu:Human Torch,Supernova blast,https://en.wikipedia.org/wiki/Human_Torch,awaiting review,
-mcu:The Thing,Heavy rock punches,https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps,awaiting review,
+mcu:The Thing,Heavy rock punches,https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps,retain existing targeting,standard single target
 mcu:Silver Surfer,Cosmic energy blasts,https://en.wikipedia.org/wiki/Silver_Surfer,awaiting review,
 mcu:Silver Surfer|Silver Surfer Black,Black Cosmic Alchemy,,awaiting review,
 mcu:Galactus,Power Cosmic discharge,https://www.marvel.com/teams-and-groups/heralds-of-galactus,awaiting review,
@@ -530,7 +530,7 @@ mcu:Gambit,Charged card,https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics),awa
 mcu:Kitty Pryde,Phased strike,https://en.wikipedia.org/wiki/Kitty_Pryde,awaiting review,
 mcu:Magneto,Magnetic assault,https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics),awaiting review,
 mcu:Mystique,Shapeshifter ambush,https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics),awaiting review,
-mcu:Sabretooth,Claw slash,https://en.wikipedia.org/wiki/Sabretooth_(character),awaiting review,
+mcu:Sabretooth,Claw slash,https://en.wikipedia.org/wiki/Sabretooth_(character),retain existing targeting,standard single target
 mcu:Apocalypse,Molecular energy assault,https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics),awaiting review,
 mcu:Mister Sinister,Clone and genetic assault,https://en.wikipedia.org/wiki/Mister_Sinister,awaiting review,
 toons:Bugs Bunny,Cartoon physics manipulation,https://en.wikipedia.org/wiki/Bugs_Bunny,awaiting review,
@@ -570,7 +570,7 @@ toons:Aang,Water Whip,https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender,a
 toons:Aang|Avatar State Aang,Avatar State Elements,,awaiting review,
 toons:Toph Beifong,Earth pillar projection,https://en.wikipedia.org/wiki/Toph_Beifong,awaiting review,
 toons:Zuko,Firebending blasts and whips,https://en.wikipedia.org/wiki/Zuko,awaiting review,
-toons:Uncle Iroh,Explosive concussive fire blasts,https://en.wikipedia.org/wiki/Iroh,awaiting review,
+toons:Uncle Iroh,Explosive concussive fire blasts,https://en.wikipedia.org/wiki/Iroh,mapped,splash
 toons:Katara,Water whip,https://en.wikipedia.org/wiki/Katara_(Avatar:_The_Last_Airbender),awaiting review,
 toons:Blossom,Pink energy projection,https://en.wikipedia.org/wiki/The_Powerpuff_Girls,awaiting review,
 toons:Bubbles,Blue energy beam projection,https://en.wikipedia.org/wiki/The_Powerpuff_Girls,awaiting review,
@@ -594,11 +594,11 @@ games:Princess Peach,Heart-shaped magical blasts,https://en.wikipedia.org/wiki/P
 games:Princess Peach|Radiant Peach,Energy beam projection,https://en.wikipedia.org/wiki/Princess_Peach:_Showtime!,awaiting review,
 games:Bowser|Fury Bowser,Fury Blast,,awaiting review,
 games:Bowser|Dreamy Bowser,Dream Power Reality Strike,,awaiting review,
-games:Bowser|Giga Bowser,Colossal fire breath,https://www.ssbwiki.com/Giga_Bowser,awaiting review,
-games:Bowser|Dry Bowser,Blue fire breath,https://www.mariowiki.com/Dry_Bowser,awaiting review,
+games:Bowser|Giga Bowser,Colossal fire breath,https://www.ssbwiki.com/Giga_Bowser,mapped,area
+games:Bowser|Dry Bowser,Blue fire breath,https://www.mariowiki.com/Dry_Bowser,mapped,area
 games:Link,Master Sword beam,https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda),awaiting review,
 games:Link|Fierce Deity Link,Fierce Deity Blade,,awaiting review,
-games:Link|Wolf Link,Bite tackle,https://zelda.fandom.com/wiki/Wolf_Link,awaiting review,
+games:Link|Wolf Link,Bite tackle,https://zelda.fandom.com/wiki/Wolf_Link,retain existing targeting,standard single target
 games:Link|Ancient Hero's Aspect Link,Master Sword beam barrage,https://zelda.fandom.com/wiki/Ancient_Hero's_Aspect,awaiting review,
 games:Zelda,Sacred light sealing magic projection,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild,awaiting review,
 games:Zelda|Sheik (Princess Zelda),Playing magical warp songs on the lyre,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time,awaiting review,
@@ -640,20 +640,20 @@ games:Shadow the Hedgehog,Chaos Spear energy bolts,https://en.wikipedia.org/wiki
 games:Shadow the Hedgehog|Super Shadow,Chaos Control Superform,,awaiting review,
 games:Shadow the Hedgehog|Doom Wings Shadow,Dark Blast,https://en.wikipedia.org/wiki/Shadow_the_Hedgehog_(video_game),awaiting review,
 games:Master Chief,CQC combat,https://en.wikipedia.org/wiki/Master_Chief_(Halo),awaiting review,
-games:Arbiter,Energy Sword slashing,https://www.halopedia.org/Thel_%27Vadam,awaiting review,
+games:Arbiter,Energy Sword slashing,https://www.halopedia.org/Thel_%27Vadam,retain existing targeting,standard single target
 games:Kratos,Blade of Olympus strikes,https://en.wikipedia.org/wiki/Kratos_(God_of_War),awaiting review,
 games:Atreus,Talon Bow rapid fire,https://en.wikipedia.org/wiki/God_of_War_(2018_video_game),awaiting review,
 games:Aloy,Element-tipped arrows,https://horizon.fandom.com/wiki/Aloy,awaiting review,
 games:Ratchet,RYNO missile barrage,https://en.wikipedia.org/wiki/Ratchet_%26_Clank,awaiting review,
 games:Clank,Giant Clank transformation,https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game),awaiting review,
 games:Dr. Neo Cortex,Ray Gun plasma beam,https://en.wikipedia.org/wiki/Crash_Bandicoot,awaiting review,
-games:Spyro,Fire breath,https://en.wikipedia.org/wiki/Spyro_the_Dragon_(character),awaiting review,
-games:Raiden,High-Frequency Blade slashes,https://en.wikipedia.org/wiki/Raiden_(Metal_Gear),awaiting review,
+games:Spyro,Fire breath,https://en.wikipedia.org/wiki/Spyro_the_Dragon_(character),mapped,area
+games:Raiden,High-Frequency Blade slashes,https://en.wikipedia.org/wiki/Raiden_(Metal_Gear),retain existing targeting,standard single target
 games:Geralt of Rivia,Aard,https://en.wikipedia.org/wiki/The_Witcher_(video_game),awaiting review,
 games:Yennefer,Lightning and elemental magic projection,https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt,awaiting review,
 games:Ciri,Elder Blood dimensional surge,https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt,awaiting review,
 games:Dovahkiin,Unrelenting Force,https://elderscrolls.fandom.com/wiki/Dragonborn_(Skyrim),awaiting review,
-games:Alduin,Fire Breath shout,https://elderscrolls.fandom.com/wiki/Alduin,awaiting review,
+games:Alduin,Fire Breath shout,https://elderscrolls.fandom.com/wiki/Alduin,mapped,area
 games:Commander Shepard,Biotic Charge,https://en.wikipedia.org/wiki/Commander_Shepard,awaiting review,
 games:Mordin Solus,Cryo Blast,https://masseffect.fandom.com/wiki/Mordin_Solus,awaiting review,
 games:GLaDOS,Neurotoxin gas deployment,https://theportalwiki.com/wiki/GLaDOS,awaiting review,
@@ -692,7 +692,7 @@ games:Dante|Sin Devil Trigger Dante,Demonic shockwaves,https://en.wikipedia.org/
 games:Albert Wesker,Superhuman strike combos,https://residentevil.fandom.com/wiki/Albert_Wesker,awaiting review,
 games:Creeper,Suicide bombing blast,https://minecraft.wiki/w/Creeper,awaiting review,
 games:Calamity Ganon,Malice energy beams,https://zelda.fandom.com/wiki/Calamity_Ganon,awaiting review,
-games:Rayman,Extendable fist strike,https://www.ubisoft.com/en-us/games/rayman-legends,awaiting review,
+games:Rayman,Extendable fist strike,https://www.ubisoft.com/en-us/games/rayman-legends,retain existing targeting,standard single target
 games:Ezreal,Mystic Shot energy bolts,https://en.wikipedia.org/wiki/League_of_Legends,awaiting review,
 games:Winston,Tesla Cannon electricity arc,https://en.wikipedia.org/wiki/Winston_(Overwatch),awaiting review,
 games:Reinhardt,Fire Strike,https://en.wikipedia.org/wiki/Reinhardt_(Overwatch),awaiting review,
@@ -715,7 +715,7 @@ games:Sagat,Tiger Shot,https://streetfighter.fandom.com/wiki/Sagat,awaiting revi
 games:Blanka,Electric Thunder,https://en.wikipedia.org/wiki/Blanka,awaiting review,
 games:Sakura Kasugano,Hadoken,https://streetfighter.fandom.com/wiki/Sakura,awaiting review,
 games:Sakura Kasugano|Dark Sakura,Dark Hadoken,https://streetfighter.fandom.com/wiki/Sakura,awaiting review,
-games:Johnny Cage,Shadow Kick,https://mortalkombat.fandom.com/wiki/Johnny_Cage,awaiting review,
+games:Johnny Cage,Shadow Kick,https://mortalkombat.fandom.com/wiki/Johnny_Cage,retain existing targeting,standard single target
 games:Kitana,Fan Throw,https://mortalkombat.fandom.com/wiki/Kitana,awaiting review,
 games:Kitana|Revenant Kitana,Fan Throw,https://mortalkombat.fandom.com/wiki/Kitana,awaiting review,
 games:Kitana|Kitana Kahn,Fan Throw,https://mortalkombat.fandom.com/wiki/Kitana,awaiting review,
@@ -875,7 +875,7 @@ starwars:Kit Fisto,Force push,https://en.wikipedia.org/wiki/Kit_Fisto,awaiting r
 starwars:Aayla Secura,Lightsaber combat,https://en.wikipedia.org/wiki/Aayla_Secura,awaiting review,
 starwars:Kanan Jarrus,Force push and pull,https://en.wikipedia.org/wiki/Kanan_Jarrus,awaiting review,
 starwars:Ezra Bridger,Lightsaber combat,https://en.wikipedia.org/wiki/Ezra_Bridger,awaiting review,
-starwars:Cal Kestis,Lightsaber strikes,https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Fallen_Order,awaiting review,
+starwars:Cal Kestis,Lightsaber strikes,https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Fallen_Order,retain existing targeting,standard single target
 starwars:Grogu,Force choke,https://en.wikipedia.org/wiki/Grogu,awaiting review,
 starwars:Rey,Lightsaber combat,https://en.wikipedia.org/wiki/Rey_(Star_Wars),awaiting review,
 starwars:Rey|Rey with Dyad Empowerment,Force Dyad Resonance,,awaiting review,
