@@ -18,12 +18,37 @@ const {CHARACTER_ABILITY_TAGS:CANONICAL_TAGS}=require('../data/character-abiliti
 const FORM_DECISIONS=require('../data/phase1-form-research.cjs');
 const {formIdentityFinding}=require('../data/phase1-form-identity.cjs');
 const BASE_TRAIT_DECISIONS=require('../data/phase1-trait-research.cjs');
+const {loadLedger}=require('./campaign-tag-disposition-lib.cjs');
+const LEDGER=loadLedger().records;
 const TRAITS=['women','red','kids','mortal'];
 const ALL=[...POWER_TAGS,...TRAITS];
 const isLink=s=>/^https:\/\//.test(String(s||''));
 const finding=(decision,status,reason,source,more={})=>({
   decision,status,reason:reason||'',source:source||'',...more
 });
+
+/* Campaign tag disposition ledger (data/campaign-dispositions). A reviewed record replaces the generic finding for its
+ * identity. The ledger may not disagree with what the game actually grants: a ledger yes needs a runtime grant, and a
+ * ledger no or unresolved may not sit on top of one. Unresolved is its own status so it is never read as a researched no. */
+function applyLedger(id,findings,runtimeAllows,summary){
+ const rec=LEDGER[id];
+ if(!rec)return;
+ for(const tag of ALL){
+  const d=rec.tags[tag];
+  if(!d)throw Error('Disposition record '+id+' has no decision for '+tag);
+  const allowed=runtimeAllows(tag);
+  if(d.decision==='yes'&&!allowed)throw Error('Ledger says yes but the game grants nothing: '+id+' '+tag);
+  if(d.decision!=='yes'&&allowed)throw Error('Ledger says '+d.decision+' but the game grants it: '+id+' '+tag);
+  const src=(d.src||[]).map(k=>rec.sources[k]).filter(Boolean).map(s=>s.url+' ('+s.locator+')').join(' ; ');
+  if(d.decision==='unresolved'){
+   findings[tag]=finding('needs-review','unresolved-open','Open question: '+d.disputed+' Needed to resolve it: '+d.needed,src,{ledger:true});
+   summary.ledgerUnresolved++;
+  }else{
+   findings[tag]=finding(d.decision,'disposition-ledger',d.why,src,{ledger:true});
+   summary[d.decision==='yes'?'ledgerYes':'ledgerNo']++;
+  }
+ }
+}
 function collectPhase1Research(){
  const game=loadGame(),ctx=game.ctx;
  const manual=new Map(Object.entries(FORM_DECISIONS));
@@ -34,6 +59,7 @@ function collectPhase1Research(){
    individualFormYes:0,individualFormNo:0,explicitDisputeNo:0,
    formIdentityYes:0,formIdentityNo:0,
    classReviewNBA:0,positiveEvidenceDerivedNo:0,
+   formHolds:0,ledgerYes:0,ledgerNo:0,ledgerUnresolved:0,
    individualTraitYes:0,individualTraitNo:0,
    byPool:{}
  };
@@ -131,6 +157,8 @@ function collectPhase1Research(){
        }
      }
    }
+   const preLedger={...found};
+   applyLedger(c.id,found,t=>preLedger[t].decision==='yes',summary);
    if(Object.keys(found).length!==16)throw Error('Missing audit decisions: '+c.id);
    pools[c.pool].base[c.n]={id:c.id,decisions:found};
    summary.base++;summary.byPool[c.pool]??={characters:0,forms:0,yes:0,no:0,needsReview:0};
@@ -153,10 +181,15 @@ function collectPhase1Research(){
      for(const tag of ALL){
        const d=manualDecisions[tag];
        if(d){
-         if(!['yes','no'].includes(d.decision)||!d.reason||!d.source)throw Error('Invalid evidence '+key+' '+tag);
-         findings[tag]=finding(d.decision,'individual-form-review',d.reason,d.source);
-         if(d.decision==='yes')summary.individualFormYes++;
-         else summary.individualFormNo++;
+         if(!['yes','no','unverified'].includes(d.decision)||!d.reason||!d.source)throw Error('Invalid evidence '+key+' '+tag);
+         if(d.decision==='unverified'){
+           findings[tag]=finding('needs-review','form-evidence-hold',d.reason,d.source);
+           summary.formHolds++;
+         }else{
+           findings[tag]=finding(d.decision,'individual-form-review',d.reason,d.source);
+           if(d.decision==='yes')summary.individualFormYes++;
+           else summary.individualFormNo++;
+         }
        }else if(tag==='women'&&formIdentityFinding(base,form)){
          const reviewed=formIdentityFinding(base,form);
          findings[tag]=reviewed;
@@ -168,6 +201,12 @@ function collectPhase1Research(){
            '',{baselineStatus:pools[pool].base[base.n].decisions[tag].decision});
        }
      }
+     // The evaluator uses a reviewed form record when it decides the tag, otherwise the base classification.
+     applyLedger(key,findings,t=>{
+       const m=manualDecisions[t];
+       if(m?.decision==='unverified')return false;
+       return m&&(m.decision==='yes'||m.decision==='no')?m.decision==='yes':pools[pool].base[base.n].decisions[t].decision==='yes';
+     },summary);
      ctx.__phase1Base=base;ctx.__phase1Form=form;
      const raw=vm.runInContext('JSON.stringify(window.DA_VARIANT_ABILITY_API.variantAbilityProfile(__phase1Base,__phase1Form))',ctx);
      pools[pool].forms[key]={

@@ -109,7 +109,11 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 17820 -> 17817 on 2026-11-29: V1 PR #707 (Skyborne for Jean Grey, Sam Eagle, Hoots the Owl) carried into V2.
  // 17817 -> 17815 on 2026-12-03: owner approved standard Link and Ancient Hero armor for Young Guns.
  // Captain Rex now has a sourced Tech Titans grant.
- assert.equal(load().summary.needsReview,18514);
+ // 18514 -> 18512 on 2026-12-09: owner ruling PR #756 resolved Shao Kahn and General Shao red to yes (the pin was not updated).
+ // 18512 -> 17967 on 2026-12-10: the campaign tag disposition ledger reviewed all 784 tags of the 38 additions and 11 forms from
+ // PRs #749, #751, #752 and #754: 473 needs-review -> no, 73 needs-review -> yes, Cammy flight yes -> no (animated-series
+ // pilot role is another continuity) and Son teleport yes -> open (the cited page does not name teleportation). 153 stay open.
+ assert.equal(load().summary.needsReview,17967);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

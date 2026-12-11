@@ -61,8 +61,7 @@ module.exports = { records: {
     'Street Fighter series (Capcom games 1993-2023), Street Fighter II: The Animated Movie and UDON comics; the 1995 American animated series is a different adaptation; Killer Bee is a separate form record',
     { c: S(SFW + 'Cammy', 'Powers (Psycho Power fraction), Technology (Delta Red gear), Stealth (covert operative and assassin), Costume, Mortal vs superhuman and Killer Bee changes sections') },
     {
-      flight: open('Her one pilot feat is Guile\'s team pilot in the 1995 American animated series, which is an adaptation outside this record\'s games, Animated Movie and comics scope.',
-        'Whether the animated-series pilot role counts for the game-based roster identity.', 'An owner ruling on the 1995 series for Street Fighter characters, or a pilot or gliding feat in the games or comics.', ['c']),
+      flight: d('no', 'Her only pilot role is Guile\'s team pilot in the 1995 American animated series, a separate adaptation continuity, and the page records no flight of her own in the games, Animated Movie or comics.', ['c']),
       magic: d('no', 'She carries a small portion of Bison\'s Psycho Power from her cloning, which the page treats as a genetic and technological inheritance, and no spell or magic item is listed.', ['c']),
       psychic: open('She has a portion of M. Bison\'s Psycho Power and used the Psycho Drive to free the Dolls, but the page does not say she uses it as a power in fights.',
         'Whether her portion of Psycho Power is a usable psychic ability.', 'A game or comic scene of Cammy using Psycho Power offensively, or an owner ruling.', ['c']),

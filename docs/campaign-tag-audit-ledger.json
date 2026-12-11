@@ -777,11 +777,11 @@
   "totals": {
     "characters": 1242,
     "forms": 254,
-    "abilityGranted": 1297,
-    "abilityMissing": 13607,
-    "traitGranted": 676,
+    "abilityGranted": 1351,
+    "abilityMissing": 13553,
+    "traitGranted": 682,
     "traitRejected": 5,
-    "traitUnreviewed": 4287,
+    "traitUnreviewed": 4281,
     "formTagsPending": 4064
   },
   "byPool": {
@@ -10640,20 +10640,20 @@
       "Arishem the Judge": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10662,7 +10662,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.brickfanatics.com/lego-marvel-76155-in-arishems-shadow-review",
+            "reason": "Arishem's Eternals design is red: the LEGO model of the film Celestial is dark red and pink over a black frame, and the concept art article identifies him by his head and red color."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -10675,20 +10677,20 @@
       "Tiamut the Dreaming Celestial": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10710,20 +10712,20 @@
       "Eson the Searcher": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10745,20 +10747,20 @@
       "Exitar the Exterminator": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10780,20 +10782,20 @@
       "Nezarr the Calculator": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10815,20 +10817,20 @@
       "Ziran the Tester": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10850,20 +10852,20 @@
       "Jemiah the Analyzer": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10885,20 +10887,20 @@
       "Gammenon the Gatherer": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10920,20 +10922,20 @@
       "Hargen the Measurer": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10955,20 +10957,20 @@
       "Oneg the Prober": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -10990,20 +10992,20 @@
       "Tefral the Surveyor": {
         "abilities": {
           "granted": [
+            "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -23684,7 +23686,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://streetfighter.fandom.com/wiki/Ken_Masters",
+            "reason": "His signature design is a bright red gi with a black belt in the Street Fighter II era and the 1994 film, with red accents in later outfits."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -23697,14 +23701,14 @@
       "Akuma": {
         "abilities": {
           "granted": [
+            "aquatic",
+            "fire",
             "teleport"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -23732,17 +23736,17 @@
       "Cammy": {
         "abilities": {
           "granted": [
-            "flight"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
+            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -23790,26 +23794,30 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://streetfighter.fandom.com/wiki/Zangief",
+            "reason": "He wears red wrestling trunks with gold trim in Street Fighter II, a red cloak from Alpha 2, a red suit in Street Fighter V and red-and-white tights in Street Fighter 6."
           },
           "kids": {
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://streetfighter.fandom.com/wiki/Zangief",
+            "reason": "The page describes a huge scarred bodybuilder and strongman who wrestles bears, with no superhuman powers listed."
           }
         }
       },
       "Dhalsim": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
+            "psychic",
             "fire",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "magic",
-            "psychic",
             "aquatic",
             "ice",
             "electric",
@@ -23942,10 +23950,11 @@
       },
       "Johnny Cage": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -23977,11 +23986,11 @@
       "Kitana": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -24014,6 +24023,7 @@
       "Kano": {
         "abilities": {
           "granted": [
+            "fire",
             "tech"
           ],
           "notGranted": [
@@ -24021,7 +24031,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "stealth",
@@ -24121,19 +24130,19 @@
       "Shang Tsung": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "fire",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24143,7 +24152,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://mortalkombat.fandom.com/wiki/Shang_Tsung",
+            "reason": "From Deadly Alliance on he wears a heavy red uniform, and the 2011 and Mortal Kombat 11 robes are crimson with gold trim."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -24155,20 +24166,21 @@
       },
       "Goro": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire",
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -24189,19 +24201,20 @@
       },
       "Shao Kahn": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
-            "flight",
+          "granted": [
             "magic",
             "psychic",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24211,7 +24224,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Shao Kahn wears a red cape, red shoulder armor and red shin guards."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -33170,7 +33185,7 @@
             "flight",
             "psychic",
             "electric",
-            "teleport"
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -33178,7 +33193,7 @@
             "fire",
             "ice",
             "tech",
-            "stealth",
+            "teleport",
             "healing",
             "giants"
           ],
@@ -33238,7 +33253,11 @@
       },
       "Darth Revan": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "electric",
+            "tech",
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -33246,11 +33265,8 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -33272,15 +33288,16 @@
       },
       "Darth Bane": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
-            "flight",
+          "granted": [
             "magic",
             "psychic",
+            "electric"
+          ],
+          "notGranted": [
+            "flight",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -33307,18 +33324,18 @@
       "Darth Plagueis": {
         "abilities": {
           "granted": [
+            "magic",
+            "psychic",
+            "electric",
+            "stealth",
             "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -33378,7 +33395,8 @@
         "abilities": {
           "granted": [
             "magic",
-            "psychic"
+            "psychic",
+            "tech"
           ],
           "notGranted": [
             "flight",
@@ -33386,7 +33404,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -33414,15 +33431,15 @@
           "granted": [
             "flight",
             "psychic",
-            "electric"
+            "electric",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
             "aquatic",
             "fire",
             "ice",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"

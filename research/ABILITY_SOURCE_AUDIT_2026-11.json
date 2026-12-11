@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "77fdc90beb01303302628eecad10d2127c4798b6d935816b734bc065cca7aa3b",
- "grants": 1297,
+ "indexDigest": "2881c1d89cd8683e3aa3b721968b30744d76e7adeb5d28f60e337ab30cbb0a53",
+ "grants": 1351,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 873,
-  "needs-review": 127,
+  "credible": 928,
+  "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 89,
+  "review": 143,
   "automated": 921,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 68,
+   "credible": 90,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 147,
+   "credible": 166,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -69,8 +69,8 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 95,
-   "needs-review": 10,
+   "credible": 109,
+   "needs-review": 9,
    "investigate": 0,
    "unsourced": 22
   },
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 125,
+   "credible": 126,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 137,
+   "credible": 143,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +119,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 93,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -127,7 +127,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 23,
+   "credible": 24,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -135,7 +135,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 73,
+   "credible": 77,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -151,7 +151,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 73,
+   "credible": 76,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -159,7 +159,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 65,
+   "credible": 69,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -167,7 +167,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 49,
+   "credible": 53,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -175,15 +175,15 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 106,
-   "needs-review": 10,
+   "credible": 108,
+   "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
   },
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 34,
+   "credible": 48,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -191,7 +191,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 41,
+   "credible": 42,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,15 +200,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 612,
-  "needs-review": 109,
+  "credible": 666,
+  "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 469,
+  "community\t*.fandom.com": 520,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -223,7 +223,7 @@
   "editorial\tsyfy.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 5,
+  "community\ttvtropes.org": 6,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
@@ -260,7 +260,9 @@
   "editorial\ttcm.com": 5,
   "community\tdcuguide.com": 1,
   "community\tmultiversus.wiki.gg": 1,
-  "community\tcomicvine.gamespot.com": 12
+  "community\tcomicvine.gamespot.com": 12,
+  "editorial\tcomicbook.com": 1,
+  "community\tcomicvine.com": 1
  },
  "conditions": [
   {
@@ -3305,6 +3307,32 @@
    "id": "mcu:Arishem the Judge",
    "pool": "mcu",
    "character": "Arishem the Judge",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Arishem_(Earth-616)"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3313,6 +3341,32 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
   },
   {
    "id": "mcu:Tiamut the Dreaming Celestial",
@@ -3331,6 +3385,32 @@
    "id": "mcu:Eson the Searcher",
    "pool": "mcu",
    "character": "Eson the Searcher",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3339,6 +3419,32 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
   },
   {
    "id": "mcu:Exitar the Exterminator",
@@ -3357,6 +3463,32 @@
    "id": "mcu:Nezarr the Calculator",
    "pool": "mcu",
    "character": "Nezarr the Calculator",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3365,6 +3497,32 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
   },
   {
    "id": "mcu:Ziran the Tester",
@@ -3383,6 +3541,32 @@
    "id": "mcu:Jemiah the Analyzer",
    "pool": "mcu",
    "character": "Jemiah the Analyzer",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3391,6 +3575,32 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
   },
   {
    "id": "mcu:Gammenon the Gatherer",
@@ -3409,6 +3619,32 @@
    "id": "mcu:Hargen the Measurer",
    "pool": "mcu",
    "character": "Hargen the Measurer",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3422,6 +3658,32 @@
    "id": "mcu:Oneg the Prober",
    "pool": "mcu",
    "character": "Oneg the Prober",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "review",
@@ -3430,6 +3692,32 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/arishem-the-judge/4005-32857/"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
   },
   {
    "id": "mcu:Tefral the Surveyor",
@@ -7491,6 +7779,32 @@
    "id": "games:Akuma",
    "pool": "games",
    "character": "Akuma",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Akuma"
+  },
+  {
+   "id": "games:Akuma",
+   "pool": "games",
+   "character": "Akuma",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Akuma"
+  },
+  {
+   "id": "games:Akuma",
+   "pool": "games",
+   "character": "Akuma",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -7504,7 +7818,7 @@
    "id": "games:Cammy",
    "pool": "games",
    "character": "Cammy",
-   "tag": "flight",
+   "tag": "tech",
    "status": "credible",
    "checkedBy": "review",
    "priority": 2,
@@ -7512,6 +7826,58 @@
     "community"
    ],
    "source": "https://streetfighter.fandom.com/wiki/Cammy"
+  },
+  {
+   "id": "games:Cammy",
+   "pool": "games",
+   "character": "Cammy",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Cammy"
+  },
+  {
+   "id": "games:Dhalsim",
+   "pool": "games",
+   "character": "Dhalsim",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Dhalsim"
+  },
+  {
+   "id": "games:Dhalsim",
+   "pool": "games",
+   "character": "Dhalsim",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Dhalsim"
+  },
+  {
+   "id": "games:Dhalsim",
+   "pool": "games",
+   "character": "Dhalsim",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Dhalsim"
   },
   {
    "id": "games:Dhalsim",
@@ -7553,6 +7919,45 @@
    "source": "https://streetfighter.fandom.com/wiki/Electric_Thunder"
   },
   {
+   "id": "games:Johnny Cage",
+   "pool": "games",
+   "character": "Johnny Cage",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Johnny_Cage"
+  },
+  {
+   "id": "games:Kitana",
+   "pool": "games",
+   "character": "Kitana",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Kitana"
+  },
+  {
+   "id": "games:Kitana",
+   "pool": "games",
+   "character": "Kitana",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Kitana"
+  },
+  {
    "id": "games:Kitana",
    "pool": "games",
    "character": "Kitana",
@@ -7564,6 +7969,19 @@
     "community"
    ],
    "source": "https://mortalkombat.fandom.com/wiki/Kitana"
+  },
+  {
+   "id": "games:Kano",
+   "pool": "games",
+   "character": "Kano",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Kano"
   },
   {
    "id": "games:Kano",
@@ -7616,6 +8034,123 @@
     "community"
    ],
    "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Goro",
+   "pool": "games",
+   "character": "Goro",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Goro"
+  },
+  {
+   "id": "games:Goro",
+   "pool": "games",
+   "character": "Goro",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Goro"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "pool": "games",
+   "character": "Shao Kahn",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "pool": "games",
+   "character": "Shao Kahn",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "pool": "games",
+   "character": "Shao Kahn",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "pool": "games",
+   "character": "Shao Kahn",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn"
   },
   {
    "id": "games:Motaro",
@@ -13380,10 +13915,9 @@
    "id": "starwars:The Son",
    "pool": "starwars",
    "character": "The Son",
-   "tag": "teleport",
-   "status": "needs-review",
+   "tag": "stealth",
+   "status": "credible",
    "checkedBy": "review",
-   "reviewReason": "unconfirmed-scene",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -13428,6 +13962,136 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "pool": "starwars",
+   "character": "Darth Revan",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hero.fandom.com/wiki/Revan"
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "pool": "starwars",
+   "character": "Darth Revan",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hero.fandom.com/wiki/Revan"
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "pool": "starwars",
+   "character": "Darth Revan",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hero.fandom.com/wiki/Revan"
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "pool": "starwars",
+   "character": "Darth Bane",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://comicbook.com/comics/news/10-star-wars-legends-force-users-wreck-canon-luke-skywalker-mara-jade-darth-revan/"
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "pool": "starwars",
+   "character": "Darth Bane",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.com/darth-bane/4005-44794/"
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "pool": "starwars",
+   "character": "Darth Bane",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarthBane"
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "pool": "starwars",
+   "character": "Darth Plagueis",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends"
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "pool": "starwars",
+   "character": "Darth Plagueis",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends"
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "pool": "starwars",
+   "character": "Darth Plagueis",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends"
+  },
+  {
+   "id": "starwars:Darth Plagueis",
+   "pool": "starwars",
+   "character": "Darth Plagueis",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends"
   },
   {
    "id": "starwars:Darth Plagueis",
@@ -13483,6 +14147,19 @@
    "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
   },
   {
+   "id": "starwars:Exar Kun",
+   "pool": "starwars",
+   "character": "Exar Kun",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+  },
+  {
    "id": "starwars:Starkiller",
    "pool": "starwars",
    "character": "Starkiller",
@@ -13516,6 +14193,32 @@
    "status": "credible",
    "checkedBy": "review",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Galen_Marek"
+  },
+  {
+   "id": "starwars:Starkiller",
+   "pool": "starwars",
+   "character": "Starkiller",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Galen_Marek"
+  },
+  {
+   "id": "starwars:Starkiller",
+   "pool": "starwars",
+   "character": "Starkiller",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],

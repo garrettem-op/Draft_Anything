@@ -2890,8 +2890,7 @@ const CHARACTER_ABILITY_RECORDS_FORCE_GODS = {
   "starwars:The Son": [
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies without his gargoyle form.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
     {"tag": "electric", "tags": ["electric-control"], "kind": "Force lightning", "feat": "Uses red Force lightning on his Father.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
-    {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis / Force push", "feat": "Wields telekinesis and Force push; also shows Anakin a vision of his future in the Well of the Dark Side.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis' and 'Ghosts of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"},
-    {"tag": "teleport", "tags": ["self-teleport"], "kind": "self-teleport", "feat": "Appears and disappears at will, entering secured structures and starships unnoticed; the wiki calls it teleportation-like movement.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis'", "limitation": "Described as teleportation-like rather than named teleportation", "verification": "needs-review", "audit": "2026-12-force-gods"}
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis / Force push", "feat": "Wields telekinesis and Force push; also shows Anakin a vision of his future in the Well of the Dark Side.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "The Clone Wars 'Altar of Mortis' and 'Ghosts of Mortis'", "verification": "credible", "audit": "2026-12-force-gods"}
   ],
   "starwars:The Daughter": [
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies in her griffin form.", "source": "https://starwars.fandom.com/wiki/Daughter", "continuity": "The Clone Wars season 3 Mortis arc", "verification": "credible", "audit": "2026-12-force-gods"},
@@ -2967,9 +2966,6 @@ const CHARACTER_ABILITY_RECORDS_STREET_FIGHTER = {
   "games:Blanka": [
     {"tag": "electric", "tags": ["electric-control"], "kind": "electric-thunder", "feat": "Electric Thunder sends several thousand volts through his body, shocking anyone who touches him.", "source": "https://streetfighter.fandom.com/wiki/Electric_Thunder", "continuity": "Street Fighter II through Street Fighter 6", "limitation": "Close range only; he cannot move while it is active and it does not stop projectiles", "verification": "credible", "audit": "2026-12-street-fighter"}
   ],
-  "games:Cammy": [
-    {"tag": "flight", "tags": ["pilot"], "kind": "pilot", "feat": "Guile's team pilot in the Street Fighter animated series.", "source": "https://streetfighter.fandom.com/wiki/Cammy", "continuity": "Street Fighter animated series (1995)", "limitation": "Pilot only; no flight of her own", "verification": "credible", "audit": "2026-12-street-fighter"}
-  ]
 };
 /* ---- 2026-12 Mortal Kombat batch (Claude): eight characters added at Garrett's request (2026-12-08).
    Sources are the Mortal Kombat Wiki pages opened during research. A missing record is not a ruling that a character lacks the power. */
@@ -2993,9 +2989,121 @@ const CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT = {
     {"tag": "magic", "tags": ["spellcaster"], "kind": "sorcery", "feat": "Outworld sorcerer who steals souls, morphs into his opponents and conjures Flaming Skulls.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series", "limitation": "Withers without souls", "verification": "credible", "audit": "2026-12-mortal-kombat"}
   ]
 };
+/* ---- 2026-12 Campaign disposition rulings (Claude): yes decisions from data/campaign-dispositions/*.cjs that had no runtime grant.
+   Each feat restates that record's rationale; the source is the first citation it names. Generated once from the ledger, then maintained by hand. */
+const CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS = {
+  "mcu:Arishem the Judge": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Arishem a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (Eternals 1976 series, Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Arishem was revived after the Beyonders' attack and again after the Horde, in addition to the species' instant limb regeneration.", "source": "https://marvel.fandom.com/wiki/Arishem_(Earth-616)", "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (Eternals 1976 series, Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Tiamut the Dreaming Celestial": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Tiamut a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials regenerate lost limbs and are revived by brethren per the Celestials page, and Tiamut is a Celestial who was buried and later rejoined the Uni-Mind.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Eson the Searcher": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Eson a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Eson is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Exitar the Exterminator": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Exitar a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Thor, Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Exitar is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Thor, Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Nezarr the Calculator": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Nezarr a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host, Thor #300)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "In Thor #300 Nezarr lost an arm fighting Odin in Destroyer armor and regenerated it instantly, a specific feat on top of the species' regeneration.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host, Thor #300)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Ziran the Tester": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Ziran a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Ziran is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Jemiah the Analyzer": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Jemiah a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Jemiah is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Gammenon the Gatherer": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Gammenon a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Gammenon is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Hargen the Measurer": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Hargen a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Hargen is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Oneg the Prober": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Oneg a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Oneg is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "mcu:Tefral the Surveyor": [
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives Tefral a documented mental link.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so Tefral is a healer of self.", "source": "https://marvel.fandom.com/wiki/Celestials", "continuity": "Marvel Comics (Fourth Host)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Johnny Cage": [
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "The page says his green shadow afterimages, dashes and kicks come from the magic of the Mediterranean war cult he descends from, and Forceball is a supernatural blast; Mortal Kombat 1 swaps this for a Hype meter.", "source": "https://mortalkombat.fandom.com/wiki/Johnny_Cage", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Kitana": [
+    {"tag": "flight", "tags": ["glide"], "kind": "campaign-ruling", "feat": "The powers section says she can fly to an extent, and Air Float (MKX, MK11) lifts her while airborne, which counts as a glide for Skyborne.", "source": "https://mortalkombat.fandom.com/wiki/Kitana", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Edenian princess", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "She uses Edenian wind magic through her war fans to raise tornadoes, and in Mortal Kombat 1 she charges them to lay wind traps.", "source": "https://mortalkombat.fandom.com/wiki/Kitana", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Edenian princess", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Kano": [
+    {"tag": "fire", "tags": ["fire-weapon"], "kind": "campaign-ruling", "feat": "Molotov Cocktail sets an area ablaze and the enhanced Chemical Burn lights an opponent with a lighter, which are fire weapons.", "source": "https://mortalkombat.fandom.com/wiki/Kano", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Black Dragon mercenary with cybernetic eye and heart", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Shang Tsung": [
+    {"tag": "fire", "tags": ["fire-control"], "kind": "campaign-ruling", "feat": "He fires flaming skulls, conjures a fiery cobra and uses fire pools, and the page ties him to fire.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, soul-stealing sorcerer", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "campaign-ruling", "feat": "He creates portals and uses fire pools to teleport (Mortal Kombat vs. DC Universe), digs underground to reappear, and swaps places with foes.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, soul-stealing sorcerer", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "Soul Steal and Soul Well restore his health, and stolen souls keep his body from aging.", "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, soul-stealing sorcerer", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Goro": [
+    {"tag": "fire", "tags": ["fire-control"], "kind": "campaign-ruling", "feat": "He is tied to the element of fire, shooting fireballs from his arms and mouth and breathing flame.", "source": "https://mortalkombat.fandom.com/wiki/Goro", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, four-armed Shokan prince", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "giants", "tags": ["giant-sized"], "kind": "campaign-ruling", "feat": "Goro is a towering four-armed Shokan whose stop-motion model stands near the Predator's height, the series' standard giant boss.", "source": "https://mortalkombat.fandom.com/wiki/Goro", "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, four-armed Shokan prince", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Shao Kahn": [
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "Powers and Abilities credits soul absorption and soul theft through portals, and he revived Goro and Mileena (Trilogy); Dark Priest enchants his hammer, and he taught Skarlet Blood Magik.", "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn", "continuity": "Emperor of Outworld across the Mortal Kombat games (1993-2023, original timeline) and the MK comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "He enslaved the thousands of souls that make up Ermac, and in the Battlewave comic he hypnotized and brainwashed Sonya; Powers and Abilities also lists lifting and throwing foes at range.", "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn", "continuity": "Emperor of Outworld across the Mortal Kombat games (1993-2023, original timeline) and the MK comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "teleport", "tags": ["self-teleport"], "kind": "campaign-ruling", "feat": "He uses portals to reach realms' souls and enters and exits Mortal Kombat 11 fights through green portals, which fits the portals tag.", "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn", "continuity": "Emperor of Outworld across the Mortal Kombat games (1993-2023, original timeline) and the MK comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "campaign-ruling", "feat": "He healed and revived Goro and revived Mileena in Mortal Kombat Trilogy, and Ridicule healed him in Deception and Armageddon.", "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn", "continuity": "Emperor of Outworld across the Mortal Kombat games (1993-2023, original timeline) and the MK comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Akuma": [
+    {"tag": "aquatic", "tags": ["swimmer"], "kind": "campaign-ruling", "feat": "In Street Fighter III: 3rd Strike he stays underwater under heavy pressure for long periods and destroys sunken ship ruins, which counts as a swimmer.", "source": "https://streetfighter.fandom.com/wiki/Akuma", "continuity": "Street Fighter series (Capcom games 1994-2023), Street Fighter Alpha: The Animation and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "fire", "tags": ["fire-control"], "kind": "campaign-ruling", "feat": "The Gou Hadoken and Shakunetsu Hadoken are fire-based fireballs.", "source": "https://streetfighter.fandom.com/wiki/Akuma", "continuity": "Street Fighter series (Capcom games 1994-2023), Street Fighter Alpha: The Animation and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Cammy": [
+    {"tag": "tech", "tags": ["gadgets"], "kind": "campaign-ruling", "feat": "Her Delta Red and Delta Blue gear, including holsters and utility belts, and her submachine-gun Cannon Spike weapons are documented gadgets.", "source": "https://streetfighter.fandom.com/wiki/Cammy", "continuity": "Street Fighter series (Capcom games 1993-2023), Street Fighter II: The Animated Movie and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "campaign-ruling", "feat": "She is a covert operative for Delta Red and Delta Blue and a former Shadaloo assassin, and in Street Fighter 6 World Tour she tails the Avatar while blending into a crowd.", "source": "https://streetfighter.fandom.com/wiki/Cammy", "continuity": "Street Fighter series (Capcom games 1993-2023), Street Fighter II: The Animated Movie and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "games:Dhalsim": [
+    {"tag": "flight", "tags": ["glide"], "kind": "campaign-ruling", "feat": "He uses a slow floating jump, Street Fighter V gives him the Yoga Float V-Skill, and in Street Fighter 6 he levitates, which counts as a glide for Skyborne.", "source": "https://streetfighter.fandom.com/wiki/Dhalsim", "continuity": "Street Fighter series (Capcom games 1991-2023), Street Fighter II V, the Street Fighter animated series and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "He is a yoga master whose fire, teleport and levitation come from mystic yoga, and the page cites a blessing from Agni and kundalini as possible sources.", "source": "https://streetfighter.fandom.com/wiki/Dhalsim", "continuity": "Street Fighter series (Capcom games 1991-2023), Street Fighter II V, the Street Fighter animated series and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "Alpha 3 says he uses mind control powers to seek answers, and his spiritual powers made Cammy aware of Shadaloo's control.", "source": "https://streetfighter.fandom.com/wiki/Dhalsim", "continuity": "Street Fighter series (Capcom games 1991-2023), Street Fighter II V, the Street Fighter animated series and UDON comics", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:The Son": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "campaign-ruling", "feat": "He enters secure structures and starships unhindered and appears and disappears without alerting others.", "source": "https://starwars.fandom.com/wiki/Son", "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:Darth Revan": [
+    {"tag": "electric", "tags": ["electric-control"], "kind": "campaign-ruling", "feat": "His Force lightning was lethal to the point of Force storm and he caught and redirected lightning with tutaminis.", "source": "https://hero.fandom.com/wiki/Revan", "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "tech", "tags": ["gadgets"], "kind": "campaign-ruling", "feat": "He built a Sith empire on the Star Forge, commanding it to produce his fleet, and wore armor and his iconic mask.", "source": "https://hero.fandom.com/wiki/Revan", "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "healing", "tags": ["heals-others"], "kind": "campaign-ruling", "feat": "The sources describe him as skilled in Force healing and able to recover from injuries rapidly.", "source": "https://hero.fandom.com/wiki/Revan", "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:Darth Bane": [
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "He spent his life rediscovering Sith sorcery and alchemy and used Freedon Nadd's holocron to learn the dark side.", "source": "https://comicbook.com/comics/news/10-star-wars-legends-force-users-wreck-canon-luke-skywalker-mara-jade-darth-revan/", "continuity": "Star Wars Legends (Darth Bane novel trilogy)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "He unleashes Force waves that send orbalisks flying and knock back five guards and a table.", "source": "https://comicvine.com/darth-bane/4005-44794/", "continuity": "Star Wars Legends (Darth Bane novel trilogy)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "electric", "tags": ["electric-control"], "kind": "campaign-ruling", "feat": "He fires Force lightning and nearly dies from his own lightning in Rule of Two.", "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarthBane", "continuity": "Star Wars Legends (Darth Bane novel trilogy)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:Darth Plagueis": [
+    {"tag": "magic", "tags": ["spellcaster"], "kind": "campaign-ruling", "feat": "He is believed to have perfected Sith alchemy, which the Wookieepedia calls magical dark side techniques.", "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends", "continuity": "Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "psychic", "tags": ["telekinesis"], "kind": "campaign-ruling", "feat": "He uses mind tricks, Force illusions and pushed a youngling to his death with the Force.", "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends", "continuity": "Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "electric", "tags": ["electric-control"], "kind": "campaign-ruling", "feat": "He absorbed blaster bolts and redirected them as Force lightning.", "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends", "continuity": "Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "campaign-ruling", "feat": "He stowed away in a cargo container, posed as an accountant and hid his powers from the Jedi.", "source": "https://starwars.fandom.com/wiki/Darth_Plagueis/Legends", "continuity": "Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:Exar Kun": [
+    {"tag": "tech", "tags": ["inventor"], "kind": "campaign-ruling", "feat": "He invented the double-bladed lightsaber and used a cortosis-woven battle suit, a Sith amulet and the Dark Reaper.", "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends", "continuity": "Star Wars Legends (Tales of the Jedi comics, Jedi Search and Dark Apprentice novels)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ],
+  "starwars:Starkiller": [
+    {"tag": "tech", "tags": ["gadgets"], "kind": "campaign-ruling", "feat": "He uses the Rogue Shadow with its cloaking device and wields lightsabers.", "source": "https://starwars.fandom.com/wiki/Galen_Marek", "continuity": "Star Wars Legends (The Force Unleashed games, novel and comics)", "verification": "credible", "audit": "2026-12-campaign-dispositions"},
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "campaign-ruling", "feat": "He moves through ducts and sewers and uses the Rogue Shadow's cloak to avoid detection.", "source": "https://starwars.fandom.com/wiki/Galen_Marek", "continuity": "Star Wars Legends (The Force Unleashed games, novel and comics)", "verification": "credible", "audit": "2026-12-campaign-dispositions"}
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3406,17 +3514,17 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Franklin Richards": ["healing", "heals-others"],
     "Stick": [],
     "The Watcher": ["psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
-    "Arishem the Judge": ["giants", "giant-sized"],
-    "Tiamut the Dreaming Celestial": ["giants", "giant-sized"],
-    "Eson the Searcher": ["giants", "giant-sized"],
-    "Exitar the Exterminator": ["giants", "giant-sized"],
-    "Nezarr the Calculator": ["giants", "giant-sized"],
-    "Ziran the Tester": ["giants", "giant-sized"],
-    "Jemiah the Analyzer": ["giants", "giant-sized"],
-    "Gammenon the Gatherer": ["giants", "giant-sized"],
-    "Hargen the Measurer": ["giants", "giant-sized"],
-    "Oneg the Prober": ["giants", "giant-sized"],
-    "Tefral the Surveyor": ["giants", "giant-sized"],
+    "Arishem the Judge": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Tiamut the Dreaming Celestial": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Eson the Searcher": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Exitar the Exterminator": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Nezarr the Calculator": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Ziran the Tester": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Jemiah the Analyzer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Gammenon the Gatherer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Hargen the Measurer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Oneg the Prober": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Tefral the Surveyor": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],
@@ -3780,21 +3888,21 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Agent 47": ["stealth", "infiltration"],
     "Bayonetta": ["magic", "spellcaster"],
     "Ken Masters": ["fire", "fire-control"],
-    "Akuma": ["teleport", "self-teleport"],
-    "Cammy": ["flight", "pilot"],
+    "Akuma": ["aquatic", "swimmer", "fire", "fire-control", "teleport", "self-teleport"],
+    "Cammy": ["tech", "gadgets", "stealth", "infiltration"],
     "Zangief": [],
-    "Dhalsim": ["fire", "fire-control", "teleport", "self-teleport"],
+    "Dhalsim": ["flight", "glide", "magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "self-teleport"],
     "Sagat": [],
     "Blanka": ["electric", "electric-control"],
     "Sakura Kasugano": [],
-    "Johnny Cage": [],
-    "Kitana": ["teleport", "self-teleport"],
-    "Kano": ["tech", "cyborg"],
+    "Johnny Cage": ["magic", "spellcaster"],
+    "Kitana": ["flight", "glide", "magic", "spellcaster", "teleport", "self-teleport"],
+    "Kano": ["fire", "fire-weapon", "tech", "cyborg"],
     "Sonya Blade": ["tech", "gadgets"],
     "Jax": ["tech", "cyborg"],
-    "Shang Tsung": ["magic", "spellcaster"],
-    "Goro": [],
-    "Shao Kahn": [],
+    "Shang Tsung": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Goro": ["fire", "fire-control", "giants", "giant-sized"],
+    "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Motaro": ["teleport", "self-teleport"],
   }),
   pokemon: Object.freeze({
@@ -4051,14 +4159,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Watto": ["flight", "natural-flight"],
     "Abeloth": ["psychic", "telekinesis", "mind-control", "electric", "electric-control", "healing", "self-regeneration"],
     "The Father": ["flight", "natural-flight", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
-    "The Son": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "teleport", "self-teleport"],
+    "The Son": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "stealth", "infiltration"],
     "The Daughter": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "heals-others"],
-    "Darth Revan": [],
-    "Darth Bane": [],
-    "Darth Plagueis": ["healing", "heals-others"],
+    "Darth Revan": ["electric", "electric-control", "tech", "gadgets", "healing", "heals-others"],
+    "Darth Bane": ["magic", "spellcaster", "psychic", "telekinesis", "electric", "electric-control"],
+    "Darth Plagueis": ["magic", "spellcaster", "psychic", "telekinesis", "electric", "electric-control", "stealth", "infiltration", "healing", "heals-others"],
     "Darth Nihilus": ["psychic", "telekinesis"],
-    "Exar Kun": ["magic", "spellcaster", "psychic", "telekinesis", "mind-control"],
-    "Starkiller": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control"],
+    "Exar Kun": ["magic", "spellcaster", "psychic", "telekinesis", "mind-control", "tech", "inventor"],
+    "Starkiller": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control", "tech", "gadgets", "stealth", "infiltration"],
   }),
   dc: Object.freeze({
     "Superman": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
@@ -4418,10 +4526,10 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // dialogue: screenplays and transcribed dialogue of the work itself
   'imsdb.com':'dialogue', 'sellingyourscreenplay.com':'dialogue', 'imdb.com':'dialogue', 'moviemistakes.com':'dialogue',
   // editorial: professionally edited press, film reference and academic publications
-  'syfy.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
+  'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
-  'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community',
+  'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',
   'ssbwiki.com':'community', 'halopedia.org':'community', 'theportalwiki.com':'community',
   'wiki.leagueoflegends.com':'community', 'en.uesp.net':'community', 'warcraft.wiki.gg':'community',
@@ -4452,7 +4560,7 @@ function characterAbilityFeatUrls(record) {
    volunteer communities and stay distinct. */
 const CHARACTER_ABILITY_SOURCE_OWNERS = Object.freeze({
   'disney.com':'disney', 'd23.com':'disney', 'disneyplus.com':'disney', 'starwars.com':'disney', 'marvel.com':'disney',
-  'pixar.com':'disney', 'comicvine.gamespot.com':'gamespot', 'gamespot.com':'gamespot',
+  'pixar.com':'disney', 'comicvine.gamespot.com':'gamespot', 'comicvine.com':'gamespot', 'gamespot.com':'gamespot',
 });
 function characterAbilitySourceOwner(url) {
   let host;
