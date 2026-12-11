@@ -97,7 +97,7 @@
       let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4 : e.type === 'reinforce' ? 2.6 : e.type === 'fall-back' ? 1.6
         : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
       if (strike) {
-        e.A = get(e.side, e.attacker); e.T = get(1 - e.side, e.target);
+        e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
           Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: e.move, domain: e.domain, seed: i, by: e.A }));
           e.A.attacks.push(e); e.T.hitsTaken.push(e);
@@ -139,7 +139,7 @@
     }
     if (armies) for (const e of events) {
       if (!e.tactic || e.type !== 'hit') continue;
-      const mine = armies[e.side], theirs = armies[1 - e.side];
+      const mine = armies[e.side], theirs = armies[e.friendlyFire ? e.side : 1 - e.side];
       if (e.tactic.guard && e.T) {
         // A blow at a guarded Commander lands on his guard: aim the strike at the soldiers, not at him.
         const b = theirs.blocks.get(e.T.key);
@@ -317,12 +317,14 @@
   function describe(tl, e) {
     const a = e.A && e.A.name, b = e.T && e.T.name, x = e.X && e.X.name;
     switch (e.type) {
-      case 'hit': if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
+      case 'hit': if (e.friendlyFire) return e.controller + ' turns ' + a + ' against ' + b + ' for ' + e.absorbed;
+        if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
         return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
       case 'shield': return e.by + ' shields ' + x;
+      case 'control': return e.by + (e.success ? ' takes control of ' : ' fails to control ') + e.victim;
       case 'held': return e.by + ' holds ' + x + ' in place';
       case 'break': return (e.counter || 'A counter') + ' breaks through';
       case 'extract': return e.by + ' pulls ' + x + ' out of the fight';
