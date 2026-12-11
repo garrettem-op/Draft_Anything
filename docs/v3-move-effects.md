@@ -14,3 +14,9 @@ The key is the selected identity, form, and active move. A Surge that changes th
 | Madam Poppy Pomfrey, Spellcasting | A wounded active hero at lowest health ratio recovers up to 12% maximum HP on signature cadence. No revival or replacement troops. The base attack still resolves whether healing triggers or not. | [Wizarding World](https://www.harrypotter.com/features/unsung-heroes-of-harry-potter-stories-poppy-pomfrey) |
 
 Rates, target footprints and cooldown interactions are game design choices for balance review. Professor X's current exact move is telepathic mind insertion. It needs a continuity-matched compulsion feat before receiving the friendly-fire rule. The rest of the Pokémon pool is assigned to offline research.
+
+## Full assignment of research-backed signatures
+
+The combat resolver looks up the exact pool, base/form identity and active move in its effect table. The roster ledger records the assignment basis for every one of the 925 research-backed identities. The separate legacy Pomfrey mapping is retained. A domain-based assignment is an editorial combat translation; the source describes the move and does not establish the simulated magnitude. All mappings use the existing base attack and signature cadence.
+
+Focused strikes receive five additional percentage points of accuracy up to 98%. Impact strikes gain 8% raw damage against tanks. Piercing strikes reduce the initial defense roll by 12% before other protection. Channelled attacks gain 4% raw damage if the target lacks a guard for the move's domain. A landed disruptive signature that deals damage respects the recorded domain guard and reduces accuracy on the next damaging action by 18 percentage points. Barriers add up to 24 shield points with a cap of 60 for this grant. Recovery restores up to 10% of the caster's maximum health. Utility casts preserve the base attack. These coefficients are provisional gameplay tuning.

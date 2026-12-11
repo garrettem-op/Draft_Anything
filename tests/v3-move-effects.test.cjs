@@ -63,3 +63,15 @@ test('Hyper Knuckles triggers area impacts on his selected form',()=>{
   })()`);
   assert.ok(events.some(e=>e.targeting==='area'&&e.move==='Wall-Glitch Earthquake Shockwave'));
 });
+test('every research-backed active move resolves an explicit V3 effect in the live roster',()=>{
+  const rows=app.run(`Object.values(POOLS).flatMap(pool=>poolCandidates(pool)).flatMap(c=>[
+    c,...variantOptions(c).map(form=>variantRoster({sport:'brawl',roster:{tk1:c},surge:{id:c.id,name:form.name}}).tk1)
+  ]).flatMap(c=>{
+    let p=window.DA_BRAWL_ABILITY_API.brawlAbilityOf(c);
+    if(!p||p.derived)p=window.DA_RESEARCH_MOVES.researchMoveOf(c);
+    return p?[[c.pool+':'+(c.variantBase?c.variantBase+'|':'')+c.n,DA_BRAWL_COMBAT.moveEffect(c,p)]]:[];
+  })`);
+  const unique=new Map(rows);
+  assert.ok(unique.size>=925);
+  for(const [identity,effect] of unique)assert.ok(effect,identity);
+});
