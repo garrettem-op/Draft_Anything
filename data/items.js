@@ -415,22 +415,296 @@ function illegal(decision,roster,rosters,otherItems=[]){
   if(decision.hero!=null&&!candidatesOf(roster).some(c=>c.id===decision.hero))return item.target==='enemy'?'that hero is not on the other team':'hero is not on this team';
   return '';
 }
-const DEFENSIVE=['armor','ward','save','evade'];
-// The CPU plays by the same rules: one roll, one drafted hero of its own, or decline. It gives a
-// protective item to its best front-line hero and anything else to its best attacker, and it
-// declines only an item that can do nothing in this fight.
-function cpuEquip(itemId,rows,enemyRoster){
+// ---- Roles, durations and best users (owner design, approved 2026-12-11) ---------------------------
+// The same item does a different job by where its holder stands: on a Tank, on a Damage dealer, or on
+// the Commander, where it changes the army the Commander leads and not the heroes. `duration` says
+// whether it is a steady bonus, one big moment, or a job that changes by role. `best` names the kinds
+// of hero who get more from it (data/item-users.js buckets, never lists of characters); `less` names
+// the kinds who already have what it gives. Everyone may still use everything.
+// A role entry is [effect, text]; a null effect means the item's own `effect` above. The Commander
+// entry is [effect on the Commander in a last stand, army effect, text].
+const ARM_ALL=['physical','melee','tech','toxin','energy','elemental'];
+const ORC_ARMIES=['angband-host','morgul-host','moria-orcs'];
+const ROLE_RULES={
+  'power-stone':{duration:'single',best:['heavy'],less:['nosignature'],
+    tank:[{nova:{below:.5,share:.22}},'Single use. The first time the holder drops below half health, a shockwave hits every enemy in the fight.'],
+    damage:[{strike:{share:2,uses:1,on:'signature',orFirst:true}},'Single use. The holder\'s first signature move lands at triple force (their first blow, if they have no signature move).'],
+    commander:[null,{charge:1.6},'Each company\'s first charge hits much harder.']},
+  'space-stone':{duration:'single',best:['teleporter'],bestUses:true,
+    tank:[{save:{share:.35,scope:'team',others:true}},'Single use. Once, a teammate about to be knocked out is pulled through a fold in space and fights on.'],
+    damage:[{strike:{share:1.2,uses:1}},'Single use. The holder\'s first blow comes from behind the enemy line at more than double force.'],
+    commander:[null,{defense:.12},'The army slips out of the worst of every exchange and loses fewer troops.']},
+  'mind-stone':{duration:'single',best:['psychic'],bestUses:true,
+    tank:[{nullify:{uses:1,min:.2,scope:'team',resist:['robot','psychic']}},'Single use. The first heavy blow aimed at anyone on the team is stopped: its attacker is made to hold back. Robots and psychics cannot be made to.'],
+    damage:[{nullify:{uses:1,min:.15,turn:true,resist:['robot','psychic']}},'Single use. The first heavy blow aimed at the holder is turned onto one of the attacker\'s own teammates. Robots and psychics cannot be turned.'],
+    commander:[null,{fear:{strikes:3,share:.6}},'The enemy army hesitates: its first three attacks do far less.']},
+  'reality-stone':{duration:'single',best:['spellcaster'],
+    tank:[{nullify:{uses:1,on:'signature'}},'Single use. The first signature move aimed at the holder is unmade.'],
+    damage:[{strike:{share:.9,uses:1,pierce:true}},'Single use. The holder\'s first blow lands at nearly double force, and no item can soften it.'],
+    commander:[null,{attack:.1,defense:.1},'The ground itself favours the army: it hits harder and loses fewer troops.']},
+  'time-stone':{duration:'single',best:['spellcaster'],less:['selfhealer'],
+    tank:[{save:{share:.35,scope:'tanks'}},'Single use. Once, the knockout of the holder or of the other tank is rewound.'],
+    damage:[null,'Single use. Once, the blow that would knock the holder out is rewound and they fight on.'],
+    commander:[null,{defense:.18},'The army\'s worst moments are rewound: clearly fewer losses.']},
+  'soul-stone':{duration:'single',
+    tank:[{inherit:{share:.2,cap:2}},'When a teammate falls, the holder takes on part of their strength: more health and harder blows for the rest of the fight, twice at most.'],
+    damage:[{feast:{uses:1},lifesteal:{share:.08}},'Single use. The holder\'s first knockout restores them to full health. A little of every wound they deal comes back too.'],
+    commander:[null,{attack:.08,defense:.08},'The fallen strengthen the living: the army hits a little harder and holds a little better.']},
+  'ten-rings':{duration:'role',best:['martial'],
+    tank:[{armor:{share:.15,all:true},regen:{rate:.01}},'The rings circle as a guard: every blow lands a little lighter, and a little health returns each round.'],
+    damage:[null,'The rings fly with every blow, and their bearer does not tire: a little health returns each round.'],
+    commander:[null,{attack:.1},'The army drills under the rings and hits harder.']},
+  'pym-particles':{duration:'role',best:['sizechanger'],less:['giant'],
+    tank:[{vigor:{share:.3}},'The holder grows giant and enters the fight with much more health.'],
+    damage:[null,'The holder shrinks out of the way of every fifth blow and grows into every third of their own.'],
+    commander:[null,{noSupport:true},'The enemy army\'s support piece (walker, tank or beast) is shrunk and takes no part in the battle.']},
+  'one-ring':{duration:'cost',best:['stealth'],
+    tank:[null,'The wearer fades from sight: every third aimed blow misses them. The Ring wears them down each round.'],
+    damage:[{evade:{every:3,aimedOnly:true},strike:{share:.25,perRound:true},drain:{rate:.02,from:2}},'The wearer fades from sight: every third aimed blow misses, and their first blow each round comes from hiding. The Ring wears them down each round.'],
+    commander:[{drain:{rate:.02,from:1}},{attack:.18},'The army is dominated and hits clearly harder. The Ring wears the Commander down.']},
+  'mithril-coat':{duration:'permanent',best:['small'],less:['armoured'],
+    tank:[null,'A coat of dwarf-mail as light as a feather: blades, spear-thrusts and stings do far less.'],
+    damage:[{armor:{share:.2,against:['physical','melee','toxin'],nativeMax:true}},'Dwarf-mail under the tunic: blades, spear-thrusts and stings do less.'],
+    commander:[{armor:{share:.35,against:['physical','melee','toxin'],nativeMax:true}},null,'No army effect. The Commander is much harder to bring down in a last stand.']},
+  'sting':{duration:'permanent',best:['blade','small'],
+    tank:[{alert:{share:.4}},'The blade glows when enemies come: the first blow from each new attacker lands much lighter.'],
+    damage:[null,'Ordinary attacks bite deeper, and far deeper against orcs and great spiders.'],
+    commander:[null,{attack:.03,versus:{ids:ORC_ARMIES,attack:.3}},'The army is warned: it hits far harder against orc armies.']},
+  'darksaber':{duration:'permanent',best:['blade'],
+    tank:[{armor:{share:.3,against:['tech','energy','elemental']},strike:{share:.1,every:1,on:'standard'}},'The black blade parries blasters, energy weapons and fire, and adds a little to ordinary attacks.'],
+    damage:[null,'Ordinary attacks become lightsaber cuts, and each opponent its holder knocks out makes every later cut stronger.'],
+    commander:[null,{attack:.12},'The army rallies to the blade and hits harder.']},
+  // "Unarmoured heroes gain a lot" is the ordinary case here: it is the armoured and invulnerable who gain little.
+  'beskar-armor':{duration:'permanent',less:['armoured'],
+    tank:[{armor:{share:.4,against:ARM_ALL,nativeMax:true}},'Mandalorian iron: lightsabers, blasters, energy weapons, fire and ordinary blows do far less.'],
+    damage:[{armor:{share:.22,against:ARM_ALL,nativeMax:true}},'Beskar plates: lightsabers, blasters, fire and ordinary blows do less.'],
+    commander:[null,{ranged:.25},'The front rank is plated: the army loses fewer troops to ranged fire.']},
+  'elder-wand':{duration:'permanent',best:['spellcaster'],half:true,less:['nosignature'],
+    tank:[{ward:{share:.2},armor:{share:.25,against:['magic','psychic','reality']}},'The wand strengthens every ward: the first blows are swallowed and spells and powers land lighter.'],
+    damage:[null,'The most powerful wand ever made: the hero\'s signature moves, and only those, hit much harder.'],
+    commander:[null,null,'No army effect: the wand answers to one master.']},
+  'sword-of-gryffindor':{duration:'role',best:['blade'],
+    tank:[{harden:{step:.04,cap:.32}},'Goblin silver takes in what makes it stronger: each blow taken hardens the holder\'s guard a little more.'],
+    damage:[null,'Each ordinary attack that lands makes the next one hit a little harder.'],
+    commander:[null,{attack:.14,defense:.1},'Inspiration: the army hits harder and holds its nerve.']},
+  'felix-felicis':{duration:'single',
+    tank:[null,'Liquid luck for six rounds: every second blow aimed at the drinker goes astray.'],
+    damage:[{strike:{share:.25,every:1,untilRound:6},evade:{every:4,untilRound:6}},'Liquid luck for six rounds: the drinker\'s blows find weak points, and every fourth blow aimed at them goes astray.'],
+    commander:[null,{opening:3},'The first clash goes your way: the enemy\'s first three attacks on the army cost it nothing.']},
+  'helmet-of-fate':{duration:'role',best:['spellcaster'],
+    tank:[{ward:{share:.22,scope:'tanks'}},'Nabu\'s wards cover both tanks and swallow the first blows aimed at either.'],
+    damage:[{strike:{share:.25,every:3},ward:{share:.1}},'Every third strike carries the magic of Order, behind a light ward.'],
+    commander:[null,{defense:.1},'The army is warded and loses fewer troops.']},
+  'kryptonite':{duration:'permanent',
+    tank:[{repel:{versus:KRYPTONIANS,share:.5}},'Kryptonians who strike the holder are weakened: their blows land at half force. Against anyone else it is a green rock.'],
+    damage:[null,'Against a Kryptonian, every blow the holder lands hits far harder. Against anyone else it is a green rock.'],
+    commander:[{repel:{versus:KRYPTONIANS,share:.5}},null,'No army effect. Kryptonians who reach the Commander are weakened.']},
+  'super-star':{duration:'single',
+    tank:[{ward:{share:.4,untilRound:3,thorns:.05}},'Invincible for three rounds: a large amount of harm bounces off, and whoever hits the holder is hurt by it.'],
+    damage:[{ward:{share:.3,untilRound:3},strike:{share:.3,every:1,untilRound:3}},'Invincible for three rounds: harm bounces off and the holder runs straight through, hitting harder.'],
+    commander:[null,{opening:4},'The army\'s first charge is untouchable: the enemy\'s first four attacks on it cost it nothing.']},
+  'chaos-emerald':{duration:'permanent',best:['speedster'],
+    tank:[{evade:{every:4}},'Quickened: every fourth blow aimed at the holder is outrun.'],
+    damage:[null,'The holder\'s blows hit harder the longer the fight goes on, and every sixth blow against them is outrun.'],
+    commander:[null,{charge:1.3,attack:.05},'The army moves faster: every company\'s first charge hits harder.']},
+  'energy-sword':{duration:'permanent',best:['blade'],
+    tank:[{alert:{share:.3},riposte:{share:.5}},'The first blow from each new attacker is met with a counter-lunge: it lands lighter and the attacker is cut in return.'],
+    damage:[null,'The first blow the hero lands on each opponent hits far harder, and ordinary attacks after that a little harder.'],
+    commander:[null,{charge:1.5},'One elite charge: every company\'s first charge hits much harder.']},
+  'green-destiny':{duration:'permanent',best:['blade','martial'],
+    tank:[{disarm:{step:.05,cap:.25}},'It cuts other weapons apart: everyone who hits the holder hits a little more weakly afterwards.'],
+    damage:[null,'Each ordinary attack that lands leaves that opponent hitting a little more weakly for the rest of the fight.'],
+    commander:[null,{commandCut:.08},'The enemy Commander is out-duelled: their army fights worse under them.']},
+  'spinach':{duration:'single',best:['powerless'],
+    tank:[{brace:{below:.5,blows:4,share:.6}},'Single use. The first time the hero drops below half health they eat the spinach and cannot be moved: the next four blows land far lighter.'],
+    damage:[null,'Single use. The first time the hero drops below half health they eat the spinach, and their next four blows hit far harder.'],
+    commander:[null,{attack:.1},'The troops get their greens: the army hits harder.']},
+  'green-lantern-ring':{duration:'role',best:['powerless'],
+    tank:[{ward:{share:.25,recharge:.04,scope:'tanks'}},'Shield constructs and bubbles cover the holder and the other tank, and willpower rebuilds them each round.'],
+    damage:[null,'Hard-light constructs put green force behind every second strike, behind a light shield that rebuilds.'],
+    commander:[null,{ranged:.3},'A green dome over the troops: the army loses far fewer to ranged fire.']},
+  'silmaril':{duration:'cost',
+    tank:[{armor:{share:.3,against:['magic','cosmic','reality','psychic'],scope:'tanks'},drain:{rate:.01,from:2}},'Holy light blunts spells and powers aimed at either tank. The jewels scorch the hand that holds them.'],
+    damage:[null,'The light of the Two Trees blunts spells and powers and puts holy fire behind every second blow. The jewels scorch the hand that holds them.'],
+    commander:[{drain:{rate:.02,from:1}},{attack:.25,defense:.2},'A hallowed army: the biggest army boost of any item, to its attack and its defence. The jewels scorch the Commander.']},
+  'evenstar':{duration:'permanent',less:['selfhealer'],
+    tank:[null,'Arwen\'s grace mends the bearer a little each round and, once, calls them back from the blow that would end their fight.'],
+    damage:[null,'Arwen\'s grace mends the bearer a little each round and, once, calls them back from the blow that would end their fight.'],
+    commander:[null,{defense:.12},'The army\'s wounded return to the line: it loses fewer troops.']},
+  'super-soldier-serum':{duration:'permanent',best:['powerless'],less:['mighty'],
+    tank:[{vigor:{share:.25}},'Peak human and then some: the hero enters with much more health.'],
+    damage:[{vigor:{share:.1},strike:{share:.2,every:1,on:'standard'}},'Peak human and then some: a little more health and harder ordinary attacks.'],
+    commander:[{vigor:{share:.2},strike:{share:.15,every:1,on:'standard'}},null,'No army effect (one dose). The Commander fights better in a last stand.']},
+  'heart-shaped-herb':{duration:'permanent',best:['powerless'],less:['mighty'],
+    tank:[{armor:{share:.25,against:['physical','melee','tech','toxin']},vigor:{share:.1}},'The Panther\'s strength: weapons bite less deep and the hero enters with a little more health.'],
+    damage:[{strike:{share:.25,every:1,on:'standard'},armor:{share:.1,against:['physical','melee','tech','toxin']}},'The Panther\'s strength: ordinary attacks hit harder and weapons bite a little less deep.'],
+    commander:[null,{attack:.05,bonusFor:{ids:['dora-milaje'],attack:.25,defense:.15}},'The army hits a little harder, and far harder and steadier if it is the Dora Milaje.']},
+  'palantir':{duration:'role',best:['psychic'],
+    tank:[{evade:{every:3,aimedOnly:true},drain:{rate:.01,from:3}},'The seeing-stone shows what is coming: every third aimed blow is foreseen. Looking too long wears on the mind.'],
+    damage:[{strike:{share:.25,every:3},drain:{rate:.01,from:3}},'The seeing-stone shows the opening: every third strike hits harder. Looking too long wears on the mind.'],
+    commander:[{drain:{rate:.015,from:1}},{noDoctrine:true},'Strongest here: the Commander sees the enemy plan, and the enemy army loses its fighting style for the battle. Looking wears on the Commander.']},
+  'super-mushroom':{duration:'permanent',best:['small'],less:['giant'],
+    tank:[{vigor:{share:.25}},'The hero grows: they enter the fight with a quarter more health.'],
+    damage:[{vigor:{share:.2},strike:{share:.08,every:1}},'The hero grows: more health and a little more reach behind every blow.'],
+    commander:[null,null,'No army effect.']},
+  'poison-mushroom':{duration:'single',less:['giant'],
+    tank:[{sap:{share:.25}},'Used on an enemy tank: they shrink and enter the fight with much less health.'],
+    damage:[{sap:{share:.12},weaken:{share:.22}},'Used on an enemy damage dealer: they shrink, with less health and lighter blows.'],
+    commander:[{sap:{share:.15}},{commandCut:.12},'Used on the enemy Commander: their army fights worse under them.']},
+  'pandoras-box':{duration:'single',
+    tank:[{wrath:{share:.2}},'Single use. The box opens when its holder falls, and the evils inside hit every enemy in the fight.'],
+    damage:[{strike:{share:.45,every:1,untilRound:4},drain:{rate:.04,from:5},save:{share:.2}},'Opened at the start: god-killing power for four rounds, then the evils eat at the opener. Hope is at the bottom: once, it keeps them standing.'],
+    commander:[null,{fear:{strikes:6,share:.4}},'Fear grips the enemy army: its first six attacks do much less.']},
+  'mjolnir':{duration:'role',best:['lightning','flyer'],
+    tank:[{shock:{every:2,share:.4}},'Lightning guard: every second attacker who hits the holder is stunned, and their next blow is much weaker.'],
+    damage:[null,'Every second blow lands with the hammer and its lightning, and leaves that opponent\'s next blow much weaker.'],
+    commander:[null,{kills:{every:2,n:1}},'A storm over the battlefield: lightning strikes enemy troops through the battle.']},
+  'infinity-gauntlet':{duration:'single',best:['giant'],
+    tank:[{aegis:{rounds:1},drain:{rate:.03,from:2}},'Single use. For the holder\'s first round, reality shields the whole team: no blow does real harm. Wearing it burns the wearer each round after.'],
+    damage:[{snap:{share:.5,cost:.4}},'Single use, the snap: every enemy in the fight loses half their health, and the wearer is badly burned.'],
+    commander:[{snap:{share:0,cost:.6}},{snap:.5},'The snap: half the enemy army is gone before the battle starts. The Commander barely survives it.']},
+  'lightsaber':{duration:'permanent',best:['blade','telekinetic'],
+    tank:[{armor:{share:.3,against:['tech','energy']},strike:{share:.08,every:1,on:'standard'}},'The blade bats away blaster fire, energy weapons and gadgets, and adds a little to ordinary attacks.'],
+    damage:[null,'The hero\'s ordinary attacks become lightsaber cuts, and the blade bats away some blaster fire and gadgets.'],
+    commander:[null,null,'No army effect.']},
+  'noisy-cricket':{duration:'permanent',best:['marksman','heavy'],
+    tank:[{parry:{every:3,share:.6}},'The blast knocks attackers back: every third blow aimed at the holder lands far lighter.'],
+    damage:[null,'Every fourth blow hits far harder than it has any right to, and the kick knocks its holder about.'],
+    commander:[null,null,'No army effect.']},
+  'aku-aku-mask':{duration:'charges',
+    tank:[{block:{charges:3,scope:'tanks'}},'Three charges: the mask takes the first three blows aimed at the holder or at the other tank.'],
+    damage:[{block:{charges:2}},'Two charges: the mask takes the first two blows aimed at the holder.'],
+    commander:[null,null,'No army effect.']},
+};
+// "Most effective against", as approved in the owner's item tracker (2026-12-11).
+const AGAINST={'power-stone':'high-health tanks','space-stone':'flanking armies and ambushers','mind-stone':'brutes with no mental defence',
+  'reality-stone':'armour, shields and wards','time-stone':'teams that rely on one knockout blow','soul-stone':'long fights with many knockouts',
+  'ten-rings':'long fights of many small blows','pym-particles':'single heavy hitters','one-ring':'fighters who must aim','mithril-coat':'blades, spears and poison',
+  'sting':'orcs and great spiders','darksaber':'teams of weaker heroes','beskar-armor':'lightsabers, blasters, energy weapons and fire','elder-wand':'anyone',
+  'sword-of-gryffindor':'tough opponents','felix-felicis':'teams that strike fast early','helmet-of-fate':'magic users','kryptonite':'Kryptonians',
+  'super-star':'teams that open with their biggest blows','chaos-emerald':'opponents who drag the fight out','energy-sword':'teams of many heroes',
+  'green-destiny':'heavy hitters and weapon users','spinach':'opponents who wound but do not finish','green-lantern-ring':'opponents who chip away slowly',
+  'silmaril':'sorcerers and cosmic powers','evenstar':'slow, grinding fights','super-soldier-serum':'anyone','heart-shaped-herb':'blades, fists and guns',
+  'palantir':'fighters who must aim, and armies with a strong fighting style','super-mushroom':'opponents who deal damage in small amounts',
+  'poison-mushroom':'the other team\'s strongest front-line hero','pandoras-box':'opponents it can beat before the evils take their toll',
+  'mjolnir':'a single heavy hitter','infinity-gauntlet':'everything','lightsaber':'gadget users and blaster fire','noisy-cricket':'tough opponents',
+  'aku-aku-mask':'opponents who open with their biggest blow'};
+const DURATION_TEXT={permanent:'Lasts the whole battle',cost:'Lasts the whole battle, at a cost',single:'Single use',role:'Lasts the whole battle, job by position',charges:'A few charges'};
+const BEST_MULT=1.5,LESS_MULT=.4,OTHERS_MULT=.5;
+// The army numbers in ROLE_RULES are relative sizes; this turns them into shares of the army's blows and losses.
+const ARMY_SCALE=2.5;
+const users=()=>root?.DA_ITEM_USERS||(typeof require==='function'?(()=>{try{return require('./item-users.js');}catch{return null;}})():null);
+// Which job a hero in this position does with an item.
+const roleOf=pos=>pos?.coach||pos?.id==='cmd'?'commander':pos?.tank?'tank':'damage';
+// How well this hero fits the item: 'best', 'less' or ''. Buckets only; never a list of characters.
+function fitOf(item,cand){
+  const rule=ROLE_RULES[item?.id],U=users();
+  if(!rule||!U||!cand)return '';
+  if((rule.less||[]).some(b=>U.inBucket(cand,b)))return 'less';
+  if((rule.best||[]).some(b=>U.inBucket(cand,b)))return 'best';
+  return rule.half?'half':'';
+}
+// The bucket that decided the fit, for the card's plain-language line.
+function fitBucket(item,cand,fit){
+  const rule=ROLE_RULES[item?.id],U=users();
+  if(!rule||!U||(fit!=='best'&&fit!=='less'))return '';
+  return (rule[fit]||[]).find(b=>U.inBucket(cand,b))||'';
+}
+// Bigger or smaller by fit. Costs (drain, recoil, the snap's price) and counts are never scaled.
+function scaled(effect,m,extraUse){
+  if(m===1)return effect;
+  const out={};
+  for(const [k,v] of Object.entries(effect)){
+    if(k==='drain'||!v||typeof v!=='object'){out[k]=v;continue;}
+    const c={...v};
+    // The snap takes half whoever wears it; a giant or a cosmic being only survives the burn better.
+    if(k==='snap'){if(m>1)c.cost=c.cost/m;out[k]=c;continue;}
+    // A best user of a one-moment item gets a second moment, not a bigger one.
+    if(extraUse&&m>1&&(typeof c.uses==='number'||k==='save')){c.uses=(c.uses||1)+1;out[k]=c;continue;}
+    for(const f of ['share','step','cap'])if(typeof c[f]==='number')c[f]*=m;
+    if(k==='regen'&&typeof c.rate==='number')c.rate*=m;
+    if(k==='ward'&&typeof c.recharge==='number')c.recharge*=m;
+    out[k]=c;
+  }
+  return out;
+}
+// What an item does for one hero in one position: {role, effect, text, army, fit}.
+function jobFor(item,pos,cand){
+  const rule=ROLE_RULES[item?.id],role=roleOf(pos);
+  if(!item)return null;
+  if(!rule)return {role,effect:item.effect,text:item.effectText,army:null,fit:''};
+  const entry=rule[role],fit=fitOf(item,cand),m=fit==='best'?BEST_MULT:fit==='less'?LESS_MULT:fit==='half'?OTHERS_MULT:1;
+  const base=role==='commander'?entry[0]||{}:entry[0]||item.effect;
+  return {role,effect:scaled(base,m,rule.bestUses),text:entry[entry.length-1],army:role==='commander'?entry[1]:null,fit:fit==='half'?'':fit,mult:m,
+    bucket:fitBucket(item,cand,fit),base:role!=='commander'&&!entry[0]};
+}
+// For the card: every job of an item, and who uses it best.
+function describe(item){
+  const rule=ROLE_RULES[item?.id],U=users();
+  if(!rule)return null;
+  const names=list=>(list||[]).map(b=>U?U.label(b):b);
+  return {duration:rule.duration,durationText:DURATION_TEXT[rule.duration],tank:rule.tank[1],damage:rule.damage[1],commander:rule.commander[2],
+    army:!!rule.commander[1],best:names(rule.best),less:names(rule.less),half:!!rule.half,against:AGAINST[item.id]||item.best};
+}
+// The army side of a Commander's item, read by army-beta/battle.js when the battle starts. Returns one
+// entry per side: what that side's army enjoys and what an enemy item has done to it. An item used on
+// the enemy Commander (the Poison Mushroom) lands on that Commander's own army. `forceIds` are the two
+// army ids, for the items that favour or hunt a particular army.
+function armyEffects(teams,forceIds=[]){
+  const blank=()=>({attack:0,defense:0,ranged:0,charge:1,opening:0,edge:0,storm:null,feared:null,unsupported:false,undoctrined:false,snapped:0,stats:null,sources:[]});
+  const mods=[blank(),blank()];
+  let any=false;
+  teams.forEach((team,side)=>{
+    if(team)delete team.itemArmy;
+    const d=team?.item,item=d&&get(d.id);
+    if(!item||d.hero==null)return;
+    const on=item.target==='enemy'?1-side:side,foe=1-side;
+    const row=(teams[on]?.rows||[]).find(r=>r.cand&&r.cand.id===d.hero);
+    if(!row||roleOf(row.pos)!=='commander')return;
+    const a=jobFor(item,row.pos,row.cand)?.army;
+    if(!a)return;
+    any=true;
+    const stats={added:0,prevented:0,uses:0,text:ROLE_RULES[item.id].commander[2]};
+    team.itemArmy=stats;
+    const mine=mods[side],theirs=mods[foe],K=ARMY_SCALE;
+    mine.stats=stats;mine.sources.push(item.name);
+    mine.attack+=K*((a.attack||0)+(a.versus&&a.versus.ids.includes(forceIds[foe])?a.versus.attack:0)+(a.bonusFor&&a.bonusFor.ids.includes(forceIds[side])?a.bonusFor.attack:0));
+    mine.defense+=K*((a.defense||0)+(a.bonusFor&&a.bonusFor.ids.includes(forceIds[side])?a.bonusFor.defense:0));
+    mine.ranged+=K*(a.ranged||0);
+    if(a.charge)mine.charge=a.charge;
+    if(a.opening)mine.opening=a.opening;
+    if(a.kills)mine.storm={...a.kills,stats};
+    if(a.fear)theirs.feared={...a.fear,left:a.fear.strikes,stats};
+    if(a.noSupport){theirs.unsupported=true;theirs.by=stats;}
+    if(a.noDoctrine){theirs.undoctrined=true;theirs.by=stats;}
+    if(a.commandCut){theirs.edge-=a.commandCut;stats.uses++;}
+    if(a.snap){theirs.snapped=a.snap;theirs.snapBy=stats;}
+  });
+  return any?mods:null;
+}
+
+const DEFENSIVE=['armor','ward','save','evade','block','nullify','alert','harden','repel','parry','brace','disarm','shock','aegis'];
+// The CPU plays by the same rules: one roll, one drafted hero of its own, or decline. It weighs every
+// hero it could give the item to by the job the item would do there and by how well the hero fits it,
+// and declines only an item that can do nothing in this fight.
+function cpuEquip(itemId,rows,enemyRoster,options={}){
   const item=get(itemId);
   if(!item)return {id:itemId??null,hero:null};
   // An item used on the other team goes on their first front-line hero.
   if(item.target==='enemy'){const foe=candidatesOf(enemyRoster)[0];return {id:item.id,hero:foe?foe.id:null};}
-  const versus=item.effect.strike?.versus;
-  if(versus&&Object.keys(item.effect).length===1&&!candidatesOf(enemyRoster).some(c=>versus.includes(c.id)))return {id:item.id,hero:null};
-  const active=rows.filter(r=>r.cand&&!r.pos?.coach&&!r.pos?.bench);
-  const protective=!item.effect.strike&&!item.effect.lifesteal&&DEFENSIVE.some(k=>item.effect[k]);
-  const order=(a,b)=>(Number(b.fit)||0)-(Number(a.fit)||0)||String(a.cand.id).localeCompare(String(b.cand.id));
-  const front=active.filter(r=>r.pos?.tank).sort(order),back=active.filter(r=>!r.pos?.tank).sort(order);
-  const pick=(protective?front[0]||back[0]:back[0]||front[0])||null;
+  const foes=candidatesOf(enemyRoster);
+  const useless=e=>{const keys=Object.keys(e||{});if(!keys.length)return true;
+    return keys.every(k=>(k==='strike'||k==='repel'||k==='bane')&&e[k].versus&&!foes.some(c=>e[k].versus.includes(c.id)));};
+  const order=(a,b)=>b.score-a.score||(Number(b.row.fit)||0)-(Number(a.row.fit)||0)||String(a.row.cand.id).localeCompare(String(b.row.cand.id));
+  const scored=rows.filter(r=>r.cand&&!r.pos?.bench).map(row=>{
+    const job=jobFor(item,row.pos,row.cand);
+    if(job.role==='commander')return {row,score:job.army&&options.army?1.4:useless(job.effect)?0:.2};
+    if(useless(job.effect))return {row,score:0};
+    const protective=Object.keys(job.effect).every(k=>DEFENSIVE.includes(k)||k==='regen'||k==='vigor'||k==='drain');
+    // A shield belongs at the front, a weapon with the damage dealers.
+    return {row,score:(job.mult||1)*(protective===(job.role==='tank')?1.3:1)};
+  }).sort(order);
+  const pick=scored[0]&&scored[0].score>0?scored[0].row:null;
   return {id:item.id,hero:pick?pick.cand.id:null};
 }
 
@@ -441,6 +715,7 @@ function attach(teams,fighters,log){
   const decisions=teams.map(team=>team?.item||null);
   if(!decisions.some(Boolean))return null;
   const rosters=teams.map(team=>(team?.rows||[]).filter(r=>r.cand).map(r=>r.cand));
+  const rowOf=(side,id)=>(teams[side]?.rows||[]).find(r=>r.cand&&r.cand.id===id)||null;
   // `carried`: a hero's own item. `cursed`: an item the other team used on them (they can have both).
   const records=[],carried=new Map(),cursed=new Map();
   decisions.forEach((decision,side)=>{
@@ -450,29 +725,53 @@ function attach(teams,fighters,log){
     const onEnemy=item?.target==='enemy',on=onEnemy?1-side:side;
     const why=illegal(decision,rosters[on]||[],rosters,others);
     const hero=(rosters[on]||[]).find(c=>c.id===decision.hero)||null;
+    const row=hero?rowOf(on,hero.id):null;
+    const job=item&&hero&&!why?jobFor(item,row?.pos,hero):null;
     const record={side,itemId:decision.id??null,name:item?.name||'',kind:item?.kind||'',universe:item?.universe||'',
       heroId:hero&&!why?hero.id:null,heroName:hero&&!why?hero.n:'',onEnemy,declined:decision.id!=null&&decision.hero==null,
-      exhausted:decision.id==null,void:why,effectText:item?.effectText||'',fought:false,triggers:0,firstRound:0,lastRound:0,
-      added:0,prevented:0,cost:0,healed:0,saved:0,timeline:[]};
+      exhausted:decision.id==null,void:why,effectText:job?.text||item?.effectText||'',role:job?.role||'',fit:job?.fit||'',
+      duration:ROLE_RULES[item?.id]?.duration||'',army:job?.army?(teams[side].itemArmy||null):null,
+      fought:false,triggers:0,firstRound:0,lastRound:0,added:0,prevented:0,cost:0,healed:0,saved:0,timeline:[]};
     records.push(record);
-    if(item&&hero&&!why)(onEnemy?cursed:carried).set(on+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,wardMax:0,saved:false,from:0,seen:new Set(),logged:0,ramped:0,kos:0,met:new Set(),burstLeft:0,burstUsed:false});
+    // A Commander's item works through the army from the first moment, long before any last stand.
+    if(record.army)log({round:0,type:'item',side:on,fighter:hero.id,item:item.id,name:item.name,effect:'army',amount:0,say:job.text,...(onEnemy?{onEnemy:true}:{})});
+    if(job)(onEnemy?cursed:carried).set(on+'|'+hero.id,{item,record,effect:job.effect,f:null,hits:0,taken:0,ward:null,wardMax:0,saved:0,from:0,seen:new Set(),logged:0,
+      plain:!!users()?.inBucket(hero,'nosignature'),ramped:0,kos:0,met:new Set(),faced:new Set(),burstLeft:0,burstUsed:false,used:{},charges:0,braceLeft:0,inherited:0,lastRound:-1});
   });
   const gearOf=f=>f?carried.get(f.side+'|'+f.id)||null:null;
   const curseOf=f=>f?cursed.get(f.side+'|'+f.id)||null:null;
   const hindered=new Map(); // side|id -> {stun, sunder} left on a fighter by an opponent's item
+  const candOf=f=>(rosters[f.side]||[]).find(c=>c.id===f.id)||null;
+  const resists=(f,buckets)=>{const U=users(),c=candOf(f);return !!(U&&c&&buckets.some(b=>U.inBucket(c,b)));};
+  const standing=side=>fighters[side].filter(x=>x.hp>0&&!String(x.id).startsWith('army-resistance:'));
+  // Items whose protection reaches teammates: the holder must be in the fight and on their feet.
+  const coverFor=target=>[...carried.values()].filter(g=>g.f&&g.f!==target&&g.f.side===target.side&&g.f.hp>0);
+  const covers=(scope,g,target)=>scope==='team'||(scope==='tanks'&&target.tank&&g.f.tank);
   function note(g,f,round,effect,amount,extra){
     const r=g.record;
     r.triggers++;if(!r.firstRound)r.firstRound=round;r.lastRound=round;
     if(r.timeline.length<12)r.timeline.push({round,effect,amount});
     // The replay animates every trigger (up to a cap per item); totals are in the report.
-    if(!g.seen.has(effect)||g.logged<60){g.seen.add(effect);g.logged++;log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...(g.record.onEnemy?{onEnemy:true}:{}),...extra});}
+    const key=effect+'|'+(extra?.say||'');
+    if(!g.seen.has(key)||g.logged<60){g.seen.add(key);g.logged++;log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...(g.record.onEnemy?{onEnemy:true}:{}),...extra});}
+  }
+  // Harm an item deals outside a blow (a shockwave, the snap, a counter-cut). It never knocks anyone out.
+  function scorch(g,victim,amount){
+    const lost=Math.max(0,Math.min(victim.hp-1,Math.round(amount)));
+    if(lost>0){victim.hp-=lost;g.record.added+=lost;}
+    return lost;
+  }
+  function blast(g,f,round,share,say,ofHolder){
+    let total=0;
+    for(const foe of standing(1-f.side))total+=scorch(g,foe,(ofHolder?f.maxHp:foe.maxHp)*share);
+    note(g,f,Math.max(1,round),'burst',total,{say});
   }
   function join(f,round=0){
     const c=curseOf(f);
     if(c&&!c.record.fought){
-      c.record.fought=true;
+      c.record.fought=true;c.f=f;
       log({round,type:'item',side:f.side,fighter:f.id,item:c.item.id,name:c.item.name,effect:'equip',amount:0,hp:f.hp,onEnemy:true});
-      const sap=c.item.effect.sap;
+      const sap=c.effect.sap;
       if(sap&&f.hp>1){
         const lost=Math.min(f.hp-1,Math.max(1,Math.round(f.maxHp*sap.share)));
         f.maxHp=Math.max(1,f.maxHp-lost);f.hp-=lost;c.record.sapped=(c.record.sapped||0)+lost;note(c,f,Math.max(1,round),'sap',lost);
@@ -480,22 +779,29 @@ function attach(teams,fighters,log){
     }
     const g=gearOf(f);
     if(!g||g.record.fought)return;
-    g.record.fought=true;
+    g.record.fought=true;g.f=f;
     // Round limits count from the round the holder enters, so a late Commander or Reinforcement still gets them.
     g.from=Math.max(0,round-1);
-    const vigor=g.item.effect.vigor;
+    const e=g.effect;
     let grown=0;
-    if(vigor){grown=Math.max(1,Math.round(f.maxHp*vigor.share));f.maxHp+=grown;f.hp+=grown;g.record.healed+=grown;}
-    if(g.item.effect.ward)g.ward=g.wardMax=Math.round(f.maxHp*g.item.effect.ward.share);
+    if(e.vigor){grown=Math.max(1,Math.round(f.maxHp*e.vigor.share));f.maxHp+=grown;f.hp+=grown;g.record.healed+=grown;}
+    if(e.ward)g.ward=g.wardMax=Math.round(f.maxHp*e.ward.share);
+    if(e.block)g.charges=e.block.charges;
     log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0,hp:f.hp});
     if(grown)note(g,f,Math.max(1,round),'vigor',grown);
+    // The snap: every enemy in the fight loses a share of the health they have, and the wearer pays for it.
+    if(e.snap){
+      if(e.snap.share>0){let total=0;for(const foe of standing(1-f.side))total+=scorch(g,foe,foe.hp*e.snap.share);note(g,f,Math.max(1,round),'burst',total,{say:'snaps: every enemy is hurt'});}
+      if(f.hp>1){const price=Math.min(f.hp-1,Math.round(f.hp*e.snap.cost));f.hp-=price;g.record.cost+=price;note(g,f,Math.max(1,round),'drain',price,{say:'burns its wearer'});}
+    }
   }
   for(const team of fighters)for(const f of team)join(f,0);
   // Start of a round: what the item costs its holder.
   function round(n){
     for(const team of fighters)for(const f of team){
-      const g=gearOf(f),drain=g?.item.effect.drain,regen=g?.item.effect.regen;
-      const recharge=g?.item.effect.ward?.recharge;
+      const g=gearOf(f);
+      if(!g)continue;
+      const drain=g.effect.drain,regen=g.effect.regen,recharge=g.effect.ward?.recharge;
       if(recharge&&f.hp>0&&g.record.fought&&g.ward<g.wardMax)g.ward=Math.min(g.wardMax,g.ward+Math.max(1,Math.round(f.maxHp*recharge)));
       if(regen&&f.hp>0&&f.hp<f.maxHp){const back=Math.min(f.maxHp-f.hp,Math.max(1,Math.round(f.maxHp*regen.rate)));f.hp+=back;g.record.healed+=back;note(g,f,n,'regen',back);}
       if(!drain||f.hp<=1||n<drain.from)continue;
@@ -503,33 +809,85 @@ function attach(teams,fighters,log){
       f.hp-=amount;g.record.cost+=amount;note(g,f,n,'drain',amount);
     }
   }
+  // One guard's share of a blow. `own` is the target's own item; a teammate's item only lends what reaches them.
+  function guard(g,own,f,target,incoming,ctx){
+    const e=g.effect,holder=g.f,who={attacker:f.id};
+    const lend=p=>own||(p&&p.scope&&covers(p.scope,g,target))||(p&&p.others&&p.scope&&covers(p.scope,g,target));
+    const take=(amount,effect,say)=>{const cut=Math.min(incoming-1,Math.round(amount));if(cut>0){incoming-=cut;g.record.prevented+=cut;note(g,own?target:holder,ctx.round,effect,cut,{...who,...(say?{say}:{})});}return cut;};
+    const sinceIn=ctx.round-g.from;
+    if(e.aegis&&sinceIn<=e.aegis.rounds&&incoming>1)take(incoming-1,'ward','shields the whole team');
+    if(incoming<=1)return incoming;
+    const n=e.nullify;
+    if(n&&lend(n.scope?n:null)&&(g.used.nullify||0)<n.uses&&(!n.on||ctx.signature)&&(!n.min||incoming>=target.maxHp*n.min)&&!(n.resist&&resists(f,n.resist))){
+      g.used.nullify=(g.used.nullify||0)+1;
+      const stopped=take(incoming-1,'evade',n.turn?'turns the blow on the attacker\'s own side':n.on?'unmakes the blow':'stops the blow');
+      if(n.turn){const mate=standing(f.side).filter(x=>x!==f).sort((a,b)=>b.hp-a.hp)[0];if(mate)scorch(g,mate,stopped);}
+    }
+    if(incoming<=1)return incoming;
+    if(e.block&&lend(e.block)&&g.charges>0){g.charges--;take(incoming-1,'ward','takes the blow');}
+    if(incoming<=1||!own&&!e.ward?.scope&&!e.armor?.scope)return incoming;
+    if(own){
+      g.taken++;
+      const aimed=!(ctx.signature&&UNAIMED.includes(ctx.domain));
+      if(e.evade&&g.taken%e.evade.every===0&&(!e.evade.untilRound||sinceIn<=e.evade.untilRound)&&(!e.evade.aimedOnly||aimed))take(incoming-1,'evade');
+      const key=f.side+'|'+f.id,fresh=!g.faced.has(f.id);
+      g.faced.add(f.id);
+      if(e.alert&&fresh&&incoming>1)take(incoming*e.alert.share,'armor','was ready for the blow');
+      if(e.riposte&&fresh){const back=scorch(g,f,incoming*e.riposte.share);if(back)note(g,target,ctx.round,'strike',back,{target:f.id,say:'cuts back at the attacker'});}
+      if(e.repel&&e.repel.versus.includes(f.id)&&incoming>1)take(incoming*e.repel.share,'armor','weakens the blow');
+      if(e.parry&&g.taken%e.parry.every===0&&incoming>1)take(incoming*e.parry.share,'armor','knocks the attacker back');
+      if(e.harden&&incoming>1){const share=Math.min(e.harden.cap,e.harden.step*(g.taken-1));if(share>0)take(incoming*share,'armor','has hardened');}
+      if(e.brace){
+        if(!g.used.brace&&target.hp<=target.maxHp*e.brace.below){g.used.brace=1;g.braceLeft=e.brace.blows;note(g,target,ctx.round,'burst',0,{say:'makes them immovable'});}
+        if(g.braceLeft>0&&incoming>1){g.braceLeft--;take(incoming*e.brace.share,'armor','holds firm');}
+      }
+      if(e.disarm){const h=hindered.get(key)||{};const next=Math.min(e.disarm.cap,(h.sunder?.share||0)+e.disarm.step);if(!h.sunder||next>h.sunder.share)note(g,target,ctx.round,'sunder',0,{target:f.id});h.sunder={share:Math.max(next,h.sunder?.share||0),by:g};hindered.set(key,h);}
+      if(e.shock&&g.taken%e.shock.every===0){const h=hindered.get(key)||{};h.stun={share:e.shock.share,by:g};hindered.set(key,h);note(g,target,ctx.round,'stun',0,{target:f.id});}
+    }
+    if(e.armor&&lend(e.armor)&&(e.armor.all||e.armor.against.includes(ctx.domain))&&incoming>1){
+      const native=e.armor.nativeMax?Math.max(Number(target.armorPhysicalGuard)||0,Number(target.wornArmor)||0):0;
+      take(incoming*Math.max(0,e.armor.share-native),'armor');
+    }
+    if(e.ward&&lend(e.ward)&&g.ward>0&&(!e.ward.untilRound||sinceIn<=e.ward.untilRound)&&incoming>1){
+      const caught=Math.min(g.ward,incoming-1);
+      g.ward-=caught;take(caught,'ward',own?'':'covers a teammate');
+      if(e.ward.thorns&&own){const back=scorch(g,f,f.maxHp*e.ward.thorns);if(back)note(g,target,ctx.round,'strike',back,{target:f.id,say:'bounces the attacker off'});}
+    }
+    return incoming;
+  }
   // A blow has landed and its damage is settled; the items of both parties adjust it.
   function strike(f,target,incoming,ctx){
     // A blow the army layer stopped outright (a guarded Commander) never reaches the hero or the item.
     if(ctx.finisher||incoming<=0)return incoming;
     const a=gearOf(f),t=gearOf(target),w=curseOf(f);
-    if(w?.item.effect.weaken&&incoming>1){
-      const less=Math.min(incoming-1,Math.max(1,Math.round(incoming*w.item.effect.weaken.share)));
+    if(w?.effect.weaken&&incoming>1){
+      const less=Math.min(incoming-1,Math.max(1,Math.round(incoming*w.effect.weaken.share)));
       incoming-=less;w.record.prevented+=less;note(w,f,ctx.round,'weaken',less,{target:target.id});
     }
-    // What an opponent's item has done to this attacker: Mjolnir's stun (one blow), Green Destiny's sundering (lasting).
+    // What an opponent's item has done to this attacker: a stun (one blow) or sundering (lasting).
     const hurt=hindered.get(f.side+'|'+f.id);
     if(hurt&&incoming>1){
       if(hurt.stun){const less=Math.min(incoming-1,Math.round(incoming*hurt.stun.share));incoming-=less;hurt.stun.by.record.prevented+=less;hurt.stun=null;}
       if(hurt.sunder&&incoming>1){const less=Math.min(incoming-1,Math.round(incoming*hurt.sunder.share));incoming-=less;hurt.sunder.by.record.prevented+=less;}
     }
+    let pierce=false;
     if(a){
       a.hits++;
-      const e=a.item.effect,s=e.strike;
+      const e=a.effect,s=e.strike;
       let share=0,twist='';
-      if(s&&a.hits%(s.every||1)===0&&(s.on!=='standard'||!ctx.signature)&&(s.on!=='signature'||ctx.signature)&&(!s.versus||s.versus.includes(target.id))){
+      const firstThisRound=a.lastRound!==ctx.round;a.lastRound=ctx.round;
+      if(s&&a.hits%(s.every||1)===0&&(s.on!=='standard'||!ctx.signature)&&(s.on!=='signature'||ctx.signature||(s.orFirst&&a.plain))&&(!s.versus||s.versus.includes(target.id))
+        &&(!s.uses||(a.used.strike||0)<s.uses)&&(!s.untilRound||ctx.round-a.from<=s.untilRound)&&(!s.perRound||firstThisRound)){
         share=s.share;
+        if(s.uses){a.used.strike=(a.used.strike||0)+1;twist='once';}
+        if(s.pierce)pierce=true;
         // Sword of Gryffindor: grows with each blow it lands. Darksaber: grows with each knockout.
         if(s.ramp){share=Math.min(s.ramp.cap,s.share+s.ramp.step*a.ramped);a.ramped++;}
         // Chaos Emerald: builds with every round its holder has been in the fight.
         if(s.tempo)share=Math.min(s.tempo.cap,s.share+s.tempo.step*Math.max(0,ctx.round-a.from-1));
       }
       if(share&&e.trophy&&a.kos){share+=Math.min(e.trophy.cap,e.trophy.step*a.kos);twist='trophy';}
+      if(e.inherit&&a.inherited)share+=e.inherit.share*a.inherited;
       if(e.bane&&e.bane.versus.includes(target.id)){share+=e.bane.share;twist='bane';}
       if(e.lunge&&!a.met.has(target.id)){a.met.add(target.id);share+=e.lunge.share;twist='lunge';}
       if(e.burst){
@@ -545,42 +903,52 @@ function attach(teams,fighters,log){
       if(e.stun&&a.hits%e.stun.every===0){const h=hindered.get(key)||{};h.stun={share:e.stun.share,by:a};hindered.set(key,h);note(a,f,ctx.round,'stun',0,{target:target.id});}
       if(e.sunder&&!ctx.signature){const h=hindered.get(key)||{};const next=Math.min(e.sunder.cap,(h.sunder?.share||0)+e.sunder.step);if(!h.sunder||next>h.sunder.share)note(a,f,ctx.round,'sunder',0,{target:target.id});h.sunder={share:next,by:a};hindered.set(key,h);}
     }
-    if(t){
-      t.taken++;
-      const e=t.item.effect;
-      const aimed=!(ctx.signature&&UNAIMED.includes(ctx.domain));
-      if(e.evade&&t.taken%e.evade.every===0&&(!e.evade.untilRound||ctx.round-t.from<=e.evade.untilRound)&&(!e.evade.aimedOnly||aimed)&&incoming>1){
-        const avoided=incoming-1;incoming=1;t.record.prevented+=avoided;note(t,target,ctx.round,'evade',avoided,{attacker:f.id});
-      }
-      if(e.armor&&e.armor.against.includes(ctx.domain)&&incoming>1){
-        const native=e.armor.nativeMax?Math.max(Number(target.armorPhysicalGuard)||0,Number(target.wornArmor)||0):0;
-        const turned=Math.min(incoming-1,Math.round(incoming*Math.max(0,e.armor.share-native)));
-        if(turned>0){incoming-=turned;t.record.prevented+=turned;note(t,target,ctx.round,'armor',turned,{attacker:f.id});}
-      }
-      if(e.ward&&t.ward>0&&(!e.ward.untilRound||ctx.round-t.from<=e.ward.untilRound)&&incoming>1){
-        const caught=Math.min(t.ward,incoming-1);
-        t.ward-=caught;incoming-=caught;t.record.prevented+=caught;note(t,target,ctx.round,'ward',caught,{attacker:f.id});
-      }
-    }
+    // The Reality Stone's one blow cannot be softened by any item.
+    if(pierce)return incoming;
+    if(t)incoming=guard(t,true,f,target,incoming,ctx);
+    for(const g of coverFor(target))if(incoming>1)incoming=guard(g,false,f,target,incoming,ctx);
     return incoming;
   }
-  // After the damage is taken: what the attacker's item gives back, and the one rescue.
+  // After the damage is taken: what the attacker's item gives back, and the rescues.
   function settle(f,target,dealt,ctx){
     const a=gearOf(f),t=gearOf(target);
-    const steal=a?.item.effect.lifesteal;
+    const steal=a?.effect.lifesteal;
     if(steal&&dealt>0&&f.hp>0&&f.hp<f.maxHp){
       const back=Math.min(f.maxHp-f.hp,Math.max(1,Math.round(dealt*steal.share)));
       f.hp+=back;a.record.healed+=back;note(a,f,ctx.round,'lifesteal',back,{target:target.id});
     }
-    const save=t?.item.effect.save;
-    if(save&&!t.saved&&target.hp===0&&!ctx.finisher){
-      t.saved=true;target.hp=Math.max(1,Math.round(target.maxHp*save.share));
-      t.record.saved=target.hp;note(t,target,ctx.round,'save',target.hp,{attacker:f.id});
+    // The Power Stone on a tank: the first time its holder is driven below half, everything nearby pays.
+    const nova=t?.effect.nova;
+    if(nova&&!t.used.nova&&target.hp>0&&target.hp<=target.maxHp*nova.below){t.used.nova=1;blast(t,target,ctx.round,nova.share,'bursts in a shockwave',true);}
+    if(target.hp===0&&!ctx.finisher){
+      // One rescue: the target's own item first, then a teammate's item that reaches them.
+      const rescuers=[t&&t.effect.save&&!t.effect.save.others?t:null,...coverFor(target).filter(g=>g.effect.save?.scope&&covers(g.effect.save.scope,g,target))].filter(g=>g&&g.saved<(g.effect.save.uses||1));
+      const g=rescuers[0];
+      if(g){
+        g.saved++;target.hp=Math.max(1,Math.round(target.maxHp*g.effect.save.share));
+        g.record.saved=target.hp;note(g,target,ctx.round,'save',target.hp,{attacker:f.id});
+      }
     }
-    if(a?.item.effect.trophy&&target.hp===0&&dealt>0){a.kos++;note(a,f,ctx.round,'trophy',0,{target:target.id});}
+    if(target.hp===0){
+      // Pandora's Box on a tank opens as its holder falls.
+      if(t?.effect.wrath&&!t.used.wrath){t.used.wrath=1;blast(t,target,ctx.round,t.effect.wrath.share,'opens as its holder falls');}
+      // The Soul Stone on a tank: a fallen teammate's strength passes to the holder.
+      for(const g of coverFor(target)){
+        const inh=g.effect.inherit;
+        if(!inh||g.inherited>=inh.cap)continue;
+        g.inherited++;
+        const more=Math.max(1,Math.round(g.f.maxHp*inh.share));g.f.maxHp+=more;g.f.hp+=more;g.record.healed+=more;
+        note(g,g.f,ctx.round,'vigor',more,{say:'takes on a fallen teammate\'s strength'});
+      }
+      if(a&&dealt>0){
+        if(a.effect.trophy){a.kos++;note(a,f,ctx.round,'trophy',0,{target:target.id});}
+        const feast=a.effect.feast;
+        if(feast&&(a.used.feast||0)<feast.uses&&f.hp>0&&f.hp<f.maxHp){a.used.feast=(a.used.feast||0)+1;const back=f.maxHp-f.hp;f.hp=f.maxHp;a.record.healed+=back;note(a,f,ctx.round,'lifesteal',back,{target:target.id,say:'restores them to full health'});}
+      }
+    }
   }
   const fighterReport=f=>{const g=gearOf(f);return g?{item:g.item.id,itemName:g.item.name}:{};};
-  return {join,round,strike,settle,fighterReport,report:()=>records.map(r=>({...r,timeline:r.timeline.slice()}))};
+  return {join,round,strike,settle,fighterReport,report:()=>records.map(r=>({...r,army:r.army?{...r.army}:null,timeline:r.timeline.slice()}))};
 }
 
 // Catalog self-check, used by the tests and safe to run in the page.
@@ -594,12 +962,17 @@ function validateCatalog(catalog=CATALOG){
     if(!item.evidence?.length||!item.evidence.every(e=>e.ref&&e.supports&&new URL(e.url).protocol==='https:'))throw new Error('Missing evidence: '+item.id);
     if(!item.effectText||!item.limits||!item.best||!item.intrinsic||!Object.keys(item.effect||{}).length)throw new Error('Missing effect, limits or intrinsic-gear note: '+item.id);
     if(!Array.isArray(item.artifacts))throw new Error('Missing artifact identities: '+item.id);
+    const rule=ROLE_RULES[item.id];
+    if(catalog===CATALOG){
+      if(!rule||!DURATION_TEXT[rule.duration])throw new Error('Missing role rules or duration: '+item.id);
+      for(const role of ['tank','damage','commander']){const entry=rule[role];if(!Array.isArray(entry)||typeof entry[entry.length-1]!=='string'||entry.length!==(role==='commander'?3:2))throw new Error('Missing '+role+' job: '+item.id);}
+    }
   }
   return true;
 }
 
-const VERSION='2026-12-11d';
-const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
+const VERSION='2026-12-11e';
+const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream,ROLE_RULES,roleOf,fitOf,jobFor,describe,armyEffects};
 if(root)root.DA_ITEMS=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

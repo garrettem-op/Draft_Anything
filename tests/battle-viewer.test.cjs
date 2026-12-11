@@ -241,7 +241,7 @@ test('Version 3 items reach the battle: each item floats by its holder, every ef
     }
     // the first time an effect shows it gets its own beat; repeats ride on the blow they belong to
     const firsts = new Set();
-    for (const e of mine) { const k = e.twist || e.effect; assert.equal(!!e.first, !firsts.has(k)); firsts.add(k); }
+    for (const e of mine) { const k = e.say || e.twist || e.effect; assert.equal(!!e.first, !firsts.has(k)); firsts.add(k); }
     if (mine.some(e => e.effect === 'vigor')) { assert.ok(holder.scales.at(-1)[1] > 1.1); grew++; }
     if (mine.some(e => e.effect === 'sap')) { assert.ok(holder.scales.at(-1)[1] < .9); shrank++; }
     assert.ok(tl.duration < 140, 'items do not stretch the battle');
