@@ -64,7 +64,7 @@
     if (!c) { box.innerHTML = '<p class="hero-preview-hint">Tap a character to see them, then lock in your pick.</p>'; return; }
     const info = box.dataset.infoAct ? '<button type="button" class="btn info-button" data-act="' + esc(box.dataset.infoAct) + '" data-cid="' + esc(c.id) + '" aria-label="Where is ' + esc(c.n) + ' from?" title="Character origin">&#9432;</button>' : '';
     box.innerHTML = hex(c, { cls: 'hero-stage', full: true, px: 240 }) +
-      '<span class="who"><small>' + (cid ? esc(box.dataset.slotName) : 'Currently at ' + esc(box.dataset.slotName)) + '</small><b>' + esc(c.n) + '</b><small>' + esc(c.t || '') + '</small></span>' +
+      '<span class="who"><small>' + (cid ? '' : 'Currently at ' + esc(box.dataset.slotName) + ' · ') + esc(typeof root.universeLabel === 'function' ? root.universeLabel(c.pool) : '') + '</small><b>' + esc(c.n) + '</b><small>' + esc(c.t || '') + '</small></span>' +
       '<span class="hero-preview-actions">' + info + (cid && !box.dataset.readOnly ? '<button type="button" class="btn primary hero-lock" data-act="' + esc(box.dataset.pickAct) + '" data-cid="' + esc(c.id) + '">Lock in</button>' : cid ? '' : '<span class="note">Selected</span>') + '</span>';
   }
   function sync() {

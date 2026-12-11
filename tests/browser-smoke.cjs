@@ -299,7 +299,10 @@ const server=http.createServer((req,res)=>{
   assert.ok(Math.abs(positionAfterPick-opening.before)<2,'Selecting a character reset the page position');
   // Selecting a filled field position pins its current character above the scrolling list.
   const chosen=await page.evaluate(()=>Object.values(S.campaign.roster)[0].n);
-  await page.locator('.field-wrap button[data-act="slot"].filled:not([disabled])').first().click();
+  // The lobby stays open after Lock in and moves to the next open slot; its team portraits switch slots.
+  assert.equal(await page.locator('.picker.open.lobby').count(),1,'The lobby should stay open for the next pick');
+  assert.notEqual(await page.evaluate(()=>S.campaign.selected),intended.slot,'Lock in should move on to the next open slot');
+  await page.locator('.picker.lobby .lobby-team.mine .lobby-slot[data-slot="'+intended.slot+'"]').click();
   assert.equal((await page.locator('.picker-current .who b').textContent()).trim(),chosen);
   await page.evaluate(()=>{document.getElementById('camp-plist').scrollTop=850;});
   assert.equal((await page.locator('.picker-current .who b').textContent()).trim(),chosen);
@@ -323,6 +326,7 @@ const server=http.createServer((req,res)=>{
   assert.ok(slots.length>=2,'Need at least two drafted characters for swapping');
   const from=await slots[0].getAttribute('data-slot'),to=await slots[1].getAttribute('data-slot');
   const beforeSwap=await page.evaluate(ids=>[S.campaign.roster[ids[0]].id,S.campaign.roster[ids[1]].id],[from,to]);
+  await slots[0].scrollIntoViewIfNeeded();await slots[1].scrollIntoViewIfNeeded();
   const a=await slots[0].boundingBox(),b=await slots[1].boundingBox();
   await page.mouse.move(a.x+a.width/2,a.y+a.height/2);
   await page.mouse.down();
