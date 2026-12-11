@@ -50,7 +50,7 @@
       cap.snaps = []; cap.tactics = []; cap.field = field; cap.armyStart = read();
       // How each army fights (its style and any armoured support), as the army module reports it.
       const rpt = army.report();
-      cap.style = rpt.doctrines ? { doctrines: rpt.doctrines.slice(), walkers: (rpt.walkers || []).slice() } : null;
+      cap.style = rpt.doctrines ? { doctrines: rpt.doctrines.slice(), walkers: (rpt.walkers || []).slice(), supports: (rpt.supports || []).map(x => x && { ...x }) } : null;
       return {
         ...army,
         strike: (...a) => { const v = army.strike(...a); cap.snaps.push(read()); const tc = army.tactic ? army.tactic() : null; cap.tactics.push(tc ? { ...tc } : null); return v; },
@@ -119,7 +119,8 @@
         commander: cmd ? cmd.cand.n : '',
         army: force ? { id: force.id, name: force.name, units: force.deployment.units,
           unitType: force.deployment.unitType || '', commanderMatch: !!cmd && cmd.cand.id === force.commanderId,
-          style: styleOf(app, cap.style && cap.style.doctrines[side]), walker: (cap.style && cap.style.walkers[side]) || null } : null,
+          style: styleOf(app, cap.style && cap.style.doctrines[side]), walker: (cap.style && cap.style.walkers[side]) || null,
+          support: (cap.style && cap.style.supports && cap.style.supports[side]) || null } : null,
         fighters, kos: combat.sides[side].kos, survivors: combat.sides[side].survivors,
         damage: combat.sides[side].damage,
       };

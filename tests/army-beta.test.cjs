@@ -127,7 +127,8 @@ test('every army has a fighting style, and the style shows up in how its exchang
   // Walkers need open ground: none in the pass, light ones in the forest, heavy ones on the open plain.
   assert.equal(walkerFor(force('imperial-stormtroopers'),field('Thermopylae')),null);
   assert.deepEqual([walkerFor(force('imperial-stormtroopers'),field('Endor forest moon')).name,walkerFor(force('imperial-stormtroopers'),field('Hoth')).name],['AT-ST walker','AT-AT walker']);
-  assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')),null);
+  assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')).name,'Snowspeeder');
+  assert.equal(walkerFor(force('rebel-troopers'),field('Endor forest moon')),null);
   const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
   const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r))");
   const seen=(a,b,fieldName)=>{
@@ -145,7 +146,7 @@ test('every army has a fighting style, and the style shows up in how its exchang
   assert.ok(pass['riposte:1']>0,'the phalanx cuts down attackers who strike it: '+JSON.stringify(pass));
   assert.ok(!pass['warded:0']&&!pass['riposte:0'],'a swarm has no shield line');
   const hoth=seen('imperial-stormtroopers','rebel-troopers','Hoth');
-  assert.ok(hoth['walker:0']>0&&!hoth['walker:1'],'walkers fire for the army that brings them: '+JSON.stringify(hoth));
+  assert.ok(hoth['walker:0']>hoth['walker:1'],'the Empire\'s walkers fire more than the Rebels\' snowspeeders: '+JSON.stringify(hoth));
   assert.ok(hoth['flank:1']>0&&!hoth['flank:0'],'the rebels flank: '+JSON.stringify(hoth));
   const narrow=seen('imperial-stormtroopers','rebel-troopers','Thermopylae');
   assert.ok(!narrow['walker:0'],'no walkers in close quarters');
@@ -181,4 +182,21 @@ test('the Commander cannot be hurt while any of his guard still stands', async()
     assert.ok(!result.sides.some(s=>s.fighters.some(f=>f.id.startsWith('army-resistance:'))),'no survivors stand-in fights');
   }
   assert.ok(guarded>5&&exposed>0,'fixture must reach guarded and unguarded Commanders: '+guarded+'/'+exposed);
+});
+
+test('support fits its source and its ground, and some armies have none', async()=>{
+  const {fields,forceIds}=await import('../army-beta/battle.mjs');
+  const {supportFor,SUPPORT}=globalThis.DA_ARMY_BATTLE;
+  const force=id=>require('../army-beta/profiles/'+id+'.json'),field=name=>fields.find(f=>f.name===name);
+  for(const id of Object.keys(SUPPORT)){assert.ok(forceIds.includes(id),id);for(const u of SUPPORT[id])assert.ok(u.name&&u.kind&&u.basis&&(u.kind==='shield'?u.ward>0:u.every>0&&u.kills>0),id+' '+u.name);}
+  for(const id of ['spartans-300-film','crazy-88','achaeans','last-alliance','putty-patrol','ultron-sentries','xerxes-infantry','rohirrim','pandoran-riders'])
+    for(const f of fields)assert.equal(supportFor(force(id),f),null,id+' has no support');
+  // A cave troll fights only in tight ground; machines and eagles need open ground.
+  assert.equal(supportFor(force('moria-orcs'),field('Thermopylae')).name,'Cave troll');
+  assert.equal(supportFor(force('moria-orcs'),field('Hoth')),null);
+  assert.equal(supportFor(force('host-of-valinor'),field('Thermopylae')),null);
+  assert.equal(supportFor(force('host-of-valinor'),field('Hoth')).kind,'air');
+  assert.equal(supportFor(force('gungan-grand-army'),field('Thermopylae')),null);
+  assert.equal(supportFor(force('gungan-grand-army'),field('Aiur')).kind,'shield');
+  assert.equal(supportFor(force('zergling-brood'),field('Thermopylae')).name,'Baneling');
 });

@@ -22,12 +22,11 @@ const fields = [
 //   volley   multiplier on ranged fire and its price in a melee exchange
 //   surround extra frontage the army can bring to bear, and its edge while it outnumbers the company it attacks
 //   charge   multiplier on each company's first contact
-//   walkers  armoured support that joins on open ground only (never in close quarters)
 const DOCTRINES = Object.freeze({
   phalanx:   {id:'phalanx',   name:'Phalanx',          ward:0.30, riposte:0.22, screen:0.25, summary:'Holds a shield line: wards off enemy troops and cuts down those who strike it.'},
   bodyguard: {id:'bodyguard', name:'Bodyguards',       ward:0.12, riposte:0.14, screen:0.38, summary:'Each fighter shields one hero and punishes whoever gets close.'},
   guerrilla: {id:'guerrilla', name:'Flankers',         flank:0.40, flankGain:1.6, flankMiss:0.8, evade:0.12, summary:'Unpredictable: strikes from the flanks and never stands still.'},
-  armour:    {id:'armour',    name:'Walker support',   aim:0.82, walkers:true, summary:'Poor aim, but armoured walkers join the line on open ground.'},
+  armour:    {id:'armour',    name:'Walker support',   aim:0.82, summary:'Poor aim, but armoured walkers join the line on open ground.'},
   swarm:     {id:'swarm',     name:'Swarm',            surround:1.5, summary:'Floods the field and overwhelms a smaller company.'},
   charge:    {id:'charge',    name:'Shock charge',     charge:1.8, after:0.95, summary:'Each company hits hardest on first contact.'},
   gunline:   {id:'gunline',   name:'Firing line',      volley:1.18, melee:0.85, summary:'Disciplined ranged volleys; weaker when the fight closes in.'},
@@ -41,20 +40,37 @@ const ARMY_DOCTRINE = Object.freeze({
   'rohirrim':'charge', 'pandoran-riders':'charge', 'protoss-zealots':'charge', 'xerxes-infantry':'charge',
   'raynors-raiders':'gunline', 'chitauri':'gunline', 'gungan-grand-army':'gunline',
 });
-// Armoured support by army: what joins on open ground. First Order troopers are trained shots; the rest are not.
-const WALKERS = Object.freeze({
-  'imperial-stormtroopers':{heavy:'AT-AT walker', light:'AT-ST walker'},
-  'first-order':{heavy:'AT-M6 walker', light:'AT-ST walker', aim:1},
-  'trade-federation-b1':{heavy:'AAT battle tank', light:'AAT battle tank'},
+// Support that joins an army where its source has it. kind picks how it is drawn (walker, tank, air,
+// beast, burst, shield); `heavy` is a bigger machine or beast; minFrontage / maxFrontage say what ground
+// it needs (a narrow pass has no room for machines, a cave has none for a rampaging troll to miss).
+// Every piece but a shield adds `kills` troop casualties to the army's blow every `every`th exchange
+// while a quarter of the army still stands. Armies not listed here have none.
+const SUPPORT = Object.freeze({
+  'imperial-stormtroopers':[{kind:'walker',heavy:true,name:'AT-AT walker',minFrontage:12,minRange:0.8,every:2,kills:2,basis:'Hoth: AT-ATs lead the assault'},
+                            {kind:'walker',name:'AT-ST walker',minFrontage:12,every:2,kills:1,basis:'Endor: AT-STs patrol the forest'}],
+  'first-order':[{kind:'walker',heavy:true,name:'AT-M6 walker',minFrontage:12,minRange:0.8,every:2,kills:2,basis:'Crait: AT-M6 heavy walkers'},
+                 {kind:'walker',name:'AT-ST walker',minFrontage:12,every:2,kills:1,basis:'Sequel-era AT-STs'}],
+  'trade-federation-b1':[{kind:'tank',heavy:true,name:'AAT battle tank',minFrontage:12,every:2,kills:2,basis:'Naboo: AATs roll with the B1s'}],
+  'chitauri':[{kind:'air',name:'Chitauri chariot',minFrontage:12,every:3,kills:1,basis:'New York: chariots strafe the streets'}],
+  'gungan-grand-army':[{kind:'shield',name:'Shield generator',minFrontage:16,ward:0.25,basis:'Naboo: the great energy shield'}],
+  'zergling-brood':[{kind:'burst',name:'Baneling',every:3,kills:3,basis:'Zerg: banelings burst among infantry'}],
+  'protoss-zealots':[{kind:'walker',name:'Dragoon',minFrontage:12,every:3,kills:1,basis:'Protoss: dragoons back the zealots'}],
+  'raynors-raiders':[{kind:'tank',heavy:true,name:'Siege tank',minFrontage:16,every:3,kills:2,basis:'Terran: siege tanks hold the line'}],
+  'rebel-troopers':[{kind:'air',name:'Snowspeeder',minFrontage:24,every:3,kills:1,basis:'Hoth: snowspeeders harass the walkers'}],
+  'host-of-valinor':[{kind:'air',heavy:true,name:'Great Eagles',minFrontage:24,every:3,kills:2,basis:'War of Wrath: the eagles of Manwe fly with the host'}],
+  'angband-host':[{kind:'beast',name:'Wolf pack',minFrontage:12,every:3,kills:1,basis:'Silmarillion: wolves of Angband run with the orcs'}],
+  'morgul-host':[{kind:'beast',heavy:true,name:'Mordor trolls',every:4,kills:2,basis:'Siege of Gondor: trolls with the host'}],
+  'moria-orcs':[{kind:'beast',heavy:true,name:'Cave troll',maxFrontage:16,every:3,kills:2,basis:'Moria: the cave troll in the tomb chamber'}],
+  'dora-milaje':[{kind:'beast',heavy:true,name:'War rhinos',minFrontage:16,every:3,kills:2,basis:'Wakanda: the border tribe rides rhinos'}],
 });
 const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
-// Close-quarters ground (a narrow pass) has no room for walkers; very open ground brings the heavy ones.
-function walkerFor(force, field) {
-  const d=doctrineOf(force.id), kit=WALKERS[force.id];
-  if(!d?.walkers || !kit || field.frontage<12) return null;
-  const heavy=field.range>=0.8;
-  return {name:heavy?kit.heavy:kit.light, heavy, every:2, kills:heavy?2:1};
+// The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
+function supportFor(force, field) {
+  const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range;
+  const pick=(SUPPORT[force.id]||[]).find(ok);
+  return pick?{...pick}:null;
 }
+const walkerFor = supportFor;
 
 function validateForce(force) {
   validateRatings(force.ratings);
@@ -107,7 +123,7 @@ function startBattle(forces, teams, field, rng) {
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
   const doctrine=forces.map(f=>doctrineOf(f.id));
-  const walker=forces.map(f=>walkerFor(f,field));
+  const walker=forces.map(f=>supportFor(f,field));
   const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
   // What the last strike looked like, for the battle viewer. It changes nothing.
   let lastTactic=null;
@@ -138,7 +154,8 @@ function startBattle(forces, teams, field, rng) {
     // The attackers' style.
     let flanking=false;
     if(mine?.flank){flanking=rng()<mine.flank;hits*=flanking?mine.flankGain:mine.flankMiss;if(flanking)tactic.flank=true;}
-    if(mine?.aim&&ranged)hits*=WALKERS[force.id]?.aim??mine.aim;
+    // First Order troopers are trained shots, unlike the Empire's.
+    if(mine?.aim&&ranged)hits*=force.id==='first-order'?1:mine.aim;
     if(mine?.volley){hits*=ranged?mine.volley:mine.melee;if(ranged)tactic.volley=true;}
     if(mine?.surround&&company.units>defending.units&&defending.units>0)tactic.surround=true;
     if(mine?.charge){
@@ -161,8 +178,14 @@ function startBattle(forces, teams, field, rng) {
     if(unitLoss&&theirs?.evade)unitLoss-=Math.floor(unitLoss*theirs.evade);
     // Armoured support fires on every second exchange while a quarter of the army still stands.
     const support2=walker[side];
-    if(support2&&states[side].initial-states[side].casualties>=states[side].initial/4&&++walkerShots[side]%support2.every===0){
-      unitLoss+=support2.kills;tactic.walker=support2.name;tactic.heavy=support2.heavy;
+    if(support2?.kills&&states[side].initial-states[side].casualties>=states[side].initial/4&&++walkerShots[side]%support2.every===0){
+      unitLoss+=support2.kills;tactic.walker=support2.name;tactic.heavy=!!support2.heavy;tactic.supportKind=support2.kind;
+    }
+    // A shield generator turns aside part of the enemy's ranged fire on the troops it covers.
+    const cover=walker[other];
+    if(unitLoss&&cover?.ward&&ranged&&!isTroops(target)){
+      const turned=Math.floor(unitLoss*cover.ward);
+      if(turned){unitLoss-=turned;tactic.shielded=turned;tactic.supportKind='shield';tactic.shieldName=cover.name;}
     }
     // Only explicitly registered area moves reach the company as well as its hero.
     const area=domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
@@ -226,8 +249,8 @@ function startBattle(forces, teams, field, rng) {
     return {transfer};
   }
   return {strike,defeat,isTroops,tactic:()=>lastTactic,
-    report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null)})};
+    report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
 }
 
-root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,DOCTRINES};
+root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
 })(globalThis);
