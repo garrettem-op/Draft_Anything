@@ -207,3 +207,45 @@ test('army styles reach the replay: each side names its style, and staged tactic
   }
   assert.ok(staged > 20, 'tactics staged: ' + staged);
 });
+
+test('Version 3 items reach the battle: each item floats by its holder, every effect has an animation cue, and mushrooms change size', () => {
+  const art = require('../battle-viewer/item-art.js');
+  const catalog = app.run('DA_ITEMS.CATALOG.map(i=>({id:i.id,enemy:i.target===\'enemy\'}))');
+  // every item has its own drawing: no two share both a shape and a colour
+  const looks = new Set();
+  for (const item of catalog) {
+    const look = art.LOOK[item.id];
+    assert.ok(look && art.SHAPE[look[0]] && art.FRAME[look[0]], item.id + ' has a drawing');
+    assert.ok(!looks.has(look.join()), item.id + ' looks like no other item'); looks.add(look.join());
+    assert.match(art.svg(item.id), /^<svg xmlns/);
+  }
+  const seen = new Set();
+  let grew = 0, shrank = 0;
+  catalog.forEach((item, n) => {
+    const r = rosters(n + 40), other = catalog[(n + 11) % catalog.length];
+    const hero = (side, it) => Object.values(r[it.enemy ? 1 - side : side]).find(c => c && c.id).id;
+    const replay = record(env, { rosters: r, seed: n * 7 + 1, items: [{ id: item.id, hero: hero(0, item) }, { id: other.id, hero: hero(1, other) }] });
+    const tl = viewer.build(replay);
+    const mine = tl.events.filter(e => e.type === 'item' && e.item === item.id);
+    const equip = mine.find(e => e.effect === 'equip');
+    assert.ok(equip && equip.X, item.id + ' is shown being equipped');
+    const holder = equip.X, slot = item.enemy ? holder.curse : holder.item;
+    assert.equal(slot && slot.id, item.id, item.id + ' floats by ' + holder.name);
+    assert.equal(holder.side, item.enemy ? 1 : 0);
+    assert.deepEqual(slot.look, art.LOOK[item.id]);
+    assert.equal(slot.uses.length, mine.length - 1, 'the floating item pulses on every use');
+    for (const e of mine) {
+      seen.add(e.twist || e.effect);
+      if (e.first) assert.ok(viewer.describe(tl, e), item.id + ' ' + e.effect + ' is captioned the first time');
+      if (['strike', 'stun', 'sunder', 'lifesteal'].includes(e.effect)) assert.ok(e.Y && e.Y.side !== e.X.side, item.id + ' ' + e.effect + ' is aimed at an opponent');
+    }
+    // the first time an effect shows it gets its own beat; repeats ride on the blow they belong to
+    const firsts = new Set();
+    for (const e of mine) { const k = e.say || e.twist || e.effect; assert.equal(!!e.first, !firsts.has(k)); firsts.add(k); }
+    if (mine.some(e => e.effect === 'vigor')) { assert.ok(holder.scales.at(-1)[1] > 1.1); grew++; }
+    if (mine.some(e => e.effect === 'sap')) { assert.ok(holder.scales.at(-1)[1] < .9); shrank++; }
+    assert.ok(tl.duration < 140, 'items do not stretch the battle');
+  });
+  assert.ok(grew >= 2 && shrank >= 1, 'Super Mushroom and the serum grow their holder, the Poison Mushroom shrinks its target');
+  for (const kind of ['equip', 'strike', 'ward', 'armor', 'evade', 'drain', 'vigor', 'sap']) assert.ok(seen.has(kind), kind + ' was animated in these fights');
+});

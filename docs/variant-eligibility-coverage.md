@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 264 |
 | Forms with at least one reviewed decision | 105 |
-| Reviewed form decisions | 130 |
+| Reviewed form decisions | 137 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -43,7 +43,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
 | dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
 | dc:Superman → Superman Blue | electric | red |
-| games:Akuma → Oni Akuma | electric | teleport |
+| games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
 | games:Bowser → Fury Bowser | fire, giants | — |
 | games:Bowser → Giga Bowser | giants | — |
@@ -53,7 +53,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Charizard → Mega Charizard Y | fire, flight | — |
 | games:Jax → Revenant Jax | tech | — |
 | games:Ken Masters → Violent Ken | teleport | — |
-| games:Kitana → Kitana Kahn | — | mortal |
+| games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
 | games:Kitana → Revenant Kitana | — | mortal |
 | games:Link → Ancient Hero's Aspect Link | kids | — |
 | games:Luigi → Ice Luigi | ice | — |
@@ -69,7 +69,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
-| games:Shao Kahn → General Shao | red | mortal |
+| games:Shao Kahn → General Shao | red | mortal, teleport, healing |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |

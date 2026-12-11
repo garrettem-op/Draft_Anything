@@ -32,6 +32,8 @@
   const TACTIC_LABEL = { shielded: 'SHIELD HOLDS', guard: 'THE GUARD HOLDS', warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
+  const ART = (root && root.DA_ITEM_ART) || (typeof require === 'function' ? require('./item-art.js') : null);
+  const ITEM_FALLBACK = ['gem', '#f2c81e', '#8a5a12', '#fff0a8'];
 
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -71,13 +73,15 @@
         r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
         figure: f.look && AV ? AV.spec(f.look) : null,
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
-        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [],
+        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [], scales: [], item: null, curse: null,
       };
       fighters.push(o); byKey.set(o.key, o);
     }));
     const get = (side, id) => byKey.get(side + '|' + id) || null;
 
-    const n = replay.events.length || 1, step = clamp(45 / n, .14, .5);
+    const seenFx = new Set(), fxKey = e => e.side + '|' + e.fighter + '|' + e.item + '|' + (e.say || e.twist || e.effect);
+    const paced = replay.events.filter(e => e.type !== 'item' || e.effect === 'equip' || e.effect === 'army').length;
+    const n = paced || 1, step = clamp(45 / n, .14, .5);
     const events = [], rounds = [];
     let t = INTRO, lastRound = 0;
     // The engine logs a reserve's entry (and a fall-back) just before the knockout that causes it; show the knockout first.
@@ -96,6 +100,12 @@
       if (e.round !== lastRound) { rounds.push([e.t, e.round]); lastRound = e.round; }
       let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4 : e.type === 'reinforce' ? 2.6 : e.type === 'fall-back' ? 1.6
         : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
+      // Version 3 items: the first time an effect shows it gets a beat of its own; after that it plays over the blow it belongs to.
+      if (e.type === 'item') {
+        e.look = ART ? ART.look(e.item) : ITEM_FALLBACK;
+        e.first = !seenFx.has(fxKey(e)); seenFx.add(fxKey(e));
+        if (e.effect === 'army') w = 2.2; else if (e.effect !== 'equip') w = e.first ? (e.say ? .9 : .5) : .1;
+      }
       if (strike) {
         e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
@@ -112,6 +122,15 @@
         // The Reinforcement fights from the slot of the hero it replaces.
         if (e.X && e.type === 'reinforce' && SLOTS[e.position]) { e.X.slot = e.position; const h = slotPos(e.position, e.side); e.X.rear = e.X.home; e.X.home = { x: h.x + (e.side ? -1 : 1) * 30, y: h.y + 20 }; e.F = get(e.side, e.replaces); }
         if (e.type === 'fall-back') { e.X = get(e.side, e.to); e.F = get(e.side, e.from); }
+        if (e.type === 'item' && e.X) {
+          e.Y = get(1 - e.side, e.target || e.attacker);
+          const slot = e.onEnemy ? 'curse' : 'item';
+          if (e.effect === 'equip' || e.effect === 'army') e.X[slot] = { id: e.item, name: e.name, look: e.look, t: e.t, uses: [] };
+          else if (e.X[slot]) e.X[slot].uses.push(e.t);
+          // A hero made bigger or smaller by an item stands bigger or smaller from then on.
+          if (e.effect === 'vigor') e.X.scales.push([e.t + .2, 1 + clamp(e.amount / Math.max(1, e.hp - e.amount), .12, .3)]);
+          if (e.effect === 'sap') e.X.scales.push([e.t + .2, 1 - clamp(e.amount / Math.max(1, e.hp + e.amount), .12, .3)]);
+        }
       }
       events.push(e);
       t += step * w;
@@ -210,7 +229,7 @@
       const list = [];
       for (let k = 0; k < count; k++) {
         const id = dots.length;
-        const d = { side, jx: hash(id * 7 + side * 9173 + 11) - .5, jy: hash(id * 13 + side * 3301 + 5) - .5, ph: hash(id * 31 + 3) * 6.283, segs: [], dieT: Infinity };
+        const d = { id: id + side * 100000, sx: hash(id * 3 + side * 77 + 1), side, jx: hash(id * 7 + side * 9173 + 11) - .5, jy: hash(id * 13 + side * 3301 + 5) - .5, ph: hash(id * 31 + 3) * 6.283, segs: [], dieT: Infinity };
         assign(d, owner, -1); dots.push(d); list.push(d);
       }
       lists.set(owner, list);
@@ -257,7 +276,13 @@
     }
     for (const b of blocks.values()) { b.cx = b.ring ? b.ring.x : b.front - dir * b.cols * b.spx / 2; b.edge = b.ring ? b.ring.x + dir * 60 : b.front; }
     const unitsAt = t => at(alive, t)[1];
-    return { side, dir, total, scale, dots, alive, unitsAt, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
+    // Style decides what the soldiers do. Offensive armies are not tied to a hero: waves of them cross the
+    // centre line and fight the enemy's heroes and line. Flankers swing round the ENEMY front and hit from
+    // behind. Defensive armies hold their ground with shields up or weapons levelled.
+    const foe = 1 - side, targets = ['d1', 'd2', 'd3', 'tk1', 'tk2'].map(sl => geo.slotPos(sl, foe));
+    const sortie = ({ charge: { frac: .55, period: 7, mode: 'cross' }, swarm: { frac: .7, period: 6, mode: 'cross' }, guerrilla: { frac: .65, period: 8.5, mode: 'flank' }, armour: { frac: .3, period: 9, mode: 'cross' } })[style] || null;
+    const stance = { phalanx: 'brace', bodyguard: 'brace', gunline: 'aim' }[style] || null;
+    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)
@@ -297,7 +322,7 @@
     p.alpha = alpha;
     return p;
   }
-  function dotPos(tl, d, t) {
+  function dotBase(tl, d, t) {
     const tt = Math.min(t, d.dieT);
     let i = d.segs.length - 1;
     while (i > 0 && d.segs[i].t > tt) i--;
@@ -310,7 +335,49 @@
     if (s.loose && tt > INTRO) { x += Math.sin(tt * .9 + d.ph * 2.3) * 13 * s.loose; y += Math.cos(tt * .7 + d.ph * 1.9) * 13 * s.loose; }
     // A charge: the whole company surges into contact and falls back into its ranks.
     if (s.b) for (const T of s.b.lunges) { const u = (tt - T + .45) / .9; if (u > 0 && u < 1) x += dir * 54 * Math.sin(u * Math.PI) * (1 - Math.min(.6, Math.abs(d.jx))); }
-    return { x, y };
+    return { x, y, s, tt, dir };
+  }
+  // Where a soldier is and what it is doing at time t (a pure function of t).
+  function dotState(tl, d, t) {
+    const b = dotBase(tl, d, t), army = tl.armies[d.side], so = army.sortie, tt = b.tt;
+    let x = b.x, y = b.y, act = tt > INTRO ? army.stance : null, face = b.dir;
+    if (so && tt > INTRO + 1 && !b.s.b.guard && !b.s.b.ring && d.sx < so.frac) {
+      const P = so.period * (.9 + .2 * d.jx), u0 = (tt - INTRO - 1 + d.ph / 6.283 * P) / P, cyc = Math.floor(u0), u = u0 - cyc;
+      const r1 = hash(d.id * 17 + cyc * 7 + 3), r2 = hash(d.id * 29 + cyc * 11 + 5), dir = b.dir;
+      // Target: mostly an enemy hero, sometimes the enemy line (their troops).
+      let tx, ty, way = null;
+      const hero = army.targets[Math.floor(r1 * army.targets.length) % army.targets.length], push = tl.push(tt) * .5;
+      if (r2 < .8 || so.mode === 'flank') {
+        if (so.mode === 'flank') {
+          // Out along the edge of the field, past the ENEMY's front line, then in from behind their hero.
+          const edge = r1 < .5 ? HUD + 46 : VH - 46, up = edge < tl.midY ? 1 : -1;
+          tx = hero.x + dir * 62 + (r2 - .5) * 24; ty = hero.y + (edge < hero.y ? -1 : 1) * (8 + r2 * 22);
+          way = [{ x: VW / 2 - dir * 20, y: edge }, { x: hero.x + dir * 120, y: edge }];
+        } else { tx = hero.x - dir * (36 + r1 * 14); ty = hero.y + (r2 - .36) * 70; }
+      } else { tx = army.foeLine + dir * 10 + r1 * 24; ty = tl.midY + (r1 - .5) * tl.fieldH * .6; }
+      tx += push; if (way) for (const q of way) q.x += push;
+      const pts = [{ x: b.x, y: b.y }].concat(way || [], [{ x: tx, y: ty }]);
+      const lens = [0]; for (let j = 1; j < pts.length; j++) lens.push(lens[j - 1] + Math.hypot(pts[j].x - pts[j - 1].x, pts[j].y - pts[j - 1].y));
+      const along = w => { const L = lens[lens.length - 1] * w; let j = 1; while (j < pts.length - 1 && lens[j] < L) j++; const k = clamp((L - lens[j - 1]) / ((lens[j] - lens[j - 1]) || 1), 0, 1); return { x: lerp(pts[j - 1].x, pts[j].x, k), y: lerp(pts[j - 1].y, pts[j].y, k), dx: pts[j].x - pts[j - 1].x }; };
+      const out1 = so.mode === 'flank' ? .62 : .5, back0 = so.mode === 'flank' ? .78 : .68, back1 = so.mode === 'flank' ? .97 : .78;
+      if (u > .1 && u < back1) {
+        let w = 0, mode = 'run', going = true;
+        if (u < out1) w = easeInOut((u - .1) / (out1 - .1)); else if (u < back0) { w = 1; mode = 'fight'; } else { w = 1 - easeInOut((u - back0) / (back1 - back0)); going = false; }
+        const q = along(w);
+        let px = q.x, py = q.y;
+        if (mode === 'fight') { px += Math.sin(tt * 9 + d.ph) * 3; py += Math.cos(tt * 7 + d.ph) * 2; }
+        face = mode === 'fight' ? Math.sign(hero.x - px) || dir : (Math.sign(q.dx) * (going ? 1 : -1) || dir);
+        x = px; y = py; act = mode === 'fight' ? 'fight' : 'run';
+      }
+    }
+    return { x, y, act, face, tt };
+  }
+  function dotPos(tl, d, t) {
+    const a = dotState(tl, d, t), b = dotState(tl, d, t - .08);
+    a.mv = Math.hypot(a.x - b.x, a.y - b.y) / .08;
+    if (a.act === 'run' && a.face === 0) a.face = 1;
+    else if (a.act !== 'fight' && a.mv > 8 && a.act === 'run') a.face = Math.sign(a.x - b.x) || a.face;
+    return a;
   }
   function hpAt(f, t) { return at(f.hp, t)[1]; }
 
@@ -332,6 +399,20 @@
       case 'last-stand': return entryLine(e.X);
       case 'reinforce': return e.X ? 'Reinforcement ' + e.X.name + ' takes ' + (e.F ? e.F.name + '’s' : 'the fallen hero’s') + ' place' : '';
       case 'fall-back': return e.X && e.F ? e.F.name + '’s troops fall back to guard ' + e.X.name : '';
+      // Version 3 items (data/items.js): who carries what, and the first time each effect comes into play.
+      case 'item': {
+        if (!e.X || (!e.first && !['save', 'trophy', 'burst'].includes(e.effect))) return '';
+        const y = e.Y ? e.Y.name : 'the enemy';
+        if (e.effect === 'equip') return e.onEnemy ? e.name + ' is used on ' + e.X.name : e.X.name + ' is equipped with ' + e.name;
+        // A Commander's item changes the army; role-based jobs describe themselves (data/items.js).
+        if (e.effect === 'army') return (e.onEnemy ? e.name + ' is used on Commander ' + e.X.name : 'Commander ' + e.X.name + ' carries ' + e.name) + '. ' + (e.say || '');
+        if (e.say) return e.X.name + '’s ' + e.name + ' ' + e.say;
+        if (e.onEnemy) return e.name + (e.effect === 'sap' ? ' shrinks ' + e.X.name : ' takes ' + e.amount + ' off ' + e.X.name + '’s blow');
+        const twist = { once: ' is spent on one great blow', bane: ' bites deep into ' + y, lunge: ' lunges at ' + y, burst: ' powers the blow', trophy: ' hits harder after the knockout' }[e.twist];
+        return e.X.name + '’s ' + e.name + (twist || { strike: ' adds ' + e.amount + ' to the blow', evade: ' slips the blow', armor: ' turns ' + e.amount + ' aside', ward: ' swallows ' + e.amount,
+          save: ' rewinds the knockout', drain: ' burns its holder for ' + e.amount, lifesteal: ' restores ' + e.amount, regen: ' mends ' + e.amount, weaken: ' takes ' + e.amount + ' off the blow',
+          vigor: ' makes them bigger and tougher', burst: ' kicks in', stun: ' staggers ' + y, sunder: ' blunts ' + y + '’s blows', trophy: ' grows stronger with the knockout' }[e.effect] || '');
+      }
       default: return '';
     }
   }
@@ -425,7 +506,7 @@
     if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
     const lift = f.flyer && !dead ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
-    const r = f.r * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
+    const grow = sizeAt(f, t), r = f.r * grow * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
     c.save();
     c.globalAlpha = (dead ? lerp(1, .5, clamp(since / 1.2, 0, 1)) : 1) * p.alpha;
     c.fillStyle = 'rgba(0,0,0,.32)'; c.beginPath(); c.ellipse(p.x + lift * .6, p.y + r * .55 + lift, r * (lift ? .8 : 1), r * .42, 0, 0, 7); c.fill();
@@ -438,7 +519,7 @@
       text(c, '⚔', p.x, y + 1, r, '#fff', { stroke: false });
     } else if (f.figure) {
       // Stand-in figure: a whole toy figure standing on a ring in its team's colour. A knocked-out figure tips over and greys out.
-      const H = Math.max(86, r * 3.1), tip = dead ? clamp(since / .45, 0, 1) : 0;
+      const H = figH(f) * grow, tip = dead ? clamp(since / .45, 0, 1) : 0;
       if (!dead) {
         c.lineWidth = f.role === 'commander' ? 5 : 3.5; c.strokeStyle = team.main; c.fillStyle = team.dark; c.globalAlpha *= .9;
         c.beginPath(); c.ellipse(p.x, p.y + H * .46, r * 1.05, r * .4, 0, 0, 7); c.fill(); c.stroke();
@@ -464,7 +545,7 @@
       if (f.flyer && !dead) { c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 3; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(p.x + s * r * .9, y - r * .2); c.quadraticCurveTo(p.x + s * r * 1.9, y - r * .9, p.x + s * r * 1.5, y + r * .15); c.stroke(); } }
     }
     if (flash) { c.globalAlpha = flash * .8; c.fillStyle = '#fff'; c.beginPath(); c.arc(p.x, y, r, 0, 7); c.fill(); c.globalAlpha = 1; }
-    const fig = f.role !== 'troops' && f.figure, top = fig ? Math.max(86, r * 3.1) * .52 : r;
+    const fig = f.role !== 'troops' && f.figure, top = fig ? figH(f) * grow * .52 : r;
     if (dead && fig) { /* the fallen figure says it */ }
     else if (dead) {
       c.globalAlpha = 1; c.strokeStyle = '#ff3b30'; c.lineWidth = 6; c.lineCap = 'round'; const k = r * .55;
@@ -475,9 +556,215 @@
       c.fillStyle = frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
     }
     c.globalAlpha = dead ? .6 : 1;
-    text(c, f.name, p.x, (fig ? p.y + Math.max(86, r * 3.1) * .6 : y + r) + 14, 15, dead ? '#bbb' : '#fff', { weight: 700 });
+    text(c, f.name, p.x, (fig ? p.y + figH(f) * grow * .6 : y + r) + 14, 15, dead ? '#bbb' : '#fff', { weight: 700 });
+    if (!dead && t >= f.enterT) drawHeld(c, f, { x: p.x, y }, t, images);
     c.restore();
     return { x: p.x, y };
+  }
+
+  // ---------------------------------------------------------------- Version 3 items in the battle
+  // Each item floats beside its holder in its own drawing (battle-viewer/item-art.js) and every time it comes
+  // into play it gets an animation in its own colours: the kind of item sets the move (a blade slashes, a
+  // hammer drops, a stone fires a beam), the kind of effect sets the rest (shield, dodge, rewind, burn...).
+  const STRIKE_STYLE = { blade: 'slash', saber: 'slash', prongs: 'slash', beam: 'slash', hammer: 'smash', pistol: 'blast', wand: 'bolt', orb: 'bolt', helm: 'bolt',
+    stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', triad: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
+  const STONES = ['#9b4dff', '#3f8cff', '#ff3b3b', '#ff9a2e', '#2fd35a', '#ffd92e'];
+  const ITEM_LABEL = { once: 'SINGLE USE!', bane: 'BANE!', lunge: 'LUNGE!', burst: 'POWER UP!', stun: 'STUNNED', sunder: 'WEAKENED', trophy: 'STRONGER', vigor: 'BIGGER', sap: 'SHRUNK', evade: 'DODGE', save: 'SAVED', ward: 'SHIELD', armor: 'DEFLECT' };
+  const figH = f => Math.max(86, f.r * 3.1);
+  // How big a fighter stands at a moment: a Super Mushroom grows its holder, a Poison Mushroom shrinks its target.
+  function sizeAt(f, t) {
+    let s = 1;
+    for (const [ts, v] of f.scales || []) { if (t < ts) break; const k = clamp((t - ts) / .8, 0, 1); s = lerp(s, v, easeOut(k)) * (1 + Math.sin(k * Math.PI * 4) * .07 * (1 - k)); }
+    return s;
+  }
+  function drawItemIcon(c, images, id, look, x, y, size, rot) {
+    const img = images && images.get('item:' + id);
+    c.save(); c.translate(x, y); if (rot) c.rotate(rot);
+    if (img && img.complete && img.naturalWidth) c.drawImage(img, -size / 2, -size / 2, size, size);
+    else { c.fillStyle = look[2]; c.beginPath(); c.arc(0, 0, size * .42, 0, 7); c.fill(); c.fillStyle = look[1]; c.beginPath(); c.arc(0, -size * .03, size * .34, 0, 7); c.fill(); }
+    c.restore();
+  }
+  // Where a carried item floats: behind its holder's shoulder. An item used on an enemy hangs over their head.
+  function heldSpot(f, p, t, cursed) {
+    const back = f.side ? 1 : -1, h = (f.figure ? figH(f) * .5 : f.r) * sizeAt(f, t);
+    return cursed ? { x: p.x - back * f.r * .9, y: p.y - h - 30 + Math.sin(t * 3 + f.home.y) * 3 } : { x: p.x + back * (f.r * 1.15 + 10), y: p.y - h * .62 + Math.sin(t * 2.6 + f.home.y) * 4 };
+  }
+  function drawHeld(c, f, p, t, images) {
+    for (const [it, cursed] of [[f.item, false], [f.curse, true]]) {
+      if (!it || t < it.t + .85) continue;
+      const s = heldSpot(f, p, t, cursed), size = cursed ? 26 : 34;
+      // a pulse whenever it comes into play
+      let pulse = 0; for (const ti of it.uses) { const v = t - ti; if (v >= 0 && v < .5) pulse = Math.max(pulse, 1 - v / .5); if (ti > t) break; }
+      c.save();
+      c.globalAlpha *= .55 + pulse * .45; c.fillStyle = cursed ? '#7a3bb0' : it.look[3]; c.beginPath(); c.arc(s.x, s.y, size * (.62 + pulse * .35), 0, 7); c.fill();
+      c.globalAlpha = 1; c.fillStyle = 'rgba(8,10,22,.8)'; c.beginPath(); c.arc(s.x, s.y, size * .56, 0, 7); c.fill();
+      c.lineWidth = 2; c.strokeStyle = cursed ? '#d9b8ff' : it.look[1] === '#15151c' ? it.look[2] : it.look[1]; c.stroke();
+      drawItemIcon(c, images, it.id, it.look, s.x, s.y, size * (.86 + pulse * .25), 0);
+      c.restore();
+    }
+  }
+  const ring = (c, x, y, r, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, 7); c.stroke(); };
+  const dot = (c, x, y, r, col) => { c.fillStyle = col; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, 7); c.fill(); };
+  const line = (c, x1, y1, x2, y2, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); };
+  function star(c, x, y, r, col, rot) {
+    c.fillStyle = col; c.beginPath();
+    for (let i = 0; i < 10; i++) { const a = rot + i * Math.PI / 5, q = i % 2 ? r * .45 : r; c.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q); }
+    c.closePath(); c.fill();
+  }
+  function zigzag(c, x1, y1, x2, y2, col, w, seed, amp) {
+    const n = 6; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(x1, y1);
+    const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
+    for (let i = 1; i < n; i++) { const o = (hash(seed + i) - .5) * amp; c.lineTo(x1 + dx * i / n - dy / len * o, y1 + dy * i / n + dx / len * o); }
+    c.lineTo(x2, y2); c.stroke();
+  }
+
+  // The item's own added blow, drawn over the hero's attack.
+  function drawItemStrike(c, e, s, v, p, q, images) {
+    const [shape, A, B, G] = e.look, style = STRIKE_STYLE[shape] || 'surge', edge = A === '#15151c' ? B : G;
+    const dx = q.x - p.x, dy = q.y - p.y, ang = Math.atan2(dy, dx), R = e.Y.r, fade = 1 - s;
+    const k = clamp(v / .45, 0, 1), land = clamp((v - .4) / .5, 0, 1); // travel, then landing
+    if (style === 'slash') {
+      const cuts = shape === 'prongs' ? 2 : 1;
+      for (let i = 0; i < cuts; i++) {
+        const a0 = ang - 1.5 + i * .5, sweep = easeOut(clamp(v / .38, 0, 1)) * 3;
+        c.globalAlpha = fade; c.lineCap = 'round';
+        c.strokeStyle = edge; c.lineWidth = 11 * fade + 3; c.beginPath(); c.arc(q.x - Math.cos(ang) * R * .5, q.y - Math.sin(ang) * R * .5, R * (1.5 + i * .35), a0, a0 + sweep); c.stroke();
+        c.strokeStyle = A; c.lineWidth = 5 * fade + 1.5; c.beginPath(); c.arc(q.x - Math.cos(ang) * R * .5, q.y - Math.sin(ang) * R * .5, R * (1.5 + i * .35), a0, a0 + sweep); c.stroke();
+      }
+    } else if (style === 'smash') {
+      const fall = easeInOut(clamp(v / .4, 0, 1));
+      if (v < .55) drawItemIcon(c, images, e.item, e.look, q.x, lerp(q.y - 230, q.y - R * .6, fall * fall), 54, Math.PI + fall * Math.PI);
+      if (v > .38) { c.globalAlpha = 1 - land; for (let i = 0; i < 6; i++) { const a = i * 1.047 + hash(e.i + i); zigzag(c, q.x, q.y, q.x + Math.cos(a) * (40 + land * 90), q.y + Math.sin(a) * (30 + land * 60), i % 2 ? '#ffffff' : '#9fd8ff', 4 - land * 2, e.i * 9 + i, 26); } ring(c, q.x, q.y, R + land * 70, G, 5 * (1 - land)); }
+    } else if (style === 'blast') {
+      const x = lerp(p.x, q.x, easeOut(k)), y = lerp(p.y, q.y, easeOut(k));
+      if (v < .5) { c.globalAlpha = .9; dot(c, x, y, 10 + k * 26, '#6fe4ff'); dot(c, x, y, 5 + k * 14, '#ffffff'); c.globalAlpha = .6 * (1 - k); ring(c, p.x, p.y, e.X.r + k * 50, '#6fe4ff', 6); }
+      else { c.globalAlpha = 1 - land; dot(c, q.x, q.y, 36 + land * 70, 'rgba(111,228,255,.55)'); ring(c, q.x, q.y, 30 + land * 110, '#ffffff', 8 * (1 - land)); }
+    } else if (style === 'bolt') {
+      c.globalAlpha = fade; const x = lerp(p.x, q.x, k), y = lerp(p.y, q.y, k);
+      zigzag(c, p.x, p.y, x, y, A === '#1b1b2a' ? G : A, 6, e.i * 3 + Math.floor(v * 18), 34); zigzag(c, p.x, p.y, x, y, '#ffffff', 2, e.i * 3 + Math.floor(v * 18), 34);
+      for (let i = 0; i < 5; i++) star(c, x + (hash(e.i * 7 + i) - .5) * 60 * (1 + land), y + (hash(e.i * 11 + i) - .5) * 60 * (1 + land), 7 * fade + 2, i % 2 ? G : '#ffffff', v * 6 + i);
+    } else if (style === 'beam' || style === 'rainbow') {
+      const cols = style === 'rainbow' ? STONES : [A];
+      const w = (style === 'rainbow' ? 5 : 16) * Math.sin(clamp(s * 1.25, 0, 1) * Math.PI);
+      cols.forEach((col, i) => {
+        const o = (i - (cols.length - 1) / 2) * 6, nx = -Math.sin(ang) * o, ny = Math.cos(ang) * o;
+        c.globalAlpha = .45; line(c, p.x + nx, p.y + ny, lerp(p.x, q.x, k) + nx, lerp(p.y, q.y, k) + ny, col, w * 2.1);
+        c.globalAlpha = 1; line(c, p.x + nx, p.y + ny, lerp(p.x, q.x, k) + nx, lerp(p.y, q.y, k) + ny, col, w);
+      });
+      if (style === 'beam') line(c, p.x, p.y, lerp(p.x, q.x, k), lerp(p.y, q.y, k), '#ffffff', w * .3);
+      if (v > .4) { c.globalAlpha = 1 - land; cols.forEach((col, i) => ring(c, q.x, q.y, R * .6 + land * (50 + i * 9), col, 5 * (1 - land) + 1)); }
+    } else if (style === 'volley') {
+      for (let i = 0; i < 5; i++) {
+        const ki = clamp((v - i * .09) / .4, 0, 1); if (ki <= 0 || ki >= 1) continue;
+        const bend = Math.sin(ki * Math.PI) * (i - 2) * 26, x = lerp(p.x, q.x, ki) - Math.sin(ang) * bend, y = lerp(p.y, q.y, ki) + Math.cos(ang) * bend;
+        c.globalAlpha = .5; ring(c, x, y, 13, G, 7); c.globalAlpha = 1; ring(c, x, y, 11, i % 2 ? B : A, 4);
+      }
+      if (v > .45) { c.globalAlpha = 1 - land; ring(c, q.x, q.y, R * .7 + land * 46, G, 5 * (1 - land) + 1); }
+    } else if (style === 'fist') {
+      const x = lerp(p.x, q.x - Math.cos(ang) * R, easeOut(k)), y = lerp(p.y, q.y - Math.sin(ang) * R, easeOut(k)), sz = 22 + k * 20;
+      c.save(); c.globalAlpha = .75 * fade; c.translate(x, y); c.rotate(ang);
+      line(c, -lerp(0, Math.hypot(dx, dy) - R, easeOut(k)), 0, -sz * .5, 0, A, 9);
+      c.fillStyle = A; c.strokeStyle = G; c.lineWidth = 3; c.beginPath(); c.roundRect(-sz * .5, -sz * .5, sz, sz, sz * .28); c.fill(); c.stroke();
+      for (let i = 0; i < 3; i++) line(c, sz * .2, -sz * .25 + i * sz * .25, sz * .45, -sz * .25 + i * sz * .25, G, 2);
+      c.restore();
+      if (v > .42) { c.globalAlpha = 1 - land; ring(c, q.x, q.y, R * .8 + land * 60, A, 6 * (1 - land) + 1); }
+    } else if (style === 'spikes') {
+      const grow = easeOut(clamp(v / .3, 0, 1));
+      c.globalAlpha = fade;
+      for (let i = 0; i < 7; i++) {
+        const a = -Math.PI / 2 + (i - 3) * .42, len = (R * 1.5 + hash(e.i + i) * 30) * grow, bx = q.x + (i - 3) * R * .28, by = q.y + R * .9;
+        c.fillStyle = i % 2 ? A : B; c.beginPath(); c.moveTo(bx - 7, by); c.lineTo(bx + Math.cos(a) * len, by + Math.sin(a) * len); c.lineTo(bx + 7, by); c.closePath(); c.fill();
+      }
+      c.globalAlpha = .35 * fade; dot(c, q.x, q.y, R * 1.6, A);
+    } else if (style === 'wisps') {
+      for (let i = 0; i < 7; i++) {
+        const ki = clamp((v - i * .05) / .55, 0, 1); if (ki <= 0) continue;
+        const bend = Math.sin(ki * Math.PI * 2 + i) * 30, x = lerp(p.x, q.x, ki) - Math.sin(ang) * bend, y = lerp(p.y, q.y, ki) + Math.cos(ang) * bend;
+        c.globalAlpha = .7 * fade; dot(c, x, y, 9 - ki * 3, i % 2 ? '#2a1030' : '#5a2a6e'); dot(c, x + 3, y - 3, 2.5, G);
+      }
+    } else { // surge: the holder flares in the item's colour and the blow lands with a shock in it
+      c.globalAlpha = .5 * (1 - k); dot(c, p.x, p.y, e.X.r * (1.2 + k * .9), A);
+      for (let i = 0; i < 6; i++) { const ki = clamp((v - i * .03) / .42, 0, 1); c.globalAlpha = fade; dot(c, lerp(p.x, q.x, ki) + (hash(e.i * 5 + i) - .5) * 26 * (1 - ki), lerp(p.y, q.y, ki) + (hash(e.i * 3 + i) - .5) * 26 * (1 - ki), 5, i % 2 ? G : A); }
+      if (v > .4) { c.globalAlpha = 1 - land; ring(c, q.x, q.y, R * .7 + land * 52, A, 6 * (1 - land) + 1); ring(c, q.x, q.y, R * .4 + land * 30, G, 3); }
+    }
+    c.globalAlpha = 1;
+    // what makes this blow special
+    if (e.twist === 'bane') { c.globalAlpha = fade; for (let i = 0; i < 2; i++) ring(c, q.x, q.y, R * (1.1 + i * .4) + Math.sin(v * 22) * 4, G, 4); }
+    if (e.twist === 'lunge') { c.globalAlpha = .7 * (1 - k); line(c, p.x, p.y, q.x, q.y, G, 20 * (1 - k) + 2); line(c, p.x, p.y, q.x, q.y, '#ffffff', 5 * (1 - k)); }
+    if (e.twist === 'burst') { c.globalAlpha = .6 * fade; for (let i = 0; i < 8; i++) { const a = i * .785 + v * 3; dot(c, p.x + Math.cos(a) * e.X.r * 1.3, p.y + Math.sin(a) * e.X.r * 1.3 - v * 20, 7 * fade + 1, i % 2 ? A : '#ffe066'); } }
+    c.globalAlpha = 1;
+  }
+
+  function drawItemFx(c, tl, e, t, images) {
+    const v = t - e.t; if (!e.X || v < 0 || v > 1.5) return;
+    const D = 1.5, s = v / D, fade = 1 - s, p = fighterPos(tl, e.X, t), q = e.Y ? fighterPos(tl, e.Y, t) : null;
+    const [shape, A, B, G] = e.look, r = e.X.r, bright = A === '#15151c' || A === '#1b1b2a' ? G : A;
+    const kind = e.effect === 'army' ? 'equip' : e.effect, top = p.y - (e.X.figure ? figH(e.X) * .5 : r) * sizeAt(e.X, t);
+    c.save();
+    if (kind === 'equip') {
+      // the item drops in, spinning, and settles where it will float for the rest of the fight
+      const to = heldSpot(e.X, p, t, !!e.onEnemy), k = easeOut(clamp(v / .8, 0, 1));
+      if (v < .85) { c.globalAlpha = clamp(v / .15, 0, 1); dot(c, to.x, lerp(to.y - 170, to.y, k), 30 * (1.4 - k * .6), e.onEnemy ? 'rgba(122,59,176,.55)' : G + '88'); drawItemIcon(c, images, e.item, e.look, to.x, lerp(to.y - 170, to.y, k), 64 - k * 34, (1 - k) * 5); }
+      c.globalAlpha = fade; ring(c, p.x, p.y, r + 8 + s * 40, e.onEnemy ? '#b06be0' : bright, 4 * fade + 1);
+      if (v > .3) text(c, String(e.name || '').toUpperCase(), p.x, top - (e.onEnemy ? 58 : 34) - s * 18, 19, e.onEnemy ? '#d9b8ff' : '#ffd766', { weight: 900 });
+    } else if (kind === 'strike' && q) drawItemStrike(c, e, s, v, p, q, images);
+    else if (kind === 'burst') {
+      for (let i = 0; i < 3; i++) { c.globalAlpha = fade; ring(c, p.x, p.y, r + ((s * 2 + i / 3) % 1) * 90, i % 2 ? '#ffe066' : A, 6 * fade + 1); }
+      for (let i = 0; i < 10; i++) { const a = i * .628; c.globalAlpha = fade; line(c, p.x + Math.cos(a) * r, p.y + Math.sin(a) * r, p.x + Math.cos(a) * (r + 30 + s * 60), p.y + Math.sin(a) * (r + 30 + s * 60), i % 2 ? A : '#ffe066', 4); }
+      drawItemIcon(c, images, e.item, e.look, p.x, top - 50 - s * 20, 40 + Math.sin(clamp(s * 2, 0, 1) * Math.PI) * 30, 0);
+    } else if (kind === 'stun' && q) {
+      const ty = q.y - (e.Y.figure ? figH(e.Y) * .5 : e.Y.r) - 10;
+      c.globalAlpha = clamp(fade * 2, 0, 1);
+      for (let i = 0; i < 4; i++) { const a = v * 7 + i * 1.571; star(c, q.x + Math.cos(a) * e.Y.r * .95, ty + Math.sin(a) * 8, 9, i % 2 ? '#ffffff' : '#ffe066', v * 5); }
+      c.globalAlpha = .5 * fade; ring(c, q.x, ty, e.Y.r * .95, bright, 2);
+    } else if (kind === 'sunder' && q) {
+      c.globalAlpha = fade;
+      for (let i = 0; i < 3; i++) zigzag(c, q.x + (i - 1) * 14, q.y - e.Y.r * 1.1, q.x + (i - 1) * 22, q.y + e.Y.r * .9, i === 1 ? '#ffffff' : bright, 3, e.i * 13 + i, 16);
+      for (let i = 0; i < 3; i++) { const x = q.x + (i - 1) * 20, y = q.y - e.Y.r - 20 + s * 30; line(c, x, y, x, y + 14, bright, 3); line(c, x - 5, y + 9, x, y + 14, bright, 3); line(c, x + 5, y + 9, x, y + 14, bright, 3); }
+    } else if (kind === 'trophy') {
+      c.globalAlpha = fade; drawItemIcon(c, images, e.item, e.look, p.x, top - 46 - s * 16, 44 + Math.sin(clamp(s * 2.5, 0, 1) * Math.PI) * 20, 0);
+      for (let i = 0; i < 3; i++) { const y = top - 12 - ((s * 1.6 + i * .3) % 1) * 50; line(c, p.x - 12, y + 8, p.x, y, bright, 4); line(c, p.x + 12, y + 8, p.x, y, bright, 4); }
+    } else if (kind === 'vigor' || kind === 'sap') {
+      const up = kind === 'vigor', col = up ? '#7dff9a' : '#b06be0';
+      c.globalAlpha = fade; ring(c, p.x, p.y, r + (up ? s : 1 - s) * 60, col, 5 * fade + 1);
+      for (let i = 0; i < 5; i++) { const x = p.x + (i - 2) * r * .55, y = p.y + (up ? 1 : -1) * (r - ((s * 1.5 + i * .2) % 1) * r * 2.4), d = up ? -1 : 1; line(c, x, y, x, y + d * 16, col, 3); line(c, x - 5, y + d * 10, x, y + d * 16, col, 3); line(c, x + 5, y + d * 10, x, y + d * 16, col, 3); }
+      c.globalAlpha = .4 * fade; dot(c, p.x, p.y, r * 1.4, col);
+    } else if (kind === 'weaken') {
+      c.globalAlpha = fade; for (let i = 0; i < 5; i++) dot(c, p.x + (hash(e.i * 3 + i) - .5) * r * 2, top - 10 + ((s * 1.4 + hash(e.i + i)) % 1) * r * 2.2, 4, i % 2 ? '#b06be0' : '#d9b8ff');
+    } else if (kind === 'ward' || kind === 'armor') {
+      // a shield in the item's colour, turned toward the blow
+      const a = q ? Math.atan2(q.y - p.y, q.x - p.x) : (e.X.side ? Math.PI : 0), R = r * 1.7 + Math.sin(clamp(v / .25, 0, 1) * Math.PI) * 6;
+      c.globalAlpha = .28 * fade; if (kind === 'ward') dot(c, p.x, p.y, R, bright);
+      c.globalAlpha = fade; c.lineCap = 'round';
+      c.strokeStyle = kind === 'ward' ? bright : B; c.lineWidth = kind === 'ward' ? 5 : 9; c.beginPath(); c.arc(p.x, p.y, R, kind === 'ward' ? 0 : a - .9, kind === 'ward' ? 7 : a + .9); c.stroke();
+      c.strokeStyle = kind === 'ward' ? G : A; c.lineWidth = kind === 'ward' ? 2 : 5; c.beginPath(); c.arc(p.x, p.y, R + (kind === 'ward' ? 5 : 0), a - .9, a + .9); c.stroke();
+      // sparks fly off where the blow lands
+      for (let i = 0; i < 6; i++) { const b = a + (hash(e.i * 7 + i) - .5) * 1.4, d = R + clamp((v - .3) / .6, 0, 1) * (30 + hash(e.i + i) * 40); if (v > .3) dot(c, p.x + Math.cos(b) * d, p.y + Math.sin(b) * d, 3 * fade + 1, i % 2 ? '#ffffff' : G); }
+    } else if (kind === 'evade') {
+      // after-images slip sideways as the blow passes through
+      for (let i = 1; i <= 3; i++) { const o = i * 16 * Math.sin(clamp(v / .7, 0, 1) * Math.PI) * (e.i % 2 ? 1 : -1); c.globalAlpha = .45 * fade / i; c.fillStyle = bright; c.beginPath(); c.ellipse(p.x + o, p.y - i * 3, r * .9, r * 1.5, 0, 0, 7); c.fill(); }
+      c.globalAlpha = fade; c.strokeStyle = bright; c.lineWidth = 3; c.beginPath(); c.ellipse(p.x, p.y, r * (1.2 + s * .6), r * (1.9 + s * .6), 0, v * 5, v * 5 + 4.5); c.stroke();
+    } else if (kind === 'save') {
+      // time runs backwards: a clock face whose hand sweeps the wrong way
+      const R = r * 2, a = -Math.PI / 2 - easeOut(clamp(v / .9, 0, 1)) * Math.PI * 2;
+      c.globalAlpha = .3 * fade; dot(c, p.x, p.y, R, bright);
+      c.globalAlpha = fade; ring(c, p.x, p.y, R, bright, 4);
+      for (let i = 0; i < 12; i++) { const b = i * .5236; line(c, p.x + Math.cos(b) * R * .86, p.y + Math.sin(b) * R * .86, p.x + Math.cos(b) * R * .96, p.y + Math.sin(b) * R * .96, G, 2); }
+      line(c, p.x, p.y, p.x + Math.cos(a) * R * .8, p.y + Math.sin(a) * R * .8, '#ffffff', 4); line(c, p.x, p.y, p.x + Math.cos(a * 12) * R * .5, p.y + Math.sin(a * 12) * R * .5, G, 3);
+      drawItemIcon(c, images, e.item, e.look, p.x, top - 44, 46, 0);
+    } else if (kind === 'drain') {
+      c.globalAlpha = fade; for (let i = 0; i < 6; i++) { const k = (s * 1.3 + hash(e.i * 3 + i)) % 1; dot(c, p.x + (hash(e.i + i) - .5) * r * 1.8 + Math.sin(k * 9 + i) * 5, p.y + r * .4 - k * r * 2.6, 4 * (1 - k) + 1, i % 2 ? '#3a0f14' : bright); }
+    } else if (kind === 'regen') {
+      c.globalAlpha = fade; for (let i = 0; i < 4; i++) { const k = (s * 1.2 + i * .25) % 1, x = p.x + (i - 1.5) * r * .6, y = p.y + r * .3 - k * r * 2.2; line(c, x - 5, y, x + 5, y, bright, 3); line(c, x, y - 5, x, y + 5, bright, 3); }
+    } else if (kind === 'lifesteal' && q) {
+      for (let i = 0; i < 7; i++) { const k = clamp((v - i * .06) / .6, 0, 1); if (k <= 0 || k >= 1) continue; const bend = Math.sin(k * Math.PI) * 30 * (i % 2 ? 1 : -1); c.globalAlpha = .9; dot(c, lerp(q.x, p.x, k), lerp(q.y, p.y, k) + bend, 5, i % 2 ? G : bright); }
+      if (v > .6) { c.globalAlpha = fade; ring(c, p.x, p.y, r + (1 - fade) * 14, bright, 3); }
+    }
+    c.globalAlpha = 1;
+    // the first time an item does something, say what it did
+    const label = e.first && kind !== 'equip' ? ITEM_LABEL[e.twist] || ITEM_LABEL[kind] : '';
+    if (label && v < 1.2) { const at = (kind === 'stun' || kind === 'sunder' || e.twist === 'bane') && q ? { x: q.x, y: q.y - e.Y.r - 44 } : { x: p.x, y: top - 52 }; c.globalAlpha = 1 - (v / 1.2) ** 2; text(c, label, at.x, at.y - v * 22, 19, kind === 'sap' || kind === 'sunder' || kind === 'stun' ? '#d9b8ff' : '#ffd766', { weight: 900 }); }
+    c.restore();
   }
 
   function drawStrike(c, tl, e, t) {
@@ -508,7 +795,8 @@
     if (e.sig && u >= 0 && t < e.t + e.d + .7 && e.type === 'hit') pill(c, e.move, a.x, ay - e.A.r - 40, 17, 'rgba(10,10,20,.82)', e.color);
   }
 
-  function drawSupport(c, tl, e, t) {
+  function drawEventFx(c, tl, e, t, images) {
+    if (e.type === 'item') return drawItemFx(c, tl, e, t, images);
     const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
     const p = fighterPos(tl, e.X, t), s = v / 1.6, r = e.X.r;
     const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
@@ -520,6 +808,64 @@
   }
 
   // Soldiers in their army's colours and kit, batched by part so hundreds stay cheap to draw.
+  const GENERIC_LOOK = ['#7d8696', '#d9dde5', 'blade', 1];
+  // One small humanoid: head, torso, swinging legs, and the kit in its hands. Walks when it moves, swings
+  // when it fights, braces or aims when its army's style is defensive.
+  function drawSoldier(c, p, look, team, t) {
+    const [fill, trim, gear, size] = look, k = size, f = p.face || 1, d = p.d;
+    const mv = p.mv > 8 || p.act === 'run', rate = p.act === 'run' ? 15 : 9, ph = t * rate + d.ph, sw = Math.sin(ph), fight = p.act === 'fight';
+    const x = p.x, y = p.y;
+    c.save(); c.translate(x, y); c.scale(k * 1.4, k * 1.4); c.lineJoin = 'round'; c.lineCap = 'round';
+    // shadow and a team ring at the feet
+    c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(0, 1, 6.5, 2.6, 0, 0, 7); c.fill();
+    c.strokeStyle = team.main; c.lineWidth = 1.4; c.beginPath(); c.ellipse(0, 1, 6.2, 2.4, 0, 0, 7); c.stroke();
+    if (gear === 'rider') {
+      const gal = mv ? Math.sin(ph * 1.2) * 2.4 : 0;
+      c.fillStyle = '#6b4a2e'; c.strokeStyle = '#14161d'; c.lineWidth = 1.2;
+      for (const lx of [-7, -3, 3, 7]) { c.beginPath(); c.moveTo(lx * f, -3); c.lineTo(lx * f + (lx > 0 ? gal : -gal) * f, 1); c.lineWidth = 2; c.stroke(); }
+      c.lineWidth = 1.2; c.beginPath(); c.ellipse(0, -5, 9, 4.2, 0, 0, 7); c.fill(); c.stroke();
+      c.beginPath(); c.ellipse(f * 9, -9, 3.2, 2.6, 0, 0, 7); c.fill(); c.stroke();
+      c.fillStyle = fill; c.beginPath(); c.roundRect(-2.2, -14, 4.4, 8, 2); c.fill(); c.stroke();
+      c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(0, -16, 2.7, 0, 7); c.fill(); c.stroke();
+      c.strokeStyle = trim; c.lineWidth = 1.5; c.beginPath(); c.moveTo(f * 1, -11); c.lineTo(f * (fight ? 10 + sw * 3 : 9), -16 - (fight ? 0 : 2)); c.stroke();
+      c.fillStyle = team.main; c.fillRect(-2.2, -9.5, 4.4, 1.8);
+      c.restore(); return;
+    }
+    const step = mv ? sw * 3.4 : sw * .25, bob = mv ? Math.abs(sw) * -1.2 : 0;
+    c.strokeStyle = '#14161d'; c.lineWidth = 3.3;
+    for (const sgn of [-1, 1]) { c.beginPath(); c.moveTo(sgn * 1.2, -5 + bob); c.lineTo(sgn * 1.2 + step * sgn * f, 0.5); c.stroke(); }
+    c.strokeStyle = fill; c.lineWidth = 2;
+    for (const sgn of [-1, 1]) { c.beginPath(); c.moveTo(sgn * 1.2, -5 + bob); c.lineTo(sgn * 1.2 + step * sgn * f, 0.5); c.stroke(); }
+    // torso with a team armband
+    const lean = mv ? f * 1.2 : 0;
+    c.fillStyle = fill; c.strokeStyle = '#14161d'; c.lineWidth = 1.2;
+    c.beginPath(); c.roundRect(-3.3 + lean * .3, -12 + bob, 6.6, 8, 2.4); c.fill(); c.stroke();
+    c.fillStyle = team.main; c.fillRect(-3.3 + lean * .3, -9 + bob, 6.6, 1.9);
+    // head
+    if (gear === 'bot') { c.fillStyle = '#c9ced8'; c.beginPath(); c.roundRect(-2.6 + lean, -17 + bob, 5.2, 5, 1); c.fill(); c.stroke(); c.fillStyle = trim; c.fillRect(-1.2 + lean + f * .8, -15.2 + bob, 2.4, 1.2); }
+    else { c.fillStyle = gear === 'claw' ? fill : '#d9b99a'; c.beginPath(); c.arc(lean, -14.6 + bob, 3, 0, 7); c.fill(); c.stroke(); c.fillStyle = trim; c.beginPath(); c.arc(lean, -15.4 + bob, 3, Math.PI, 0); c.fill(); }
+    // kit
+    const hx = f * 4.4 + lean * .3, hy = -8 + bob, swing = fight ? Math.sin(ph * 1.4) : p.act === 'brace' ? 0 : mv ? sw * .25 : 0;
+    c.strokeStyle = trim; c.fillStyle = trim; c.lineWidth = 1.6;
+    if (gear === 'shield' || p.act === 'brace' && gear !== 'rifle') {
+      c.fillStyle = trim; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.ellipse(f * (p.act === 'brace' ? 5.4 : 4.6), -8 + bob, 2.2, 4.6, 0, 0, 7); c.fill(); c.stroke();
+      if (gear !== 'shield') { c.strokeStyle = fill; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-f * 2, -9 + bob); c.lineTo(f * 9, -11 + bob); c.stroke(); }
+      else { c.strokeStyle = trim; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-f * 3, -8 + bob); c.lineTo(f * (fight ? 8 + swing * 3 : 7), -11 + bob - (fight ? swing * 2 : 0)); c.stroke(); }
+    } else if (gear === 'spear') {
+      c.beginPath(); c.moveTo(-f * 2.5, -4 + bob); c.lineTo(f * (fight ? 10 + swing * 4 : 8), -12 + bob - (fight ? swing * 1.5 : 0)); c.stroke();
+    } else if (gear === 'rifle') {
+      c.lineWidth = 2; c.beginPath(); c.moveTo(f * 1, hy); c.lineTo(f * 8, hy - (p.act === 'aim' || fight ? 1 : -1)); c.stroke();
+      if ((p.act === 'aim' || fight) && Math.sin(t * 9 + d.ph * 3) > .8) { c.fillStyle = '#ffe9a0'; c.beginPath(); c.arc(f * 10, hy - 1, 1.8, 0, 7); c.fill(); }
+    } else if (gear === 'blade') {
+      const a = fight ? -1.1 + swing * 1.1 : -.7; c.beginPath(); c.moveTo(hx, hy); c.lineTo(hx + f * Math.cos(a) * 6, hy + Math.sin(a) * 6); c.stroke();
+    } else if (gear === 'claw') {
+      const o = fight ? swing * 1.6 : 0; c.lineWidth = 1.3; c.beginPath(); c.moveTo(hx, hy - 1); c.lineTo(hx + f * 4, hy - 3 + o); c.moveTo(hx, hy + 1); c.lineTo(hx + f * 4, hy + 2 - o); c.stroke();
+    } else if (gear === 'bot') {
+      c.lineWidth = 2; c.beginPath(); c.moveTo(f * 1, hy); c.lineTo(f * 7, hy - (fight ? swing * 2 : 0)); c.stroke();
+    }
+    if (fight && Math.sin(ph * 1.4 + 1) > .93) { c.strokeStyle = '#fff3c4'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(f * 10, hy - 4); c.lineTo(f * 14, hy - 7); c.moveTo(f * 10, hy - 1); c.lineTo(f * 15, hy - 1); c.stroke(); }
+    c.restore();
+  }
   function drawSoldiers(c, pts, look, team, dir) {
     const [fill, trim, gear, size] = look, r = 5.5 * size;
     c.lineCap = 'round';
@@ -556,11 +902,19 @@
     if (kind === 'burst') return [-2, -1, 0, 1, 2].map(k => at(x + dir * 120, y0 + k * g * .85));
     return [at(VW / 2 - dir * VW * .30, y0)];
   }
+  // Beasts and flyers are offensive: they keep charging the enemy line, strike, and wheel back.
+  function runnerRun(tl, side, w, i, t) {
+    if (w.kind !== 'beast' && w.kind !== 'air') return { dx: 0, e: 0, phase: 0 };
+    const dir = tl.armies[side].dir, P = w.kind === 'air' ? 3.2 : 3.8, ph = (((t + i * 1.15 + side * .6) % P) + P) % P / P;
+    const far = (VW / 2 + dir * VW * .12) - w.x;
+    const e = ph < .4 ? Math.sin(ph / .4 * Math.PI / 2) : ph < .5 ? 1 : ph < .86 ? 1 - Math.sin((ph - .5) / .36 * Math.PI / 2) : 0;
+    return { dx: far * e, e, phase: ph, out: ph < .5 };
+  }
   function drawSupport(c, tl, t) {
     for (const side of [0, 1]) {
       const army = tl.armies[side], team = TEAM[side], dir = army.dir;
       for (const [i, w] of supportSpots(tl, side).entries()) {
-        const x = w.x + introShift(side, t) * 1.1 + tl.push(t) * .3, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
+        const run = runnerRun(tl, side, w, i, t), x = w.x + introShift(side, t) * 1.1 + tl.push(t) * (run.e ? .9 : .3) + run.dx, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
         const fired = tl.tactics.find(f => f.side === side && f.walker && t >= f.t - .25 && t < f.t + .2);
         c.save(); c.lineJoin = 'round'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
         if (w.kind === 'shield') {
@@ -570,7 +924,7 @@
           c.beginPath(); c.ellipse(x - dir * 100 + tl.push(t) * .2, w.y, 190, tl.laneGap * 3.4, 0, 0, 7); c.fill(); c.stroke();
           c.restore(); continue;
         }
-        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 10 : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
+        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 6 - Math.sin(run.e * Math.PI) * 26 + (run.out && run.e > .9 ? 26 : 0) : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
         c.translate(x - (fired ? dir * 5 : 0), w.y + bob); c.scale(k, k);
         c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(4, 30 - bob / k * (w.kind === 'air' ? -1 : 0) * 0, 44 * (w.kind === 'burst' ? .3 : 1), 12 * (w.kind === 'burst' ? .3 : 1), 0, 0, 7); c.fill();
         c.fillStyle = '#8b929e'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
@@ -581,7 +935,7 @@
           c.beginPath(); c.moveTo(dir * 28, 0); c.lineTo(-dir * 12, -22); c.lineTo(-dir * 4, 0); c.lineTo(-dir * 12, 22); c.closePath(); c.fillStyle = w.heavy ? '#b89b5a' : '#9aa7b8'; c.fill(); c.stroke();
           c.beginPath(); c.arc(dir * 8, 0, 5, 0, 7); c.fillStyle = team.main; c.fill();
         } else if (w.kind === 'beast') {
-          const gal = Math.sin(t * 4 + i) * 3;
+          const gal = Math.sin(t * (run.e > 0 && run.e < 1 ? 14 : 4) + i) * (run.e > 0 && run.e < 1 ? 6 : 3), lean = run.e > 0 && run.e < 1 ? run.out ? -.1 : .08 : 0; c.rotate(lean * dir);
           c.fillStyle = w.heavy ? '#7d7466' : '#5b5b66';
           for (const lx of [-20, -8, 10, 22]) { c.beginPath(); c.roundRect(lx - 4, 12, 8, 16 + (lx > 0 ? gal : -gal), 3); c.fill(); c.stroke(); }
           c.beginPath(); c.ellipse(0, 4, 34, 17, 0, 0, 7); c.fill(); c.stroke();
@@ -639,10 +993,10 @@
         } else if (kind === 'walker') {
           const spots = supportSpots(tl, f.side), w = spots[f.seed % Math.max(1, spots.length)];
           if (w) {
-            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank' || w.kind === 'air';
+            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank', runner = w.kind === 'beast' || w.kind === 'air';
             const k = clamp((t - f.t + .25) / .25, 0, 1), sx = w.x + dir * (heavy ? 80 : 30) + introShift(f.side, t) * 1.1, sy = w.y - (w.kind === 'air' ? 34 : heavy ? 6 : 22), tx = f.to.cx + shift;
             if (shoots && k > 0 && k < 1) { c.globalAlpha = 1; c.strokeStyle = '#ff5b4a'; c.lineWidth = heavy ? 7 : 4.5; c.beginPath(); c.moveTo(lerp(sx, tx, Math.max(0, k - .3)), lerp(sy, by, Math.max(0, k - .3))); c.lineTo(lerp(sx, tx, k), lerp(sy, by, k)); c.stroke(); }
-            if (!shoots && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
+            if (!shoots && !runner && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
             if (hit > 0 && hit < 1) { c.globalAlpha = 1 - hit; c.fillStyle = w.kind === 'burst' ? '#9be05a' : '#ffb347'; c.beginPath(); c.arc(tx, by, (heavy ? 26 : 16) + hit * (heavy ? 60 : 36), 0, 7); c.fill(); c.strokeStyle = '#fff3c4'; c.lineWidth = 3; c.beginPath(); c.arc(tx, by, (heavy ? 34 : 22) + hit * (heavy ? 80 : 48), 0, 7); c.stroke(); }
           }
         }
@@ -666,26 +1020,19 @@
       const team = TEAM[army.side];
       for (const d of army.dots) {
         const p = dotPos(tl, d, t);
+        p.d = d; p.side = army.side;
         if (t >= d.dieT) {
           const age = t - d.dieT; c.globalAlpha = lerp(.85, .4, clamp(age / 6, 0, 1));
-          c.fillStyle = team.dark; c.beginPath(); c.ellipse(p.x, p.y, 6, 3.4, d.ph, 0, 7); c.fill();
+          // a fallen soldier lies where he dropped
+          c.fillStyle = team.dark; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.roundRect(p.x - 7, p.y - 2.5, 11, 5, 2); c.fill(); c.stroke();
+          c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(p.x + 7, p.y, 2.8, 0, 7); c.fill(); c.stroke();
           if (age < .35) { c.globalAlpha = 1 - age / .35; c.fillStyle = '#fff'; c.beginPath(); c.arc(p.x, p.y, 5 + age * 14, 0, 7); c.fill(); }
         } else live[army.side].push(p);
       }
     }
     c.globalAlpha = 1;
-    for (const side of [0, 1]) {
-      const team = TEAM[side];
-      c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); for (const p of live[side]) { c.moveTo(p.x + 7.5, p.y + 3.5); c.arc(p.x + 2, p.y + 3.5, 5.5, 0, 7); } c.fill();
-      const look = tl.armies[side].look;
-      if (!look) {
-        c.fillStyle = team.main; c.strokeStyle = team.dark; c.lineWidth = 1.6;
-        c.beginPath(); for (const p of live[side]) { c.moveTo(p.x + 5.5, p.y); c.arc(p.x, p.y, 5.5, 0, 7); } c.fill(); c.stroke();
-        c.fillStyle = team.light; c.beginPath(); for (const p of live[side]) { c.moveTo(p.x, p.y - 1.5); c.arc(p.x - 1.5, p.y - 1.5, 1.8, 0, 7); } c.fill();
-        continue;
-      }
-      drawSoldiers(c, live[side], look, team, side ? -1 : 1);
-    }
+    const all = live[0].concat(live[1]).sort((a, b) => a.y - b.y);
+    for (const p of all) drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t);
     drawSupport(c, tl, t);
     // Ambient skirmish: tracers and sparks along the line while both armies still stand.
     if (t > INTRO && t < tl.tEnd && live[0].length && live[1].length) {
@@ -793,7 +1140,7 @@
     for (const f of order) drawFighter(c, tl, f, t, cache.images);
     for (const e of tl.events) {
       if (e.t > t) break;
-      if (e.A) drawStrike(c, tl, e, t); else drawSupport(c, tl, e, t);
+      if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images);
     }
     c.restore();
     drawHud(c, tl, t);
@@ -807,6 +1154,7 @@
     const doc = canvas.ownerDocument;
     const off = doc.createElement('canvas'); off.width = VW; off.height = VH;
     drawTerrain(off.getContext('2d'), tl); cache.terrain = off;
+    if (ART) for (const e of tl.events) if (e.type === 'item' && !cache.images.has('item:' + e.item)) { const img = new (doc.defaultView.Image)(); img.src = ART.dataUri(e.item, 128); cache.images.set('item:' + e.item, img); }
     for (const f of tl.fighters) if (f.image) { const img = new (doc.defaultView.Image)(); img.src = (options.imageBase || '') + f.image; cache.images.set(f.key, img); }
     let t = 0, speed = options.speed || 1, playing = false, raf = 0, last = 0, dead = false;
     const listeners = [];

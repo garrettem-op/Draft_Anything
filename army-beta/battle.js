@@ -64,6 +64,11 @@ const SUPPORT = Object.freeze({
   'dora-milaje':[{kind:'beast',heavy:true,name:'War rhinos',minFrontage:16,every:3,kills:2,basis:'Wakanda: the border tribe rides rhinos'}],
 });
 const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
+// What a commander is worth to the troops: their own leader lifts them, a researched rival
+// (army-beta/command.js) holds them back by the same amount. Game values, not research claims.
+//   rivalScreen  troops led by their enemy do not throw themselves in front of his heroes: the share of
+//                a blow they take for a hero is multiplied by this. Measured in docs/V3_ARMY_MATCHUP_AUDIT.md.
+const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08, rivalScreen:0.5});
 // The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
 function supportFor(force, field) {
   const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range;
@@ -117,14 +122,33 @@ function startBattle(forces, teams, field, rng) {
   }
   const command = teams.map((team,i)=>{
     const leader = team.rows.find(r=>r.pos.coach&&r.cand);
-    const affinity = leader?.cand.id === forces[i].commanderId;
-    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity};
+    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand.id)||
+      {kind:leader&&leader.cand.id===forces[i].commanderId?'affinity':'neutral',basis:''};
+    return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity:relation.kind==='affinity',
+      rival:relation.kind==='rival',basis:relation.basis,edge:COMMAND_EDGE[relation.kind]||0};
   });
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));
-  const doctrine=forces.map(f=>doctrineOf(f.id));
+  const doctrine=forces.map((f,i)=>{
+    const d=doctrineOf(f.id);
+    return command[i].rival?{...(d||{}),screen:(d?.screen||0.20)*COMMAND_EDGE.rivalScreen}:d;
+  });
   const walker=forces.map(f=>supportFor(f,field));
   const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
+  // V3: an item in the Commander's hands changes the army he leads (data/items.js, armyEffects).
+  // Without one, `gear` is null and nothing below differs from a battle with no items.
+  const gear=root.DA_ITEMS?.armyEffects?.(teams,forces.map(f=>f.id))||null;
+  const itemCharged=[new Set(),new Set()], stormCount=[0,0], keptOwed=[0,0];
+  if(gear)gear.forEach((g,i)=>{
+    command[i].edge+=g.edge;
+    if(g.unsupported&&walker[i]){walker[i]=null;g.by.uses++;}
+    if(g.undoctrined&&doctrine[i]){doctrine[i]=null;g.by.uses++;}
+    if(g.snapped){
+      let gone=0;
+      for(const c of states[i].companies.filter(c=>c.active&&c.alive)){const n=Math.floor(c.units*g.snapped);if(n){states[i]=resolveCompanyEvent(states[i],c.id,n);gone+=n;}}
+      g.snapBy.added+=gone;g.snapBy.uses++;
+    }
+  });
   // What the last strike looked like, for the battle viewer. It changes nothing.
   let lastTactic=null;
   function lose(side,id,units){
@@ -160,7 +184,7 @@ function startBattle(forces, teams, field, rng) {
     const defense=ranged?enemy.ratings.rangedDefense:enemy.ratings.meleeDefense;
     const reach=mine?.surround?Math.ceil(field.frontage*mine.surround):field.frontage;
     const active=Math.min(company.units,reach);
-    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+(command[side].affinity?0.08:0);
+    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+command[side].edge;
     const mobileContact=0.75+r.mobility/400;
     let hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
     // The attackers' style.
@@ -180,7 +204,23 @@ function startBattle(forces, teams, field, rng) {
       defending.units>=field.frontage && force.equipment.penetration===1;
     const resistance=formation?enemy.equipment.resistance:enemy.equipment.bodyResistance;
     const compatible=force.equipment.penetration>=resistance;
-    let unitLoss=compatible ? Math.floor(hits+rng()) : 0;
+    const roll=rng();
+    let unitLoss=compatible ? Math.floor(hits+roll) : 0;
+    const mine2=gear?.[side], theirs2=gear?.[other];
+    let spared=false;
+    if(gear&&compatible){
+      // The attackers' item: a steady edge, a harder first charge. Then any fear an enemy item put on them.
+      let gain=1+mine2.attack;
+      if(mine2.charge>1&&!itemCharged[side].has(attacker.id)){itemCharged[side].add(attacker.id);gain*=mine2.charge;mine2.stats.uses++;tactic.itemCharge=true;}
+      const boosted=Math.floor(hits*gain+roll);
+      if(mine2.stats)mine2.stats.added+=boosted-unitLoss;
+      unitLoss=boosted;
+      if(mine2.feared&&mine2.feared.left>0){
+        mine2.feared.left--;
+        const held=Math.floor(hits*gain*(1-mine2.feared.share)+roll);
+        mine2.feared.stats.prevented+=unitLoss-held;mine2.feared.stats.uses++;unitLoss=held;tactic.feared=true;
+      }
+    }
     // The defenders' style: a holding line wards off part of the blow, a dispersed force slips part of it.
     const lineHolds=defending.units>=Math.min(field.frontage,8);
     if(unitLoss&&theirs?.ward&&lineHolds&&!flanking&&!isTroops(target)){
@@ -188,6 +228,14 @@ function startBattle(forces, teams, field, rng) {
       if(warded){unitLoss-=warded;tactic.warded=warded;}
     }
     if(unitLoss&&theirs?.evade)unitLoss-=Math.floor(unitLoss*theirs.evade);
+    // The defenders' item: troops kept standing, more of them under ranged fire, and an untouchable opening.
+    if(gear){
+      if(theirs2.opening>0){theirs2.opening--;theirs2.stats.prevented+=unitLoss;theirs2.stats.uses++;unitLoss=0;spared=true;tactic.spared=true;}
+      const cut=Math.min(.6,theirs2.defense+(ranged?theirs2.ranged:0));
+      // Part-saves carry over, so a small edge still keeps troops standing over a few exchanges.
+      if(unitLoss&&cut>0){keptOwed[other]+=unitLoss*cut;const kept=Math.min(unitLoss,Math.floor(keptOwed[other]));keptOwed[other]-=kept;unitLoss-=kept;theirs2.stats.prevented+=kept;}
+      if(mine2.storm&&++stormCount[side]%mine2.storm.every===0&&!spared){unitLoss+=mine2.storm.n;mine2.storm.stats.added+=mine2.storm.n;mine2.storm.stats.uses++;tactic.storm=true;}
+    }
     // Armoured support fires on every second exchange while a quarter of the army still stands.
     const support2=walker[side];
     if(support2?.kills&&states[side].initial-states[side].casualties>=states[side].initial/4&&++walkerShots[side]%support2.every===0){
@@ -202,7 +250,8 @@ function startBattle(forces, teams, field, rng) {
     // Only explicitly registered area moves reach the company as well as its hero.
     const area=effect.area||domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
-    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*(theirs?.screen||0.20)/4)):0;
+    // An army made steadier by its Commander's item also screens its heroes better.
+    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*Math.min(.6,(theirs?.screen||0.20)*(1+(theirs2?.defense||0)))/4)):0;
     // A line that absorbs a melee blow cuts down some of those who struck it.
     let riposte=0;
     if(!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0){
@@ -229,7 +278,7 @@ function startBattle(forces, teams, field, rng) {
       if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
       return 0;
     }
-    const losses=unitLoss+(isTroops(attacker)?0:Math.floor((area?damage:diverted)/4));
+    const losses=unitLoss+(isTroops(attacker)||spared?0:Math.floor((area?damage:diverted)/4));
     states[other]=resolveCompanyEvent(states[other],target.id,losses);
     if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
     // Companies reach an exposed hero only after the defending company's line falls.
@@ -264,5 +313,5 @@ function startBattle(forces, teams, field, rng) {
     report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
 }
 
-root.DA_ARMY_BATTLE={forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
+root.DA_ARMY_BATTLE={COMMAND_EDGE,forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
 })(globalThis);

@@ -16,7 +16,8 @@
   'use strict';
 
   const EVENT_FIELDS = ['round', 'type', 'side', 'attacker', 'target', 'fighter', 'by', 'move', 'domain',
-    'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'finisher', 'counter', 'replaces', 'position', 'units', 'from', 'to'];
+    'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'finisher', 'counter', 'replaces', 'position', 'units', 'from', 'to',
+    'item', 'name', 'effect', 'onEnemy', 'twist', 'say']; // Version 3 item events
 
   function snapshot(states) {
     return states.map(s => ({
@@ -159,6 +160,8 @@
       if (setup.fieldName && !field) throw new Error('Unknown battlefield');
       if (field) teams[0].armyField = field;
     }
+    // Version 3 items: `items` is one decision per side, { id, hero }, as the game stores it.
+    if (setup.items) teams.forEach((t, i) => { if (setup.items[i]) t.item = setup.items[i]; });
     // When the game itself keeps replays (see install), go under that so the trace is read here.
     const play = app.playGame.original || app.playGame;
     const cap = capture(app, () => play('brawl', teams[0], teams[1], sigma, app.rngFrom(seed)));

@@ -417,7 +417,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -494,6 +494,15 @@ const CAMPAIGN_TRAIT_LABELS=Object.freeze({
 const CAMPAIGN_LEGACY_POOLS=new Set(['mcu','toons','muppets','games','pokemon','starwars']);
 // Legacy lists stay as a compatibility layer until each legacy grant has been
 // individually promoted to a universe-scoped, documented taxonomy entry.
+// Reviewed Campaign dispositions (data/campaign-disposition-notes.js, generated from the disposition ledger).
+// Only decisions that are not a yes are listed; the text is the rationale or the open question a player reads.
+function campaignDispositionNote(c,tag,form){
+  const notes=typeof window!=='undefined'?window.DA_CAMPAIGN_DISPOSITIONS:null;
+  if(!notes||!c?.pool||!c?.n)return null;
+  const entry=notes[c.pool+':'+c.n+(form?'|'+form:'')]?.[tag];
+  if(!entry)return null;
+  return (entry[0]==='unresolved'?'Open research question: ':'Reviewed: ')+entry[1];
+}
 function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
   if(c.pool==='rangers'){
@@ -557,7 +566,8 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
     if(record?.allowed===false)
       return fail(record.reason||'Documented exclusion from this trait.',record.source||'curated-trait-exclusion');
     if(record?.allowed!==true)
-      return fail('No verified '+(CAMPAIGN_TRAIT_LABELS[criteria.trait]||criteria.trait)+' classification is recorded for this character and universe. Missing data is not proof the character fails the theme.','missing-trait-evidence');
+      return fail(campaignDispositionNote(c,criteria.trait)||'No verified '+(CAMPAIGN_TRAIT_LABELS[criteria.trait]||criteria.trait)+' classification is recorded for this character and universe. Missing data is not proof the character fails the theme.',
+        campaignDispositionNote(c,criteria.trait)?'reviewed-disposition':'missing-trait-evidence');
   }
   if(criteria.stats){
     for(const condition of criteria.stats){
@@ -584,7 +594,8 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
         CHARACTER_ABILITY_DISPUTES.some(d=>d.verdict==='incorrect'&&d.id===c.pool+':'+c.n&&d.tag===rule);
       if(isDisputed)return fail('A reviewed ability ruling explicitly rejects this tag.','reviewed-ability-dispute');
       if(!(rule&&typeof KnowledgeEngine!=='undefined'&&KnowledgeEngine.has(c,rule)))
-        return fail('No verified '+rule+' ability tag or approved appeal is recorded for this character.','missing-ability-evidence');
+        return fail(campaignDispositionNote(c,rule)||'No verified '+rule+' ability tag or approved appeal is recorded for this character.',
+          campaignDispositionNote(c,rule)?'reviewed-disposition':'missing-ability-evidence');
     }
   }
   return {allowed:true,reason:'Verified against the Campaign criteria.',source:'campaign-eligibility'};
@@ -638,11 +649,11 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   const formKey=base.pool+':'+base.n+'|'+active.n;
   const reviewed=CAMPAIGN_FORM_RESEARCH[formKey]?.[rule];
   if((criteria?.trait||criteria?.acceptedTags)&&reviewed?.decision==='unverified')
-    return {allowed:false,reason:reviewed.reason,source:'missing-form-evidence'};
+    return {allowed:false,reason:campaignDispositionNote(base,rule,active.n)||reviewed.reason,source:'missing-form-evidence'};
   const evidence=CAMPAIGN_FORM_RULES[formKey];
   if((criteria?.trait||criteria?.acceptedTags)&&typeof evidence?.[rule]==='boolean'){
     const allowed=evidence[rule];
-    return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.'),source:'campaign-variant-evidence'};
+    return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.')+(allowed?'':' '+(campaignDispositionNote(base,rule,active.n)||reviewed?.reason||'')).trimEnd(),source:'campaign-variant-evidence'};
   }
   return initial;
 }
@@ -940,10 +951,13 @@ function renderCampaignSurgeDialog(v){
   const slot=v.surgeDialog;
   return renderBoardSurgeDialog({reveal:v.surgeReveal,base:campaignSurgeSlots(v).has(slot)?v.roster[slot]:null,scope:'challenge',closeAct:'camp-surge-close',confirmAct:'camp-variant',editAct:'camp-surge-edit'});
 }
+let campaignLobbyClosed=null;
 function renderCampaignDraft(){
   const v=S.campaign,st=campaignStage(),slots=campaignSlots(v.sport,st.rule),allowedSet=new Set(slots.map(p=>p.id)),opponent=campaignSnakeOpponent(v,st);
   const second=opponent&&campaignReady()&&st.criteria?.encounters===2?campaignSnakeSecond(v,st,opponent):null;
   if(campaignCheckExhaustion(v,st))return renderCampaignDefeat();
+  // A fresh challenge opens straight into the hero-select screen; closing it once shows the field instead.
+  if(!v.selected&&!v.surgeDialog&&!v.validationOpen&&!slots.some(p=>v.roster[p.id])&&campaignLobbyClosed!==v.seed+':'+v.step)v.selected=slots[0]?.id||null;
   const tactic=CAMPAIGN_TACTICS[opponent?.tactic||v.snake?.tactic]||CAMPAIGN_TACTICS.assault;
   const filled=slots.filter(p=>v.roster[p.id]).length,limit=campaignLimit(v.sport,st.rule),valid=campaignReady(),all=campaignBoardPool(v,st),taken=new Set(Object.values(v.roster).map(c=>c.id));
   const distinctPools=new Set(slots.filter(p=>v.roster[p.id]).map(p=>v.roster[p.id].pool)).size,minPools=st.criteria?.minDistinctPools||0;
@@ -976,7 +990,7 @@ function renderCampaignDraft(){
     <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>${renderCampaignSurgeDialog(v)}
   </section>`;
 }
-function campaignPlay(armyId,field,cpuArmyId){
+function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   const v=S.campaign,st=campaignStage();
   if(v.status!=='draft'||v.defeat)return;
   if(campaignCheckExhaustion(v,st))return;
@@ -1002,6 +1016,30 @@ function campaignPlay(armyId,field,cpuArmyId){
     const field=armyField(rng);
     const cpuId=attempt%2===0?armyCpu(teamScore(v.sport,campaignCpuActiveRoster(v,st,first.roster,0)),field):null;
     armySelection={kind:'campaign',field,cpuId,excluded:cpuId?[cpuId]:[]};return;
+  }
+  // Version 3: one item roll per side for this attempt. The roll is saved the moment it is revealed, so
+  // a reload, backing out or changing the roster cannot produce a different one. No rerolls.
+  let itemRoll=null;
+  if(v.sport==='brawl'&&typeof DA_ITEMS!=='undefined'){
+    const attempt=(Number(v.attempts?.[v.step])||0)+1,key=v.step+':'+attempt;
+    if(!v.itemRolls?.[key]){
+      // A roll revealed before any fight was played survives a restart (itemCarry), and the second rival of a
+      // two-fight finale is reserved against too, so the item cannot be cancelled in the deciding fight.
+      const held=v.step===0&&attempt===1&&v.itemCarry!==undefined?v.itemCarry:undefined;
+      const reserve=encounters.slice(1).map((e,i)=>campaignCpuActiveRoster(v,st,e.opponent.roster,i+1));
+      const [mine,cpu]=DA_ITEMS.rollFight(campaignCombatSeed(v,0,attempt)+':items',[activeRoster,campaignCpuActiveRoster(v,st,first.roster,0)],{fixed:[held,undefined],reserve});
+      v.itemRolls={[key]:{mine,cpu}};saveCampaign();
+    }
+    itemRoll=v.itemRolls[key];
+    if(itemDecision===undefined&&itemRoll.mine&&!itemRoll.decision){itemSelection={armyId,field,cpuId:cpuArmyId,roll:itemRoll.mine,rival:campaignCpuActiveRoster(v,st,first.roster,0),rivalName:st.rival};return;}
+    if(!itemRoll.decision){
+      const hero=itemRoll.mine&&itemDecision?.hero||null;
+      // An item used on the other team names one of the first rival's heroes; the slot is kept so a
+      // two-fight finale uses it on whoever stands in that spot for the second rival.
+      const foe=DA_ITEMS.get(itemRoll.mine)?.target==='enemy',from=foe?campaignCpuActiveRoster(v,st,first.roster,0):activeRoster;
+      const slot=Object.keys(from).find(k=>from[k]?.id===hero)||null;
+      itemRoll.decision={hero:slot?hero:null,...(foe&&slot?{slot}:{})};
+    }
   }
   const variants=variantForms(v);
   const variant=variants[0]||null;
@@ -1030,6 +1068,12 @@ function campaignPlay(armyId,field,cpuArmyId){
     if(v.sport==='brawl'){
       score.armyId=armyId;score.armyField=index===0?field:armyField(rngFrom(gameSeed+':field'));
       oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      if(itemRoll){
+        // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
+        score.item={id:itemRoll.mine,hero:itemRoll.decision.slot?rivalRoster[itemRoll.decision.slot]?.id||null:itemRoll.decision.hero};
+        const cpuItem=index===0?itemRoll.cpu:DA_ITEMS.rollFight(gameSeed+':items',[activeRoster,rivalRoster],{fixed:[itemRoll.mine,undefined]})[1];
+        oppScore.item=DA_ITEMS.cpuEquip(cpuItem,oppScore.rows,activeRoster,{army:!!oppScore.armyId});
+      }
     }
     const game=playGame(v.sport,score,oppScore,SEASONS[v.sport].sigma*1.1,rngFrom(gameSeed),true);
     if(game.winner===null)return null;
@@ -1039,7 +1083,7 @@ function campaignPlay(armyId,field,cpuArmyId){
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
       ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc(x.n)).join('')}</p>`;
-    const report=armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
+    const report=itemReportHTML(game.combat,[v.teamName||'Your team',name])+armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
       note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary
     });
     return {win,name,ourPoints,theirPoints,commander,tactics,muppetTeam:score.muppetTeam,
@@ -1047,7 +1091,11 @@ function campaignPlay(armyId,field,cpuArmyId){
       breakdownHTML,report,reportVersion:2,opponentReport:'',
       note:game.line[2]||'',ourRating:+score.rating.toFixed(1),theirRating:+oppScore.rating.toFixed(1)};
   });
-  if(rounds.some(round=>!round)){saveCampaign();return toast('Battle unresolved. Retry the challenge.');}
+  if(rounds.some(round=>!round)){
+    // Nothing was decided, so the retry is the same fight: it keeps the same roll.
+    if(itemRoll)v.itemRolls={[v.step+':'+(attempt+1)]:{mine:itemRoll.mine,cpu:itemRoll.cpu}};
+    saveCampaign();return toast('Battle unresolved. Retry the challenge.');
+  }
   const success=rounds.every(round=>round.win);
   const deciding=rounds.find(round=>!round.win)||rounds[rounds.length-1];
   v.result={...deciding,win:success,opponent:deciding.name,
@@ -1240,7 +1288,15 @@ function renderCampaign(){
   const status=S.campaign.status;
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
-function campaignReset(){const {sport,teamName,singleUse,rotatingBoard}=S.campaign;S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();}
+function campaignReset(){
+  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,old=S.campaign;
+  // No rerolls: an item revealed for the first challenge before any fight was played comes along to the new run.
+  const shown=old.step===0&&!old.attempts?.[0]?old.itemRolls?.['0:1']:null;
+  const itemCarry=shown?shown.mine:old.step===0&&!old.attempts?.[0]?old.itemCarry:undefined;
+  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};
+  if(itemCarry!==undefined)S.campaign.itemCarry=itemCarry;
+  S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();
+}
 function campaignAdvance(){
   const v=S.campaign;
   if(v.status!=='results'||!v.result?.win)return;
