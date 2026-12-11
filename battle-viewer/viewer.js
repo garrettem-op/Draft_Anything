@@ -29,7 +29,7 @@
     'protoss-zealots': ['#e0b82e', '#4cc0ff', 'blade', 1.1], 'xerxes-infantry': ['#5a3a6e', '#e0b82e', 'spear', .95], 'raynors-raiders': ['#3b5a8a', '#c0c4cc', 'rifle', 1.1],
     'chitauri': ['#6b6a5a', '#b06be0', 'rifle', 1], 'gungan-grand-army': ['#c98a5a', '#6fd0e0', 'spear', 1],
   };
-  const TACTIC_LABEL = { guard: 'THE GUARD HOLDS', warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
+  const TACTIC_LABEL = { shielded: 'SHIELD HOLDS', guard: 'THE GUARD HOLDS', warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
 
@@ -159,11 +159,12 @@
       if (e.tactic.warded) kinds.push(theirs.style === 'bodyguard' ? 'guarded' : 'warded');
       if (e.tactic.riposte) kinds.push('riposte');
       if (e.tactic.walker) kinds.push('walker');
+      if (e.tactic.shielded) kinds.push('shielded');
       if (e.guardLoss) kinds.push('guard');
       if (!kinds.length) continue;
       // One label per exchange keeps the field readable: the rarest thing that happened wins.
-      const label = ['walker', 'flank', 'charge', 'riposte', 'warded', 'guarded', 'guard', 'volley', 'surround'].find(k => kinds.includes(k));
-      tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', seed: e.i });
+      const label = ['walker', 'shielded', 'flank', 'charge', 'riposte', 'warded', 'guarded', 'guard', 'volley', 'surround'].find(k => kinds.includes(k));
+      tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', shieldName: e.tactic.shieldName || '', seed: e.i });
     }
 
     return { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos };
@@ -256,7 +257,7 @@
     }
     for (const b of blocks.values()) { b.cx = b.ring ? b.ring.x : b.front - dir * b.cols * b.spx / 2; b.edge = b.ring ? b.ring.x + dir * 60 : b.front; }
     const unitsAt = t => at(alive, t)[1];
-    return { side, dir, total, scale, dots, alive, unitsAt, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null };
+    return { side, dir, total, scale, dots, alive, unitsAt, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)
@@ -539,25 +540,52 @@
     // a helmet glint
     if (gear !== 'bot' && gear !== 'rider') { c.fillStyle = trim; c.beginPath(); for (const p of pts) { c.moveTo(p.x - dir * r * .1 + r * .42, p.y - r * .1); c.arc(p.x - dir * r * .1, p.y - r * .1, r * .42, 0, 7); } c.fill(); }
   }
-  // Armoured support stands behind its army on open ground: a heavy four-legged walker, two light
-  // two-legged ones, or tanks. Generic machines, not anyone's design.
-  function walkerSpots(tl, side) {
-    const army = tl.armies[side]; if (!army.walker) return [];
-    const heavy = /AT-AT|AT-M6/.test(army.walker), dir = army.dir, x = VW / 2 - dir * VW * .405;
-    return heavy ? [{ x, y: tl.midY - tl.laneGap * 1.7, heavy, tank: false }] : [-1, 1].map(k => ({ x: x + dir * 30, y: tl.midY + k * tl.laneGap * 1.85, heavy: false, tank: /tank/i.test(army.walker) }));
+  // Support stands behind its army where the ground allows: walkers and tanks (generic machines, not
+  // anyone's design), flyers circling overhead, beasts, a bursting swarm, or a shield bubble.
+  function supportSpots(tl, side) {
+    const army = tl.armies[side], sp = army.support; if (!sp) return [];
+    const dir = army.dir, x = VW / 2 - dir * VW * .405, y0 = tl.midY, g = tl.laneGap, heavy = !!sp.heavy, kind = sp.kind, name = sp.name;
+    const at = (xx, yy) => ({ x: xx, y: yy, kind, heavy, name });
+    if (kind === 'walker') return heavy ? [at(x, y0 - g * 1.7)] : [-1, 1].map(k => at(x + dir * 30, y0 + k * g * 1.85));
+    if (kind === 'tank') return heavy ? [-1, 1].map(k => at(x + dir * 12, y0 + k * g * 1.5)) : [at(x, y0 - g * 1.7)];
+    if (kind === 'air') return (heavy ? [-1, 0, 1] : [-1, 1]).map(k => at(x + dir * 80, y0 + k * g * 1.7));
+    if (kind === 'beast') return (heavy ? [-1, 1] : [-1, 0, 1]).map(k => at(x + dir * 70, y0 + k * g * 1.45));
+    if (kind === 'burst') return [-2, -1, 0, 1, 2].map(k => at(x + dir * 120, y0 + k * g * .85));
+    return [at(VW / 2 - dir * VW * .30, y0)];
   }
-  function drawWalkers(c, tl, t) {
+  function drawSupport(c, tl, t) {
     for (const side of [0, 1]) {
       const army = tl.armies[side], team = TEAM[side], dir = army.dir;
-      for (const [i, w] of walkerSpots(tl, side).entries()) {
-        const x = w.x + introShift(side, t) * 1.1, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
+      for (const [i, w] of supportSpots(tl, side).entries()) {
+        const x = w.x + introShift(side, t) * 1.1 + tl.push(t) * .3, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
         const fired = tl.tactics.find(f => f.side === side && f.walker && t >= f.t - .25 && t < f.t + .2);
-        c.save(); c.translate(x - (fired ? dir * 5 : 0), w.y + (w.tank ? 0 : Math.abs(step) * -2.5)); c.scale(k, k);
-        c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(4, 30, 44, 12, 0, 0, 7); c.fill();
-        c.lineJoin = 'round'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5; c.fillStyle = '#8b929e';
-        if (w.tank) {
+        c.save(); c.lineJoin = 'round'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
+        if (w.kind === 'shield') {
+          // A great energy bubble over the army's rear, brightest when it turns a shot.
+          const hit = tl.tactics.find(f => f.side !== side && f.kinds.includes('shielded') && t >= f.t - .2 && t < f.t + .6);
+          c.globalAlpha = (hit ? .5 : .16) + Math.sin(t * 2) * .03; c.fillStyle = '#7fd0ff'; c.strokeStyle = '#d6f1ff'; c.lineWidth = 3;
+          c.beginPath(); c.ellipse(x - dir * 100 + tl.push(t) * .2, w.y, 190, tl.laneGap * 3.4, 0, 0, 7); c.fill(); c.stroke();
+          c.restore(); continue;
+        }
+        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 10 : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
+        c.translate(x - (fired ? dir * 5 : 0), w.y + bob); c.scale(k, k);
+        c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(4, 30 - bob / k * (w.kind === 'air' ? -1 : 0) * 0, 44 * (w.kind === 'burst' ? .3 : 1), 12 * (w.kind === 'burst' ? .3 : 1), 0, 0, 7); c.fill();
+        c.fillStyle = '#8b929e'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
+        if (w.kind === 'tank') {
           c.beginPath(); c.roundRect(-36, 2, 72, 24, 10); c.fill(); c.stroke(); c.fillStyle = '#a7aeb9'; c.beginPath(); c.roundRect(-16, -12, 34, 20, 7); c.fill(); c.stroke();
           c.beginPath(); c.moveTo(dir * 14, -3); c.lineTo(dir * 46, -3); c.lineWidth = 5; c.stroke();
+        } else if (w.kind === 'air') {
+          c.beginPath(); c.moveTo(dir * 28, 0); c.lineTo(-dir * 12, -22); c.lineTo(-dir * 4, 0); c.lineTo(-dir * 12, 22); c.closePath(); c.fillStyle = w.heavy ? '#b89b5a' : '#9aa7b8'; c.fill(); c.stroke();
+          c.beginPath(); c.arc(dir * 8, 0, 5, 0, 7); c.fillStyle = team.main; c.fill();
+        } else if (w.kind === 'beast') {
+          const gal = Math.sin(t * 4 + i) * 3;
+          c.fillStyle = w.heavy ? '#7d7466' : '#5b5b66';
+          for (const lx of [-20, -8, 10, 22]) { c.beginPath(); c.roundRect(lx - 4, 12, 8, 16 + (lx > 0 ? gal : -gal), 3); c.fill(); c.stroke(); }
+          c.beginPath(); c.ellipse(0, 4, 34, 17, 0, 0, 7); c.fill(); c.stroke();
+          c.beginPath(); c.ellipse(dir * 34, -2, 14, 11, 0, 0, 7); c.fill(); c.stroke();
+          c.beginPath(); c.moveTo(dir * 44, -6); c.lineTo(dir * 58, -16); c.lineTo(dir * 48, 0); c.closePath(); c.fillStyle = '#e8e0c8'; c.fill(); c.stroke();
+        } else if (w.kind === 'burst') {
+          c.fillStyle = '#7fd04a'; c.beginPath(); c.arc(0, 8, 9, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#d6f08a'; c.beginPath(); c.arc(-2, 5, 3, 0, 7); c.fill();
         } else {
           const legs = w.heavy ? [-24, -9, 9, 24] : [-9, 9];
           legs.forEach((lx, j) => { const sw = (j % 2 ? step : -step) * 5; c.beginPath(); c.moveTo(lx, 4); c.lineTo(lx + sw * .4, 17); c.lineTo(lx + sw, 30); c.lineWidth = 5; c.stroke(); c.beginPath(); c.roundRect(lx + sw - 6, 28, 12, 5, 2); c.fill(); c.lineWidth = 2; c.stroke(); });
@@ -565,7 +593,7 @@
           c.fillStyle = '#a7aeb9'; c.beginPath(); c.roundRect(dir * (w.heavy ? 34 : 6) - 11, w.heavy ? -12 : -30, 22, 15, 5); c.fill(); c.stroke();
           c.beginPath(); c.moveTo(dir * (w.heavy ? 44 : 16), w.heavy ? -3 : -21); c.lineTo(dir * (w.heavy ? 58 : 30), w.heavy ? -3 : -21); c.lineWidth = 3.5; c.stroke();
         }
-        c.fillStyle = team.main; c.beginPath(); c.roundRect(-8, w.tank ? 8 : -12, 16, 6, 2); c.fill();
+        if (w.kind !== 'burst' && w.kind !== 'air') { c.fillStyle = team.main; c.beginPath(); c.roundRect(-8, w.kind === 'tank' ? 8 : -12, 16, 6, 2); c.fill(); }
         c.restore();
       }
     }
@@ -602,22 +630,27 @@
         } else if (kind === 'riposte') {
           c.strokeStyle = foe.light; c.lineWidth = 4; c.globalAlpha = hit > 0 ? 1 - hit : 0;
           for (let j = -1; j <= 1; j++) { const y = ay + j * 20, x = ax + dir * 6; c.beginPath(); c.moveTo(x - 12, y - 12 + hit * 6); c.lineTo(x + 12, y + 12 - hit * 6); c.stroke(); }
+        } else if (kind === 'shielded') {
+          c.strokeStyle = '#bfe8ff'; c.lineWidth = 6; c.globalAlpha = Math.sin(clamp(hit * 1.4, 0, 1) * Math.PI);
+          c.beginPath(); c.arc(bx - dir * 20, by, tl.laneGap * 1.6, dir > 0 ? Math.PI * .65 : -Math.PI * .35, dir > 0 ? Math.PI * 1.35 : Math.PI * .35); c.stroke();
         } else if (kind === 'walker') {
-          const spots = walkerSpots(tl, f.side), w = spots[f.seed % Math.max(1, spots.length)];
+          const spots = supportSpots(tl, f.side), w = spots[f.seed % Math.max(1, spots.length)];
           if (w) {
-            const k = clamp((t - f.t + .25) / .25, 0, 1), sx = w.x + dir * (w.heavy ? 80 : 30), sy = w.y - (w.heavy ? 6 : 22), tx = f.to.cx + shift;
-            if (k > 0 && k < 1) { c.globalAlpha = 1; c.strokeStyle = '#ff5b4a'; c.lineWidth = w.heavy ? 7 : 4.5; c.beginPath(); c.moveTo(lerp(sx, tx, Math.max(0, k - .3)), lerp(sy, by, Math.max(0, k - .3))); c.lineTo(lerp(sx, tx, k), lerp(sy, by, k)); c.stroke(); }
-            if (hit > 0 && hit < 1) { c.globalAlpha = 1 - hit; c.fillStyle = '#ffb347'; c.beginPath(); c.arc(tx, by, (w.heavy ? 26 : 16) + hit * (w.heavy ? 60 : 36), 0, 7); c.fill(); c.strokeStyle = '#fff3c4'; c.lineWidth = 3; c.beginPath(); c.arc(tx, by, (w.heavy ? 34 : 22) + hit * (w.heavy ? 80 : 48), 0, 7); c.stroke(); }
+            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank' || w.kind === 'air';
+            const k = clamp((t - f.t + .25) / .25, 0, 1), sx = w.x + dir * (heavy ? 80 : 30) + introShift(f.side, t) * 1.1, sy = w.y - (w.kind === 'air' ? 34 : heavy ? 6 : 22), tx = f.to.cx + shift;
+            if (shoots && k > 0 && k < 1) { c.globalAlpha = 1; c.strokeStyle = '#ff5b4a'; c.lineWidth = heavy ? 7 : 4.5; c.beginPath(); c.moveTo(lerp(sx, tx, Math.max(0, k - .3)), lerp(sy, by, Math.max(0, k - .3))); c.lineTo(lerp(sx, tx, k), lerp(sy, by, k)); c.stroke(); }
+            if (!shoots && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
+            if (hit > 0 && hit < 1) { c.globalAlpha = 1 - hit; c.fillStyle = w.kind === 'burst' ? '#9be05a' : '#ffb347'; c.beginPath(); c.arc(tx, by, (heavy ? 26 : 16) + hit * (heavy ? 60 : 36), 0, 7); c.fill(); c.strokeStyle = '#fff3c4'; c.lineWidth = 3; c.beginPath(); c.arc(tx, by, (heavy ? 34 : 22) + hit * (heavy ? 80 : 48), 0, 7); c.stroke(); }
           }
         }
       }
       // The call-out, by the company it belongs to.
       if (f.label) {
-        const own = f.label === 'warded' || f.label === 'guarded' || f.label === 'guard' || f.label === 'surround' ? f.to : f.from;
+        const own = ['warded', 'guarded', 'guard', 'surround', 'shielded'].includes(f.label) ? f.to : f.from;
         const lx = clamp(own.cx + shift, 120, VW - 120), ly = clamp(own.cy - tl.laneGap * .48 - hit * 14, HUD + 22, VH - 20);
         c.globalAlpha = hit < .1 ? clamp((t - f.t + .3) / .3, 0, 1) : 1 - clamp((hit - .55) / .45, 0, 1);
-        const mineLabel = f.label === 'warded' || f.label === 'guarded' || f.label === 'guard' ? foe : team;
-        text(c, f.label === 'walker' ? f.walker.replace(/ walker| battle tank/, '').toUpperCase() + ' FIRE' : TACTIC_LABEL[f.label], lx, ly, 17, f.label === 'riposte' ? foe.light : mineLabel.light, { weight: 900 });
+        const mineLabel = ['warded', 'guarded', 'guard', 'shielded'].includes(f.label) ? foe : team;
+        text(c, f.label === 'walker' ? f.walker.replace(/ walker| battle tank/, '').toUpperCase() + ({ walker: ' FIRE', tank: ' FIRE', air: ' STRIKE', beast: ' CHARGE', burst: ' BURST' }[f.supportKind] || ' FIRE') : TACTIC_LABEL[f.label], lx, ly, 17, f.label === 'riposte' ? foe.light : mineLabel.light, { weight: 900 });
       }
       c.restore();
     }
@@ -650,7 +683,7 @@
       }
       drawSoldiers(c, live[side], look, team, side ? -1 : 1);
     }
-    drawWalkers(c, tl, t);
+    drawSupport(c, tl, t);
     // Ambient skirmish: tracers and sparks along the line while both armies still stand.
     if (t > INTRO && t < tl.tEnd && live[0].length && live[1].length) {
       const range = tl.replay.field ? tl.replay.field.range : .3, tick = Math.floor(t * 14);

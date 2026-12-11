@@ -184,14 +184,16 @@ test('army styles reach the replay: each side names its style, and staged tactic
       assert.ok(side.army.style && side.army.style.name && side.army.style.summary, 'style missing for ' + side.army.id);
       assert.equal(side.army.style.id, env.DA_ARMY_BATTLE.doctrineOf(side.army.id).id);
     });
-    assert.equal(replay.sides[0].army.walker, a === 'imperial-stormtroopers' && fieldName === 'Hoth' ? 'AT-AT walker' : null);
+    if (a === 'imperial-stormtroopers' && fieldName === 'Hoth') assert.equal(replay.sides[0].army.walker, 'AT-AT walker');
+    if (a === 'spartans-300-film') assert.equal(replay.sides[0].army.walker, null);
     const withTactic = replay.events.filter(e => e.tactic);
     assert.ok(withTactic.every(e => e.type === 'hit' && e.tactic.side === e.side));
     const tl = viewer.build(replay);
     assert.ok(tl.tactics.length <= withTactic.length);
     for (const f of tl.tactics) {
       assert.ok(f.kinds.length && f.label && Number.isFinite(f.from.cx) && Number.isFinite(f.to.cx), JSON.stringify(f.kinds));
-      if (f.kinds.includes('walker')) assert.ok(replay.sides[f.side].army.walker);
+      if (f.kinds.includes('walker')) assert.ok(replay.sides[f.side].army.walker || replay.sides[f.side].army.support);
+      if (f.kinds.includes('shielded')) assert.ok(replay.sides[1 - f.side].army.support);
       if (f.kinds.includes('flank')) assert.equal(replay.sides[f.side].army.style.id, 'guerrilla');
       if (f.kinds.includes('warded') || f.kinds.includes('guarded') || f.kinds.includes('riposte')) assert.ok(['phalanx', 'bodyguard'].includes(replay.sides[1 - f.side].army.style.id));
     }

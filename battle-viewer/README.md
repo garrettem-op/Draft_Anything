@@ -56,14 +56,14 @@ Each army fights in its own style, and the style changes how its exchanges resol
 | Phalanx | 300 Spartans, Achaeans, Last Alliance, Host of Valinor | A holding line wards off part of every blow from enemy troops, screens its hero more, and cuts down attackers who strike it in melee. |
 | Bodyguards | Dora Milaje, Crazy 88 | Like a phalanx but around single heroes: a smaller ward and riposte, the strongest hero screen. |
 | Flankers | Rebel troopers, Moria orcs | Unpredictable: some attacks come from the flank and hit much harder (and get around shield lines), the rest hit softer; they lose fewer troops by staying dispersed. |
-| Walker support | Imperial stormtroopers, First Order, B1 droids | Poor aim (not the First Order), but armoured support fires on open ground: light walkers from frontage 12, heavy ones on very open ground, none in close quarters. |
+| Support pieces | 14 armies (see `SUPPORT` in `army-beta/battle.js`) | Each has one piece from its own lore that fits the ground: AT-AT/AT-ST, AT-M6, AAT tank, Chitauri chariots, Gungan shield generator (turns part of ranged damage), Banelings, Dragoons, siege tanks, snowspeeders, Great Eagles, wolf packs, Mordor trolls, cave trolls, war rhinos. Heaviest first; none if the ground does not suit it. Armies with none (Crazy 88, Spartans, Achaeans, Last Alliance, Putty Patrol, Ultron sentries, Persian Immortals, Rohirrim, Pandoran riders) have no lore piece to add. |
 | Swarm | Zerglings, Putties, Angband, Morgul, Ultron sentries | Brings more of its numbers to bear than the frontage normally allows. |
 | Shock charge | Rohirrim, Pandoran riders, Protoss zealots, Xerxes' infantry | Each company hits hardest on first contact. |
 | Firing line | Raynor's Raiders, Chitauri, Gungans | Stronger ranged volleys, weaker in melee. |
 
 Measured over 15,180 battles (every ordered pair, every field, three rosters) the styles by themselves keep army win rates between 47% and 56%, the same spread as before them.
 
-The army module reports what happened in each exchange (`tactic()`); the recorder copies it onto the hit event (`event.tactic`) and names each side's style (`sides[].army.style`, `.walker`). The viewer draws soldiers in their army's colours and kit (`ARMY_LOOK`), forms them up by style (tight wall, rings around heroes, loose skirmishers, crescent swarm, wedges, long firing lines), parks walkers behind their army, and stages each reported tactic with a call-out. It stages only what the engine reported.
+The army module reports what happened in each exchange (`tactic()`); the recorder copies it onto the hit event (`event.tactic`) and names each side's style (`sides[].army.style`, `.walker`, `.support`). The viewer draws soldiers in their army's colours and kit (`ARMY_LOOK`), forms them up by style (tight wall, rings around heroes, loose skirmishers, crescent swarm, wedges, long firing lines), parks support pieces behind their army, and stages each reported tactic with a call-out. It stages only what the engine reported.
 
 ### The Commander's guard
 
