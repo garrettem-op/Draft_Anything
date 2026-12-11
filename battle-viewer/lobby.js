@@ -6,6 +6,8 @@
  *
  *   hex(c)            -> HTML for a small figure portrait (drawn when it scrolls into view)
  *   previewHTML(o)    -> HTML for the preview strip of a picker ({pickAct, infoAct, slot, slotName, current})
+ *   lineupHTML(o)     -> HTML for a team's live line-up canvas ({kind:'group'|'strip', team, key, sel, picks:[[slot, character|null]]})
+ *   lineup()          -> what the line-ups drew last frame (for tests)
  *   sync()            -> draw pending figures and refresh the preview (runs by itself after every render)
  */
 (function (root) {
@@ -75,6 +77,151 @@
       cv.dataset.watch = '1';
       if (seen) seen.observe(cv); else paint(cv);
     }
+    startLineups();
+  }
+
+  // ------------------------------------------------------------ live team line-up
+  // The drafted figures of a team standing together and moving: everyone breathes, flyers hover,
+  // big characters are drawn big, and a character who has just been locked in makes an entrance.
+  // Looks only: it reads the roster the game already holds and changes nothing.
+  const lineups = new Map(); // key -> Map(slot -> {id, since})
+  const stageSpecs = new Map();
+  const still = !!(root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const now = () => (root.performance ? root.performance.now() : Date.now()) / 1000;
+  const hash01 = (s, salt) => { let h = 2166136261 ^ salt; for (const ch of String(s)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return ((h >>> 0) % 10007) / 10007; };
+  function lineupHTML(o) {
+    if (!ready()) return '';
+    for (const [, c] of o.picks) if (c) known.set(c.id, c);
+    const cv = '<canvas class="lobby-lineup ' + esc(o.kind) + '" data-team="' + esc(o.team) + '" data-key="' + esc(o.key) + '" data-sel="' + esc(o.sel || '') + '" data-picks="' +
+      esc(o.picks.map(([slot, c]) => slot + '=' + (c ? c.id : '')).join('|')) + '" aria-hidden="true"></canvas>';
+    return o.kind === 'group' ? '<div class="lobby-stage">' + cv + '</div>' : cv;
+  }
+  // How a character carries itself on the stage: {scale, hover, entrance}.
+  function manner(c) {
+    const d = root.DA_BATTLE_RECORDER.describe(root, c), tags = d.tags || [], s = figure(c), size = c.a ? c.a[3] : 50;
+    const giant = tags.includes('giant-sized');
+    const hover = tags.includes('natural-flight') || tags.includes('powered-flight') || !!s.ghostly;
+    const scale = Math.max(.58, Math.min(1.5, .58 + size / 100 * .86)) * (giant ? 1.22 : 1);
+    const caster = ['spellcaster', 'self-teleport', 'telekinesis', 'portals'].some(t => tags.includes(t));
+    const entrance = hover ? 'swoop' : giant || size >= 88 ? 'slam' : caster ? 'appear' : size <= 38 ? 'flip' : hash01(c.id, 3) < .5 ? 'leap' : 'cheer';
+    const element = s.aura || (tags.includes('fire-control') ? 'fire' : tags.includes('electric-control') ? 'electric' : tags.includes('ice-control') ? 'ice' : null);
+    return { scale, hover, entrance, element, phase: hash01(c.id, 1) * 6.28, pace: .85 + hash01(c.id, 2) * .4, slow: giant || size >= 88 };
+  }
+  const manners = new Map();
+  const mannerOf = c => { if (!manners.has(c.id)) manners.set(c.id, manner(c)); return manners.get(c.id); };
+  function stageSpec(c) {
+    if (!stageSpecs.has(c.id)) stageSpecs.set(c.id, Object.assign({}, figure(c), { height: 1.12 }));
+    return stageSpecs.get(c.id);
+  }
+  const ENTER = 1.5, GLYPH = { swoop: '➶', slam: '!', appear: '✦', flip: '♪', leap: '★', cheer: '!' };
+  const ELEMENT = { fire: '#ff8a2a', electric: '#fff36b', ice: '#9fe8ff', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff' };
+  const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+  // Draws one figure with its feet at (x, floor). h is the height of an average-sized figure.
+  function drawActor(g, c, x, floor, h, t, since, lead) {
+    const m = mannerOf(c), age = t - since, entering = !still && age >= 0 && age < ENTER, u = age / ENTER;
+    let dy = 0, sx = 1, sy = 1, rot = 0, alpha = 1, flipX = 1, shake = 0;
+    const lift = m.hover ? h * (.2 + .05 * Math.sin(t * 1.7 * m.pace + m.phase)) : 0;
+    if (!still) {
+      const b = Math.sin(t * (m.slow ? 1.3 : 2.2) * m.pace + m.phase);
+      sy = 1 + .022 * b; sx = 1 - .014 * b; rot = (m.hover ? .05 : .018) * Math.sin(t * 1.1 * m.pace + m.phase * 1.7);
+      // Now and then a grounded figure hops or looks about.
+      const cycle = 5 + m.phase, k = ((t + m.phase * 3) % cycle) / .7;
+      if (!m.hover && !m.slow && k < 1) dy -= h * .1 * Math.sin(k * Math.PI);
+      if (m.slow && k < 1) rot += .03 * Math.sin(k * Math.PI * 2);
+    }
+    if (entering) {
+      if (m.entrance === 'swoop') { const e = ease(u * 1.6); dy -= (1 - e) * h * 2.4; x += (1 - e) * h * .9 * lead; rot += (1 - e) * .5 * lead; }
+      else if (m.entrance === 'slam') { const fall = Math.min(1, u / .32); dy -= (1 - fall * fall) * h * 2.6; if (u > .32) { const r = (u - .32) / .68; sy *= 1 - .22 * Math.exp(-r * 7) * Math.cos(r * 16); sx *= 1 + .16 * Math.exp(-r * 7) * Math.cos(r * 16); shake = Math.exp(-r * 6); } }
+      else if (m.entrance === 'appear') { const e = ease(u * 2.2); alpha = e; const pop = 1 + .28 * Math.sin(Math.min(1, u * 1.8) * Math.PI); sx *= e * pop; sy *= e * pop; }
+      else if (m.entrance === 'flip') { const hop = Math.abs(Math.sin(u * Math.PI * 2)); dy -= hop * h * .55 * (1 - u * .4); flipX = Math.cos(u * Math.PI * 4); }
+      else if (m.entrance === 'leap') { dy -= Math.sin(Math.min(1, u * 1.25) * Math.PI) * h * .7; rot += Math.sin(u * Math.PI * 2) * .22; if (u > .8) { sy *= 1 - .1 * Math.sin((u - .8) * 5 * Math.PI); } }
+      else { const hop = Math.abs(Math.sin(u * Math.PI * 3)); dy -= hop * h * .3 * (1 - u * .5); sy *= 1 + .08 * hop; rot += .12 * Math.sin(u * Math.PI * 6); }
+    }
+    const k = m.scale, fh = h * k;
+    // shadow on the floor
+    const air = Math.min(1, (lift - dy) / (h * 1.2));
+    g.save(); g.globalAlpha = .34 * (1 - air * .6) * alpha; g.fillStyle = '#04050c'; g.beginPath(); g.ellipse(x, floor, fh * .3 * (1 - air * .45), fh * .07 * (1 - air * .45), 0, 0, 7); g.fill(); g.restore();
+    if (entering && m.entrance === 'slam' && u > .32) { const r = (u - .32) / .68; g.save(); g.globalAlpha = .5 * (1 - r); g.strokeStyle = '#d9d2c0'; g.lineWidth = 2; g.beginPath(); g.ellipse(x, floor, fh * (.3 + r * .7), fh * (.06 + r * .1), 0, 0, 7); g.stroke(); g.restore(); }
+    g.save(); g.translate(x, floor - lift + dy); g.rotate(rot); g.scale(sx * flipX, sy); g.globalAlpha = alpha;
+    try { root.DA_AVATARS.draw(g, stageSpec(c), 0, -fh * .51, fh); } catch (e) { /* a figure that cannot be drawn is left out */ }
+    g.restore();
+    if (entering) {
+      // The entrance flourish: a burst behind the head and a short emote mark, fading out.
+      const fade = u < .15 ? u / .15 : Math.max(0, 1 - (u - .55) / .45), top = floor - lift + dy - fh * 1.08, col = ELEMENT[m.element] || '#ffe27a';
+      g.save(); g.globalAlpha = fade * .9; g.strokeStyle = col; g.lineWidth = Math.max(1.5, h * .035); g.lineCap = 'round';
+      for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283 + u * 1.5, r0 = fh * (.5 + u * .25), r1 = r0 + fh * .16; g.beginPath(); g.moveTo(x + Math.cos(a) * r0, floor - lift + dy - fh * .55 + Math.sin(a) * r0); g.lineTo(x + Math.cos(a) * r1, floor - lift + dy - fh * .55 + Math.sin(a) * r1); g.stroke(); }
+      const bs = Math.max(11, h * .3) * (1 + .25 * Math.sin(Math.min(1, u * 3) * Math.PI));
+      g.fillStyle = col; g.strokeStyle = '#0c0c12'; g.lineWidth = Math.max(2, bs * .16); g.font = '900 ' + bs + 'px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+      const gy = Math.max(bs, top - bs * .1 - u * h * .15); g.strokeText(GLYPH[m.entrance], x + fh * .34, gy); g.fillText(GLYPH[m.entrance], x + fh * .34, gy);
+      g.restore();
+    }
+    return { shake, entering };
+  }
+  // Where each slot stands in the group picture: a back row and a front row, fractions of the stage.
+  function groupSpots(n) {
+    const back = Math.ceil(n / 2), front = n - back, out = [];
+    for (let i = 0; i < back; i++) out.push([(i + .5) / back, .66, .88]);
+    for (let i = 0; i < front; i++) out.push([(i + 1) / (front + 1), .94, 1]);
+    return out;
+  }
+  let lastReport = [];
+  function paintLineup(cv, t) {
+    const team = cv.closest('.lobby-team'); if (team && !team.classList.contains('live')) team.classList.add('live');
+    const w = cv.clientWidth, hgt = cv.clientHeight;
+    if (!w || !hgt) return null;
+    const dpr = Math.min(2, root.devicePixelRatio || 1);
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hgt * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hgt * dpr); }
+    const picks = (cv.dataset.picks || '').split('|').filter(Boolean).map(x => { const i = x.indexOf('='); return [x.slice(0, i), x.slice(i + 1)]; });
+    const key = cv.dataset.key, first = !lineups.has(key), state = lineups.get(key) || new Map();
+    lineups.set(key, state);
+    const theirs = cv.dataset.team === 'theirs';
+    picks.forEach(([slot, id], i) => {
+      const was = state.get(slot);
+      // Whoever is already there when the lobby opens is simply standing; a new arrival enters.
+      if (!was || was.id !== id) state.set(slot, { id, since: first || !id ? -1e9 : t + (theirs ? .45 : 0) });
+    });
+    const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, hgt);
+    const strip = cv.classList.contains('strip'), actors = [];
+    if (strip) {
+      const box = cv.getBoundingClientRect(), label = theirs ? 13 : 14, h = (hgt - label) * (theirs ? .58 : .56);
+      for (const b of cv.parentNode.querySelectorAll('.lobby-slot')) {
+        const slot = b.dataset.slot || '', r = b.getBoundingClientRect();
+        actors.push({ slot, x: r.left - box.left + r.width / 2, floor: hgt - label - 2, h });
+      }
+      // The rival's strip has no slot ids on its rows: they are in the same order as the picks.
+      actors.forEach((a, i) => { if (!a.slot && picks[i]) a.slot = picks[i][0]; });
+    } else {
+      const spots = groupSpots(picks.length), h = Math.min(hgt * .36, w * .38);
+      picks.forEach(([slot], i) => actors.push({ slot, x: (.08 + spots[i][0] * .84) * w, floor: spots[i][1] * hgt - 4, h: h * spots[i][2] }));
+    }
+    const report = [];
+    let shake = 0;
+    const drawn = actors.map(a => ({ a, st: state.get(a.slot), c: known.get((state.get(a.slot) || {}).id) })).filter(x => x.c).sort((p, q) => p.a.floor - q.a.floor);
+    for (const { a, st, c } of drawn) {
+      const m = mannerOf(c), limit = strip ? Math.min(m.scale, 1.42) : m.scale;
+      const res = drawActor(g, c, a.x, a.floor, a.h * limit / m.scale, t, st.since, theirs ? 1 : -1);
+      shake = Math.max(shake, res.shake);
+      report.push({ key, kind: strip ? 'strip' : 'group', slot: a.slot, id: c.id, scale: +m.scale.toFixed(2), hover: m.hover, entrance: m.entrance, entering: res.entering });
+    }
+    // A heavy landing rattles the stage for a moment.
+    const off = shake > .05 ? Math.round(Math.sin(t * 70) * shake * 4) : 0;
+    if (cv.style.marginTop !== (off ? off + 'px' : '')) cv.style.marginTop = off ? off + 'px' : '';
+    return report;
+  }
+  let looping = false;
+  function loop() {
+    const list = doc.querySelectorAll('canvas.lobby-lineup');
+    if (!list.length) { looping = false; lineups.clear(); lastReport = []; return; }
+    const t = now(), report = [];
+    for (const cv of list) { const r = paintLineup(cv, t); if (r) report.push(...r); }
+    lastReport = report;
+    if (still) { looping = false; return; }
+    root.requestAnimationFrame(loop);
+  }
+  function startLineups() {
+    if (!ready() || !doc.querySelector('canvas.lobby-lineup')) return;
+    if (still) { loop(); return; }
+    if (!looping) { looping = true; root.requestAnimationFrame(loop); }
   }
 
   if (doc) {
@@ -94,5 +241,5 @@
     if (doc.body) start(); else doc.addEventListener('DOMContentLoaded', start);
   }
 
-  root.DA_HERO_LOBBY = { hex, previewHTML, sync, ready, lockedPreview: () => preview };
+  root.DA_HERO_LOBBY = { hex, previewHTML, lineupHTML, sync, ready, lockedPreview: () => preview, lineup: () => lastReport.slice() };
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

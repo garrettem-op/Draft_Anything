@@ -63,6 +63,27 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    assert.ok(lobby.figures>=1,name+': the locked-in figure shows in the team list');
    assert.equal(lobby.letters,26,name+': the whole A to Z rail is on screen');
    assert.ok(await page.evaluate(()=>S.champ.sel&&S.champ.sel!=='tk1'),name+': Lock in moves to the next open slot');
+   // The live line-up: the drafted figure is on the team's stage, it has just made its entrance, and the picture moves.
+   const kind=name==='phone'?'strip':'group';
+   await page.waitForFunction(k=>DA_HERO_LOBBY.lineup().some(x=>x.kind===k&&x.slot==='tk1'),kind);
+   const arrived=await page.evaluate(k=>DA_HERO_LOBBY.lineup().find(x=>x.kind===k&&x.slot==='tk1'),kind);
+   assert.equal(arrived.id,fourth,name+': the locked-in character stands in the line-up');
+   assert.equal(arrived.entering,true,name+': a newly locked-in character makes an entrance');
+   const frame=()=>page.evaluate(k=>{const cv=document.querySelector('.lobby-team.mine canvas.lobby-lineup.'+k),d=cv.getContext('2d').getImageData(0,0,cv.width,cv.height).data;let ink=0,sum=0;for(let i=3;i<d.length;i+=4)if(d[i]>40){ink++;sum=(sum+i*d[i-1]+d[i-2]*7+d[i-3]*13)%1000003;}return {ink,sum,w:cv.width};},kind);
+   const one=await frame();await page.waitForTimeout(260);const two=await frame();
+   assert.ok(Math.max(one.ink,two.ink)>300,name+': the line-up is drawn: '+JSON.stringify([one,two]));
+   assert.notEqual(one.sum,two.sum,name+': the line-up is animated');
+   // Flyers hover and big characters stand taller than small ones.
+   const cast=await page.evaluate(()=>{const pool=getCands('mcu'),tag=c=>characterAbilityTags(c)||[];
+    const flyer=pool.find(c=>tag(c).includes('natural-flight')||tag(c).includes('powered-flight')),walker=pool.find(c=>!tag(c).includes('flight')&&c.a[3]>45&&c.a[3]<70&&c!==flyer);
+    const by=[...pool].filter(c=>c!==flyer&&c!==walker).sort((a,b)=>a.a[3]-b.a[3]),small=by[0],big=by[by.length-1];
+    Object.assign(S.champ,{roster:{tk1:big,tk2:small,d1:flyer,d2:walker},sel:'d3'});render();return {big:big.id,small:small.id,flyer:flyer.id,walker:walker.id};});
+   await page.waitForFunction(([k,id])=>DA_HERO_LOBBY.lineup().some(x=>x.kind===k&&x.id===id),[kind,cast.walker]);
+   const stand=await page.evaluate(k=>Object.fromEntries(DA_HERO_LOBBY.lineup().filter(x=>x.kind===k).map(x=>[x.id,x])),kind);
+   assert.ok(stand[cast.flyer].hover&&!stand[cast.walker].hover,name+': flyers hover, others stand');
+   assert.ok(stand[cast.big].scale>stand[cast.small].scale*1.5,name+': size differences show: '+stand[cast.big].scale+' vs '+stand[cast.small].scale);
+   await page.waitForTimeout(1700);
+   assert.ok(await page.evaluate(k=>DA_HERO_LOBBY.lineup().filter(x=>x.kind===k).every(x=>!x.entering),kind),name+': entrances finish');
    await page.locator('.picker.lobby .lobby-team.mine .lobby-slot[data-slot="bn"]').click();
    assert.equal(await page.evaluate(()=>S.champ.sel),'bn',name+': a team portrait switches the slot');
    await page.locator('.picker.lobby .picker-head button[aria-label^="Close picker"]').click();
@@ -112,6 +133,7 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    await page.locator('.hero-preview .hero-lock').click();
    assert.equal(await page.evaluate(()=>Object.keys(S.campaign.roster).length),1,name+': Campaign Lock in drafts');
    assert.equal(await page.locator('.picker.open.lobby').count(),1,name+': the lobby stays open for the next pick');
+   assert.ok(await page.evaluate(()=>DA_HERO_LOBBY.lineup().some(x=>x.key==='camp:mine')),name+': Campaign has the live line-up');
    await page.evaluate(()=>{S.campaign.roster={};render();});
    await page.locator('[data-act="camp-close"]').first().click();
    const filled=await page.evaluate(()=>{
