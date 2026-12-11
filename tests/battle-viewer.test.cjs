@@ -148,8 +148,8 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.equal(mando.headgear, 'helmet'); assert.equal(mando.visorShape, 'T');
   assert.equal(raph.face, 'domino'); assert.equal(raph.mask, '#c9282d'); assert.equal(raph.shell, 1);
   assert.ok(Object.keys(avatars.LOOKS).length > 800);
-  // No figure carries a logo-style chest emblem: only plain shapes are ever drawn.
-  for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe'].includes(avatars.spec(describe(game, c)).emblem), c.id);
+  // Chest marks are plain shapes of our own drawing (a simple spider at most), never a copied logo.
+  for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe', 'spider'].includes(avatars.spec(describe(game, c)).emblem), c.id);
   // The same character always gets the same figure.
   assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
 });

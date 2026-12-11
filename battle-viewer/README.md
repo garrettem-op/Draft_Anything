@@ -15,8 +15,9 @@ pacing are staging only.
 | `viewer.js` | Turns a replay into a timeline (`build`) and draws it on a canvas (`create`). Every frame is a pure function of time, so scrubbing works. |
 | `effects.js` | Attack animations. Picks a look from the move's name, damage type and attacker (about 30 families: lightning, flame, eye beams, sabers, spells, telekinetic grip, swarms, sky pillars and so on) and draws it. |
 | `avatars.js` | Stand-in figures. Builds a small toy-style caricature for any character from plain roster data (pool, groups, colour tags, ability tags, attributes, emoji) and draws it. |
-| `looks.js` | Hand-written figures for about 900 characters, one short line each (`hg=hood helm=dkgreen face=metalmask ...`): costume colours, the kind of helmet, mask, hat or hair, cape, what they carry. General cues only. No logos, chest emblems, lettering or traced artwork, and human figures all share the same neutral toy face, so these stay original caricatures and not likenesses. |
-| `index.html` | Draft lobby (team slots down each side, a large preview with stats and slot fit, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
+| `looks.js` | Hand-written figures for about 900 characters, one short line each (`hg=hood helm=dkgreen face=metalmask ...`): costume colours, the kind of helmet, mask, hat or hair, cape, what they carry. General cues only. No copied logos, lettering or traced artwork (a chest mark is at most a plain shape of our own, like a simple spider), and human figures all share the same neutral toy face, so these stay original caricatures and not likenesses. |
+| `ingame.js` | The viewer inside the game. The game page loads it after its main script. It keeps what a replay needs for every Battle Royale the game resolves (`record.js` `install`, which listens to `playGame` and takes the trace back off the result) and gives the result screens a Watch the battle button. The battle opens by itself, full screen, the first time a Battle Royale result is shown (championship, season, Campaign and Head-to-Head all go through `daComparison` in `data/after-action.js`). |
+| `index.html` | Draft lobby (team slots down each side, a large preview, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
 
 What is shown: heroes as standing toy figures on a ring in their team's colour (giants larger, flyers hovering, teleporters blinking), each
 hero's company as ranked soldiers that fall as the engine reports casualties and fall back to the
@@ -33,3 +34,5 @@ Known limits of the prototype:
 - A trace longer than 1,500 events is cut by the engine; the page says so when it happens.
 
 Checks: `node --test tests/battle-viewer.test.cjs` and `node tests/battle-viewer-browser.cjs`.
+
+No character numbers are shown anywhere in the viewer: no attributes, ability tags, ratings or slot fit. Players are expected to know the characters. The in-game check is `node tests/battle-viewer-ingame-browser.cjs`.

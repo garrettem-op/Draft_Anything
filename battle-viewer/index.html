@@ -50,10 +50,6 @@
   .preview canvas { width:230px; height:250px; }
   .preview h2 { margin:0; font-size:28px; line-height:1.1; } .preview .pool { color:var(--glow); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:12px; }
   .preview p { margin:6px 0; color:var(--mute); }
-  .chips { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0; } .chips span { font-size:11px; background:#252a5c; border:1px solid var(--line); border-radius:99px; padding:2px 8px; color:#cfd5ff; }
-  .stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:3px 14px; font-size:12px; color:var(--mute); }
-  .stats div { display:grid; grid-template-columns:78px 1fr 24px; align-items:center; gap:6px; } .stats i { height:6px; background:#252a5c; border-radius:3px; overflow:hidden; display:block; } .stats i b { display:block; height:100%; background:var(--glow); }
-  .fit { display:inline-block; font-weight:800; color:var(--gold); margin-right:10px; }
   .filters { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:10px; }
   .filters input { flex:1 1 180px; } .pools { display:flex; flex-wrap:wrap; gap:5px; } .pools button { padding:4px 10px; font-size:12px; border-radius:99px; }
   .grid { display:flex; flex-wrap:wrap; gap:4px 2px; justify-content:center; max-height:420px; overflow:auto; padding:4px 0 8px; }
@@ -135,7 +131,7 @@
   <details>
     <summary>How this works</summary>
     <p>The page loads the real game in the background and plays one Battle Royale through its normal <code>playGame</code> path, with the engine's built-in debug trace switched on. The same seed gives the same result as an ordinary game.</p>
-    <p>Armies need both sides to pick one. Without armies it is the plain 5-on-5 fight, where the reinforcement and commander shape the ratings but do not step onto the field.</p>
+    <p>Armies need both sides to pick one. Without armies it is the plain 5-on-5 fight, where the reinforcement and commander back the team but do not step onto the field.</p>
     <p>The figures are stand-ins drawn from roster facts (colour tags, groups, abilities, size and strength), not likenesses of anyone. Positions, movement and attack effects are presentation only. Characters use their base form here.</p>
   </details>
 </main>
@@ -151,7 +147,6 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const SLOT_LABEL = { tk1: 'Tank', tk2: 'Tank', d1: 'Damage', d2: 'Damage', d3: 'Damage', bn: 'Reinforcement', cmd: 'Commander' };
-  const STAT = ['Speed', 'Agility', 'Strength', 'Size', 'Leaping', 'Endurance', 'Touch', 'Accuracy', 'Reflexes', 'IQ', 'Clutch', 'Leadership'];
   const PAGE = 72;
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   let app = null, slots = [], pos = {}, byId = new Map(), player = null, replay = null;
@@ -220,12 +215,10 @@
       }
     }
   }
-  const fitFor = c => Math.round(app.fitIn('brawl', c, pos[state.active.slot]));
   function candidates() {
     const q = state.query.trim().toLowerCase();
     const list = app.roster.filter(c => (state.pool === 'all' || c.pool === state.pool) && (!q || c.n.toLowerCase().includes(q)));
-    const fit = new Map(list.map(c => [c.id, app.fitIn('brawl', c, pos[state.active.slot])]));
-    return list.sort((a, b) => fit.get(b.id) - fit.get(a.id) || a.n.localeCompare(b.n));
+    return list.sort((a, b) => a.n.localeCompare(b.n));
   }
   function renderGrid() {
     const list = candidates(), grid = $('grid'), used = new Set(Object.values(state.teams[state.active.side]).filter(Boolean).map(c => c.id));
@@ -246,16 +239,12 @@
     box.textContent = '';
     const fig = document.createElement('div'); fig.className = 'figure';
     const info = document.createElement('div');
-    if (!c) { info.innerHTML = '<h2>Pick a character</h2><p>Choose anyone from the grid below. The list is sorted by how well they suit the highlighted slot.</p>'; fig.innerHTML = '<span style="font-size:120px;color:#4a5192;font-weight:800">?</span>'; }
+    if (!c) { info.innerHTML = '<h2>Pick a character</h2><p>Choose anyone from the grid below.</p>'; fig.innerHTML = '<span style="font-size:120px;color:#4a5192;font-weight:800">?</span>'; }
     else {
       fig.appendChild(portrait(c, 250, false));
-      const tags = (app.characterAbilityTags(c) || []).filter(Boolean).slice(0, 10), slotName = SLOT_LABEL[state.active.slot].toLowerCase();
       const mine = state.teams[state.active.side], here = mine[state.active.slot] && mine[state.active.slot].id === c.id;
       const taken = !here && Object.values(mine).some(x => x && x.id === c.id);
       info.innerHTML = '<div class="pool">' + esc(app.pools[c.pool] || c.pool) + '</div><h2>' + esc(c.n) + '</h2><p>' + esc(c.t || '') + '</p>' +
-        '<div><span class="fit">' + fitFor(c) + ' fit as ' + (state.active.side ? 'red' : 'blue') + ' ' + slotName + '</span></div>' +
-        (tags.length ? '<div class="chips">' + tags.map(t => '<span>' + esc(t.replace(/-/g, ' ')) + '</span>').join('') + '</div>' : '') +
-        '<div class="stats">' + STAT.map((n, i) => '<div>' + n + '<i><b style="width:' + c.a[i] + '%"></b></i><span>' + c.a[i] + '</span></div>').join('') + '</div>' +
         '<p style="margin-top:12px"><button class="gold" id="lock"' + (taken || here || !state.selected ? ' disabled' : '') + '>' + (taken ? 'Already on this side' : here || !state.selected ? 'Locked in' : 'Lock in') + '</button></p>';
     }
     box.appendChild(fig); box.appendChild(info);
