@@ -951,10 +951,13 @@ function renderCampaignSurgeDialog(v){
   const slot=v.surgeDialog;
   return renderBoardSurgeDialog({reveal:v.surgeReveal,base:campaignSurgeSlots(v).has(slot)?v.roster[slot]:null,scope:'challenge',closeAct:'camp-surge-close',confirmAct:'camp-variant',editAct:'camp-surge-edit'});
 }
+let campaignLobbyClosed=null;
 function renderCampaignDraft(){
   const v=S.campaign,st=campaignStage(),slots=campaignSlots(v.sport,st.rule),allowedSet=new Set(slots.map(p=>p.id)),opponent=campaignSnakeOpponent(v,st);
   const second=opponent&&campaignReady()&&st.criteria?.encounters===2?campaignSnakeSecond(v,st,opponent):null;
   if(campaignCheckExhaustion(v,st))return renderCampaignDefeat();
+  // A fresh challenge opens straight into the hero-select screen; closing it once shows the field instead.
+  if(!v.selected&&!v.surgeDialog&&!v.validationOpen&&!slots.some(p=>v.roster[p.id])&&campaignLobbyClosed!==v.seed+':'+v.step)v.selected=slots[0]?.id||null;
   const tactic=CAMPAIGN_TACTICS[opponent?.tactic||v.snake?.tactic]||CAMPAIGN_TACTICS.assault;
   const filled=slots.filter(p=>v.roster[p.id]).length,limit=campaignLimit(v.sport,st.rule),valid=campaignReady(),all=campaignBoardPool(v,st),taken=new Set(Object.values(v.roster).map(c=>c.id));
   const distinctPools=new Set(slots.filter(p=>v.roster[p.id]).map(p=>v.roster[p.id].pool)).size,minPools=st.criteria?.minDistinctPools||0;

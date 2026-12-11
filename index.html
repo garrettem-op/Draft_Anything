@@ -1326,6 +1326,48 @@ canvas.lobby-lineup.strip { display: none; }
   .picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 15px; padding: 10px 14px; }
   .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
 }
+
+/* Version 3 army and item screens: the hero-select lobby's frame, colours and Lock in. */
+.picker.lobby.v3-lobby .lobby-main { overflow: hidden; }
+.v3-lobby .v3-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 12px 18px 8px; border-bottom: 1px solid var(--line); }
+.v3-lobby .v3-head .h { margin: 0; color: var(--ink); font-size: 20px; }
+.v3-lobby .v3-head small { color: var(--muted); font-size: 13px; text-align: right; }
+.v3-preview { display: flex; align-items: center; gap: 18px; min-height: 150px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.v3-preview .who { display: grid; gap: 3px; flex: 1 1 auto; min-width: 0; }
+.v3-preview .who small:first-child { text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: #7f8cff; font-size: 12px; }
+.v3-preview .who b { font-size: 28px; line-height: 1.1; color: var(--ink); }
+.v3-preview .who small { font-size: 14px; color: var(--muted); }
+.v3-preview .who p { margin: 2px 0 0; font-size: 15px; color: var(--ink); }
+.v3-preview .hero-stage { flex: none; width: 120px; height: 120px; display: block; }
+.v3-preview .hero-stage canvas { width: 100%; height: 100%; }
+.v3-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; flex: none; }
+.v3-actions .hero-lock { font-size: 17px; padding: 12px 20px; }
+.v3-actions .btn[disabled] { opacity: .4; }
+.v3-emblem { flex: none; width: 112px; height: 124px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(var(--e1, #f2c81e), var(--e2, #8a5a12)); display: grid; place-items: center; }
+.v3-emblem > i { width: 100px; height: 112px; clip-path: inherit; background: #141834; display: grid; place-items: center; font-style: normal; font: 800 34px var(--f-display, system-ui); color: var(--e1, #f2c81e); }
+.v3-emblem svg { width: 62px; height: 62px; }
+.v3-body { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 12px 18px 16px; }
+.v3-body p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.v3-body p b { color: var(--ink); }
+.v3-body .v3-hint { color: var(--accent-strong); font-weight: 700; }
+.v3-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px 6px; }
+.v3-tile { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 6px 2px; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--muted); cursor: pointer; font: inherit; text-align: center; }
+.v3-tile:hover { background: rgba(255,255,255,.06); }
+.v3-tile.sel { background: rgba(120, 132, 255, .16); border-color: #7f8cff; box-shadow: 0 0 14px rgba(110, 124, 255, .35); color: #fff; }
+.v3-tile .v3-emblem { width: 62px; height: 69px; }
+.v3-tile .v3-emblem > i { width: 55px; height: 62px; font-size: 18px; }
+.v3-tile b { font-size: 12.5px; font-weight: 600; line-height: 1.15; }
+.v3-tile em { font-style: normal; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.v3-tile[data-relation="affinity"] em { color: #5fd38a; } .v3-tile[data-relation="rival"] em { color: #ff7a6e; }
+.v3-wait { display: grid; place-items: center; height: 100%; padding: 24px; text-align: center; color: var(--muted); font-size: 17px; }
+@media (max-width: 760px) {
+  .v3-preview { min-height: 0; padding: 8px 10px; gap: 10px; flex-wrap: wrap; }
+  .v3-preview .who b { font-size: 20px; } .v3-preview .who p { font-size: 13.5px; }
+  .v3-preview .hero-stage { width: 72px; height: 72px; } .v3-preview > .v3-emblem { width: 66px; height: 73px; } .v3-preview > .v3-emblem > i { width: 58px; height: 65px; font-size: 20px; } .v3-preview > .v3-emblem svg { width: 36px; height: 36px; }
+  .v3-actions { flex-direction: row; width: 100%; } .v3-actions .btn { flex: 1 1 0; } .v3-actions .hero-lock { font-size: 15px; padding: 10px 12px; }
+  .v3-grid { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); }
+  .v3-lobby .v3-head { padding: 8px 10px 6px; } .v3-lobby .v3-head .h { font-size: 16px; } .v3-body { padding: 8px 10px 12px; }
+}
 </style>
 </head>
 <body>
@@ -1358,7 +1400,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
-<script src="army-beta/command.js?v=20261211-v3"></script>
+<script src="army-beta/command.js?v=20261211-v3b"></script>
 <script src="army-beta/battle.js?v=20261211-v3"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
 <script src="data/items.js?v=20261211-v3"></script>
@@ -4504,13 +4546,38 @@ function armyNotes(force,field,commander){
     relation.kind==='affinity'?commander.n+' is their own commander. They fight harder under '+commander.n+'.':
     relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':''].filter(Boolean);
 }
-function armyChoices(action,field,excluded=[],heading='Choose your army',commander=null){
-  return '<section class="panel" style="padding:16px"><h2 class="h">'+esc(heading)+'</h2>'+ (field?'<p>Battlefield: '+esc(field.name)+'</p>':'<p>Your army remains with you for this tournament.</p>')+
-    armyCatalog.filter(f=>!excluded.includes(f.id)).map(f=>{
-      const relation=commander?DA_ARMY_COMMAND.relation(f,commander.id).kind:'neutral';
-      return '<div class="army-choice" data-relation="'+relation+'" style="margin:6px 0"><button class="btn" style="margin:4px" data-act="'+action+'" data-id="'+esc(f.id)+'">'+esc(f.name)+' · '+f.deployment.units+' troops</button>'+
-        armyNotes(f,field,commander).map(n=>'<div class="note">'+esc(n)+'</div>').join('')+'</div>';
-    }).join('')+'</section>';
+// Both Version 3 screens use the hero-select lobby's frame: your team down the side, a large preview in
+// the centre, a grid to choose from and Lock in. `o`: {roster, sport, name, theirs, theirName, back}.
+let armyPreview=null,itemPickSlot=null;
+function v3Lobby(main,o={},slots={}){
+  const sport=o.sport||'brawl';
+  const mine=o.roster?lobbyTeamHTML(sport,o.roster,{name:o.name,key:'v3:'+sport,...slots}):'';
+  const theirs=o.theirs?lobbyTeamHTML(sport,o.theirs,{theirs:true,name:o.theirName,key:'v3:'+sport}):'';
+  return '<section class="picker open lobby v3-lobby">'+mine+'<div class="lobby-main">'+main+'</div>'+theirs+'</section>';
+}
+const ARMY_BANNER={'spartans-300-film':['#b3262b','#c9a24a'],'achaeans':['#8a6a3a','#d9b25a'],'last-alliance':['#c9a24a','#3b6fb6'],'host-of-valinor':['#f2f2ee','#e0b82e'],'dora-milaje':['#b5362c','#e0b82e'],'crazy-88':['#f2f2ee','#1c1c24'],'rebel-troopers':['#e07a2c','#8a7a55'],'moria-orcs':['#7a9a5a','#2a2018'],'imperial-stormtroopers':['#f4f4f4','#55555e'],'first-order':['#f4f4f4','#b63b3b'],'trade-federation-b1':['#c9b48a','#6b5a3c'],'zergling-brood':['#c98a2b','#7a3b5a'],'putty-patrol':['#9a9aa5','#55555e'],'angband-host':['#d63a34','#3a2a2a'],'morgul-host':['#7fe0a8','#2f4a3a'],'ultron-sentries':['#9aa7b8','#d63a34'],'rohirrim':['#e0c27a','#3f7a45'],'pandoran-riders':['#3fa7e0','#f2c81e']};
+function armyEmblem(force){
+  const [a,b]=ARMY_BANNER[force.id]||['#f2c81e','#8a5a12'];
+  const letters=force.name.replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(w=>w&&!/^(of|the|and)$/i.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+  return '<span class="v3-emblem" style="--e1:'+a+';--e2:'+b+'"><i>'+esc(letters)+'</i></span>';
+}
+function armyChoices(action,field,excluded=[],heading='Choose your army',commander=null,o={}){
+  const forces=armyCatalog.filter(f=>!excluded.includes(f.id));
+  const shown=forces.find(f=>f.id===armyPreview)||null;
+  const relationOf=f=>commander?DA_ARMY_COMMAND.relation(f,commander.id).kind:'neutral';
+  const tag={affinity:'Own commander',rival:'Rival commander'};
+  const preview=shown?'<div class="v3-preview army-choice" data-relation="'+relationOf(shown)+'" data-id="'+esc(shown.id)+'">'+armyEmblem(shown)+
+      '<span class="who"><small>'+esc(shown.continuity)+'</small><b>'+esc(shown.name)+'</b><small>'+shown.deployment.units+' troops · '+esc(shown.deployment.unitType)+'</small></span>'+
+      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-id="'+esc(shown.id)+'">Lock in</button></span></div>'
+    :'<div class="v3-preview"><span class="who"><small>'+(field?'Battlefield · '+esc(field.name):'Season army')+'</small><b>'+esc(heading)+'</b><small>Tap an army to see how it fights, then lock in.</small></span></div>';
+  const notes=shown?armyNotes(shown,field,commander).map(n=>'<p class="note">'+esc(n)+'</p>').join(''):'';
+  const grid='<div class="v3-grid">'+forces.map(f=>{
+    const relation=relationOf(f);
+    return '<button type="button" class="v3-tile army-tile'+(shown===f?' sel':'')+'" data-act="army-preview" data-id="'+esc(f.id)+'" data-relation="'+relation+'" aria-pressed="'+(shown===f)+'">'+armyEmblem(f)+'<b>'+esc(f.name)+'</b>'+(tag[relation]?'<em>'+tag[relation]+'</em>':'')+'</button>';
+  }).join('')+'</div>';
+  const main='<div class="v3-head"><h2 class="h">'+esc(heading)+'</h2><small>'+(field?'Battlefield: '+esc(field.name):'Your army remains with you for this tournament.')+'</small></div>'+
+    preview+'<div class="v3-body">'+notes+grid+(o.back?'<p style="margin-top:14px"><button class="btn" data-act="'+o.back+'">Back to roster</button></p>':'')+'</div>';
+  return v3Lobby(main,o,{readOnly:true});
 }
 function armyCpu(score,field,excluded=[]){
   const cmd=score.rows.find(r=>r.pos.coach)?.cand?.id;
@@ -4520,18 +4587,30 @@ function armyCpu(score,field,excluded=[]){
 }
 // ----- Version 3 items: one roll per side per fight, equip to one drafted hero or decline -----
 let itemSelection=null;
-function itemChoices(action,itemId,roster,sportKey='brawl'){
-  const item=DA_ITEMS.get(itemId);
+const ITEM_GLYPH={
+  weapon:'<path d="M46 6l12 0 0 12-30 30-8-4-4-8z M18 40l-10 10 6 6 10-10" />',
+  armor:'<path d="M32 6l20 8v16c0 14-8 22-20 28C20 52 12 44 12 30V14z" />',
+  accessory:'<circle cx="32" cy="38" r="16" fill="none" stroke="currentColor" stroke-width="7"/><path d="M26 6h12l4 10H22z" />',
+  relic:'<path d="M32 4l8 18 20 2-15 13 5 21-18-11-18 11 5-21L4 24l20-2z" />',
+  artifact:'<path d="M32 4l20 20-20 36L12 24z" />'};
+function itemEmblem(item){return '<span class="v3-emblem"><i><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">'+(ITEM_GLYPH[item.kind]||ITEM_GLYPH.relic)+'</svg></i></span>';}
+function itemChoices(action,itemId,roster,o={}){
+  const sportKey=o.sport||'brawl',item=DA_ITEMS.get(itemId),frame={...o,roster,sport:sportKey};
   // A roll this copy of the game does not know (an older cached page): the fight can still go on without it.
-  if(!item)return '<section class="panel item-roll" style="padding:16px"><span class="eyebrow">Your item for this fight</span><h2 class="h">Item not available</h2><p>This copy of the game does not know the item that was rolled. Reload to get the latest version, or carry on without it.</p><button class="btn" data-act="'+action+'" data-hero="">Play without the item</button></section>';
-  const heroes=SPORTS[sportKey].pos.filter(p=>roster[p.id]);
-  return '<section class="panel item-roll" style="padding:16px"><span class="eyebrow">Your item for this fight · '+esc(item.universe)+' · '+esc(item.kind)+'</span><h2 class="h">'+esc(item.name)+'</h2>'+
-    '<p>'+esc(item.effectText)+'</p><p class="note">Limits: '+esc(item.limits)+'</p><p class="note">'+esc(item.intrinsic)+'</p>'+
-    '<p class="note">In its own story: '+esc(item.users.slice(0,5).join(', '))+'. What it does here is a game rule, not a claim about canon.</p>'+
-    '<h3 class="h" style="margin-top:12px">Give it to one hero</h3>'+
-    heroes.map(p=>'<button class="btn" style="margin:4px" data-act="'+action+'" data-hero="'+esc(roster[p.id].id)+'">'+esc(roster[p.id].n)+' · '+esc(p.ab)+'</button>').join('')+
-    '<div style="margin-top:10px"><button class="btn" data-act="'+action+'" data-hero="">Decline the item</button></div>'+
-    '<p class="note">One roll per fight. No rerolls: this item stays the same if you leave and come back.</p></section>';
+  if(!item)return v3Lobby('<div class="v3-head item-roll"><h2 class="h">Item not available</h2></div><div class="v3-body"><p>This copy of the game does not know the item that was rolled. Reload to get the latest version, or carry on without it.</p><button class="btn primary" data-act="'+action+'" data-hero="">Play without the item</button></div>',frame,{readOnly:true});
+  const slot=SPORTS[sportKey].pos.find(p=>p.id===itemPickSlot&&roster[p.id])||null,hero=slot?roster[slot.id]:null;
+  const main='<div class="item-roll" style="display:contents"><div class="v3-head"><h2 class="h">Your item for this fight</h2><small>One roll per fight. No rerolls.</small></div>'+
+    '<div class="v3-preview">'+itemEmblem(item)+(hero?heroFigure(hero,{cls:'hero-stage',full:true,px:240}):'')+
+      '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+'</small><b>'+esc(item.name)+'</b><p>'+esc(item.effectText)+'</p>'+
+      '<small>'+(hero?'Goes to '+esc(hero.n)+' · '+esc(slot.nm):'Tap one of your heroes to give it to them.')+'</small></span>'+
+      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero?'':'disabled')+'>Lock in</button>'+
+      '<button type="button" class="btn item-decline" data-act="'+action+'" data-hero="">Decline the item</button></span></div>'+
+    '<div class="v3-body">'+(hero?'':'<p class="v3-hint">Any hero on your team can use it.</p>')+
+      '<p><b>Limits.</b> '+esc(item.limits)+'</p><p><b>With a hero\'s own gear.</b> '+esc(item.intrinsic)+'</p>'+
+      '<p><b>In its own story:</b> '+esc(item.users.slice(0,5).join(', '))+'. What it does here is a game rule, not a claim about canon.</p>'+
+      '<p>This item stays the same if you leave and come back.</p>'+(o.extra||'')+
+      (o.back?'<p style="margin-top:14px"><button class="btn" data-act="'+o.back+'">Back to roster</button></p>':'')+'</div></div>';
+  return v3Lobby(main,frame,{act:'item-slot',sel:slot?slot.id:'',filledOnly:true});
 }
 function itemReportHTML(combat,names){
   const items=combat?.items;if(!items?.length)return '';
@@ -4991,7 +5070,7 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
     const hex = `<span class="lobby-hex">${c ? heroFigure(c, { cls: 'lobby-fig' }) || '<i>' + esc(p.ab) + '</i>' : '<i>?</i>'}</span>`;
     const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
     if (o.theirs) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
-    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="slot" data-slot="${esc(p.id)}" ${o.readOnly ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
   }).join('');
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
@@ -5766,12 +5845,14 @@ function renderRoom() {
   if(d.status==='armies'){
     const first=armyFirstSide(d.id),picks=d.armies||{},turn=picks[first]?(first==='host'?'guest':'host'):first;
     const field=armyField(rngFrom(d.id+':army-field'));
-    return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks),'Choose your army',armyCommanderOf(h2hRoster(d,me))):'<div class="panel" style="padding:16px">Battlefield: '+esc(field.name)+' · Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>');
+    const other=me==='host'?'guest':'host',frame=me?{roster:h2hRoster(d,me),name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other)}:{roster:h2hRoster(d,'host'),name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
+    return head('')+(me===turn?armyChoices('h-army-pick',field,Object.values(picks),'Choose your army',armyCommanderOf(h2hRoster(d,me)),frame):v3Lobby('<div class="v3-head"><h2 class="h">Armies</h2><small>Battlefield: '+esc(field.name)+'</small></div><div class="v3-wait">Waiting for '+esc(contestName(d,turn))+' to choose an army.</div>',frame,{readOnly:true}));
   }
   if(d.status==='items'){
     const rolls=h2hRolls(d),other=me==='host'?'guest':'host';
-    const theirs=me&&rolls[other]?'<div class="panel" style="padding:12px 16px">'+esc(contestName(d,other))+' rolled '+esc(DA_ITEMS.get(rolls[other])?.name||'an item')+(d.items?.[other]?' and has decided.':' and is deciding.')+'</div>':'';
-    return head('')+(me&&!d.items?.[me]?itemChoices('h-item-pick',rolls[me],h2hRoster(d,me)):'<div class="panel" style="padding:16px">Waiting for both players to decide on their items.</div>')+theirs;
+    const theirs=me&&rolls[other]?'<p>'+esc(contestName(d,other))+' rolled <b>'+esc(DA_ITEMS.get(rolls[other])?.name||'an item')+'</b>'+(d.items?.[other]?' and has decided.':' and is deciding.')+'</p>':'';
+    const frame=me?{name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other),extra:theirs}:{name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
+    return head('')+(me&&!d.items?.[me]?itemChoices('h-item-pick',rolls[me],h2hRoster(d,me),frame):v3Lobby('<div class="v3-head"><h2 class="h">Items</h2></div><div class="v3-wait">Waiting for both players to decide on their items.</div>'+(theirs?'<div class="v3-body" style="flex:none">'+theirs+'</div>':''),{...frame,roster:h2hRoster(d,me||'host')},{readOnly:true}));
   }
   // drafting
   const k = d.picks.length, onSide = sideForPick(k, d), myTurn = onSide === me, forced = forcedSlot(k, d);
@@ -6169,8 +6250,8 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (itemSelection) main = itemChoices('item-select',itemSelection.roll,campaignVariantRoster(S.campaign))+'<button class="btn" data-act="item-cancel">Back to roster</button>';
-  else if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army',armyCommanderOf(armySelection.kind==='season'?S.champ.roster:campaignVariantRoster(S.campaign)))+'<button class="btn" data-act="army-cancel">Back to roster</button>';
+  if (itemSelection) main = itemChoices('item-select',itemSelection.roll,campaignVariantRoster(S.campaign),{name:S.campaign.teamName,back:'item-cancel'});
+  else if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army',armyCommanderOf(armySelection.kind==='season'?S.champ.roster:campaignVariantRoster(S.campaign)),armySelection.kind==='season'?{roster:S.champ.roster,sport:S.champ.sport,name:S.champ.teamName,back:'army-cancel'}:{roster:campaignVariantRoster(S.campaign),name:S.campaign.teamName,back:'army-cancel'});
   else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
   else if (S.mode === 'tapone') main = TapOne.render(S.tapone || (S.tapone = TapOne.newState()));
@@ -6374,23 +6455,25 @@ document.addEventListener('click', e => {
     case 'army-select': {
       const selection=armySelection;
       if(!selection||selection.excluded?.includes(t.dataset.id)||!armyCatalog.some(f=>f.id===t.dataset.id))return;
-      armySelection=null;
+      armySelection=null;armyPreview=null;
       if(selection.kind==='season'){
         try{runChampionship(t.dataset.id);}catch(error){toast(error.message);}
       }else {try{campaignPlay(t.dataset.id,selection.field,selection.cpuId);}catch(error){toast(error.message);}}
       window.scrollTo(0,0);break;
     }
-    case 'army-cancel': armySelection=null;break;
+    case 'army-preview': armyPreview=t.dataset.id;break;
+    case 'item-slot': itemPickSlot=t.dataset.slot;break;
+    case 'army-cancel': armySelection=null;armyPreview=null;break;
     case 'item-select': {
       const selection=itemSelection;
       if(!selection)return;
-      itemSelection=null;
+      itemSelection=null;itemPickSlot=null;
       try{campaignPlay(selection.armyId,selection.field,selection.cpuId,{hero:t.dataset.hero||null});}catch(error){toast(error.message);}
       window.scrollTo(0,0);break;
     }
-    case 'item-cancel': itemSelection=null;break;
-    case 'h-army-pick': void pickH2HArmy(t.dataset.id);return;
-    case 'h-item-pick': void pickH2HItem(t.dataset.hero||null);return;
+    case 'item-cancel': itemSelection=null;itemPickSlot=null;break;
+    case 'h-army-pick': armyPreview=null;void pickH2HArmy(t.dataset.id);return;
+    case 'h-item-pick': itemPickSlot=null;void pickH2HItem(t.dataset.hero||null);return;
     case 'mode': armySelection=null; itemSelection=null; S.mode = t.dataset.mode; lsSet('da.mode', S.mode); S.gen.open = false; break;
     case 'tap-pick': {
       if (!S.tapone) S.tapone = TapOne.newState();
@@ -6473,7 +6556,7 @@ document.addEventListener('click', e => {
       }
       break;
     }
-    case 'camp-close': S.campaign.selected = null; break;
+    case 'camp-close': S.campaign.selected = null; campaignLobbyClosed = S.campaign.seed + ':' + S.campaign.step; break;
     case 'camp-reject-close': S.campaign.validationOpen=false; break;
     case 'camp-dispute-open': {
       const v=S.campaign,slot=t.dataset.slot;
@@ -6597,7 +6680,7 @@ document.addEventListener('click', e => {
     case 'c-start':
       c.stage = 'draft';
       if (handMode()) { c.sel = null; if (!handDraftReady()) initHandDraft(); else if (!c.hand.length && c.pickIdx < c.queue.length) { if (c.queue[c.pickIdx] === 0) dealHand(); else advanceDraft(); } }
-      else { c.sel = nextEmpty(c.sport, c.roster); if (window.innerWidth < 900) c.sel = null; }
+      else { c.sel = nextEmpty(c.sport, c.roster); } // the draft opens straight into the hero-select screen, on phones too
       window.scrollTo(0, 0); break;
     case 'c-setup': c.stage = 'setup'; c.sel = null; c.result = null; c.surgeDialog=null;c.surgeReveal=null;break;
     case 'slot':

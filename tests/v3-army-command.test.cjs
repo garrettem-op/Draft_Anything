@@ -25,17 +25,25 @@ test('the 23 profiles are untouched and every rival is a real roster character w
   assert.equal(COMMAND.relation({id:'spartans-300-film',commanderId:'actionmovies:leonidas'},undefined).kind,'neutral');
 });
 test('the army picker tells the player how each army stands with their Commander, in words',()=>{
-  const html=app.run(`(()=>{const xerxes=getCands('mashup').find(c=>c.id==='actionmovies:xerxes');return armyChoices('army-select',DA_ARMY_BATTLE.fields[0],[],'Draft your army',xerxes);})()`);
-  const card=id=>html.split('<div class="army-choice"').find(x=>x.includes('data-id="'+id+'"'));
-  assert.match(card('spartans-300-film'),/data-relation="rival"/);
-  assert.match(card('spartans-300-film'),/They fight worse under Xerxes\. 300 \(2006\)/);
-  assert.match(card('xerxes-infantry'),/Xerxes is their own commander/);
-  assert.match(card('rohirrim'),/data-relation="neutral"/);
-  assert.match(card('spartans-300-film'),/Phalanx\. Holds a shield line/);
+  // The hero-select layout: a grid of armies, a preview of the one tapped, and Lock in.
+  const view=id=>app.run(`(id=>{const xerxes=getCands('mashup').find(c=>c.id==='actionmovies:xerxes');armyPreview=id;const h=armyChoices('army-select',DA_ARMY_BATTLE.fields[0],[],'Draft your army',xerxes);armyPreview=null;return h;})`)(id);
+  const html=view(null);
+  const tile=id=>html.split('<button type="button" class="v3-tile').find(x=>x.includes('data-id="'+id+'"'));
+  assert.match(html,/class="picker open lobby v3-lobby"/);
+  assert.equal(html.split('data-act="army-preview"').length-1,23);
+  assert.doesNotMatch(html,/data-act="army-select"/,'nothing can be locked in before an army is previewed');
+  assert.match(tile('spartans-300-film'),/data-relation="rival"[\s\S]*Rival commander/);
+  assert.match(tile('xerxes-infantry'),/data-relation="affinity"[\s\S]*Own commander/);
+  assert.match(tile('rohirrim'),/data-relation="neutral"/);
+  const spartans=view('spartans-300-film');
+  assert.match(spartans,/class="btn primary hero-lock" data-act="army-select" data-id="spartans-300-film">Lock in/);
+  assert.match(spartans,/They fight worse under Xerxes\. 300 \(2006\)/);
+  assert.match(spartans,/Phalanx\. Holds a shield line/);
+  assert.match(view('xerxes-infantry'),/Xerxes is their own commander/);
   // Terrain-dependent support is named only where the ground allows it.
-  const hoth=app.run(`armyChoices('army-select',DA_ARMY_BATTLE.fields[2],[],'x',null)`);
+  const hoth=app.run(`(()=>{armyPreview='imperial-stormtroopers';const h=armyChoices('army-select',DA_ARMY_BATTLE.fields[2],[],'x',null);armyPreview=null;return h;})()`);
   assert.match(hoth,/Brings AT-AT walker on this ground/);
-  assert.doesNotMatch(card('imperial-stormtroopers'),/Brings/);
+  assert.doesNotMatch(view('imperial-stormtroopers'),/Brings/);
   // No ratings or modifiers are shown.
   assert.doesNotMatch(html,/%|rating|meleeOffense|\b0\.\d/i);
 });

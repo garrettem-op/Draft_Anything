@@ -19,8 +19,9 @@ async function run() {
             roster:randomRosters('brawl',getCands('mcu'),1,rngFrom(247))[0]});
           runChampionship();render();
         });
-        assert.equal(await page.locator('[data-act="army-select"]').count(),23);
-        await page.locator('[data-act="army-select"]').first().click();
+        assert.equal(await page.locator('[data-act="army-preview"]').count(),23);
+        await page.locator('[data-act="army-preview"]').first().click();
+        await page.locator('[data-act="army-select"]').click();
         const result=await page.evaluate(()=>({
           stage:S.champ.stage,
           army:S.champ.result?.teams[0].score.armyId,

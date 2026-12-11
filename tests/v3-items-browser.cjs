@@ -31,24 +31,30 @@ async function flow(browser,name,context){
  const page=await browser.newPage(context);
  const errors=[];
  page.on('pageerror',error=>errors.push(error.message));
- const shot=async label=>{if(shots)await page.screenshot({path:path.join(shots,'v3-'+label+'-'+name+'.png'),fullPage:false});};
+ const shot=async label=>{if(shots){await page.waitForTimeout(500);await page.screenshot({path:path.join(shots,'v3-'+label+'-'+name+'.png'),fullPage:false});}};
  await page.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'load',timeout:60000});
  await page.waitForFunction(()=>window.DA_ITEMS&&window.DA_BATTLE_THEATER&&typeof campaignPlay==='function',null,{timeout:60000});
  await page.evaluate(setup);
  // The army picker says how each army stands with the drafted Commander.
- const spartans=page.locator('.army-choice[data-relation="rival"]').first();
- await spartans.waitFor();
- assert.match(await spartans.textContent(),/They fight worse under Xerxes/);
- assert.match(await page.locator('.army-choice[data-relation="affinity"]').first().textContent(),/their own commander/);
- await spartans.scrollIntoViewIfNeeded();
+ // It uses the hero-select layout: full screen, team down the side, tap to preview, Lock in.
+ await page.locator('.picker.open.lobby.v3-lobby').waitFor();
+ assert.equal(await page.locator('.v3-lobby .lobby-team.mine .lobby-slot.filled').count(),7);
+ assert.equal(await page.locator('[data-act="army-select"]').count(),0);
+ await page.locator('.army-tile[data-relation="affinity"]').first().click();
+ assert.match(await page.locator('.v3-lobby .lobby-main').textContent(),/their own commander/);
+ await page.locator('.army-tile[data-relation="rival"]').first().click();
+ assert.match(await page.locator('.v3-lobby .lobby-main').textContent(),/They fight worse under Xerxes/);
  await shot('1-army-picker');
- await page.locator('[data-act="army-select"][data-id="rebel-troopers"]').click();
+ const pickArmy=async()=>{await page.locator('[data-act="army-preview"][data-id="rebel-troopers"]').click();await page.locator('[data-act="army-select"][data-id="rebel-troopers"]').click();};
+ await pickArmy();
  // The item roll: one item, its effect and limits, every drafted hero, a decline, no reroll.
  const card=page.locator('.item-roll');
  await card.waitFor();
- const first=await card.locator('h2').textContent();
- assert.equal(await page.locator('[data-act="item-select"]').count(),8);
- assert.match(await card.textContent(),/Limits:/);
+ const first=await card.locator('.v3-preview .who b').textContent();
+ assert.equal(await page.locator('.v3-lobby [data-act="item-slot"]:not([disabled])').count(),7);
+ assert.equal(await page.locator('.item-decline').count(),1);
+ assert.ok(await page.locator('.hero-lock').isDisabled(),'Lock in waits for a hero');
+ assert.match(await card.textContent(),/Limits\./);
  assert.match(await card.textContent(),/game rule, not a claim about canon/);
  assert.equal(await page.locator('button',{hasText:/reroll/i}).count(),0);
  await shot('2-item-roll');
@@ -56,11 +62,14 @@ async function flow(browser,name,context){
  await page.reload({waitUntil:'load'});
  await page.waitForFunction(()=>window.DA_ITEMS&&typeof campaignPlay==='function');
  await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign=loadCampaign();campaignPlay();render();});
- await page.locator('[data-act="army-select"][data-id="rebel-troopers"]').click();
+ await pickArmy();
  await card.waitFor();
- assert.equal(await card.locator('h2').textContent(),first);
+ assert.equal(await card.locator('.v3-preview .who b').textContent(),first);
  // Equip it on SpongeBob, a hero from another universe than the item or not: every hero is offered.
- await page.locator('[data-act="item-select"][data-hero="toons:spongebob-squarepants"]').click();
+ await page.locator('.v3-lobby [data-act="item-slot"]',{hasText:'SpongeBob'}).click();
+ assert.match(await card.textContent(),/Goes to SpongeBob SquarePants/);
+ await shot('2b-item-hero-chosen');
+ await page.locator('.hero-lock[data-act="item-select"][data-hero="toons:spongebob-squarepants"]').click();
  await page.locator('.da-results-screen').first().waitFor({timeout:30000});
  // The in-game battle opens and plays the fight with the item in it.
  const theater=page.locator('.da-theater canvas');
