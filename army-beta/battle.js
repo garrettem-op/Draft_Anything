@@ -165,8 +165,9 @@ function startBattle(forces, teams, field, rng) {
     const company=current(attacker.id,side);
     const defending=current(target.id,other);
     if(!company?.alive || !defending?.alive) throw new Error('Inactive army target');
-    // Additional impacts and friendly fire are hero strikes, not fresh company volleys.
-    if(effect.secondary||effect.redirected){
+    // Additional impacts, friendly fire and beams that reach past the front line are hero strikes, not fresh
+    // company volleys: the target's own troops are not engaged by a backline hit.
+    if(effect.secondary||effect.redirected||effect.backline&&!isTroops(target)){
       lastTactic={side};
       if(defending.role==='commander'&&defending.units>0){
         const soak=Math.max(2,Math.min(14,480/states[other].initial));
@@ -174,7 +175,16 @@ function startBattle(forces, teams, field, rng) {
         return 0;
       }
       if(isTroops(target))return 4*lose(other,target.id,Math.floor(damage/4));
-      if(effect.area)lose(other,target.id,Math.floor(damage/4));
+      if(effect.area){
+        // An area blast reaches the company, but its defences still count: a holding line wards part of it
+        // (unless flanked), a dispersed force slips part, and a Commander's item steadies the rest.
+        const theirs=doctrine[other],theirs2=gear?.[other];
+        let loss=Math.floor(damage/4);
+        if(loss&&theirs?.ward&&defending.units>=Math.min(field.frontage,8))loss-=Math.floor(loss*theirs.ward);
+        if(loss&&theirs?.evade)loss-=Math.floor(loss*theirs.evade);
+        if(loss&&theirs2?.defense>0)loss-=Math.floor(loss*Math.min(.6,theirs2.defense));
+        lose(other,target.id,loss);
+      }
       return damage;
     }
     const mine=doctrine[side], theirs=doctrine[other];

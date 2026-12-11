@@ -1894,7 +1894,7 @@
             rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
           }
           if(carry!==null&&secondary)incoming=Math.min(incoming,carry);
-          if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher,{secondary,area:effect==='area'||effect==='splash',redirected});
+          if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher,{secondary,area:effect==='area'||effect==='splash',redirected,backline:targeting==='backline'});
           if(gear&&!redirected)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
           if(finisher)f.finishers++;
           const dealt=Math.min(target.hp,incoming);
@@ -1919,10 +1919,12 @@
             log({round,type:'extract',side:target.side,fighter:target.id,by:ext.name,hp:target.hp});
           }
           if(target.hp===0){
-            f.kos++;
+            // A controlled hero's friendly-fire knockout belongs to whoever controls them, not to the victim's own side.
+            const credited=redirected?fighters[1-f.side].find(x=>x.name===controller)||f:f;
+            credited.kos++;
             armyDefeat(target);
             target.koRound=round;
-            target.koBy=f.name;
+            target.koBy=credited.name;
           }
           if(rebound>0){
             f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
