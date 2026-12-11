@@ -330,9 +330,9 @@
       case 'reinforce': return e.X ? 'Reinforcement ' + e.X.name + ' takes ' + (e.F ? e.F.name + '’s' : 'the fallen hero’s') + ' place' : '';
       case 'fall-back': return e.X && e.F ? e.F.name + '’s troops fall back to guard ' + e.X.name : '';
       // Version 3 items (data/items.js): who carries what, and the first time each effect comes into play.
-      case 'item': return !e.X ? '' : e.effect === 'equip' ? e.X.name + ' is equipped with ' + e.name
+      case 'item': return !e.X ? '' : e.onEnemy && e.effect !== 'equip' ? e.name + (e.effect === 'sap' ? ' shrinks ' + e.X.name : ' takes ' + e.amount + ' off ' + e.X.name + '’s blow') : e.effect === 'equip' ? (e.onEnemy ? e.name + ' is used on ' + e.X.name : e.X.name + ' is equipped with ' + e.name)
         : e.X.name + '’s ' + e.name + ({ strike: ' adds ' + e.amount + ' to the blow', evade: ' slips the blow', armor: ' turns ' + e.amount + ' aside', ward: ' swallows ' + e.amount,
-          save: ' rewinds the knockout', drain: ' burns its holder for ' + e.amount, lifesteal: ' restores ' + e.amount })[e.effect];
+          save: ' rewinds the knockout', drain: ' burns its holder for ' + e.amount, lifesteal: ' restores ' + e.amount, regen: ' mends ' + e.amount, sap: ' shrinks them by ' + e.amount, weaken: ' takes ' + e.amount + ' off the blow' })[e.effect];
       default: return '';
     }
   }

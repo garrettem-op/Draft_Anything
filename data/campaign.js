@@ -1031,10 +1031,14 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
       v.itemRolls={[key]:{mine,cpu}};saveCampaign();
     }
     itemRoll=v.itemRolls[key];
-    if(itemDecision===undefined&&itemRoll.mine&&!itemRoll.decision){itemSelection={armyId,field,cpuId:cpuArmyId,roll:itemRoll.mine};return;}
+    if(itemDecision===undefined&&itemRoll.mine&&!itemRoll.decision){itemSelection={armyId,field,cpuId:cpuArmyId,roll:itemRoll.mine,rival:campaignCpuActiveRoster(v,st,first.roster,0),rivalName:st.rival};return;}
     if(!itemRoll.decision){
       const hero=itemRoll.mine&&itemDecision?.hero||null;
-      itemRoll.decision={hero:Object.values(activeRoster).some(c=>c.id===hero)?hero:null};
+      // An item used on the other team names one of the first rival's heroes; the slot is kept so a
+      // two-fight finale uses it on whoever stands in that spot for the second rival.
+      const foe=DA_ITEMS.get(itemRoll.mine)?.target==='enemy',from=foe?campaignCpuActiveRoster(v,st,first.roster,0):activeRoster;
+      const slot=Object.keys(from).find(k=>from[k]?.id===hero)||null;
+      itemRoll.decision={hero:slot?hero:null,...(foe&&slot?{slot}:{})};
     }
   }
   const variants=variantForms(v);
@@ -1066,7 +1070,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
       oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
       if(itemRoll){
         // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
-        score.item={id:itemRoll.mine,hero:itemRoll.decision.hero};
+        score.item={id:itemRoll.mine,hero:itemRoll.decision.slot?rivalRoster[itemRoll.decision.slot]?.id||null:itemRoll.decision.hero};
         const cpuItem=index===0?itemRoll.cpu:DA_ITEMS.rollFight(gameSeed+':items',[activeRoster,rivalRoster],{fixed:[itemRoll.mine,undefined]})[1];
         oppScore.item=DA_ITEMS.cpuEquip(cpuItem,oppScore.rows,activeRoster);
       }

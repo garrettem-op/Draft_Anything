@@ -170,12 +170,98 @@ const CATALOG=[
     effect:{strike:{share:.30,every:2}},
     effectText:'Every second blow that lands has spinach behind it.',
     limits:'One can.',intrinsic:'Food, not a unique object. Popeye keeps his own spinach move.',weight:1},
+  // ---- Added on the owner's list of 2026-12-11 (second batch). Mjolnir and the assembled Gauntlet are
+  // in the pool by his later instruction, which replaces their earlier exclusion.
+  {id:'green-lantern-ring',artifacts:[],name:'Green Lantern power ring',kind:'accessory',universe:'DC',continuity:'DC Comics, Green Lantern titles',
+    basis:'shared',users:['Abin Sur','Hal Jordan','John Stewart','Guy Gardner','Kyle Rayner'],
+    evidence:[src('glring','Showcase #22 (1959) onward: Abin Sur\'s ring passes to Hal Jordan; the Corps issues a ring to each sector\'s Lantern','en.wikipedia.org/wiki/Green_Lantern','Rings are issued by the Guardians and pass from bearer to bearer')],
+    effect:{ward:{share:.20},strike:{share:.20,every:2}},
+    effectText:'Hard-light constructs take the first blows and put green force behind every second strike.',
+    limits:'The shield is a fixed amount and does not recharge in the fight.',intrinsic:'Corps issue, one of thousands, so it is never reserved. A Lantern on the team keeps their own ring and moves.',weight:1},
+  {id:'silmaril',artifacts:['silmaril'],name:'A Silmaril',kind:'artifact',universe:'Middle-earth',continuity:'The Silmarillion',
+    basis:'shared',users:['Fëanor','Morgoth (in the Iron Crown)','Beren and Lúthien','Dior','Elwing','Eärendil','Maedhros','Maglor'],
+    evidence:[src('silmaril','The Silmarillion: Fëanor makes the three jewels, Morgoth steals them, Beren and Lúthien recover one, and it passes to Dior, Elwing and Eärendil','tolkiengateway.net/wiki/Silmarils','The line of holders and that the jewels burn hands that have no right to them')],
+    effect:{armor:{share:.25,against:['magic','cosmic','reality']},strike:{share:.20,every:2},drain:{rate:.01,from:2}},
+    effectText:'The light of the Two Trees blunts spells and powers and puts holy fire behind every second blow. The jewel scorches the hand that holds it.',
+    limits:'Does nothing against ordinary weapons. The burn never finishes the holder on its own.',intrinsic:'One jewel of the three. A drafted Morgoth, Fëanor, Beren, Lúthien, Eärendil, Maedhros or Maglor reserves it. Anyone may hold it here; the burn is the game\'s nod to the story.',weight:.6},
+  {id:'evenstar',artifacts:['evenstar'],name:'Light of the Evenstar',kind:'relic',universe:'Middle-earth',continuity:'The Lord of the Rings film trilogy (2001 to 2003)',
+    basis:'shared',users:['Arwen','Aragorn'],
+    evidence:[src('evenstar','The Fellowship of the Ring (2001) and The Two Towers (2002): Arwen gives Aragorn her pendant; it calls him back after the warg attack','tolkiengateway.net/wiki/The_Evenstar_(The_Lord_of_the_Rings:_The_Two_Towers_scene)','The pendant is a film object given by Arwen to Aragorn')],
+    effect:{save:{share:.25},regen:{rate:.015}},
+    effectText:'Arwen\'s grace mends the bearer a little each round and, once, calls them back from the blow that would end their fight.',
+    limits:'The rescue works once and does not undo an outright finisher.',intrinsic:'One pendant. A drafted Arwen or Aragorn reserves it.',weight:1},
+  {id:'super-soldier-serum',artifacts:[],name:'Super-soldier serum',kind:'accessory',universe:'Marvel',continuity:'Marvel Cinematic Universe',
+    basis:'unbound',users:['Steve Rogers','Red Skull','Isaiah Bradley','Bucky Barnes','John Walker','the Flag Smashers'],
+    evidence:[src('serum','Captain America: The First Avenger (2011), The Falcon and the Winter Soldier (2021)','en.wikipedia.org/wiki/Steve_Rogers_(Marvel_Cinematic_Universe)','Erskine\'s serum and later copies are given to many people')],
+    effect:{vigor:{share:.15},strike:{share:.15,every:1,on:'standard'}},
+    effectText:'Peak human and then some: the hero enters with more health and their ordinary attacks hit harder.',
+    limits:'Adds nothing to a signature move.',intrinsic:'A dose, not a unique object. A hero who already had the serum keeps their own strength and gains this on top as a game rule.',weight:1},
+  {id:'heart-shaped-herb',artifacts:[],name:'Wakandan heart-shaped herb',kind:'accessory',universe:'Marvel',continuity:'Marvel Cinematic Universe',
+    basis:'shared',users:['T\'Challa','Killmonger','Shuri','earlier Black Panthers'],
+    evidence:[src('herb','Black Panther (2018) and Black Panther: Wakanda Forever (2022): T\'Challa, Killmonger and Shuri each take the herb','en.wikipedia.org/wiki/Black_Panther_(film)','The herb gives the Black Panther\'s strength to whoever takes it')],
+    effect:{strike:{share:.20,every:1,on:'standard'},armor:{share:.15,against:PHYSICAL}},
+    effectText:'The purple herb grants the Panther\'s strength: ordinary attacks hit harder and weapons bite less deep.',
+    limits:'Adds nothing to a signature move. Does nothing against spells and powers.',intrinsic:'A dose, not a unique object. A Black Panther on the team keeps their own powers.',weight:1},
+  {id:'palantir',artifacts:['palantir'],name:'Palantír',kind:'relic',universe:'Middle-earth',continuity:'The Lord of the Rings',
+    basis:'shared',users:['Saruman','Denethor','Sauron','Peregrin Took','Aragorn'],
+    evidence:[src('palantir','The Two Towers and The Return of the King: the Orthanc-stone passes from Saruman to Pippin to Aragorn; Denethor uses the stone of Minas Tirith','tolkiengateway.net/wiki/Palant%C3%ADri','The seeing-stones and who looked into them')],
+    effect:{evade:{every:4,aimedOnly:true},strike:{share:.15,every:3},drain:{rate:.01,from:3}},
+    effectText:'The seeing-stone shows what the enemy will do: every fourth aimed blow is foreseen and every third strike finds its opening. Looking too long wears on the mind.',
+    limits:'A foreseen blow still grazes. Powers that need no aim are not foreseen.',intrinsic:'One of seven stones, treated as one object. A drafted Saruman or Denethor reserves it.',weight:1},
+  {id:'super-mushroom',artifacts:[],name:'Super Mushroom',kind:'accessory',universe:'Super Mario',continuity:'Super Mario series',
+    basis:'unbound',users:['Mario','Luigi','Peach','Toad','anyone who touches one'],
+    evidence:[src('mushroom','Super Mario Bros. (1985) onward: the mushroom makes whoever takes it grow','www.mariowiki.com/Super_Mushroom','The Super Mushroom\'s effect and that any player character can use it')],
+    effect:{vigor:{share:.25}},
+    effectText:'The hero grows: they enter the fight with a quarter more health.',
+    limits:'Health only. It adds nothing to attacks.',intrinsic:'An ordinary power-up, not a unique object. Mario\'s own forms are unchanged.',weight:1},
+  {id:'poison-mushroom',artifacts:[],name:'Poison Mushroom',kind:'accessory',universe:'Super Mario',continuity:'Super Mario series',target:'enemy',
+    basis:'unbound',users:['Mario and Luigi (as victims)','any fighter hit by one in Super Smash Bros.'],
+    evidence:[src('poison','Super Mario Bros.: The Lost Levels (1986) onward; Super Smash Bros. series: it harms or shrinks whoever touches it','www.mariowiki.com/Poison_Mushroom','The Poison Mushroom hurts or shrinks the one who takes it')],
+    effect:{sap:{share:.18},weaken:{share:.15}},
+    effectText:'Use it on one opposing hero: they shrink, entering the fight with less health and landing lighter blows.',
+    limits:'One opponent only. It cannot knock anyone out by itself.',intrinsic:'An ordinary item, not a unique object. It is the only item used on the other team.',weight:1},
+  {id:'pandoras-box',artifacts:['pandoras-box'],name:'Pandora\'s Box',kind:'artifact',universe:'God of War',continuity:'God of War (2005) and God of War III (2010), after the Greek myth',
+    basis:'shared',users:['Pandora (myth)','Zeus (sealed it)','Kratos'],
+    evidence:[src('box','God of War (2005): Kratos opens the Box and gains the power to kill a god; God of War III (2010): the evils it held and the hope left inside','en.wikipedia.org/wiki/God_of_War_(2005_video_game)','Kratos retrieves and opens Pandora\'s Box'),
+      src('myth','Hesiod, Works and Days: the jar releases evils on the world and hope remains inside','en.wikipedia.org/wiki/Pandora%27s_box','The myth of the jar: evils loosed, hope remaining')],
+    effect:{strike:{share:.30,every:2},drain:{rate:.03,from:1},save:{share:.20}},
+    effectText:'Opening it grants god-killing power on every second blow and looses evils that eat at the opener each round. Hope is still at the bottom: once, it keeps them standing.',
+    limits:'The evils never finish the opener on their own. The rescue works once and does not undo an outright finisher.',intrinsic:'One box. A drafted Kratos keeps his own moves; it is not reserved, because no drafted form carries it.',weight:.6},
+  {id:'mjolnir',artifacts:['mjolnir'],name:'Mjolnir',kind:'weapon',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Thor','Odin','Vision','Captain America','Jane Foster','Hela (caught and broke it)'],
+    evidence:[src('mjolnir','Thor (2011), Avengers: Age of Ultron (2015), Avengers: Endgame (2019), Thor: Love and Thunder (2022)','en.wikipedia.org/wiki/Thor_(Marvel_Cinematic_Universe)','Mjolnir is lifted by Vision, Captain America and Jane Foster as well as Thor')],
+    effect:{strike:{share:.30,every:2}},
+    effectText:'Every second blow lands with the hammer and its lightning.',
+    limits:'A knockout blow gains nothing.',intrinsic:'One hammer. A drafted Thor or Worthy Captain America reserves it. In this game anyone can lift it: the owner ruled out worthiness checks.',weight:.6},
+  {id:'infinity-gauntlet',artifacts:['infinity-gauntlet'],name:'Infinity Gauntlet',kind:'artifact',universe:'Marvel',continuity:'Marvel Cinematic Universe films',
+    basis:'shared',users:['Thanos','Hulk (Stark\'s gauntlet)','Tony Stark (Stark\'s gauntlet)'],
+    evidence:[src('gauntlet','Avengers: Infinity War (2018) and Avengers: Endgame (2019): Thanos, Hulk and Stark each use all six stones and each is maimed or killed by it','en.wikipedia.org/wiki/Infinity_Stones','Who wielded the assembled stones and what it cost them')],
+    effect:{strike:{share:.35,every:1},ward:{share:.25},save:{share:.30},drain:{rate:.05,from:1}},
+    effectText:'All six stones at once: every blow hits far harder, reality shields the wearer and time rewinds one knockout. Wearing it burns the wearer badly every round.',
+    limits:'The burn never finishes the wearer on its own. The rescue works once.',intrinsic:'Contains all six Infinity Stones, so it is never rolled when any stone is already on the field, and no stone is rolled beside it.',weight:.2},
+  {id:'lightsaber',artifacts:[],name:'Lightsaber',kind:'weapon',universe:'Star Wars',continuity:'Star Wars films',
+    basis:'unbound',users:['Han Solo (on Hoth)','Finn','General Grievous','many Jedi and Sith'],
+    evidence:[src('saber','The Empire Strikes Back (1980): Han cuts open the tauntaun with Luke\'s saber; The Force Awakens (2015): Finn fights with one; Revenge of the Sith (2005): Grievous','www.starwars.com/databank/finn','Characters without the Force have fought with lightsabers')],
+    effect:{strike:{share:.20,every:1,on:'standard'},armor:{share:.10,against:['tech']}},
+    effectText:'The hero\'s ordinary attacks become lightsaber cuts, and the blade bats away some blaster fire and gadgets.',
+    limits:'Adds nothing to a signature move. No Force powers come with it.',intrinsic:'A common weapon, not a unique object. A Jedi or Sith on the team keeps their own saber and moves.',weight:1},
+  {id:'noisy-cricket',artifacts:[],name:'The Noisy Cricket',kind:'weapon',universe:'Men in Black',continuity:'Men in Black (1997)',
+    basis:'unbound',users:['Agent J','Agent K (issues it)'],
+    evidence:[src('cricket','Men in Black (1997): K hands J the tiny pistol; its blast throws J backwards','en.wikipedia.org/wiki/Men_in_Black_(1997_film)','The Noisy Cricket is agency equipment with a huge blast and recoil')],
+    effect:{strike:{share:.60,every:4}},
+    effectText:'A tiny pistol with an enormous blast: every fourth blow hits far harder than it has any right to.',
+    limits:'The recoil means it only fires on every fourth blow.',intrinsic:'Agency equipment, not a unique object.',weight:1},
+  {id:'aku-aku-mask',artifacts:['aku-aku'],name:'Aku Aku mask',kind:'relic',universe:'Crash Bandicoot',continuity:'Crash Bandicoot series',
+    basis:'shared',users:['Crash Bandicoot','Coco Bandicoot'],
+    evidence:[src('aku','Crash Bandicoot (1996) onward: the mask takes a hit for Crash; a third mask makes him briefly invincible','en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)','Aku Aku masks shield the player from damage')],
+    effect:{ward:{share:.25}},
+    effectText:'The spirit mask floats beside the hero and takes the first blows for them.',
+    limits:'The protection is a fixed amount and does not refill.',intrinsic:'One guardian mask. A drafted Crash Bandicoot reserves it.',weight:1},
 ];
 
-// Signature gear that stays out of the pool, with the reason. Mjolnir and the Lasso of Truth are the
-// owner's own examples (issue #725 and the 2026-12-11 decisions).
+// Signature gear that stays out of the pool, with the reason. The Lasso of Truth is the owner's own
+// example (issue #725). Mjolnir was excluded at first and added to the pool by the owner later the same day.
 const EXCLUDED=Object.freeze([
-  {name:'Mjolnir',reason:'Owner decision: excluded even though others have lifted it. It is Thor\'s signature weapon.'},
   {name:'Lasso of Truth',reason:'Owner example (#725): Wonder Woman\'s signature gear.'},
   {name:'Stormbreaker',reason:'Forged for Thor.'},
   {name:'Captain America\'s shield',reason:'Personal signature gear even though it was later handed on.'},
@@ -184,7 +270,6 @@ const EXCLUDED=Object.freeze([
   {name:'Andúril / Narsil',reason:'The heirloom of Elendil\'s line; Aragorn\'s and Elendil\'s signature sword.'},
   {name:'Glamdring',reason:'Gandalf\'s signature sword in the roster\'s continuity.'},
   {name:'Blade of Olympus, BFG 9000, Triton\'s trident',reason:'Each is the recorded signature move of a drafted character.'},
-  {name:'Infinity Gauntlet (assembled)',reason:'Not rolled in this pass. Its identity and the six stones it contains are defined so a drafted Gauntlet form reserves them all.'},
   {name:'Pokémon held items',reason:'Waiting on the offline Pokémon research.'},
 ]);
 
@@ -212,6 +297,13 @@ const INTRINSIC=Object.freeze([
   {id:'starwars:bo-katan-kryze',artifacts:['darksaber']},
   {id:'starwars:moff-gideon',artifacts:['darksaber']},
   {id:'dc:doctor-fate',artifacts:['helmet-of-fate']},
+  {id:'mcu:thor',artifacts:['mjolnir']},
+  {id:'mcu:captain-america',form:'Worthy Captain America',artifacts:['mjolnir']},
+  {id:'lotr:morgoth-melkor',artifacts:['silmaril']},{id:'lotr:feanor',artifacts:['silmaril']},{id:'lotr:beren-erchamion',artifacts:['silmaril']},
+  {id:'lotr:luthien-tinuviel',artifacts:['silmaril']},{id:'lotr:earendil',artifacts:['silmaril']},{id:'lotr:maedhros',artifacts:['silmaril']},{id:'lotr:maglor',artifacts:['silmaril']},
+  {id:'lotr:arwen-undomiel',artifacts:['evenstar']},{id:'lotr:aragorn',artifacts:['evenstar']},
+  {id:'lotr:saruman',artifacts:['palantir']},{id:'lotr:denethor-ii',artifacts:['palantir']},
+  {id:'games:crash-bandicoot',artifacts:['aku-aku']},
 ]);
 
 const byId=new Map(CATALOG.map(item=>[item.id,item]));
@@ -274,14 +366,15 @@ function rollFight(seed,rosters,options={}){
   }
   return rolls;
 }
-// Is this decision legal for this fight? Returns '' when it is, otherwise the reason.
+// Is this decision legal for this fight? Returns '' when it is, otherwise the reason. `roster` is the team
+// the item is used on: the side's own team, or the other team for an item with target:'enemy'.
 function illegal(decision,roster,rosters,otherItems=[]){
   if(!decision||decision.id==null)return '';
   const item=get(decision.id);
   if(!item)return 'unknown item';
   if(clash(item,reserved(rosters)))return 'already carried by a drafted hero';
   for(const other of otherItems){const o=get(other);if(o&&(o.id===item.id||clash(item,identitiesOf(o))))return 'already in this fight';}
-  if(decision.hero!=null&&!candidatesOf(roster).some(c=>c.id===decision.hero))return 'hero is not on this team';
+  if(decision.hero!=null&&!candidatesOf(roster).some(c=>c.id===decision.hero))return item.target==='enemy'?'that hero is not on the other team':'hero is not on this team';
   return '';
 }
 const DEFENSIVE=['armor','ward','save','evade'];
@@ -291,6 +384,8 @@ const DEFENSIVE=['armor','ward','save','evade'];
 function cpuEquip(itemId,rows,enemyRoster){
   const item=get(itemId);
   if(!item)return {id:itemId??null,hero:null};
+  // An item used on the other team goes on their first front-line hero.
+  if(item.target==='enemy'){const foe=candidatesOf(enemyRoster)[0];return {id:item.id,hero:foe?foe.id:null};}
   const versus=item.effect.strike?.versus;
   if(versus&&Object.keys(item.effect).length===1&&!candidatesOf(enemyRoster).some(c=>versus.includes(c.id)))return {id:item.id,hero:null};
   const active=rows.filter(r=>r.cand&&!r.pos?.coach&&!r.pos?.bench);
@@ -308,34 +403,49 @@ function attach(teams,fighters,log){
   const decisions=teams.map(team=>team?.item||null);
   if(!decisions.some(Boolean))return null;
   const rosters=teams.map(team=>(team?.rows||[]).filter(r=>r.cand).map(r=>r.cand));
-  const records=[],carried=new Map();
+  // `carried`: a hero's own item. `cursed`: an item the other team used on them (they can have both).
+  const records=[],carried=new Map(),cursed=new Map();
   decisions.forEach((decision,side)=>{
     if(!decision)return;
     const item=get(decision.id);
     const others=decisions.filter((d,i)=>i<side&&d?.id!=null&&d.hero!=null).map(d=>d.id);
-    const why=illegal(decision,rosters[side],rosters,others);
-    const hero=rosters[side].find(c=>c.id===decision.hero)||null;
+    const onEnemy=item?.target==='enemy',on=onEnemy?1-side:side;
+    const why=illegal(decision,rosters[on]||[],rosters,others);
+    const hero=(rosters[on]||[]).find(c=>c.id===decision.hero)||null;
     const record={side,itemId:decision.id??null,name:item?.name||'',kind:item?.kind||'',universe:item?.universe||'',
-      heroId:hero&&!why?hero.id:null,heroName:hero&&!why?hero.n:'',declined:decision.id!=null&&decision.hero==null,
+      heroId:hero&&!why?hero.id:null,heroName:hero&&!why?hero.n:'',onEnemy,declined:decision.id!=null&&decision.hero==null,
       exhausted:decision.id==null,void:why,effectText:item?.effectText||'',fought:false,triggers:0,firstRound:0,lastRound:0,
       added:0,prevented:0,cost:0,healed:0,saved:0,timeline:[]};
     records.push(record);
-    if(item&&hero&&!why)carried.set(side+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,saved:false,from:0,seen:new Set()});
+    if(item&&hero&&!why)(onEnemy?cursed:carried).set(on+'|'+hero.id,{item,record,hits:0,taken:0,ward:null,saved:false,from:0,seen:new Set()});
   });
   const gearOf=f=>f?carried.get(f.side+'|'+f.id)||null:null;
+  const curseOf=f=>f?cursed.get(f.side+'|'+f.id)||null:null;
   function note(g,f,round,effect,amount,extra){
     const r=g.record;
     r.triggers++;if(!r.firstRound)r.firstRound=round;r.lastRound=round;
     if(r.timeline.length<12)r.timeline.push({round,effect,amount});
     // The trace gets the first trigger of each kind and every rescue; totals are in the report.
-    if(!g.seen.has(effect)||effect==='save'){g.seen.add(effect);log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...extra});}
+    if(!g.seen.has(effect)||effect==='save'){g.seen.add(effect);log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...(g.record.onEnemy?{onEnemy:true}:{}),...extra});}
   }
   function join(f,round=0){
+    const c=curseOf(f);
+    if(c&&!c.record.fought){
+      c.record.fought=true;
+      log({round,type:'item',side:f.side,fighter:f.id,item:c.item.id,name:c.item.name,effect:'equip',amount:0,hp:f.hp,onEnemy:true});
+      const sap=c.item.effect.sap;
+      if(sap&&f.hp>1){
+        const lost=Math.min(f.hp-1,Math.max(1,Math.round(f.maxHp*sap.share)));
+        f.maxHp=Math.max(1,f.maxHp-lost);f.hp-=lost;c.record.sapped=(c.record.sapped||0)+lost;note(c,f,Math.max(1,round),'sap',lost);
+      }
+    }
     const g=gearOf(f);
     if(!g||g.record.fought)return;
     g.record.fought=true;
     // Round limits count from the round the holder enters, so a late Commander or Reinforcement still gets them.
     g.from=Math.max(0,round-1);
+    const vigor=g.item.effect.vigor;
+    if(vigor){const more=Math.max(1,Math.round(f.maxHp*vigor.share));f.maxHp+=more;f.hp+=more;g.record.healed+=more;}
     if(g.item.effect.ward)g.ward=Math.round(f.maxHp*g.item.effect.ward.share);
     log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect:'equip',amount:0,hp:f.hp});
   }
@@ -343,7 +453,8 @@ function attach(teams,fighters,log){
   // Start of a round: what the item costs its holder.
   function round(n){
     for(const team of fighters)for(const f of team){
-      const g=gearOf(f),drain=g?.item.effect.drain;
+      const g=gearOf(f),drain=g?.item.effect.drain,regen=g?.item.effect.regen;
+      if(regen&&f.hp>0&&f.hp<f.maxHp){const back=Math.min(f.maxHp-f.hp,Math.max(1,Math.round(f.maxHp*regen.rate)));f.hp+=back;g.record.healed+=back;note(g,f,n,'regen',back);}
       if(!drain||f.hp<=1||n<drain.from)continue;
       const amount=Math.min(f.hp-1,Math.max(1,Math.round(f.maxHp*drain.rate)));
       f.hp-=amount;g.record.cost+=amount;note(g,f,n,'drain',amount);
@@ -353,7 +464,11 @@ function attach(teams,fighters,log){
   function strike(f,target,incoming,ctx){
     // A blow the army layer stopped outright (a guarded Commander) never reaches the hero or the item.
     if(ctx.finisher||incoming<=0)return incoming;
-    const a=gearOf(f),t=gearOf(target);
+    const a=gearOf(f),t=gearOf(target),w=curseOf(f);
+    if(w?.item.effect.weaken&&incoming>1){
+      const less=Math.min(incoming-1,Math.max(1,Math.round(incoming*w.item.effect.weaken.share)));
+      incoming-=less;w.record.prevented+=less;note(w,f,ctx.round,'weaken',less,{target:target.id});
+    }
     if(a){
       a.hits++;
       const s=a.item.effect.strike;
@@ -414,7 +529,7 @@ function validateCatalog(catalog=CATALOG){
   return true;
 }
 
-const VERSION='2026-12-11';
+const VERSION='2026-12-11b';
 const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
 if(root)root.DA_ITEMS=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;

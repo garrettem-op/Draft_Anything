@@ -12,8 +12,11 @@ test('catalog is complete, sourced and spans several universes; signature gear i
   assert.ok(ITEMS.CATALOG.length>=20);
   assert.ok(new Set(ITEMS.CATALOG.map(i=>i.universe)).size>=8);
   for(const kind of ['weapon','armor','accessory','relic','artifact'])assert.ok(ITEMS.CATALOG.some(i=>i.kind===kind),kind);
-  assert.ok(!ITEMS.CATALOG.some(i=>/mjolnir|lasso|master sword/i.test(i.name+i.id)));
-  assert.ok(ITEMS.EXCLUDED.some(x=>x.name==='Mjolnir'));
+  assert.ok(!ITEMS.CATALOG.some(i=>/lasso|master sword|stormbreaker/i.test(i.name+i.id)));
+  // Mjolnir and the assembled Gauntlet were excluded at first and added by the owner later the same day.
+  assert.ok(ITEMS.get('mjolnir')&&ITEMS.get('infinity-gauntlet')&&!ITEMS.EXCLUDED.some(x=>/mjolnir|gauntlet/i.test(x.name)));
+  assert.ok(ITEMS.EXCLUDED.some(x=>x.name==='Lasso of Truth'));
+  assert.equal(ITEMS.CATALOG.length,37);
   assert.equal(ITEMS.CATALOG.filter(i=>i.id.endsWith('-stone')).length,6);
 });
 test('every reservation and matchup id names a real roster entry and form',()=>{
@@ -43,14 +46,16 @@ test('a drafted form that already carries an artifact reserves it, including sto
 test('one roll per side: seeded, repeatable, never the same artifact on both sides, deterministic when the pool runs out',()=>{
   const rosters=[[{id:'mcu:vision',n:'Vision'}],[{id:'lotr:frodo-baggins',n:'Frodo Baggins'}]];
   const seen=new Set();
-  for(let i=0;i<400;i++){
+  for(let i=0;i<1500;i++){
     const [a,b]=ITEMS.rollFight('fight-'+i,rosters);
     assert.deepEqual(ITEMS.rollFight('fight-'+i,rosters),[a,b]);
     assert.notEqual(a,b);
     assert.ok(a!=='mind-stone'&&b!=='mind-stone'&&a!=='one-ring'&&b!=='one-ring');
+    // Vision's stone is on the field, so the Gauntlet that contains it cannot be rolled either.
+    assert.ok(a!=='infinity-gauntlet'&&b!=='infinity-gauntlet');
     seen.add(a);seen.add(b);
   }
-  assert.equal(seen.size,ITEMS.CATALOG.length-2);
+  assert.equal(seen.size,ITEMS.CATALOG.length-3);
   // A roll that was already revealed is kept; only the open side is rolled.
   assert.equal(ITEMS.rollFight('fight-1',rosters,{fixed:['sting',undefined]})[0],'sting');
   assert.notEqual(ITEMS.rollFight('fight-1',rosters,{fixed:['sting',undefined]})[1],'sting');
@@ -176,6 +181,33 @@ test('the CPU avoids an army whose researched rival is its own Commander',()=>{
   assert.ok(out.total>50);
   assert.equal(out.rival,0);
 });
+test('second batch: the Gauntlet and its stones never meet, owners reserve their gear, and the new effects act in real fights',()=>{
+  // No fight ever holds the Gauntlet and a loose stone, and a drafted Thor keeps Mjolnir out of the pool.
+  let gauntlets=0;
+  for(let i=0;i<3000;i++){
+    const rolls=ITEMS.rollFight('batch2-'+i,[[],[]]);
+    if(rolls.includes('infinity-gauntlet')){gauntlets++;assert.ok(!rolls.some(id=>id&&id.endsWith('-stone')));}
+    assert.ok(!ITEMS.rollFight('batch2-'+i,[[{id:'mcu:thor',n:'Thor'}],[{id:'lotr:saruman',n:'Saruman'}]]).some(id=>id==='mjolnir'||id==='palantir'));
+  }
+  assert.ok(gauntlets>0,'the Gauntlet can be rolled');
+  const seed='v3-item-families';
+  const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
+  const hero=base.ids[0][0],foe=base.ids[1][0];
+  const run=(id,on=hero)=>app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(on)}},null])`).items[0];
+  assert.ok(run('super-mushroom').healed>0,'the Super Mushroom adds health on entry');
+  assert.ok(run('evenstar').healed>0,'the Evenstar mends its bearer');
+  for(const id of ['mjolnir','lightsaber','green-lantern-ring','infinity-gauntlet','pandoras-box'])assert.ok(run(id).added>0,id);
+  assert.ok(run('aku-aku-mask').prevented>0);
+  // The Poison Mushroom is used on the other team, and only on the other team.
+  const poison=run('poison-mushroom',foe);
+  assert.equal(poison.void,'');
+  assert.equal(poison.onEnemy,true);
+  assert.equal(poison.heroId,foe);
+  assert.ok(poison.sapped>0&&poison.prevented>0);
+  assert.equal(run('poison-mushroom',hero).void,'that hero is not on the other team');
+  const html=app.run(`r=>itemReportHTML({items:[r]},['Us','Them'])`)(poison);
+  assert.match(html,/<b>Us<\/b> used Poison Mushroom on /);
+});
 test('CPU plays by the same rules: one legal item, on its own drafted hero, or a reasoned decline',()=>{
   const checked=app.run(`(()=>{
     const out=[];
@@ -185,14 +217,14 @@ test('CPU plays by the same rules: one legal item, on its own drafted hero, or a
       const rosters=[A,B].map(t=>t.rows.map(r=>r.cand));
       const [mine,cpu]=DA_ITEMS.rollFight(seed,rosters);
       const d=DA_ITEMS.cpuEquip(cpu,B.rows,rosters[0]);
-      out.push({cpu,d,own:B.rows.filter(r=>!r.pos.coach&&!r.pos.bench).some(r=>r.cand.id===d.hero),why:DA_ITEMS.illegal(d,rosters[1],rosters,[mine]),mine});
+      out.push({cpu,d,own:B.rows.filter(r=>!r.pos.coach&&!r.pos.bench).some(r=>r.cand.id===d.hero),foe:DA_ITEMS.get(cpu)?.target==='enemy',onFoe:rosters[0].some(c=>c.id===d.hero),why:DA_ITEMS.illegal(d,DA_ITEMS.get(cpu)?.target==='enemy'?rosters[0]:rosters[1],rosters,[mine]),mine});
     }
     return out;})()`);
   for(const x of checked){
     assert.equal(x.d.id,x.cpu);
     assert.equal(x.why,'');
     assert.notEqual(x.cpu,x.mine);
-    if(x.d.hero===null)assert.equal(x.cpu,'kryptonite');else assert.ok(x.own);
+    if(x.d.hero===null)assert.equal(x.cpu,'kryptonite');else if(x.foe)assert.ok(x.onFoe,'an item for the other team goes on one of their heroes');else assert.ok(x.own);
   }
   assert.ok(checked.some(x=>x.d.hero));
 });
@@ -232,6 +264,27 @@ test('Campaign: the roll is saved when revealed and survives reload, backing out
   assert.match(result.report,/class="panel item-report"/);
   assert.ok(result.report.includes(result.name)&&result.report.includes(result.hero));
   assert.equal(Object.values(result.stored)[0].decision.hero.length>0,true);
+});
+test('Campaign: an item for the other team is picked from the rival\'s heroes and reported that way',()=>{
+  const a=loadApp();
+  const out=a.run(`(()=>{
+    const v=S.campaign={...campaignDefault(),sport:'brawl',status:'draft',step:0,stageOrder:[8,0,1,2,3,4,5,6,7,9],seed:'v3-poison-campaign',teamName:'Poison test'};
+    const c=getCands('mashup');v.roster={tk1:c[0],tk2:c[1],d1:c[2]};
+    campaignPlay();const army=armySelection;armySelection=null;
+    v.itemRolls={'0:1':{mine:'poison-mushroom',cpu:'sting'}};
+    campaignPlay(armyCatalog[0].id,army.field,army.cpuId);
+    const sel=itemSelection,rivalIds=Object.values(sel.rival||{}).map(x=>x.id);
+    itemPickSlot=Object.keys(sel.rival)[0];
+    const screen=itemChoices('item-select',sel.roll,campaignVariantRoster(v),{name:'x',theirs:sel.rival,theirName:sel.rivalName});
+    itemSelection=null;itemPickSlot=null;
+    campaignPlay(sel.armyId,sel.field,sel.cpuId,{hero:rivalIds[0]});
+    return {rival:rivalIds[0],own:c[0].id,screen,decision:v.itemRolls['0:1'].decision.hero,report:v.result?.report||''};
+  })()`);
+  assert.match(out.screen,/lobby-team theirs[\s\S]*data-act="item-slot"/,'the other team\'s heroes are the ones to tap');
+  assert.ok(out.screen.includes('data-act="item-select" data-hero="'+out.rival+'"'));
+  assert.doesNotMatch(out.screen,/lobby-team mine[\s\S]*?data-act="item-slot"[\s\S]*lobby-main/);
+  assert.equal(out.decision,out.rival);
+  assert.match(out.report,/used Poison Mushroom on /);
 });
 test('Campaign: restarting before the first fight does not give a new roll',()=>{
   const a=loadApp();

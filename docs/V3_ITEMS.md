@@ -17,17 +17,25 @@ Code: `data/items.js` (catalog, pool rules, combat layer). Tests: `tests/v3-item
 
 ## Catalog
 
-23 items from 10 universes: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
+37 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
+
+The owner's second list (2026-12-11), all 14 added: Green Lantern power ring, a Silmaril, Light of the Evenstar, super-soldier serum, Wakandan heart-shaped herb, Palantír, Super Mushroom, Poison Mushroom, Pandora's Box, Mjolnir, Infinity Gauntlet, lightsaber, the Noisy Cricket, Aku Aku mask.
+
+- **Mjolnir and the Infinity Gauntlet** were excluded in the first pass (Mjolnir by the owner's own earlier ruling) and are in the pool by his later instruction. Anyone can lift Mjolnir here: there are no worthiness checks. The Gauntlet contains all six Stones, so it is never rolled when any Stone is on the field and no Stone is rolled beside it; it is rare (weight 0.2) and burns its wearer hard.
+- **Poison Mushroom** is the one item used on the other team (`target:'enemy'`): the player picks one opposing hero, who enters with less health and lands lighter blows. In a two-fight finale it is used on whoever stands in the same roster spot for the second rival.
+- New effect kinds for this batch: `vigor` (more health on entry), `regen` (mends a little each round), `sap` and `weaken` (the Poison Mushroom).
 
 Each entry records: stable `id`, `artifacts` (identity of the unique object), `universe`, `continuity`, `basis` (`unbound`, or `shared` with at least two documented users), `users`, `evidence` (reference, URL, what it supports), `effect`, `effectText`, `limits`, `intrinsic` (how it sits beside gear a hero already has) and `weight`.
 
-Evidence status: 16 entries have a source checked by web search on 2026-12-11 (`verified:'search'`). Seven (Felix Felicis, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach) cite a source that was not opened (`verified:'unchecked'`); the claims are common knowledge of those works but have not been read against the page.
+Evidence status: 30 entries cite a page returned by a web search on 2026-12-11 (`verified:'search'`); for the second batch the search confirmed the page exists but the page text was not read line by line. Seven first-batch entries (Felix Felicis, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach) cite a source that was not opened (`verified:'unchecked'`).
 
-Kept out (`EXCLUDED`, with reasons): Mjolnir (owner ruling), Lasso of Truth, Stormbreaker, Captain America's shield, Iron Man armour, Master Sword, Andúril/Narsil, Glamdring, Blade of Olympus, BFG 9000, Triton's trident, the assembled Infinity Gauntlet, Pokémon held items.
+Kept out (`EXCLUDED`, with reasons): Lasso of Truth, Stormbreaker, Captain America's shield, Iron Man armour, Master Sword, Andúril/Narsil, Glamdring, Blade of Olympus, BFG 9000, Triton's trident, Pokémon held items.
+
+Drawings: every item has its own simple drawing in its well-known colours (`ITEM_LOOK`, `ITEM_SHAPE` in `index.html`); they are our own shapes, with no logos or traced art.
 
 ## Pool rules
 
-- `INTRINSIC` lists drafted characters and forms that already carry a catalog artifact (Vision and the Mind Stone, the Gauntlet forms and all six Stones, Frodo, Bilbo, Gollum, Isildur and Sauron's ringed form, the Elder Wand's four holders, the Darksaber's holders, Doctor Fate, Wenwu and Shang-Chi, Red Skull, Eson). Those identities are reserved from **both** teams before either side rolls. In a two-fight finale the second rival's team is reserved too.
+- `INTRINSIC` lists drafted characters and forms that already carry a catalog artifact (Vision and the Mind Stone, the Gauntlet forms and all six Stones, Frodo, Bilbo, Gollum, Isildur and Sauron's ringed form, the Elder Wand's four holders, the Darksaber's holders, Doctor Fate, Wenwu and Shang-Chi, Red Skull, Eson, Thor and Worthy Captain America with Mjolnir, seven Silmaril holders, Arwen and Aragorn with the Evenstar, Saruman and Denethor with a Palantír, Crash Bandicoot with Aku Aku). Those identities are reserved from **both** teams before either side rolls. In a two-fight finale the second rival's team is reserved too.
 - The two sides roll in a seeded order; the second never receives an item sharing an identity with the first. `CONTAINS` makes a Gauntlet clash with every Stone.
 - The resolver checks again at the start of the fight (`illegal`): an unknown, reserved or duplicate item, or a hero from the other team, is reported as void and does nothing.
 - An empty legal pool gives that side no item: no substitute, no second roll.
