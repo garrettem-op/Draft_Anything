@@ -13,6 +13,7 @@ pacing are staging only.
 |---|---|
 | `record.js` | Runs one battle through the game and returns a plain-data replay. Wraps two engine entry points for the length of the call, then restores them. No engine file is edited. |
 | `viewer.js` | Turns a replay into a timeline (`build`) and draws it on a canvas (`create`). Every frame is a pure function of time, so scrubbing works. |
+| `item-art.js` | Version 3 item drawings (shape and colours per item), shared by the game's item cards and the viewer. `viewer.js` floats each item beside its holder and animates every use (see `docs/V3_ITEMS.md`). |
 | `effects.js` | Attack animations. Picks a look from the move's name, damage type and attacker (about 30 families: lightning, flame, eye beams, sabers, spells, telekinetic grip, swarms, sky pillars and so on) and draws it. |
 | `avatars.js` | Stand-in figures. Builds a small toy-style caricature for any character from plain roster data (pool, groups, colour tags, ability tags, attributes, emoji) and draws it. |
 | `looks.js` | Hand-written figures for about 900 characters, one short line each (`hg=hood helm=dkgreen face=metalmask ...`): costume colours, the kind of helmet, mask, hat or hair, cape, what they carry. General cues only. No copied logos, lettering or traced artwork (a chest mark is at most a plain shape of our own, like a simple spider), and human figures all share the same neutral toy face, so these stay original caricatures and not likenesses. |

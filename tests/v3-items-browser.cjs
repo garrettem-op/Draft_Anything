@@ -55,6 +55,7 @@ async function flow(browser,name,context){
  assert.equal(await page.locator('.item-decline').count(),1);
  assert.ok(await page.locator('.hero-lock').isDisabled(),'Lock in waits for a hero');
  assert.match(await card.textContent(),/Limits\./);
+ assert.match(await card.textContent(),/Most effective against: \S/);
  assert.match(await card.textContent(),/game rule, not a claim about canon/);
  assert.equal(await page.locator('button',{hasText:/reroll/i}).count(),0);
  await shot('2-item-roll');
