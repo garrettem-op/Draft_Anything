@@ -107,7 +107,7 @@
         if (e.effect === 'army') w = 2.2; else if (e.effect !== 'equip') w = e.first ? (e.say ? .9 : .5) : .1;
       }
       if (strike) {
-        e.A = get(e.side, e.attacker); e.T = get(1 - e.side, e.target);
+        e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
           Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: e.move, domain: e.domain, seed: i, by: e.A }));
           e.A.attacks.push(e); e.T.hitsTaken.push(e);
@@ -126,7 +126,7 @@
           e.Y = get(1 - e.side, e.target || e.attacker);
           const slot = e.onEnemy ? 'curse' : 'item';
           if (e.effect === 'equip' || e.effect === 'army') e.X[slot] = { id: e.item, name: e.name, look: e.look, t: e.t, uses: [] };
-          else if (e.X[slot]) e.X[slot].uses.push(e.t);
+          else { const owner = e.holder ? get(e.side, e.holder) : e.X; if (owner && owner[slot]) owner[slot].uses.push(e.t); }
           // A hero made bigger or smaller by an item stands bigger or smaller from then on.
           if (e.effect === 'vigor') e.X.scales.push([e.t + .2, 1 + clamp(e.amount / Math.max(1, e.hp - e.amount), .12, .3)]);
           if (e.effect === 'sap') e.X.scales.push([e.t + .2, 1 - clamp(e.amount / Math.max(1, e.hp + e.amount), .12, .3)]);
@@ -158,7 +158,7 @@
     }
     if (armies) for (const e of events) {
       if (!e.tactic || e.type !== 'hit') continue;
-      const mine = armies[e.side], theirs = armies[1 - e.side];
+      const mine = armies[e.side], theirs = armies[e.friendlyFire ? e.side : 1 - e.side];
       if (e.tactic.guard && e.T) {
         // A blow at a guarded Commander lands on his guard: aim the strike at the soldiers, not at him.
         const b = theirs.blocks.get(e.T.key);
@@ -384,12 +384,15 @@
   function describe(tl, e) {
     const a = e.A && e.A.name, b = e.T && e.T.name, x = e.X && e.X.name;
     switch (e.type) {
-      case 'hit': if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
+      case 'hit': if (e.friendlyFire) return e.controller + ' turns ' + a + ' against ' + b + ' for ' + e.absorbed;
+        if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
         return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
       case 'shield': return e.by + ' shields ' + x;
+      case 'confusion': return e.by + (e.success ? ' confuses ' : ' fails to confuse ') + e.victim;
+      case 'control': return e.by + (e.success ? ' takes control of ' : ' fails to control ') + e.victim;
       case 'held': return e.by + ' holds ' + x + ' in place';
       case 'break': return (e.counter || 'A counter') + ' breaks through';
       case 'extract': return e.by + ' pulls ' + x + ' out of the fight';

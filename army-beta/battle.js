@@ -160,11 +160,23 @@ function startBattle(forces, teams, field, rng) {
     else states[side]=resolveCompanyEvent(states[side],id,actual);
     return actual;
   }
-  function strike(attacker,target,damage,domain,finisher) {
-    const side=attacker.side, other=1-side, force=forces[side], enemy=forces[other];
+  function strike(attacker,target,damage,domain,finisher,effect={}) {
+    const side=attacker.side, other=target.side, force=forces[side], enemy=forces[other];
     const company=current(attacker.id,side);
     const defending=current(target.id,other);
     if(!company?.alive || !defending?.alive) throw new Error('Inactive army target');
+    // Additional impacts and friendly fire are hero strikes, not fresh company volleys.
+    if(effect.secondary||effect.redirected){
+      lastTactic={side};
+      if(defending.role==='commander'&&defending.units>0){
+        const soak=Math.max(2,Math.min(14,480/states[other].initial));
+        lastTactic.guard=lose(other,target.id,Math.max(1,Math.floor(damage/soak)));
+        return 0;
+      }
+      if(isTroops(target))return 4*lose(other,target.id,Math.floor(damage/4));
+      if(effect.area)lose(other,target.id,Math.floor(damage/4));
+      return damage;
+    }
     const mine=doctrine[side], theirs=doctrine[other];
     const tactic={side,doctrine:mine?.id||null};
     const ranged=rng()<field.range, r=force.ratings;
@@ -236,7 +248,7 @@ function startBattle(forces, teams, field, rng) {
       if(turned){unitLoss-=turned;tactic.shielded=turned;tactic.supportKind='shield';tactic.shieldName=cover.name;}
     }
     // Only explicitly registered area moves reach the company as well as its hero.
-    const area=domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
+    const area=effect.area||domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
     // An army made steadier by its Commander's item also screens its heroes better.
     const diverted=screen?4*Math.min(defending.units,Math.floor(damage*Math.min(.6,(theirs?.screen||0.20)*(1+(theirs2?.defense||0)))/4)):0;

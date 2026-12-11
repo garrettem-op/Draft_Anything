@@ -215,6 +215,1077 @@
     'mcu:Abomination':{shortRange:true}
   });
   const tacticsFor=c=>TACTICS[String(c.pool)+':'+String(c.n)]||{};
+  // Exact selected form + active move. Magnitudes are arena tuning values.
+  const MOVE_EFFECTS=new Map([
+    ["actionmovies:Aslan|Divine roars", "area"],
+    ["actionmovies:Evelyn Carnahan|Book-based artifact usage", "channelled"],
+    ["actionmovies:Imhotep|Sandstorm manipulation", "area"],
+    ["actionmovies:Jungle Hunter Predator|Plasma caster shoulder cannon", "splash"],
+    ["actionmovies:Li Mu Bai|Wudang internal breath control", "impact"],
+    ["actionmovies:Neo|Telekinetic code manipulation", "disrupt"],
+    ["actionmovies:The Bride (Beatrix Kiddo)|Five Point Palm Exploding Heart Technique", "piercing"],
+    ["actionmovies:Thulsa Doom|Serpent transformation", "disrupt"],
+    ["actionmovies:White Witch (Jadis)|Stone-turning wand blast", "disrupt"],
+    ["actionmovies:Xenomorph Queen|Tail impalement", "piercing"],
+    ["dc:Anti-Monitor|Antimatter wave", "area"],
+    ["dc:Aquaman|Marine life command", "disrupt"],
+    ["dc:Aquaman|Water-Hand Aquaman|Magical dispelling", "disrupt"],
+    ["dc:Ares (DC)|God of War strike", "impact"],
+    ["dc:Atrocitus|Rage plasma vomit", "splash"],
+    ["dc:Bane|Venom-pumped strikes", "impact"],
+    ["dc:Batman|Dawnbreaker Batman|Dawnbreaker Blackout", "disrupt"],
+    ["dc:Batman|Devastator Batman|Brutal physical strikes…", "impact"],
+    ["dc:Batman|Hellbat Armor Batman|Hellbat Counteroffensive", "backline"],
+    ["dc:Batman|Murder Machine Batman|Energy blast projections", "focused"],
+    ["dc:Batman|Red Death Batman|Red Death Speed Blitz", "haste"],
+    ["dc:Batman|The Darkest Knight|Dark Multiverse Rewrite", "channelled"],
+    ["dc:Beast Boy|Starro Beast Boy|Mass mind control propagation", "control"],
+    ["dc:Big Barda|Mega-Rod energy blasts", "impact"],
+    ["dc:Bizarro|Flame breath", "area"],
+    ["dc:Black Adam|Living lightning bolts", "focused"],
+    ["dc:Black Canary|Canary Cry sonic blast", "area"],
+    ["dc:Black Lightning|Bioelectric lightning bolts", "focused"],
+    ["dc:Black Manta|Helmet optic laser blasts", "focused"],
+    ["dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle|Unrestricted plasma barrages", "area"],
+    ["dc:Blue Beetle (Jaime Reyes)|Scarab plasma cannons", "focused"],
+    ["dc:Booster Gold|Energy wrist blasts", "focused"],
+    ["dc:Brainiac|City shrinking and bottling beam", "disrupt"],
+    ["dc:Captain Atom|Quantum energy blasts", "focused"],
+    ["dc:Captain Cold|Absolute zero cold beam", "disrupt"],
+    ["dc:Cheetah|Feral claw slashing", "piercing"],
+    ["dc:Circe|Beast transmutation spells", "disrupt"],
+    ["dc:Cyborg|Sonic cannon blasts", "focused"],
+    ["dc:Darkseid|Infinite Frontier Darkseid|Omega Dominion", "backline"],
+    ["dc:Darkseid|Omega Beams", "backline"],
+    ["dc:Death of the Endless|The Endless presence", "channelled"],
+    ["dc:Deathstroke|Godkiller Deathstroke|Godkiller sword strikes", "piercing"],
+    ["dc:Doctor Fate|Magic of Order", "channelled"],
+    ["dc:Doctor Manhattan|Matter reconstitution", "channelled"],
+    ["dc:Doomsday|Adaptive brutal force", "impact"],
+    ["dc:Dream of the Endless|Dream manifestation", "disrupt"],
+    ["dc:Etrigan|Mystical energy blasts", "focused"],
+    ["dc:Firestorm|Nuclear energy blasts", "splash"],
+    ["dc:General Zod|Heat vision", "backline"],
+    ["dc:Giganta|Giant-scale physical strikes", "trample"],
+    ["dc:Gorilla Grodd|Mind control and telepathic domination", "control"],
+    ["dc:Green Lantern (Hal Jordan)|Hard-light construct creation", "impact"],
+    ["dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan|Parallax Fearstorm", "disrupt"],
+    ["dc:Green Lantern (Hal Jordan)|The Spectre (Hal Jordan)|Spectral Judgment", "channelled"],
+    ["dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan|White Light of Life", "heal"],
+    ["dc:Green Lantern (John Stewart)|Ascended John Stewart|Cosmic energy blasts", "channelled"],
+    ["dc:Green Lantern (John Stewart)|Hard-light architectural constructs", "focused"],
+    ["dc:Hawkgirl|Nth-metal mace strikes", "impact"],
+    ["dc:Hawkman|Nth-metal mace bludgeoning", "impact"],
+    ["dc:John Constantine|Occult ritual casting", "channelled"],
+    ["dc:Joker|Emperor Joker|Emperor Joker Reality Prank", "channelled"],
+    ["dc:Joker|Joker toxin", "disrupt"],
+    ["dc:Jon Kent|Heat vision beams", "backline"],
+    ["dc:Killer Frost|Ice bolt projection", "disrupt"],
+    ["dc:King Shark|Crushing bite", "piercing"],
+    ["dc:Krypto|Super-bark shockwaves", "area"],
+    ["dc:Larfleeze|Orange light construct army generation", "area"],
+    ["dc:Lex Luthor|Apex Lex|Cosmic energy blasts", "focused"],
+    ["dc:Lex Luthor|Superman-Lex in Apokolips Armor|Apokoliptian plasma fire", "focused"],
+    ["dc:Lex Luthor|Warsuit plasma blasts", "focused"],
+    ["dc:Lobo|Brutal hand-to-hand combat", "impact"],
+    ["dc:Lucifer Morningstar|Creation-shaping will", "channelled"],
+    ["dc:Martian Manhunter|Fernus the Burning|Amplified telepathy", "disrupt"],
+    ["dc:Martian Manhunter|Telepathic assault", "disrupt"],
+    ["dc:Mera|Hard water constructs", "focused"],
+    ["dc:Mister Mxyzptlk|Fifth-dimensional revision", "disrupt"],
+    ["dc:Mr. Freeze|Ice wall creation", "barrier"],
+    ["dc:Ocean Master|Trident energy projection", "focused"],
+    ["dc:Peacemaker|Sonic blast projection via helmet", "area"],
+    ["dc:Penguin|Flamethrower Umbrella", "area"],
+    ["dc:Perpetua|Multiversal creation surge", "area"],
+    ["dc:Poison Ivy|Pheromone Mind Control", "disrupt"],
+    ["dc:Power Girl|Heat Vision", "backline"],
+    ["dc:Raven|Dark Magic Blasts", "focused"],
+    ["dc:Raven|The Unkindness|Unkindness Unbound", "area"],
+    ["dc:Raven|White Raven|Holy Light Projection", "channelled"],
+    ["dc:Red Tornado|High-speed wind blasts", "area"],
+    ["dc:Reverse-Flash (Eobard Thawne)|Negative Speed Force lightning", "haste"],
+    ["dc:Saint Walker|Blue light energy blasts", "focused"],
+    ["dc:Scarecrow|Fear toxin gas dispersal", "area"],
+    ["dc:Shazam|King Shazam|Dark magical lightning strikes", "focused"],
+    ["dc:Shazam|Magical lightning strike invocation", "focused"],
+    ["dc:Sinestro|Parallax Sinestro|Energy projection", "focused"],
+    ["dc:Sinestro|White Lantern Sinestro|White Spectrum", "channelled"],
+    ["dc:Sinestro|Yellow hard-light constructs", "disrupt"],
+    ["dc:Solomon Grundy|Brute force strikes", "impact"],
+    ["dc:Starfire|All-out starbolt energy release", "area"],
+    ["dc:Static|Ball lightning", "splash"],
+    ["dc:Superboy (Conner Kent)|Telekinetic force blasts", "impact"],
+    ["dc:Supergirl (Kara Zor-El)|Heat vision", "backline"],
+    ["dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl|Acidic plasma vomit", "splash"],
+    ["dc:Superman|Kingdom Come Superman|Precision heat vision", "backline"],
+    ["dc:Superman|Kryptonian power", "impact"],
+    ["dc:Superman|Superman Blue|Electric Superman", "focused"],
+    ["dc:Superman|Superman Doomed|Doomsday-virus energy breath", "area"],
+    ["dc:Superman|Superman Prime One Million|Solar Apex", "channelled"],
+    ["dc:Superman|Superman Red|Red Energy Surge", "splash"],
+    ["dc:Swamp Thing|Parliament of Trees Swamp Thing|Green Dominion", "recover"],
+    ["dc:Swamp Thing|Plant manipulation and growth", "disrupt"],
+    ["dc:The Flash (Barry Allen)|Black Racer Barry Allen|Death touch", "piercing"],
+    ["dc:The Flash (Barry Allen)|Future Flash (Barry Allen)|Lethal Speed Force lightning strikes", "haste"],
+    ["dc:The Flash (Barry Allen)|Speed Force lightning throws", "haste"],
+    ["dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally|Temporal Rewrite", "channelled"],
+    ["dc:The Flash (Wally West)|Kinetic energy theft", "haste"],
+    ["dc:The Flash (Wally West)|Mobius Chair Wally West|Mobius Insight", "focused"],
+    ["dc:The Spectre|Spectral judgment", "channelled"],
+    ["dc:Trigon|Azarathic soul power", "disrupt"],
+    ["dc:Wonder Woman|Amazon divine combat", "impact"],
+    ["dc:Wonder Woman|Golden Eagle Armor Wonder Woman|Wing-assisted strikes", "impact"],
+    ["dc:Wonder Woman|Witching Hour Wonder Woman|Witching Hour Hex", "disrupt"],
+    ["dc:Zatanna|Backwards spellcasting", "disrupt"],
+    ["dc:Zoom (Hunter Zolomon)|Time-dilation punches", "haste"],
+    ["games:Aerith Gainsborough|Holy", "channelled"],
+    ["games:Akuma|Gohadoken", "focused"],
+    ["games:Akuma|Oni Akuma|Gorai Hadoken", "focused"],
+    ["games:Akuma|Shin Akuma|Zanku Hadoken", "focused"],
+    ["games:Albert Wesker|Superhuman strike combos", "haste"],
+    ["games:Alduin|Fire Breath shout", "area"],
+    ["games:Aloy|Element-tipped arrows", "focused"],
+    ["games:Arbiter|Energy Sword slashing", "piercing"],
+    ["games:Arthas Menethil|Death Knight Arthas|Frostmourne Slash", "piercing"],
+    ["games:Arthas Menethil|Frostmourne soul strike", "piercing"],
+    ["games:Arthas Menethil|The Lich King|Scourge Dominion", "disrupt"],
+    ["games:Atreus|Talon Bow rapid fire", "focused"],
+    ["games:Bayonetta|Demon Masquerade Bayonetta|Fuses with an Infernal Demon to gain…", "impact"],
+    ["games:Bayonetta|Wicked Weaves", "impact"],
+    ["games:Blanka|Electric Thunder", "area"],
+    ["games:Bowser|Dreamy Bowser|Dream Power Reality Strike", "channelled"],
+    ["games:Bowser|Dry Bowser|Blue fire breath", "area"],
+    ["games:Bowser|Fire breath", "area"],
+    ["games:Bowser|Fury Bowser|Fury Blast", "area"],
+    ["games:Bowser|Giga Bowser|Colossal fire breath", "area"],
+    ["games:Calamity Ganon|Malice energy beams", "focused"],
+    ["games:Captain Falcon|Falcon Punch", "impact"],
+    ["games:Charizard|Flamethrower", "area"],
+    ["games:Charizard|Gigantamax Charizard|G-Max Wildfire", "area"],
+    ["games:Charizard|Mega Charizard X|Blast Burn", "splash"],
+    ["games:Charizard|Mega Charizard Y|Solar Beam", "channelled"],
+    ["games:Chrono|Luminaire", "area"],
+    ["games:Chun-Li|Hyakuretsu Kyaku", "impact"],
+    ["games:Ciri|Elder Blood dimensional surge", "backline"],
+    ["games:Clank|Giant Clank transformation", "impact"],
+    ["games:Cloud Strife|Omnislash", "piercing"],
+    ["games:Commander Shepard|Biotic Charge", "impact"],
+    ["games:Creeper|Suicide bombing blast", "area"],
+    ["games:Dante|Devil Trigger Dante|Demonic Energy Blasts", "focused"],
+    ["games:Dante|Sin Devil Trigger Dante|Demonic shockwaves", "area"],
+    ["games:Dante|Stinger", "piercing"],
+    ["games:Dhalsim|Yoga Fire", "area"],
+    ["games:Doomguy|BFG 9000 energy blast", "splash"],
+    ["games:Dovahkiin|Unrelenting Force", "area"],
+    ["games:Dr. Eggman|Death Egg Robot laser barrage", "focused"],
+    ["games:Dr. Neo Cortex|Ray Gun plasma beam", "focused"],
+    ["games:Dr. Wily|Wily Capsule energy orbs", "focused"],
+    ["games:Duke Nukem|Shrink raying", "disrupt"],
+    ["games:Ezreal|Mystic Shot energy bolts", "focused"],
+    ["games:GLaDOS|Neurotoxin gas deployment", "area"],
+    ["games:Ganondorf|Dark magic", "focused"],
+    ["games:Ganondorf|Demon Dragon Ganondorf|Gloom energy breath", "area"],
+    ["games:Ganondorf|Demon King Ganondorf|Secret Stone Gloom", "disrupt"],
+    ["games:Geralt of Rivia|Aard", "area"],
+    ["games:Gordon Freeman|Gravity Gun object projection", "impact"],
+    ["games:Goro|Fireball", "focused"],
+    ["games:Guile|Sonic Boom", "focused"],
+    ["games:Heihachi Mishima|Electric Wind God Fist", "impact"],
+    ["games:Illidan Stormrage|Fel magic beams and fire", "focused"],
+    ["games:Illidan Stormrage|Metamorphosis Illidan|Fel fire auras", "area"],
+    ["games:Jigglypuff|Sing", "disrupt"],
+    ["games:Jin Kazama|Angel Jin|Radiant light beam attacks", "focused"],
+    ["games:Jin Kazama|Devil Jin|Laser Cannon", "piercing"],
+    ["games:Jin Kazama|Electric Wind God Fist", "impact"],
+    ["games:Johnny Cage|Shadow Kick", "impact"],
+    ["games:Ken Masters|Heat Rush", "haste"],
+    ["games:Ken Masters|Violent Ken|Rasetsu Kyaku", "haste"],
+    ["games:King Dedede|Giant hammer swings", "impact"],
+    ["games:Kirby|Hypernova Kirby|Hypernova Inhale", "disrupt"],
+    ["games:Kirby|Inhalation and swallowing", "disrupt"],
+    ["games:Kirby|Star Rod Kirby|Star Rod energy beam emission", "focused"],
+    ["games:Kirby|Ultra Sword Kirby|Ultra Sword Slash", "piercing"],
+    ["games:Kitana|Fan Throw", "piercing"],
+    ["games:Kitana|Kitana Kahn|Fan Throw", "piercing"],
+    ["games:Kitana|Revenant Kitana|Fan Throw", "piercing"],
+    ["games:Knuckles|Hyper Knuckles|Wall-Glitch Earthquake Shockwave", "area"],
+    ["games:Kratos|Blade of Olympus strikes", "piercing"],
+    ["games:Link|Ancient Hero's Aspect Link|Master Sword beam barrage", "focused"],
+    ["games:Link|Fierce Deity Link|Fierce Deity Blade", "piercing"],
+    ["games:Link|Master Sword beam", "focused"],
+    ["games:Link|Wolf Link|Bite tackle", "impact"],
+    ["games:Liu Kang|Fire God Liu Kang|Fire God Temporal Command", "channelled"],
+    ["games:Liu Kang|Fireball", "focused"],
+    ["games:Luigi|Green Fireball", "focused"],
+    ["games:Luigi|Ice Luigi|Ice Ball Throw", "disrupt"],
+    ["games:M. Bison|Psycho Crusher", "trample"],
+    ["games:Mario|Fire Mario|Bouncing Fireball Toss", "splash"],
+    ["games:Mario|Ice Mario|Ice Ball Throw", "disrupt"],
+    ["games:Mario|Starman Mario|Invincible Dash", "trample"],
+    ["games:Master Chief|CQC combat", "impact"],
+    ["games:Mega Man|Mega Buster", "focused"],
+    ["games:Mega Man|Super Adapter Mega Man|Charged Booster Blast", "impact"],
+    ["games:Meta Knight|Sword Beam", "focused"],
+    ["games:Mewtwo|Armored Mewtwo|Restrained psychic blast", "barrier"],
+    ["games:Mewtwo|Mega Mewtwo X|Mega Psychic Combat", "impact"],
+    ["games:Mewtwo|Mega Mewtwo Y|Mega Psychic Pressure", "disrupt"],
+    ["games:Mewtwo|Psystrike", "focused"],
+    ["games:Mordin Solus|Cryo Blast", "disrupt"],
+    ["games:Motaro|Minotaur Motaro|Tail Projectile", "focused"],
+    ["games:Motaro|Tail Projectile", "focused"],
+    ["games:Ness|PSI Fire", "area"],
+    ["games:Pikachu|Thunderbolt", "focused"],
+    ["games:Princess Peach|Heart-shaped magical blasts", "focused"],
+    ["games:Princess Peach|Radiant Peach|Energy beam projection", "focused"],
+    ["games:Raiden (MK)|Lightning bolt strikes", "focused"],
+    ["games:Raiden|High-Frequency Blade slashes", "piercing"],
+    ["games:Ratchet|RYNO missile barrage", "splash"],
+    ["games:Rayman|Extendable fist strike", "impact"],
+    ["games:Reinhardt|Fire Strike", "piercing"],
+    ["games:Ryu|Evil Ryu|Metsu Shoryuken", "impact"],
+    ["games:Ryu|Hadoken", "focused"],
+    ["games:Ryu|Power of Nothingness Ryu|Mu no Ken Hadoken", "focused"],
+    ["games:Sagat|Tiger Shot", "focused"],
+    ["games:Sakura Kasugano|Dark Sakura|Dark Hadoken", "focused"],
+    ["games:Sakura Kasugano|Hadoken", "focused"],
+    ["games:Samus Aran|Gravity Suit Samus|Powered Arm Cannon Blasts", "focused"],
+    ["games:Samus Aran|Metroid Suit Samus|Metroid Energy Drain", "recover"],
+    ["games:Samus Aran|Phazon Suit Samus|Phazon Beam", "piercing"],
+    ["games:Samus Aran|Power Beam", "focused"],
+    ["games:Sarah Kerrigan|Psionic Blast", "focused"],
+    ["games:Scorpion|Hellfire", "backline"],
+    ["games:Sephiroth|Bizarro Sephiroth|Elemental Laser Beams", "focused"],
+    ["games:Sephiroth|Octaslash", "piercing"],
+    ["games:Sephiroth|Safer Sephiroth|Supernova", "area"],
+    ["games:Shadow the Hedgehog|Chaos Spear energy bolts", "piercing"],
+    ["games:Shadow the Hedgehog|Doom Wings Shadow|Dark Blast", "focused"],
+    ["games:Shadow the Hedgehog|Super Shadow|Chaos Control Superform", "haste"],
+    ["games:Shang Tsung|Crowned Shang Tsung|Soul Steal", "disrupt"],
+    ["games:Shang Tsung|Soul Steal", "disrupt"],
+    ["games:Shao Kahn|General Shao|Light Spear", "piercing"],
+    ["games:Shao Kahn|Light Spear", "piercing"],
+    ["games:Sonic the Hedgehog|Darkspine Sonic|Flame", "area"],
+    ["games:Sonic the Hedgehog|Excalibur Sonic|Armored super form granted when…", "piercing"],
+    ["games:Sonic the Hedgehog|Hyper Sonic|Hyper Sonic Flash", "area"],
+    ["games:Sonic the Hedgehog|Spin Dash", "trample"],
+    ["games:Sonic the Hedgehog|Super Sonic|Chaos Emerald Ascension", "haste"],
+    ["games:Sonya Blade|Energy Rings", "focused"],
+    ["games:Sora|Magic spells", "channelled"],
+    ["games:Spyro|Fire breath", "area"],
+    ["games:Sub-Zero|Cryomancer who generates and controls ice", "disrupt"],
+    ["games:Tails|Super Tails|Super Flight", "focused"],
+    ["games:Thrall|Chain Lightning", "splash"],
+    ["games:Tifa Lockhart|Omnistrike", "impact"],
+    ["games:Winston|Tesla Cannon electricity arc", "area"],
+    ["games:Yennefer|Lightning and elemental magic projection", "focused"],
+    ["games:Zelda|Light Dragon Zelda|Sacred light aura projection", "barrier"],
+    ["games:Zelda|Sacred light sealing magic projection", "disrupt"],
+    ["games:Zelda|Sheik (Princess Zelda)|Playing magical warp songs on the lyre", "disrupt"],
+    ["harrypotter:Aberforth Dumbledore|Duelling spells", "focused"],
+    ["harrypotter:Alastor Moody|Auror combat curses", "disrupt"],
+    ["harrypotter:Albus Dumbledore|Dumbledore with Elder Wand|Elder Wand Precision", "focused"],
+    ["harrypotter:Albus Dumbledore|Master duellist spellwork", "channelled"],
+    ["harrypotter:Amelia Bones|Advanced defensive and offensive law…", "focused"],
+    ["harrypotter:Aragog|Mandible bite", "piercing"],
+    ["harrypotter:Arthur Weasley|Standard wizarding duelling spells", "focused"],
+    ["harrypotter:Barty Crouch Jr.|Unforgivable Curses", "disrupt"],
+    ["harrypotter:Basilisk|Instant death gaze", "backline"],
+    ["harrypotter:Bellatrix Lestrange|Cruciatus Curse", "disrupt"],
+    ["harrypotter:Bill Weasley|Curse-breaking magic", "disrupt"],
+    ["harrypotter:Cedric Diggory|Transfiguration charms", "disrupt"],
+    ["harrypotter:Charlie Weasley|Standard wand combat", "focused"],
+    ["harrypotter:Cho Chang|Stunning spells", "disrupt"],
+    ["harrypotter:Credence Barebone|Obscurial Credence|Obscurus Burst", "area"],
+    ["harrypotter:Credence Barebone|Obscurus destructive energy wave", "area"],
+    ["harrypotter:Dean Thomas|Standard dueling hexes", "focused"],
+    ["harrypotter:Dementor|Aura of despair", "disrupt"],
+    ["harrypotter:Dobby|Wandless telekinetic blasts", "impact"],
+    ["harrypotter:Dolores Umbridge|Suppression curses", "disrupt"],
+    ["harrypotter:Draco Malfoy|Unforgivable Curses attempts", "disrupt"],
+    ["harrypotter:Fawkes|Fire-flash dive attacks", "focused"],
+    ["harrypotter:Filius Flitwick|Advanced charms", "focused"],
+    ["harrypotter:Fleur Delacour|Offensive jinxes", "disrupt"],
+    ["harrypotter:Fred Weasley|Standard defensive and offensive jinxes", "disrupt"],
+    ["harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand|Elder Wand-amplified destructive…", "area"],
+    ["harrypotter:Gellert Grindelwald|Protego Diabolica", "area"],
+    ["harrypotter:George Weasley|Standard dueling hexes", "disrupt"],
+    ["harrypotter:Gilderoy Lockhart|Memory Charm", "disrupt"],
+    ["harrypotter:Ginny Weasley|Bat-Bogey Hex", "disrupt"],
+    ["harrypotter:Godric Gryffindor|Advanced medieval spellcasting", "piercing"],
+    ["harrypotter:Gregory Goyle|Uncontrolled Fiendfyre curse", "area"],
+    ["harrypotter:Harry Potter|Expelliarmus", "disrupt"],
+    ["harrypotter:Harry Potter|Harry Potter with Elder Wand|Advanced shielding and repair charms", "barrier"],
+    ["harrypotter:Hermione Granger|Stupefy", "disrupt"],
+    ["harrypotter:Horace Slughorn|Duelling spells", "focused"],
+    ["harrypotter:Hungarian Horntail|Flamethrower breath", "area"],
+    ["harrypotter:James Potter|Charm work", "disrupt"],
+    ["harrypotter:Karkaroff|Dark arts incantations", "channelled"],
+    ["harrypotter:Kingsley Shacklebolt|Wand combat", "focused"],
+    ["harrypotter:Kreacher|House-elf innate magic", "focused"],
+    ["harrypotter:Lavender Brown|Standard wand charms and hexes", "focused"],
+    ["harrypotter:Lee Jordan|Standard wand dueling charms", "focused"],
+    ["harrypotter:Leta Lestrange|Advanced wand casting", "barrier"],
+    ["harrypotter:Lily Potter|Advanced charms and defensive magic", "barrier"],
+    ["harrypotter:Lord Voldemort|Killing Curse duelling", "focused"],
+    ["harrypotter:Lord Voldemort|Voldemort with Elder Wand|Elder Wand Curse", "focused"],
+    ["harrypotter:Lucius Malfoy|Wand dueling", "focused"],
+    ["harrypotter:Luna Lovegood|Stunning spells", "disrupt"],
+    ["harrypotter:Madam Hooch|Standard wand magic", "focused"],
+    ["harrypotter:Madam Poppy Pomfrey|Spellcasting", "heal"],
+    ["harrypotter:Madame Maxime|Advanced spellcasting", "disrupt"],
+    ["harrypotter:Minerva McGonagall|Statue animation", "impact"],
+    ["harrypotter:Molly Weasley|Advanced offensive charmwork", "focused"],
+    ["harrypotter:Narcissa Malfoy|Standard wand magic", "focused"],
+    ["harrypotter:Neville Longbottom|Disarming Charm and Impediment Jinx…", "disrupt"],
+    ["harrypotter:Newt Scamander|Summoning magical creatures", "disrupt"],
+    ["harrypotter:Norbert (Norberta)|Fire breath", "area"],
+    ["harrypotter:Nymphadora Tonks|Stunning Spells", "disrupt"],
+    ["harrypotter:Obscurus|Destructive energy shockwaves", "area"],
+    ["harrypotter:Padma Patil|Disarming Charms", "disrupt"],
+    ["harrypotter:Pansy Parkinson|Standard wand hexes", "disrupt"],
+    ["harrypotter:Parvati Patil|Wand-based offensive charms and jinxes", "focused"],
+    ["harrypotter:Percy Weasley|Standard wand combat", "focused"],
+    ["harrypotter:Peter Pettigrew|Dark curse execution", "backline"],
+    ["harrypotter:Pius Thicknesse|Dark magic enforcement", "focused"],
+    ["harrypotter:Pomona Sprout|Deploying Mandrakes", "area"],
+    ["harrypotter:Queenie Goldstein|Non-verbal spellcasting", "focused"],
+    ["harrypotter:Quirinus Quirrell|Jinxes and curses", "disrupt"],
+    ["harrypotter:Regulus Black|Wand-based spellcasting", "focused"],
+    ["harrypotter:Remus Lupin|Offensive and defensive duel spellcasting", "barrier"],
+    ["harrypotter:Remus Lupin|Werewolf Remus Lupin|Feral biting", "piercing"],
+    ["harrypotter:Rita Skeeter|Standard wand charms", "focused"],
+    ["harrypotter:Rodolphus Lestrange|Cruciatus Curse", "disrupt"],
+    ["harrypotter:Ron Weasley|Wand combat hexes", "disrupt"],
+    ["harrypotter:Rubeus Hagrid|Raw physical striking", "impact"],
+    ["harrypotter:Rufus Scrimgeour|Advanced Auror combat spellcasting", "focused"],
+    ["harrypotter:Salazar Slytherin|Parseltongue", "disrupt"],
+    ["harrypotter:Seamus Finnigan|Pyrotechnics and explosive charms", "splash"],
+    ["harrypotter:Severus Snape|Sectumsempra", "piercing"],
+    ["harrypotter:Severus Snape|Snape as Half-Blood Prince|Self-invented curses", "disrupt"],
+    ["harrypotter:Sirius Black|Duelling spells", "focused"],
+    ["harrypotter:Sybill Trelawney|Non-verbal spells", "focused"],
+    ["harrypotter:Theseus Scamander|Auror combat spells", "focused"],
+    ["harrypotter:Thunderbird (Frank)|Storm and lightning generation with wings", "area"],
+    ["harrypotter:Tina Goldstein|Standard wand-based spellcasting", "focused"],
+    ["harrypotter:Viktor Krum|Wand dueling spells", "focused"],
+    ["harrypotter:Vincent Crabbe|Fiendfyre curse", "area"],
+    ["harrypotter:Winky|Innate house-elf magic", "focused"],
+    ["harrypotter:Yusuf Kama|Precision wand dueling", "focused"],
+    ["harrypotter:Zouwu|Crushing physical blows", "impact"],
+    ["lotr:Ancalagon the Black|Devastating dragon-fire", "area"],
+    ["lotr:Arien|Maia spirit of fire who steers the vessel…", "area"],
+    ["lotr:Arwen Undómiel|Invocation of river torrents and water…", "area"],
+    ["lotr:Aulë|Earthcraft shaping", "barrier"],
+    ["lotr:Beorn|Beorn (Bear Form)|Colossal paw swipes", "impact"],
+    ["lotr:Carcharoth|Crushing bite", "impact"],
+    ["lotr:Durin's Bane|Fiery whip strikes", "piercing"],
+    ["lotr:Ecthelion of the Fountain|Helmet-spike ramming attack", "trample"],
+    ["lotr:Elendil|Sword strikes with Narsil", "piercing"],
+    ["lotr:Elrond|River-control spells", "area"],
+    ["lotr:Eärendil|Radiant light emission from the Silmaril", "disrupt"],
+    ["lotr:Fingolfin|Swordsmanship with Ringil", "piercing"],
+    ["lotr:Finrod Felagund|Songs of Power", "disrupt"],
+    ["lotr:Fëanor|Swordsmanship with his own blade", "piercing"],
+    ["lotr:Galadriel|Magical fortress demolition", "impact"],
+    ["lotr:Gandalf|Gandalf the White|White Wizard Return", "area"],
+    ["lotr:Gandalf|Olórin (Uncloaked Maia)|Unveiled Maia", "channelled"],
+    ["lotr:Gandalf|Wizard's fire and staff", "channelled"],
+    ["lotr:Gil-galad|Spear thrusts with Aeglos", "piercing"],
+    ["lotr:Glaurung|Torrential fire-breath", "area"],
+    ["lotr:Glorfindel|Elven blade mastery", "piercing"],
+    ["lotr:Gothmog (Lord of Balrogs)|Command of fire and shadow", "area"],
+    ["lotr:Huan the Hound|Fang and claw combat", "piercing"],
+    ["lotr:Húrin Thalion|Heavy battle-axe strikes", "impact"],
+    ["lotr:Khamûl the Easterling|Black breath induction", "disrupt"],
+    ["lotr:Lúthien Tinúviel|Song of enchantment and sleep", "disrupt"],
+    ["lotr:Manwë|Lord of Winds", "area"],
+    ["lotr:Meriadoc Brandybuck|Westernesse blade thrust", "piercing"],
+    ["lotr:Morgoth (Melkor)|Melkor Unbound|First Dark Power", "channelled"],
+    ["lotr:Morgoth (Melkor)|Primordial corruption", "impact"],
+    ["lotr:Mouth of Sauron|Dark sorcery and command of foul creatures", "disrupt"],
+    ["lotr:Oromë|Mastery of bow", "focused"],
+    ["lotr:Ossë|Summoning violent tempests and massive…", "area"],
+    ["lotr:Quickbeam|Rending masonry and metal with giant…", "impact"],
+    ["lotr:Radagast|Nature-based cleansing spells and light…", "channelled"],
+    ["lotr:Saruman|Saruman of Many Colours|Voice compulsion", "disrupt"],
+    ["lotr:Saruman|Voice and wizardry", "disrupt"],
+    ["lotr:Sauron|Dark Lord's might", "impact"],
+    ["lotr:Sauron|Sauron with the One Ring|Dominion of the One", "disrupt"],
+    ["lotr:Shelob|Paralyzing stinger venom", "disrupt"],
+    ["lotr:Smaug|Torrents of dragon-fire", "area"],
+    ["lotr:Thorondor|Talon strikes", "piercing"],
+    ["lotr:Tilion|Celestial illumination", "focused"],
+    ["lotr:Treebeard|Arboreal crushing and smashing", "impact"],
+    ["lotr:Tulkas|Champion of the Valar", "impact"],
+    ["lotr:Tuor|Axe strikes with Dramborleg", "piercing"],
+    ["lotr:Túrin Turambar|Swordsmanship with Gurthang", "piercing"],
+    ["lotr:Uinen|Water manipulation", "disrupt"],
+    ["lotr:Ulmo|Oceanic command", "area"],
+    ["lotr:Ungoliant|Energy and light draining venom", "disrupt"],
+    ["lotr:Varda (Elbereth)|Star-kindling light", "disrupt"],
+    ["lotr:Witch-king of Angmar|Morgul-blade strike", "piercing"],
+    ["mcu:Abomination|Gamma-powered onslaught", "impact"],
+    ["mcu:Adam Warlock|Cosmic energy projection", "focused"],
+    ["mcu:Adam Warlock|Magus (Corrupted Warlock)|Magus Dominion", "disrupt"],
+    ["mcu:Agatha Harkness|Dark magic bolts", "focused"],
+    ["mcu:Ajak|Cosmic energy projection", "focused"],
+    ["mcu:Apocalypse|Molecular energy assault", "focused"],
+    ["mcu:Arishem the Judge|Celestial judgment", "channelled"],
+    ["mcu:Beast|Superhuman brawling", "impact"],
+    ["mcu:Black Panther|Black Panther with Infinity Gauntlet|Wakandan Infinity Gambit", "channelled"],
+    ["mcu:Black Panther|Intergalactic Emperor T'Challa|Vibranium energy blades", "focused"],
+    ["mcu:Black Panther|Kinetic energy discharge", "area"],
+    ["mcu:Black Panther|King of the Dead Black Panther|Ancestral Command", "disrupt"],
+    ["mcu:Captain America|Worthy Captain America|Lightning summon", "focused"],
+    ["mcu:Captain Marvel|Binary (Carol Danvers)|Binary Energy Storm", "area"],
+    ["mcu:Captain Marvel|Photon blasts", "focused"],
+    ["mcu:Cassandra Nova|Mind control and persuasion", "control"],
+    ["mcu:Cosmo the Spacedog|Telekinetic lifting and throwing", "impact"],
+    ["mcu:Cyclops|Optic blast", "focused"],
+    ["mcu:Doctor Doom|Beyonder-Powered Doom|Beyonder Power Siphon", "channelled"],
+    ["mcu:Doctor Doom|Doom 2099|Futuristic plasma blasters", "focused"],
+    ["mcu:Doctor Doom|Genius scientist and sorcerer", "focused"],
+    ["mcu:Doctor Doom|God Emperor Doom|Battleworld Decree", "channelled"],
+    ["mcu:Doctor Doom|Infamous Iron Man (Victor von Doom)|Infamous Armor Systems", "focused"],
+    ["mcu:Doctor Doom|Sorcerer Supreme Doctor Doom|Supreme Sorcery", "channelled"],
+    ["mcu:Doctor Strange|Black Priest Doctor Strange|Black Priest Word", "disrupt"],
+    ["mcu:Doctor Strange|Defender Strange|Magical blade creation", "piercing"],
+    ["mcu:Doctor Strange|God of Magic Strange|Mystic Ascendancy", "channelled"],
+    ["mcu:Doctor Strange|Mystic arts", "channelled"],
+    ["mcu:Doctor Strange|Strange Supreme|Mystic Absorption", "barrier"],
+    ["mcu:Druig|Mass mind control", "control"],
+    ["mcu:Ego|Energy tentacles and blasts", "disrupt"],
+    ["mcu:Electro|High-voltage lightning bolts", "area"],
+    ["mcu:Eson the Searcher|Infinity Stone annihilation", "area"],
+    ["mcu:Exitar the Exterminator|Planetary extermination", "area"],
+    ["mcu:Franklin Richards|Reality reshape", "channelled"],
+    ["mcu:Galactus|Power Cosmic discharge", "channelled"],
+    ["mcu:Gambit|Charged card", "splash"],
+    ["mcu:Gammenon the Gatherer|Life-seed conversion", "disrupt"],
+    ["mcu:Gilgamesh|Cosmic energy-infused punch", "impact"],
+    ["mcu:Gorr the God Butcher|Necrosword slashes", "piercing"],
+    ["mcu:Grandmaster|Melting compliance disc application", "focused"],
+    ["mcu:Hank Pym|Controls ants", "disrupt"],
+    ["mcu:Hargen the Measurer|Celestial cosmic energy", "focused"],
+    ["mcu:Hela|Necro-sword projectile barrage", "piercing"],
+    ["mcu:Hulk|Destructive ground smashes", "area"],
+    ["mcu:Hulk|Green Scar Hulk|Calculated shockwave stomps", "area"],
+    ["mcu:Hulk|Immortal Hulk|Green Door Return", "recover"],
+    ["mcu:Hulk|Maestro Hulk|Maestro Dominion", "impact"],
+    ["mcu:Hulk|Titan Hulk|Titan Rampage", "trample"],
+    ["mcu:Hulk|World Breaker Hulk|World Breaker Shockwave", "area"],
+    ["mcu:Human Torch|Supernova blast", "area"],
+    ["mcu:Ikaris|Cosmic eye beams", "backline"],
+    ["mcu:Invisible Woman|Invisible force field crush", "barrier"],
+    ["mcu:Iron Fist|Iron Fist punch", "impact"],
+    ["mcu:Iron Man|Bleeding Edge Iron Man|Energy hammer generation", "impact"],
+    ["mcu:Iron Man|Godbuster Iron Man|Celestial-tier energy projection", "focused"],
+    ["mcu:Iron Man|Model Prime Iron Man|Morphing energy blades", "piercing"],
+    ["mcu:Iron Man|Nanotech Mark L|Repulsor rays", "focused"],
+    ["mcu:Iron Man|Repulsor blast", "focused"],
+    ["mcu:Iron Man|Superior Iron Man|Endo-Sym armor", "barrier"],
+    ["mcu:Ironheart|Wrist-mounted energy blasters", "focused"],
+    ["mcu:Janet van Dyne|Bio-electric wasp stings", "focused"],
+    ["mcu:Jean Grey|Dark Phoenix|Phoenix Unbound", "area"],
+    ["mcu:Jean Grey|Phoenix Force Jean Grey|Phoenix Rebirth", "recover"],
+    ["mcu:Jean Grey|Psionic force", "disrupt"],
+    ["mcu:Jean Grey|White Phoenix of the Crown|White Hot Room Judgment", "channelled"],
+    ["mcu:Jemiah the Analyzer|Celestial cosmic energy", "focused"],
+    ["mcu:Juggernaut|Unstoppable charge", "trample"],
+    ["mcu:Kaecilius|Magical blade creation", "piercing"],
+    ["mcu:Kang the Conqueror|Plasma energy blasts", "focused"],
+    ["mcu:Kingo|Cosmic energy finger-blasts", "focused"],
+    ["mcu:Kitty Pryde|Phased strike", "piercing"],
+    ["mcu:Loki|Energy blasts via scepter or magical…", "focused"],
+    ["mcu:Loki|God of Stories Loki (TVA)|Branches Held Together", "channelled"],
+    ["mcu:Loki|God of Stories Loki|Narrative Rewrite", "channelled"],
+    ["mcu:Luke Cage|Superhuman punch", "impact"],
+    ["mcu:Magneto|Magnetic assault", "disrupt"],
+    ["mcu:Makkari|Sonic boom shockwaves", "area"],
+    ["mcu:Mantis|Empathic projection", "disrupt"],
+    ["mcu:Mister Sinister|Clone and genetic assault", "disrupt"],
+    ["mcu:Monica Rambeau|Energy absorption and redirection", "barrier"],
+    ["mcu:Mordo|Draining another sorcerer's magic", "disrupt"],
+    ["mcu:Ms. Marvel|Hard-light giant fists", "impact"],
+    ["mcu:Mysterio|Holographic illusion casting", "disrupt"],
+    ["mcu:Mystique|Shapeshifter ambush", "backline"],
+    ["mcu:Namor|Phoenix Five Namor|Phoenix Tide", "area"],
+    ["mcu:Namor|Vibranium spear strikes", "piercing"],
+    ["mcu:Nezarr the Calculator|Cosmic energy blast", "focused"],
+    ["mcu:Nightcrawler|Teleporting sword strike", "backline"],
+    ["mcu:Odin|Odin in Destroyer Armor|Destroyer energy discharge", "focused"],
+    ["mcu:Odin|Odinforce discharge", "focused"],
+    ["mcu:Odin|Young Odin (Prehistoric Avengers)|Primordial Odinforce", "focused"],
+    ["mcu:Oneg the Prober|Celestial cosmic energy", "focused"],
+    ["mcu:Pepper Potts|Repulsor blasts", "focused"],
+    ["mcu:Phastos|Cosmic energy construct generation", "disrupt"],
+    ["mcu:Professor X|Telepathic mind insertion", "disrupt"],
+    ["mcu:Red Skull|Tesseract-powered pistol blasts", "focused"],
+    ["mcu:Rocket|Hadron Enforcer", "splash"],
+    ["mcu:Rogue|Absorbed Ms. Marvel strike", "impact"],
+    ["mcu:Ronan the Accuser|Universal Weapon concussive blasts", "impact"],
+    ["mcu:Sabretooth|Claw slash", "piercing"],
+    ["mcu:Sandman|Sandstorm dispersal", "area"],
+    ["mcu:Scarlet Witch|Chaos hex", "disrupt"],
+    ["mcu:Scarlet Witch|Darkhold Scarlet Witch|Darkhold Hex", "disrupt"],
+    ["mcu:Scarlet Witch|House of M Scarlet Witch|No More Mutants", "disrupt"],
+    ["mcu:Scarlet Witch|Scarlet Witch of Wundagore|Wundagore Chaos Hex", "area"],
+    ["mcu:Sentry|Death Seed Sentry|Death Seed Revival", "recover"],
+    ["mcu:Sentry|Overwhelming superhuman strength", "trample"],
+    ["mcu:Sentry|The Void (Sentry)|The Void Unleashed", "area"],
+    ["mcu:Sersi|Atomic matter transmutation", "disrupt"],
+    ["mcu:Shang-Chi|Ring-powered energy blast", "focused"],
+    ["mcu:She-Hulk|Gamma-powered strikes and shockwaves", "area"],
+    ["mcu:Shuri|Vibranium energy-blast gauntlets", "focused"],
+    ["mcu:Silver Surfer|Cosmic energy blasts", "focused"],
+    ["mcu:Silver Surfer|Silver Surfer Black|Black Cosmic Alchemy", "disrupt"],
+    ["mcu:Smart Hulk|Hulk-level physical strikes", "impact"],
+    ["mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)|Enigma Force Burst", "channelled"],
+    ["mcu:Spider-Man|Symbiote Spider-Man|Living Suit Strike", "impact"],
+    ["mcu:Sprite|Complex holographic illusions", "disrupt"],
+    ["mcu:Storm|Lightning and storm", "area"],
+    ["mcu:Tefral the Surveyor|Celestial cosmic energy", "focused"],
+    ["mcu:Thanos|Brute physical pummeling", "impact"],
+    ["mcu:Thanos|Heart of the Universe Thanos|Heart of the Universe", "channelled"],
+    ["mcu:Thanos|Infinity Gauntlet Thanos|Infinity Stone Command", "disrupt"],
+    ["mcu:Thanos|King Thanos|End-of-Time Onslaught", "impact"],
+    ["mcu:The Ancient One|Eldritch whips and shields", "barrier"],
+    ["mcu:The Thing|Heavy rock punches", "impact"],
+    ["mcu:The Wasp|Bio-electric stinger blasts", "focused"],
+    ["mcu:The Watcher|Cosmic intervention", "channelled"],
+    ["mcu:Thena|Cosmic energy blade creation", "piercing"],
+    ["mcu:Thor|God of Thunder lightning strike", "focused"],
+    ["mcu:Thor|Herald of Thunder Thor|Power Cosmic Storm", "area"],
+    ["mcu:Thor|King Thor|All-Father Thunder", "area"],
+    ["mcu:Thor|Necrosword Thor|All-Black Tempest", "area"],
+    ["mcu:Thor|Rune King Thor|Unweave the Ragnarok Cycle", "channelled"],
+    ["mcu:Tiamut the Dreaming Celestial|Celestial Emergence", "area"],
+    ["mcu:Ultron|Infinity Ultron|Infinity Stone Barrage", "area"],
+    ["mcu:Ultron|Phalanx Ultron|Assimilating beings into the Phalanx…", "control"],
+    ["mcu:Ultron|Plasma energy blasts", "focused"],
+    ["mcu:Vision|Mind Stone energy projection", "focused"],
+    ["mcu:War Machine|Iron Patriot (Rhodey)|Repulsor blasts", "focused"],
+    ["mcu:War Machine|Repulsor blasts", "focused"],
+    ["mcu:Whiplash|High-voltage plasma whips", "piercing"],
+    ["mcu:Wolverine|Adamantium claw slashing and stabbing", "piercing"],
+    ["mcu:Wolverine|Hellverine (Logan)|Hellfire Claws", "piercing"],
+    ["mcu:Wolverine|Old Man Logan|Adamantium claw slashing", "piercing"],
+    ["mcu:Wolverine|Phoenix Wolverine|Phoenix Claws", "piercing"],
+    ["mcu:Wolverine|Weapon X Wolverine|Adamantium claw strikes", "piercing"],
+    ["mcu:Wong|Eldritch magic whip and blade generation", "disrupt"],
+    ["mcu:Xu Wenwu|Ten Rings energy shockwaves", "area"],
+    ["mcu:Zeus|Thunderbolt divine lightning projection", "focused"],
+    ["mcu:Ziran the Tester|Uni-Mind dispersal", "disrupt"],
+    ["muppets:Abby Cadabby|Spellcasting via fairy wand", "disrupt"],
+    ["muppets:Crazy Harry|Detonation charges", "splash"],
+    ["muppets:Dr. Bunsen Honeydew|Experimental inventions", "disrupt"],
+    ["muppets:Dr. Julius Strangepork|Dissolvatron ray", "focused"],
+    ["muppets:Miss Piggy|Karate chop", "impact"],
+    ["muppets:The Amazing Mumford|Wand casting", "disrupt"],
+    ["muppets:The Count|Lightning summon", "focused"],
+    ["pokemon:Abra|Psychic powers", "disrupt"],
+    ["pokemon:Alakazam|Mega Alakazam|Expanded psychic blasts", "focused"],
+    ["pokemon:Alakazam|Psychic", "focused"],
+    ["pokemon:Arcanine|Flamethrower", "focused"],
+    ["pokemon:Articuno|Ice Beam", "focused"],
+    ["pokemon:Bellsprout|Vine Whip", "disrupt"],
+    ["pokemon:Blastoise|Gigantamax Blastoise|Water Spout", "area"],
+    ["pokemon:Blastoise|Mega Blastoise|Flash Cannon", "focused"],
+    ["pokemon:Blastoise|Water Gun", "focused"],
+    ["pokemon:Bulbasaur|Solar Beam", "channelled"],
+    ["pokemon:Butterfree|Gigantamax Butterfree|G-Confuse Ray", "disrupt"],
+    ["pokemon:Butterfree|Sleep Powder", "disrupt"],
+    ["pokemon:Charizard|Flamethrower", "focused"],
+    ["pokemon:Charizard|Gigantamax Charizard|Flamethrower", "focused"],
+    ["pokemon:Charizard|Mega Charizard X|Dragon Flame", "focused"],
+    ["pokemon:Charizard|Mega Charizard Y|Solar Inferno", "area"],
+    ["pokemon:Charmander|Flamethrower", "focused"],
+    ["pokemon:Charmeleon|Flamethrower", "focused"],
+    ["pokemon:Clefable|Psychic", "focused"],
+    ["pokemon:Clefairy|Metronome", "channelled"],
+    ["pokemon:Cloyster|Icicle Spear", "piercing"],
+    ["pokemon:Cubone|Earthquake", "area"],
+    ["pokemon:Dewgong|Ice Beam", "focused"],
+    ["pokemon:Diglett|Earthquake", "area"],
+    ["pokemon:Dragonair|Hyper Beam", "focused"],
+    ["pokemon:Dragonite|Hyper Beam", "focused"],
+    ["pokemon:Dratini|Wrap", "disrupt"],
+    ["pokemon:Drowzee|Hypnosis", "disrupt"],
+    ["pokemon:Dugtrio|Earthquake", "area"],
+    ["pokemon:Eevee|Gigantamax Eevee|G-Max Cuddle", "disrupt"],
+    ["pokemon:Electabuzz|Thunder Punch", "impact"],
+    ["pokemon:Electrode|Thunderball", "splash"],
+    ["pokemon:Exeggcute|Confusion", "disrupt"],
+    ["pokemon:Exeggutor|Psychic", "focused"],
+    ["pokemon:Flareon|Flamethrower", "focused"],
+    ["pokemon:Gastly|Hypnosis", "disrupt"],
+    ["pokemon:Gengar|Gigantamax Gengar|G-Max Terror", "disrupt"],
+    ["pokemon:Gengar|Mega Gengar|Shadow Trap", "disrupt"],
+    ["pokemon:Gengar|Shadow Ball", "focused"],
+    ["pokemon:Gloom|Stun Spore", "disrupt"],
+    ["pokemon:Golbat|Bite", "piercing"],
+    ["pokemon:Goldeen|Waterfall", "impact"],
+    ["pokemon:Golduck|Confusion", "disrupt"],
+    ["pokemon:Golem|Earthquake", "area"],
+    ["pokemon:Graveler|Rollout", "trample"],
+    ["pokemon:Growlithe|Flame Wheel", "impact"],
+    ["pokemon:Gyarados|Mega Gyarados|Waterfall", "impact"],
+    ["pokemon:Gyarados|Waterfall", "impact"],
+    ["pokemon:Haunter|Lick", "disrupt"],
+    ["pokemon:Hitmonchan|Fire Punch", "impact"],
+    ["pokemon:Horsea|Water Gun", "focused"],
+    ["pokemon:Hypno|Psychic", "focused"],
+    ["pokemon:Ivysaur|Solar Beam", "channelled"],
+    ["pokemon:Jigglypuff|Sing", "disrupt"],
+    ["pokemon:Jolteon|Thunderbolt", "focused"],
+    ["pokemon:Jynx|Ice Punch", "impact"],
+    ["pokemon:Kabutops|Waterfall", "impact"],
+    ["pokemon:Kabuto|Water Gun", "focused"],
+    ["pokemon:Kadabra|Psychic", "focused"],
+    ["pokemon:Kingler|Gigantamax Kingler|G-Max Foam Burst", "disrupt"],
+    ["pokemon:Kingler|Water Gun", "focused"],
+    ["pokemon:Koffing|Sludge", "piercing"],
+    ["pokemon:Krabby|Vice Grip", "impact"],
+    ["pokemon:Lapras|Gigantamax Lapras|Ice Beam", "barrier"],
+    ["pokemon:Lapras|Ice Beam", "focused"],
+    ["pokemon:Machamp|Gigantamax Machamp|G-Max Chi Strike", "impact"],
+    ["pokemon:Magmar|Flamethrower", "focused"],
+    ["pokemon:Magnemite|Thunder Shock", "disrupt"],
+    ["pokemon:Magneton|Thunderbolt", "focused"],
+    ["pokemon:Marowak|Alolan Marowak|Flame Wheel", "impact"],
+    ["pokemon:Meowth|Alolan Meowth|Dark Pulse", "disrupt"],
+    ["pokemon:Meowth|Gigantamax Meowth|G-Max Gold Rush", "area"],
+    ["pokemon:Mewtwo|Mega Mewtwo X|Mega Psychic Combat", "impact"],
+    ["pokemon:Mewtwo|Mega Mewtwo Y|Mega Psychic Pressure", "disrupt"],
+    ["pokemon:Mewtwo|Psystrike", "focused"],
+    ["pokemon:Mew|Psychic", "focused"],
+    ["pokemon:Moltres|Flamethrower", "focused"],
+    ["pokemon:Mr. Mime|Psychic", "focused"],
+    ["pokemon:Muk|Alolan Muk|Bite", "piercing"],
+    ["pokemon:Muk|Sludge Bomb", "splash"],
+    ["pokemon:Nidoking|Earthquake", "area"],
+    ["pokemon:Nidoqueen|Earth Power", "impact"],
+    ["pokemon:Ninetales|Alolan Ninetales|Ice Beam", "focused"],
+    ["pokemon:Ninetales|Flamethrower", "focused"],
+    ["pokemon:Omanyte|Water Gun", "focused"],
+    ["pokemon:Omastar|Hydro Pump", "focused"],
+    ["pokemon:Pidgeotto|Sand-Attack", "disrupt"],
+    ["pokemon:Pidgeot|Gust", "impact"],
+    ["pokemon:Pidgeot|Mega Pidgeot|Hurricane", "area"],
+    ["pokemon:Pidgey|Sand-Attack", "disrupt"],
+    ["pokemon:Pikachu|Gigantamax Pikachu|Max Lightning", "focused"],
+    ["pokemon:Pikachu|Partner Pikachu|Zippy Zap", "haste"],
+    ["pokemon:Pikachu|Thunderbolt", "focused"],
+    ["pokemon:Poliwag|Water Gun", "focused"],
+    ["pokemon:Poliwhirl|Water Gun", "focused"],
+    ["pokemon:Poliwrath|Waterfall", "impact"],
+    ["pokemon:Ponyta|Flame Wheel", "impact"],
+    ["pokemon:Psyduck|Psychic", "focused"],
+    ["pokemon:Raichu|Alolan Raichu|Thunderbolt", "focused"],
+    ["pokemon:Raichu|Thunderbolt", "focused"],
+    ["pokemon:Rapidash|Fire Blast", "splash"],
+    ["pokemon:Rhydon|Earthquake", "area"],
+    ["pokemon:Rhyhorn|Take Down", "trample"],
+    ["pokemon:Sandshrew|Alolan Sandshrew|Ice Ball", "impact"],
+    ["pokemon:Sandshrew|Sand-Attack", "disrupt"],
+    ["pokemon:Sandslash|Alolan Sandslash|Icicle Crash", "impact"],
+    ["pokemon:Sandslash|Earthquake", "area"],
+    ["pokemon:Scyther|X-Scissor", "piercing"],
+    ["pokemon:Seadra|Water Gun", "focused"],
+    ["pokemon:Seaking|Waterfall", "impact"],
+    ["pokemon:Seel|Ice Beam", "focused"],
+    ["pokemon:Shellder|Water Gun", "focused"],
+    ["pokemon:Slowbro|Galarian Slowbro|Psychic", "focused"],
+    ["pokemon:Slowbro|Mega Slowbro|Psychic", "focused"],
+    ["pokemon:Slowbro|Water Gun", "focused"],
+    ["pokemon:Slowpoke|Water Gun", "focused"],
+    ["pokemon:Squirtle|Water Gun", "focused"],
+    ["pokemon:Starmie|Ice Beam", "focused"],
+    ["pokemon:Staryu|Water Gun", "focused"],
+    ["pokemon:Tentacool|Water Gun", "focused"],
+    ["pokemon:Tentacruel|Hydro Pump", "focused"],
+    ["pokemon:Vaporeon|Aurora Beam", "focused"],
+    ["pokemon:Venomoth|Psychic", "focused"],
+    ["pokemon:Venonat|Tackle", "impact"],
+    ["pokemon:Venusaur|Gigantamax Venusaur|Solar Beam", "channelled"],
+    ["pokemon:Venusaur|Mega Venusaur|Solar Beam", "channelled"],
+    ["pokemon:Venusaur|Solar Beam", "channelled"],
+    ["pokemon:Victreebel|Acid", "piercing"],
+    ["pokemon:Voltorb|Thunderbolt", "focused"],
+    ["pokemon:Vulpix|Alolan Vulpix|Ice Beam", "focused"],
+    ["pokemon:Vulpix|Flamethrower", "focused"],
+    ["pokemon:Wartortle|Water Gun", "focused"],
+    ["pokemon:Zapdos|Thunder", "focused"],
+    ["pokemon:Zubat|Confuse Ray", "confusion"],
+    ["rangers:Black Ranger|Adam Park · Mighty Morphin · Black Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Black Ranger|Adam Park · Mighty Morphin · Black Power Ranger|Power Axe", "impact"],
+    ["rangers:Black Ranger|Carlos Vallerte · In Space · Black Space Ranger|Lunar Lance", "piercing"],
+    ["rangers:Black Ranger|Chase Randall · Dino Charge · Dino Charge Black Ranger|Para Chopper", "piercing"],
+    ["rangers:Black Ranger|Corcus · Alien Rangers · Black Aquitar Ranger|Sword", "piercing"],
+    ["rangers:Black Ranger|Danny Delgado · Wild Force · Black Bison Wild Force Ranger|Black Bison Axe", "impact"],
+    ["rangers:Black Ranger|Dillon · RPM · Ranger Black|Nitro Blaster", "focused"],
+    ["rangers:Black Ranger|Jake Holling · Megaforce · Megaforce Black Ranger|Snake Ax", "impact"],
+    ["rangers:Black Ranger|Javi Garcia · Cosmic Fury · Cosmic Fury Black Ranger|Stego Spike Axe", "piercing"],
+    ["rangers:Black Ranger|Javi Garcia · Dino Fury · Dino Fury Black Ranger|Chromafury Saber", "piercing"],
+    ["rangers:Black Ranger|Tommy Oliver · Dino Thunder · Black Dino Ranger|Dino Gem invisibility", "backline"],
+    ["rangers:Black Ranger|Will Aton · Operation Overdrive · Black Overdrive Ranger|Drive Slammer", "impact"],
+    ["rangers:Blue Ranger|Billy Cranston · Mighty Morphin · Blue Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Blue Ranger|Blake Bradley · Ninja Storm Navy · Blue Ranger|Navy Antler", "piercing"],
+    ["rangers:Blue Ranger|Bridge Carson · S.P.D. Blue · Blue Ranger|Aura reading", "focused"],
+    ["rangers:Blue Ranger|Cestro · Alien Rangers · Blue Aquitar Ranger|Sword", "piercing"],
+    ["rangers:Blue Ranger|Chad Lee · Lightspeed Rescue · Blue Lightspeed Rescue Ranger|Rescue Laser", "focused"],
+    ["rangers:Blue Ranger|Dax Lo · Operation Overdrive · Blue Overdrive Ranger|Drive Vortex", "area"],
+    ["rangers:Blue Ranger|Ethan James · Dino Thunder · Blue Dino Ranger|Dino Gem armor", "barrier"],
+    ["rangers:Blue Ranger|Flynn McAllistar · RPM · Ranger Blue|Nitro Blaster", "focused"],
+    ["rangers:Blue Ranger|Justin Stewart · Turbo · Blue Turbo Ranger|Hand Blasters", "focused"],
+    ["rangers:Blue Ranger|Kai Chen · Lost Galaxy · Blue Galaxy Ranger|Transdagger", "piercing"],
+    ["rangers:Blue Ranger|Kevin · Samurai · Blue Samurai Ranger|Hydro Bow", "focused"],
+    ["rangers:Blue Ranger|Koda · Dino Charge · Dino Charge Blue Ranger|Stego Shield", "barrier"],
+    ["rangers:Blue Ranger|Lucas Kendall · Time Force · Blue Time Force Ranger|V2", "focused"],
+    ["rangers:Blue Ranger|Madison Rocca · Mystic Force · Blue Mystic Legend Warrior|Magi Staff - Wand Mode", "focused"],
+    ["rangers:Blue Ranger|Madison Rocca · Mystic Force · Blue Mystic Ranger|Magi Staff - Wand Mode", "focused"],
+    ["rangers:Blue Ranger|Max Cooper · Wild Force · Blue Shark Wild Force Ranger|Blue Shark Fighting Fins", "impact"],
+    ["rangers:Blue Ranger|Noah Carver · Megaforce · Megaforce Blue Ranger|Shark Bowgun", "focused"],
+    ["rangers:Blue Ranger|Noah Carver · Super Megaforce · Super Megaforce Blue Ranger|Super Mega Blaster", "focused"],
+    ["rangers:Blue Ranger|Ollie Akana · Cosmic Fury · Cosmic Fury Blue Ranger|Tricera Blaster (Formerly: Dark Chromafury Saber)", "focused"],
+    ["rangers:Blue Ranger|Ollie Akana · Dino Fury · Dino Fury Blue Ranger|Chromafury Saber", "piercing"],
+    ["rangers:Blue Ranger|Preston Tien · Ninja Steel · Blue Ninja Steel Ranger|Ninja Star Blade", "piercing"],
+    ["rangers:Blue Ranger|Ravi Shaw · Beast Morphers · Blue Beast Morpher Ranger|Gorilla strength", "impact"],
+    ["rangers:Blue Ranger|Rocky DeSantos · Zeo · Zeo Ranger III - Blue|Axes", "impact"],
+    ["rangers:Blue Ranger|Schuyler \"Sky\" Tate · S.P.D. · Blue S.P.D. Ranger|Deltamax Striker", "focused"],
+    ["rangers:Blue Ranger|Theo Martin · Jungle Fury · Blue Jaguar Ranger|Jungle Tonfa", "impact"],
+    ["rangers:Blue Ranger|Theo Martin · Jungle Fury · Jungle Master Blue Ranger|Jungle Tonfa", "impact"],
+    ["rangers:Blue Ranger|Theodore J. Jarvis Johnson · In Space · Blue Space Ranger|Astro Axe", "impact"],
+    ["rangers:Blue Ranger|Tori Hanson · Ninja Storm · Blue Wind Ranger|Water manipulation", "disrupt"],
+    ["rangers:Pink Ranger|Amelia Jones · Dino Fury · Dino Fury Pink Ranger|Chromafury Saber", "piercing"],
+    ["rangers:Pink Ranger|Cassie Chan · In Space · Pink Space Ranger|Satellite Stunner", "disrupt"],
+    ["rangers:Pink Ranger|Cassie Chan · Turbo · Pink Turbo Ranger|Wind Fire", "focused"],
+    ["rangers:Pink Ranger|Dana Mitchell · Lightspeed Rescue · Pink Lightspeed Rescue Ranger|Rescue Injector", "focused"],
+    ["rangers:Pink Ranger|Emma Goodall · Megaforce · Megaforce Pink Ranger|Phoenix Shot", "focused"],
+    ["rangers:Pink Ranger|Emma Goodall · Super Megaforce · Super Megaforce Pink Ranger|Super Mega Blaster", "focused"],
+    ["rangers:Pink Ranger|Jen Scotts · Time Force · Pink Time Force Ranger|V5 blaster", "focused"],
+    ["rangers:Pink Ranger|Karone · Lost Galaxy · Pink Galaxy Ranger|Transdagger", "piercing"],
+    ["rangers:Pink Ranger|Katherine Hillard · Mighty Morphin · Pink Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Pink Ranger|Katherine Hillard · Mighty Morphin · Pink Power Ranger|Power Bow", "focused"],
+    ["rangers:Pink Ranger|Katherine Hillard · Turbo · Pink Ranger|Turbo Wind Fire", "focused"],
+    ["rangers:Pink Ranger|Katherine Hillard · Zeo · Pink Ranger|Zeo Power Disc", "focused"],
+    ["rangers:Pink Ranger|Kendrix Morgan · Lost Galaxy · Pink Galaxy Ranger|Transdagger", "piercing"],
+    ["rangers:Pink Ranger|Kimberly Hart · Mighty Morphin · Pink Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Pink Ranger|Mia · Samurai · Pink Samurai Ranger|Sky Fan", "area"],
+    ["rangers:Pink Ranger|Rose Ortiz · Operation Overdrive · Pink Overdrive Ranger|Drive Geyser", "area"],
+    ["rangers:Pink Ranger|Sarah Thompson · Ninja Steel · Pink Ninja Steel Ranger|Ninja Star Blade", "piercing"],
+    ["rangers:Pink Ranger|Shelby Watkins · Dino Charge · Dino Charge Pink Ranger|Tricera Drill", "piercing"],
+    ["rangers:Pink Ranger|Sydney \"Syd\" Drew · S.P.D. · Pink S.P.D. Ranger|Deltamax Striker", "focused"],
+    ["rangers:Pink Ranger|Vida Rocca · Mystic Force · Pink Mystic Legend Warrior|Magi Staff - Wand Mode", "channelled"],
+    ["rangers:Pink Ranger|Vida Rocca · Mystic Force · Pink Mystic Ranger|Magi Staff - Wand Mode", "channelled"],
+    ["rangers:Red Ranger|Amelia Jones · Cosmic Fury · Cosmic Fury Red Ranger|Ankylo Hammer", "impact"],
+    ["rangers:Red Ranger|Andros · In Space Battlizer · Red Ranger|Battlizer strike", "impact"],
+    ["rangers:Red Ranger|Andros · In Space · Red Space Ranger|Spiral Saber", "piercing"],
+    ["rangers:Red Ranger|Aurico · Alien Rangers · Red Aquitar Ranger|Sword", "piercing"],
+    ["rangers:Red Ranger|Brody Romero · Ninja Steel · Red Ninja Steel Ranger|Ninja Star Blade", "piercing"],
+    ["rangers:Red Ranger|Carter Grayson · Lightspeed Rescue · Red Lightspeed Rescue Ranger|Rescue Drill", "piercing"],
+    ["rangers:Red Ranger|Casey Rhodes · Jungle Fury · Jungle Master Red Ranger|Jungle Chucks", "impact"],
+    ["rangers:Red Ranger|Casey Rhodes · Jungle Fury · Red Tiger Ranger|Jungle Chucks", "impact"],
+    ["rangers:Red Ranger|Charlie · S.P.D. A-Squad · Red Ranger|SPD Enforcer", "focused"],
+    ["rangers:Red Ranger|Cole Evans · Wild Force · Red Lion Wild Force Ranger|Red Lion Fang", "piercing"],
+    ["rangers:Red Ranger|Conner McKnight · Dino Thunder · Red Dino Ranger|Dino Gem acceleration", "haste"],
+    ["rangers:Red Ranger|Devon Daniels · Beast Morphers · Red Ranger|Cheetah speed", "haste"],
+    ["rangers:Red Ranger|Eric Myers · Quantum Ranger · Red Ranger|Quantum Defender", "focused"],
+    ["rangers:Red Ranger|Hunter Bradley · Ninja Storm Crimson · Red Ranger|Crimson Blaster", "focused"],
+    ["rangers:Red Ranger|Jack Landors · S.P.D. · Red S.P.D. Ranger|Phasing", "backline"],
+    ["rangers:Red Ranger|Jayden Shiba · Samurai · Red Samurai Ranger|Fire Smasher", "impact"],
+    ["rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger|Fire Symbol Power", "area"],
+    ["rangers:Red Ranger|Leo Corbett · Lost Galaxy · Red Galaxy Ranger|Transdagger", "piercing"],
+    ["rangers:Red Ranger|Mack Hartford · Operation Overdrive · Red Ranger|Drive Lance", "piercing"],
+    ["rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger|Fire Heart aerial assault", "backline"],
+    ["rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior|Mystic Lion Staff", "focused"],
+    ["rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger|Magi Staff - Sword Mode", "piercing"],
+    ["rangers:Red Ranger|Rocky DeSantos · Mighty Morphin · Red Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Red Ranger|Rocky DeSantos · Mighty Morphin · Red Power Ranger|Power Sword", "piercing"],
+    ["rangers:Red Ranger|Scott Truman · RPM · Ranger Red|Nitro Blaster", "focused"],
+    ["rangers:Red Ranger|Shane Clarke · Ninja Storm · Red Wind Ranger|Hawk Blaster", "focused"],
+    ["rangers:Red Ranger|Sky Tate · S.P.D. Red · Red Ranger|Force field", "barrier"],
+    ["rangers:Red Ranger|Theodore J. Jarvis Johnson · Turbo · Red Turbo Ranger|Lightning Sword", "piercing"],
+    ["rangers:Red Ranger|Tommy Oliver · Turbo · Red Turbo Ranger|Lightning Sword", "piercing"],
+    ["rangers:Red Ranger|Tommy Oliver · Zeo · Zeo Ranger V - Red|Sword", "piercing"],
+    ["rangers:Red Ranger|Troy Burrows · Megaforce · Megaforce Red Ranger|Dragon Sword", "piercing"],
+    ["rangers:Red Ranger|Troy Burrows · Super Megaforce · Super Megaforce Red Ranger|Super Mega Blaster", "focused"],
+    ["rangers:Red Ranger|Tyler Navarro · Dino Charge · Dino Charge Red Ranger|T-Rex Smasher", "impact"],
+    ["rangers:Red Ranger|Wes Collins · Time Force · Red Ranger|Chrono Sabers", "piercing"],
+    ["rangers:Red Ranger|Zayto · Dino Fury · Dino Fury Red Ranger|Chromafury Saber", "piercing"],
+    ["rangers:White Ranger|Alyssa Enrile · Wild Force · White Tiger Wild Force Ranger|White Tiger Baton", "impact"],
+    ["rangers:White Ranger|Delphine · Alien Rangers · White Aquitar Ranger|Aquitar squad command", "disrupt"],
+    ["rangers:White Ranger|Dominick Hargan · Jungle Fury · White Rhino Ranger|Rhino Morpher", "impact"],
+    ["rangers:White Ranger|Hayley Foster · Ninja Steel · White Ninja Steel Ranger|Ninja Star Blade", "piercing"],
+    ["rangers:White Ranger|Tommy Oliver · Mighty Morphin · White Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:White Ranger|Trent Fernandez-Mercer · Dino Thunder · White Dino Ranger|Drago Sword", "piercing"],
+    ["rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger|Snow Staff", "disrupt"],
+    ["rangers:Yellow Ranger|Aisha Campbell · Mighty Morphin · Yellow Ninja Ranger|Ninja Ranger technique", "haste"],
+    ["rangers:Yellow Ranger|Aisha Campbell · Mighty Morphin · Yellow Power Ranger|Power Daggers", "piercing"],
+    ["rangers:Yellow Ranger|Ashley Hammond · In Space · Yellow Space Ranger|Star Slinger", "focused"],
+    ["rangers:Yellow Ranger|Ashley Hammond · Turbo · Yellow Turbo Ranger|Star Charges", "splash"],
+    ["rangers:Yellow Ranger|Calvin Maxwell · Ninja Steel · Yellow Ninja Steel Ranger|Ninja Star Blade", "piercing"],
+    ["rangers:Yellow Ranger|Chip Thorn · Mystic Force · Yellow Ranger|Magi Staff crossbow", "focused"],
+    ["rangers:Yellow Ranger|Elizabeth \"Z\" Delgado · S.P.D. · Yellow S.P.D. Ranger|Deltamax Striker", "focused"],
+    ["rangers:Yellow Ranger|Emily · Samurai · Yellow Samurai Ranger|Earth Slicer", "piercing"],
+    ["rangers:Yellow Ranger|Gia Moran · Megaforce · Megaforce Yellow Ranger|Tiger Claw", "piercing"],
+    ["rangers:Yellow Ranger|Gia Moran · Super Megaforce · Super Megaforce Yellow Ranger|Super Mega Blaster", "focused"],
+    ["rangers:Yellow Ranger|Katie Walker · Time Force · Yellow Time Force Ranger|Enhanced strength", "impact"],
+    ["rangers:Yellow Ranger|Kelsey Winslow · Lightspeed Rescue · Yellow Lightspeed Rescue Ranger|Rescue Claw", "piercing"],
+    ["rangers:Yellow Ranger|Kira Ford · Dino Thunder · Yellow Dino Ranger|Ptera scream", "area"],
+    ["rangers:Yellow Ranger|Lily Chilman · Jungle Fury · Jungle Master Yellow Ranger|Jungle Bo", "impact"],
+    ["rangers:Yellow Ranger|Lily Chilman · Jungle Fury · Yellow Cheetah Ranger|Jungle Bo", "impact"],
+    ["rangers:Yellow Ranger|Maya · Lost Galaxy · Yellow Galaxy Ranger|Transdagger", "piercing"],
+    ["rangers:Yellow Ranger|Ronny Robinson · Operation Overdrive · Yellow Ranger|Drive Claws", "piercing"],
+    ["rangers:Yellow Ranger|Summer Landsdown · RPM · Ranger Yellow|Nitro Blaster", "focused"],
+    ["rangers:Yellow Ranger|Tanya Sloan · Turbo · Yellow Turbo Ranger|Star Charges", "splash"],
+    ["rangers:Yellow Ranger|Tanya Sloan · Zeo · Zeo Ranger II - Yellow|Double-Clubs", "impact"],
+    ["rangers:Yellow Ranger|Taylor Earheart · Wild Force · Yellow Eagle Wild Force Ranger|Golden Eagle Sword", "piercing"],
+    ["rangers:Yellow Ranger|Tideus · Alien Rangers · Yellow Aquitar Ranger|Sword", "piercing"],
+    ["rangers:Yellow Ranger|Waldo \"Dustin\" Brooks · Ninja Storm · Yellow Power Ranger|Lion Hammer", "impact"],
+    ["rangers:Yellow Ranger|Zoey Reeves · Beast Morphers · Yellow Beast Morpher Ranger|Jackrabbit leap", "backline"],
+    ["starwars:Aayla Secura|Lightsaber combat", "piercing"],
+    ["starwars:Abeloth|Telepathic manipulation", "control"],
+    ["starwars:Ahsoka Tano|Ahsoka the White|Twin white lightsaber combat", "piercing"],
+    ["starwars:Ahsoka Tano|Dual lightsabers", "piercing"],
+    ["starwars:Anakin Skywalker|Aggressive Djem So lightsaber combat", "impact"],
+    ["starwars:Asajj Ventress|Dual curved lightsabers", "piercing"],
+    ["starwars:Bo-Katan Kryze|Darksaber combat", "piercing"],
+    ["starwars:Boba Fett|Wrist flamethrower", "area"],
+    ["starwars:Cal Kestis|Lightsaber strikes", "piercing"],
+    ["starwars:Chopper|Integrated flamethrowers and buzz saws", "area"],
+    ["starwars:Count Dooku|Force lightning", "focused"],
+    ["starwars:Darth Bane|Force lightning", "focused"],
+    ["starwars:Darth Maul|Double-bladed lightsaber combat", "piercing"],
+    ["starwars:Darth Nihilus|Telekinesis", "disrupt"],
+    ["starwars:Darth Plagueis|Force wave", "area"],
+    ["starwars:Darth Revan|Force storm", "area"],
+    ["starwars:Darth Vader|Force choke and telekinesis", "disrupt"],
+    ["starwars:Darth Vader|Vader of Mustafar (Fully Restored)|Unrestricted lightsaber acrobatics", "piercing"],
+    ["starwars:Emperor Palpatine|Clone Emperor Palpatine|Force lightning", "focused"],
+    ["starwars:Emperor Palpatine|Force lightning", "focused"],
+    ["starwars:Emperor Palpatine|Sith Eternal Palpatine|Sith Eternal Lightning", "area"],
+    ["starwars:Exar Kun|Sith sorcery", "disrupt"],
+    ["starwars:Ezra Bridger|Lightsaber combat", "piercing"],
+    ["starwars:General Grievous|Quad-wielding lightsaber spinning attack", "piercing"],
+    ["starwars:Grand Inquisitor|Spinning double-bladed lightsaber combat", "piercing"],
+    ["starwars:Grogu|Force choke", "disrupt"],
+    ["starwars:Jango Fett|Flamethrower barrage", "area"],
+    ["starwars:Kanan Jarrus|Force push and pull", "impact"],
+    ["starwars:Kit Fisto|Force push", "impact"],
+    ["starwars:Kylo Ren|Crossguard lightsaber combat", "piercing"],
+    ["starwars:Leia Organa|Force pull and guidance", "disrupt"],
+    ["starwars:Luke Skywalker|Dark Empire Luke|Lightsaber combat", "piercing"],
+    ["starwars:Luke Skywalker|Force and lightsaber", "piercing"],
+    ["starwars:Luke Skywalker|Grand Master Luke Skywalker|Grand Master Force Command", "channelled"],
+    ["starwars:Mace Windu|Vaapad", "piercing"],
+    ["starwars:Moff Gideon|Darksaber combat", "piercing"],
+    ["starwars:Obi-Wan Kenobi|Soresu", "barrier"],
+    ["starwars:Plo Koon|Lightsaber combat", "piercing"],
+    ["starwars:Qui-Gon Jinn|Ataru lightsaber form", "haste"],
+    ["starwars:R2-D2|Electro-shock prod", "disrupt"],
+    ["starwars:Rancor|Massive physical crushing", "trample"],
+    ["starwars:Reva|Inquisitor double-bladed spinning…", "piercing"],
+    ["starwars:Rey|Lightsaber combat", "piercing"],
+    ["starwars:Rey|Rey with Dyad Empowerment|Force Dyad Resonance", "channelled"],
+    ["starwars:Savage Opress|Dual-bladed lightsaber combat", "impact"],
+    ["starwars:Starkiller|Telekinesis", "impact"],
+    ["starwars:Supreme Leader Snoke|Force lightning and electrokinesis", "disrupt"],
+    ["starwars:The Daughter|Force manipulation", "channelled"],
+    ["starwars:The Father|Telekinetic throws", "impact"],
+    ["starwars:The Mandalorian|Flamethrower gauntlet blasts", "area"],
+    ["starwars:The Son|Force lightning", "focused"],
+    ["starwars:Yoda|Force mastery", "channelled"],
+    ["toons:Aang|Avatar State Aang|Avatar State Elements", "area"],
+    ["toons:Aang|Water Whip", "focused"],
+    ["toons:Blossom|Pink energy projection", "focused"],
+    ["toons:Bubbles|Blue energy beam projection", "focused"],
+    ["toons:Bugs Bunny|Big Chungus (Bugs Bunny)|Body-slam crushing", "impact"],
+    ["toons:Bugs Bunny|Cartoon physics manipulation", "disrupt"],
+    ["toons:Buttercup|Green energy beam projection", "focused"],
+    ["toons:Courage the Cowardly Dog|Cartoon physics retaliation", "disrupt"],
+    ["toons:Dexter|Giant robotic mecha deployment", "impact"],
+    ["toons:Elastigirl|Elastic wrapping and binding", "disrupt"],
+    ["toons:Elsa|Blizzard generation", "area"],
+    ["toons:Elsa|Fifth Spirit Elsa|Fifth Spirit Elements", "area"],
+    ["toons:Frozone|Ice-stream projection", "disrupt"],
+    ["toons:Genie|Phenomenal cosmic power", "channelled"],
+    ["toons:Hades|Dark magic blasts", "focused"],
+    ["toons:Jafar|Dark magic blasts", "focused"],
+    ["toons:Katara|Water whip", "focused"],
+    ["toons:King Triton|Trident energy beam", "focused"],
+    ["toons:Lumière|Flame projection", "focused"],
+    ["toons:Maleficent|Green magical lightning / energy blasts", "disrupt"],
+    ["toons:Marvin the Martian|Martian energy weapon", "splash"],
+    ["toons:Master Shifu|Wuxi Finger Hold", "disrupt"],
+    ["toons:Maui|Magical fishhook strikes", "piercing"],
+    ["toons:Megatron|Fusion cannon plasma blasts", "focused"],
+    ["toons:Megatron|Galvatron (Megatron Reborn)|Particle cannon arm blasts", "focused"],
+    ["toons:Mickey Mouse|Sorcerer's Apprentice Mickey|Enchanted Brooms", "area"],
+    ["toons:Mojo Jojo|Giant mech piloting", "impact"],
+    ["toons:Mushu|Miniature fire breath", "focused"],
+    ["toons:Optimus Prime|Ion blaster barrage", "focused"],
+    ["toons:Optimus Prime|Jetfire-Powered Optimus Prime|Particle cannon bombardment", "area"],
+    ["toons:Pepé Le Pew|Stench emission", "area"],
+    ["toons:Plankton|Mind control devices", "disrupt"],
+    ["toons:Popeye|Spinach-Powered Popeye|Spinach Punch", "impact"],
+    ["toons:Po|Chi manipulation", "impact"],
+    ["toons:Rick Sanchez|Portal gun bisection/teleportation", "backline"],
+    ["toons:SpongeBob SquarePants|Invincibubble SpongeBob|Invincibubble Bounce", "impact"],
+    ["toons:SpongeBob SquarePants|Sponge absorption and liquid expulsion", "impact"],
+    ["toons:Stitch|Experiment 626 Unrestrained|Quad-arm flurry strikes", "impact"],
+    ["toons:Stitch|Super-strength multi-arm strikes", "impact"],
+    ["toons:Toph Beifong|Earth pillar projection", "impact"],
+    ["toons:Uncle Iroh|Explosive concussive fire blasts", "splash"],
+    ["toons:Ursula|Trident energy beam projection", "focused"],
+    ["toons:Violet|Invisible force field expansion", "barrier"],
+    ["toons:WALL-E|Ship-repair laser cutting", "piercing"],
+    ["toons:Wile E. Coyote|ACME rocket installation", "splash"],
+    ["toons:Zuko|Firebending blasts and whips", "focused"],
+  ]);
+  const SECONDARY_MOVES=new Map([
+    ["dc:Superman|Kryptonian power", {"name": "Heat vision", "effect": "backline"}],
+    ["dc:Superman|Kingdom Come Superman|Precision heat vision", {"name": "Supersonic charges", "effect": "trample"}],
+    ["dc:Batman|Red Death Batman|Red Death Speed Blitz", {"name": "Vibration frequency disruption", "effect": "disrupt"}],
+    ["dc:Wonder Woman|Amazon divine combat", {"name": "God-wave energy shockwaves", "effect": "area"}],
+    ["dc:The Flash (Barry Allen)|Future Flash (Barry Allen)|Lethal Speed Force lightning strikes", {"name": "Phase-shifting through opponents to disrupt organs", "effect": "backline"}],
+    ["dc:Green Lantern (Hal Jordan)|Hard-light construct creation", {"name": "Ring force field", "effect": "barrier"}],
+    ["dc:Green Lantern (John Stewart)|Hard-light architectural constructs", {"name": "Construct shield", "effect": "barrier"}],
+    ["dc:Mera|Hard water constructs", {"name": "Tidal wave", "effect": "area"}],
+    ["dc:Cyborg|Sonic cannon blasts", {"name": "Boom tube teleportation", "effect": "backline"}],
+    ["dc:Shazam|Magical lightning strike invocation", {"name": "High-speed aerial charges", "effect": "trample"}],
+    ["dc:Hawkman|Nth-metal mace bludgeoning", {"name": "AERIAL dive charges", "effect": "trample"}],
+    ["dc:John Constantine|Occult ritual casting", {"name": "Protective ward", "effect": "barrier"}],
+    ["dc:Booster Gold|Energy wrist blasts", {"name": "Force field projection", "effect": "barrier"}],
+    ["dc:Blue Beetle (Jaime Reyes)|Scarab plasma cannons", {"name": "Sonic disruption blasts", "effect": "disrupt"}],
+    ["dc:Red Tornado|High-speed wind blasts", {"name": "Cyclonic vortex", "effect": "area"}],
+    ["dc:Captain Atom|Quantum energy blasts", {"name": "Energy bomb", "effect": "splash"}],
+    ["dc:Power Girl|Heat Vision", {"name": "Supersonic tackle", "effect": "trample"}],
+    ["dc:Raven|Dark Magic Blasts", {"name": "Empathic healing", "effect": "heal"}],
+    ["dc:Joker|Joker toxin", {"name": "Exploding cigar", "effect": "splash"}],
+    ["dc:Doomsday|Adaptive brutal force", {"name": "Charging tackle", "effect": "trample"}],
+    ["dc:Zoom (Hunter Zolomon)|Time-dilation punches", {"name": "Sonic boom shockwave", "effect": "area"}],
+    ["dc:Saint Walker|Blue light energy blasts", {"name": "Blue light restoration", "effect": "heal"}],
+    ["lotr:Elrond|River-control spells", {"name": "Healing arts", "effect": "heal"}],
+    ["lotr:Galadriel|Magical fortress demolition", {"name": "Elven defensive wards and enchantments", "effect": "barrier"}],
+    ["lotr:Treebeard|Arboreal crushing and smashing", {"name": "Hurled masonry", "effect": "splash"}],
+    ["lotr:Durin's Bane|Fiery whip strikes", {"name": "aura of fear and shadow", "effect": "disrupt"}],
+    ["lotr:Thorondor|Talon strikes", {"name": "Areal dive attacks", "effect": "backline"}],
+    ["lotr:Beorn|Beorn (Bear Form)|Colossal paw swipes", {"name": "Trampling charge", "effect": "trample"}],
+    ["lotr:Lúthien Tinúviel|Song of enchantment and sleep", {"name": "Tending Beren’s wound", "effect": "heal"}],
+    ["lotr:Glaurung|Torrential fire-breath", {"name": "Hypnotic serpent gaze (\"the glamour of Glaurung\")", "effect": "disrupt"}],
+    ["lotr:Tulkas|Champion of the Valar", {"name": "Overwhelming physical tackling", "effect": "trample"}],
+    ["harrypotter:Albus Dumbledore|Dumbledore with Elder Wand|Elder Wand Precision", {"name": "Massive kinetic repulsions", "effect": "area"}],
+    ["harrypotter:Lord Voldemort|Voldemort with Elder Wand|Elder Wand Curse", {"name": "Massive destructive shockwaves", "effect": "area"}],
+    ["harrypotter:Severus Snape|Sectumsempra", {"name": "Wound-healing countercurse", "effect": "heal"}],
+    ["harrypotter:Remus Lupin|Werewolf Remus Lupin|Feral biting", {"name": "Overwhelming physical tackle", "effect": "trample"}],
+    ["harrypotter:Nymphadora Tonks|Stunning Spells", {"name": "Shield Charms", "effect": "barrier"}],
+    ["harrypotter:Tina Goldstein|Standard wand-based spellcasting", {"name": "Restraint and defensive charms", "effect": "disrupt"}],
+    ["harrypotter:Dobby|Wandless telekinetic blasts", {"name": "defensive shockwaves", "effect": "area"}],
+    ["harrypotter:Fawkes|Fire-flash dive attacks", {"name": "Phoenix tears", "effect": "heal"}],
+    ["harrypotter:Obscurus|Destructive energy shockwaves", {"name": "high-speed kinetic ramming", "effect": "trample"}],
+    ["mcu:Iron Man|Repulsor blast", {"name": "Missile barrage", "effect": "splash"}],
+    ["mcu:Hulk|Destructive ground smashes", {"name": "Brute-force tackling", "effect": "trample"}],
+    ["mcu:Hulk|Maestro Hulk|Maestro Dominion", {"name": "Gamma shockwaves", "effect": "area"}],
+    ["mcu:Hulk|Titan Hulk|Titan Rampage", {"name": "Sonic thunderclaps", "effect": "area"}],
+    ["mcu:Doctor Strange|Mystic arts", {"name": "Mirror Dimension trapping", "effect": "disrupt"}],
+    ["mcu:Doctor Strange|God of Magic Strange|Mystic Ascendancy", {"name": "Mystical entity binding", "effect": "disrupt"}],
+    ["mcu:Black Panther|Kinetic energy discharge", {"name": "Vibranium claw strikes", "effect": "piercing"}],
+    ["mcu:Captain Marvel|Photon blasts", {"name": "High-speed cosmic ramming", "effect": "trample"}],
+    ["mcu:Vision|Mind Stone energy projection", {"name": "Density-shifting phasing strike", "effect": "backline"}],
+    ["mcu:The Wasp|Bio-electric stinger blasts", {"name": "Shrinking surprise strikes", "effect": "backline"}],
+    ["mcu:War Machine|Repulsor blasts", {"name": "Wrist-mounted missile and rocket volleys", "effect": "splash"}],
+    ["mcu:Mantis|Empathic projection", {"name": "Sleep induction touch", "effect": "disrupt"}],
+    ["mcu:Cosmo the Spacedog|Telekinetic lifting and throwing", {"name": "Force field trapping", "effect": "disrupt"}],
+    ["mcu:Adam Warlock|Cosmic energy projection", {"name": "High-speed aerial tackling", "effect": "trample"}],
+    ["mcu:Namor|Vibranium spear strikes", {"name": "Aerial dive attacks using winged ankles", "effect": "backline"}],
+    ["mcu:Zeus|Thunderbolt divine lightning projection", {"name": "Magical energy binding bonds", "effect": "disrupt"}],
+    ["mcu:Gorr the God Butcher|Necrosword slashes", {"name": "Shadow realm dimensional trapping", "effect": "disrupt"}],
+    ["mcu:Wong|Eldritch magic whip and blade generation", {"name": "Sling Ring portal redirection", "effect": "backline"}],
+    ["mcu:Ikaris|Cosmic eye beams", {"name": "Supersonic aerial tackles", "effect": "trample"}],
+    ["mcu:Thena|Cosmic energy blade creation", {"name": "Spear and shield combat mastery", "effect": "barrier"}],
+    ["mcu:Gilgamesh|Cosmic energy-infused punch", {"name": "Ground slam shockwave", "effect": "area"}],
+    ["mcu:Ajak|Cosmic energy projection", {"name": "Eternal healing", "effect": "heal"}],
+    ["mcu:Iron Fist|Iron Fist punch", {"name": "Healing touch", "effect": "heal"}],
+    ["mcu:Professor X|Telepathic mind insertion", {"name": "Psychic paralysis", "effect": "disrupt"}],
+    ["mcu:Sentry|The Void (Sentry)|The Void Unleashed", {"name": "Memory-based pocket dimension trapping", "effect": "disrupt"}],
+    ["mcu:Sentry|Death Seed Sentry|Death Seed Revival", {"name": "Void Manifestation Shockwaves", "effect": "area"}],
+    ["mcu:Jean Grey|Psionic force", {"name": "Psychic barriers", "effect": "barrier"}],
+    ["mcu:Doctor Doom|Genius scientist and sorcerer", {"name": "Force-field projection", "effect": "barrier"}],
+    ["mcu:The Thing|Heavy rock punches", {"name": "Charging tackle", "effect": "trample"}],
+    ["mcu:Magneto|Magnetic assault", {"name": "Force fields", "effect": "barrier"}],
+    ["toons:Optimus Prime|Jetfire-Powered Optimus Prime|Particle cannon bombardment", {"name": "Afterburner aerial ramming", "effect": "trample"}],
+    ["toons:Megatron|Fusion cannon plasma blasts", {"name": "Particle beam sniper mode", "effect": "backline"}],
+    ["toons:Toph Beifong|Earth pillar projection", {"name": "Metal armor shaping", "effect": "barrier"}],
+    ["toons:Katara|Water whip", {"name": "Healing water", "effect": "heal"}],
+    ["games:Princess Peach|Heart-shaped magical blasts", {"name": "Calm vibe", "effect": "recover"}],
+    ["games:Link|Master Sword beam", {"name": "Ancient arrow strike", "effect": "backline"}],
+    ["games:Ganondorf|Dark magic", {"name": "Triforce of Power shockwave", "effect": "area"}],
+    ["games:Ganondorf|Demon King Ganondorf|Secret Stone Gloom", {"name": "Shockwave ground smash", "effect": "area"}],
+    ["games:Samus Aran|Power Beam", {"name": "Morph Ball Bombs", "effect": "splash"}],
+    ["games:Samus Aran|Phazon Suit Samus|Phazon Beam", {"name": "Power Bomb", "effect": "splash"}],
+    ["games:King Dedede|Giant hammer swings", {"name": "Super Dedede Jump shockwaves", "effect": "area"}],
+    ["games:Mewtwo|Mega Mewtwo Y|Mega Psychic Pressure", {"name": "Telekinetic shockwaves", "effect": "area"}],
+    ["games:Ness|PSI Fire", {"name": "Lifeup", "effect": "heal"}],
+    ["games:Tails|Super Tails|Super Flight", {"name": "Invulnerable ramming attack", "effect": "trample"}],
+    ["games:Dr. Eggman|Death Egg Robot laser barrage", {"name": "Eggmobile missile strikes", "effect": "splash"}],
+    ["games:Shadow the Hedgehog|Super Shadow|Chaos Control Superform", {"name": "Invulnerable Rush", "effect": "trample"}],
+    ["games:Master Chief|CQC combat", {"name": "Energy Shield Overcharge", "effect": "barrier"}],
+    ["games:Spyro|Fire breath", {"name": "Horn charge", "effect": "trample"}],
+    ["games:Commander Shepard|Biotic Charge", {"name": "Tech Armor", "effect": "barrier"}],
+    ["games:Gordon Freeman|Gravity Gun object projection", {"name": "High-explosive RPG marksmanship", "effect": "splash"}],
+    ["games:Duke Nukem|Shrink raying", {"name": "Devastator rocket barrage", "effect": "splash"}],
+    ["games:Raiden (MK)|Lightning bolt strikes", {"name": "Electrified flying torpedo charge", "effect": "trample"}],
+    ["games:Aerith Gainsborough|Holy", {"name": "Healing Wind", "effect": "heal"}],
+    ["games:Winston|Tesla Cannon electricity arc", {"name": "Jump Pack landing", "effect": "splash"}],
+    ["games:Reinhardt|Fire Strike", {"name": "Earthshatter", "effect": "area"}],
+    ["games:Thrall|Chain Lightning", {"name": "Earthquake", "effect": "area"}],
+    ["games:Shao Kahn|Light Spear", {"name": "Shoulder Charge", "effect": "trample"}],
+    ["games:Motaro|Tail Projectile", {"name": "Teleport", "effect": "backline"}],
+    ["games:Motaro|Minotaur Motaro|Tail Projectile", {"name": "Teleport", "effect": "backline"}],
+    ["pokemon:Venusaur|Gigantamax Venusaur|Solar Beam", {"name": "Petal Blizzard", "effect": "area"}],
+    ["pokemon:Blastoise|Water Gun", {"name": "Surf", "effect": "area"}],
+    ["pokemon:Sandshrew|Sand-Attack", {"name": "Dig", "effect": "backline"}],
+    ["pokemon:Sandslash|Alolan Sandslash|Icicle Crash", {"name": "Blizzard", "effect": "area"}],
+    ["pokemon:Clefairy|Metronome", {"name": "Moonlight", "effect": "recover"}],
+    ["pokemon:Vulpix|Alolan Vulpix|Ice Beam", {"name": "Blizzard", "effect": "area"}],
+    ["pokemon:Venonat|Tackle", {"name": "Poison Powder", "effect": "disrupt"}],
+    ["pokemon:Venomoth|Psychic", {"name": "Poison Powder", "effect": "disrupt"}],
+    ["pokemon:Diglett|Earthquake", {"name": "Dig", "effect": "backline"}],
+    ["pokemon:Dugtrio|Earthquake", {"name": "Dig", "effect": "backline"}],
+    ["pokemon:Poliwag|Water Gun", {"name": "Hypnosis", "effect": "disrupt"}],
+    ["pokemon:Poliwhirl|Water Gun", {"name": "Hypnosis", "effect": "disrupt"}],
+    ["pokemon:Graveler|Rollout", {"name": "Rock Slide", "effect": "area"}],
+    ["pokemon:Slowpoke|Water Gun", {"name": "Yawn", "effect": "disrupt"}],
+    ["pokemon:Hypno|Psychic", {"name": "Hypnosis", "effect": "disrupt"}],
+    ["pokemon:Exeggutor|Psychic", {"name": "Egg Bomb", "effect": "splash"}],
+    ["pokemon:Horsea|Water Gun", {"name": "Smokescreen", "effect": "disrupt"}],
+    ["pokemon:Seadra|Water Gun", {"name": "Smokescreen", "effect": "disrupt"}],
+    ["pokemon:Starmie|Ice Beam", {"name": "Surf", "effect": "area"}],
+    ["pokemon:Mr. Mime|Psychic", {"name": "Light Screen", "effect": "barrier"}],
+    ["pokemon:Magmar|Flamethrower", {"name": "Smokescreen", "effect": "disrupt"}],
+    ["pokemon:Lapras|Ice Beam", {"name": "Surf", "effect": "area"}],
+    ["pokemon:Vaporeon|Aurora Beam", {"name": "Acid Armor", "effect": "barrier"}],
+    ["pokemon:Omanyte|Water Gun", {"name": "Withdraw", "effect": "barrier"}],
+    ["pokemon:Dragonair|Hyper Beam", {"name": "Twister", "effect": "area"}],
+    ["starwars:Ahsoka Tano|Ahsoka the White|Twin white lightsaber combat", {"name": "Advanced Force barrier", "effect": "barrier"}],
+    ["starwars:Cal Kestis|Lightsaber strikes", {"name": "Time-dilation slow", "effect": "disrupt"}],
+    ["starwars:Grogu|Force choke", {"name": "Force healing", "effect": "heal"}],
+    ["starwars:Rey|Lightsaber combat", {"name": "Force healing", "effect": "heal"}],
+    ["starwars:Kylo Ren|Crossguard lightsaber combat", {"name": "Telekinetic bolt freeze", "effect": "disrupt"}],
+    ["starwars:Savage Opress|Dual-bladed lightsaber combat", {"name": "Brute-force striking and charging", "effect": "trample"}],
+    ["starwars:Boba Fett|Wrist flamethrower", {"name": "Wrist-rocket barrage", "effect": "splash"}],
+    ["starwars:Jango Fett|Flamethrower barrage", {"name": "Wrist rocket deployment", "effect": "splash"}],
+    ["starwars:The Mandalorian|Flamethrower gauntlet blasts", {"name": "Whistling birds micro-missile barrages", "effect": "splash"}],
+  ]);
+  function moveEffect(c,ability,table=MOVE_EFFECTS){
+    const identity=c.variantBase?c.variantBase+'|'+c.n:c.n;
+    return table.get(c.pool+':'+identity+'|'+ability?.move);
+  }
+  // Adjacent slots in the five-position formation, including across the two ranks.
+  const NEIGHBOURS={tk1:['tk2','d1','d2'],tk2:['tk1','d2','d3'],
+    d1:['tk1','d2'],d2:['tk1','tk2','d1','d3'],d3:['tk2','d2']};
   const LEFT_ORDER=['tk1','tk2','d1','d2','d3'];
   const RIGHT_ORDER=['tk2','tk1','d3','d2','d1'];
   const LANE_SLOTS=new Set(LEFT_ORDER);
@@ -379,7 +1450,7 @@
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
       women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
-      ability,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
@@ -470,7 +1541,7 @@
       if(event.type!=='hit')return;
       const {side,round,move,domain,incoming,absorbed,prevented,hp,ko,targeting}=event;
       const beat={seq:storySeq++,round,side,attacker:names[side].get(event.attacker),
-        target:names[1-side].get(event.target),move,domain,incoming,absorbed,prevented,hp,ko,targeting};
+        target:names[event.friendlyFire?side:1-side].get(event.target),move,domain,incoming,absorbed,prevented,hp,ko,targeting};
       if(!storyFirst[side])storyFirst[side]=beat;
       if(!storyBig[side]||incoming>storyBig[side].incoming)storyBig[side]=beat;
       if(move!=='Standard attack'&&(!storyPower[side]||incoming>storyPower[side].incoming))storyPower[side]=beat;
@@ -561,7 +1632,7 @@
         }
       }
       const ordered=alive.map(f=>({
-        f,initiative:.57*f.strikeSpeed+.43*f.reflex+18*rng()
+        f,initiative:(f.effect==='haste'?12:0)+.57*f.strikeSpeed+.43*f.reflex+18*rng()
       })).sort((a,b)=>b.initiative-a.initiative);
       const fatigue=round>17?1+Math.min(3,(round-17)*.13):1;
       const overrides=formation?formationOverrides(fighters,round):null;
@@ -594,9 +1665,85 @@
         const highOrder=!!p&&p.tier>=5&&
           ['reality','cosmic','magic','elemental'].includes(p.domain);
         const cooldown=highOrder&&(f.physicalTier===1||f.intrinsicRank===2)?Math.min(2,p.cooldown):p?.cooldown;
-        const signature=!!p&&action===0&&((round-1)%cooldown===0);
+        const redirected=!!f.controlledBy;
+        const controller=f.controlledBy;
+        const confused=f.confused;
+        f.confused=false;
+        f.controlledBy=null;
+        const utility=['control','confusion','heal'].includes(f.effect);
+        const ready=!redirected&&!!p&&action===0&&round>=(f.nextSpecialRound||1);
+        const signature=!redirected&&!!p&&!utility&&action===0&&(round-1)%cooldown===0;
+        const psychicBase=f.effect==='control'&&!['Phalanx Ultron','Starro Beast Boy'].includes(f.name);
+        // Offensive alternatives alternate with the primary on signature turns.
+        // Healing and barriers have independent readiness and preserve the attack.
+        const extra=f.secondaryMove;
+        const alternate=signature&&extra&&!['heal','barrier','recover','disrupt'].includes(extra.effect)&&
+          Math.floor((round-1)/cooldown)%2===1;
+        const secondaryReady=extra&&!redirected&&action===0&&round>=(f.extraReady||1);
+        if(secondaryReady&&extra.effect==='disrupt'){
+          const victim=formationTarget(f,enemies,rng,'lane');
+          const success=!victim.guard.includes(p.domain)&&rng()<clamp(.50+(f.will-victim.will)/160,.15,.80);
+          if(success)victim.disrupted=true;
+          f.powerUses++;f.extraReady=round+4;
+          log({round,type:'disrupt',side:f.side,attacker:f.id,target:victim.id,move:extra.name,success});
+        }
+        if(secondaryReady&&extra.effect==='recover'&&f.hp<f.maxHp){
+          const amount=Math.min(f.maxHp-f.hp,Math.ceil(f.maxHp*.10));
+          f.hp+=amount;f.healed=(f.healed||0)+amount;
+          f.powerUses++;f.extraReady=round+4;
+          log({round,type:'heal',side:f.side,fighter:f.id,by:f.name,move:extra.name,amount,hp:f.hp});
+        }
+        if(secondaryReady&&extra.effect==='barrier'&&f.shieldHp<60){
+          const amount=Math.min(24,60-f.shieldHp);
+          if(!f.shield)f.shield={kind:extra.name,share:.6,blocks:'all'};
+          f.shieldHp+=amount;f.powerUses++;f.extraReady=round+4;
+          log({round,type:'shield',side:f.side,fighter:f.id,by:f.name,move:extra.name,amount});
+        }
+        const attackName=alternate?extra.name:signature?p.move:psychicBase?'Psychic attack':'Standard attack';
         let target,targeting='weighted';
-        if(formation){
+        const effect=alternate?extra.effect:signature?f.effect:null;
+        if(ready&&(f.effect==='control'||f.effect==='confusion')){
+          const allies=enemies.filter(x=>!options.army?.isTroops(x));
+          const victim=allies.filter(x=>allies.length>1&&!x.machine&&!x.guard.includes('psychic')&&
+            !x.controlledBy&&!rangeBlocked(x,allies)).sort((a,b)=>b.attack-a.attack||byIdentity(a,b))[0];
+          if(victim){
+            f.powerUses++;
+            f.nextSpecialRound=round+cooldown;
+            const success=rng()<clamp(.50+(f.will-victim.will)/160,.15,.80);
+            if(success){victim.controlledBy=f.name;victim.confused=f.effect==='confusion';}
+            log({round,type:f.effect,side:f.side,attacker:f.id,target:victim.id,by:f.name,victim:victim.name,move:p.move,success});
+          }
+        }
+        if(signature&&f.effect==='barrier'&&f.shieldHp<60){
+          const amount=Math.min(24,60-f.shieldHp);
+          if(!f.shield)f.shield={kind:p.move,share:.6,blocks:'all'};
+          f.shieldHp+=amount;
+          log({round,type:'shield',side:f.side,fighter:f.id,by:f.name,move:p.move,amount});
+        }
+        if(signature&&f.effect==='recover'&&f.hp<f.maxHp){
+          const amount=Math.min(f.maxHp-f.hp,Math.ceil(f.maxHp*.10));
+          f.hp+=amount;f.healed=(f.healed||0)+amount;
+          log({round,type:'heal',side:f.side,fighter:f.id,by:f.name,move:p.move,amount,hp:f.hp});
+        }
+        const secondaryHeal=secondaryReady&&extra.effect==='heal';
+        if(secondaryHeal||ready&&f.effect==='heal'){
+          const wounded=fighters[f.side].filter(x=>(!secondaryHeal||x!==f)&&x.hp>0&&x.hp<x.maxHp&&!options.army?.isTroops(x))
+            .sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp||byIdentity(a,b))[0];
+          if(wounded){
+            const amount=Math.min(wounded.maxHp-wounded.hp,Math.ceil(wounded.maxHp*.12));
+            wounded.hp+=amount;wounded.healed=(wounded.healed||0)+amount;f.powerUses++;
+            log({round,type:'heal',side:f.side,fighter:wounded.id,by:f.name,move:secondaryHeal?extra.name:'Healing spell',amount,hp:wounded.hp});
+            if(secondaryHeal)f.extraReady=round+4;
+            else f.nextSpecialRound=round+cooldown;
+          }
+        }
+        if(redirected){
+          const allies=fighters[f.side].filter(x=>x!==f&&x.hp>0&&!x.entering&&!options.army?.isTroops(x)).sort(byIdentity);
+          if(!allies.length)continue;
+          target=formationTarget(f,allies,rng,confused?'random':'lowestHp');targeting=confused?'confused':'controlled';
+        }else if(effect==='backline'&&formation){
+          target=formationTarget(f,enemies,rng,'backline');targeting='backline';
+        }else if(formation){
           const taunt=overrides.taunts.get(1-f.side),mark=!signature&&overrides.marks.get(f);
           const forced=taunt?.hp>0?taunt:mark?.hp>0?mark:null;
           targeting=forced?(forced===taunt?'taunt':'mark'):(signature&&f.tactics.signature||'lane');
@@ -608,161 +1755,196 @@
             if(guard){overrides.intercepted.add(guard);guard.intercepts++;target.redirected++;target=guard;targeting='intercept';}
           }
         }else target=pickTarget(enemies,rng);
-        f.attacks++;attacks++;
         if(signature)f.powerUses++;
-        let hitChance=clamp(.79+.0014*(f.accuracy-target.reflex)+
-          .0011*(f.strikeSpeed-target.agility),.53,.97);
-        // Reality alteration, spellcasting and psionic force are not hand-eye marksmanship.
-        if(signature&&['reality','cosmic','magic','psychic'].includes(p.domain))
-          hitChance=Math.max(hitChance,clamp(.78+.025*(p.tier-3)+
-            .0005*(f.focus-target.reflex),.66,.94));
-        // A bodily blow: a plain attack by someone who strikes with the body, or a physical signature.
-        // A trained fighter parries and slips such blows, and worn armour turns a share of them, but
-        // neither does much against a beyond-human body that outclasses the defender's.
-        const bodily=signature?['melee','toxin','tech','physical'].includes(p.domain):!f.powerStrike;
-        const strikerTier=signature&&f.meleeSigTier?Math.max(f.strikeTier,Math.min(3,f.meleeSigTier-1)):f.strikeTier;
-        // Fight rule 9: a prophecy's exceptions strike past the protection that puts its holder's body beyond reach.
-        const doomed=!!target.prophecy&&(target.prophecy.traits.includes('women')&&f.women||target.prophecy.archetypes.includes(f.archetype));
-        const tGuard=doomed?Math.min(target.guardTier,2):target.guardTier;
-        // Fight rule 10: a documented result between these two exact identities.
-        const duel=f.rulesOn?fateApi()?.duelOf(f.researchId,target.researchId)||null:null;
-        const outclass=strikerTier>=3?Math.max(0,strikerTier-tGuard):0; // only an extreme body outclasses gear
-        const gearScale=!bodily||outclass>=2?0:outclass===1?.5:1;
-        // Cartoon body manipulation is as hard to parry as it is to out-muscle (the same bypass as the gap below).
-        const toonBypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
-        if(target.parry&&gearScale)hitChance=Math.max(.53,hitChance-target.parry*gearScale*(1-toonBypass));
-        // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
-        const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
-        if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
-        if(supportActive[f.side]&&supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
-        f.hitChanceSum+=hitChance;
-        if(rng()>hitChance){
-          log({round,type:'miss',attacker:f.id,side:f.side,target:target.id,
-            move:signature?p.move:'Standard attack',targeting});
-          continue;
-        }
-        f.hits++;
-        // Version 2: a landed overcome power, or a named counter on its cadence, can end this opponent's
-        // fight outright. Each is rolled only where the reviewed data provides it.
-        let finisher='',finisherMove='';
-        if(signature&&p.overcome){
-          const chance=overcomeChance(f,target,p,!!duel?.proven);
-          if(chance>0&&rng()<chance)finisher=p.overcome;
-        }
-        if(!finisher&&action===0&&f.counters.length&&(round-1)%3===0){
-          const counter=f.counters.find(x=>x.targets.includes(target.researchId)&&!(x.kind==='break'&&target.broken));
-          if(counter&&rng()<counter.chance){
-            if(counter.kind==='break'){
-              // The thing that put the body beyond reach is gone for the rest of the fight.
-              target.broken=counter.name;target.guardTier=Math.min(target.guardTier,2);target.physicalTier=Math.min(target.physicalTier,2);target.wardHp=0;
-              log({round,type:'break',attacker:f.id,side:f.side,target:target.id,counter:counter.name});
-            }else{finisher=(counter.verb||'driven off by')+' the '+counter.name;finisherMove=counter.name;}
+        const spreads=effect==='area'&&enemies.some(other=>other!==target&&other.tank===target.tank);
+        const impacts=[{target,share:spreads?.75:1,secondary:false,carry:null}];
+        if(effect==='area'){
+          for(const other of enemies.filter(x=>x!==target&&x.tank===target.tank)){
+            impacts.push({target:other,share:.75,secondary:true,carry:null});
           }
         }
-        // Exceptional reality/cosmic abilities should not be reduced to
-        // their owner's conventional punch strength (e.g. Franklin Richards).
-        // Only reviewed, cooldown-limited signature events receive this floor.
-        // Form scales what gets through the defences, not the raw blow, so a flat defence (a cartoon's
-        // resilience) keeps its weight. A good day does not make a bodily blow hurt a tougher body more.
-        // (Since rule 6 this holds against an extreme or beyond-human body; skill has good days against a
-        // tougher human-range body.)
-        const form=bodily&&tGuard>=3&&tGuard>strikerTier?Math.min(1,f.form||1):(f.form||1);
-        const rolled=f.attack*(f.tank?1.02:1.14)*support[f.side]*
-          (.83+.34*rng())*fatigue*(action?.82:1)*(signature?(1+.19+.06*p.tier):1);
-        const elevated=signature&&p.tier>=4&&
-          ['reality','cosmic','magic','elemental','psychic'].includes(p.domain);
-        const floor=elevated?(30+14*p.tier)*support[f.side]*fatigue:0;
-        let raw=Math.max(1,Math.round(Math.max(rolled,floor)));
-        const domain=signature?p.domain:'physical';
-        const interaction=powerInteraction(f,target,signature);
-        raw=Math.round(raw*interaction.counterMultiplier*interaction.peerScale*interaction.hpScale);
-        let block=defense(target)*(.88+.24*rng())*(signature?1-p.pierce:1);
-        // Keep the established defense against conventional empowered strikes,
-        // but never halve a cosmic peer's offense merely because it is a form.
-        block+=raw*interaction.baselineGuard;
-        if(signature&&target.guard.includes(domain))block+=raw*.13;
-        if(signature&&target.weakTo.includes(domain))block-=raw*.12;
-        // A non-superhuman punch or gadget does not routinely punch through
-        // invulnerable physiology. Toon physics uses its own resilience model.
-        // Signature reality/cosmic/magic attacks bypass the *physical* gap;
-        // their own specific domain guards still apply above.
-        const physicalAttack=!signature||['melee','toxin','tech','physical'].includes(domain);
-        if(physicalAttack){
-          block+=raw*Math.max(target.armorPhysicalGuard,target.wornArmor*gearScale);
-          // A reviewed melee signature strikes above its owner's stored body. Skill works around a
-          // tougher human-range body, not an extreme one.
-          // (Rule 6: skill works around a stronger human body, not documented superhuman durability.)
-          const gap=Math.max(0,tGuard-strikerTier)*(tGuard<3&&!(target.durability&&target.durability.rank>=2)?1-f.gapSkill:1);
-          // Cartoon body manipulation mitigates a strength mismatch, but
-          // merely surviving slapstick does not erase it.
-          const bypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
-          block+=raw*Math.min(tGuard>3?GAP_CAP_EXTREME:.32,.11*gap+(tGuard>3&&gap>0?GAP_EXTREME:0))*(1-bypass);
+        const impaired=!!f.disrupted;
+        f.disrupted=false;
+        for(const impact of impacts){
+          const {target,share,secondary,carry}=impact;
+          if(f.hp<=0||target.hp<=0)continue;
+          if(secondary)targeting=effect;
+          f.attacks++;attacks++;
+
+          let hitChance=clamp(.79+.0014*(f.accuracy-target.reflex)+
+            .0011*(f.strikeSpeed-target.agility),.53,.97);
+          // Reality alteration, spellcasting and psionic force are not hand-eye marksmanship.
+          if(signature&&['reality','cosmic','magic','psychic'].includes(p.domain))
+            hitChance=Math.max(hitChance,clamp(.78+.025*(p.tier-3)+
+              .0005*(f.focus-target.reflex),.66,.94));
+          // A bodily blow: a plain attack by someone who strikes with the body, or a physical signature.
+          // A trained fighter parries and slips such blows, and worn armour turns a share of them, but
+          // neither does much against a beyond-human body that outclasses the defender's.
+          const bodily=alternate&&effect==='trample'?true:signature?['melee','toxin','tech','physical'].includes(p.domain):!f.powerStrike&&!psychicBase;
+          const strikerTier=signature&&f.meleeSigTier?Math.max(f.strikeTier,Math.min(3,f.meleeSigTier-1)):f.strikeTier;
+          // Fight rule 9: a prophecy's exceptions strike past the protection that puts its holder's body beyond reach.
+          const doomed=!!target.prophecy&&(target.prophecy.traits.includes('women')&&f.women||target.prophecy.archetypes.includes(f.archetype));
+          const tGuard=doomed?Math.min(target.guardTier,2):target.guardTier;
+          // Fight rule 10: a documented result between these two exact identities.
+          const duel=f.rulesOn?fateApi()?.duelOf(f.researchId,target.researchId)||null:null;
+          const outclass=strikerTier>=3?Math.max(0,strikerTier-tGuard):0; // only an extreme body outclasses gear
+          const gearScale=!bodily||outclass>=2?0:outclass===1?.5:1;
+          // Cartoon body manipulation is as hard to parry as it is to out-muscle (the same bypass as the gap below).
+          const toonBypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
+          if(target.parry&&gearScale)hitChance=Math.max(.53,hitChance-target.parry*gearScale*(1-toonBypass));
+          // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
+          const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
+          if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
+          if(supportActive[f.side]&&supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
+          if(effect==='focused')hitChance=Math.min(.98,hitChance+.05);
+          if(impaired)hitChance=Math.max(.25,hitChance-.18);
+          f.hitChanceSum+=hitChance;
+          if(rng()>hitChance){
+            log({round,type:'miss',attacker:f.id,side:f.side,target:target.id,
+              move:attackName,...(redirected?{friendlyFire:true,controller}:{}),targeting});
+            continue;
+          }
+          f.hits++;
+          // Version 2: a landed overcome power, or a named counter on its cadence, can end this opponent's
+          // fight outright. Each is rolled only where the reviewed data provides it.
+          let finisher='',finisherMove='';
+          if(!secondary&&effect!=='control'&&!alternate&&signature&&p.overcome){
+            const chance=overcomeChance(f,target,p,!!duel?.proven);
+            if(chance>0&&rng()<chance)finisher=p.overcome;
+          }
+          if(!secondary&&!redirected&&!finisher&&action===0&&f.counters.length&&(round-1)%3===0){
+            const counter=f.counters.find(x=>x.targets.includes(target.researchId)&&!(x.kind==='break'&&target.broken));
+            if(counter&&rng()<counter.chance){
+              if(counter.kind==='break'){
+                // The thing that put the body beyond reach is gone for the rest of the fight.
+                target.broken=counter.name;target.guardTier=Math.min(target.guardTier,2);target.physicalTier=Math.min(target.physicalTier,2);target.wardHp=0;
+                log({round,type:'break',attacker:f.id,side:f.side,target:target.id,counter:counter.name});
+              }else{finisher=(counter.verb||'driven off by')+' the '+counter.name;finisherMove=counter.name;}
+            }
+          }
+          // Exceptional reality/cosmic abilities should not be reduced to
+          // their owner's conventional punch strength (e.g. Franklin Richards).
+          // Only reviewed, cooldown-limited signature events receive this floor.
+          // Form scales what gets through the defences, not the raw blow, so a flat defence (a cartoon's
+          // resilience) keeps its weight. A good day does not make a bodily blow hurt a tougher body more.
+          // (Since rule 6 this holds against an extreme or beyond-human body; skill has good days against a
+          // tougher human-range body.)
+          const form=bodily&&tGuard>=3&&tGuard>strikerTier?Math.min(1,f.form||1):(f.form||1);
+          const rolled=f.attack*(f.tank?1.02:1.14)*support[f.side]*
+            (.83+.34*rng())*fatigue*(action?.82:1)*(signature?(1+.19+.06*p.tier):1);
+          const elevated=signature&&p.tier>=4&&
+            ['reality','cosmic','magic','elemental','psychic'].includes(p.domain);
+          const floor=elevated?(30+14*p.tier)*support[f.side]*fatigue:0;
+          let raw=Math.max(1,Math.round(Math.max(rolled,floor)*share));
+          const domain=alternate&&effect==='trample'?'melee':signature?p.domain:psychicBase?'psychic':'physical';
+          const interaction=powerInteraction(f,target,signature);
+          raw=Math.round(raw*interaction.counterMultiplier*interaction.peerScale*interaction.hpScale);
+          if(effect==='channelled'&&!target.guard.includes(domain))raw=Math.round(raw*1.04);
+          if(effect==='impact'&&target.tank)raw=Math.round(raw*1.08);
+          if(carry!==null)raw=Math.min(raw,carry);
+          let block=defense(target)*(.88+.24*rng())*(signature?1-p.pierce:1);
+          // Keep the established defense against conventional empowered strikes,
+          // but never halve a cosmic peer's offense merely because it is a form.
+          if(effect==='piercing')block*=.88;
+          block+=raw*interaction.baselineGuard;
+          if((signature||psychicBase)&&target.guard.includes(domain))block+=raw*.13;
+          if((signature||psychicBase)&&target.weakTo.includes(domain))block-=raw*.12;
+          // A non-superhuman punch or gadget does not routinely punch through
+          // invulnerable physiology. Toon physics uses its own resilience model.
+          // Signature reality/cosmic/magic attacks bypass the *physical* gap;
+          // their own specific domain guards still apply above.
+          const physicalAttack=(!signature&&!psychicBase)||['melee','toxin','tech','physical'].includes(domain);
+          if(physicalAttack){
+            block+=raw*Math.max(target.armorPhysicalGuard,target.wornArmor*gearScale);
+            // A reviewed melee signature strikes above its owner's stored body. Skill works around a
+            // tougher human-range body, not an extreme one.
+            // (Rule 6: skill works around a stronger human body, not documented superhuman durability.)
+            const gap=Math.max(0,tGuard-strikerTier)*(tGuard<3&&!(target.durability&&target.durability.rank>=2)?1-f.gapSkill:1);
+            // Cartoon body manipulation mitigates a strength mismatch, but
+            // merely surviving slapstick does not erase it.
+            const bypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
+            block+=raw*Math.min(tGuard>3?GAP_CAP_EXTREME:.32,.11*gap+(tGuard>3&&gap>0?GAP_EXTREME:0))*(1-bypass);
+          }
+          if(combatRank(target)&&!combatRank(f)&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
+            // Standard weapons and punches struggle against empowered forms,
+            // but high-order documented abilities remain meaningful counters.
+            const threat=Math.max(p?.tier||0,f.physicalTier===3?3:0);
+            const shell=combatRank(target)===2?.61:.51;
+            const resistance=Math.max(0,shell-.11*Math.min(5,threat));
+            const physicalOrDevice=(!signature&&!psychicBase)||['physical','melee','tech','toxin'].includes(domain);
+            block+=raw*Math.max(0,resistance-(physicalOrDevice?0:.08));
+          }
+          if(signature&&domain==='toxin'&&target.physicalTier===3)
+            block+=raw*.10; // delivery to extreme physiologies is less reliable
+          let prevented=Math.min(raw-1,Math.max(0,Math.round(block)));
+          // A power shield takes a share of what gets through until its pool is spent.
+          if(finisher)prevented=0;
+          if(!finisher&&target.shieldHp>0&&(target.shield.blocks!=='powers'||signature||psychicBase)){
+            const caught=Math.min(target.shieldHp,raw-1-prevented,Math.round((raw-prevented)*target.shield.share));
+            if(caught>0){target.shieldHp-=caught;target.shieldAbsorbed+=caught;prevented+=caught;}
+          }
+          // A prophecy's holder falters before its doom ("as if in sudden doubt", The Return of the King).
+          const doubt=!!f.prophecy&&(f.prophecy.traits.includes('women')&&target.women||f.prophecy.archetypes.includes(target.archetype))?PROPHECY_DOUBT:1;
+          const analysis=supportActive[f.side]&&supports[f.side]?.kind==='analysis'?SUPPORT.analysis:1;
+          let incoming=finisher?Math.max(target.hp,1):Math.max(1,Math.round((raw-prevented)*form*doubt*analysis*(duel?duel.edge:1)));
+          // Fight rule 9: a protection turns a share of one named enemy's blows back on that enemy.
+          let rebound=0;
+          // Only the enemy's curses and powers rebound, not every blow (the 1981 and 1998 curses).
+          if(!finisher&&!bodily&&!options.army?.isTroops(f)&&target.protection&&target.protection.against.includes(f.researchId)){
+            rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
+          }
+          if(carry!==null&&secondary)incoming=Math.min(incoming,carry);
+          if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher,{secondary,area:effect==='area'||effect==='splash',redirected});
+          if(gear&&!redirected)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
+          if(finisher)f.finishers++;
+          const dealt=Math.min(target.hp,incoming);
+          target.hp-=dealt;
+          if(effect==='disrupt'&&dealt>0&&target.hp>0&&!target.guard.includes(domain)){
+            target.disrupted=true;
+            log({round,type:'disrupt',side:f.side,attacker:f.id,target:target.id,move:p.move,success:true});
+          }
+          f.dmg+=incoming;
+          f.overkill+=incoming-dealt;
+          if(signature)f.powerDmg+=incoming;
+          target.abs+=dealt;
+          target.mit+=prevented;
+          target.receivedHits++;
+          const t=f.targets[target.id]||(f.targets[target.id]={name:target.name,hits:0,dmg:0});
+          t.hits++;t.dmg+=incoming;
+          if(gear)gear.settle(f,target,dealt,{round,finisher});
+          // Extraction: once a fight, the side's Reinforcement pulls a fallen ally out and back in.
+          const ext=supports[target.side];
+          if(target.hp===0&&!options.army&&ext&&ext.kind==='extraction'&&!ext.extracted){
+            ext.extracted=target.name;ext.uses++;target.hp=Math.max(1,Math.round(target.maxHp*SUPPORT.extractShare));
+            log({round,type:'extract',side:target.side,fighter:target.id,by:ext.name,hp:target.hp});
+          }
+          if(target.hp===0){
+            f.kos++;
+            armyDefeat(target);
+            target.koRound=round;
+            target.koBy=f.name;
+          }
+          if(rebound>0){
+            f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
+            if(gear&&f.hp===0)gear.settle(target,f,0,{round});
+            if(f.hp===0){armyDefeat(f);target.kos++;f.koRound=round;f.koBy=target.name;}
+            log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
+          }
+          log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,
+            ...(redirected?{friendlyFire:true,controller}:{}),move:finisherMove||attackName,targeting,domain,...(effect?{effect}:{}),raw,prevented,
+            counterMultiplier:interaction.counterMultiplier,baselineGuard:interaction.baselineGuard,
+            peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),
+            incoming,absorbed:dealt,overkill:incoming-dealt,hp:target.hp,ko:target.hp===0});
+          if(!secondary&&effect==='splash'){
+            for(const other of enemies.filter(x=>NEIGHBOURS[target.position]?.includes(x.position))){
+              impacts.push({target:other,share:.35,secondary:true,carry:null});
+            }
+          }
+          if(!secondary&&effect==='trample'&&incoming>dealt&&target.hp===0){
+            const behind=enemies.filter(x=>x!==target&&x.hp>0&&!x.tank);
+            if(behind.length)impacts.push({target:laneTarget(f,behind),share:1,secondary:true,carry:incoming-dealt});
+          }
         }
-        if(combatRank(target)&&!combatRank(f)&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
-          // Standard weapons and punches struggle against empowered forms,
-          // but high-order documented abilities remain meaningful counters.
-          const threat=Math.max(p?.tier||0,f.physicalTier===3?3:0);
-          const shell=combatRank(target)===2?.61:.51;
-          const resistance=Math.max(0,shell-.11*Math.min(5,threat));
-          const physicalOrDevice=!signature||['physical','melee','tech','toxin'].includes(domain);
-          block+=raw*Math.max(0,resistance-(physicalOrDevice?0:.08));
-        }
-        if(signature&&domain==='toxin'&&target.physicalTier===3)
-          block+=raw*.10; // delivery to extreme physiologies is less reliable
-        let prevented=Math.min(raw-1,Math.max(0,Math.round(block)));
-        // A power shield takes a share of what gets through until its pool is spent.
-        if(finisher)prevented=0;
-        if(!finisher&&target.shieldHp>0&&(target.shield.blocks!=='powers'||signature)){
-          const caught=Math.min(target.shieldHp,raw-1-prevented,Math.round((raw-prevented)*target.shield.share));
-          if(caught>0){target.shieldHp-=caught;target.shieldAbsorbed+=caught;prevented+=caught;}
-        }
-        // A prophecy's holder falters before its doom ("as if in sudden doubt", The Return of the King).
-        const doubt=!!f.prophecy&&(f.prophecy.traits.includes('women')&&target.women||f.prophecy.archetypes.includes(target.archetype))?PROPHECY_DOUBT:1;
-        const analysis=supportActive[f.side]&&supports[f.side]?.kind==='analysis'?SUPPORT.analysis:1;
-        let incoming=finisher?Math.max(target.hp,1):Math.max(1,Math.round((raw-prevented)*form*doubt*analysis*(duel?duel.edge:1)));
-        // Fight rule 9: a protection turns a share of one named enemy's blows back on that enemy.
-        let rebound=0;
-        // Only the enemy's curses and powers rebound, not every blow (the 1981 and 1998 curses).
-        if(!finisher&&!bodily&&!options.army?.isTroops(f)&&target.protection&&target.protection.against.includes(f.researchId)){
-          rebound=Math.min(f.hp,Math.round(incoming*target.protection.share));incoming=Math.max(1,incoming-rebound);
-        }
-        if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher);
-        if(gear)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
-        if(finisher)f.finishers++;
-        const dealt=Math.min(target.hp,incoming);
-        target.hp-=dealt;
-        f.dmg+=incoming;
-        f.overkill+=incoming-dealt;
-        if(signature)f.powerDmg+=incoming;
-        target.abs+=dealt;
-        target.mit+=prevented;
-        target.receivedHits++;
-        const t=f.targets[target.id]||(f.targets[target.id]={name:target.name,hits:0,dmg:0});
-        t.hits++;t.dmg+=incoming;
-        if(gear)gear.settle(f,target,dealt,{round,finisher});
-        // Extraction: once a fight, the side's Reinforcement pulls a fallen ally out and back in.
-        const ext=supports[target.side];
-        if(target.hp===0&&!options.army&&ext&&ext.kind==='extraction'&&!ext.extracted){
-          ext.extracted=target.name;ext.uses++;target.hp=Math.max(1,Math.round(target.maxHp*SUPPORT.extractShare));
-          log({round,type:'extract',side:target.side,fighter:target.id,by:ext.name,hp:target.hp});
-        }
-        if(target.hp===0){
-          f.kos++;
-          armyDefeat(target);
-          target.koRound=round;
-          target.koBy=f.name;
-        }
-        if(rebound>0){
-          f.hp-=rebound;f.abs+=rebound;target.dmg+=rebound;target.rebound=(target.rebound||0)+rebound;
-          if(gear&&f.hp===0)gear.settle(target,f,0,{round});
-          if(f.hp===0){armyDefeat(f);target.kos++;f.koRound=round;f.koBy=target.name;}
-          log({round,type:'rebound',attacker:target.id,side:target.side,target:f.id,amount:rebound,by:target.protection.name,hp:f.hp,ko:f.hp===0});
-        }
-        log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,
-          move:finisherMove||(signature?p.move:'Standard attack'),targeting,domain,raw,prevented,
-          counterMultiplier:interaction.counterMultiplier,baselineGuard:interaction.baselineGuard,
-          peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),
-          incoming,absorbed:dealt,overkill:incoming-dealt,hp:target.hp,ko:target.hp===0});
       }
       if(!fighters[0].some(f=>f.hp>0)||!fighters[1].some(f=>f.hp>0))break;
     }
@@ -822,7 +2004,7 @@
   // SAME Apex/Empowered ranks this engine applies, instead of keeping a second list.
   // supportOf (fight rule 8) is exported read-only for the same reason: the evaluator reports the engine's own reading.
   const supportKindOf=c=>fightRulesOn()?supportOf(c):null;
-  const api={resolveBrawlCombat,supportKindOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
+  const api={moveEffect,resolveBrawlCombat,supportKindOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
   if(root)root.DA_BRAWL_COMBAT=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

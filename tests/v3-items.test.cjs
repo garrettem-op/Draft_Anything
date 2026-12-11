@@ -77,16 +77,16 @@ const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-arm
     ids:[A,B].map(t=>t.rows.map(r=>r.cand.id)),names:[A,B].map(t=>t.rows.map(r=>r.cand.n)),
     moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
 }`;
-test('seeded fight: SpongeBob with the Power Stone turns a loss into a win, and the report says how',()=>{
-  const seed='v3-item-flip-24';
+test('seeded fight: Mulan with the Power Stone turns a loss into a win, and the report says how',()=>{
+  const seed='v3-item-flip-17';
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
-  const hero='toons:spongebob-squarepants';
+  const hero='toons:mulan';
   assert.ok(base.ids[0].includes(hero));
   const equipped=app.run(`(${fight})(${JSON.stringify(seed)},[{id:'power-stone',hero:${JSON.stringify(hero)}},null])`);
   assert.equal(base.winner,1);
   assert.equal(equipped.winner,0);
   const r=equipped.items[0];
-  assert.equal(r.heroName,'SpongeBob SquarePants');
+  assert.equal(r.heroName,'Mulan');
   assert.equal(r.universe,'Marvel');
   // On a Damage dealer the stone is single use: one blow, and nothing after it.
   assert.ok(r.fought&&r.added>0&&r.triggers===1&&r.firstRound>=1);
