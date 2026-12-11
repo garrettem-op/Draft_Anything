@@ -142,6 +142,14 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.ok(yoda.height < .8); assert.equal(yoda.prop, 'saber');
   assert.ok(jordan.number !== '' && jordan.prop === 'ball');
   for (const id of Object.keys(avatars.LOOKS)) assert.ok(all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  // Hand-written figures: helmets for the helmeted, a metal face plate where the character wears one, the right colours.
+  const doom = look('mcu:doctor-doom'), mando = look('starwars:the-mandalorian'), raph = look('toons:raphael');
+  assert.equal(doom.headgear, 'hood'); assert.equal(doom.face, 'metalmask'); assert.equal(doom.outfit, '#2f6b3a');
+  assert.equal(mando.headgear, 'helmet'); assert.equal(mando.visorShape, 'T');
+  assert.equal(raph.face, 'domino'); assert.equal(raph.mask, '#c9282d'); assert.equal(raph.shell, 1);
+  assert.ok(Object.keys(avatars.LOOKS).length > 800);
+  // No figure carries a logo-style chest emblem: only plain shapes are ever drawn.
+  for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe'].includes(avatars.spec(describe(game, c)).emblem), c.id);
   // The same character always gets the same figure.
   assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
 });

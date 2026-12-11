@@ -62,7 +62,7 @@
     'mcu:she-hulk': { skin: '#5fae3e', hair: '#1f5a2a', hairStyle: 'long', outfit: '#6b3fa0', accent: '#f4f4f4', bulk: 1.2 },
     'mcu:thor': { hair: '#d9b25a', hairStyle: 'long', outfit: '#3a3f4a', back: 'cape', cape: '#b3262b', prop: 'hammer', face: 'beard', aura: 'electric' },
     'mcu:iron-man': { headgear: 'helmet', helm: '#b3262b', visor: '#f2c81e', outfit: '#b3262b', accent: '#f2c81e', emblem: 'circle', back: 'jet' },
-    'mcu:captain-america': { headgear: 'cowl', helm: '#2f55a8', outfit: '#2f55a8', accent: '#f4f4f4', emblem: 'star', prop: 'shield' },
+    'mcu:captain-america': { headgear: 'cowl', helm: '#2f55a8', outfit: '#2f55a8', accent: '#f4f4f4', prop: 'shield' },
     'mcu:spider-man': { headgear: 'fullmask', helm: '#c9282d', outfit: '#c9282d', accent: '#2f55a8' },
     'mcu:black-panther': { headgear: 'cowl', helm: '#1c1c24', cowlEars: 1, outfit: '#1c1c24', accent: '#8e8ea8' },
     'mcu:black-widow': { hair: '#a8492b', hairStyle: 'long', outfit: '#1c1c24' },
@@ -72,10 +72,10 @@
     'mcu:thanos': { skin: '#8a5fb8', bald: 1, outfit: '#c9a22e', face: 'angry', bulk: 1.45 },
     'mcu:wolverine': { hair: '#15151c', hairStyle: 'spiky', outfit: '#e0b82e', accent: '#2f55a8', face: 'angry', claws: 1 },
     'mcu:groot': { skin: '#8a6a44', hair: '#5bbf5a', hairStyle: 'leaves', bare: 1 },
-    'dc:superman': { hair: '#15151c', outfit: '#2f62c0', back: 'cape', cape: '#c9282d', emblem: 'diamond', accent: '#c9282d' },
+    'dc:superman': { hair: '#15151c', outfit: '#2f62c0', back: 'cape', cape: '#c9282d', accent: '#c9282d' },
     'dc:batman': { headgear: 'cowl', helm: '#1c1c24', cowlEars: 1, outfit: '#4a4d58', back: 'cape', cape: '#1c1c24', accent: '#e0b82e' },
     'dc:wonder-woman': { hair: '#15151c', hairStyle: 'long', headgear: 'tiara', helm: '#e0b82e', outfit: '#b3262b', accent: '#e0b82e', prop: 'shield' },
-    'dc:the-flash-barry-allen': { headgear: 'cowl', helm: '#c9282d', outfit: '#c9282d', accent: '#f2c81e', emblem: 'bolt', aura: 'electric' },
+    'dc:the-flash-barry-allen': { headgear: 'cowl', helm: '#c9282d', outfit: '#c9282d', accent: '#f2c81e', aura: 'electric' },
     'dc:aquaman': { hair: '#d9b25a', hairStyle: 'long', outfit: '#e08a2c', accent: '#3f9a5d', prop: 'trident', face: 'beard' },
     'dc:darkseid': { skin: '#7d8591', headgear: 'cowl', helm: '#3a4a7a', outfit: '#3a4a7a', face: 'angry', bulk: 1.4, aura: 'fire' },
     'dc:joker': { skin: '#f2f2ee', hair: '#3f9a5d', outfit: '#6b3fa0', accent: '#e08a2c' },
@@ -106,6 +106,7 @@
     'muppets:kermit-the-frog': { species: 'creature', skin: '#6cc24a', ears: 'frog', face: 'frog', collar: '#9be06a', bare: 1, height: .85 },
   };
 
+  const MORE = (typeof module === 'object' && module.exports ? require('./looks.js') : (root && root.DA_AVATAR_LOOKS)) || {};
   const has = (list, re) => (list || []).some(x => re.test(x));
 
   /* character: { id, n, e, t, pool, g, taxonomy, archetype, tags, a, kit, number } */
@@ -188,15 +189,16 @@
     if (extra) { const { color, ...rest } = extra; Object.assign(s, rest); if (color && !colour) { if (s.species === 'creature') s.skin = color; else s.outfit = color; } if (rest.headgear && !s.helm) s.helm = rest.headgear === 'crown' ? '#e0b82e' : '#2a2a32'; }
     if (s.species === 'creature' && ch.pool !== 'nba') { s.outfit = s.skin; s.prop = /sword|bow|shield|hammer|trident/.test(s.prop || '') ? s.prop : null; }
 
-    const look = LOOKS[ch.id];
+    const look = MORE[ch.id] || LOOKS[ch.id];
     if (look) {
       // A hand-written figure starts from a clean slate so derived extras do not pile on top of it.
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
-        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0 });
+        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, crest: null, visor: null, stripe: null, cape: null,
+        legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
-      if (kind !== 'human' && !look.outfit) s.outfit = s.skin;
+      if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
     }
     if (s.bald) s.hairStyle = 'none';
     if (s.headgear === 'crown' && !s.helm) s.helm = '#e0b82e';
@@ -232,14 +234,17 @@
       if (s.tentacles) for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 6, 38); c.quadraticCurveTo(i * 9 + 4, 48, i * 10, 54); c.lineWidth = 6; c.stroke(); c.lineWidth = 3.4; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(shade(skin, .6)); }
       // legs, arms, torso
-      const legs = s.bare || s.species !== 'human' ? skin : shade(s.outfit, .62);
-      if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.species === 'human' ? INK : shade(skin, .75)); }
-      const sleeve = s.bare || s.sleeveless || s.species !== 'human' ? skin : s.sleeves || s.outfit;
-      for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.claws && s.species === 'creature' ? shade(skin, .8) : skin); }
+      const legs = s.legs || (s.bare || s.species !== 'human' ? skin : shade(s.outfit, .62));
+      if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
+      const sleeve = s.sleeves || (s.bare || s.sleeveless || s.species !== 'human' ? skin : s.outfit);
+      if (s.arms4) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 5), 30, 5.5 * Math.min(1.25, s.bulk), 10, d * -.5, 0, 7); fs(sleeve); circ(d * (bw + 10), 38, 4.4); fs(s.gloves || skin); }
+      for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin)); }
       if (s.claws && s.species === 'human') for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(d * (bw + 6) + i * 2.2, 36); c.lineTo(d * (bw + 7) + i * 2.6, 47); c.strokeStyle = '#d8dee8'; c.lineWidth = 1.6; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.ghostly) { c.beginPath(); c.moveTo(-bw, 12); c.lineTo(bw, 12); c.lineTo(bw + 3, 50); c.lineTo(bw / 2, 44); c.lineTo(0, 50); c.lineTo(-bw / 2, 44); c.lineTo(-bw - 3, 50); c.closePath(); fs(s.outfit); }
       else { rr(-bw, 9, bw * 2, 30, 8); fs(s.bare ? skin : s.outfit); }
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
+      if (s.chest && !s.ghostly) { rr(-bw + 3.5, 12, bw * 2 - 7, 13, 4); fs(s.chest); }
+      if (s.belt && !s.ghostly) { rr(-bw, 31, bw * 2, 5.5, 2); fs(s.belt); }
       if (s.species === 'creature' && !s.shell) { c.beginPath(); c.ellipse(0, 27, bw * .62, 9.5, 0, 0, 7); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
       if (s.stripe) { c.beginPath(); c.moveTo(-bw + 3, 12); c.lineTo(bw - 6, 30); c.strokeStyle = s.stripe; c.lineWidth = 4; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (!s.bare && s.emblem) { c.fillStyle = s.accent; if (s.emblem === 'circle') { circ(0, 22, 5); c.fill(); } else if (s.emblem === 'diamond') { poly([[0, 15], [6, 22], [0, 29], [-6, 22]]); c.fill(); } else if (s.emblem === 'star') { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 2.8 : 6.5; c.lineTo(Math.cos(a) * r, 22 + Math.sin(a) * r); } c.fill(); } else if (s.emblem === 'bolt') { poly([[2, 14], [-5, 23], [0, 23], [-2, 31], [5, 21], [0, 21]]); c.fill(); } else if (s.emblem === 'stripe') c.fillRect(-bw + 1.5, 20, bw * 2 - 3, 4); }
@@ -258,6 +263,10 @@
       if (s.prop === 'hammer') { stick(px + 2, py + 6, px + 2, py - 22, '#8a5a30', 2.6); rr(px - 8, py - 33, 20, 12, 2); fs('#9aa0ab'); }
       if (s.prop === 'axe') { stick(px + 2, py + 8, px + 2, py - 26, '#8a5a30', 2.6); c.beginPath(); c.moveTo(px + 2, py - 26); c.quadraticCurveTo(px + 20, py - 28, px + 16, py - 12); c.lineTo(px + 2, py - 16); c.closePath(); fs('#b8c0c8'); }
       if (s.prop === 'bow') { c.beginPath(); c.arc(px - 2, py - 8, 19, -1.15, 1.15); c.lineWidth = 3; c.strokeStyle = '#8a5a30'; c.stroke(); c.lineWidth = 1; c.strokeStyle = '#eee'; c.beginPath(); c.moveTo(px + 5.8, py - 25.3); c.lineTo(px + 5.8, py + 9.3); c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
+      if (s.prop === 'whip') { c.beginPath(); c.moveTo(px, py); c.bezierCurveTo(px + 22, py - 30, px + 26, py + 10, px + 10, py + 16); c.lineWidth = 4.6; c.strokeStyle = INK; c.stroke(); c.lineWidth = 2.2; c.strokeStyle = s.propCol || '#7a5230'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
+      if (s.prop === 'scythe') { stick(px + 3, 48, px + 3, -24, '#6a4a2a', 2.4); c.beginPath(); c.moveTo(px + 3, -24); c.quadraticCurveTo(px - 22, -30, px - 30, -10); c.quadraticCurveTo(px - 16, -20, px + 3, -17); c.closePath(); fs('#d8dee8'); }
+      if (s.prop === 'club') { stick(px + 1, py + 6, px + 4, py - 8, s.propCol || '#8a5a30', 3.4); stick(px + 4, py - 10, px + 8, py - 30, s.propCol || '#8a5a30', 7.5); }
+      if (s.prop === 'saber2') { stick(px, py + 4, px + 2, py - 6, '#8d8d95', 3); for (const d of [-1, 1]) { c.beginPath(); c.moveTo(px + 1 + d * 1, py - 1 + d * -5); c.lineTo(px + 1 + d * 7, py - 1 + d * -34); c.lineWidth = 7; c.strokeStyle = (s.saber || '#ff4b4b') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#ff4b4b'; c.stroke(); } c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.prop === 'gun') { rr(px - 2, py - 6, 17, 5.5, 1.5); fs('#3a3a42'); rr(px - 1, py - 3, 5, 9, 1.5); fs('#3a3a42'); }
       if (s.prop === 'shield') { circ(-bw - 7, 26, 12); fs(s.accent === '#f4f4f4' ? '#b8c0c8' : s.accent); circ(-bw - 7, 26, 6.5); fs(s.outfit); }
       if (s.prop === 'ball') { circ(px + 2, py + 2, 8); fs('#e07a2c'); c.beginPath(); c.moveTo(px - 6, py + 2); c.lineTo(px + 10, py + 2); c.moveTo(px + 2, py - 6); c.lineTo(px + 2, py + 10); c.lineWidth = 1.2; c.stroke(); c.lineWidth = 2.4; }
@@ -289,9 +298,14 @@
 
     // hair
     const hair = s.hair;
-    if (!s.headgear || /headband|tiara|halo|crown/.test(s.headgear)) {
-      if (s.hairStyle === 'short' || s.hairStyle === 'side' || s.hairStyle === 'bun' || s.hairStyle === 'long') { c.beginPath(); c.moveTo(-27, HY - 4); c.quadraticCurveTo(-29, HY - 30, 0, HY - 29); c.quadraticCurveTo(29, HY - 30, 27, HY - 4); c.quadraticCurveTo(s.hairStyle === 'side' ? 8 : 18, HY - 17, s.hairStyle === 'side' ? -6 : 0, HY - 14); c.quadraticCurveTo(-18, HY - 17, -27, HY - 4); fs(hair); }
+    if (!s.headgear || /headband|tiara|halo|crown|dome/.test(s.headgear)) {
+      if (/^(short|side|bun|long|ponytail|buns|pigtails)$/.test(s.hairStyle)) { c.beginPath(); c.moveTo(-27, HY - 4); c.quadraticCurveTo(-29, HY - 30, 0, HY - 29); c.quadraticCurveTo(29, HY - 30, 27, HY - 4); c.quadraticCurveTo(s.hairStyle === 'side' ? 8 : 18, HY - 17, s.hairStyle === 'side' ? -6 : 0, HY - 14); c.quadraticCurveTo(-18, HY - 17, -27, HY - 4); fs(hair); }
       if (s.hairStyle === 'long') for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * 27, HY - 8); c.quadraticCurveTo(d * 35, HY + 12, d * 26, HY + 34); c.quadraticCurveTo(d * 20, HY + 20, d * 23, HY - 4); c.closePath(); fs(hair); }
+      if (s.hairStyle === 'ponytail') { c.beginPath(); c.ellipse(31, HY + 4, 6, 17, -.3, 0, 7); fs(hair); }
+      if (s.hairStyle === 'buns') for (const d of [-1, 1]) { circ(d * 24, HY - 22, 8.5); fs(hair); }
+      if (s.hairStyle === 'pigtails') for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 33, HY + 8, 6.5, 15, d * .25, 0, 7); fs(hair); }
+      if (s.hairStyle === 'afro') for (let i = 0; i < 9; i++) { const a = Math.PI * .92 + (i + .5) / 9 * Math.PI * 1.16; circ(Math.cos(a) * 24, HY - 9 + Math.sin(a) * 23, 12); fs(hair); }
+      if (s.hairStyle === 'mohawk') { rr(-5.5, HY - 41, 11, 27, 4.5); fs(hair); }
       if (s.hairStyle === 'bun') { circ(0, HY - 32, 8); fs(hair); }
       if (s.hairStyle === 'spiky') { c.beginPath(); c.moveTo(-27, HY - 6); for (let i = 0; i < 6; i++) { c.lineTo(-22 + i * 9.5, HY - 36 - (i % 2 ? 5 : 0)); c.lineTo(-17 + i * 9.5, HY - 20); } c.lineTo(27, HY - 6); c.quadraticCurveTo(0, HY - 22, -27, HY - 6); fs(hair); }
       if (s.hairStyle === 'curly' || s.hairStyle === 'fuzzy' || s.hairStyle === 'leaves' || s.hairStyle === 'mane') { const n = s.hairStyle === 'mane' ? 14 : 7; for (let i = 0; i < n; i++) { const a = s.hairStyle === 'mane' ? i / n * 6.283 : Math.PI + (i + .5) / n * Math.PI; circ(Math.cos(a) * (s.hairStyle === 'mane' ? 28 : 21), HY + (s.hairStyle === 'mane' ? 0 : -8) + Math.sin(a) * (s.hairStyle === 'mane' ? 26 : 19), s.hairStyle === 'fuzzy' ? 6 : 8); fs(s.hairStyle === 'mane' ? shade(skin, .7) : hair); } if (s.hairStyle === 'mane') { rr(-23, HY - 21, 46, 41, 18); fs(skin); } }
@@ -308,23 +322,47 @@
     if (hg === 'headband') { rr(-27, HY - 16, 54, 6, 2); fs(helm); }
     if (hg === 'halo') { c.beginPath(); c.ellipse(0, HY - 36, 17, 5, 0, 0, 7); c.lineWidth = 4.5; c.strokeStyle = '#ffe27a'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
     if (hg === 'tophat') { rr(-13, HY - 48, 26, 24, 2); fs(helm); c.beginPath(); c.ellipse(0, HY - 24, 23, 5, 0, 0, 7); fs(helm); }
-    if (hg === 'cowboy') { rr(-12, HY - 42, 24, 18, 6); fs('#8a5a30'); c.beginPath(); c.ellipse(0, HY - 24, 32, 6, 0, 0, 7); fs('#8a5a30'); }
+    if (hg === 'cowboy') { rr(-12, HY - 42, 24, 18, 6); fs(helm || '#8a5a30'); c.beginPath(); c.ellipse(0, HY - 24, 32, 6, 0, 0, 7); fs(helm || '#8a5a30'); }
+    if (hg === 'horned') { c.beginPath(); c.moveTo(-27, HY - 8); c.quadraticCurveTo(-28, HY - 32, 0, HY - 31); c.quadraticCurveTo(28, HY - 32, 27, HY - 8); c.closePath(); fs(helm); for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * 14, HY - 24); c.quadraticCurveTo(d * 36, HY - 36, d * 22, HY - 60); c.quadraticCurveTo(d * 22, HY - 38, d * 22, HY - 20); c.closePath(); fs(s.hornCol || helm); } }
+    if (hg === 'tricorn') { poly([[-35, HY - 17], [-10, HY - 40], [10, HY - 40], [35, HY - 17], [0, HY - 24]]); fs(helm); }
+    if (hg === 'beret') { c.beginPath(); c.ellipse(4, HY - 26, 25, 9.5, -.18, 0, 7); fs(helm); }
+    if (hg === 'turban') { c.beginPath(); c.ellipse(0, HY - 23, 29, 13, 0, 0, 7); fs(helm); circ(0, HY - 22, 3.4); fs(s.accent); }
+    if (hg === 'helmet' && s.crest) { c.beginPath(); c.moveTo(-5, HY - 24); c.quadraticCurveTo(0, HY - 50, 20, HY - 30); c.quadraticCurveTo(6, HY - 34, 5, HY - 24); c.closePath(); fs(s.crest); }
 
     // face
     const eye = (px, py, r, col) => { c.beginPath(); c.ellipse(px, py, r * .86, r, 0, 0, 7); c.fillStyle = col || INK; c.fill(); if (!col || col === INK) { c.fillStyle = '#fff'; circ(px - r * .3, py - r * .35, r * .3); c.fill(); } };
-    const f = s.face, ey = HY + 3, white = hg === 'fullmask' || hg === 'cowl';
-    if (hg === 'helmet') { rr(-20, HY - 4, 40, 10, 4); fs(s.visor || '#15151c'); c.beginPath(); c.moveTo(0, HY + 6); c.lineTo(0, HY + 20); c.stroke(); }
+    const f = s.face, ey = HY + 3, white = hg === 'fullmask' || hg === 'cowl' || f === 'domino';
+    if (hg === 'helmet') {
+      const vz = s.visor || '#15151c', vs = s.visorShape;
+      if (vs === 'T') { rr(-19, HY - 5, 38, 8, 2.5); fs(vz); rr(-4.5, HY - 1, 9, 23, 2.5); fs(vz); c.fillStyle = vis(vz); c.fillRect(-3.3, HY - 3, 6.6, 6); }
+      else if (vs === 'eyes') { for (const d of [-1, 1]) { poly([[d * 5, HY + 3], [d * 20, HY - 5], [d * 21, HY + 5], [d * 7, HY + 8]]); fs(vz); } c.beginPath(); c.moveTo(-7, HY + 16); c.lineTo(7, HY + 16); c.stroke(); }
+      else if (vs === 'grill') { for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 11, HY + 1, 7.5, 6.5, d * .2, 0, 7); fs(vz); } poly([[-7, HY + 10], [7, HY + 10], [0, HY + 22]]); fs(shade(vis(helm), 1.5)); for (const d of [-3, 0, 3]) { c.beginPath(); c.moveTo(d, HY + 11); c.lineTo(d * .4, HY + 19); c.lineWidth = 1; c.stroke(); c.lineWidth = bust ? 2 : 2.4; } }
+      else if (vs === 'dots') { for (const d of [-1, 1]) { circ(d * 10, HY + 1, 3.2); fs(vz); } c.beginPath(); c.moveTo(-9, HY + 13); c.quadraticCurveTo(0, HY + 9, 9, HY + 13); c.stroke(); }
+      else { rr(-20, HY - 4, 40, 10, 4); fs(vz); c.beginPath(); c.moveTo(0, HY + 6); c.lineTo(0, HY + 20); c.stroke(); }
+    }
+    else if (f === 'metalmask') {
+      // A riveted face plate with eye slots and a mouth grille.
+      rr(-22, HY - 11, 44, 33, 9); fs(s.mask || '#a8b0bc');
+      for (const d of [-1, 1]) { rr(d * 11 - 6.5, ey - 3.5, 13, 6.5, 2); c.fillStyle = INK; c.fill(); circ(d * 17, HY - 6, 1.3); c.fill(); circ(d * 16, HY + 16, 1.3); c.fill(); }
+      rr(-8, HY + 10, 16, 7.5, 1.5); c.lineWidth = 1.4; c.stroke(); for (const d of [-4, 0, 4]) { c.beginPath(); c.moveTo(d, HY + 10); c.lineTo(d, HY + 17.5); c.stroke(); } c.lineWidth = bust ? 2 : 2.4;
+    }
     else if (f === 'robot') { rr(-19, HY - 5, 38, 13, 5); fs('#1c2430'); c.fillStyle = '#6fe8ff'; circ(-9, HY + 1.5, 3.6); c.fill(); circ(9, HY + 1.5, 3.6); c.fill(); c.beginPath(); c.moveTo(-8, HY + 15); c.lineTo(8, HY + 15); c.stroke(); }
     else if (f === 'skull') { eye(-10, ey, 7, '#15151c'); eye(10, ey, 7, '#15151c'); poly([[0, HY + 9], [-3, HY + 14], [3, HY + 14]]); c.fillStyle = INK; c.fill(); for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 4, HY + 17); c.lineTo(i * 4, HY + 22); c.stroke(); } }
     else if (f === 'ghost') { eye(-10, ey, 6.5, '#15151c'); eye(10, ey, 6.5, '#15151c'); c.beginPath(); c.ellipse(0, HY + 15, 4, 5, 0, 0, 7); c.fillStyle = INK; c.fill(); }
     else if (f === 'frog') { eye(-13, HY - 22, 4.6); eye(13, HY - 22, 4.6); c.beginPath(); c.moveTo(-17, HY + 8); c.quadraticCurveTo(0, HY + 18, 17, HY + 8); c.stroke(); }
     else {
       const big = white ? 7 : 5.4;
-      if (f === 'shades') { rr(-21, ey - 6, 42, 11, 4); fs('#15151c'); }
+      if (f === 'domino') { rr(-25, ey - 8.5, 50, 16, 7); fs(s.mask || s.helm || '#1c1c24'); }
+      if (s.patch) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 11.5, ey, 10.5, 12.5, d * .25, 0, 7); c.fillStyle = vis(s.patch); c.fill(); }
+      if (f === 'shades') { rr(-21, ey - 6, 42, 11, 4); fs(s.visor || '#15151c'); }
+      else if (f === 'goggles') { rr(-27, ey - 2, 54, 4, 1); fs('#3a3a42'); for (const d of [-11, 11]) { circ(d, ey, 8.6); fs(s.visor || '#bfe9ff'); } }
       else { eye(-11, ey, big, white ? '#fff' : null); eye(11, ey, big, white ? '#fff' : null); if (white) { for (const d of [-11, 11]) { c.beginPath(); c.ellipse(d, ey, big * .86, big, 0, 0, 7); c.stroke(); } } }
       if (f === 'angry' || f === 'tusks') { c.lineWidth = 3; c.beginPath(); c.moveTo(-18, ey - 11); c.lineTo(-5, ey - 6); c.moveTo(18, ey - 11); c.lineTo(5, ey - 6); c.stroke(); c.lineWidth = 2.4; }
       if (f === 'glasses') { c.lineWidth = 1.8; for (const d of [-11, 11]) { circ(d, ey, 8.2); c.stroke(); } c.beginPath(); c.moveTo(-3, ey); c.lineTo(3, ey); c.stroke(); c.lineWidth = 2.4; }
       if (f === 'mask') { c.globalAlpha = ghost; rr(-27, HY + 8, 54, 16, 8); fs(s.helm || '#2a2a32'); }
+      if (f === 'eyepatch') { c.beginPath(); c.moveTo(-26, ey - 13); c.lineTo(26, ey + 4); c.lineWidth = 1.8; c.stroke(); c.lineWidth = bust ? 2 : 2.4; circ(-11, ey, 7.6); c.fillStyle = INK; c.fill(); }
+      if (f === 'scar') { c.beginPath(); c.moveTo(8, ey - 12); c.lineTo(14, ey + 11); c.lineWidth = 1.8; c.strokeStyle = '#b5483c'; c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; }
+      if (f === 'clown' || f === 'smile') { c.beginPath(); c.moveTo(-13, HY + 11); c.quadraticCurveTo(0, HY + 23, 13, HY + 11); c.lineWidth = f === 'clown' ? 3.4 : 2; c.strokeStyle = f === 'clown' ? '#c9282d' : INK; c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; }
       if (f === 'cyborg') { circ(11, ey, 7.5); fs('#8d8d95'); c.fillStyle = '#ff4b4b'; circ(11, ey, 3.4); c.fill(); }
       if (f === 'beard' || f === 'longbeard') { c.beginPath(); c.moveTo(-25, HY + 6); c.quadraticCurveTo(-24, HY + 27, 0, f === 'longbeard' ? HY + 52 : HY + 28); c.quadraticCurveTo(24, HY + 27, 25, HY + 6); c.quadraticCurveTo(12, HY + 14, 0, HY + 12); c.quadraticCurveTo(-12, HY + 14, -25, HY + 6); fs(hair); }
       if (f === 'moustache') { c.beginPath(); c.ellipse(-7, HY + 14, 8, 4, .3, 0, 7); fs(hair); c.beginPath(); c.ellipse(7, HY + 14, 8, 4, -.3, 0, 7); fs(hair); circ(0, HY + 9, 4.5); fs(shade(skin, .9)); }
@@ -341,11 +379,12 @@
       if (f === 'horn') { poly([[-5, HY + 12], [0, HY - 6], [5, HY + 12]]); fs('#e8e0c8'); }
       if (f === 'alien') { c.fillStyle = INK; for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 11, ey, 7, 10, d * .4, 0, 7); c.fill(); } }
     }
-    if (s.aura === 'psychic') { c.fillStyle = '#ff8fd8'; circ(0, HY - 13, 3); c.fill(); }
+    if (hg === 'dome') { circ(0, HY - 2, 35); c.fillStyle = (s.helm && s.helm[0] === '#' ? s.helm : '#bfe9ff') + '55'; c.fill(); c.stroke(); c.beginPath(); c.arc(0, HY - 2, 28, 3.6, 4.6); c.strokeStyle = 'rgba(255,255,255,.7)'; c.stroke(); c.strokeStyle = INK; }
+    if (s.aura === 'psychic' && hg !== 'dome') { c.fillStyle = '#ff8fd8'; circ(0, HY - 13, 3); c.fill(); }
     c.restore();
   }
 
-  const api = { spec, draw, LOOKS };
+  const api = { spec, draw, LOOKS: Object.assign({}, LOOKS, MORE) };
   if (root) root.DA_AVATARS = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);
