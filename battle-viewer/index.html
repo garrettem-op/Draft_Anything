@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battle Viewer (prototype) · Draft Anything</title>
+<link rel="icon" href="../favicon.ico">
+<style>
+  :root { color-scheme: dark; --bg:#0b0d13; --panel:#151925; --line:#262c3d; --ink:#eef1f7; --mute:#9aa3b5; --a:#3fa7ff; --b:#ff5a48; --gold:#ffd766; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1280px; margin:0 auto; padding:16px; }
+  header { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 14px; margin-bottom:12px; }
+  h1 { font-size:22px; margin:0; }
+  .tag { font-size:12px; font-weight:700; color:#111; background:var(--gold); border-radius:99px; padding:2px 9px; }
+  header p { margin:0; color:var(--mute); flex-basis:100%; }
+  .stage { background:#000; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  canvas { display:block; width:100%; aspect-ratio:16/9; background:#0d0f16; }
+  .controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:10px 12px; background:var(--panel); border-top:1px solid var(--line); }
+  .controls input[type=range] { flex:1 1 220px; accent-color:var(--gold); }
+  button, select, input[type=text], input[type=number] { font:inherit; color:var(--ink); background:#1d2232; border:1px solid var(--line); border-radius:8px; padding:7px 11px; }
+  button { cursor:pointer; font-weight:650; }
+  button:hover { border-color:#4a536e; }
+  button.primary { background:var(--gold); color:#16130a; border-color:var(--gold); }
+  button.on { outline:2px solid var(--gold); }
+  button:disabled { opacity:.5; cursor:default; }
+  .time { color:var(--mute); font-variant-numeric:tabular-nums; min-width:92px; text-align:right; }
+  .setup { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px; }
+  @media (max-width:760px) { .setup { grid-template-columns:1fr; } }
+  .team { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .team.a { border-top:3px solid var(--a); } .team.b { border-top:3px solid var(--b); }
+  .team h2 { margin:0 0 8px; font-size:16px; display:flex; gap:8px; align-items:center; }
+  .team h2 input { flex:1; font-weight:700; }
+  .row { display:grid; grid-template-columns:118px 1fr; gap:8px; align-items:center; margin:5px 0; }
+  .row label { color:var(--mute); font-size:13px; }
+  .row input, .row select { width:100%; }
+  .row input.bad { border-color:var(--b); }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .bar label { color:var(--mute); font-size:13px; }
+  .bar .grow { flex:1; }
+  #status { color:var(--mute); margin:10px 2px; min-height:1.4em; }
+  #status.err { color:#ff8d80; }
+  .report { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+  @media (max-width:760px) { .report { grid-template-columns:1fr; } }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:4px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--mute); font-weight:600; } td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  .ko { color:#ff8d80; } .win { color:var(--gold); }
+  details { margin-top:14px; color:var(--mute); } details p { margin:6px 0; }
+  iframe#game { position:absolute; width:0; height:0; border:0; visibility:hidden; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Battle Viewer</h1><span class="tag">PROTOTYPE</span>
+    <p>Set up two sides, then watch the fight. Every hit, knockout and troop loss comes from the game's own Battle Royale engine; this page only stages it.</p>
+  </header>
+
+  <div class="stage">
+    <canvas id="cv" width="1600" height="900"></canvas>
+    <div class="controls">
+      <button id="play" disabled>Play</button>
+      <button id="restart" disabled>Restart</button>
+      <span id="speeds">
+        <button data-speed="0.5">0.5×</button><button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="4">4×</button>
+      </span>
+      <input id="scrub" type="range" min="0" max="1000" value="0" disabled aria-label="Scrub through the battle">
+      <span class="time" id="time">0:00 / 0:00</span>
+    </div>
+  </div>
+  <div id="status">Loading the game engine…</div>
+
+  <div class="bar">
+    <button class="primary" id="fight" disabled>Fight!</button>
+    <button id="rematch" disabled title="Same sides, new dice">Rematch</button>
+    <button id="shuffle" disabled>Random matchup</button>
+    <span class="grow"></span>
+    <label for="field">Battlefield</label><select id="field"></select>
+    <label for="seed">Seed</label><input id="seed" type="number" min="1" style="width:110px">
+    <button id="share" disabled title="Copy a link to this exact battle">Copy link</button>
+  </div>
+
+  <div class="setup" id="setup"></div>
+  <div class="report" id="report"></div>
+
+  <details>
+    <summary>How this works</summary>
+    <p>The page loads the real game in the background and plays one Battle Royale through its normal <code>playGame</code> path, with the engine's built-in debug trace switched on. The same seed gives the same result as an ordinary game.</p>
+    <p>Armies need both sides to pick one. Without armies it is the plain 5-on-5 fight, where the reinforcement and commander shape the ratings but do not step onto the field.</p>
+    <p>Positions, movement and attack effects are presentation only. Characters use their base form here.</p>
+  </details>
+</main>
+<datalist id="roster"></datalist>
+<iframe id="game" src="../index.html" title="Game engine" aria-hidden="true" tabindex="-1"></iframe>
+
+<script src="record.js"></script>
+<script src="viewer.js"></script>
+<script>
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const SLOT_LABEL = { tk1: 'Tank', tk2: 'Tank', d1: 'Damage', d2: 'Damage', d3: 'Damage', bn: 'Reinforcement', cmd: 'Commander' };
+  const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  let app = null, slots = [], byLabel = new Map(), byId = new Map(), player = null, replay = null;
+
+  function status(msg, err) { $('status').textContent = msg; $('status').className = err ? 'err' : ''; }
+
+  $('game').addEventListener('load', () => {
+    try {
+      const w = $('game').contentWindow;
+      // The page's own functions and data, read from its global scope. Nothing is redefined.
+      app = w.eval(`({playGame,teamScore,rngFrom,randomRosters,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage,
+        roster:[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()],
+        pools:Object.fromEntries(Object.entries(POOLS).map(([k,p])=>[k,p.name])),
+        slots:SPORTS.brawl.pos.map(p=>p.id)})`);
+      init();
+    } catch (e) { status('The game engine did not load: ' + e.message, true); }
+  });
+
+  function label(c) { return c.n + ' · ' + (app.pools[c.pool] || c.pool); }
+
+  function init() {
+    slots = app.slots;
+    const seen = new Map();
+    for (const c of app.roster) {
+      let l = label(c);
+      if (seen.has(l)) l += ' (' + c.id + ')';
+      seen.set(l, c); byId.set(c.id, l);
+    }
+    byLabel = seen;
+    $('roster').innerHTML = [...byLabel.keys()].sort((a, b) => a.localeCompare(b)).map(l => '<option value="' + esc(l) + '">').join('');
+    const armies = '<option value="">No army</option>' + app.armyCatalog.map(f => '<option value="' + esc(f.id) + '">' + esc(f.name) + ' · ' + f.deployment.units + ' troops</option>').join('');
+    $('setup').innerHTML = [0, 1].map(side =>
+      '<section class="team ' + (side ? 'b' : 'a') + '"><h2><input type="text" id="name' + side + '" value="' + (side ? 'Red side' : 'Blue side') + '" aria-label="Team name"><button data-random="' + side + '">Randomize</button></h2>' +
+      slots.map(id => '<div class="row"><label for="s' + side + id + '">' + SLOT_LABEL[id] + '</label><input type="text" list="roster" id="s' + side + id + '" placeholder="Type a name…" autocomplete="off"></div>').join('') +
+      '<div class="row"><label for="army' + side + '">Army</label><select id="army' + side + '">' + armies + '</select></div></section>').join('');
+    $('field').innerHTML = '<option value="">Random</option>' + app.DA_ARMY_BATTLE.fields.map(f => '<option>' + esc(f.name) + '</option>').join('');
+    for (const id of ['fight', 'rematch', 'shuffle', 'share']) $(id).disabled = false;
+    if (!load(location.hash)) shuffle();
+    fight();
+  }
+
+  function setRoster(side, roster) { for (const id of slots) $('s' + side + id).value = roster[id] ? byId.get(roster[id].id) : ''; }
+  function newSeed() { return 1 + Math.floor(Math.random() * 999999); }
+  function randomize(side) {
+    const r = app.randomRosters('brawl', app.roster, 2, app.rngFrom(newSeed()))[0];
+    setRoster(side, r);
+  }
+  function shuffle() {
+    const rs = app.randomRosters('brawl', app.roster, 2, app.rngFrom(newSeed()));
+    const ids = app.armyCatalog.map(f => f.id), a = Math.floor(Math.random() * ids.length);
+    let b = Math.floor(Math.random() * (ids.length - 1)); if (b >= a) b++;
+    [0, 1].forEach(side => { setRoster(side, rs[side]); $('army' + side).value = ids[side ? b : a]; });
+    $('field').value = ''; $('seed').value = newSeed();
+  }
+
+  function read() {
+    const rosters = [], problems = [];
+    for (const side of [0, 1]) {
+      const roster = {}, used = new Set();
+      for (const id of slots) {
+        const el = $('s' + side + id), c = byLabel.get(el.value.trim());
+        const bad = !c || used.has(c.id);
+        el.classList.toggle('bad', bad);
+        if (!c) problems.push($('name' + side).value + ': pick a ' + SLOT_LABEL[id].toLowerCase() + ' from the list');
+        else if (used.has(c.id)) problems.push($('name' + side).value + ': ' + c.n + ' is picked twice');
+        else { roster[id] = c; used.add(c.id); }
+      }
+      rosters.push(roster);
+    }
+    const armyIds = [$('army0').value, $('army1').value];
+    if (!!armyIds[0] !== !!armyIds[1]) problems.push('Armies need both sides to pick one (or neither)');
+    if (armyIds[0] && armyIds[0] === armyIds[1]) problems.push('The two sides need different armies');
+    return { rosters, problems, armyIds: armyIds[0] && armyIds[1] ? armyIds : null,
+      names: [$('name0').value.trim() || 'Blue side', $('name1').value.trim() || 'Red side'],
+      fieldName: $('field').value || null, seed: Math.max(1, Math.floor(Number($('seed').value)) || newSeed()) };
+  }
+
+  function fight() {
+    const s = read();
+    if (s.problems.length) { status(s.problems[0], true); return; }
+    $('seed').value = s.seed;
+    try { replay = DA_BATTLE_RECORDER.record(app, s); }
+    catch (e) { status('The engine could not run this battle: ' + e.message, true); return; }
+    history.replaceState(null, '', '#' + save(s));
+    if (player) player.destroy();
+    player = DA_BATTLE_VIEWER.create($('cv'), replay, { imageBase: '../' });
+    window.DA_BATTLE_PLAYER = player; window.DA_BATTLE_REPLAY = replay;
+    player.setSpeed(Number(document.querySelector('#speeds .on').dataset.speed));
+    player.onFrame(tick);
+    for (const id of ['play', 'restart', 'scrub']) $(id).disabled = false;
+    player.play();
+    report();
+    status((replay.field ? replay.field.name + ' · ' : '') + replay.events.length + ' engine events over ' + replay.rounds + ' rounds · seed ' + s.seed + (replay.truncated ? ' · the trace was cut at 1,500 events, so the last moments are not shown' : ''));
+  }
+
+  const clock = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  let scrubbing = false;
+  function tick(p) {
+    $('play').textContent = p.playing ? 'Pause' : p.time >= p.duration ? 'Replay' : 'Play';
+    if (!scrubbing) $('scrub').value = Math.round(p.time / p.duration * 1000);
+    $('time').textContent = clock(p.time) + ' / ' + clock(p.duration);
+  }
+
+  function report() {
+    const r = replay;
+    $('report').innerHTML = r.sides.map((s, side) => {
+      const end = r.armyEnd && r.armyEnd[side], start = r.armyStart && r.armyStart[side];
+      const total = start ? Object.values(start.units).reduce((a, b) => a + b, 0) + start.independent : 0;
+      return '<section class="team ' + (side ? 'b' : 'a') + '"><h2>' + esc(s.name) + (r.winner === side ? ' <span class="win">· winner</span>' : '') + '</h2>' +
+        (s.army ? '<p style="margin:0 0 8px;color:var(--mute)">' + esc(s.army.name) + ' · ' + (total - end.casualties) + ' of ' + total + ' troops left' + (s.army.commanderMatch ? ' · led by their own commander' : '') + '</p>' : '') +
+        '<table><tr><th>Fighter</th><th>Role</th><th class="n">HP left</th><th class="n">Damage</th><th class="n">KOs</th></tr>' +
+        s.fighters.map(f => '<tr><td>' + esc(f.name) + '</td><td>' + f.role + '</td><td class="n ' + (f.endHp ? '' : 'ko') + '">' + (f.endHp ? f.endHp + ' / ' + f.maxHp : 'KO') + '</td><td class="n">' + f.dmg + '</td><td class="n">' + f.kos + '</td></tr>').join('') +
+        '</table></section>';
+    }).join('');
+  }
+
+  // A battle is fully described by its sides, armies, field and seed, so a link can replay it.
+  function save(s) {
+    const p = new URLSearchParams();
+    s.rosters.forEach((r, i) => p.set('t' + i, slots.map(id => r[id].id).join(',')));
+    s.names.forEach((n, i) => p.set('n' + i, n));
+    if (s.armyIds) s.armyIds.forEach((a, i) => p.set('a' + i, a));
+    if (s.fieldName) p.set('f', s.fieldName);
+    p.set('s', s.seed);
+    return p.toString();
+  }
+  function load(hash) {
+    const p = new URLSearchParams(hash.replace(/^#/, ''));
+    if (!p.get('t0') || !p.get('t1')) return false;
+    for (const side of [0, 1]) {
+      const ids = p.get('t' + side).split(',');
+      slots.forEach((id, k) => { $('s' + side + id).value = byId.get(ids[k]) || ''; });
+      if (p.get('n' + side)) $('name' + side).value = p.get('n' + side).slice(0, 40);
+      $('army' + side).value = p.get('a' + side) || '';
+    }
+    $('field').value = p.get('f') || ''; $('seed').value = Number(p.get('s')) || newSeed();
+    return true;
+  }
+
+  $('fight').onclick = fight;
+  $('rematch').onclick = () => { $('seed').value = newSeed(); fight(); };
+  $('shuffle').onclick = () => { shuffle(); fight(); };
+  $('setup').addEventListener('click', e => { const side = e.target.dataset.random; if (side !== undefined) randomize(Number(side)); });
+  $('play').onclick = () => player && player.toggle();
+  $('restart').onclick = () => { if (player) { player.seek(0); player.play(); } };
+  $('speeds').addEventListener('click', e => {
+    const v = e.target.dataset.speed; if (!v) return;
+    for (const b of $('speeds').children) b.classList.toggle('on', b === e.target);
+    if (player) player.setSpeed(Number(v));
+  });
+  $('scrub').addEventListener('input', () => { scrubbing = true; if (player) player.seek($('scrub').value / 1000 * player.duration); });
+  $('scrub').addEventListener('change', () => { scrubbing = false; });
+  $('share').onclick = async () => {
+    try { await navigator.clipboard.writeText(location.href); status('Link copied. It replays this exact battle.'); }
+    catch (e) { status('Copy the address bar to share this exact battle.'); }
+  };
+  addEventListener('resize', () => player && player.resize());
+  addEventListener('keydown', e => { if (e.code === 'Space' && player && !/INPUT|SELECT|BUTTON/.test(e.target.tagName)) { e.preventDefault(); player.toggle(); } });
+})();
+</script>
+</body>
+</html>
