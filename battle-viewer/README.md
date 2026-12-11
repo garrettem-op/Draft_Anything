@@ -1,0 +1,72 @@
+# Battle Viewer (prototype)
+
+A 2D top-down spectator view for Battle Royale: open `battle-viewer/` next to the game, draft two
+sides in the lobby (five fighters, a reinforcement, a commander and optionally an army each), and watch the fight.
+
+**The engine decides everything.** The page loads the real game in a hidden frame and plays one
+battle through `playGame`, with the combat engine's own debug trace switched on and the army
+module's troop counts read after every strike. The same seed gives the same result as an ordinary
+game (`tests/battle-viewer.test.cjs` holds it to that). Positions, movement, attack effects and
+pacing are staging only.
+
+| File | What it does |
+|---|---|
+| `record.js` | Runs one battle through the game and returns a plain-data replay. Wraps two engine entry points for the length of the call, then restores them. No engine file is edited. |
+| `viewer.js` | Turns a replay into a timeline (`build`) and draws it on a canvas (`create`). Every frame is a pure function of time, so scrubbing works. |
+| `effects.js` | Attack animations. Picks a look from the move's name, damage type and attacker (about 30 families: lightning, flame, eye beams, sabers, spells, telekinetic grip, swarms, sky pillars and so on) and draws it. |
+| `avatars.js` | Stand-in figures. Builds a small toy-style caricature for any character from plain roster data (pool, groups, colour tags, ability tags, attributes, emoji) and draws it. |
+| `looks.js` | Hand-written figures for about 900 characters, one short line each (`hg=hood helm=dkgreen face=metalmask ...`): costume colours, the kind of helmet, mask, hat or hair, cape, what they carry. General cues only. No copied logos, lettering or traced artwork (a chest mark is at most a plain shape of our own, like a simple spider), and human figures all share the same neutral toy face, so these stay original caricatures and not likenesses. |
+| `ingame.js` | The viewer inside the game. The game page loads it after its main script. It keeps what a replay needs for every Battle Royale the game resolves (`record.js` `install`, which listens to `playGame` and takes the trace back off the result) and gives the result screens a Watch the battle button. The battle opens by itself, full screen, the first time a Battle Royale result is shown (championship, season, Campaign and Head-to-Head all go through `daComparison` in `data/after-action.js`). |
+| `index.html` | Draft lobby (team slots down each side, a large preview, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
+
+What is shown: heroes as standing toy figures on a ring in their team's colour (giants larger, flyers hovering, teleporters blinking), each
+hero's company as ranked soldiers that fall as the engine reports casualties and fall back to the
+reinforcement or commander when their hero goes down, signature moves animated by what they are (see `effects.js`), knockouts, reinforcement and commander entries, and leaderless
+troops fighting on.
+
+Known limits of the prototype:
+
+- Base forms only; variants and surges are not selectable.
+- Characters without a line in `looks.js` (and all NBA players, who are trophy-style figures in kit colours) get a figure derived from roster data, so some are generic. Add a line to `looks.js` to fix one.
+- The lobby is the viewer's own picker. The main game's draft screens are unchanged.
+- Sound, a free camera and terrain that affects movement are not built.
+- The hidden game frame starts the whole app, including its online connection.
+- A trace longer than 1,500 events is cut by the engine; the page says so when it happens.
+
+Checks: `node --test tests/battle-viewer.test.cjs` and `node tests/battle-viewer-browser.cjs`.
+
+No character numbers are shown anywhere in the viewer: no attributes, ability tags, ratings or slot fit. Players are expected to know the characters. The in-game check is `node tests/battle-viewer-ingame-browser.cjs`.
+
+## Reserves and the phone layout
+
+- The Reinforcement and the Commander are on the field from the start, behind the five, in every battle. One that never has to fight is listed in the replay with `waiting: true`.
+- In an army battle the Reinforcement takes the first fallen hero's place and company in the same round, and nobody can attack it before it has had its first turn (engine events `reinforce`, `fall-back` and `last-stand`; the rule lives in `army-beta/core.js`, `army-beta/battle.js` and `data/brawl-combat.js`). Troops who lose their hero after that fall back to guard the Commander, who fights only when nobody is left in front of him. Battles without an army are not changed: there the Reinforcement supports from the rear and does not fight.
+- In the game a phone held upright is first asked to turn sideways. The battle then plays full screen in landscape (real full screen and an orientation lock where the browser allows them, otherwise the battle is laid out along the long side of the screen). When it ends it fades out to the after-action report, which is the same report as before the viewer.
+
+## The hero-select lobby in the game
+
+`lobby.js` (`DA_HERO_LOBBY`) gives the game's own draft screens the lobby from this page. Every character portrait in the game (`avatar()`, the field, Dealt Hand cards) is the stand-in figure. The pickers in Championship, Campaign and Head-to-Head are a grid of figures: the first tap shows the character large with its name, and Lock in (or a second tap) drafts it through the game's own pick action. The picker shows no numbers and no attribute names. The Campaign draft has an exit button at the top. Check: `node tests/hero-lobby-browser.cjs`.
+
+## Army styles
+
+Each army fights in its own style, and the style changes how its exchanges resolve (`army-beta/battle.js`, `DOCTRINES` and `ARMY_DOCTRINE`):
+
+| Style | Armies | What it does |
+| --- | --- | --- |
+| Phalanx | 300 Spartans, Achaeans, Last Alliance, Host of Valinor | A holding line wards off part of every blow from enemy troops, screens its hero more, and cuts down attackers who strike it in melee. |
+| Bodyguards | Dora Milaje, Crazy 88 | Like a phalanx but around single heroes: a smaller ward and riposte, the strongest hero screen. |
+| Flankers | Rebel troopers, Moria orcs | Unpredictable: some attacks come from the flank and hit much harder (and get around shield lines), the rest hit softer; they lose fewer troops by staying dispersed. |
+| Support pieces | 14 armies (see `SUPPORT` in `army-beta/battle.js`) | Each has one piece from its own lore that fits the ground: AT-AT/AT-ST, AT-M6, AAT tank, Chitauri chariots, Gungan shield generator (turns part of ranged damage), Banelings, Dragoons, siege tanks, snowspeeders, Great Eagles, wolf packs, Mordor trolls, cave trolls, war rhinos. Beasts and flyers are offensive: they run at the enemy line again and again and wheel back; machines stay behind and fire. Heaviest first; none if the ground does not suit it. Armies with none (Crazy 88, Spartans, Achaeans, Last Alliance, Putty Patrol, Ultron sentries, Persian Immortals, Rohirrim, Pandoran riders) have no lore piece to add. |
+| Swarm | Zerglings, Putties, Angband, Morgul, Ultron sentries | Brings more of its numbers to bear than the frontage normally allows. |
+| Shock charge | Rohirrim, Pandoran riders, Protoss zealots, Xerxes' infantry | Each company hits hardest on first contact. |
+| Firing line | Raynor's Raiders, Chitauri, Gungans | Stronger ranged volleys, weaker in melee. |
+
+Measured over 15,180 battles (every ordered pair, every field, three rosters) the styles by themselves keep army win rates between 47% and 56%, the same spread as before them.
+
+The army module reports what happened in each exchange (`tactic()`); the recorder copies it onto the hit event (`event.tactic`) and names each side's style (`sides[].army.style`, `.walker`, `.support`). The viewer draws soldiers in their army's colours and kit (`ARMY_LOOK`), forms them up by style (tight wall, rings around heroes, loose skirmishers, crescent swarm, wedges, long firing lines), parks support pieces behind their army, and stages each reported tactic with a call-out. It stages only what the engine reported.
+
+### The Commander's guard
+
+Troops whose hero falls go back to guard the Commander. While any of that guard stands, every blow aimed at the Commander falls on the guard and he takes no damage; a small army's guards each soak more than a large army's. The viewer aims those strikes at the soldiers and says how many were cut down. Because the Commander now outlasts his guard, a full roster never leaves a leaderless remnant, and the viewer never draws a stand-in figure for troops: leaderless soldiers (only possible without a Commander) are shown as the soldiers themselves.
+
+With this rule army win rates over the same 15,180 battles range from 43% (Na’vi ikran riders) to 60% (Last Alliance): large armies gain, the smallest lose a little.

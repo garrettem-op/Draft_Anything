@@ -1,0 +1,585 @@
+{
+ "batchId": "Claude manual-research batch mcu-xmen-forms (9 named forms of the X-Men additions)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-sonnet-5-5), manual pass 2026-12-10",
+ "method": "Facts taken from the Wikipedia character pages (and the Avengers vs. X-Men page for the Phoenix Five form) opened during research; claims a page did not support were left out. Film and animation fights the pages do not describe carry no feats. No numeric tiers. All records provisional until a different contributor checks them.",
+ "characters": [
+  {
+   "id": "mcu:Gambit|Horseman Death",
+   "continuity": "Marvel Comics",
+   "summary": "Apocalypse's Celestial technology turns Remy LeBeau into Death, a Horseman with white hair and black skin who can turn inert material into toxins, fire a disintegrating Death Charge and steer his cards. His mood becomes unstable and Celestial technology lingers in his personality.",
+   "offense": {
+    "domains": [
+     "energy",
+     "toxin"
+    ],
+    "techniques": [
+     "Death Charge",
+     "Card trajectory control",
+     "Converting inert materials into toxins"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Celestial-tech body"
+    ]
+   },
+   "weaknesses": [
+    "Unstable mood and personality",
+    "Lingering Celestial technology"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Gambit (Death) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Only held while Apocalypse's transformation lasts"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)",
+     "supports": "Death, Apocalypse's Celestial-tech transformation of Gambit: toxins, Death Charge, card control; feats and weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "As Death, defeated Input at H.A.M.M.E.R. headquarters and absorbed him into a card.",
+     "citation": "Gambit page, Death (Horseman of Apocalypse)",
+     "depiction": "Marvel Comics (Gambit (Death) appearances)",
+     "source": 0
+    },
+    {
+     "claim": "As Death, transformed Dazzler and Northstar with his charged cards in X-Men: Second Coming.",
+     "citation": "Gambit page, X-Men: Second Coming (2010)",
+     "depiction": "Marvel Comics (Gambit (Death) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Input",
+     "result": "win",
+     "citation": "Death page",
+     "note": "Defeated and absorbed into a card at H.A.M.M.E.R. headquarters.",
+     "depiction": "Marvel Comics (Gambit (Death) appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Apocalypse's Celestial-tech transformation adds toxins, a Death Charge and card trajectory control, and destabilizes his personality."
+  },
+  {
+   "id": "mcu:Juggernaut|Kuurth, Breaker of Stone",
+   "continuity": "Marvel Comics",
+   "summary": "After lifting one of the Worthy's Hammers, Cain Marko became Kuurth, Breaker of Stone, a stone-themed form of the Juggernaut. The page gives the form's name and cause but no fight.",
+   "offense": {
+    "domains": [
+     "physical",
+     "magic"
+    ],
+    "techniques": [
+     "Unstoppable charge",
+     "Superhuman strength"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mystical force field"
+    ]
+   },
+   "weaknesses": [
+    "Helmet loss exposes him to telepathy"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Juggernaut (Kuurth) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "The page documents no fight in this form"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)",
+     "supports": "Kuurth form after lifting one of the Worthy's Hammers; powers and weaknesses of Juggernaut."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Became Kuurth, Breaker of Stone, after lifting one of the Worthy's Hammers.",
+     "citation": "Juggernaut page, forms section",
+     "depiction": "Marvel Comics (Juggernaut (Kuurth) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Gains the stone-themed Kuurth transformation after lifting a Worthy's Hammer; the page names it but documents no fight."
+  },
+  {
+   "id": "mcu:Juggernaut|Captain Universe",
+   "continuity": "Marvel Comics",
+   "summary": "During the Gauntlet storyline the Uni-Power entered Cain Marko and he acted as Captain Universe, repairing tectonic plates he had damaged earlier.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Uni-Power",
+     "Repairing tectonic plates"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Uni-Power"
+    ]
+   },
+   "weaknesses": [
+    "The Uni-Power is temporary"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Juggernaut (Captain Universe) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Tied to the Gauntlet storyline"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)",
+     "supports": "Captain Universe identity during the Gauntlet storyline; repaired tectonic plates."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "As Captain Universe, repaired the tectonic plates he had damaged earlier (Amazing Spider-Man #628-629, Gauntlet).",
+     "citation": "Juggernaut page, Gauntlet storyline",
+     "depiction": "Marvel Comics (Juggernaut (Captain Universe) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "The Uni-Power replaces the Crimson Gem as his source of power and he acts as a hero."
+  },
+  {
+   "id": "mcu:Juggernaut|Trion Juggernaut",
+   "continuity": "Marvel Comics",
+   "summary": "During the Trion saga Cain Marko fully accessed the Crimson Gem and gained a thousandfold power boost.",
+   "offense": {
+    "domains": [
+     "physical",
+     "magic"
+    ],
+    "techniques": [
+     "Full Crimson Gem power",
+     "Unstoppable charge"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mystical force field"
+    ]
+   },
+   "weaknesses": [
+    "Helmet loss exposes him to telepathy"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Juggernaut (Trion) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "The page documents the boost but no named fight"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)",
+     "supports": "Trion saga: a thousandfold power boost when he fully accessed the Gem."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Gained a thousandfold power boost by fully accessing the Crimson Gem in the Trion saga.",
+     "citation": "Juggernaut page, Trion saga",
+     "depiction": "Marvel Comics (Juggernaut (Trion) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Fully accesses the Crimson Gem, a thousandfold boost to his power in the Trion saga."
+  },
+  {
+   "id": "mcu:Beast|Cat-Beast",
+   "continuity": "Marvel Comics",
+   "summary": "After being critically wounded in X-Treme X-Men, Hank McCoy underwent a secondary feline mutation with cat-like head and feet that boosted his strength, speed and senses and gave accelerated healing, at the cost of his superhuman dexterity and his health.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Feline mutation strength and speed",
+     "Enhanced senses"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Accelerated healing"
+    ]
+   },
+   "weaknesses": [
+    "The mutation harms his health",
+    "Loses superhuman dexterity"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Beast (Cat-Beast) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Needs stabilization"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)",
+     "supports": "Feline secondary mutation: stronger, faster, healing, loses dexterity."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "After being critically wounded in X-Treme X-Men #2-4 underwent the feline mutation that boosted his strength, speed and senses.",
+     "citation": "Beast page, X-Treme X-Men #2-4",
+     "depiction": "Marvel Comics (Beast (Cat-Beast) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "A secondary feline mutation boosts strength, speed, senses and healing but loses superhuman dexterity."
+  },
+  {
+   "id": "mcu:Kitty Pryde|Black Vortex Kitty",
+   "continuity": "Marvel Comics",
+   "summary": "Augmented by the Black Vortex, Kitty Pryde gains god-like cosmic power and can phase through any material, including those that normally hurt her.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "physical"
+    ],
+    "techniques": [
+     "Cosmic augmentation",
+     "Phasing through any material"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Phasing through any material"
+    ]
+   },
+   "weaknesses": [
+    "Temporary Black Vortex augmentation"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Kitty Pryde (Black Vortex) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "The page gives no named fight in this form"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kitty_Pryde",
+     "supports": "Black Vortex power-up: cosmic scale, phase through any material."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Augmented by the Black Vortex to cosmic scale, able to phase through any material.",
+     "citation": "Kitty Pryde page, Black Vortex power-up",
+     "depiction": "Marvel Comics (Kitty Pryde (Black Vortex) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "The Black Vortex augments her to cosmic scale and lets her phase through any material."
+  },
+  {
+   "id": "mcu:Mister Sinister|Dreaming Celestial Sinister",
+   "continuity": "Marvel Comics",
+   "summary": "In Uncanny X-Men #544 Mister Sinister merged with the Dreaming Celestial and turned San Francisco's residents into copies of himself until the X-Men defeated him and he lost the enhanced power.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "physical"
+    ],
+    "techniques": [
+     "Celestial merger",
+     "Converting residents into copies of himself"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Celestial body"
+    ]
+   },
+   "weaknesses": [
+    "Defeated by the X-Men",
+    "Lost the enhanced power afterward"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Mister Sinister (Dreaming Celestial) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Only lasted through the San Francisco events"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mister_Sinister",
+     "supports": "Merged with the Dreaming Celestial; turned San Francisco into copies; defeated."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Merged with the Dreaming Celestial and turned San Francisco's residents into copies of himself (Uncanny X-Men #544, 2011).",
+     "citation": "Mister Sinister page, Uncanny X-Men #544",
+     "depiction": "Marvel Comics (Mister Sinister (Dreaming Celestial) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "X-Men",
+     "result": "loss",
+     "citation": "Dreaming Celestial Sinister page",
+     "note": "Defeated by the X-Men and lost the enhanced power.",
+     "depiction": "Marvel Comics (Mister Sinister (Dreaming Celestial) appearances)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Merges with the Dreaming Celestial for a cosmic power boost that does not last."
+  },
+  {
+   "id": "mcu:Mystique|Radiation Mystique",
+   "continuity": "Marvel Comics",
+   "summary": "In X-Men Forever radiation exposure gave Mystique wings, talons, armor, night vision and the ability to flatten into two dimensions.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Talons",
+     "Wings and armor",
+     "Flattening into two dimensions"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armored body"
+    ]
+   },
+   "weaknesses": [
+    "Alternate-continuity power-up"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Mystique (X-Men Forever) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "The page gives no named fight in this form"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)",
+     "supports": "Power-up from the X-Men Forever radiation exposure: wings, talons, armor, night vision, flattening into two dimensions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Radiation exposure in X-Men Forever gave her wings, talons, armor, night vision and the ability to flatten into two dimensions.",
+     "citation": "Mystique page, X-Men Forever power-up",
+     "depiction": "Marvel Comics (Mystique (X-Men Forever) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "Radiation exposure adds wings, talons, armor and night vision to her shapeshifting."
+  },
+  {
+   "id": "mcu:Sabretooth|Weapon X Sabretooth",
+   "continuity": "Marvel Comics",
+   "summary": "The Weapon X program enhanced Victor Creed's strength and gave him an adamantium skeleton and claws, on top of the healing factor and strength his son Graydon had already boosted.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Adamantium claws",
+     "Enhanced strength"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Adamantium skeleton",
+     "Healing factor"
+    ]
+   },
+   "weaknesses": [
+    "Healing factor can be disabled",
+    "Muramasa Blade"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Cinematic Universe films and Disney+ series (X-Men '97, Deadpool & Wolverine)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics (Sabretooth (Weapon X) appearances)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Wolverine repeatedly killed him in this era"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sabretooth_(character)",
+     "supports": "Weapon X: adamantium skeleton and claws and enhanced strength."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Strength enhanced by the Weapon X program, which also gave him an adamantium skeleton and claws.",
+     "citation": "Sabretooth page, power-ups",
+     "depiction": "Marvel Comics (Sabretooth (Weapon X) appearances)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Film and animation fights the page does not describe carry no feats here (No film depiction found on the page).",
+    "Provisional: built from the cited page(s); not independently reviewed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "provisional",
+   "formDifferences": "The Weapon X program adds an adamantium skeleton, adamantium claws and further strength."
+  }
+ ]
+}

@@ -775,14 +775,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1242,
-    "forms": 254,
-    "abilityGranted": 1351,
-    "abilityMissing": 13553,
+    "characters": 1255,
+    "forms": 264,
+    "abilityGranted": 1368,
+    "abilityMissing": 13692,
     "traitGranted": 682,
     "traitRejected": 5,
-    "traitUnreviewed": 4281,
-    "formTagsPending": 4064
+    "traitUnreviewed": 4333,
+    "formTagsPending": 4224
   },
   "byPool": {
     "nba": {
@@ -11006,6 +11006,457 @@
             "tech",
             "stealth",
             "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Cyclops": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Storm": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "ice",
+            "electric"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Rogue": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Beast": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Nightcrawler": {
+        "abilities": {
+          "granted": [
+            "teleport"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Gambit": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Kitty Pryde": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Magneto": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "electric"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Mystique": {
+        "abilities": {
+          "granted": [
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Sabretooth": {
+        "abilities": {
+          "granted": [
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Apocalypse": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Juggernaut": {
+        "abilities": {
+          "granted": [
+            "magic"
+          ],
+          "notGranted": [
+            "flight",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Mister Sinister": {
+        "abilities": {
+          "granted": [
+            "psychic",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -60327,6 +60778,612 @@
         "name": "Minotaur Motaro",
         "origin": "Mortal Kombat: Armageddon · Shokan curse",
         "continuity": "Midway / NetherRealm",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Cyclops": [
+      {
+        "name": "Phoenix Five Cyclops",
+        "origin": "Avengers vs. X-Men (2012) · Phoenix Force shard",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Gambit": [
+      {
+        "name": "Horseman Death",
+        "origin": "X-Men: Second Coming (2010) · Horseman of Apocalypse",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Juggernaut": [
+      {
+        "name": "Kuurth, Breaker of Stone",
+        "origin": "Fear Itself (2011) · Worthy's Hammer",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Captain Universe",
+        "origin": "Amazing Spider-Man #628-629 (2010) · Gauntlet",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Trion Juggernaut",
+        "origin": "Trion saga · Crimson Gem full access",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Beast": [
+      {
+        "name": "Cat-Beast",
+        "origin": "X-Treme X-Men #2-4 · feline mutation",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Kitty Pryde": [
+      {
+        "name": "Black Vortex Kitty",
+        "origin": "Black Vortex (2015) · cosmic augmentation",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Mister Sinister": [
+      {
+        "name": "Dreaming Celestial Sinister",
+        "origin": "Uncanny X-Men #544 (2011) · Dreaming Celestial merger",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Mystique": [
+      {
+        "name": "Radiation Mystique",
+        "origin": "X-Men Forever · radiation power-up",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Sabretooth": [
+      {
+        "name": "Weapon X Sabretooth",
+        "origin": "Weapon X program · adamantium skeleton",
+        "continuity": "Marvel Comics",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {

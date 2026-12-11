@@ -239,14 +239,23 @@ const server=http.createServer((req,res)=>{
   const scroll=await page.evaluate(()=>{
    const el=document.getElementById('camp-plist');el.scrollTop=470;return el.scrollTop;
   });
-  await page.evaluate(()=>{
+  // Hero-select lobby: tapping a figure previews it (no pick yet); its information button is on the preview.
+  const previewed=await page.evaluate(()=>{
    const list=document.getElementById('camp-plist'),rect=list.getBoundingClientRect();
-   const visible=[...list.querySelectorAll('button[data-act="camp-info"]')].find(btn=>{
+   const visible=[...list.querySelectorAll('.talent-entry:not([hidden]) button.cand:not([disabled])')].find(btn=>{
     const r=btn.getBoundingClientRect();return r.top>=rect.top&&r.bottom<=rect.bottom;
    });
-   if(!visible)throw Error('No visible character information button');
+   if(!visible)throw Error('No visible character tile');
    visible.click();
+   return {name:visible.querySelector('.who b').textContent.trim(),picked:Object.keys(S.campaign.roster).length};
   });
+  assert.equal(previewed.picked,0,'A first tap must preview, not draft');
+  assert.equal((await page.locator('.hero-preview .who b').textContent()).trim(),previewed.name);
+  assert.equal(await page.locator('.hero-preview .hero-lock').count(),1);
+  assert.equal(await page.locator('#camp-plist .cand.sel').count(),1);
+  // No character numbers or attribute names in the picker.
+  assert.doesNotMatch(await page.locator('.picker').innerText(),/\b\d{2}\s*\/\s*99\b|Physical resilience|Reflexes|rating/i);
+  await page.locator('.hero-preview button[data-act="camp-info"]').click();
   await page.locator('.modal button[data-act="camp-info-close"]').click();
   const after=await page.evaluate(()=>document.getElementById('camp-plist').scrollTop);
   assert.ok(Math.abs(after-scroll)<4,'Info dialog changed talent list scroll position: '+scroll+' -> '+after);
@@ -260,8 +269,12 @@ const server=http.createServer((req,res)=>{
   await page.mouse.up();
   assert.equal(await rail.locator('.az-letter.active').textContent(),'M','A-Z drag did not jump to M');
   assert.ok(await page.evaluate(()=>document.getElementById('camp-plist').scrollTop)>scroll,'Alphabet jump did not advance the list');
-  const nameFont=await page.locator('#camp-plist .cand .who b').first().evaluate(el=>parseFloat(getComputedStyle(el).fontSize));
-  assert.ok(nameFont>=16,'Mobile character rows are too small: '+nameFont);
+  const tile=await page.locator('#camp-plist .talent-entry:not([hidden]) .cand').first().evaluate(el=>{const r=el.getBoundingClientRect(),f=el.querySelector('canvas.hero-fig');return {w:r.width,h:r.height,font:parseFloat(getComputedStyle(el.querySelector('.who b')).fontSize),figure:!!f};});
+  assert.ok(tile.figure&&tile.w>=60&&tile.h>=80&&tile.font>=11,'Mobile character tiles are too small: '+JSON.stringify(tile));
+  const columns=await page.locator('#camp-plist').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
+  assert.ok(columns>=3,'The character grid should show several figures per row: '+columns);
+  const previewFont=await page.locator('.hero-preview .who b').evaluate(el=>parseFloat(getComputedStyle(el).fontSize));
+  assert.ok(previewFont>=16,'Previewed character name is too small: '+previewFont);
   const intended=await page.evaluate(()=>{
    const stage=campaignStage();
    // A drafted character with a Variant Surge opens the surge dialog when its field slot is tapped,
@@ -278,12 +291,18 @@ const server=http.createServer((req,res)=>{
   for(const btn of candidates)if(await btn.getAttribute('data-cid')===intended.id){exact=btn;break;}
   assert.ok(exact,'Intended search result missing');
   await exact.click();
-  assert.equal(await page.evaluate(slot=>S.campaign.roster[slot]?.id,intended.slot),intended.id,'Tap while search was focused drafted the wrong character');
+  assert.equal(await page.evaluate(slot=>S.campaign.roster[slot]?.id,intended.slot),undefined,'A tap previews; only Lock in drafts');
+  assert.equal(await page.locator('.hero-preview .hero-lock').getAttribute('data-cid'),intended.id);
+  await page.locator('.hero-preview .hero-lock').click();
+  assert.equal(await page.evaluate(slot=>S.campaign.roster[slot]?.id,intended.slot),intended.id,'Lock in drafted the wrong character');
   const positionAfterPick=await page.evaluate(()=>window.scrollY);
   assert.ok(Math.abs(positionAfterPick-opening.before)<2,'Selecting a character reset the page position');
   // Selecting a filled field position pins its current character above the scrolling list.
   const chosen=await page.evaluate(()=>Object.values(S.campaign.roster)[0].n);
-  await page.locator('.field-wrap button[data-act="slot"].filled:not([disabled])').first().click();
+  // The lobby stays open after Lock in and moves to the next open slot; its team portraits switch slots.
+  assert.equal(await page.locator('.picker.open.lobby').count(),1,'The lobby should stay open for the next pick');
+  assert.notEqual(await page.evaluate(()=>S.campaign.selected),intended.slot,'Lock in should move on to the next open slot');
+  await page.locator('.picker.lobby .lobby-team.mine .lobby-slot[data-slot="'+intended.slot+'"]').click();
   assert.equal((await page.locator('.picker-current .who b').textContent()).trim(),chosen);
   await page.evaluate(()=>{document.getElementById('camp-plist').scrollTop=850;});
   assert.equal((await page.locator('.picker-current .who b').textContent()).trim(),chosen);
@@ -307,6 +326,7 @@ const server=http.createServer((req,res)=>{
   assert.ok(slots.length>=2,'Need at least two drafted characters for swapping');
   const from=await slots[0].getAttribute('data-slot'),to=await slots[1].getAttribute('data-slot');
   const beforeSwap=await page.evaluate(ids=>[S.campaign.roster[ids[0]].id,S.campaign.roster[ids[1]].id],[from,to]);
+  await slots[0].scrollIntoViewIfNeeded();await slots[1].scrollIntoViewIfNeeded();
   const a=await slots[0].boundingBox(),b=await slots[1].boundingBox();
   await page.mouse.move(a.x+a.width/2,a.y+a.height/2);
   await page.mouse.down();

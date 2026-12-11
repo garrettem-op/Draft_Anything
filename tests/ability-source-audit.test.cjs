@@ -37,9 +37,9 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // the owner granted giants/giant-sized to Shelob and Carcharoth (the only two index changes since the last pin).
 // Moved 2026-12-08: Street Fighter additions (Ken Masters fire, Akuma teleport, Dhalsim fire and teleport, Blanka electric, Cammy pilot).
 // Moved again 2026-12-09: Mortal Kombat additions (Kitana and Motaro teleport, Kano, Jax and Sonya Blade tech, Shang Tsung magic).
-// Re-pinned 2026-12-10: the campaign tag disposition ledger (PRs #749/#751/#752/#754 additions) added 73 reviewed grants
+// Re-pinned 2026-12-11: the campaign tag disposition ledger (PRs #749/#751/#752/#754 additions) added 73 reviewed grants
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
-const PINNED_INDEX_DIGEST = '2881c1d89cd8683e3aa3b721968b30744d76e7adeb5d28f60e337ab30cbb0a53';
+const PINNED_INDEX_DIGEST = '908ff2a29499ebf21648d22bf509669aa2378ae4d9682a1a26803988811e4c2f';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

@@ -1,0 +1,209 @@
+/* Battle Viewer prototype: the recorder must only listen. These tests hold it to the real engine. */
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { loadApp } = require('./helpers/option-c-app-harness.cjs');
+const { record } = require('../battle-viewer/record.js');
+const viewer = require('../battle-viewer/viewer.js');
+const effects = require('../battle-viewer/effects.js');
+const avatars = require('../battle-viewer/avatars.js');
+const { describe } = require('../battle-viewer/record.js');
+
+const app = loadApp();
+const env = app.run('({playGame,teamScore,rngFrom,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage})');
+const armies = env.armyCatalog.map(f => f.id);
+const rosters = seed => app.run(`randomRosters('brawl',getCands('mashup'),2,rngFrom(${seed}))`);
+const cases = [];
+for (let s = 1; s <= 24; s++) {
+  const a = armies[s % armies.length], b = armies[(s * 7 + 3) % armies.length];
+  cases.push({ s, armyIds: s % 4 && a !== b ? [a, b] : null });
+}
+
+test('a recorded battle is the same battle playGame plays for that seed', () => {
+  for (const { s, armyIds } of cases) {
+    const replay = record(env, { rosters: rosters(s), armyIds, seed: s * 13 });
+    const plain = app.run(`(()=>{const t=randomRosters('brawl',getCands('mashup'),2,rngFrom(${s})).map(r=>teamScore('brawl',r));
+      ${armyIds ? `t[0].armyId='${armyIds[0]}';t[1].armyId='${armyIds[1]}';` : ''}
+      const g=playGame('brawl',t[0],t[1],7,rngFrom(${s * 13}));
+      return JSON.stringify({winner:g.winner,rounds:g.combat.rounds,line:g.combat.line,
+        fighters:g.combat.sides.map(x=>x.fighters.map(f=>[f.id,f.hp,f.maxHp,f.dmg,f.kos])),
+        army:g.combat.army?g.combat.army.states.map(x=>[x.casualties,x.independent,x.phase]):null,events:g.combat.events===undefined});})()`);
+    const mine = JSON.stringify({ winner: replay.winner, rounds: replay.rounds, line: replay.line,
+      fighters: replay.sides.map(x => x.fighters.filter(f => !f.waiting).map(f => [f.id, f.endHp, f.maxHp, f.dmg, f.kos])),
+      army: replay.armyEnd ? replay.armyEnd.map(x => [x.casualties, x.independent, x.phase]) : null, events: true });
+    assert.equal(mine, plain, 'seed ' + s);
+  }
+});
+
+test('recording leaves the engine entry points exactly as it found them, even when a battle fails', () => {
+  const resolve = env.DA_BRAWL_COMBAT.resolveBrawlCombat, start = env.DA_ARMY_BATTLE.startBattle;
+  record(env, { rosters: rosters(3), armyIds: [armies[0], armies[1]], seed: 5 });
+  assert.equal(env.DA_BRAWL_COMBAT.resolveBrawlCombat, resolve);
+  assert.equal(env.DA_ARMY_BATTLE.startBattle, start);
+  assert.throws(() => record(env, { rosters: [{}, {}], seed: 5 }));
+  assert.throws(() => record(env, { rosters: rosters(3), armyIds: ['no-such-army', armies[1]], seed: 5 }));
+  assert.equal(env.DA_BRAWL_COMBAT.resolveBrawlCombat, resolve);
+  assert.equal(env.DA_ARMY_BATTLE.startBattle, start);
+});
+
+test('every strike carries the troop counts the army module held after it, and troops are conserved', () => {
+  for (const { s, armyIds } of cases.filter(c => c.armyIds)) {
+    const replay = record(env, { rosters: rosters(s), armyIds, seed: s * 13 });
+    const total = side => Object.values(replay.armyStart[side].units).reduce((a, b) => a + b, 0) + replay.armyStart[side].independent;
+    const hits = replay.events.filter(e => e.type === 'hit');
+    assert.ok(hits.length && hits.every(e => e.army), 'seed ' + s);
+    for (const side of [0, 1]) {
+      let before = 0;
+      for (const e of hits) {
+        const snap = e.army[side];
+        assert.equal(Object.values(snap.units).reduce((a, b) => a + b, 0) + snap.independent + snap.casualties, total(side));
+        assert.ok(snap.casualties >= before); before = snap.casualties;
+      }
+      if (!replay.truncated) assert.deepEqual(hits[hits.length - 1].army[side], replay.armyEnd[side]);
+    }
+  }
+});
+
+test('the playback timeline ends where the engine ended', () => {
+  for (const { s, armyIds } of cases) {
+    const replay = record(env, { rosters: rosters(s), armyIds, seed: s * 13 });
+    if (replay.truncated) continue;
+    const tl = viewer.build(replay);
+    assert.ok(tl.duration > viewer.INTRO && Number.isFinite(tl.duration));
+    for (const side of [0, 1]) {
+      // The Reinforcement and the Commander are always on the field, fighting or not.
+      const roles = tl.fighters.filter(f => f.side === side).map(f => f.role);
+      assert.equal(roles.filter(r => r === 'reinforcement').length, 1, 'seed ' + s);
+      assert.equal(roles.filter(r => r === 'commander').length, 1, 'seed ' + s);
+    }
+    for (const f of tl.fighters) {
+      if (f.role !== 'troops') assert.equal(f.showT, 0, f.name + ' is on the field from the start');
+      if (f.waiting) {
+        // A reserve that never had to fight stands behind the five and takes no part.
+        assert.equal(f.enterT, Infinity); assert.equal(f.attacks.length + f.hitsTaken.length, 0);
+        assert.ok(f.role === 'reinforcement' || f.role === 'commander');
+        assert.ok(f.side ? f.home.x > tl.fighters.find(g => g.side === f.side && g.slot === 'd2').home.x : f.home.x < tl.fighters.find(g => g.side === f.side && g.slot === 'd2').home.x);
+        continue;
+      }
+      assert.equal(viewer.hpAt(f, tl.duration), f.endHp, f.name + ' seed ' + s);
+      assert.equal(f.koT < Infinity, f.endHp === 0, f.name + ' seed ' + s);
+      assert.ok(f.enterT <= tl.tEnd && f.koT > f.enterT);
+      for (const e of f.hitsTaken.concat(f.attacks)) assert.ok(e.t >= f.enterT, f.name + ' acts only after entering, seed ' + s);
+      const mates = tl.fighters.filter(g => g.side === f.side && g !== f && !g.waiting && g.enterT < f.enterT);
+      // The Reinforcement steps in as soon as one hero on its side is down, from that hero's slot.
+      if (f.role === 'reinforcement') {
+        assert.ok(mates.some(g => g.koT <= f.enterT + 1), f.name + ' seed ' + s);
+        assert.ok(!mates.some(g => g.koT < f.enterT - 8), f.name + ' enters right after the first fall, seed ' + s);
+        assert.ok(['tk1', 'tk2', 'd1', 'd2', 'd3'].includes(f.slot) && f.rear, f.name + ' seed ' + s);
+      }
+      // The Commander and leaderless troops stand only once everyone in front of them is down.
+      if (f.role === 'commander' || f.role === 'troops') for (const g of mates) assert.ok(g.koT <= f.enterT + 1, f.name + ' seed ' + s);
+      if (f.role !== 'hero') assert.ok(f.enterT >= viewer.INTRO, 'reserves enter during the fight');
+    }
+    let previous = 0;
+    for (const e of tl.events) { assert.ok(e.t >= previous); previous = e.t; }
+    if (tl.armies) for (const army of tl.armies) {
+      const end = replay.armyEnd[army.side];
+      assert.equal(army.unitsAt(tl.duration), army.total - end.casualties);
+      const expected = Object.values(end.units).reduce((a, u) => a + Math.ceil(u / army.scale), 0) + Math.ceil(end.independent / army.scale);
+      assert.equal(army.dots.filter(d => d.dieT === Infinity).length, expected, 'soldiers left standing, seed ' + s);
+    }
+  }
+});
+
+test('special moves get an animation that fits what the engine says they are', () => {
+  const look = (move, domain, by = {}) => effects.styleOf({ type: 'hit', sig: true, move, domain, seed: 1, by: { id: 'x', role: 'hero', ...by } }).style;
+  const expected = [
+    ['God of Thunder lightning strike', 'energy', 'lightning'], ['Force lightning', 'energy', 'lightning'], ['Heat vision', 'energy', 'eyebeam'],
+    ['Omega Beams', 'cosmic', 'eyebeam'], ['Repulsor blast', 'energy', 'beam'], ['Lightsaber combat', 'energy', 'saber'], ['Flamethrower', 'elemental', 'flame'],
+    ['Ice Beam', 'elemental', 'ice'], ['Hydro Pump', 'elemental', 'water'], ['Earthquake', 'elemental', 'quake'], ['Canary Cry sonic blast', 'energy', 'sonic'],
+    ['Stunning Spells', 'magic', 'spell'], ['Wand casting', 'magic', 'spell'], ['Mystic arts', 'magic', 'rune'], ['Telekinesis', 'psychic', 'grip'],
+    ['Hypnosis', 'control', 'mind'], ['Controls ants', 'control', 'swarm'], ['Infinity Stone annihilation', 'cosmic', 'cosmic'],
+    ['Fifth-dimensional revision', 'reality', 'reality'], ['Feral claw slashing', 'melee', 'claw'], ['Spin Dash', 'melee', 'spin'],
+    ['Fear toxin gas dispersal', 'control', 'toxin'], ['RYNO missile barrage', 'tech', 'missile'], ['Vine Whip', 'elemental', 'whip'],
+  ];
+  for (const [move, domain, style] of expected) assert.equal(look(move, domain), style, move);
+  // A physical move never turns into a projectile because of a word in its name.
+  assert.equal(effects.LUNGE.has(look('Gamma-powered strikes and shockwaves', 'melee')), true);
+  assert.equal(look('Fire punch', 'physical'), 'smash');
+  // Standard attacks vary with the attacker, and troops always fire a volley.
+  const plain = by => effects.styleOf({ type: 'hit', sig: false, move: 'Standard attack', domain: 'physical', seed: 4, by }).style;
+  assert.equal(plain({ role: 'hero', giant: true }), 'stomp');
+  assert.equal(plain({ role: 'hero', flyer: true }), 'swoop');
+  assert.equal(plain({ role: 'troops' }), 'volley');
+  assert.ok(new Set([1, 2, 3, 4, 5, 6, 7, 8].map(seed => effects.styleOf({ type: 'hit', sig: false, seed, by: { role: 'hero' } }).style)).size > 1);
+});
+
+test('every attack in a recorded battle resolves to a known animation', () => {
+  const known = new Set([...effects.RULES.map(r => r[0]), 'stomp', 'swoop', 'jab', 'cross', 'combo', 'volley', 'rebound']);
+  const seen = new Set();
+  for (const { s, armyIds } of cases) {
+    const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    for (const e of tl.events) if (e.A && e.T) { assert.ok(known.has(e.style) && e.color && e.impact, e.move + ' -> ' + e.style); seen.add(e.style); }
+  }
+  assert.ok(seen.size >= 10, 'a spread of animations appears across ordinary battles: ' + [...seen].join(','));
+});
+
+test('every roster character gets a drawable stand-in figure, and famous ones look the part', () => {
+  const game = app.run('({characterAbilityTags,kitFor,jerseyNum})');
+  const all = app.run(`[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()]`);
+  assert.ok(all.length > 1000);
+  // A canvas stand-in that accepts any call, so draw() runs end to end in Node.
+  const ctx = new Proxy({}, { get: (t, k) => k in t ? t[k] : (() => ({ addColorStop() {} })), set: (t, k, v) => { t[k] = v; return true; } });
+  const hexish = v => typeof v === 'string' && /^(#[0-9a-f]{6}|rgb\()/i.test(v);
+  for (const c of all) {
+    const s = avatars.spec(describe(game, c));
+    assert.ok(['human', 'creature', 'robot'].includes(s.species), c.id);
+    assert.ok(hexish(s.skin) && hexish(s.outfit), c.id + ' colours');
+    assert.ok(s.bulk > .5 && s.bulk < 2 && s.height > .5 && s.height < 1.5, c.id + ' proportions');
+    avatars.draw(ctx, s, 0, 0, 100); avatars.draw(ctx, s, 0, 0, 40, { bust: true });
+  }
+  const look = id => avatars.spec(describe(game, all.find(c => c.id === id)));
+  const hulk = look('mcu:hulk'), yoda = look('starwars:yoda'), jordan = look('nba:michael-jordan');
+  assert.equal(hulk.skin, '#5fae3e'); assert.ok(hulk.bulk > 1.4); assert.equal(hulk.face, 'angry');
+  assert.ok(yoda.height < .8); assert.equal(yoda.prop, 'saber');
+  assert.ok(jordan.number !== '' && jordan.prop === 'ball');
+  for (const id of Object.keys(avatars.LOOKS)) assert.ok(all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  // Hand-written figures: helmets for the helmeted, a metal face plate where the character wears one, the right colours.
+  const doom = look('mcu:doctor-doom'), mando = look('starwars:the-mandalorian'), raph = look('toons:raphael');
+  assert.equal(doom.headgear, 'hood'); assert.equal(doom.face, 'metalmask'); assert.equal(doom.outfit, '#2f6b3a');
+  assert.equal(mando.headgear, 'helmet'); assert.equal(mando.visorShape, 'T');
+  assert.equal(raph.face, 'domino'); assert.equal(raph.mask, '#c9282d'); assert.equal(raph.shell, 1);
+  assert.ok(Object.keys(avatars.LOOKS).length > 800);
+  // Chest marks are plain shapes of our own drawing (a simple spider at most), never a copied logo.
+  for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe', 'spider'].includes(avatars.spec(describe(game, c)).emblem), c.id);
+  // The same character always gets the same figure.
+  assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
+});
+
+test('army styles reach the replay: each side names its style, and staged tactics are ones the engine reported', () => {
+  const flipRep = require('../battle-viewer/record.js').flip;
+  let staged = 0;
+  for (const [a, b, fieldName] of [['spartans-300-film', 'zergling-brood', 'Thermopylae'], ['imperial-stormtroopers', 'rebel-troopers', 'Hoth'], ['dora-milaje', 'rohirrim', 'Wakanda'], ['imperial-stormtroopers', 'raynors-raiders', 'Thermopylae']]) {
+    const replay = record(env, { rosters: rosters(4), armyIds: [a, b], fieldName, seed: 77 });
+    replay.sides.forEach((side, i) => {
+      assert.ok(side.army.style && side.army.style.name && side.army.style.summary, 'style missing for ' + side.army.id);
+      assert.equal(side.army.style.id, env.DA_ARMY_BATTLE.doctrineOf(side.army.id).id);
+    });
+    if (a === 'imperial-stormtroopers' && fieldName === 'Hoth') assert.equal(replay.sides[0].army.walker, 'AT-AT walker');
+    if (a === 'spartans-300-film') assert.equal(replay.sides[0].army.walker, null);
+    const withTactic = replay.events.filter(e => e.tactic);
+    assert.ok(withTactic.every(e => e.type === 'hit' && e.tactic.side === e.side));
+    const tl = viewer.build(replay);
+    assert.ok(tl.tactics.length <= withTactic.length);
+    for (const f of tl.tactics) {
+      assert.ok(f.kinds.length && f.label && Number.isFinite(f.from.cx) && Number.isFinite(f.to.cx), JSON.stringify(f.kinds));
+      if (f.kinds.includes('walker')) assert.ok(replay.sides[f.side].army.walker || replay.sides[f.side].army.support);
+      if (f.kinds.includes('shielded')) assert.ok(replay.sides[1 - f.side].army.support);
+      if (f.kinds.includes('flank')) assert.equal(replay.sides[f.side].army.style.id, 'guerrilla');
+      if (f.kinds.includes('warded') || f.kinds.includes('guarded') || f.kinds.includes('riposte')) assert.ok(['phalanx', 'bodyguard'].includes(replay.sides[1 - f.side].army.style.id));
+    }
+    staged += tl.tactics.length;
+    // Seen from the other bench, a tactic still belongs to the army that used it.
+    const other = flipRep(replay), back = other.events.filter(e => e.tactic);
+    assert.ok(back.every(e => e.tactic.side === e.side));
+    assert.equal(other.sides[1].army.style.id, replay.sides[0].army.style.id);
+    // Every soldier has a finite place to stand in its formation at any moment.
+    for (const army of tl.armies) for (const d of army.dots) for (const seg of d.segs) assert.ok(Number.isFinite(seg.x) && Number.isFinite(seg.y));
+  }
+  assert.ok(staged > 20, 'tactics staged: ' + staged);
+});
