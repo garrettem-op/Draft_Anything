@@ -43,7 +43,7 @@ const isLink = s => /^https:\/\/[^\s/]+\.[^\s]+/.test(String(s || ''));
 function loadLedger() {
   const records = Object.create(null), origin = Object.create(null);
   if (!fs.existsSync(DIR)) return { records, origin };
-  for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.cjs')).sort()) {
+  for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.cjs') && !f.startsWith('_')).sort()) {
     const mod = require(path.join(DIR, f));
     for (const [id, rec] of Object.entries(mod.records || {})) {
       if (records[id]) throw Error('Duplicate disposition record ' + id + ' in ' + f + ' and ' + origin[id]);
