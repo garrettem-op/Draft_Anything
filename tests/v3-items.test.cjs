@@ -88,7 +88,10 @@ test('seeded fight: SpongeBob with the Power Stone turns a loss into a win, and 
   const r=equipped.items[0];
   assert.equal(r.heroName,'SpongeBob SquarePants');
   assert.equal(r.universe,'Marvel');
-  assert.ok(r.fought&&r.added>0&&r.cost>0&&r.triggers>0&&r.firstRound>=1&&r.lastRound>=r.firstRound);
+  // On a Damage dealer the stone is single use: one blow, and nothing after it.
+  assert.ok(r.fought&&r.added>0&&r.triggers===1&&r.firstRound>=1);
+  assert.equal(r.role,'damage');
+  assert.equal(r.duration,'single');
   // Native kit preserved: the hero's own signature move is unchanged by the item.
   const move=x=>x.moves[0].find(m=>m[0]===hero);
   assert.equal(move(equipped)[1],move(base)[1]);
@@ -117,27 +120,27 @@ test('the resolver itself refuses a duplicate artifact, a reserved artifact and 
   assert.equal(stolen.winner,base.winner);
   assert.equal(ITEMS.illegal({id:'mind-stone',hero:'mcu:vision'},[{id:'mcu:vision',n:'Vision'}],[[{id:'mcu:vision',n:'Vision'}],[]]),'already carried by a drafted hero');
 });
-test('each effect family fires in a real fight and stays within its limits',()=>{
+test('each effect family fires in a real fight, in the job its position gives it, and stays within its limits',()=>{
   const seed='v3-item-families';
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
-  const hero=base.ids[0][0];
-  const run=id=>app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(hero)}},null])`).items[0];
-  assert.ok(run('mithril-coat').prevented>0);
-  assert.ok(run('space-stone').prevented>0);
-  assert.ok(run('super-star').prevented>0);
-  assert.ok(run('super-star').lastRound<=3);
-  assert.ok(run('soul-stone').healed>0);
-  const helmet=run('helmet-of-fate');
-  assert.ok(helmet.prevented>0&&helmet.added>0);
-  const felix=run('felix-felicis');
+  const tank=base.ids[0][0],dps=base.ids[0][2];
+  const run=(id,hero)=>app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(hero)}},null])`).items[0];
+  assert.equal(run('mithril-coat',tank).role,'tank');
+  assert.ok(run('mithril-coat',tank).prevented>0);
+  const space=run('space-stone',dps);
+  assert.ok(space.role==='damage'&&space.added>0&&space.triggers===1,'the Space Stone is one blow on a Damage dealer');
+  const star=run('super-star',tank);
+  assert.ok(star.prevented>0&&star.lastRound<=3);
+  assert.ok(run('helmet-of-fate',tank).prevented>0&&run('helmet-of-fate',dps).added>0);
+  const felix=run('felix-felicis',tank);
   assert.ok(felix.prevented>0&&felix.lastRound<=6);
-  assert.ok(run('darksaber').added>0);
-  const ring=run('one-ring');
+  assert.ok(run('darksaber',dps).added>0);
+  const ring=run('one-ring',tank);
   assert.ok(ring.prevented>0&&ring.cost>0);
-  // Kryptonite does nothing unless a Kryptonian is across the field.
-  assert.equal(run('kryptonite').added,0);
+  // Kryptonite does nothing unless a Kryptonian is across the field, in either job.
+  for(const hero of [tank,dps]){const k=run('kryptonite',hero);assert.equal(k.added+k.prevented,0);}
 });
-test('the Time Stone rescues its holder once, and round limits count from the round a late hero enters',()=>{
+test('the Time Stone rescues once, a late Reinforcement still gets its six rounds, and a Commander\'s luck goes to the army',()=>{
   let saved=null;
   for(let i=0;i<12&&!saved;i++){
     const seed='v3-item-save-'+i,base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
@@ -146,20 +149,24 @@ test('the Time Stone rescues its holder once, and round limits count from the ro
       if(r.saved>0){saved=r;break;}
     }
   }
-  assert.ok(saved,'a seeded fight in which the Time Stone holder is knocked out');
+  assert.ok(saved,'a seeded fight in which the Time Stone rewinds a knockout');
   assert.equal(saved.timeline.filter(t=>t.effect==='save').length,1);
-  // The Commander is the last to enter; Felix Felicis still gives its six rounds from that moment.
-  let late=null;
-  for(let i=0;i<12&&!late;i++){
-    const seed='v3-item-late-'+i;
-    const r=app.run(`(seed=>{const [A,B]=randomRosters('brawl',getCands('toons'),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
+  const withFelix=slot=>`(seed=>{const [A,B]=randomRosters('brawl',getCands('toons'),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
       A.armyId='rebel-troopers';B.armyId='gungan-grand-army';A.armyField=DA_ARMY_BATTLE.fields[1];
-      A.item={id:'felix-felicis',hero:A.rows.find(r=>r.pos.coach).cand.id};
-      return playGame('brawl',A,B,0,rngFrom(seed+':fight'),true).combat.items[0];})`)(seed);
-    if(r.fought&&r.prevented>0)late=r;
+      A.item={id:'felix-felicis',hero:A.rows.find(r=>r.pos.${slot}).cand.id};
+      return playGame('brawl',A,B,0,rngFrom(seed+':fight'),true).combat.items[0];})`;
+  // The Reinforcement enters late; Felix Felicis still gives its six rounds from that moment.
+  let late=null;
+  for(let i=0;i<20&&!late;i++){
+    const r=app.run(withFelix('bench'))('v3-item-late-'+i);
+    if(r.fought&&r.triggers>0&&r.firstRound>2)late=r;
   }
-  assert.ok(late,'a late Commander still gets the luck');
-  assert.ok(late.firstRound>6&&late.lastRound-late.firstRound<6);
+  assert.ok(late,'a late Reinforcement still gets the luck');
+  assert.ok(late.lastRound-late.firstRound<6);
+  // In the Commander's hands the luck belongs to the army: the enemy's first three attacks on it cost it nothing.
+  const lucky=app.run(withFelix('coach'))('v3-item-late-0');
+  assert.equal(lucky.role,'commander');
+  assert.equal(lucky.army.uses,3);
 });
 test('a two-fight finale reserves the second rival\'s own gear when the item is rolled',()=>{
   const frodo=roster.find(c=>c.n==='Frodo Baggins');
@@ -192,18 +199,22 @@ test('second batch: the Gauntlet and its stones never meet, owners reserve their
   assert.ok(gauntlets>0,'the Gauntlet can be rolled');
   const seed='v3-item-families';
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
-  const hero=base.ids[0][0],foe=base.ids[1][0];
+  const hero=base.ids[0][0],dps=base.ids[0][2],foe=base.ids[1][0],foeDps=base.ids[1][2];
   const run=(id,on=hero)=>app.run(`(${fight})(${JSON.stringify(seed)},[{id:${JSON.stringify(id)},hero:${JSON.stringify(on)}},null])`).items[0];
   assert.ok(run('super-mushroom').healed>0,'the Super Mushroom adds health on entry');
   assert.ok(run('evenstar').healed>0,'the Evenstar mends its bearer');
-  for(const id of ['mjolnir','lightsaber','green-lantern-ring','infinity-gauntlet','pandoras-box'])assert.ok(run(id).added>0,id);
+  for(const id of ['mjolnir','lightsaber','green-lantern-ring','infinity-gauntlet','pandoras-box'])assert.ok(run(id,dps).added>0,id);
+  // On a Tank the same items guard instead.
+  for(const id of ['mjolnir','green-lantern-ring','infinity-gauntlet'])assert.ok(run(id).prevented>0,id+' on a tank');
   assert.ok(run('aku-aku-mask').prevented>0);
   // The Poison Mushroom is used on the other team, and only on the other team.
   const poison=run('poison-mushroom',foe);
   assert.equal(poison.void,'');
   assert.equal(poison.onEnemy,true);
   assert.equal(poison.heroId,foe);
-  assert.ok(poison.sapped>0&&poison.prevented>0);
+  assert.ok(poison.sapped>0,'an enemy tank shrinks');
+  const light=run('poison-mushroom',foeDps);
+  assert.ok(light.sapped>0&&light.prevented>0,'an enemy damage dealer shrinks and hits more lightly');
   assert.equal(run('poison-mushroom',hero).void,'that hero is not on the other team');
   const html=app.run(`r=>itemReportHTML({items:[r]},['Us','Them'])`)(poison);
   assert.match(html,/<b>Us<\/b> used Poison Mushroom on /);
@@ -242,13 +253,133 @@ test('every item has its own kind of effect: no two share the same rule shape, a
   assert.deepEqual([...unit.ramp],[108,112,116,120,124,128,132,132]);
   assert.deepEqual([...unit.lunge],[155,110,155,110]);
   assert.equal(unit.wandPlain,100);
-  assert.equal(unit.wandSig,135);
-  assert.deepEqual([...unit.spinach],[100,160,160,160,160,100]);
+  // The test hero has no signature power and no powers at all, so the wand adds little and the spinach a lot.
+  assert.equal(unit.wandSig,114);
+  assert.deepEqual([...unit.spinach],[100,190,190,190,190,100]);
   assert.deepEqual([...unit.stun],[60,100]);
   assert.equal(unit.sunder,80);
   assert.deepEqual([...unit.trophy],[120,132]);
   assert.deepEqual([...unit.tempo],[104,116,128]);
   assert.equal(unit.recoil,960);
+});
+// ---- Owner design of 2026-12-11: durations, a job per position, best users by kind, Commander items and the army.
+test('every item has a duration and a job for a Tank, a Damage dealer and the Commander, and best users are kinds of hero',()=>{
+  const U=require('../data/item-users.js');
+  for(const item of ITEMS.CATALOG){
+    const d=ITEMS.describe(item);
+    assert.ok(d.durationText&&d.tank&&d.damage&&d.commander&&d.against,item.id);
+    const rule=ITEMS.ROLE_RULES[item.id];
+    for(const b of [...(rule.best||[]),...(rule.less||[])])assert.ok(U.BUCKETS[b],item.id+' names an unknown kind of hero: '+b);
+    // The Commander's job never changes the heroes' fight unless it says so: an army effect or a last-stand effect.
+    assert.equal(ITEMS.roleOf({id:'cmd',coach:true}),'commander');
+  }
+  assert.deepEqual(['single','role','cost','permanent','charges'].filter(k=>!ITEMS.CATALOG.some(i=>ITEMS.ROLE_RULES[i.id].duration===k)),[]);
+  for(const id of ['power-stone','space-stone','mind-stone','reality-stone','time-stone','soul-stone','pandoras-box','super-star'])assert.equal(ITEMS.ROLE_RULES[id].duration,'single',id);
+  // No bucket is a list of characters: the few named exceptions are documented blade wielders with no technique text.
+  assert.ok(Object.values(U.SUPPLEMENT).flat().length<=8);
+  for(const id of Object.values(U.SUPPLEMENT).flat())assert.ok(byId.has(id),id);
+});
+test('who holds it matters: a blade wielder uses a lightsaber better than Luigi, and beskar does far more for Bugs Bunny than for the Hulk',()=>{
+  const out=app.run(`(()=>{
+    const c=id=>candById('mashup',id),dps={id:'d1'},tank={id:'tk1',tank:true};
+    const job=(item,pos,id)=>{const j=DA_ITEMS.jobFor(DA_ITEMS.get(item),pos,c(id));return {fit:j.fit,bucket:j.bucket,effect:j.effect,text:j.text};};
+    const blow=(item,id)=>{const A={id,side:0,hp:1000,maxHp:1000,name:id},B={id:'b',side:1,hp:1000,maxHp:1000,name:'b'};
+      const gear=DA_ITEMS.attach([{item:{id:item,hero:id},rows:[{pos:dps,cand:c(id)}]},{rows:[{pos:dps,cand:{id:'b',n:'B'}}]}],[[A],[B]],()=>{});
+      return gear.strike(A,B,100,{round:1,signature:false,domain:'physical',finisher:''});};
+    const guard=(item,id)=>{const A={id,side:0,hp:1000,maxHp:1000,name:id,tank:true},B={id:'b',side:1,hp:1000,maxHp:1000,name:'b'};
+      const gear=DA_ITEMS.attach([{item:{id:item,hero:id},rows:[{pos:tank,cand:c(id)}]},{rows:[{pos:dps,cand:{id:'b',n:'B'}}]}],[[A],[B]],()=>{});
+      return ['tech','physical','magic'].map(domain=>gear.strike(B,A,100,{round:1,signature:false,domain,finisher:''}));};
+    return {hector:job('lightsaber',dps,'actionmovies:hector'),luigi:job('lightsaber',dps,'games:luigi'),hectorBlow:blow('lightsaber','actionmovies:hector'),luigiBlow:blow('lightsaber','games:luigi'),
+      hulk:job('beskar-armor',tank,'mcu:hulk'),bugs:job('beskar-armor',tank,'toons:bugs-bunny'),hulkGuard:guard('beskar-armor','mcu:hulk'),bugsGuard:guard('beskar-armor','toons:bugs-bunny'),
+      buckets:['actionmovies:hector','games:luigi','mcu:hulk','toons:bugs-bunny'].map(id=>DA_ITEM_USERS.bucketsOf(c(id)))};})()`);
+  assert.equal(out.hector.fit,'best');
+  assert.equal(out.hector.bucket,'blade');
+  assert.equal(out.luigi.fit,'');
+  assert.ok(out.hectorBlow>out.luigiBlow&&out.luigiBlow>100,`Hector ${out.hectorBlow} vs Luigi ${out.luigiBlow}`);
+  assert.equal(out.hulk.fit,'less');
+  assert.equal(out.bugs.fit,'');
+  // Blaster fire, an ordinary blow, a spell: beskar stops the first two for Bugs Bunny and barely matters for the Hulk; magic goes through.
+  assert.ok(out.bugsGuard[0]<=60&&out.bugsGuard[1]<=60&&out.bugsGuard[2]===100,JSON.stringify(out.bugsGuard));
+  assert.ok(out.hulkGuard[0]>=80&&out.hulkGuard[0]<100,JSON.stringify(out.hulkGuard));
+  assert.ok(out.buckets[0].includes('blade')&&!out.buckets[1].includes('blade')&&out.buckets[2].includes('armoured')&&out.buckets[3].includes('unarmoured'));
+});
+test('the same item does a different job by position: the Green Lantern ring shields both tanks on a Tank and strikes on a Damage dealer',()=>{
+  const out=app.run(`(()=>{
+    const mk=(id,side,tank)=>({id,side,hp:1000,maxHp:1000,name:id,tank:!!tank});
+    const setup=(item,pos)=>{const A=mk('a',0,pos.tank),T=mk('t',0,true),D=mk('d',0,false),B=mk('b',1);
+      const says=[];
+      const gear=DA_ITEMS.attach([{item:{id:item,hero:'a'},rows:[{pos,cand:{id:'a',n:'A'}},{pos:{id:'tk2',tank:true},cand:{id:'t',n:'T'}},{pos:{id:'d2'},cand:{id:'d',n:'D'}}]},{rows:[{pos:{id:'d1'},cand:{id:'b',n:'B'}}]}],[[A,T,D],[B]],e=>says.push(e.say||e.effect));
+      const hit=(f,t,n=100,ctx={})=>gear.strike(f,t,n,{round:1,signature:false,domain:'physical',finisher:'',...ctx});
+      return {A,T,D,B,gear,hit,says};};
+    const tank=setup('green-lantern-ring',{id:'tk1',tank:true}),dps=setup('green-lantern-ring',{id:'d1'});
+    const stone=setup('power-stone',{id:'d1'}),mask=setup('aku-aku-mask',{id:'tk1',tank:true}),time=setup('time-stone',{id:'tk1',tank:true});
+    time.T.hp=0;time.gear.settle(time.B,time.T,100,{round:1});const first=time.T.hp;time.T.hp=0;time.gear.settle(time.B,time.T,100,{round:2});
+    return {
+      onTank:{self:tank.hit(tank.B,tank.A),otherTank:tank.hit(tank.B,tank.T),damageDealer:tank.hit(tank.B,tank.D),own:tank.hit(tank.A,tank.B),says:tank.says,role:tank.gear.report()[0].role},
+      onDps:{teammate:dps.hit(dps.B,dps.T),blows:[dps.hit(dps.A,dps.B),dps.hit(dps.A,dps.B)],role:dps.gear.report()[0].role},
+      stone:[1,2,3].map(()=>stone.hit(stone.A,stone.B,100,{signature:true,domain:'cosmic'})),
+      mask:[mask.hit(mask.B,mask.A),mask.hit(mask.B,mask.T),mask.hit(mask.B,mask.T),mask.hit(mask.B,mask.A)],
+      time:[first,time.T.hp]};})()`);
+  assert.equal(out.onTank.role,'tank');
+  assert.ok(out.onTank.self<100&&out.onTank.otherTank<100,'both tanks are covered');
+  assert.equal(out.onTank.damageDealer,100,'a damage dealer is not under the shield');
+  assert.equal(out.onTank.own,100,'on a Tank the ring does not strike');
+  assert.ok(out.onTank.says.includes('covers a teammate'));
+  assert.equal(out.onDps.role,'damage');
+  assert.equal(out.onDps.teammate,100);
+  assert.ok(out.onDps.blows[1]>100,'on a Damage dealer every second strike carries a construct');
+  // Single use means once: the Power Stone's one great blow, three mask charges, one rewind.
+  assert.ok(out.stone[0]>=180&&out.stone[1]===100&&out.stone[2]===100,JSON.stringify(out.stone));
+  assert.deepEqual([...out.mask],[1,1,1,100]);
+  assert.ok(out.time[0]>0&&out.time[1]===0,'the other tank is rewound once and only once');
+});
+test('an item in the Commander\'s hands changes the army: the Silmarils hallow it, the herb favours the Dora Milaje, and the heroes\' fight is left alone',()=>{
+  const out=app.run(`(()=>{
+    const team=(item,armies)=>{const cmd={pos:{id:'cmd',coach:true},cand:{id:'c',n:'C'}};
+      const teams=[{item:item?{id:item,hero:'c'}:null,rows:[cmd]},{rows:[{pos:{id:'cmd',coach:true},cand:{id:'e',n:'E'}}]}];
+      const m=DA_ITEMS.armyEffects(teams,armies);return m?{mine:{attack:m[0].attack,defense:m[0].defense,ranged:m[0].ranged,opening:m[0].opening,storm:!!m[0].storm},theirs:{edge:m[1].edge,feared:!!m[1].feared,unsupported:m[1].unsupported,undoctrined:m[1].undoctrined,snapped:m[1].snapped}}:null;};
+    const battle=(item,seed)=>{const [A,B]=randomRosters('brawl',getCands('toons'),2,rngFrom(seed)).map(x=>teamScore('brawl',x));
+      A.armyId='dora-milaje';B.armyId='xerxes-infantry';A.armyField=DA_ARMY_BATTLE.fields[0];
+      if(item)A.item={id:item,hero:A.rows.find(r=>r.pos.coach).cand.id};
+      const g=playGame('brawl',A,B,0,rngFrom(seed+':fight'),true);
+      return {item:g.combat.items?.[0]||null,states:g.combat.army.states.map(s=>[s.casualties,s.initial])};};
+    let plain=[0,0],holy=[0,0],record=null;
+    for(let i=0;i<12;i++){const a=battle(null,'v3-army-item-'+i),b=battle('silmaril','v3-army-item-'+i);
+      plain[0]+=a.states[0][0];plain[1]+=a.states[1][0];holy[0]+=b.states[0][0];holy[1]+=b.states[1][0];record=b.item;}
+    return {none:team(null,['dora-milaje','spartans-300-film']),noArmyJob:team('lightsaber',['dora-milaje','spartans-300-film']),
+      silmaril:team('silmaril',['spartans-300-film','achaeans']),gryffindor:team('sword-of-gryffindor',['spartans-300-film','achaeans']),
+      herbDora:team('heart-shaped-herb',['dora-milaje','achaeans']),herbOther:team('heart-shaped-herb',['spartans-300-film','achaeans']),
+      stingOrcs:team('sting',['rohirrim','moria-orcs']),stingMen:team('sting',['rohirrim','achaeans']),
+      pym:team('pym-particles',['rohirrim','achaeans']),palantir:team('palantir',['rohirrim','achaeans']),gauntlet:team('infinity-gauntlet',['rohirrim','achaeans']),
+      plain,holy,record};})()`);
+  assert.equal(out.none,null);
+  assert.equal(out.noArmyJob,null,'a lightsaber does nothing for an army');
+  for(const id of ['gryffindor','herbOther','stingMen'])assert.ok(out.silmaril.mine.attack>out[id].mine.attack,'the Silmarils are the biggest army boost');
+  assert.ok(out.silmaril.mine.defense>out.gryffindor.mine.defense&&out.gryffindor.mine.defense>0);
+  assert.ok(out.herbDora.mine.attack>out.herbOther.mine.attack*3&&out.herbDora.mine.defense>0&&out.herbOther.mine.defense===0);
+  assert.ok(out.stingOrcs.mine.attack>out.stingMen.mine.attack*3);
+  assert.ok(out.pym.theirs.unsupported&&out.palantir.theirs.undoctrined&&out.gauntlet.theirs.snapped===.5);
+  // Silmaril-powered Dora Milaje: over twelve seeded battles the same few guards cut down more of the enemy.
+  assert.ok(out.holy[1]>out.plain[1],JSON.stringify([out.plain,out.holy]));
+  assert.equal(out.record.role,'commander');
+  assert.ok(out.record.army.added>0);
+  const html=app.run(`r=>itemReportHTML({items:[r]},['Us','Them'])`)(out.record);
+  assert.match(html,/\(Commander\)/);
+  assert.match(html,/With the army: \d+ more enemy troops down/);
+});
+test('the CPU gives an item to the hero and position that use it best',()=>{
+  const out=app.run(`(()=>{
+    const c=id=>candById('mashup',id);
+    const rows=[{pos:{id:'tk1',tank:true},cand:c('games:luigi'),fit:80},{pos:{id:'d1'},cand:c('actionmovies:hector'),fit:60},{pos:{id:'d2'},cand:c('toons:bugs-bunny'),fit:70},
+      {pos:{id:'bn',bench:true},cand:c('mcu:hulk'),fit:99},{pos:{id:'cmd',coach:true},cand:c('lotr:aragorn'),fit:90}];
+    const foes=[c('mcu:thor')];
+    const pick=(id,o)=>DA_ITEMS.cpuEquip(id,rows,foes,o).hero;
+    return {saber:pick('lightsaber',{army:true}),mask:pick('aku-aku-mask',{army:true}),silmarilArmy:pick('silmaril',{army:true}),silmarilNone:pick('silmaril',{}),krypt:pick('kryptonite',{army:true})};})()`);
+  assert.equal(out.saber,'actionmovies:hector','the blade wielder gets the lightsaber');
+  assert.equal(out.mask,'games:luigi','a shield goes to the front');
+  assert.equal(out.silmarilArmy,'lotr:aragorn','with an army on the field the Silmarils go to the Commander');
+  assert.notEqual(out.silmarilNone,'lotr:aragorn');
+  assert.equal(out.krypt,null,'no Kryptonian across the field: declined');
 });
 test('CPU plays by the same rules: one legal item, on its own drafted hero, or a reasoned decline',()=>{
   const checked=app.run(`(()=>{

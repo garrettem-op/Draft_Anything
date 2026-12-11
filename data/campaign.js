@@ -1072,7 +1072,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
         // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
         score.item={id:itemRoll.mine,hero:itemRoll.decision.slot?rivalRoster[itemRoll.decision.slot]?.id||null:itemRoll.decision.hero};
         const cpuItem=index===0?itemRoll.cpu:DA_ITEMS.rollFight(gameSeed+':items',[activeRoster,rivalRoster],{fixed:[itemRoll.mine,undefined]})[1];
-        oppScore.item=DA_ITEMS.cpuEquip(cpuItem,oppScore.rows,activeRoster);
+        oppScore.item=DA_ITEMS.cpuEquip(cpuItem,oppScore.rows,activeRoster,{army:!!oppScore.armyId});
       }
     }
     const game=playGame(v.sport,score,oppScore,SEASONS[v.sport].sigma*1.1,rngFrom(gameSeed),true);
