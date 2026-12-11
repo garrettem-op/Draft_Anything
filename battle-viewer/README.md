@@ -61,6 +61,12 @@ Each army fights in its own style, and the style changes how its exchanges resol
 | Shock charge | Rohirrim, Pandoran riders, Protoss zealots, Xerxes' infantry | Each company hits hardest on first contact. |
 | Firing line | Raynor's Raiders, Chitauri, Gungans | Stronger ranged volleys, weaker in melee. |
 
-Measured over 15,180 battles (every ordered pair, every field, three rosters) army win rates stay between 47% and 56%, the same spread as before the styles.
+Measured over 15,180 battles (every ordered pair, every field, three rosters) the styles by themselves keep army win rates between 47% and 56%, the same spread as before them.
 
 The army module reports what happened in each exchange (`tactic()`); the recorder copies it onto the hit event (`event.tactic`) and names each side's style (`sides[].army.style`, `.walker`). The viewer draws soldiers in their army's colours and kit (`ARMY_LOOK`), forms them up by style (tight wall, rings around heroes, loose skirmishers, crescent swarm, wedges, long firing lines), parks walkers behind their army, and stages each reported tactic with a call-out. It stages only what the engine reported.
+
+### The Commander's guard
+
+Troops whose hero falls go back to guard the Commander. While any of that guard stands, every blow aimed at the Commander falls on the guard and he takes no damage; a small army's guards each soak more than a large army's. The viewer aims those strikes at the soldiers and says how many were cut down. Because the Commander now outlasts his guard, a full roster never leaves a leaderless remnant, and the viewer never draws a stand-in figure for troops: leaderless soldiers (only possible without a Commander) are shown as the soldiers themselves.
+
+With this rule army win rates over the same 15,180 battles range from 42% (Crazy 88) to 58% (300 Spartans): large armies gain, the smallest lose a little.

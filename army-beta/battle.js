@@ -183,6 +183,17 @@ function startBattle(forces, teams, field, rng) {
       states[other]=loseIndependent(states[other],actual);
       return actual*4;
     }
+    // The Commander's guard: while any of the troops drawn up around him still stand, every blow
+    // aimed at him falls on them. He can be hurt only once the last of them is down.
+    if(defending.role==='commander'&&defending.units>0){
+      // A small elite force guards as well as a large levy: each guard soaks more when the army is few.
+      const soak=Math.max(2,Math.min(14,480/states[other].initial));
+      const fallen=Math.min(defending.units,Math.max(1,Math.floor((unitLoss*4+(isTroops(attacker)?0:damage))/soak)));
+      states[other]=resolveCompanyEvent(states[other],target.id,fallen);
+      tactic.guard=fallen;
+      if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
+      return 0;
+    }
     const losses=unitLoss+(isTroops(attacker)?0:Math.floor((area?damage:diverted)/4));
     states[other]=resolveCompanyEvent(states[other],target.id,losses);
     if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}

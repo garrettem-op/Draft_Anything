@@ -29,7 +29,7 @@
     'protoss-zealots': ['#e0b82e', '#4cc0ff', 'blade', 1.1], 'xerxes-infantry': ['#5a3a6e', '#e0b82e', 'spear', .95], 'raynors-raiders': ['#3b5a8a', '#c0c4cc', 'rifle', 1.1],
     'chitauri': ['#6b6a5a', '#b06be0', 'rifle', 1], 'gungan-grand-army': ['#c98a5a', '#6fd0e0', 'spear', 1],
   };
-  const TACTIC_LABEL = { warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
+  const TACTIC_LABEL = { guard: 'THE GUARD HOLDS', warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
 
@@ -129,9 +129,26 @@
     const push = armies ? t => clamp(armies[0].ratio(t) - armies[1].ratio(t), -1, 1) * 70 : () => 0;
     // How the armies fought each exchange (a flank, a volley, a warded blow, walker fire...), as the engine reported it.
     const tactics = [];
+    if (armies) {
+      // Leaderless troops are shown as the soldiers themselves, never as a stand-in figure: blows
+      // aimed at them land on their block, and the block surges when they strike back.
+      for (const f of fighters) if (f.role === 'troops') {
+        const b = armies[f.side].blocks.get(armies[f.side].IND);
+        if (b) { f.home = { x: b.cx, y: b.cy }; f.r = 30; for (const e of f.attacks) b.lunges.push(e.ti); }
+      }
+    }
     if (armies) for (const e of events) {
       if (!e.tactic || e.type !== 'hit') continue;
       const mine = armies[e.side], theirs = armies[1 - e.side];
+      if (e.tactic.guard && e.T) {
+        // A blow at a guarded Commander lands on his guard: aim the strike at the soldiers, not at him.
+        const b = theirs.blocks.get(e.T.key);
+        if (b) {
+          if (!e.T.guardProxy) e.T.guardProxy = { ...e.T, key: e.T.key + '~guard', home: { x: b.cx, y: b.cy }, rear: null, r: 30, flyer: false, giant: false, attacks: [], hitsTaken: [], koT: Infinity, early: true, showT: 0, enterT: 0 };
+          const at2 = e.T.hitsTaken.indexOf(e); if (at2 >= 0) e.T.hitsTaken.splice(at2, 1);
+          e.guarded = e.T; e.T = e.T.guardProxy; e.guardLoss = e.tactic.guard; e.absorbed = e.tactic.guard;
+        }
+      }
       const from = mine.blocks.get(e.side + '|' + e.attacker) || mine.blocks.get(mine.IND), to = theirs.blocks.get((1 - e.side) + '|' + e.target) || theirs.blocks.get(theirs.IND);
       if (!from || !to) continue;
       const kinds = [];
@@ -142,8 +159,10 @@
       if (e.tactic.warded) kinds.push(theirs.style === 'bodyguard' ? 'guarded' : 'warded');
       if (e.tactic.riposte) kinds.push('riposte');
       if (e.tactic.walker) kinds.push('walker');
+      if (e.guardLoss) kinds.push('guard');
+      if (!kinds.length) continue;
       // One label per exchange keeps the field readable: the rarest thing that happened wins.
-      const label = ['walker', 'flank', 'charge', 'riposte', 'warded', 'guarded', 'volley', 'surround'].find(k => kinds.includes(k));
+      const label = ['walker', 'flank', 'charge', 'riposte', 'warded', 'guarded', 'guard', 'volley', 'surround'].find(k => kinds.includes(k));
       tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', seed: e.i });
     }
 
@@ -297,7 +316,8 @@
   function describe(tl, e) {
     const a = e.A && e.A.name, b = e.T && e.T.name, x = e.X && e.X.name;
     switch (e.type) {
-      case 'hit': return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
+      case 'hit': if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
+        return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
@@ -398,7 +418,7 @@
   const poolHue = pool => Math.floor(hash([...pool].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7)) * 360);
 
   function drawFighter(c, tl, f, t, images) {
-    if (t < f.showT) return;
+    if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
     const lift = f.flyer && !dead ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
     const r = f.r * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
@@ -593,10 +613,10 @@
       }
       // The call-out, by the company it belongs to.
       if (f.label) {
-        const own = f.label === 'warded' || f.label === 'guarded' || f.label === 'surround' ? f.to : f.from;
+        const own = f.label === 'warded' || f.label === 'guarded' || f.label === 'guard' || f.label === 'surround' ? f.to : f.from;
         const lx = clamp(own.cx + shift, 120, VW - 120), ly = clamp(own.cy - tl.laneGap * .48 - hit * 14, HUD + 22, VH - 20);
         c.globalAlpha = hit < .1 ? clamp((t - f.t + .3) / .3, 0, 1) : 1 - clamp((hit - .55) / .45, 0, 1);
-        const mineLabel = f.label === 'warded' || f.label === 'guarded' ? foe : team;
+        const mineLabel = f.label === 'warded' || f.label === 'guarded' || f.label === 'guard' ? foe : team;
         text(c, f.label === 'walker' ? f.walker.replace(/ walker| battle tank/, '').toUpperCase() + ' FIRE' : TACTIC_LABEL[f.label], lx, ly, 17, f.label === 'riposte' ? foe.light : mineLabel.light, { weight: 900 });
       }
       c.restore();
