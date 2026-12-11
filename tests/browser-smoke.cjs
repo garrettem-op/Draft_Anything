@@ -594,6 +594,9 @@ const server=http.createServer((req,res)=>{
       render();return slot;
     },mode);
     const node=page.locator('.field-wrap .variant-ready[data-slot="'+slot+'"]');
+    // The Championship draft now shows the hero-select screen while a slot is open; close it to reach the field.
+    const closeLobby=page.locator('.picker.open.lobby .picker-head button[aria-label^="Close picker"]');
+    if(await closeLobby.count())await closeLobby.click();
     await node.click();
     const dialog=page.getByRole('dialog',{name:'Variant Surge',exact:true});
     assert.match(await dialog.textContent(),/new form is a surprise/);
