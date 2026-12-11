@@ -233,7 +233,7 @@ test('Version 3 items reach the battle: each item floats by its holder, every ef
     assert.equal(slot && slot.id, item.id, item.id + ' floats by ' + holder.name);
     assert.equal(holder.side, item.enemy ? 1 : 0);
     assert.deepEqual(slot.look, art.LOOK[item.id]);
-    assert.equal(slot.uses.length, mine.length - 1, 'the floating item pulses on every use');
+    assert.equal(slot.uses.length, mine.length - 1, 'the floating item pulses on every use ' + item.id + ' ' + JSON.stringify(mine.map(e => [e.effect, e.X && e.X.name, e.side, e.onEnemy])) + ' holder ' + holder.name);
     for (const e of mine) {
       seen.add(e.twist || e.effect);
       if (e.first) assert.ok(viewer.describe(tl, e), item.id + ' ' + e.effect + ' is captioned the first time');

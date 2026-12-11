@@ -753,7 +753,7 @@ function attach(teams,fighters,log){
     if(r.timeline.length<12)r.timeline.push({round,effect,amount});
     // The replay animates every trigger (up to a cap per item); totals are in the report.
     const key=effect+'|'+(extra?.say||'');
-    if(!g.seen.has(key)||g.logged<60){g.seen.add(key);g.logged++;log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...(g.record.onEnemy?{onEnemy:true}:{}),...extra});}
+    if(!g.seen.has(key)||g.logged<60){g.seen.add(key);g.logged++;log({round,type:'item',side:f.side,fighter:f.id,item:g.item.id,name:g.item.name,effect,amount,hp:f.hp,...(g.f&&g.f!==f&&!g.record.onEnemy?{holder:g.f.id}:{}),...(g.record.onEnemy?{onEnemy:true}:{}),...extra});}
   }
   // Harm an item deals outside a blow (a shockwave, the snap, a counter-cut). It never knocks anyone out.
   function scorch(g,victim,amount){

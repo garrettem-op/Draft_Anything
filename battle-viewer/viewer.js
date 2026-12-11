@@ -126,7 +126,7 @@
           e.Y = get(1 - e.side, e.target || e.attacker);
           const slot = e.onEnemy ? 'curse' : 'item';
           if (e.effect === 'equip' || e.effect === 'army') e.X[slot] = { id: e.item, name: e.name, look: e.look, t: e.t, uses: [] };
-          else if (e.X[slot]) e.X[slot].uses.push(e.t);
+          else { const owner = e.holder ? get(e.side, e.holder) : e.X; if (owner && owner[slot]) owner[slot].uses.push(e.t); }
           // A hero made bigger or smaller by an item stands bigger or smaller from then on.
           if (e.effect === 'vigor') e.X.scales.push([e.t + .2, 1 + clamp(e.amount / Math.max(1, e.hp - e.amount), .12, .3)]);
           if (e.effect === 'sap') e.X.scales.push([e.t + .2, 1 - clamp(e.amount / Math.max(1, e.hp + e.amount), .12, .3)]);
