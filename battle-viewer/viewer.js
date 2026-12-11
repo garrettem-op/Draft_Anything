@@ -513,7 +513,7 @@
   // into play it gets an animation in its own colours: the kind of item sets the move (a blade slashes, a
   // hammer drops, a stone fires a beam), the kind of effect sets the rest (shield, dodge, rewind, burn...).
   const STRIKE_STYLE = { blade: 'slash', saber: 'slash', prongs: 'slash', beam: 'slash', hammer: 'smash', pistol: 'blast', wand: 'bolt', orb: 'bolt', helm: 'bolt',
-    stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
+    stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', triad: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
   const STONES = ['#9b4dff', '#3f8cff', '#ff3b3b', '#ff9a2e', '#2fd35a', '#ffd92e'];
   const ITEM_LABEL = { bane: 'BANE!', lunge: 'LUNGE!', burst: 'POWER UP!', stun: 'STUNNED', sunder: 'WEAKENED', trophy: 'STRONGER', vigor: 'BIGGER', sap: 'SHRUNK', evade: 'DODGE', save: 'SAVED', ward: 'SHIELD', armor: 'DEFLECT' };
   const figH = f => Math.max(86, f.r * 3.1);

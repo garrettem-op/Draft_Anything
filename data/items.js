@@ -203,13 +203,13 @@ const CATALOG=[
     effectText:'Hard-light constructs take blows and put green force behind every second strike. Willpower rebuilds the shield a little each round.',
     best:'opponents who chip away slowly while the shield rebuilds',
     limits:'The shield never grows past its starting size.',intrinsic:'Corps issue, one of thousands, so it is never reserved. A Lantern on the team keeps their own ring and moves.',weight:1},
-  {id:'silmaril',artifacts:['silmaril'],name:'A Silmaril',kind:'artifact',universe:'Middle-earth',continuity:'The Silmarillion',
+  {id:'silmaril',artifacts:['silmaril'],name:'The Silmarils',kind:'artifact',universe:'Middle-earth',continuity:'The Silmarillion',
     basis:'shared',users:['Fëanor','Morgoth (in the Iron Crown)','Beren and Lúthien','Dior','Elwing','Eärendil','Maedhros','Maglor'],
     evidence:[src('silmaril','The Silmarillion: Fëanor makes the three jewels, Morgoth steals them, Beren and Lúthien recover one, and it passes to Dior, Elwing and Eärendil','tolkiengateway.net/wiki/Silmarils','The line of holders and that the jewels burn hands that have no right to them')],
     effect:{armor:{share:.25,against:['magic','cosmic','reality']},strike:{share:.20,every:2},drain:{rate:.01,from:2}},
-    effectText:'The light of the Two Trees blunts spells and powers and puts holy fire behind every second blow. The jewel scorches the hand that holds it.',
+    effectText:'The light of the Two Trees blunts spells and powers and puts holy fire behind every second blow. All three jewels together: they scorch the hand that holds them.',
     best:'sorcerers and cosmic powers',
-    limits:'Does nothing against ordinary weapons. The burn never finishes the holder on its own.',intrinsic:'One jewel of the three. A drafted Morgoth, Fëanor, Beren, Lúthien, Eärendil, Maedhros or Maglor reserves it. Anyone may hold it here; the burn is the game\'s nod to the story.',weight:.6},
+    limits:'Does nothing against ordinary weapons. The burn never finishes the holder on its own.',intrinsic:'All three jewels, as Fëanor made them. A drafted Morgoth, Fëanor, Beren, Lúthien, Eärendil, Maedhros or Maglor reserves it. Anyone may hold them here; the burn is the game\'s nod to the story.',weight:.6},
   {id:'evenstar',artifacts:['evenstar'],name:'Light of the Evenstar',kind:'relic',universe:'Middle-earth',continuity:'The Lord of the Rings film trilogy (2001 to 2003)',
     basis:'shared',users:['Arwen','Aragorn'],
     evidence:[src('evenstar','The Fellowship of the Ring (2001) and The Two Towers (2002): Arwen gives Aragorn her pendant; it calls him back after the warg attack','tolkiengateway.net/wiki/The_Evenstar_(The_Lord_of_the_Rings:_The_Two_Towers_scene)','The pendant is a film object given by Arwen to Aragorn')],
@@ -598,7 +598,7 @@ function validateCatalog(catalog=CATALOG){
   return true;
 }
 
-const VERSION='2026-12-11c';
+const VERSION='2026-12-11d';
 const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream};
 if(root)root.DA_ITEMS=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
