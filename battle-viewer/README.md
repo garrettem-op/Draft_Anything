@@ -71,3 +71,7 @@ The army module reports what happened in each exchange (`tactic()`); the recorde
 Troops whose hero falls go back to guard the Commander. While any of that guard stands, every blow aimed at the Commander falls on the guard and he takes no damage; a small army's guards each soak more than a large army's. The viewer aims those strikes at the soldiers and says how many were cut down. Because the Commander now outlasts his guard, a full roster never leaves a leaderless remnant, and the viewer never draws a stand-in figure for troops: leaderless soldiers (only possible without a Commander) are shown as the soldiers themselves.
 
 With this rule army win rates over the same 15,180 battles range from 43% (Na’vi ikran riders) to 60% (Last Alliance): large armies gain, the smallest lose a little.
+
+### Soldiers and style in motion
+
+Troops are small humanoids (head, torso, swinging legs, kit in hand) that walk, run, swing and fall. Style drives what they do: offensive armies (Shock charge, Swarm, Walker support) send waves across the centre line to fight enemy heroes and the enemy line, not tied to a hero of their own; Flankers swing out along the field edge, round the ENEMY front line, and strike enemy heroes from behind; defensive armies (Phalanx, Bodyguards, Firing line) hold ground with shields up or weapons levelled. Purely visual: outcomes still come only from the engine.
