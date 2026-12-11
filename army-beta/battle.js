@@ -108,7 +108,7 @@ function startBattle(forces, teams, field, rng) {
     globalThis.characterAbilityTags?.(row.cand) || []])));
   const doctrine=forces.map(f=>doctrineOf(f.id));
   const walker=forces.map(f=>walkerFor(f,field));
-  const walkerShots=[0,0], charged=[new Set(),new Set()];
+  const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
   // What the last strike looked like, for the battle viewer. It changes nothing.
   let lastTactic=null;
   function lose(side,id,units){
@@ -169,7 +169,12 @@ function startBattle(forces, teams, field, rng) {
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
     const diverted=screen?4*Math.min(defending.units,Math.floor(damage*(theirs?.screen||0.20)/4)):0;
     // A line that absorbs a melee blow cuts down some of those who struck it.
-    const riposte=!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0?Math.floor(hits*theirs.riposte*enemy.ratings.meleeOffense/100):0;
+    let riposte=0;
+    if(!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0){
+      // Part-kills carry over, so a narrow front still takes its toll over a few exchanges.
+      owed[other]+=hits*theirs.riposte*enemy.ratings.meleeOffense/100;
+      riposte=Math.floor(owed[other]);owed[other]-=riposte;
+    }
     lastTactic=tactic;
     if(isTroops(target)){
       // Each casualty removes four HP. A soldier-only force has no separate hero health.

@@ -42,15 +42,18 @@
   function capture(app, play) {
     const combatApi = app.DA_BRAWL_COMBAT, armyApi = app.DA_ARMY_BATTLE;
     const resolve0 = combatApi.resolveBrawlCombat, start0 = armyApi.startBattle;
-    const cap = { snaps: [], armyStart: null, field: null, result: null };
+    const cap = { snaps: [], tactics: [], style: null, armyStart: null, field: null, result: null };
     armyApi.startBattle = (f, t, field, rng) => {
       const army = start0(f, t, field, rng);
       const read = () => snapshot(army.report().states);
       // A game replayed after an unresolved result starts over: keep only the fight that counted.
-      cap.snaps = []; cap.field = field; cap.armyStart = read();
+      cap.snaps = []; cap.tactics = []; cap.field = field; cap.armyStart = read();
+      // How each army fights (its style and any armoured support), as the army module reports it.
+      const rpt = army.report();
+      cap.style = rpt.doctrines ? { doctrines: rpt.doctrines.slice(), walkers: (rpt.walkers || []).slice() } : null;
       return {
         ...army,
-        strike: (...a) => { const v = army.strike(...a); cap.snaps.push(read()); return v; },
+        strike: (...a) => { const v = army.strike(...a); cap.snaps.push(read()); const tc = army.tactic ? army.tactic() : null; cap.tactics.push(tc ? { ...tc } : null); return v; },
         // A defeat moves the fallen hero's troops; fold it into the strike that caused it.
         defeat: (...a) => { const v = army.defeat(...a); if (cap.snaps.length) cap.snaps[cap.snaps.length - 1] = read(); return v; },
       };
@@ -61,6 +64,10 @@
     return cap;
   }
 
+  function styleOf(app, id) {
+    const d = id && app.DA_ARMY_BATTLE && app.DA_ARMY_BATTLE.DOCTRINES && app.DA_ARMY_BATTLE.DOCTRINES[id];
+    return d ? { id: d.id, name: d.name, summary: d.summary } : null;
+  }
   // Turns one captured fight into the plain-data replay the viewer plays.
   function assemble(app, teams, names, cap, meta = {}) {
     const combat = cap.combat, traced = cap.events;
@@ -70,7 +77,12 @@
     const events = traced.map(e => {
       const out = {};
       for (const k of EVENT_FIELDS) if (e[k] !== undefined) out[k] = e[k];
-      if (e.type === 'hit' && forces) out.army = cap.snaps[hit++] || null;
+      if (e.type === 'hit' && forces) {
+        const tc = cap.tactics && cap.tactics[hit];
+        // Only what the viewer stages: flank, volley, charge, surround, a warded blow, a riposte, walker fire.
+        if (tc && Object.keys(tc).length > 2) out.tactic = tc;
+        out.army = cap.snaps[hit++] || null;
+      }
       return out;
     });
 
@@ -106,7 +118,8 @@
         name: names[side],
         commander: cmd ? cmd.cand.n : '',
         army: force ? { id: force.id, name: force.name, units: force.deployment.units,
-          unitType: force.deployment.unitType || '', commanderMatch: !!cmd && cmd.cand.id === force.commanderId } : null,
+          unitType: force.deployment.unitType || '', commanderMatch: !!cmd && cmd.cand.id === force.commanderId,
+          style: styleOf(app, cap.style && cap.style.doctrines[side]), walker: (cap.style && cap.style.walkers[side]) || null } : null,
         fighters, kos: combat.sides[side].kos, survivors: combat.sides[side].survivors,
         damage: combat.sides[side].damage,
       };
@@ -126,7 +139,7 @@
     const swap = a => a ? [a[1], a[0]] : a;
     return { ...rep, winner: rep.winner === null || rep.winner === undefined ? rep.winner : 1 - rep.winner, sides: swap(rep.sides),
       armyStart: swap(rep.armyStart), armyEnd: swap(rep.armyEnd),
-      events: rep.events.map(e => ({ ...e, ...(e.side === 0 || e.side === 1 ? { side: 1 - e.side } : {}), ...(e.army ? { army: swap(e.army) } : {}) })) };
+      events: rep.events.map(e => ({ ...e, ...(e.side === 0 || e.side === 1 ? { side: 1 - e.side } : {}), ...(e.army ? { army: swap(e.army) } : {}), ...(e.tactic ? { tactic: { ...e.tactic, side: 1 - e.tactic.side } } : {}) })) };
   }
 
   /* app: the game's own functions and data ({playGame, teamScore, rngFrom, armyCatalog,
@@ -169,7 +182,7 @@
       const combat = cap.result && cap.result.combat;
       if (combat && combat.events) {
         const events = combat.events; delete combat.events;
-        if (combat.sides && combat.sides[0]) kept.set(combat.sides[0], { teams: [A, B], combat, events, snaps: cap.snaps, armyStart: combat.army ? cap.armyStart : null, field: combat.army ? cap.field : null });
+        if (combat.sides && combat.sides[0]) kept.set(combat.sides[0], { teams: [A, B], combat, events, snaps: cap.snaps, tactics: cap.tactics, style: cap.style, armyStart: combat.army ? cap.armyStart : null, field: combat.army ? cap.field : null });
       }
       return cap.result;
     };

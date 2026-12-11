@@ -116,3 +116,37 @@ test('battles without an army are unchanged by the Reinforcement entry rule',()=
   assert.equal(any,false);
   assert.deepEqual(sizes,[5,5]);
 });
+
+test('every army has a fighting style, and the style shows up in how its exchanges resolve', async()=>{
+  const {fields,forceIds,startBattle}=await import('../army-beta/battle.mjs');
+  const {doctrineOf,walkerFor,DOCTRINES}=globalThis.DA_ARMY_BATTLE;
+  for(const id of forceIds)assert.ok(doctrineOf(id)&&DOCTRINES[doctrineOf(id).id]&&doctrineOf(id).summary,'no style for '+id);
+  const force=id=>require('../army-beta/profiles/'+id+'.json'),field=name=>fields.find(f=>f.name===name);
+  // Walkers need open ground: none in the pass, light ones in the forest, heavy ones on the open plain.
+  assert.equal(walkerFor(force('imperial-stormtroopers'),field('Thermopylae')),null);
+  assert.deepEqual([walkerFor(force('imperial-stormtroopers'),field('Endor forest moon')).name,walkerFor(force('imperial-stormtroopers'),field('Hoth')).name],['AT-ST walker','AT-AT walker']);
+  assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')),null);
+  const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
+  const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r))");
+  const seen=(a,b,fieldName)=>{
+    const out={};
+    for(const seed of [3,11,29]){
+      const rng=app.call('rngFrom',seed),army=startBattle([force(a),force(b)],teams,field(fieldName),rng);
+      const strike=army.strike;
+      const watched={...army,strike:(...args)=>{const v=strike(...args);const t=army.tactic();for(const k of Object.keys(t))if(t[k]&&k!=='side'&&k!=='doctrine')out[k+':'+t.side]=(out[k+':'+t.side]||0)+1;return v;}};
+      combat.resolveBrawlCombat(...teams,[80,80],rng,{army:watched});
+    }
+    return out;
+  };
+  const pass=seen('spartans-300-film','zergling-brood','Thermopylae');
+  assert.ok(pass['warded:1']>0,'the phalanx wards off blows aimed at it: '+JSON.stringify(pass));
+  assert.ok(pass['riposte:1']>0,'the phalanx cuts down attackers who strike it: '+JSON.stringify(pass));
+  assert.ok(!pass['warded:0']&&!pass['riposte:0'],'a swarm has no shield line');
+  const hoth=seen('imperial-stormtroopers','rebel-troopers','Hoth');
+  assert.ok(hoth['walker:0']>0&&!hoth['walker:1'],'walkers fire for the army that brings them: '+JSON.stringify(hoth));
+  assert.ok(hoth['flank:1']>0&&!hoth['flank:0'],'the rebels flank: '+JSON.stringify(hoth));
+  const narrow=seen('imperial-stormtroopers','rebel-troopers','Thermopylae');
+  assert.ok(!narrow['walker:0'],'no walkers in close quarters');
+  const riders=seen('rohirrim','raynors-raiders','Wakanda');
+  assert.ok(riders['charge:0']>0&&riders['volley:1']>0,'riders charge and a firing line volleys: '+JSON.stringify(riders));
+});
