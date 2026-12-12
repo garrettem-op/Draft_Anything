@@ -113,7 +113,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // PRs #749, #751, #752 and #754: 473 needs-review -> no, 73 needs-review -> yes, Cammy flight yes -> no (animated-series
  // pilot role is another continuity) and Son teleport yes -> open (the cited page does not name teleportation). 153 stay open.
  // 18294 -> 18293 on 2026-12-12: Black Panther stealth (Sambisa ambush, Civil War) reviewed to yes.
- assert.equal(load().summary.needsReview,18293);
+ // 18293 -> 18267 the same day: stealth sweep batch 1 reviewed 26 legacy-pool characters to yes (Action Movies is outside phase 1).
+ assert.equal(load().summary.needsReview,18267);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

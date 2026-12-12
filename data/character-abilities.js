@@ -5,6 +5,42 @@
    Evidence is deliberately NOT shown in the pre-submission picker, because Campaign
    is intended to test the player's knowledge. */
 const CHARACTER_ABILITY_RECORDS_CURATED = {
+  "games:Creeper": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "silent approach", "feat": "A creeper sneaks up on players quietly: it has no idle sound and no step sounds, so an unwary player usually only notices it when it starts hissing, right before it explodes.", "scene": "Minecraft: the creeper's silent approach", "source": "https://minecraft.wiki/w/Creeper", "continuity": "Minecraft", "limitation": "It hisses before it detonates, which gives it away", "audit": "2026-12"},
+  ],
+  "games:Lara Croft": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "camouflage / stealth takedowns", "feat": "In Shadow of the Tomb Raider (2018) she covers herself in mud as camouflage, hides in vine walls to ambush enemies, sneaks through tall grass to stay undetected, and uses Survival Instinct to check whether a stealth takedown would alert anyone nearby.", "scene": "Shadow of the Tomb Raider (2018): mud camouflage and vine-wall ambushes", "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Tomb_Raider", "continuity": "Tomb Raider (survivor trilogy, 2013–2018)", "audit": "2026-12"},
+  ],
+  "toons:Remy": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "hidden presence", "feat": "In Ratatouille (2007) he sneaks into Gusteau's kitchen to fix the soup, then cooks for weeks hidden under Linguini's toque, steering him like a marionette while Skinner never finds out.", "scene": "Ratatouille (2007): hidden under the toque in Gusteau's kitchen", "source": "https://en.wikipedia.org/wiki/Ratatouille_(film)", "continuity": "Pixar: Ratatouille (2007)", "audit": "2026-12"},
+  ],
+  "toons:Mulan": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Mulan (1998) she cuts her hair and takes her father's armor to enlist in his place disguised as a man, and passes as 'Fa Ping' through training camp. Her identity only comes out when her wound is bandaged after the mountain-pass battle.", "scene": "Mulan (1998): enlists disguised as Ping", "source": "https://en.wikipedia.org/wiki/Mulan_(1998_film)", "continuity": "Disney: Mulan (1998)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
+  ],
+  "dc:Plastic Man": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "shape-shifting infiltration", "stealthMode": "undercover", "feat": "Batman recruits Eel O'Brian to infiltrate Lex Luthor's Injustice League disguised as the Joker, and he pulls it off. He also shrinks and poses as one of the pockets on Batman's utility belt.", "scene": "JLA (comics): infiltrates the Injustice League as the Joker", "source": "https://en.wikipedia.org/wiki/Plastic_Man", "continuity": "DC mainline comics", "limitation": "Shape-shifting disguise, not invisibility", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
+  ],
+  "lotr:Faramir": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "concealed ambush", "feat": "In The Two Towers he leads the Rangers of Ithilien, camouflaged in green, in a guerrilla ambush on the Harad column from hiding, and they fall back to a concealed refuge.", "scene": "The Two Towers, Book IV ch. 4 'Of Herbs and Stewed Rabbit': the ambush in Ithilien", "source": "https://en.wikipedia.org/wiki/Faramir", "continuity": "The Lord of the Rings (1954–55)", "audit": "2026-12"},
+  ],
+  "starwars:Jyn Erso": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Rogue One she wears Imperial officer Kent Deezling's uniform to get into the Citadel complex on Scarif and reaches the data vault with Cassian Andor and K-2SO.", "scene": "Rogue One (2016): disguised infiltration of the Scarif Citadel", "source": "https://starwars.fandom.com/wiki/Jyn_Erso", "continuity": "Star Wars canon: Rogue One (2016)", "limitation": "Disguise; the team is discovered at the vault", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
+  ],
+  "mcu:Gambit": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "master thief / infiltration", "feat": "Raised by the patriarch of a Thieves Guild and described as a master professional thief, he later joins Storm, while powerless, to infiltrate the US President's Texas ranch.", "scene": "Marvel comics: Thieves Guild career; infiltration of the President's Texas ranch with Storm", "source": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)", "continuity": "Marvel Comics (Earth-616)", "audit": "2026-12"},
+  ],
+  "mcu:Peggy Carter": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "Disguised as a maid, she gets into Castle Kaufmann and frees Abraham Erskine. In Agent Carter she slips through the Arena Club planting listening devices, and she steals a key card to sneak into the Isodyne Energy lab.", "scene": "Agent Carter (2015–16): Castle Kaufmann maid disguise; Arena Club bugging; Isodyne lab", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Peggy_Carter", "continuity": "MCU: Agent Carter (2015–2016)", "audit": "2026-12"},
+  ],
+  "mcu:Zemo": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Captain America: Civil War (2016) he poses as Theo Broussard, the psychiatrist sent to evaluate the captured Bucky Barnes, and gets into the Joint Counter Terrorist Centre while Everett Ross watches him on camera.", "scene": "Captain America: Civil War (2016): impersonates psychiatrist Theo Broussard in Berlin", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Helmut_Zemo", "continuity": "MCU: Captain America: Civil War (2016)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
+  ],
+  "mcu:Okoye": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Black Panther (2018) she goes into Busan's Jagalchi Market casino in a disguise and wig to track Klaue. In Wakanda Forever (2022) she hides in Riri Williams' dorm bathroom at MIT and walks out unseen when Riri comes in.", "scene": "Black Panther (2018): undercover in the Busan casino; Black Panther: Wakanda Forever (2022): hidden in Riri's dorm", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Okoye", "continuity": "MCU: Black Panther (2018); Black Panther: Wakanda Forever (2022)", "limitation": "Disguise rather than moving unseen in Busan", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
+  ],
+  "mcu:Captain America": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "behind-the-lines infiltration", "feat": "In Captain America: The First Avenger he parachutes behind enemy lines, stows away in a HYDRA truck and knocks out the guards inside, then gets into Schmidt's Austrian fortress without raising the alarm and frees the captured 107th.", "scene": "Captain America: The First Avenger (2011): solo rescue of the 107th from the HYDRA facility", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Steve_Rogers", "continuity": "MCU: Captain America: The First Avenger (2011)", "audit": "2026-12"},
+  ],
   "starwars:Captain Rex": [
     {tag:"tech", tags:["gadgets"], kind:"customized clone armor and DC-17 blaster pistols", feat:"Rex personally integrates Phase II sections into the Phase I clone trooper armor he relies on in combat.", source:"https://www.starwars.com/news/cosplay-command-center-clone-wars", continuity:"Star Wars: The Clone Wars"},
   ],
@@ -138,6 +174,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"giants", kind:"documented-feat", feat:"After his transformation in The Incredible Hulk (2008), Blonsky's body is larger than Hulk's, with his spine protruding from his back. That puts him above the Hulk, who is already tagged giants.", source:"https://marvelcinematicuniverse.fandom.com/wiki/Abomination", continuity:"MCU: The Incredible Hulk (2008)", audit:"2026-11"},
   ],
   "mcu:Ant-Man": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "shrinking infiltration", "feat": "In Ant-Man (2015) he shrinks to break into the Avengers facility, counting on his size to keep him undetected; Falcon only spots him by zooming in with his goggles. In the Pym Technologies heist he gets into the hermetically sealed chamber that holds the Yellowjacket suit.", "scene": "Ant-Man (2015): Avengers facility break-in and the Pym Technologies heist", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man", "continuity": "MCU: Ant-Man (2015)", "limitation": "Shrinking hides him, but Falcon still spots him with goggle zoom", "audit": "2026-12"},
     {tag:"tech", kind:"powered suit", feat:"Scott Lang wears Hank Pym's Ant-Man Suit: Pym Particles for shrinking, a protective helmet, and an EMP communication device in the helmet that mimics pheromones so he can command ants.", source:"https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man_Suit", continuity:"MCU: Ant-Man (2015) onward", audit:"2026-11"},
   ],
   "mcu:Black Widow": [
@@ -190,6 +227,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"tech", kind:"documented-feat", feat:"A normal human whose power comes from his technology: in Ant-Man and the Wasp: Quantumania his suit boosts his strength and fires concussive energy blasts, and he needs his ship's power core repaired to escape the Quantum Realm.", source:"https://www.comicbasics.com/does-kang-have-any-powers-or-only-future-tech-explained/", continuity:"MCU: Ant-Man and the Wasp: Quantumania (2023)", limitation:"Suit/ship technology", audit:"2026-11"},
   ],
   "mcu:Killmonger": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Black Panther (2018) he goes undercover as a visitor at the Museum of Great Britain to ask about the African masks while his crew poisons the curator and hacks the security cameras, then walks out with the vibranium axe.", "scene": "Black Panther (2018): Museum of Great Britain heist", "source": "https://marvelcinematicuniverse.fandom.com/wiki/Erik_Killmonger", "continuity": "MCU: Black Panther (2018)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {tag:"tech", kind:"documented-feat", feat:"Wears the golden Wakandan nanotech Panther Habit stored in a necklace; its vibranium absorbs kinetic energy and releases it as a pulse that throws back the Dora Milaje, until the maglev's sonic stabilizers disrupt it in the final fight.", source:"https://marvelcinematicuniverse.fandom.com/wiki/Erik_Killmonger", continuity:"MCU: Black Panther (2018)", limitation:"Only while wearing the Panther Habit", audit:"2026-11"},
   ],
   "mcu:Mantis": [
@@ -408,6 +446,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"ice", kind:"documented-feat", feat:"Alduin knows the Frost Breath shout.", source:"https://en.uesp.net/wiki/Skyrim:Alduin", continuity:"The Elder Scrolls V: Skyrim", audit:"2026-11"},
   ],
   "games:Aloy": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "hunting stealth", "feat": "In Horizon Zero Dawn (2017) she hides in tall foliage to ambush machines and humans, distracts enemies by throwing rocks or whistling, and lands silent stealth takedowns; Guerrilla designed the stealth to feel like a hunt.", "scene": "Horizon Zero Dawn (2017): tall-grass stealth hunting", "source": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn", "continuity": "Horizon Zero Dawn (2017)", "audit": "2026-12"},
     {tag:"tech", kind:"documented-feat", feat:"She relies on her Focus device and gains the ability to override machines after modifying her spear.", source:"https://horizon.fandom.com/wiki/Aloy", continuity:"Horizon Zero Dawn; Horizon Forbidden West", limitation:"Device-based", audit:"2026-11"},
     {tag:"flight", kind:"mount", feat:"After repairing the override she rides a Sunwing machine into the air.", source:"https://horizon.fandom.com/wiki/Aloy", continuity:"Horizon Forbidden West", audit:"2026-11"},
   ],
@@ -1157,6 +1196,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"tech", kind:"droid", feat:"Protocol droid fluent in over seven million forms of communication; serves as interpreter on Hoth and at Jabba's palace.", source:"https://www.starwars.com/databank/c-3po", continuity:"Original/sequel trilogies", audit:"2026-11"},
   ],
   "starwars:Cad Bane": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "feat": "In The Clone Wars ('Holocron Heist') he slips into the Jedi Temple through an opening Todo 360 cuts in the energy shield. He waits in the shadows until the Jedi follow Todo away, then walks into the Holocron vault unopposed.", "scene": "Star Wars: The Clone Wars S2E1 'Holocron Heist' (2009)", "source": "https://starwars.fandom.com/wiki/Cad_Bane", "continuity": "Star Wars canon: The Clone Wars (2009)", "audit": "2026-12"},
     {tag:"flight", kind:"self-flight (rocket boots) / pilot", feat:"Uses rocket boots to reach an overhang near the Jedi Temple roof during the holocron heist and to save himself after Fennec kicks him off a building; pilots his starfighter Xanadu Blood.", source:"https://starwars.fandom.com/wiki/Cad_Bane", continuity:"The Clone Wars 'Holocron Heist'; The Bad Batch 'Bounty Lost'", limitation:"Rocket boots are short boosts, not sustained flight", audit:"2026-11"},
     {tag:"tech", kind:"gadgets", feat:"Electro gauntlets with flamethrowers, stunners and remote ship controls, breathing tubes that defeat Force chokes, rocket boots, hypnogazer and knockout gas.", source:"https://starwars.fandom.com/wiki/Cad_Bane", continuity:"The Clone Wars; The Bad Batch; The Book of Boba Fett", audit:"2026-11"},
   ],
@@ -1226,6 +1266,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"aquatic", kind:"amphibious", feat:"Lives comfortably on land and underwater; leads Qui-Gon and Obi-Wan to the underwater city Otoh Gunga and through Naboo's watery core by bongo; flees underwater on Rodia.", source:"https://starwars.fandom.com/wiki/Jar_Jar_Binks", continuity:"The Phantom Menace (1999); The Clone Wars 'Bombad Jedi'", audit:"2026-11"},
   ],
   "starwars:K-2SO": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Rogue One the reprogrammed Imperial droid guides Jyn and Cassian through the Scarif complex with a map pulled from a lone KX droid, knocks out the vault technician, takes over the vault computer, and sends stormtroopers chasing fake 'rebels'.", "scene": "Rogue One (2016): Scarif Citadel infiltration", "source": "https://starwars.fandom.com/wiki/Jyn_Erso", "continuity": "Star Wars canon: Rogue One (2016)", "limitation": "Undercover as an Imperial droid, not moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {tag:"tech", kind:"droid", feat:"Reprogrammed Imperial KX-series security droid serving the Rebel Alliance.", source:"https://starwars.fandom.com/wiki/K-2SO", continuity:"Rogue One (2016); Andor", audit:"2026-11"},
     {tag:"flight", kind:"pilot", feat:"Helps Cassian fly the U-wing to Eadu and pilots the stolen Imperial cargo shuttle to Scarif with Bodhi Rook.", source:"https://starwars.fandom.com/wiki/K-2SO", continuity:"Rogue One (2016)", audit:"2026-11"},
   ],
@@ -1241,6 +1282,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"psychic", kind:"telekinesis / mind probe", feat:"In the Supremacy throne room he uses the Force to turn and ignite the lightsaber beside Snoke, killing him; on Starkiller Base he struggles telekinetically with Rey over the Skywalker lightsaber.", source:"https://starwars.fandom.com/wiki/Telekinesis", continuity:"The Force Awakens (2015); The Last Jedi (2017)", audit:"2026-11"},
   ],
   "starwars:Leia Organa": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Return of the Jedi she disguises herself as the bounty hunter Boushh and gets into Jabba's palace with Chewbacca as her 'prisoner', then frees Han from carbonite.", "scene": "Return of the Jedi (1983): the Boushh disguise in Jabba's palace", "source": "https://starwars.fandom.com/wiki/Leia_Organa", "continuity": "Star Wars canon: Return of the Jedi (1983)", "limitation": "Undercover identity; Jabba discovers her after the rescue", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {tag:"psychic", kind:"telekinesis (self)", feat:"Blown into space when the Raddus bridge is destroyed, she uses the Force to pull herself back to the cruiser.", source:"https://starwars.com/news/from-a-certain-point-of-view-what-is-the-best-scene-in-star-wars-the-last-jedi", continuity:"The Last Jedi (2017)", audit:"2026-11"},
     {tag:"flight", kind:"self-flight (Force levitation)", feat:"After the Raddus bridge is destroyed she drifts in space and uses the Force to move herself back to the cruiser.", source:"https://starwars.com/news/from-a-certain-point-of-view-what-is-the-best-scene-in-star-wars-the-last-jedi", continuity:"The Last Jedi (2017)", limitation:"One instance, in zero gravity", audit:"2026-11"},
   ],
@@ -1276,6 +1318,7 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
     {tag:"electric", kind:"Force lightning", feat:"On Pasaana she accidentally unleashes Force lightning that destroys a First Order transport; on Exegol she turns Sidious's lightning back on him.", source:"https://starwars.fandom.com/wiki/Force_lightning", continuity:"The Rise of Skywalker (2019)", audit:"2026-11"},
   ],
   "starwars:Sabine Wren": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "feat": "In Star Wars Rebels she and Chopper hack past the security door to get into the Lothal Imperial Academy and plant charges on a weapons cache. The crew also sneaks into the Lothal Capitol Building through the sewers.", "scene": "Star Wars Rebels (2014–18): Imperial Academy sabotage; sewer route into the Capitol Building", "source": "https://starwars.fandom.com/wiki/Sabine_Wren", "continuity": "Star Wars canon: Star Wars Rebels", "limitation": "A guard raises the alarm at the Academy", "audit": "2026-12"},
     {tag:"tech", kind:"explosives / gadgets", feat:"Weapons/explosives specialist known for her bomb-making and custom Mandalorian armor; uses her explosives repeatedly against the Empire.", source:"https://www.starwars.com/databank/sabine-wren", continuity:"Star Wars Rebels; Ahsoka", audit:"2026-11"},
     {tag:"flight", kind:"pilot", feat:"Takes the helm of the Ghost during the asteroid refinery raid and flies the Phantom to Chopper Base; flies a shuttle through Yarma's atmosphere.", source:"https://starwars.fandom.com/wiki/Sabine_Wren", continuity:"Star Wars Rebels", audit:"2026-11"},
     {tag:"psychic", kind:"telekinesis", feat:"Uses her connection to the Force to call her lightsaber to her hand despite having no natural Force aptitude.", source:"https://www.starwars.com/databank/sabine-wren", continuity:"Ahsoka (2023)", limitation:"Weak, late-trained Force ability", audit:"2026-11"},
@@ -1497,6 +1540,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "ice", "tags": ["ice-weapon"], "kind": "ice-weapon", "feat": "His freeze gun encases targets in ice.", "source": "https://en.wikipedia.org/wiki/Mr._Freeze", "continuity": "DC mainline comics", "limitation": "Weapon-dependent", "audit": "2026-11-r2"},
   ],
   "dc:Clayface": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "shape-shifting impersonation", "stealthMode": "undercover", "feat": "Matt Hagen poses as wealthy Gotham civilians to scout his crimes, and Nightwing and Red Hood find Preston Payne impersonating Red Hood and Batman.", "scene": "DC comics: Hagen's society impersonations; Payne impersonates Red Hood and Batman", "source": "https://en.wikipedia.org/wiki/Clayface", "continuity": "DC mainline comics", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {"tag": "healing", "tags": ["self-regeneration"], "kind": "self-regeneration", "feat": "Reforms his living-clay body after damage.", "source": "https://en.wikipedia.org/wiki/Clayface", "continuity": "DC mainline comics", "audit": "2026-11-r2"},
   ],
   "dc:Killer Croc": [
@@ -1652,6 +1696,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "giants", "tags": ["giant-sized"], "kind": "giant-sized", "feat": "Comes forth to duel Fingolfin like a tower, iron-crowned (Silm. ch. 18).", "source": "https://lotr.fandom.com/wiki/Morgoth", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
   ],
   "lotr:Ungoliant": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "concealing darkness", "feat": "In The Silmarillion she shrouds herself and Melkor in impenetrable darkness so they evade the Valar as they come to the Two Trees, which she then drains.", "scene": "The Silmarillion, ch. 8 'Of the Darkening of Valinor'", "source": "https://en.wikipedia.org/wiki/Ungoliant", "continuity": "The Silmarillion (1977)", "audit": "2026-12"},
     {"tag": "giants", "tags": ["size-change"], "kind": "size-change", "feat": "Swells to a vast shape after draining the Two Trees (Silm. ch. 9).", "source": "https://lotr.fandom.com/wiki/Ungoliant", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
   ],
   "lotr:Finrod Felagund": [
@@ -1664,6 +1709,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Borne up by Ulmo in the form of a great white bird, she flies to Eärendil's ship (Silm. ch. 24).", "source": "https://lotr.fandom.com/wiki/Elwing", "continuity": "The Silmarillion", "limitation": "A form given by Ulmo", "audit": "2026-11-r2"},
   ],
   "lotr:Lúthien Tinúviel": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "disguise / infiltration", "feat": "In The Silmarillion she disguises herself as Sauron's vampire Thuringwethil to enter Angband, then sends Morgoth and his whole court into a deep sleep so the Silmaril can be cut from his crown.", "scene": "The Silmarillion, ch. 19 'Of Beren and Lúthien': the infiltration of Angband", "source": "https://en.wikipedia.org/wiki/Beren", "continuity": "The Silmarillion (1977)", "audit": "2026-12"},
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Sang Morgoth and his court to sleep in Angband (Silm. ch. 19).", "source": "https://lotr.fandom.com/wiki/Lúthien", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
     {"tag": "healing", "tags": ["heals-others"], "kind": "heals-others", "feat": "Healed Beren of Curufin's arrow wound (Silm. ch. 19).", "source": "https://lotr.fandom.com/wiki/Lúthien", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
   ],
@@ -1741,6 +1787,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "teleport", "tags": ["self-teleport", "teleports-others"], "kind": "self-teleport", "feat": "Apparates from Malfoy Manor to Shell Cottage carrying Griphook (DH ch. 23).", "source": "https://harrypotter.fandom.com/wiki/Harry_Potter", "continuity": "Harry Potter novels", "limitation": "From age 17", "audit": "2026-11-r2"},
   ],
   "harrypotter:Hermione Granger": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Deathly Hallows she drinks Polyjuice Potion to pass as Ministry official Mafalda Hopkirk and infiltrate the Ministry of Magic, then uses it again to pose as Bellatrix Lestrange and get into Gringotts.", "scene": "Harry Potter and the Deathly Hallows (2007): Ministry infiltration; Gringotts break-in", "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger", "continuity": "Harry Potter books and films", "limitation": "Polyjuice disguise; at Gringotts she is judged 'too polite' for Bellatrix", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Brewed Polyjuice Potion in her second year (CoS ch. 10–12) and masters spells across every subject.", "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger", "continuity": "Harry Potter novels", "audit": "2026-11-r2"},
     {"tag": "fire", "tags": ["fire-control"], "kind": "fire-control", "feat": "Conjures portable bluebell flames, setting Snape's robes alight (PS ch. 11) and burning back Devil's Snare (PS ch. 16).", "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger", "continuity": "Harry Potter novels", "audit": "2026-11-r2"},
     {"tag": "teleport", "tags": ["self-teleport", "teleports-others"], "kind": "self-teleport", "feat": "Apparates Harry and Ron from the wedding to Tottenham Court Road (DH ch. 9).", "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger", "continuity": "Harry Potter novels", "limitation": "From age 17", "audit": "2026-11-r2"},
@@ -1867,6 +1914,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "flight", "tags": ["powered-flight"], "kind": "powered-flight", "feat": "Flies a broom with Mundungus Fletcher in the Battle of the Seven Potters (DH ch. 4–5).", "source": "https://harrypotter.fandom.com/wiki/Alastor_Moody", "continuity": "Harry Potter novels", "limitation": "Broom-dependent", "audit": "2026-11-r2"},
   ],
   "harrypotter:Nymphadora Tonks": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "disguise / covert operative", "stealthMode": "undercover", "feat": "Her Metamorphmagus disguises were 'invaluable for espionage': she works as an Order of the Phoenix covert operative inside the Ministry, and she disguises herself as an old woman to escort Harry to King's Cross.", "scene": "Harry Potter and the Order of the Phoenix (2003): Order covert work and disguised escort", "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks", "continuity": "Harry Potter books and films", "limitation": "Shape-shifting disguise, not invisibility", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Metamorphmagus Auror who duels Death Eaters (OotP ch. 35).", "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks", "continuity": "Harry Potter novels", "audit": "2026-11-r2"},
     {"tag": "flight", "tags": ["powered-flight"], "kind": "powered-flight", "feat": "Flies Ron to safety on a broom in the Battle of the Seven Potters (DH ch. 4–5).", "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks", "continuity": "Harry Potter novels", "limitation": "Broom-dependent", "audit": "2026-11-r2"},
   ],
@@ -1874,6 +1922,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Drives off Dementors in Hogsmeade with his goat Patronus (DH ch. 28).", "source": "https://harrypotter.fandom.com/wiki/Aberforth_Dumbledore", "continuity": "Harry Potter novels", "audit": "2026-11-r2"},
   ],
   "harrypotter:Gellert Grindelwald": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Fantastic Beasts and Where to Find Them he infiltrates MACUSA by taking on the identity of Percival Graves, the President's right-hand man, and mimics his personality and American accent well enough that Seraphina Picquery never suspects him.", "scene": "Fantastic Beasts and Where to Find Them (2016): poses as Percival Graves", "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald", "continuity": "Wizarding World: Fantastic Beasts (2016)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"},
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Ruled MACUSA in disguise as Percival Graves (FB1).", "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald", "continuity": "Fantastic Beasts films", "audit": "2026-11-r2"},
     {"tag": "fire", "tags": ["fire-control"], "kind": "fire-control", "feat": "Rings his Paris rally with blue fire that consumes disloyal Aurors (CoG).", "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald", "continuity": "The Crimes of Grindelwald (2018)", "limitation": "Film continuity", "audit": "2026-11-r2"},
     {"tag": "teleport", "tags": ["self-teleport"], "kind": "self-teleport", "feat": "Apparates as Percival Graves in New York (FB1).", "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald", "continuity": "Fantastic Beasts and Where to Find Them (2016)", "limitation": "Film continuity", "audit": "2026-11-r2"},
@@ -3160,6 +3209,7 @@ const CHARACTER_ABILITY_RECORDS_XMEN = {
     }
   ],
   "mcu:Nightcrawler": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "shadow camouflage", "feat": "His indigo fur lets him become nearly invisible in shadows; Wikipedia lists 'camouflage in shadows' among his abilities. In X2 (2003) he teleports into the White House and attacks the President.", "scene": "X2 (2003): White House attack; Marvel comics: shadow camouflage", "source": "https://en.wikipedia.org/wiki/Nightcrawler_(character)", "sceneSource": "https://en.wikipedia.org/wiki/X2_(film)", "continuity": "Marvel Comics (Earth-616); X2 (2003)", "limitation": "Shadow camouflage only works in darkness", "audit": "2026-12"},
     {
       "tag": "teleport",
       "tags": [
@@ -3662,7 +3712,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   }),
   mcu: Object.freeze({
     "Iron Man": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
-    "Captain America": [],
+    "Captain America": ["stealth", "infiltration"],
     "Thor": ["flight", "powered-flight", "electric", "electric-control", "teleport", "self-teleport", "portals", "teleports-others"],
     "Hulk": ["healing", "self-regeneration", "giants", "giant-sized"],
     "Bruce Banner": [],
@@ -3676,7 +3726,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Captain Marvel": ["flight", "natural-flight", "teleport", "self-teleport"],
     "Scarlet Witch": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
     "Vision": ["flight", "natural-flight", "tech", "robot-or-ai"],
-    "Ant-Man": ["tech", "powered-armor", "gadgets", "giants", "size-change"],
+    "Ant-Man": ["tech", "powered-armor", "gadgets", "stealth", "infiltration", "giants", "size-change"],
     "The Wasp": ["flight", "powered-flight", "tech", "powered-armor", "gadgets", "inventor"],
     "Janet van Dyne": ["flight", "powered-flight", "tech", "powered-armor", "inventor", "healing", "heals-others"],
     "Hank Pym": ["tech", "inventor"],
@@ -3697,12 +3747,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Cosmo the Spacedog": ["psychic", "telepathy", "telekinesis"],
     "Adam Warlock": ["flight", "natural-flight"],
     "Taserface": [],
-    "Okoye": [],
+    "Okoye": ["stealth", "infiltration"],
     "Ayo": [],
     "Shuri": ["tech", "inventor"],
     "M'Baku": [],
     "Nakia": ["stealth", "infiltration"],
-    "Killmonger": ["tech", "powered-armor"],
+    "Killmonger": ["tech", "powered-armor", "stealth", "infiltration"],
     "Namor": ["flight", "natural-flight", "aquatic", "water-breathing", "swimmer"],
     "Attuma": ["aquatic", "water-breathing", "swimmer"],
     "Ironheart": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
@@ -3747,13 +3797,13 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Red Guardian": [],
     "Taskmaster": [],
     "John Walker": [],
-    "Zemo": [],
+    "Zemo": ["stealth", "infiltration"],
     "Sharon Carter": ["stealth", "infiltration"],
     "Agatha Harkness": ["magic", "spellcaster"],
     "Nick Fury": ["stealth", "infiltration"],
     "Maria Hill": [],
     "Phil Coulson": [],
-    "Peggy Carter": [],
+    "Peggy Carter": ["stealth", "infiltration"],
     "Jimmy Woo": [],
     "Darcy Lewis": [],
     "Ghost": ["tech", "powered-armor", "stealth", "invisibility", "infiltration"],
@@ -3816,8 +3866,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Storm": ["flight", "natural-flight", "ice", "ice-control", "electric", "electric-control"],
     "Rogue": ["flight", "natural-flight"],
     "Beast": [],
-    "Nightcrawler": ["teleport", "self-teleport", "teleports-others"],
-    "Gambit": [],
+    "Nightcrawler": ["stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
+    "Gambit": ["stealth", "infiltration"],
     "Kitty Pryde": [],
     "Magneto": ["flight", "natural-flight", "electric", "electric-control"],
     "Mystique": ["stealth", "infiltration", "healing", "self-regeneration"],
@@ -3854,7 +3904,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pluto": [],
     "Hercules": ["flight", "mount"],
     "Phil": [],
-    "Mulan": [],
+    "Mulan": ["stealth", "infiltration"],
     "Simba": [],
     "Baloo": [],
     "Tarzan": [],
@@ -3904,7 +3954,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sulley": [],
     "Mike Wazowski": [],
     "Lightning McQueen": [],
-    "Remy": [],
+    "Remy": ["stealth", "infiltration"],
     "WALL-E": ["flight", "powered-flight", "tech", "robot-or-ai"],
     "Shrek": [],
     "Donkey": [],
@@ -4112,14 +4162,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sully": [],
     "Joel Miller": [],
     "Ellie": [],
-    "Aloy": ["flight", "mount", "tech", "gadgets"],
+    "Aloy": ["flight", "mount", "tech", "gadgets", "stealth", "infiltration"],
     "Ratchet": ["flight", "pilot", "tech", "gadgets", "inventor"],
     "Clank": ["tech", "robot-or-ai"],
     "Sly Cooper": ["stealth", "invisibility", "infiltration"],
     "Crash Bandicoot": [],
     "Dr. Neo Cortex": ["flight", "powered-flight", "tech", "gadgets", "inventor"],
     "Spyro": ["flight", "glide", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Lara Croft": [],
+    "Lara Croft": ["stealth", "infiltration"],
     "Solid Snake": ["stealth", "infiltration"],
     "Big Boss": ["stealth", "infiltration"],
     "Raiden": ["tech", "cyborg", "stealth", "infiltration"],
@@ -4170,7 +4220,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Albert Wesker": ["healing", "self-regeneration"],
     "Pyramid Head": [],
     "Steve": ["flight", "glide"],
-    "Creeper": [],
+    "Creeper": ["stealth", "infiltration"],
     "Calamity Ganon": ["magic", "spellcaster", "giants", "giant-sized"],
     "Isabelle": [],
     "Tom Nook": [],
@@ -4376,7 +4426,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Grogu": ["psychic", "telekinesis", "healing", "heals-others"],
     "Rey": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control", "healing", "heals-others"],
     "Kylo Ren": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "healing", "heals-others"],
-    "Leia Organa": ["flight", "natural-flight", "psychic", "telekinesis"],
+    "Leia Organa": ["flight", "natural-flight", "psychic", "telekinesis", "stealth", "infiltration"],
     "Padmé Amidala": [],
     "Darth Vader": ["flight", "pilot", "psychic", "telekinesis", "tech", "cyborg"],
     "Emperor Palpatine": ["psychic", "telekinesis", "electric", "electric-control"],
@@ -4396,14 +4446,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Admiral Ackbar": ["aquatic", "water-breathing", "swimmer"],
     "Mon Mothma": [],
     "Bail Organa": [],
-    "Jyn Erso": [],
+    "Jyn Erso": ["stealth", "infiltration"],
     "Cassian Andor": ["flight", "pilot", "stealth", "infiltration"],
-    "K-2SO": ["flight", "pilot", "tech", "robot-or-ai"],
+    "K-2SO": ["flight", "pilot", "tech", "robot-or-ai", "stealth", "infiltration"],
     "Chirrut Îmwe": [],
     "Baze Malbus": [],
     "Saw Gerrera": [],
     "Hera Syndulla": ["flight", "pilot"],
-    "Sabine Wren": ["flight", "pilot", "psychic", "telekinesis", "tech", "gadgets"],
+    "Sabine Wren": ["flight", "pilot", "psychic", "telekinesis", "tech", "gadgets", "stealth", "infiltration"],
     "Zeb Orrelios": [],
     "Chopper": ["tech", "robot-or-ai"],
     "Poe Dameron": ["flight", "pilot"],
@@ -4430,7 +4480,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Jango Fett": ["flight", "powered-flight", "pilot", "fire", "fire-weapon", "tech", "gadgets"],
     "The Mandalorian": ["flight", "powered-flight", "pilot", "fire", "fire-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Bo-Katan Kryze": ["flight", "powered-flight", "tech", "gadgets"],
-    "Cad Bane": ["flight", "powered-flight", "pilot", "tech", "gadgets"],
+    "Cad Bane": ["flight", "powered-flight", "pilot", "tech", "gadgets", "stealth", "infiltration"],
     "Fennec Shand": ["stealth", "infiltration"],
     "Aurra Sing": [],
     "Bossk": [],
@@ -4493,7 +4543,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Swamp Thing": ["teleport", "self-teleport", "healing", "self-regeneration"],
     "The Atom (Ray Palmer)": ["tech", "gadgets", "inventor"],
     "Firestorm": ["flight", "natural-flight", "fire", "fire-control"],
-    "Plastic Man": [],
+    "Plastic Man": ["stealth", "infiltration"],
     "Mister Miracle": ["flight", "powered-flight", "tech", "gadgets", "teleport", "portals"],
     "Big Barda": ["teleport", "portals"],
     "Booster Gold": ["flight", "powered-flight", "tech", "powered-armor"],
@@ -4548,7 +4598,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Ra's al Ghul": [],
     "Talia al Ghul": ["stealth", "infiltration"],
     "Scarecrow": [],
-    "Clayface": ["healing", "self-regeneration"],
+    "Clayface": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Killer Croc": ["aquatic", "swimmer", "healing", "self-regeneration"],
     "Two-Face": [],
     "Deadshot": [],
@@ -4587,7 +4637,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Radagast": ["magic", "spellcaster"],
     "Aragorn": ["healing", "heals-others"],
     "Boromir": [],
-    "Faramir": [],
+    "Faramir": ["stealth", "infiltration"],
     "Denethor II": [],
     "Arwen Undómiel": [],
     "Elrond": ["magic", "magic-item", "healing", "heals-others"],
@@ -4633,7 +4683,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Gorbag": [],
     "Troll Chieftain": [],
     "Morgoth (Melkor)": ["magic", "spellcaster", "fire", "fire-control", "giants", "giant-sized"],
-    "Ungoliant": ["giants", "size-change"],
+    "Ungoliant": ["stealth", "infiltration", "giants", "size-change"],
     "Fëanor": [],
     "Fingolfin": [],
     "Finwë": [],
@@ -4653,7 +4703,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Eärendil": ["flight", "pilot"],
     "Elwing": ["flight", "natural-flight"],
     "Dior Eluchíl": [],
-    "Lúthien Tinúviel": ["magic", "spellcaster", "healing", "heals-others"],
+    "Lúthien Tinúviel": ["magic", "spellcaster", "stealth", "infiltration", "healing", "heals-others"],
     "Beren Erchamion": [],
     "Húrin Thalion": [],
     "Túrin Turambar": [],
@@ -4694,7 +4744,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   }),
   harrypotter: Object.freeze({
     "Harry Potter": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
-    "Hermione Granger": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "teleports-others"],
+    "Hermione Granger": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
     "Ron Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Albus Dumbledore": ["magic", "spellcaster", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
     "Lord Voldemort": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "teleport", "self-teleport", "teleports-others"],
@@ -4726,9 +4776,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Dolores Umbridge": ["magic", "spellcaster"],
     "Kingsley Shacklebolt": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
     "Alastor Moody": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Nymphadora Tonks": ["flight", "powered-flight", "magic", "spellcaster"],
+    "Nymphadora Tonks": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration"],
     "Aberforth Dumbledore": ["magic", "spellcaster"],
-    "Gellert Grindelwald": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport"],
+    "Gellert Grindelwald": ["magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport"],
     "Newt Scamander": ["magic", "spellcaster", "teleport", "self-teleport", "teleports-others"],
     "Tina Goldstein": ["magic", "spellcaster", "teleport", "teleports-others"],
     "Queenie Goldstein": ["magic", "spellcaster", "psychic", "telepathy"],
@@ -4807,6 +4857,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
   'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
   'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
+  'actionmovies:Dutch Schaefer': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "thermal camouflage", "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.", "scene": "Predator (1987): the mud-camouflage ambush", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Mud only hides his heat signature from thermal vision", "audit": "2026-12"})]),
+  'actionmovies:John Rambo': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "wilderness evasion / ambush", "feat": "In First Blood (1982) he slips the police manhunt into the mountains, uses bushcraft traps to take down the pursuing officers one by one, gets close enough to hold Teasle at knifepoint, and then disappears deeper into the woods.", "scene": "First Blood (1982): the forest manhunt", "source": "https://en.wikipedia.org/wiki/First_Blood", "continuity": "Rambo: First Blood (1982)", "audit": "2026-12"})]),
+  'actionmovies:Lee': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "night infiltration", "feat": "In Enter the Dragon (1973) he sneaks out at night to search Han's island, finds the hidden entrance to the underground drug base, and gets away before the guards can identify him.", "scene": "Enter the Dragon (1973): first night infiltration of Han's base", "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon", "continuity": "Enter the Dragon (1973)", "limitation": "On his second infiltration the alarms catch him", "audit": "2026-12"})]),
+  'actionmovies:Jen Yu': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "masked theft", "feat": "In Crouching Tiger, Hidden Dragon (2000) she sneaks into Sir Te's estate at night as a masked thief, steals the Green Destiny, and escapes Shu Lien across the rooftops.", "scene": "Crouching Tiger, Hidden Dragon (2000): night theft of the Green Destiny", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "audit": "2026-12"})]),
+  'actionmovies:Jade Fox': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Crouching Tiger, Hidden Dragon (2000), while wanted for murder, she has hidden for years inside Governor Yu's compound by posing as Jen's governess.", "scene": "Crouching Tiger, Hidden Dragon (2000): hiding as the governess", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
+  'actionmovies:T-1000': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "shape-shifting impersonation", "stealthMode": "undercover", "feat": "In Terminator 2 (1991) the liquid-metal T-1000 passes as a police officer, imitates a Pescadero State Hospital guard, and takes on Sarah Connor's appearance and voice to lure John out.", "scene": "Terminator 2: Judgment Day (1991): police disguise, hospital guard, Sarah impersonation", "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day", "continuity": "Terminator 2: Judgment Day (1991)", "limitation": "Mimicry, not invisibility", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
 });
 function characterAbilityEvidence(candidate, tag) {
   if (!candidate || !candidate.pool || !candidate.n) return null;
@@ -4838,7 +4894,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
-  'autoassembly.org.uk':'community', 'dcuguide.com':'community',
+  'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'harrypotterstats.com':'community', 'comics.org':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
   'silmarillionwritersguild.org':'community', 'vimeo.com':'community',

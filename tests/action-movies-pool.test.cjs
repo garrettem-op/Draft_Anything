@@ -100,8 +100,9 @@ test('Campaign traits: women, kids and No Powers Allowed are gated by film-scope
 
 test('Ghost Protocol: the Jungle Hunter Predator\'s cloaking device is a sourced stealth feat', ()=>{
   const h=harness();
-  assert.equal(h.allowed('Jungle Hunter Predator','stealth'),true);
-  assert.equal(h.allowed('Dutch Schaefer','stealth'),false,'Unrelated eligibility must not change');
+  for(const n of ['Jungle Hunter Predator','Dutch Schaefer','John Rambo','Lee','Jen Yu','Jade Fox','T-1000'])
+    assert.equal(h.allowed(n,'stealth'),true,n+' stealth');
+  assert.equal(h.allowed('Hector','stealth'),false,'Unrelated eligibility must not change');
   assert.equal(h.paid(),0);
 });
 
