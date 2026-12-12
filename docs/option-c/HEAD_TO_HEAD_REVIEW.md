@@ -18,7 +18,7 @@ The research records list notable results: who a character fought and whether th
 - **Documented duels** (rule 10): 29 pairs, each citing the records, calibrated to a band.
 
 ## Why the rest are left as they are
-A notable result is evidence about a fight only when the fight was a fair one-on-one. The 96 that remain are listed below with their reason. Fixed entries still appear here when they fall under the audit's flat thresholds while sitting inside their own calibrated band (for example, Lúthien enchanting Morgoth is set to 20 to 40%).
+A notable result is evidence about a fight only when the fight was a fair one-on-one. The 97 that remain (Knull added 2026-12-12) are listed below with their reason. Fixed entries still appear here when they fall under the audit's flat thresholds while sitting inside their own calibrated band (for example, Lúthien enchanting Morgoth is set to 20 to 40%).
 
 ## Fixed by a documented duel (rule 10) (6)
 | Character | Result | Opponent | Reason |
@@ -112,7 +112,7 @@ A notable result is evidence about a fight only when the fight was a fair one-on
 | Ursula | win | King Triton | A contract trick, not a fight. |
 | War Machine | loss | Whiplash | His suit was hacked remotely by Vanko. |
 
-## One-off device, setting or condition (20)
+## One-off device, setting or condition (21)
 | Character | Result | Opponent | Reason |
 | --- | --- | --- | --- |
 | Batman | win | Superman | Kryptonite and prepared hazards after time to plan. |
@@ -120,6 +120,7 @@ A notable result is evidence about a fight only when the fight was a fair one-on
 | Captain Cold | win | The Flash (Barry Allen) | An inertia field from one continuity. |
 | Grand Admiral Thrawn | win | Hera Syndulla | A fleet bombardment, not a duel. |
 | Invisible Woman | win | Doctor Doom | A force field expanded inside his armour. |
+| Knull | loss | Silver Surfer | The Surfer spent the last of his Power Cosmic to conjure a star (Silver Surfer: Black #5); Knull recovered and resumed his conquest. |
 | Lily Potter | win | Lord Voldemort | A mother's sacrifice, not a duel. |
 | Namor | loss | Shuri | Trapped in a heated ship and dried out. |
 | Poison Ivy | win | Superman | Purpose-made Kryptonian-plant spores. |

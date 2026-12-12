@@ -1,0 +1,381 @@
+{
+ "batchId": "Claude manual-research batch mcu-knull-20261212 (Knull and the King in All)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-12",
+ "method": "Wikipedia (Knull, Queen in Black, Venom: The Last Dance), the Marvel Wiki and Comic Vine pages for Knull, the Spider-Man Films Wiki film page, Marvel.com, Screen Rant and AIPT/Crawl Space issue reviews opened during research. Each feat names its issue and depiction; claims the pages did not support were left out.",
+ "characters": [
+  {
+   "id": "mcu:Knull",
+   "continuity": "Marvel Comics Earth-616 (Venom 2018 series, Silver Surfer: Black, King in Black, Knull 2026, Queen in Black 2026)",
+   "summary": "Knull is a primordial god of darkness who slept in the Void before the Celestials made the current universe. He cut off a Celestial's head to forge All-Black, the first symbiote, created the symbiote race and its hive mind, and was imprisoned by his own symbiotes on Klyntar. In King in Black he sealed Earth in darkness, tore the Sentry in half and took over symbiote-bonded heroes until Eddie Brock, empowered by the God of Light, burned him away. He returned weakened, took a god of light's power in Knull (2026), and in Queen in Black killed Hela and became the King in All.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Living abyss manipulation: weapons and creatures made of eldritch darkness",
+     "All-Black, the Necrosword forged from a Celestial's head",
+     "Symbiote creation, including symbiote dragons",
+     "Symbiote domination: hive-mind control of symbiotes and their hosts",
+     "Superhuman strength",
+     "Expert combat with blades"
+    ],
+    "range": "melee / ranged / army-scale through symbiotes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability (Marvel Wiki power grid: virtually indestructible)",
+     "Regenerative healing factor",
+     "Nigh-immortality: returned after being destroyed in King in Black and again in Venom War",
+     "Living symbiote armor"
+    ]
+   },
+   "weaknesses": [
+    "The God of Light (the Enigma Force): Eddie Brock used the Uni-Power to destroy him (King in Black #5)",
+    "Light in general despoils his darkness, per his origin",
+    "Hubris: underestimates opponents and fights through his symbiotes",
+    "Damage to symbiotes he pilots remotely transfers to him",
+    "Freed symbiote codices can infiltrate his hive mind"
+   ],
+   "depictions": [
+    {
+     "title": "Venom (Marvel Comics, 2018 series) and Absolute Carnage (2019)",
+     "kind": "source"
+    },
+    {
+     "title": "Silver Surfer: Black (2019)",
+     "kind": "comic"
+    },
+    {
+     "title": "King in Black (2020-2021)",
+     "kind": "comic"
+    },
+    {
+     "title": "Knull (2026)",
+     "kind": "comic"
+    },
+    {
+     "title": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight, including across space (Marvel Wiki power list)",
+    "Rides symbiote dragons (Venom vol. 4 #12)"
+   ],
+   "limitations": [
+    "Imprisoned on Klyntar for eons by the symbiotes he made"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Knull",
+     "supports": "Creators and first appearances; origin in the Void; All-Black and killing a Celestial; imprisonment on Klyntar; King in Black invasion, killing the Sentry, sealing Earth from sunlight; defeat by Eddie Brock with the Enigma Force and Uni-Power; later deaths and returns; Andy Serkis in Venom: The Last Dance; aliases."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Knull_(Earth-616)",
+     "supports": "Named powers (living abyss, symbiote creation and domination, strength, durability, dark energy, nigh-immortality, regeneration, flight, expert combatant); power grid; weaknesses; equipment; fights with a Celestial, Gorr, Thor, the Silver Surfer, Venom and the Sentry with issue numbers."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/knull/4005-149552/",
+     "supports": "First appearance (unnamed in Thor: God of Thunder #6, named in Venom #3); alias King in Black; power list including divine physiology, symbiote creation and domination, flight."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Queen_in_Black",
+     "supports": "Queen in Black (2026): Hela takes Knull's powers and title; he travels to the Lightforce dimension, devours the Illuminated and takes his powers; he kills Hela and reclaims his powers as the King in All; he dies in Venomworld's mindscape and returns in the Un-Beyond."
+    },
+    {
+     "url": "https://screenrant.com/king-black-ultimate-form-knull/",
+     "supports": "Queen in Black: Defenders of Light and Dark #3: Knull merges his King in Black and God of Light powers, 'a union of opposites', and names himself the King in All."
+    },
+    {
+     "url": "https://aiptcomics.com/2026/04/08/knull-4-review/",
+     "supports": "Knull (2026) #4: his shift from god of darkness to god of light, golden armor, the Spear of Light, fight with the Illuminated Eddie Brock."
+    },
+    {
+     "url": "https://aiptcomics.com/2026/05/13/knull-5-review/",
+     "supports": "Knull (2026) #5: rematch with Thanos in which Knull perseveres; he is now a god of light."
+    },
+    {
+     "url": "https://www.spidermancrawlspace.com/2026/03/marco-speaks-spidey-knull-3-2026-review/",
+     "supports": "Knull (2026) #3: Thanos wins the physical exchange but Knull gets the last laugh."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Venom:_The_Last_Dance",
+     "supports": "Venom: The Last Dance: Knull, imprisoned by the symbiotes, sends Xenophages to Earth to retrieve the Codex that would free him."
+    },
+    {
+     "url": "https://spiderman-films.fandom.com/wiki/Knull_(Andy_Serkis)",
+     "supports": "Film Knull: primordial creator of the symbiotes imprisoned on a throne on Klyntar; created the Xenophages; does not fight on screen."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/knull-1-the-king-in-black-amasses-new-power-to-reclaim-his-throne",
+     "supports": "Marvel.com: Knull (2026) #1 opens with Knull weakened from his last death and caged."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut off a Celestial's head and used it to temper All-Black, the first symbiote (Venom vol. 4 #4; King in Black #1).",
+     "citation": "Marvel Wiki: Knull, Origin",
+     "depiction": "Venom (Marvel Comics, 2018 series) and Absolute Carnage (2019)",
+     "source": 1
+    },
+    {
+     "claim": "Created the symbiote race and spread it across the cosmos before Thor's lightning broke his hold and the symbiotes imprisoned him on Klyntar (Venom vol. 4 #1, #4).",
+     "citation": "Marvel Wiki: Knull, War and exile",
+     "depiction": "Venom (Marvel Comics, 2018 series) and Absolute Carnage (2019)",
+     "source": 1
+    },
+    {
+     "claim": "Tore the Sentry in half on arrival at Earth (King in Black #1).",
+     "citation": "Marvel Wiki: Knull, Sentry",
+     "depiction": "King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Took control of symbiote-bonded Avengers and X-Men through the hive mind (King in Black #1).",
+     "citation": "Marvel Wiki: Knull, Avengers/X-Men",
+     "depiction": "King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Sealed Earth inside a symbiote sphere that blocked out the sun.",
+     "citation": "Wikipedia: Knull, King in Black",
+     "depiction": "King in Black (2020-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Impaled Thor from behind after Thor tore off his lower jaw with Mjolnir (King in Black #3).",
+     "citation": "Marvel Wiki: Knull, Thor",
+     "depiction": "King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Overpowered the Silver Surfer at first, before the Surfer conjured a star that blasted him (Silver Surfer: Black #5).",
+     "citation": "Marvel Wiki: Knull, Silver Surfer",
+     "depiction": "Silver Surfer: Black (2019)",
+     "source": 1
+    },
+    {
+     "claim": "Took a god of light's power and the Spear of Light, then fought the Illuminated Eddie Brock in Knull (2026) #4.",
+     "citation": "AIPT: Knull #4 review",
+     "depiction": "Knull (2026)",
+     "source": 5
+    },
+    {
+     "claim": "Persevered in a rematch with Thanos in Knull (2026) #5 after losing the physical exchange in #3.",
+     "citation": "AIPT: Knull #5 review; Crawl Space: Knull #3 review",
+     "depiction": "Knull (2026)",
+     "source": 6
+    },
+    {
+     "claim": "Devoured the Illuminated in the Lightforce dimension, then killed Hela and reclaimed his powers (Queen in Black, 2026).",
+     "citation": "Wikipedia: Queen in Black",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "A Celestial",
+     "result": "win",
+     "citation": "Marvel Wiki: Knull",
+     "note": "Decapitated it to forge All-Black (Venom vol. 4 #4).",
+     "depiction": "Venom (Marvel Comics, 2018 series) and Absolute Carnage (2019)",
+     "source": 1
+    },
+    {
+     "opponent": "Sentry",
+     "result": "win",
+     "citation": "Marvel Wiki: Knull",
+     "note": "Tore him in half (King in Black #1).",
+     "depiction": "King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "A gold-armored god",
+     "result": "loss",
+     "citation": "Marvel Wiki: Knull",
+     "note": "Impaled through the head by the god's spear; both crashed on Gorr's planet, where All-Black left Knull for Gorr (Silver Surfer: Black #1; Thor: God of Thunder #6). Gorr never fought him.",
+     "depiction": "Silver Surfer: Black (2019)",
+     "source": 1
+    },
+    {
+     "opponent": "Thor",
+     "result": "mixed",
+     "citation": "Marvel Wiki: Knull",
+     "note": "Thor tore off his jaw; Knull impaled Thor from behind (King in Black #3).",
+     "depiction": "King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Silver Surfer",
+     "result": "loss",
+     "citation": "Marvel Wiki: Knull",
+     "note": "Won the first exchange, then was blasted across the cosmos by a star the Surfer spent the last of his Power Cosmic to conjure (Silver Surfer: Black #5); Knull recovered and resumed his conquest.",
+     "depiction": "Silver Surfer: Black (2019)",
+     "source": 1
+    },
+    {
+     "opponent": "Venom (Eddie Brock with the Enigma Force)",
+     "result": "loss",
+     "citation": "Wikipedia: Knull",
+     "note": "Vaporized by the Uni-Power (King in Black #5).",
+     "depiction": "King in Black (2020-2021)",
+     "source": 0
+    },
+    {
+     "opponent": "Thanos",
+     "result": "mixed",
+     "citation": "AIPT and Crawl Space reviews of Knull (2026)",
+     "note": "Thanos won the physical exchange in #3; Knull persevered in the #5 rematch.",
+     "depiction": "Knull (2026)",
+     "source": 6
+    },
+    {
+     "opponent": "Hela",
+     "result": "win",
+     "citation": "Wikipedia: Queen in Black",
+     "note": "Killed her and reclaimed his powers as the King in All.",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flight is one of the named powers on the Marvel Wiki page, and he crosses space on his own and on symbiote dragons.",
+     "source": 1
+    },
+    {
+     "tag": "psychic",
+     "claim": "Symbiote Domination: hive-mind control of symbiotes and their hosts, used on the Avengers and X-Men in King in Black #1.",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerative Healing Factor is one of the named powers on the Marvel Wiki page.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Sony's Venom: The Last Dance (2024, Andy Serkis) is outside this pool's research scope (not Marvel Studios, not a comic); there he stays imprisoned on Klyntar and only sends Xenophages after the Codex, so it adds no feats.",
+    "The Marvel Wiki page reads the stored copy before the 2025-2026 stories; those come from Wikipedia and review sources.",
+    "No height is given in the sources read; drawn at human scale beside Thor and the Sentry."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "Each feat and result was checked against the cited page the same day. The Marvel Wiki and Wikipedia agree on the origin, the King in Black fights and the defeat by the Enigma Force. 2026 events (Knull series, Queen in Black) rest on Wikipedia and review sites, which agree with each other; the Thanos fights are recorded as mixed because the reviews give each side one exchange."
+  },
+  {
+   "id": "mcu:Knull|King in All",
+   "continuity": "Marvel Comics Earth-616: Queen in Black (2026) and Queen in Black: Defenders of Light and Dark #3",
+   "summary": "After Hela took his powers, Knull devoured the Illuminated, an alternate Eddie Brock, to gain light powers, then killed Hela, reclaimed his King in Black powers and merged the two: 'a union of opposites, all the glorious light and endless darkness in one being.' He named himself the King in All. He then entered Venomworld's mindscape to destroy Earth from within and was consumed in an explosion.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Union of light and darkness: the God of Light's power and the living abyss together",
+     "Spear of Light",
+     "Symbiote domination",
+     "Superhuman strength"
+    ],
+    "range": "melee / ranged / cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability",
+     "Regenerative healing factor",
+     "Light powers that cover his old weakness to light"
+    ]
+   },
+   "weaknesses": [
+    "Consumed in an explosion inside Venomworld's mindscape after Mary Jane Watson made him face its collective thoughts (Queen in Black)",
+    "Hubris, carried over from the base"
+   ],
+   "depictions": [
+    {
+     "title": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "kind": "source"
+    },
+    {
+     "title": "Knull (2026)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight, carried over from the base"
+   ],
+   "limitations": [
+    "Held the form for only the end of Queen in Black before his death in Venomworld"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Queen_in_Black",
+     "supports": "He loses his powers to Hela, devours the Illuminated for light powers, kills Hela, reclaims his powers as the King in All, and dies in Venomworld's mindscape."
+    },
+    {
+     "url": "https://screenrant.com/king-black-ultimate-form-knull/",
+     "supports": "Queen in Black: Defenders of Light and Dark #3: merges King in Black and God of Light powers, 'a union of opposites', and proclaims himself the King in All after planning his apparent defeat."
+    },
+    {
+     "url": "https://aiptcomics.com/2026/04/08/knull-4-review/",
+     "supports": "Knull (2026) #4: golden armor and the Spear of Light as he becomes a god of light."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Feigned defeat, then killed Hela and reclaimed his powers as the King in All (Queen in Black).",
+     "citation": "Wikipedia: Queen in Black",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 0
+    },
+    {
+     "claim": "Merged light and darkness into one being in Queen in Black: Defenders of Light and Dark #3.",
+     "citation": "Screen Rant: the King in All",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 1
+    },
+    {
+     "claim": "Wielded the Spear of Light in golden armor on the way to the form (Knull #3-4, 2026).",
+     "citation": "AIPT: Knull #4 review",
+     "depiction": "Knull (2026)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hela",
+     "result": "win",
+     "citation": "Wikipedia: Queen in Black",
+     "note": "Killed her and took back his powers.",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 0
+    },
+    {
+     "opponent": "Venomworld and Mary Jane Watson",
+     "result": "loss",
+     "citation": "Wikipedia: Queen in Black",
+     "note": "Consumed in an explosion in Venomworld's mindscape, ending the invasion.",
+     "depiction": "Queen in Black (2026) and Queen in Black: Defenders of Light and Dark",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The sources describe the form's powers as the two sets combined and name no new individual power beyond light."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "Wikipedia's Queen in Black article and Screen Rant's report on Defenders of Light and Dark #3 agree on the name, how he got the form and that it combines light and darkness. The light-power steps come from the Knull (2026) reviews.",
+   "formDifferences": "Adds the God of Light's power (taken from the Illuminated) to his restored King in Black powers, so light no longer only threatens him; drawn in light armor rather than black symbiote armor. Strength, hive mind, flight and healing carry over."
+  }
+ ]
+}

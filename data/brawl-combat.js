@@ -136,6 +136,8 @@
     "mcu:Tiamut the Dreaming Celestial": [1,570,2.3],
     "mcu:Eson the Searcher": [1,570,2.3],
     "mcu:Exitar the Exterminator": [2,730,2.7],
+    // Knull: decapitated a Celestial and hunted others (Venom vol. 4 #4), so Celestial-killer rank 2 like Exitar and Galactus.
+    "mcu:Knull": [2,730,2.7],
     "mcu:Nezarr the Calculator": [1,570,2.3],
     "mcu:Ziran the Tester": [1,570,2.3],
     'mcu:Odin': [1,570,2.3],
@@ -705,6 +707,8 @@
     ["mcu:Makkari|Sonic boom shockwaves", "area"],
     ["mcu:Mantis|Empathic projection", "disrupt"],
     ["mcu:Mister Sinister|Clone and genetic assault", "disrupt"],
+    ["mcu:Knull|Living abyss and All-Black", "area"],
+    ["mcu:Knull|King in All|Union of light and darkness", "area"],
     ["mcu:Monica Rambeau|Energy absorption and redirection", "barrier"],
     ["mcu:Mordo|Draining another sorcerer's magic", "disrupt"],
     ["mcu:Ms. Marvel|Hard-light giant fists", "impact"],
@@ -1278,6 +1282,8 @@
     ["starwars:Boba Fett|Wrist flamethrower", {"name": "Wrist-rocket barrage", "effect": "splash"}],
     ["starwars:Jango Fett|Flamethrower barrage", {"name": "Wrist rocket deployment", "effect": "splash"}],
     ["starwars:The Mandalorian|Flamethrower gauntlet blasts", {"name": "Whistling birds micro-missile barrages", "effect": "splash"}],
+    ["mcu:Knull|Living abyss and All-Black", {"name": "Symbiote domination", "effect": "disrupt"}],
+    ["mcu:Knull|King in All|Union of light and darkness", {"name": "Spear of Light", "effect": "piercing"}],
   ]);
   function moveEffect(c,ability,table=MOVE_EFFECTS){
     const identity=c.variantBase?c.variantBase+'|'+c.n:c.n;

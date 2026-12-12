@@ -91,6 +91,9 @@
  ["mcu:Apocalypse", "Molecular energy assault", "cosmic", 4, 0.3, ["cosmic"], 4, "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)", "Repeatedly killed; depends on Celestial technology and host bodies."],
  ["mcu:Juggernaut", "Unstoppable charge", "melee", 4, 0.28, ["melee"], 4, "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)", "Helmet loss exposes him to telepathy; momentum can be redirected."],
  ["mcu:Mister Sinister", "Clone and genetic assault", "psychic", 3, 0.22, ["psychic"], 4, "https://en.wikipedia.org/wiki/Mister_Sinister", "Powers declined and he relies on clones that are often destroyed."],
+// Knull (2026-12-12): sourced from the research record claude-mcu-20261212-knull.json. Tier 5: he cut off a Celestial's head (Venom vol. 4 #4).
+ ["mcu:Knull", "Living abyss and All-Black", "cosmic", 5, 0.38, ["cosmic", "melee"], 4, "https://marvel.fandom.com/wiki/Knull_(Earth-616)", "Light is his weakness: Eddie Brock with the Enigma Force destroyed him (King in Black #5), the Silver Surfer blasted him with a star, and Thor tore off his jaw; hubris makes him underestimate foes."],
+ ["mcu:Knull|King in All", "Union of light and darkness", "cosmic", 5, 0.4, ["cosmic", "melee"], 4, "https://en.wikipedia.org/wiki/Queen_in_Black", "Held only at the end of Queen in Black (2026); consumed in an explosion inside Venomworld's mindscape soon after."],
  ['lotr:Morgoth (Melkor)','Primordial corruption','cosmic',5,.32,['cosmic','magic'],4,'https://tolkiengateway.net/wiki/Morgoth','Power diminished as it was dispersed into Arda.'],
  ['lotr:Manwë','Lord of Winds','elemental',4,.28,['elemental'],4,'https://tolkiengateway.net/wiki/Manw%C3%AB','Primordial world-shaping authority is distinct from direct attack.'],
  ['lotr:Varda (Elbereth)','Star-kindling light','cosmic',4,.28,['cosmic'],4,'https://tolkiengateway.net/wiki/Varda','Creation feats are not ordinary repeatable beams.'],

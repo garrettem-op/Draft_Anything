@@ -1680,6 +1680,16 @@
       "comics": "Genetic engineer, cloner and Apocalypse's servant",
       "suggestedPrimary": "comics",
       "primary": null
+    },
+    {
+      "id": "mcu:knull",
+      "name": "Knull",
+      "gap": 4,
+      "direction": "up",
+      "film": "Andy Serkis in Sony's Venom: The Last Dance (2024): imprisoned on Klyntar, sends Xenophages, never fights on screen",
+      "comics": "Primordial god of the Void who forged All-Black from a Celestial's head and invaded Earth in King in Black",
+      "suggestedPrimary": "comics",
+      "primary": null
     }
   ],
   "ownerDecision": {

@@ -10,9 +10,9 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1255);
- assert.equal(r.summary.forms,264);
- assert.equal(r.summary.cells,(1255+264)*16);
+ assert.equal(r.summary.base,1256);
+ assert.equal(r.summary.forms,265);
+ assert.equal(r.summary.cells,(1256+265)*16);
  assert.equal(Object.keys(r.pools).length,10);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))

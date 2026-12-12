@@ -168,6 +168,18 @@ const BRAWL_EXCEPTIONAL_POWER=Object.freeze({
     "https://www.marvel.com/tv-shows/animation/what-if/1",
     "Requires Stones and specific What If...? continuity."
   ],
+  "mcu:Knull": [
+    50,
+    "Cut off a Celestial's head to forge All-Black and created the whole symbiote race and its hive mind. (Venom vol. 4 #4; King in Black #1)",
+    "https://marvel.fandom.com/wiki/Knull_(Earth-616)",
+    "Destroyed by the Enigma Force's Uni-Power in King in Black #5; light is the power that beats him."
+  ],
+  "mcu:King in All": [
+    55,
+    "Joined the God of Light's power to the living abyss, 'all the glorious light and endless darkness in one being', and killed Hela. (Queen in Black: Defenders of Light and Dark #3)",
+    "https://screenrant.com/king-black-ultimate-form-knull/",
+    "Held only briefly at the end of Queen in Black (2026) before his death in Venomworld."
+  ],
   "mcu:Arishem the Judge": [
     55,
     "Led all four Celestial Hosts on Earth and decreed humanity worthy of survival in the Fourth Host. (The Eternals (Marvel comics, 1976 series) and the Fourth Host)",

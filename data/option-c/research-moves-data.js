@@ -1251,6 +1251,8 @@
     ["mcu:Kingo",[],[],null,["trained","hand-to-hand combat"],"https://en.wikipedia.org/wiki/Kingo",null],
     ["mcu:Kingpin",[],[],null,["expert","heavy brawling",1],"https://en.wikipedia.org/wiki/Kingpin_(character)",["standard","custom tailored kevlar suits"],["hardy","massive physical durability"],null],
     ["mcu:Kitty Pryde",[],[],null,["trained","Ninja martial arts"],"https://en.wikipedia.org/wiki/Kitty_Pryde",null],
+    ["mcu:Knull",[],[],null,["expert","Expert combat with blades"],"https://en.wikipedia.org/wiki/Knull",null,["extreme","Superhuman durability (Marvel Wiki power grid: virtually…"],null],
+    ["mcu:Knull|King in All",[],[],null,["trained","Spear of Light"],"https://en.wikipedia.org/wiki/Queen_in_Black",null,["superhuman","Superhuman durability"],null],
     ["mcu:Loki",["energy"],[],["energy","Energy shields"],["expert","Dagger combat",1],"https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe)",null],
     ["mcu:Loki|God of Stories Loki",["energy"],[],["force","Magical force fields"],null,"https://en.wikipedia.org/wiki/Loki_(TV_series)",null],
     ["mcu:Luke Cage",[],[],null,null,"https://en.wikipedia.org/wiki/Luke_Cage_(TV_series)",null,["extreme","Impenetrable skin (invulnerability to conventional weapons)"],null],

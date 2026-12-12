@@ -39,6 +39,7 @@
     ['mcu:Thanos','Heart of the Universe Thanos','Heart of the Universe','reality,cosmic','reality,cosmic','',5,'chaos','Temporary cosmic ascension.'],
     ['mcu:Ultron','Infinity Ultron','Infinity Stone Barrage','reality,cosmic,tech','tech,cosmic','',5,'chaos','What If...? Ultron requires the Infinity Stones.'],
     ['mcu:Silver Surfer','Silver Surfer Black','Black Cosmic Alchemy','cosmic,shadow','cosmic','',4,'unbreakable','Dark cosmic struggle is specific to Silver Surfer: Black.'],
+    ['mcu:Knull','King in All','Union of light and darkness','cosmic,shadow','cosmic,shadow','',5,'chaos','Queen in Black (2026): the God of Light\'s power joined to the living abyss, held only briefly before his death in Venomworld.'],
     ['mcu:Sentry','The Void (Sentry)','The Void Unleashed','shadow,psychic,melee','melee','psychic',4,'chaos','Void manifestation is unstable and not a controlled ally.'],
     ['mcu:Sentry','Death Seed Sentry','Death Seed Revival','regeneration,cosmic','regeneration','magic',4,'unbreakable','Death Seed is an external resurrection power.'],
     ['mcu:Wolverine','Phoenix Wolverine','Phoenix Claws','cosmic,melee','cosmic,regeneration','',4,'clutch','Far-future Phoenix host, not standard Wolverine.'],

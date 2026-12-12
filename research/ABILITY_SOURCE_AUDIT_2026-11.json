@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "908ff2a29499ebf21648d22bf509669aa2378ae4d9682a1a26803988811e4c2f",
- "grants": 1368,
+ "indexDigest": "f564d332178363e2a47d1000960bf22ac0a88490ee98571ff2610182de955809",
+ "grants": 1371,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 945,
+  "credible": 948,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 160,
+  "review": 163,
   "automated": 921,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 107,
+   "credible": 110,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 130,
+   "credible": 131,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -119,7 +119,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 95,
+   "credible": 96,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -183,7 +183,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 52,
+   "credible": 53,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 683,
+  "credible": 686,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +208,7 @@
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 520,
+  "community\t*.fandom.com": 523,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -3952,6 +3952,45 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Knull",
+   "pool": "mcu",
+   "character": "Knull",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)"
+  },
+  {
+   "id": "mcu:Knull",
+   "pool": "mcu",
+   "character": "Knull",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)"
+  },
+  {
+   "id": "mcu:Knull",
+   "pool": "mcu",
+   "character": "Knull",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)"
   },
   {
    "id": "toons:Bugs Bunny",

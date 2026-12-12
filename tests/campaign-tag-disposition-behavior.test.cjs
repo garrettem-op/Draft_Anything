@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (38 bases and 11 forms, 16 tags each) with what the evaluator
+   2. The sweep compares every ledger record (39 bases and 12 forms, 16 tags each; Knull and the King in All added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -99,7 +99,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (38 bases x 16 tags, 11 forms x 16 tags) is what the evaluator does',()=>{
+test('sweep: every ledger decision (39 bases x 16 tags, 12 forms x 16 tags) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -117,5 +117,5 @@ test('sweep: every ledger decision (38 bases x 16 tags, 11 forms x 16 tags) is w
       cells++;
     }
   }
-  assert.equal(bases,38);assert.equal(forms,11);assert.equal(cells,49*16);
+  assert.equal(bases,39);assert.equal(forms,12);assert.equal(cells,51*16);
 });

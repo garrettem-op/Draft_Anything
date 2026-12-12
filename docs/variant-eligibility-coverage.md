@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 264 |
-| Forms with at least one reviewed decision | 105 |
-| Reviewed form decisions | 137 |
+| Catalog forms | 265 |
+| Forms with at least one reviewed decision | 106 |
+| Reviewed form decisions | 142 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -94,6 +94,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Juggernaut → Kuurth, Breaker of Stone | magic | — |
 | mcu:Juggernaut → Trion Juggernaut | magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
+| mcu:Knull → King in All | flight, psychic, healing | mortal, red |
 | mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |
 | mcu:Odin → Odin in Destroyer Armor | giants | — |

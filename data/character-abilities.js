@@ -3341,9 +3341,53 @@ const CHARACTER_ABILITY_RECORDS_XMEN = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_KNULL = {
+  "mcu:Knull": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight",
+        "mount"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flight is a named power in the Marvel Wiki Powers section, and he rides symbiote dragons into battle (Venom vol. 4 #12).",
+      "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 (Venom 2018 series, King in Black)",
+      "verification": "credible",
+      "audit": "2026-12-knull",
+      "limitation": "Flies under his own power; the dragons are separate symbiotes"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Symbiote Domination: his hive mind took control of symbiote-bonded Avengers and X-Men in King in Black #1.",
+      "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 (Venom 2018 series, King in Black)",
+      "verification": "credible",
+      "audit": "2026-12-knull",
+      "limitation": "Works through symbiotes; freed codices can infiltrate the hive mind"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerative Healing Factor is a named power on the Marvel Wiki page, and he returned after his destruction in King in Black #5.",
+      "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 (Venom 2018 series, King in Black)",
+      "verification": "credible",
+      "audit": "2026-12-knull",
+      "limitation": "Self-healing only; the Enigma Force's Uni-Power destroyed him outright"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3781,6 +3825,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],
+    "Knull": ["flight", "natural-flight", "mount", "psychic", "mind-control", "healing", "self-regeneration"],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],

@@ -21,6 +21,8 @@ add('mcu','male','Ultron','Marvel Comics / What If...? Infinity Ultron robotic i
 // Silver Surfer Black is the Norrin Radd comics incarnation, not the female
 // Shalla-Bal portrayed in the new Fantastic Four film. Form-specific, not base.
 add('mcu','male','Silver Surfer','Silver Surfer: Black (2019), Norrin Radd');
+// Knull is referred to as he in every source; the King in All is the same god.
+add('mcu','male','Knull','Queen in Black (2026): Knull as the King in All');
 
 add('dc','female','Wonder Woman|Raven|Supergirl (Kara Zor-El)',
  'DC Comics stories depicting Diana, Raven and Kara in the indicated forms');

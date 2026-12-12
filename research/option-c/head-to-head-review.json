@@ -302,6 +302,11 @@
    "label": "Team or assisted result",
    "reason": "With an army of ants in the Quantum Realm."
   },
+  "mcu:Knull|loss|mcu:Silver Surfer": {
+   "class": "special",
+   "label": "One-off device, setting or condition",
+   "reason": "The Surfer spent the last of his Power Cosmic to conjure a star (Silver Surfer: Black #5); Knull recovered and resumed his conquest."
+  },
   "mcu:Korg|win|mcu:Thanos": {
    "class": "team",
    "label": "Team or assisted result",
