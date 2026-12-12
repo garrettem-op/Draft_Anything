@@ -49,3 +49,11 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `96,88,92,62,84,97,86,88
 | Leadership | 62 | A loner and reluctant teammate (Champions, Midnight Sons, Thunderbolts) who clashes with his brother Danny. | https://www.marvel.com/articles/comics/prepare-for-all-hells-to-break-loose-in-ghost-rider-1 |
 
 **King of Hell** (form, Damnation 2018 to Ghost Rider: King in Black 2021): `ldr +12, iq +3`. He ruled Hell as its warden, commanded its demons and former Ghost Riders against Mephisto, and held the throne against Lilith (Leadership); running Hell's affairs and outplaying Mephisto earns a small Game IQ rise. Sources: https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell, https://www.gamesradar.com/the-war-for-hell-ends-in-ghost-rider-king-in-black-1-spoilers.
+
+**Zombie Ghost Rider** (form of Ghost Rider (Johnny Blaze), Marvel Zombies, Earth-2149): `iq -12, end +5`. A hunger-driven zombie who could not breach Castle Doom's defenses and charged Machine Man head-on (Game IQ down); survived decapitation (Marvel Zombies 3 #3) (Endurance up). Source: https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-2149).
+
+### Ghost Rider forms of existing characters (2026-12-12)
+
+- **The Punisher, Cosmic Ghost Rider** (Thanos vol. 2 #13, 2018): `spd +15, str +13, end +5, lep +12`. A Spirit of Vengeance host with the Power Cosmic: Rider strength, durability and an interstellar Hell Cycle. Source: https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666).
+- **Phil Coulson, Ghost Rider (Phil Coulson)** (Agents of S.H.I.E.L.D. 4x22): `str +15, end +15, spd +10, agi +8`. Hosting the Spirit gives an ordinary agent the Rider's superhuman strength, invulnerable body and speed for one fight. Source: https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance.
+- **Damnation Ghost Rider** for Doctor Strange, Captain Marvel, Black Panther, Hawkeye and Falcon (Doctor Strange: Damnation, 2018): `str +10, end +10` each. The Spirit adds the Rider's strength and durability on top of each hero's own kit; a smaller boost than Coulson's because these heroes already start far higher. Source: https://marvel.fandom.com/wiki/Damnation.

@@ -1649,6 +1649,136 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Arishem is not an ordinary mortal."
   ]
  },
+ "mcu:Black Panther|Damnation Ghost Rider": {
+  "flight": [
+   "no",
+   "He fights on foot in the Panther Habit; neither his Wakandan kit nor the Spirit gives him flight in Damnation."
+  ],
+  "magic": [
+   "no",
+   "He casts no spells; the Spirit is a possession by Mephisto, and its hellfire is counted under fire."
+  ],
+  "psychic": [
+   "no",
+   "The Damnation fight is a physical brawl with the Midnight Sons; no telepathy or telekinesis is shown from him."
+  ],
+  "aquatic": [
+   "no",
+   "The War of Damnation is fought on the Las Vegas strip and in Hotel Inferno; the Spirit adds hellfire and a burning skull to Black Panther, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The Spirit's power is hellfire, the opposite of cold; nothing in the Damnation fight gives Black Panther a freezing or chilling attack."
+  ],
+  "electric": [
+   "no",
+   "Hellfire, strength and the Penance are what the Spirit adds; the lightning-calling Rider is Alejandra Jones, so it is not credited to Black Panther."
+  ],
+  "stealth": [
+   "no",
+   "As a Ghost Rider Black Panther is a blazing skull leading Mephisto's open assault on the Midnight Sons in the streets of Las Vegas, the opposite of a covert operative."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot; the only travel in the event is Mephisto's hotel and Strange's doorway, neither his."
+  ],
+  "giants": [
+   "no",
+   "The Damnation Riders fight at human scale against the Midnight Sons and Mephisto; Black Panther never grows, and the possession lasts a single event."
+  ],
+  "women": [
+   "no",
+   "T'Challa is a man, the King of Wakanda, named among the Avengers Mephisto turned into Ghost Riders."
+  ],
+  "kids": [
+   "no",
+   "Black Panther is an adult Avenger when Mephisto's hotel engulfs the heroes in Las Vegas, and stays an adult through the possession."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to a Spirit of Vengeance Black Panther has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Captain Marvel|Damnation Ghost Rider": {
+  "magic": [
+   "no",
+   "Her power is Kree-hybrid energy; the Spirit is a possession by Mephisto, not a spell she casts, and its hellfire is counted under fire."
+  ],
+  "psychic": [
+   "no",
+   "Her powers are energy absorption, blasts and flight; the Damnation fight gives her no telepathy or telekinesis."
+  ],
+  "aquatic": [
+   "no",
+   "The War of Damnation is fought on the Las Vegas strip and in Hotel Inferno; the Spirit adds hellfire and a burning skull to Captain Marvel, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The Spirit's power is hellfire, the opposite of cold; nothing in the Damnation fight gives Captain Marvel a freezing or chilling attack."
+  ],
+  "electric": [
+   "no",
+   "Hellfire, strength and the Penance are what the Spirit adds; the lightning-calling Rider is Alejandra Jones, so it is not credited to Captain Marvel."
+  ],
+  "tech": [
+   "no",
+   "Her powers are her own Kree-hybrid physiology; the Spirit adds hellfire, and she uses no gadget or armor in Damnation."
+  ],
+  "stealth": [
+   "no",
+   "As a Ghost Rider Captain Marvel is a blazing skull leading Mephisto's open assault on the Midnight Sons in the streets of Las Vegas, the opposite of a covert operative."
+  ],
+  "giants": [
+   "no",
+   "The Damnation Riders fight at human scale against the Midnight Sons and Mephisto; Captain Marvel never grows, and the possession lasts a single event."
+  ],
+  "kids": [
+   "no",
+   "Captain Marvel is an adult Avenger when Mephisto's hotel engulfs the heroes in Las Vegas, and stays an adult through the possession."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to a Spirit of Vengeance Captain Marvel has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Doctor Strange|Damnation Ghost Rider": {
+  "aquatic": [
+   "no",
+   "The War of Damnation is fought on the Las Vegas strip and in Hotel Inferno; the Spirit adds hellfire and a burning skull to Doctor Strange, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The Spirit's power is hellfire, the opposite of cold; nothing in the Damnation fight gives Doctor Strange a freezing or chilling attack."
+  ],
+  "electric": [
+   "no",
+   "Hellfire, strength and the Penance are what the Spirit adds; the lightning-calling Rider is Alejandra Jones, so it is not credited to Doctor Strange."
+  ],
+  "tech": [
+   "no",
+   "His tools are the Cloak, the Eye and spells; the Spirit adds hellfire, and nothing in Damnation is a machine or gadget."
+  ],
+  "stealth": [
+   "no",
+   "As a Ghost Rider Doctor Strange is a blazing skull leading Mephisto's open assault on the Midnight Sons in the streets of Las Vegas, the opposite of a covert operative."
+  ],
+  "giants": [
+   "no",
+   "The Damnation Riders fight at human scale against the Midnight Sons and Mephisto; Doctor Strange never grows, and the possession lasts a single event."
+  ],
+  "women": [
+   "no",
+   "Stephen Strange is a man, referred to as he throughout Damnation."
+  ],
+  "kids": [
+   "no",
+   "Doctor Strange is an adult Avenger when Mephisto's hotel engulfs the heroes in Las Vegas, and stays an adult through the possession."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to a Spirit of Vengeance Doctor Strange has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
  "mcu:Eson the Searcher": {
   "flight": [
    "unresolved",
@@ -1755,6 +1885,52 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Exitar is not an ordinary mortal."
+  ]
+ },
+ "mcu:Falcon|Damnation Ghost Rider": {
+  "magic": [
+   "no",
+   "He casts no spells; the Spirit is a possession by Mephisto, and its hellfire is counted under fire."
+  ],
+  "psychic": [
+   "no",
+   "His bond with Redwing is his base link to birds; the Damnation fight shows no telepathy or telekinesis from him."
+  ],
+  "aquatic": [
+   "no",
+   "The War of Damnation is fought on the Las Vegas strip and in Hotel Inferno; the Spirit adds hellfire and a burning skull to Falcon, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The Spirit's power is hellfire, the opposite of cold; nothing in the Damnation fight gives Falcon a freezing or chilling attack."
+  ],
+  "electric": [
+   "no",
+   "Hellfire, strength and the Penance are what the Spirit adds; the lightning-calling Rider is Alejandra Jones, so it is not credited to Falcon."
+  ],
+  "stealth": [
+   "no",
+   "As a Ghost Rider Falcon is a blazing skull leading Mephisto's open assault on the Midnight Sons in the streets of Las Vegas, the opposite of a covert operative."
+  ],
+  "teleport": [
+   "no",
+   "He flies on mechanical wings; the only travel in the event is Mephisto's hotel and Strange's doorway, neither his."
+  ],
+  "giants": [
+   "no",
+   "The Damnation Riders fight at human scale against the Midnight Sons and Mephisto; Falcon never grows, and the possession lasts a single event."
+  ],
+  "women": [
+   "no",
+   "Sam Wilson is a man, named as Falcon among the Avengers Mephisto turned into Ghost Riders."
+  ],
+  "kids": [
+   "no",
+   "Falcon is an adult Avenger when Mephisto's hotel engulfs the heroes in Las Vegas, and stays an adult through the possession."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to a Spirit of Vengeance Falcon has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
  "mcu:Gammenon the Gatherer": {
@@ -1879,6 +2055,60 @@ const notes={
    "He is the supernatural ruler of a Hell dimension bonded to a Spirit of Vengeance, the opposite of an ordinary human."
   ]
  },
+ "mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider": {
+  "flight": [
+   "no",
+   "He rides the Hell Cycle with the ground-bound zombie hordes, from Doomstadt to New York; the record gives him no flight."
+  ],
+  "magic": [
+   "no",
+   "He is a hunger-driven zombie whose listed powers are hellfire and a flaming body; he casts nothing, and he cannot break Castle Doom's magical defenses."
+  ],
+  "psychic": [
+   "no",
+   "His listed powers are the transformation, hellfire and a flaming body; as a zombie he attacks in hordes and shows no Penance Stare or mental power."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land in Latveria and New York; hellfire and a flaming body give him no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "His only listed powers are hellfire and a flaming body, the opposite of cold."
+  ],
+  "electric": [
+   "no",
+   "His listed powers are hellfire and a flaming body; no lightning or electrical attack is part of his record."
+  ],
+  "tech": [
+   "no",
+   "His Hell Cycle runs on hellfire and he fights with hunger and fire; he builds and uses no machines as a zombie."
+  ],
+  "stealth": [
+   "no",
+   "He attacks as part of open zombie hordes, against Magneto's survivors and the Silver Surfer, and charges straight at Machine Man."
+  ],
+  "teleport": [
+   "no",
+   "He travels on the Hell Cycle with the horde, from Latveria back to New York; he never teleports."
+  ],
+  "giants": [
+   "no",
+   "He stays human-sized throughout his appearances; the zombie plague adds hunger and decay, not growth."
+  ],
+  "women": [
+   "no",
+   "This Johnny Blaze is a man, listed as male and referred to as he throughout."
+  ],
+  "kids": [
+   "no",
+   "He is the adult Johnny Blaze, a former stunt rider and S.H.I.E.L.D. Resistance member before the plague took him."
+  ],
+  "mortal": [
+   "no",
+   "A zombie bonded to a Spirit of Vengeance who survives decapitation is the opposite of an ordinary human."
+  ]
+ },
  "mcu:Hargen the Measurer": {
   "flight": [
    "unresolved",
@@ -1931,6 +2161,56 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Hargen is not an ordinary mortal."
+  ]
+ },
+ "mcu:Hawkeye|Damnation Ghost Rider": {
+  "flight": [
+   "no",
+   "Clint Barton fights on foot with a bow; neither his kit nor the Spirit gives him flight in Damnation."
+  ],
+  "magic": [
+   "no",
+   "He casts no spells; the Spirit is a possession by Mephisto, and its hellfire is counted under fire."
+  ],
+  "psychic": [
+   "no",
+   "He fights with his bow and fists in the brawl with the Midnight Sons; no telepathy or telekinesis is shown from him."
+  ],
+  "aquatic": [
+   "no",
+   "The War of Damnation is fought on the Las Vegas strip and in Hotel Inferno; the Spirit adds hellfire and a burning skull to Hawkeye, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The Spirit's power is hellfire, the opposite of cold; nothing in the Damnation fight gives Hawkeye a freezing or chilling attack."
+  ],
+  "electric": [
+   "no",
+   "Hellfire, strength and the Penance are what the Spirit adds; the lightning-calling Rider is Alejandra Jones, so it is not credited to Hawkeye."
+  ],
+  "stealth": [
+   "no",
+   "As a Ghost Rider Hawkeye is a blazing skull leading Mephisto's open assault on the Midnight Sons in the streets of Las Vegas, the opposite of a covert operative."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot; the only travel in the event is Mephisto's hotel and Strange's doorway, neither his."
+  ],
+  "giants": [
+   "no",
+   "The Damnation Riders fight at human scale against the Midnight Sons and Mephisto; Hawkeye never grows, and the possession lasts a single event."
+  ],
+  "women": [
+   "no",
+   "Clint Barton is a man, named as Hawkeye among the Avengers Mephisto turned into Ghost Riders."
+  ],
+  "kids": [
+   "no",
+   "Hawkeye is an adult Avenger when Mephisto's hotel engulfs the heroes in Las Vegas, and stays an adult through the possession."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to a Spirit of Vengeance Hawkeye has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
  "mcu:Jemiah the Analyzer": {
@@ -2203,6 +2483,60 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Oneg is not an ordinary mortal."
   ]
  },
+ "mcu:Phil Coulson|Ghost Rider (Phil Coulson)": {
+  "flight": [
+   "no",
+   "His one fight as the Rider is a ground-level attack on Aida that lasts seconds; he never flies, and the episode gives him no vehicle."
+  ],
+  "magic": [
+   "no",
+   "He casts no spell and wields no magic item: he is a borrowed host for one fight, and the hellfire is counted under fire."
+  ],
+  "psychic": [
+   "no",
+   "The single fight is an incineration; no Penance Stare, mind reading or telekinesis is shown while Coulson holds the Spirit."
+  ],
+  "aquatic": [
+   "no",
+   "The form exists for one fight against Aida on land; the Spirit gives hellfire and invulnerability, with no swimming or underwater power."
+  ],
+  "ice": [
+   "no",
+   "His only attack in the form is hellfire, the opposite of cold; nothing in the episode freezes or chills."
+  ],
+  "electric": [
+   "no",
+   "He burns Aida with hellfire; no lightning or electrical attack is part of the Spirit's power in the episode."
+  ],
+  "tech": [
+   "no",
+   "The form adds a supernatural Spirit, not machinery; his prosthetic hand and its shield are base Coulson equipment judged on the base record, not something the Rider adds."
+  ],
+  "stealth": [
+   "no",
+   "He transforms in front of Aida and destroys her in seconds in a head-on attack, with no infiltration or concealment."
+  ],
+  "healing": [
+   "no",
+   "Hosting the Spirit burned out the GH.325 that had kept him alive since his resurrection, leaving him dying (season 5, episode 12): the possession costs him his healing."
+  ],
+  "giants": [
+   "no",
+   "He stays human-sized throughout the fight; the Spirit adds hellfire and invulnerability, not growth."
+  ],
+  "women": [
+   "no",
+   "Phil Coulson is a man, referred to as he throughout Agents of S.H.I.E.L.D."
+  ],
+  "kids": [
+   "no",
+   "Coulson is a veteran adult S.H.I.E.L.D. director when he makes the deal with the Spirit in season 4."
+  ],
+  "mortal": [
+   "no",
+   "While the Spirit holds him he has its invulnerable body and hellfire, so the form is not an ordinary human even though base Coulson is."
+  ]
+ },
  "mcu:Tefral the Surveyor": {
   "flight": [
    "unresolved",
@@ -2255,6 +2589,44 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Tefral is not an ordinary mortal."
+  ]
+ },
+ "mcu:The Punisher|Cosmic Ghost Rider": {
+  "aquatic": [
+   "no",
+   "His fights are in space, on dead worlds and against the Shi'ar, Hela and the Fallen One; his powers are hellfire, the Power Cosmic and chains, with no water or underwater power."
+  ],
+  "ice": [
+   "no",
+   "His attacks are hellfire, cosmic energy, the Cyttorak chains and guns; none freezes or chills, and hellfire is the opposite of a cold power."
+  ],
+  "electric": [
+   "no",
+   "The Power Cosmic gives him energy blasts, telekinesis and space travel, and his Rider powers are hellfire; no lightning or electrical attack is credited to him."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself everywhere with a burning skull and a roaring Hell Cycle and fights head-on, from Thanos's court to the Shi'ar prison break; no covert feat is recorded."
+  ],
+  "teleport": [
+   "no",
+   "He travels by Hell Cycle; his trip to the past came from Odin's variant and a Time Stone shard he no longer holds, so he has no teleport of his own."
+  ],
+  "giants": [
+   "no",
+   "He fights at human scale on his Hell Cycle; his cosmic battles with the Fallen One and the Cosmic King are won or lost with hellfire and Power Cosmic, not by growing."
+  ],
+  "women": [
+   "no",
+   "Cosmic Ghost Rider is Frank Castle, a man, referred to as he in every story since Thanos vol. 2 #13."
+  ],
+  "kids": [
+   "no",
+   "He is the adult Frank Castle, a Marine veteran who died fighting Thanos's forces before his deal with Mephisto."
+  ],
+  "mortal": [
+   "no",
+   "A Spirit of Vengeance host with the Power Cosmic who has rebuilt himself from his skull and returned from death is the opposite of an ordinary human."
   ]
  },
  "mcu:Tiamut the Dreaming Celestial": {
