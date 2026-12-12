@@ -10,8 +10,8 @@ test('tag audit uses every Campaign rule, every power family and all four legacy
  const stages=JSON.parse(vm.runInContext('JSON.stringify([...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA])',game.ctx));
  const tax=deriveCampaignTagTaxonomy(stages);
  assert.equal(tax.rules.length,stages.length);
- assert.equal(tax.rules.length,34);
- assert.equal(new Set(tax.rules.map(x=>x.rule)).size,34);
+ assert.equal(tax.rules.length,44);
+ assert.equal(new Set(tax.rules.map(x=>x.rule)).size,44);
  assert.deepEqual(tax.traitTags.sort(),['women','red','kids','mortal'].sort());
  for(const broad of ['flight','magic','psychic','aquatic','fire','ice','electric','tech','stealth','teleport','healing','giants']) assert.ok(tax.abilityTags.includes(broad),'missing broad '+broad);
  assert.ok(tax.abilityTags.includes('natural-flight'),'granular flight evidence must be represented');
