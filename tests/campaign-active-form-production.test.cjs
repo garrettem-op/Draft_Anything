@@ -40,6 +40,29 @@ const inForm=(c,name,rule,v=fresh(),side='player')=>run('campaignFormEligibility
 const surged=(c,name,rule,v=fresh())=>run('campaignActivePickResult(__c,__r,__p,"player",__v)',
   {__c:c,__r:rule,__p:pos,__v:{...v,surge:[{id:c.id,name}]}});
 
+test('Legends & Monsters accepts Pokémon kept under their Games identities in All-Star Mashup',()=>{
+  const rule='mythical-three';
+  const pikachu=get('games','Pikachu');
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{bn:pikachu}});
+  const previous=ctx.S.campaign, getCands=ctx.getCands;
+  try{
+    ctx.S.campaign=v;
+    ctx.getCands=pool=>game.roster.filter(c=>c.pool===pool);
+    assert.deepEqual([...run('campaignInvalidSlots()')],[],'Pikachu qualifies as a reinforcement');
+    for(const name of ['Pikachu','Charizard','Mewtwo','Jigglypuff']){
+      const c=get('games',name);
+      assert.equal(base(c,rule,v,'cpu').allowed,true,c.id);
+    }
+    assert.equal(base(get('pokemon','Pikachu'),rule,v).allowed,true);
+    assert.equal(base(get('games','Mario'),rule,v).allowed,false);
+    assert.equal(base(pikachu,'wizarding-only',v).allowed,false);
+  }finally{
+    ctx.S.campaign=previous;
+    ctx.getCands=getCands;
+  }
+});
+
 test('Seeing Red accepts Shao Kahn before and after surging to General Shao',()=>{
   const shao=get('games','Shao Kahn');
   assert.equal(base(shao,'red').allowed,true);
