@@ -268,3 +268,19 @@ test('Here Be Dragons is fully audited, live, and qualifies only its audited dra
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });
+
+test('The Swordsmen is fully audited, live, and keeps knives, claws and spears out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/sword.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'sword')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='sword');
+    return {ok,live:campaignAuditLive('sword'),inRotation:campaignEligibleStageIds('brawl').includes(stage)};
+  })()`);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  for(const id of ['lotr:Aragorn','starwars:Darth Vader','games:Link','toons:Mulan','dc:Wonder Woman','actionmovies:Maximus Decimus Meridius'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
+    assert.ok(!r.ok.includes(id),id);
+});
