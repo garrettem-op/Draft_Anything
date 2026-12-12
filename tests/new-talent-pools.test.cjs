@@ -223,7 +223,7 @@ test('Commanders may qualify through concrete team support, without personal cha
 });
 
 
-test('every roster member is evaluated by all 34 Campaign challenges with explainable outcomes',()=>{
+test('every roster member is evaluated by all 44 Campaign challenges with explainable outcomes',()=>{
   const h=harness();
   const report=h.evaluate(`(()=>{
     const characters=getCands('mashup');
@@ -243,7 +243,7 @@ test('every roster member is evaluated by all 34 Campaign challenges with explai
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
   assert.equal(report.count,1352);
-  assert.equal(report.ruleCount,34);
+  assert.equal(report.ruleCount,44);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
     assert.equal(counts.eligible+counts.rejected,1352,rule+' missed characters');

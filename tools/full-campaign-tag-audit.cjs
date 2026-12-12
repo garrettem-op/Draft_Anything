@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Full Campaign tag audit ledger, derived from the real roster and 34 live stage
+/* Full Campaign tag audit ledger, derived from the real roster and 44 live stage
  * definitions. Does NOT call an LLM or silently claim absence of a tag is proof
  * that a character lacks the power. Use --write to persist the full matrix.
  *
@@ -20,7 +20,12 @@ function auditCampaignTags(){
   const context=game.ctx;
   const stages=JSON.parse(vm.runInContext('JSON.stringify([...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA])',context));
   const taxonomy=deriveCampaignTagTaxonomy(stages);
-  if(taxonomy.rules.length!==34)throw new Error('Campaign stage count changed; inspect the new taxonomy before updating the check');
+  // Audited challenges are checked by tools/campaign-audited-challenges.cjs; record their condition here.
+  for(const r of taxonomy.rules){
+    const tag=stages.find(s=>s.rule===r.rule).criteria?.auditedTag;
+    if(tag)r.conditions=[{kind:'audited',key:tag,scope:'character',records:'data/campaign-audits/'+tag+'.js'}];
+  }
+  if(taxonomy.rules.length!==44)throw new Error('Campaign stage count changed; inspect the new taxonomy before updating the check');
   const actualAbilities=[...new Set(taxonomy.abilityTags)].filter(t=>POWER_TAGS.includes(t));
   const actualTraits=[...new Set(taxonomy.traitTags)].filter(t=>TRAITS.includes(t));
   if(actualTraits.length!==TRAITS.length)throw new Error('Trait registry did not cover every identity challenge.');
