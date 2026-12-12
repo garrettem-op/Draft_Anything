@@ -40,7 +40,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Re-pinned 2026-12-11: the campaign tag disposition ledger (PRs #749/#751/#752/#754 additions) added 73 reviewed grants
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
 // Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
-const PINNED_INDEX_DIGEST = 'f564d332178363e2a47d1000960bf22ac0a88490ee98571ff2610182de955809';
+const PINNED_INDEX_DIGEST = '42d06e8f96b5ba6dab4386817f99451aca0031f737808b0ffeb2e1bf395ee8b5';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

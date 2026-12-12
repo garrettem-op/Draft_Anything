@@ -112,7 +112,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18839 -> 18294 on 2026-12-11: the campaign tag disposition ledger reviewed all 784 tags of the 38 additions and 11 forms from
  // PRs #749, #751, #752 and #754: 473 needs-review -> no, 73 needs-review -> yes, Cammy flight yes -> no (animated-series
  // pilot role is another continuity) and Son teleport yes -> open (the cited page does not name teleportation). 153 stay open.
- assert.equal(load().summary.needsReview,18294);
+ // 18294 -> 18293 on 2026-12-12: Black Panther stealth (Sambisa ambush, Civil War) reviewed to yes.
+ assert.equal(load().summary.needsReview,18293);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

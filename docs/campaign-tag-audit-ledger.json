@@ -777,8 +777,8 @@
   "totals": {
     "characters": 1256,
     "forms": 265,
-    "abilityGranted": 1371,
-    "abilityMissing": 13701,
+    "abilityGranted": 1372,
+    "abilityMissing": 13700,
     "traitGranted": 682,
     "traitRejected": 5,
     "traitUnreviewed": 4337,
@@ -6014,7 +6014,8 @@
       "Black Panther": {
         "abilities": {
           "granted": [
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -6024,7 +6025,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"

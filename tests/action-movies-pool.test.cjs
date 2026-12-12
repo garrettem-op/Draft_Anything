@@ -98,6 +98,13 @@ test('Campaign traits: women, kids and No Powers Allowed are gated by film-scope
   assert.equal(h.paid(),0,'Campaign checks never call paid research');
 });
 
+test('Ghost Protocol: the Jungle Hunter Predator\'s cloaking device is a sourced stealth feat', ()=>{
+  const h=harness();
+  assert.equal(h.allowed('Jungle Hunter Predator','stealth'),true);
+  assert.equal(h.allowed('Dutch Schaefer','stealth'),false,'Unrelated eligibility must not change');
+  assert.equal(h.paid(),0);
+});
+
 test('the server research roster lists the Action Movies pool', ()=>{
   const roster=JSON.parse(read('supabase/functions/character-knowledge/roster.json'));
   assert.equal(roster.actionmovies.length,100);

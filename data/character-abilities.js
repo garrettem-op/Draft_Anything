@@ -143,6 +143,9 @@ const CHARACTER_ABILITY_RECORDS_AUDIT = {
   "mcu:Black Widow": [
     {tag:"stealth", kind:"infiltration / disguise", feat:"In Captain America: The Winter Soldier she sneaks aboard the pirate-held Lemurian Star to download S.H.I.E.L.D. files, and later uses a Photostatic Veil disguise to infiltrate the World Security Council. In The Avengers she approaches Loki's cell undetected.", source:"https://marvelcinematicuniverse.fandom.com/wiki/Black_Widow", continuity:"MCU: The Avengers (2012); Captain America: The Winter Soldier (2014)", audit:"2026-11"},
   ],
+  "mcu:Black Panther": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "stealth ambush / infiltration", "feat": "In Black Panther (2018) he drops into Sambisa Forest and hides in the trees until the traffickers' convoy passes beneath him. In Captain America: Civil War (2016) he secretly follows Stark's jet to Siberia and slips into the HYDRA facility to go after Barnes. His Panther Habit has sound-absorbent soles that silence his footsteps.", "scene": "Black Panther (2018): Sambisa Forest convoy ambush; Captain America: Civil War (2016): trails Stark to the Siberian facility", "source": "https://marvelcinematicuniverse.fandom.com/wiki/T%27Challa", "continuity": "MCU: Captain America: Civil War (2016); Black Panther (2018)", "audit": "2026-12"},
+  ],
   "mcu:Captain Marvel": [
     {tag:"teleport", kind:"location swap", feat:"In The Marvels, Carol Danvers, Monica Rambeau and Kamala Khan become quantum-entangled. Whenever they use their light-based powers at the same time they instantly switch places across space, and they learn to coordinate the swaps as a team.", source:"https://marvelcinematicuniverse.fandom.com/wiki/The_Marvels", continuity:"MCU: The Marvels (2023)", limitation:"Only while entangled with the other two in The Marvels; swaps places rather than free teleport", audit:"2026-11"},
   ],
@@ -3669,7 +3672,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Kate Bishop": ["tech", "gadgets"],
     "Spider-Man": ["tech", "powered-armor", "gadgets"],
     "Doctor Strange": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "telekinesis", "teleport", "portals", "teleports-others"],
-    "Black Panther": ["tech", "powered-armor"],
+    "Black Panther": ["tech", "powered-armor", "stealth", "infiltration"],
     "Captain Marvel": ["flight", "natural-flight", "teleport", "self-teleport"],
     "Scarlet Witch": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
     "Vision": ["flight", "natural-flight", "tech", "robot-or-ai"],
@@ -4803,6 +4806,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
 // This narrow supplemental grant must not imply that the entire pool has been audited.
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
   'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
+  'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
 });
 function characterAbilityEvidence(candidate, tag) {
   if (!candidate || !candidate.pool || !candidate.n) return null;
