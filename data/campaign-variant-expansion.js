@@ -2701,6 +2701,15 @@
       "origin": "Weapon X program · adamantium skeleton",
       "continuity": "Marvel Comics"
     }
+  ],
+  "mcu:Knull": [
+    {
+      "name": "King in All",
+      "changes": {"clu": 10, "acc": 6, "iq": 5},
+      "origin": "Queen in Black (2026) · light of the Illuminated joined to the King in Black's darkness",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/Queen_in_Black"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

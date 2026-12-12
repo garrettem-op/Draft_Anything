@@ -164,6 +164,12 @@ no('mcu:Kitty Pryde','Black Vortex Kitty','mortal','The Black Vortex gives her c
 no('mcu:Mister Sinister','Dreaming Celestial Sinister','mortal','Merged with the Dreaming Celestial, so he is not an ordinary mortal.','https://en.wikipedia.org/wiki/Mister_Sinister');
 no('mcu:Mystique','Radiation Mystique','mortal','Radiation exposure gave her wings, talons and armor, so she is not an ordinary human.','https://en.wikipedia.org/wiki/Mystique_(Marvel_Comics)');
 no('mcu:Sabretooth','Weapon X Sabretooth','mortal','Adamantium skeleton and claws on top of his mutation, so he is not an ordinary human.','https://en.wikipedia.org/wiki/Sabretooth_(character)');
+// Knull (2026-12-12). Each line restates the matching entry in data/campaign-dispositions/mcu-knull.cjs.
+yes('mcu:Knull','King in All','flight','Knull keeps his own flight when he reclaims his King in Black powers, and the Illuminated whose light he took was a flying god of light.','https://marvel.fandom.com/wiki/Knull_(Earth-616)');
+yes('mcu:Knull','King in All','psychic','He reclaims his King in Black powers, including the hive mind that controls symbiotes and their hosts, which he turns on Venomworld.','https://en.wikipedia.org/wiki/Queen_in_Black');
+yes('mcu:Knull','King in All','healing','His regenerative healing factor is part of the King in Black powers he takes back from Hela.','https://marvel.fandom.com/wiki/Knull_(Earth-616)');
+no('mcu:Knull','King in All','mortal','The King in All is a primordial god holding both the God of Light\'s power and the living abyss, not an ordinary human.','https://en.wikipedia.org/wiki/Queen_in_Black');
+no('mcu:Knull','King in All','red','Queen in Black draws Knull in white and blue armor once he holds the Illuminated\'s light, not in red.','https://en.wikipedia.org/wiki/Queen_in_Black');
 
 // Campaign disposition rulings (2026-12-10). Each record restates the matching entry in data/campaign-dispositions; 'unverified' holds an inherited base grant until the open question is settled.
 no("games:Kitana","Kitana Kahn","flight","Neither Mortal Kombat 1 parent has flight: Kitana's Air Float is a Mortal Kombat X and 11 move and Shao's kit is axe strikes.","https://mortalkombat.fandom.com/wiki/Kitana");

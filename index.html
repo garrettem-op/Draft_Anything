@@ -1382,6 +1382,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/mcu-profiles.js"></script>
 <script src="data/mcu-celestials-profiles.js"></script>
 <script src="data/mcu-xmen-profiles.js"></script>
+<script src="data/mcu-knull-profiles.js"></script>
 <script src="data/toons-profiles.js"></script>
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/starwars-profiles.js"></script>
@@ -2070,6 +2071,7 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ["Captain Carter","","Super-soldier Peggy from What If...?",[82,88,86,58,84,94,88,94,92,90,95,97]],
 ["Erik Selvig","","Astrophysicist and Thor's old friend",[35,38,38,55,25,45,70,55,50,95,40,60]],
 ["Bullseye","","Assassin who never misses",[80,90,72,58,78,85,92,99,96,80,88,45]],
+["Knull","","God of the symbiotes, the King in Black",[95,88,99,70,92,99,94,90,90,92,80,88]],
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
@@ -2886,7 +2888,7 @@ const FIGHT_TAGS = {
     'Sersi': 'M', 'Sprite': 'M', 'Monica Rambeau': 'FR', 'America Chavez': 'C', 'Echo': 'C', 'Kingpin': 'C', 'Daredevil': 'C',
     'Jessica Jones': 'C', 'Luke Cage': 'C', 'Iron Fist': 'CM', 'The Punisher': 'RX', 'Deadpool': 'CRX', 'Wolverine': 'C', 'Professor X': 'M',
     'Cassandra Nova': 'M', 'Elektra': 'C', 'Miek': 'C', 'Sentry': 'FC', 'Bill Foster': 'C', 'Jean Grey': 'MF', 'Doctor Doom': 'TMF',
-    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR',
+    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Knull': 'FMC',
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
@@ -3022,7 +3024,7 @@ const SYN_DEF = {
     ['talokan', 'Talokanil', 1, ['Namor', 'Attuma']],
     ['asgard', 'Asgardians', 1, ['Thor', 'Loki', 'Odin', 'Hela', 'Heimdall', 'Sif', 'Valkyrie']],
     ['gods', 'Gods & Royals', 0.5, ['Thor', 'Odin', 'Loki', 'Hela', 'Hercules', 'Zeus', 'Heimdall', 'Namor', 'Black Panther', 'Shuri', 'Killmonger']],
-    ['villains', 'Villains', 0.6, ['Thanos', 'Ultron', 'Red Skull', 'Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman', 'Kang the Conqueror', 'Ego', 'Ronan the Accuser', 'Abomination', 'Whiplash', 'Obadiah Stane', 'Killmonger', 'Hela', 'Kaecilius', 'Mordo', 'Xu Wenwu', 'Kingpin', 'Gorr the God Butcher', 'Zemo', 'Agatha Harkness', 'Taskmaster', 'Cassandra Nova', 'Attuma', 'Taserface', 'Ghost', 'Loki', 'Doctor Doom', 'Galactus', 'Bullseye']],
+    ['villains', 'Villains', 0.6, ['Thanos', 'Ultron', 'Red Skull', 'Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman', 'Kang the Conqueror', 'Ego', 'Ronan the Accuser', 'Abomination', 'Whiplash', 'Obadiah Stane', 'Killmonger', 'Hela', 'Kaecilius', 'Mordo', 'Xu Wenwu', 'Kingpin', 'Gorr the God Butcher', 'Zemo', 'Agatha Harkness', 'Taskmaster', 'Cassandra Nova', 'Attuma', 'Taserface', 'Ghost', 'Loki', 'Doctor Doom', 'Galactus', 'Bullseye', 'Knull']],
     ['webs', 'Friendly Neighborhood', 1, ['Spider-Man', 'Ned Leeds', 'MJ', 'Aunt May', 'Happy Hogan']],
     ['rogues', 'Spider-Man\'s Rogues', 0.8, ['Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman']],
     ['stark', 'Stark Circle', 1, ['Iron Man', 'Pepper Potts', 'Happy Hogan', 'Howard Stark', 'War Machine', 'Ironheart', 'Vision', 'Obadiah Stane']],
@@ -3049,7 +3051,7 @@ const SYN_DEF = {
     ['devourer', 'Galactus and His Herald', 1, ['Galactus', 'Silver Surfer']],
     ['tbolts', 'Thunderbolts*', 1, ['Yelena Belova', 'Winter Soldier', 'Red Guardian', 'Ghost', 'John Walker', 'Taskmaster', 'Sentry', 'Valentina Allegra de Fontaine']],
     ['revengers', 'Revengers of Sakaar', 0.9, ['Thor', 'Hulk', 'Valkyrie', 'Loki', 'Korg', 'Miek', 'Grandmaster']],
-    ['cosmic', 'Cosmic Beings', 0.6, ['Galactus', 'Silver Surfer', 'Ego', 'The Watcher', 'Franklin Richards', 'Sentry']],
+    ['cosmic', 'Cosmic Beings', 0.6, ['Galactus', 'Silver Surfer', 'Ego', 'The Watcher', 'Franklin Richards', 'Sentry', 'Knull']],
     ['celestials', 'Celestials', 0.8, ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor']],
     ['whatif', 'What If...?', 1, ['The Watcher', 'Captain Carter']],
   ],

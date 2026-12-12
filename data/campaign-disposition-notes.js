@@ -1919,6 +1919,114 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Jemiah is not an ordinary mortal."
   ]
  },
+ "mcu:Knull": {
+  "magic": [
+   "no",
+   "His power is the living abyss, a primordial darkness from the Void before creation, plus forging symbiotes; he casts no spells and the sources call it eldritch darkness and divine physiology, not sorcery."
+  ],
+  "aquatic": [
+   "no",
+   "His fights are in space, on Klyntar and in the skies over Earth, and his powers are darkness, symbiotes and strength, with nothing tied to water or breathing underwater."
+  ],
+  "fire": [
+   "no",
+   "His attacks are living-abyss constructs, All-Black and symbiote dragons; fire and heat are things used against symbiotes, not powers he wields."
+  ],
+  "ice": [
+   "no",
+   "The Powers section lists darkness, symbiote creation, strength, durability, regeneration, flight and time manipulation, and none of those freezes or chills."
+  ],
+  "electric": [
+   "no",
+   "Lightning is what Thor used to break his hold on the symbiotes; Knull himself fights with darkness, blades and symbiotes rather than electricity."
+  ],
+  "tech": [
+   "no",
+   "His armor is a living symbiote he grew himself, decorated with a dragon emblem, and All-Black is a symbiote sword, so his gear is organic rather than technology."
+  ],
+  "stealth": [
+   "no",
+   "He attacks in the open: in King in Black he blots out the sun over Earth and announces himself, and his feats are invasions and duels rather than infiltration or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying and on symbiote dragons, and in the film he stays imprisoned and has to send Xenophages to Earth rather than cross over himself."
+  ],
+  "giants": [
+   "no",
+   "He is drawn at human scale beside Thor and the Sentry in King in Black; his dragon Grendel and the symbiote dragons are separate creatures, not his own size."
+  ],
+  "women": [
+   "no",
+   "Every source refers to Knull as he, the God of the Symbiotes and King in Black, and Andy Serkis plays him in the film."
+  ],
+  "red": [
+   "no",
+   "His design is pale skin, long black hair and black symbiote armor; the red dragon and spiral emblem is an accent on that black armor, not a red design."
+  ],
+  "kids": [
+   "no",
+   "He is a primordial god who existed in the Void before the current universe, an adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "He is a primordial god of darkness with nigh-immortality, superhuman strength and a regenerative healing factor, not an ordinary human."
+  ]
+ },
+ "mcu:Knull|King in All": {
+  "magic": [
+   "no",
+   "The form joins the God of Light's cosmic power to the living abyss; the sources describe light and darkness, not spells or sorcery."
+  ],
+  "aquatic": [
+   "no",
+   "The form fights Hela and invades Earth through Venomworld; light and darkness give it nothing to do with water."
+  ],
+  "fire": [
+   "no",
+   "The new power is light taken from the Illuminated, used as a Spear of Light and radiance, not flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "The two halves of the form are light and the living abyss, and neither freezes; the battles with Hela and Venomworld show no cold."
+  ],
+  "electric": [
+   "no",
+   "His light comes from the Lightforce and the Illuminated, which the sources describe as light rather than lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "The light armor is part of the god-of-light power he took, and his darkness armor is a symbiote, so neither is a machine or device."
+  ],
+  "stealth": [
+   "no",
+   "He feigns defeat to trick Hela, which is deception in an open battle; the form makes no hidden or invisible approach."
+  ],
+  "teleport": [
+   "no",
+   "He reaches the Lightforce dimension and Venomworld's mindscape by travelling and invading, and the form gains no blink or portal power of its own."
+  ],
+  "giants": [
+   "no",
+   "The form changes his power, joining light to darkness, not his body; base Knull is drawn at human scale beside Thor and the Sentry."
+  ],
+  "women": [
+   "no",
+   "The King in All is Knull, referred to as he throughout Queen in Black and the Defenders of Light and Dark coverage."
+  ],
+  "red": [
+   "no",
+   "Queen in Black draws him in white and blue armor once he holds the Illuminated's light, and Knull (2026) gave him golden armor, neither of them red."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the same ancient god who predates the current universe, adult in every panel described."
+  ],
+  "mortal": [
+   "no",
+   "The King in All is a primordial god holding both the God of Light's power and the living abyss, the opposite of an ordinary human."
+  ]
+ },
  "mcu:Nezarr the Calculator": {
   "flight": [
    "unresolved",

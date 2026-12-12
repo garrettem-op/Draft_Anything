@@ -39,7 +39,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved again 2026-12-09: Mortal Kombat additions (Kitana and Motaro teleport, Kano, Jax and Sonya Blade tech, Shang Tsung magic).
 // Re-pinned 2026-12-11: the campaign tag disposition ledger (PRs #749/#751/#752/#754 additions) added 73 reviewed grants
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
-const PINNED_INDEX_DIGEST = '908ff2a29499ebf21648d22bf509669aa2378ae4d9682a1a26803988811e4c2f';
+// Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
+const PINNED_INDEX_DIGEST = 'f564d332178363e2a47d1000960bf22ac0a88490ee98571ff2610182de955809';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);
