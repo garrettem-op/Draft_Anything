@@ -41,7 +41,7 @@ module.exports = { records: {
       healing: d('yes', 'He regrows lost limbs and his skull with hellfire and recovered from wounds made by Zadkiel\'s heavenly weapons (Ghost Rider vol. 6 #25); the official profile lists a healing factor.', ['f', 'w', 'm']),
       giants: d('yes', 'He grew until he was comparable in size to Galactus in Ghost Rider vs. Galactus #1 (2025), and the Marvel Wiki also cites growth in Uncanny Avengers Annual #1 and Ghost Rider vol. 2 #71.', ['g', 'f']),
       women: d('no', 'Johnny Blaze is a man, a stunt motorcyclist referred to as he in every source, and the official profile gives his male stats.', ['w', 'm']),
-      red: d('no', 'Ploog drew the costume "as black as I possibly could": black leather over a flaming skull, and the official profile lists him with no eyes or hair, so the design reads black and fire, not red.', ['w', 'm']),
+      red: d('yes', 'Owner ruling (GMAN, 2026-12-12): Johnny Blaze qualifies for Seeing Red. His signature image is a skull wreathed in blazing red-orange hellfire, on him and on the Hellcycle, which the ruling counts as a distinctly red design.', ['w', 'm']),
       kids: d('no', 'He takes on the curse as an adult professional stunt rider after his deal with Mephisto and has stayed an adult in every story since 1972.', ['w']),
       mortal: d('no', 'Bonded to the Spirit of Vengeance he has superhuman strength, near-invulnerability, regeneration and hellfire, so the roster\'s Ghost Rider is not an ordinary human.', ['w', 'f'])
     }
@@ -75,7 +75,7 @@ module.exports = { records: {
       healing: d('yes', 'The form is the same Rider, whose regeneration of limbs and skull carries over; the throne adds to his powers and removes none of them.', ['f', 'k']),
       giants: d('yes', 'He keeps the Rider\'s size alteration from the base, which grew him to Galactus\'s scale; becoming King changes his authority and his horned look, not that power.', ['f', 'v']),
       women: d('no', 'The King of Hell is Johnny Blaze, referred to as he and as Danny Ketch\'s older brother throughout the 2019 series.', ['k', 'v']),
-      red: d('no', 'The redesign adds horns shaped like a crown to his burning skull and a "more demonic" look; it keeps the Rider\'s black-and-fire colors rather than turning him red.', ['v', 'a']),
+      red: d('yes', 'Owner ruling (GMAN, 2026-12-12) on Johnny Blaze carries over: the King of Hell keeps the same burning hellfire skull, now crowned with horns, so the red-flame design that qualifies the base is still his.', ['v', 'a']),
       kids: d('no', 'He takes the throne as the adult Johnny Blaze after decades as Ghost Rider, older brother to Danny Ketch.', ['k', 'v']),
       mortal: d('no', 'He is the supernatural ruler of a Hell dimension bonded to a Spirit of Vengeance, the opposite of an ordinary human.', ['k', 'f'])
     }

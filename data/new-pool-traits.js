@@ -50,7 +50,7 @@
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief",
@@ -90,6 +90,7 @@
    'women:harrypotter:Norbert (Norberta)':{reason:'The dragon is confirmed female and renamed Norberta in Deathly Hallows.'},
    'women:lotr:Shelob':{reason:'Shelob is a female spider referred to as she in The Two Towers.'},
    "red:mcu:Arishem the Judge":{reason:"Arishem's Eternals design is red: the LEGO model of the film Celestial is dark red and pink over a black frame, and the concept art article identifies him by his head and red color.",url:"https://www.brickfanatics.com/lego-marvel-76155-in-arishems-shadow-review"},
+   "red:mcu:Ghost Rider (Johnny Blaze)":{reason:"Owner ruling (GMAN, 2026-12-12): Johnny Blaze qualifies for Seeing Red; his signature image is a skull and Hellcycle wreathed in blazing red-orange hellfire.",url:"https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze)"},
    "red:games:Shang Tsung":{reason:"From Deadly Alliance on he wears a heavy red uniform, and the 2011 and Mortal Kombat 11 robes are crimson with gold trim.",url:"https://mortalkombat.fandom.com/wiki/Shang_Tsung"},
    "red:games:Ken Masters":{reason:"His signature design is a bright red gi with a black belt in the Street Fighter II era and the 1994 film, with red accents in later outfits.",url:"https://streetfighter.fandom.com/wiki/Ken_Masters"},
    "red:games:Zangief":{reason:"He wears red wrestling trunks with gold trim in Street Fighter II, a red cloak from Alpha 2, a red suit in Street Fighter V and red-and-white tights in Street Fighter 6.",url:"https://streetfighter.fandom.com/wiki/Zangief"},

@@ -779,9 +779,9 @@
     "forms": 266,
     "abilityGranted": 1405,
     "abilityMissing": 13679,
-    "traitGranted": 682,
+    "traitGranted": 683,
     "traitRejected": 5,
-    "traitUnreviewed": 4341,
+    "traitUnreviewed": 4340,
     "formTagsPending": 4256
   },
   "byPool": {
@@ -11644,7 +11644,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze)",
+            "reason": "Owner ruling (GMAN, 2026-12-12): Johnny Blaze qualifies for Seeing Red; his signature image is a skull and Hellcycle wreathed in blazing red-orange hellfire."
           },
           "kids": {
             "decision": "needs-individual-review"

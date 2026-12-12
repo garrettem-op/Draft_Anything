@@ -176,7 +176,7 @@ yes('mcu:Ghost Rider (Johnny Blaze)','King of Hell','magic','The Damnation Stare
 yes('mcu:Ghost Rider (Johnny Blaze)','King of Hell','psychic','As King he senses sin across a city and judges souls with the Damnation Stare, sharpening the base Penance Stare.','https://marvel.fandom.com/wiki/Ghost_Rider_Vol_9_1');
 yes('mcu:Ghost Rider (Johnny Blaze)','King of Hell','teleport','He drops through a portal from Hell to Earth to hunt escaped demons in Ghost Rider (2019) #1.','https://marvel.fandom.com/wiki/Ghost_Rider_Vol_9_1');
 no('mcu:Ghost Rider (Johnny Blaze)','King of Hell','mortal','The supernatural ruler of a Hell dimension bonded to a Spirit of Vengeance, not an ordinary human.','https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell');
-no('mcu:Ghost Rider (Johnny Blaze)','King of Hell','red','The redesign adds horns like a crown to his burning skull and keeps the Rider\'s black-and-fire colors.','https://marvel.fandom.com/wiki/Ghost_Rider_Vol_9_1');
+yes('mcu:Ghost Rider (Johnny Blaze)','King of Hell','red','Owner ruling 2026-12-12: Johnny Blaze is red; the King of Hell keeps the same blazing hellfire skull, now with crown-like horns.','https://marvel.fandom.com/wiki/Ghost_Rider_Vol_9_1');
 
 // Campaign disposition rulings (2026-12-10). Each record restates the matching entry in data/campaign-dispositions; 'unverified' holds an inherited base grant until the open question is settled.
 no("games:Kitana","Kitana Kahn","flight","Neither Mortal Kombat 1 parent has flight: Kitana's Air Float is a Mortal Kombat X and 11 move and Shao's kit is axe strikes.","https://mortalkombat.fandom.com/wiki/Kitana");

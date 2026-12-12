@@ -1836,10 +1836,6 @@ const notes={
    "no",
    "Johnny Blaze is a man, a stunt motorcyclist referred to as he in every source, and the official profile gives his male stats."
   ],
-  "red": [
-   "no",
-   "Ploog drew the costume \"as black as I possibly could\": black leather over a flaming skull, and the official profile lists him with no eyes or hair, so the design reads black and fire, not red."
-  ],
   "kids": [
    "no",
    "He takes on the curse as an adult professional stunt rider after his deal with Mephisto and has stayed an adult in every story since 1972."
@@ -1873,10 +1869,6 @@ const notes={
   "women": [
    "no",
    "The King of Hell is Johnny Blaze, referred to as he and as Danny Ketch's older brother throughout the 2019 series."
-  ],
-  "red": [
-   "no",
-   "The redesign adds horns shaped like a crown to his burning skull and a \"more demonic\" look; it keeps the Rider's black-and-fire colors rather than turning him red."
   ],
   "kids": [
    "no",

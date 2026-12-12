@@ -159,7 +159,8 @@ test('no required identity is ever shown as unverified: every reviewed tag gives
 test('Ghost Rider (Johnny Blaze): hand-checked Campaign verdicts for the base and the King of Hell form',()=>{
   const gr=get('mcu:Ghost Rider (Johnny Blaze)');
   const want={fire:true,magic:true,psychic:true,healing:true,giants:true,flight:true,teleport:true,
-    aquatic:false,ice:false,electric:false,tech:false,stealth:false,women:false,red:false,kids:false,mortal:false};
+    red:true, // owner ruling 2026-12-12
+    aquatic:false,ice:false,electric:false,tech:false,stealth:false,women:false,kids:false,mortal:false};
   for(const [tag,ok] of Object.entries(want))for(const side of ['player','cpu']){
     assert.equal(!!base(gr,RULE[tag],side).allowed,ok,'base '+tag+' '+side);
     assert.equal(!!surged(gr,'King of Hell',RULE[tag],side).allowed,ok,'King of Hell '+tag+' '+side);
