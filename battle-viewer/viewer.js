@@ -282,7 +282,7 @@
     const foe = 1 - side, targets = ['d1', 'd2', 'd3', 'tk1', 'tk2'].map(sl => geo.slotPos(sl, foe));
     const sortie = ({ charge: { frac: .55, period: 7, mode: 'cross' }, swarm: { frac: .7, period: 6, mode: 'cross' }, guerrilla: { frac: .65, period: 8.5, mode: 'flank' }, armour: { frac: .3, period: 9, mode: 'cross' } })[style] || null;
     const stance = { phalanx: 'brace', bodyguard: 'brace', gunline: 'aim' }[style] || null;
-    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null };
+    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null, kit: info.kit || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)
@@ -471,6 +471,119 @@
         c.fillStyle = 'rgba(255,214,102,.9)'; c.beginPath(); c.moveTo(x, yy - 26); c.lineTo(x + 12, yy); c.lineTo(x, yy + 26); c.lineTo(x - 12, yy); c.fill();
         c.fillStyle = 'rgba(120,230,255,.35)'; c.beginPath(); c.arc(x, yy, 30, 0, 7); c.fill();
       });
+    } else if (name === 'Starship corridor') {
+      // A narrow metal corridor: deck plating between two bulkheads with running lights.
+      fill('#4a515c', '#3b414b');
+      c.strokeStyle = 'rgba(20,24,30,.55)'; c.lineWidth = 2;
+      const wall = 64, w1 = top + wall, w2 = VH - wall;
+      for (let x = 0; x <= VW; x += 80) { c.beginPath(); c.moveTo(x, w1); c.lineTo(x, w2); c.stroke(); }
+      for (let y = w1; y <= w2; y += 60) { c.beginPath(); c.moveTo(0, y); c.lineTo(VW, y); c.stroke(); }
+      scatter(120, 70, (x, y, r) => { c.fillStyle = 'rgba(200,210,225,.18)'; c.beginPath(); c.arc(x, y, 2, 0, 7); c.fill(); });
+      for (const [y0, y1, edge] of [[top, w1, w1], [w2, VH, w2]]) {
+        const g = c.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#22262e'); g.addColorStop(1, '#2c323b'); c.fillStyle = g; c.fillRect(0, y0, VW, y1 - y0);
+        c.fillStyle = '#7d8696'; c.fillRect(0, edge - 5, VW, 10);
+        for (let x = 30; x < VW; x += 120) { c.fillStyle = '#353b45'; c.fillRect(x, y0 + 10, 70, y1 - y0 - 20); c.fillStyle = 'rgba(120,220,255,.75)'; c.fillRect(x + 10, edge + (edge === w1 ? -14 : 8), 50, 5); }
+      }
+    } else if (name === 'Haunted crypt') {
+      // Tight tomb passages: flagstones, stone coffins along the walls, candle glow.
+      fill('#3a3a40', '#2b2b31');
+      c.strokeStyle = 'rgba(10,10,14,.5)'; c.lineWidth = 3;
+      for (let y = top; y < VH; y += 54) for (let x = (y / 54 % 2) * 45; x < VW; x += 90) { c.strokeRect(x, y, 90, 54); }
+      const cw1 = top + 70, cw2 = VH - 70;
+      c.fillStyle = 'rgba(20,20,26,.85)'; c.fillRect(0, top, VW, cw1 - top); c.fillRect(0, cw2, VW, VH - cw2);
+      for (const [yy, edge] of [[cw1 - 52, cw1], [cw2 + 16, cw2]]) for (let x = 40; x < VW; x += 170) {
+        c.fillStyle = '#5a5a62'; c.strokeStyle = '#14161d'; c.lineWidth = 2; c.beginPath(); c.roundRect(x, yy, 110, 36, 10); c.fill(); c.stroke();
+        c.strokeStyle = 'rgba(20,20,26,.6)'; c.beginPath(); c.moveTo(x + 55, yy + 6); c.lineTo(x + 55, yy + 30); c.moveTo(x + 44, yy + 14); c.lineTo(x + 66, yy + 14); c.stroke();
+        const cx = x + 140, cy = edge + (edge === cw1 ? -10 : 10), glow = c.createRadialGradient(cx, cy, 2, cx, cy, 60); glow.addColorStop(0, 'rgba(255,200,110,.45)'); glow.addColorStop(1, 'rgba(255,200,110,0)');
+        c.fillStyle = glow; c.beginPath(); c.arc(cx, cy, 60, 0, 7); c.fill(); c.fillStyle = '#ffe2a0'; c.beginPath(); c.arc(cx, cy, 3, 0, 7); c.fill();
+      }
+      scatter(30, 330, (x, y, r) => { c.fillStyle = 'rgba(160,255,190,.10)'; c.beginPath(); c.ellipse(x, y, 40 + r * 60, 10 + r * 10, 0, 0, 7); c.fill(); });
+    } else if (name === 'Dojo') {
+      // An indoor hall: polished boards, mats in the middle, paper walls at both ends.
+      fill('#b0854f', '#9c7443');
+      c.strokeStyle = 'rgba(70,45,20,.35)'; c.lineWidth = 2;
+      for (let y = top; y < VH; y += 26) { c.beginPath(); c.moveTo(0, y); c.lineTo(VW, y); c.stroke(); }
+      scatter(90, 80, (x, y) => { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 26); c.stroke(); });
+      c.fillStyle = '#c9c08a'; c.strokeStyle = '#3a2a18'; c.lineWidth = 4;
+      for (let x = VW * .2; x < VW * .8; x += VW * .15) { c.fillRect(x, band + 20, VW * .15, band2 - band - 40); c.strokeRect(x, band + 20, VW * .15, band2 - band - 40); }
+      for (const [y0, h2] of [[top, 56], [VH - 56, 56]]) {
+        c.fillStyle = '#efe7d2'; c.fillRect(0, y0, VW, h2); c.strokeStyle = '#4a3420'; c.lineWidth = 4;
+        for (let x = 0; x <= VW; x += 60) { c.beginPath(); c.moveTo(x, y0); c.lineTo(x, y0 + h2); c.stroke(); }
+        c.lineWidth = 2; for (let y = y0; y <= y0 + h2; y += 30) { c.beginPath(); c.moveTo(0, y); c.lineTo(VW, y); c.stroke(); }
+      }
+    } else if (name === 'Throne room') {
+      // A palace hall: marble floor, a long carpet, rows of pillars and a throne at the head.
+      fill('#d9d2c4', '#c5bdae');
+      c.fillStyle = 'rgba(90,80,70,.14)';
+      for (let y = top; y < VH; y += 60) for (let x = (y / 60 % 2) * 60; x < VW; x += 120) c.fillRect(x, y, 60, 60);
+      c.fillStyle = '#8a1f2a'; c.fillRect(0, tl.midY - 50, VW, 100); c.fillStyle = '#d9a83a'; c.fillRect(0, tl.midY - 50, VW, 6); c.fillRect(0, tl.midY + 44, VW, 6);
+      for (const yy of [band - 10, band2 + 10]) for (let x = 60; x < VW; x += 200) {
+        c.fillStyle = 'rgba(0,0,0,.25)'; c.beginPath(); c.arc(x + 8, yy + 8, 30, 0, 7); c.fill();
+        c.fillStyle = '#f2ede2'; c.strokeStyle = '#8a8070'; c.lineWidth = 3; c.beginPath(); c.arc(x, yy, 30, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.arc(x, yy, 20, 0, 7); c.stroke();
+      }
+      c.fillStyle = '#d9a83a'; c.strokeStyle = '#5a3a10'; c.lineWidth = 3; c.beginPath(); c.roundRect(VW / 2 - 40, top + 8, 80, 50, 8); c.fill(); c.stroke();
+      c.fillStyle = '#8a1f2a'; c.fillRect(VW / 2 - 26, top + 20, 52, 30);
+    } else if (name === 'Deep jungle') {
+      // Thick cover: dark undergrowth, huge leaves crowding the edges, hanging vines.
+      fill('#24401f', '#1b331a');
+      scatter(360, 90, (x, y, r) => { c.fillStyle = r > .5 ? 'rgba(10,30,10,.4)' : 'rgba(110,160,60,.16)'; c.beginPath(); c.ellipse(x, y, 4 + r * 12, 2 + r * 5, r * 3, 0, 7); c.fill(); });
+      scatter(70, 910, (x, y, r, i) => {
+        const yy = i % 2 ? top + r * (band - top + 40) : VH - r * (VH - band2 + 40);
+        c.save(); c.translate(x, yy); c.rotate(r * 6.28); c.fillStyle = r > .5 ? '#2f6a2a' : '#3d7f33'; c.strokeStyle = 'rgba(10,30,10,.7)'; c.lineWidth = 2;
+        c.beginPath(); c.ellipse(0, 0, 50 + r * 30, 16 + r * 8, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(-50 - r * 30, 0); c.lineTo(50 + r * 30, 0); c.stroke(); c.restore();
+      });
+      c.strokeStyle = 'rgba(70,110,40,.6)'; c.lineWidth = 4;
+      scatter(14, 960, (x, y, r) => { c.beginPath(); c.moveTo(x, top); c.quadraticCurveTo(x + 30, top + 60 + r * 80, x - 10, top + 120 + r * 160); c.stroke(); });
+    } else if (name === 'Colosseum') {
+      // A sand arena ringed by stone stands.
+      fill('#d9b77a', '#c9a467');
+      scatter(300, 100, (x, y, r) => { c.fillStyle = r > .5 ? 'rgba(140,100,50,.18)' : 'rgba(255,240,200,.2)'; c.fillRect(x, y, 2 + r * 4, 2 + r * 3); });
+      for (const [cy, sgn] of [[top - 40, 1], [VH + 40, -1]]) for (let k = 0; k < 4; k++) {
+        c.fillStyle = k % 2 ? '#a8957a' : '#bcaa8e'; c.strokeStyle = 'rgba(60,45,30,.5)'; c.lineWidth = 2;
+        c.beginPath(); c.ellipse(VW / 2, cy, VW * .62 - k * 26, 130 - k * 24, 0, 0, 7); c.fill(); c.stroke();
+      }
+      c.strokeStyle = 'rgba(120,80,40,.35)'; c.lineWidth = 4; c.beginPath(); c.ellipse(VW / 2, tl.midY, VW * .44, (band2 - band) * .55, 0, 0, 7); c.stroke();
+    } else if (name === 'Atlantis') {
+      // A sunken city on the sea floor: sand, broken columns, domes and coral, light from far above.
+      fill('#1d6f8a', '#0e3f5c');
+      scatter(160, 110, (x, y, r) => { c.fillStyle = r > .5 ? 'rgba(230,210,160,.16)' : 'rgba(10,40,60,.25)'; c.beginPath(); c.ellipse(x, y, 10 + r * 30, 4 + r * 8, 0, 0, 7); c.fill(); });
+      for (const yy of [band - 30, band2 + 30]) for (let x = 70; x < VW; x += 230) {
+        c.fillStyle = 'rgba(0,0,0,.25)'; c.beginPath(); c.ellipse(x + 10, yy + 34, 70, 18, 0, 0, 7); c.fill();
+        c.fillStyle = '#9fc7c9'; c.strokeStyle = '#2a5560'; c.lineWidth = 3; c.beginPath(); c.arc(x, yy + 20, 52, Math.PI, 0); c.closePath(); c.fill(); c.stroke();
+        c.fillStyle = '#e0c27a'; c.beginPath(); c.arc(x, yy - 34, 7, 0, 7); c.fill();
+        for (const k of [-1, 1]) { c.fillStyle = '#c9dcd8'; c.beginPath(); c.roundRect(x + k * 80 - 9, yy - 28 + (k > 0 ? 18 : 0), 18, 50 - (k > 0 ? 18 : 0), 3); c.fill(); c.stroke(); }
+      }
+      scatter(40, 140, (x, y, r, i) => { const yy = i % 2 ? top + 20 + r * 60 : VH - 20 - r * 60; c.strokeStyle = ['#ff7a8a', '#ffb347', '#c86bff'][i % 3]; c.lineWidth = 4; for (let k = -2; k <= 2; k++) { c.beginPath(); c.moveTo(x, yy + 12); c.lineTo(x + k * 9, yy - 10 - r * 10); c.stroke(); } });
+    } else if (name === 'Dragon\u2019s volcano') {
+      // Black basalt cut by glowing lava rivers, ash in the air.
+      fill('#3a2a26', '#2a1d1a');
+      scatter(240, 120, (x, y, r) => { c.fillStyle = r > .5 ? 'rgba(0,0,0,.3)' : 'rgba(120,80,60,.18)'; c.beginPath(); c.arc(x, y, 4 + r * 14, 0, 7); c.fill(); });
+      for (const [y0, amp, ph] of [[band - 10, 18, 0], [band2 + 20, 24, 2], [top + 30, 10, 4]]) {
+        c.strokeStyle = 'rgba(255,110,30,.35)'; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath(); for (let x = -20; x <= VW + 20; x += 30) c.lineTo(x, y0 + Math.sin(x * .01 + ph) * amp); c.stroke();
+        c.strokeStyle = '#ff7a1e'; c.lineWidth = 16; c.beginPath(); for (let x = -20; x <= VW + 20; x += 30) c.lineTo(x, y0 + Math.sin(x * .01 + ph) * amp); c.stroke();
+        c.strokeStyle = '#ffd25a'; c.lineWidth = 5; c.beginPath(); for (let x = -20; x <= VW + 20; x += 30) c.lineTo(x, y0 + Math.sin(x * .01 + ph) * amp); c.stroke();
+      }
+      c.strokeStyle = 'rgba(255,120,40,.5)'; c.lineWidth = 2;
+      scatter(40, 150, (x, y, r) => { c.beginPath(); c.moveTo(x, y); c.lineTo(x + 20 * r, y + 14); c.lineTo(x + 10, y + 30 * r); c.stroke(); });
+    } else if (name === 'Open ocean') {
+      // Wide open water: deep blue, light shafts from the surface, a school of fish, a dim sea floor far below.
+      fill('#1f78a8', '#0a2f52');
+      c.fillStyle = 'rgba(255,255,255,.07)';
+      for (let k = 0; k < 7; k++) { const x = 120 + k * 230; c.beginPath(); c.moveTo(x, top); c.lineTo(x + 60, top); c.lineTo(x + 220, VH); c.lineTo(x + 120, VH); c.fill(); }
+      scatter(70, 170, (x, y, r) => { c.fillStyle = 'rgba(180,230,255,.35)'; c.save(); c.translate(x, top + 20 + r * 120); c.beginPath(); c.ellipse(0, 0, 7, 3, 0, 0, 7); c.fill(); c.beginPath(); c.moveTo(-6, 0); c.lineTo(-11, -3); c.lineTo(-11, 3); c.fill(); c.restore(); });
+      c.fillStyle = 'rgba(30,60,60,.45)'; c.beginPath(); c.moveTo(0, VH); for (let x = 0; x <= VW; x += 40) c.lineTo(x, VH - 30 - Math.sin(x * .006) * 14 - hash(x) * 10); c.lineTo(VW, VH); c.fill();
+      c.strokeStyle = 'rgba(60,140,80,.55)'; c.lineWidth = 5;
+      scatter(18, 180, (x, y, r) => { c.beginPath(); c.moveTo(x, VH); for (let k = 1; k < 6; k++) c.lineTo(x + Math.sin(k + r * 6) * 10, VH - k * (14 + r * 12)); c.stroke(); });
+    } else if (name === 'Open sky') {
+      // A battle in the clouds: blue sky, cloud banks drifting far below.
+      fill('#7cc4f2', '#bfe3fa');
+      scatter(26, 190, (x, y, r) => {
+        c.fillStyle = 'rgba(255,255,255,.75)';
+        for (let k = 0; k < 5; k++) { c.beginPath(); c.ellipse(x + (k - 2) * 34, y + Math.sin(k * 2) * 10, 40 + r * 30, 18 + r * 10, 0, 0, 7); c.fill(); }
+      });
+      c.fillStyle = 'rgba(255,255,255,.35)'; scatter(60, 200, (x, y, r) => { c.beginPath(); c.ellipse(x, y, 60 + r * 80, 8 + r * 6, 0, 0, 7); c.fill(); });
+      c.strokeStyle = 'rgba(40,60,80,.5)'; c.lineWidth = 2;
+      scatter(10, 210, (x, y) => { c.beginPath(); c.moveTo(x - 8, y); c.quadraticCurveTo(x - 4, y - 5, x, y); c.quadraticCurveTo(x + 4, y - 5, x + 8, y); c.stroke(); });
     } else {
       fill('#3a3640', '#2a2730');
       c.strokeStyle = 'rgba(255,255,255,.08)'; c.lineWidth = 3;
@@ -811,7 +924,43 @@
   const GENERIC_LOOK = ['#7d8696', '#d9dde5', 'blade', 1];
   // One small humanoid: head, torso, swinging legs, and the kit in its hands. Walks when it moves, swings
   // when it fights, braces or aims when its army's style is defensive.
-  function drawSoldier(c, p, look, team, t) {
+  // What a soldier wears to fight under water or in the sky (army-beta/battle.js, KITS). Drawn in the
+  // soldier's own frame: feet at 0, head near -15. `hx` is the head's x, `hy` its y.
+  function drawKit(c, kit, f, hx, hy, t, d, rider) {
+    const water = kit.medium === 'water';
+    if (water) {
+      if (!rider && kit.id === 'scuba') {
+        c.fillStyle = '#f2c81e'; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.roundRect(-f * 5.6 - 2, hy + 3, 4, 9, 1.8); c.fill(); c.stroke();
+        c.fillStyle = '#7fd8ff'; c.beginPath(); c.roundRect(hx + f * .4 - 2.4, hy - 2, 4.8, 3, 1.2); c.fill(); c.stroke();
+        c.strokeStyle = '#1d2a3a'; c.lineWidth = .8; c.beginPath(); c.moveTo(hx - f * 2.4, hy); c.quadraticCurveTo(-f * 5, hy + 1, -f * 5.6, hy + 3); c.stroke();
+        c.fillStyle = '#1d2a3a'; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 1.2, -.5); c.lineTo(s * 1.2 + f * 4, 1.2); c.lineTo(s * 1.2, 1.6); c.fill(); }
+      } else if (!rider && kit.id === 'sealed') {
+        c.strokeStyle = 'rgba(200,240,255,.9)'; c.fillStyle = 'rgba(160,220,255,.25)'; c.lineWidth = .9; c.beginPath(); c.arc(hx, hy, 4.4, 0, 7); c.fill(); c.stroke();
+      }
+      // bubbles rising from the head
+      c.fillStyle = 'rgba(220,245,255,.85)';
+      for (let j = 0; j < 2; j++) { const u = ((t * .7 + d.ph + j * .5) % 1 + 1) % 1; c.globalAlpha = 1 - u; c.beginPath(); c.arc(hx + Math.sin(u * 9 + j) * 1.5, hy - 4 - u * 14, .8 + u * .9, 0, 7); c.fill(); }
+      c.globalAlpha = 1;
+      return;
+    }
+    if (rider) {
+      // A mount that flies: broad wings over its back.
+      if (kit.id === 'native') { const flap = Math.sin(t * 6 + d.ph) * 3; c.fillStyle = 'rgba(70,140,190,.9)'; c.strokeStyle = '#14161d'; c.lineWidth = .9; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(-3, -6); c.lineTo(-1 + s * 2, -6 - 9 - flap); c.lineTo(5, -5); c.closePath(); c.fill(); c.stroke(); } }
+      return;
+    }
+    if (kit.id === 'jetpack') {
+      c.fillStyle = '#7d8696'; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.roundRect(-f * 5.4 - 1.8, hy + 4, 3.6, 7, 1.2); c.fill(); c.stroke();
+      const fl = 3 + Math.sin(t * 30 + d.ph * 5) * 1.5; c.fillStyle = '#ffb347'; c.beginPath(); c.moveTo(-f * 5.4 - 1.4, hy + 11); c.lineTo(-f * 5.4, hy + 11 + fl); c.lineTo(-f * 5.4 + 1.4, hy + 11); c.fill();
+    } else if (kit.id === 'glider') {
+      const flap = Math.sin(t * 2 + d.ph) * .8;
+      c.fillStyle = 'rgba(240,236,220,.9)'; c.strokeStyle = '#14161d'; c.lineWidth = .9;
+      c.beginPath(); c.moveTo(-f * 1, hy + 4); c.lineTo(-f * 12, hy + 1 + flap); c.lineTo(-f * 9, hy + 8); c.closePath(); c.fill(); c.stroke();
+      c.beginPath(); c.moveTo(f * 1, hy + 4); c.lineTo(f * 8, hy - 1 - flap); c.lineTo(f * 6, hy + 7); c.closePath(); c.fill(); c.stroke();
+    } else if (kit.id === 'native') {
+      c.fillStyle = 'rgba(140,230,255,.55)'; c.beginPath(); c.ellipse(0, 1.5, 4.5, 1.6, 0, 0, 7); c.fill();
+    }
+  }
+  function drawSoldier(c, p, look, team, t, kit) {
     const [fill, trim, gear, size] = look, k = size, f = p.face || 1, d = p.d;
     const mv = p.mv > 8 || p.act === 'run', rate = p.act === 'run' ? 15 : 9, ph = t * rate + d.ph, sw = Math.sin(ph), fight = p.act === 'fight';
     const x = p.x, y = p.y;
@@ -819,6 +968,8 @@
     // shadow and a team ring at the feet
     c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(0, 1, 6.5, 2.6, 0, 0, 7); c.fill();
     c.strokeStyle = team.main; c.lineWidth = 1.4; c.beginPath(); c.ellipse(0, 1, 6.2, 2.4, 0, 0, 7); c.stroke();
+    // Flyers hang above their shadow; swimmers drift.
+    if (kit) c.translate(0, kit.medium === 'air' ? -9 - Math.sin(t * 2 + d.ph) * 2.5 : -3 - Math.sin(t * 1.4 + d.ph) * 2);
     if (gear === 'rider') {
       const gal = mv ? Math.sin(ph * 1.2) * 2.4 : 0;
       c.fillStyle = '#6b4a2e'; c.strokeStyle = '#14161d'; c.lineWidth = 1.2;
@@ -829,6 +980,7 @@
       c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(0, -16, 2.7, 0, 7); c.fill(); c.stroke();
       c.strokeStyle = trim; c.lineWidth = 1.5; c.beginPath(); c.moveTo(f * 1, -11); c.lineTo(f * (fight ? 10 + sw * 3 : 9), -16 - (fight ? 0 : 2)); c.stroke();
       c.fillStyle = team.main; c.fillRect(-2.2, -9.5, 4.4, 1.8);
+      if (kit) drawKit(c, kit, f, 0, -16, t, d, true);
       c.restore(); return;
     }
     const step = mv ? sw * 3.4 : sw * .25, bob = mv ? Math.abs(sw) * -1.2 : 0;
@@ -863,6 +1015,7 @@
     } else if (gear === 'bot') {
       c.lineWidth = 2; c.beginPath(); c.moveTo(f * 1, hy); c.lineTo(f * 7, hy - (fight ? swing * 2 : 0)); c.stroke();
     }
+    if (kit) drawKit(c, kit, f, lean, -14.6 + bob, t, d, false);
     if (fight && Math.sin(ph * 1.4 + 1) > .93) { c.strokeStyle = '#fff3c4'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(f * 10, hy - 4); c.lineTo(f * 14, hy - 7); c.moveTo(f * 10, hy - 1); c.lineTo(f * 15, hy - 1); c.stroke(); }
     c.restore();
   }
@@ -1032,7 +1185,7 @@
     }
     c.globalAlpha = 1;
     const all = live[0].concat(live[1]).sort((a, b) => a.y - b.y);
-    for (const p of all) drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t);
+    for (const p of all) drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t, tl.armies[p.side].kit);
     drawSupport(c, tl, t);
     // Ambient skirmish: tracers and sparks along the line while both armies still stand.
     if (t > INTRO && t < tl.tEnd && live[0].length && live[1].length) {
@@ -1130,6 +1283,23 @@
     return amp ? { x: Math.sin(t * 90) * amp, y: Math.cos(t * 77) * amp } : { x: 0, y: 0 };
   }
 
+  // Under water everything sits in blue-green light with drifting bubbles; in the sky, cloud wisps pass over.
+  function drawMedium(c, tl, t) {
+    const medium = tl.replay.field && tl.replay.field.medium;
+    if (medium === 'water') {
+      c.save(); c.fillStyle = 'rgba(30,120,170,.14)'; c.fillRect(0, HUD, VW, VH - HUD);
+      c.strokeStyle = 'rgba(200,245,255,.10)'; c.lineWidth = 3;
+      for (let k = 0; k < 9; k++) { const y = HUD + 60 + k * 90; c.beginPath(); for (let x = 0; x <= VW; x += 50) c.lineTo(x, y + Math.sin(x * .012 + t * 1.3 + k) * 10); c.stroke(); }
+      c.fillStyle = 'rgba(220,245,255,.5)';
+      for (let j = 0; j < 40; j++) { const u = ((t * (.05 + hash(j) * .06) + hash(j + 99)) % 1 + 1) % 1, x = hash(j * 7 + 3) * VW + Math.sin(t + j) * 8, y = VH - u * (VH - HUD); c.beginPath(); c.arc(x, y, 1.5 + hash(j * 3) * 3, 0, 7); c.fill(); }
+      c.restore();
+    } else if (medium === 'air') {
+      c.save(); c.fillStyle = 'rgba(255,255,255,.22)';
+      for (let j = 0; j < 6; j++) { const x = ((hash(j * 5) * VW + t * (18 + j * 6)) % (VW + 400)) - 200, y = HUD + 40 + hash(j * 11) * (VH - HUD - 80); c.beginPath(); c.ellipse(x, y, 160, 26, 0, 0, 7); c.fill(); }
+      c.restore();
+    }
+  }
+
   function render(c, tl, t, cache) {
     const s = shakeAt(tl, t);
     c.save(); c.translate(s.x, s.y);
@@ -1142,6 +1312,7 @@
       if (e.t > t) break;
       if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images);
     }
+    drawMedium(c, tl, t);
     c.restore();
     drawHud(c, tl, t);
     drawOverlays(c, tl, t);

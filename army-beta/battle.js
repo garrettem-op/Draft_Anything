@@ -7,8 +7,61 @@ const fields = [
   {name:'Endor forest moon', frontage:16, range:0.45},
   {name:'Hoth', frontage:30, range:0.85},
   {name:'Wakanda', frontage:24, range:0.55},
-  {name:'Aiur', frontage:36, range:0.35}
+  {name:'Aiur', frontage:36, range:0.35},
+  // Ten more grounds (owner request, 2026-12-12), from close quarters to wide open. `medium` is where the
+  // fight happens: on land, under water or in the sky. `challenges` names the Campaign challenges (by rule)
+  // that are always fought there. Frontage and range are game design values, not research claims.
+  {name:'Starship corridor', frontage:4,  range:0.20, medium:'land',  space:'close',  challenges:['tech']},
+  {name:'Haunted crypt',     frontage:6,  range:0.10, medium:'land',  space:'close',  challenges:['undead']},
+  {name:'Dojo',              frontage:8,  range:0.05, medium:'land',  space:'close',  challenges:['martial-arts']},
+  {name:'Throne room',       frontage:12, range:0.20, medium:'land',  space:'close',  challenges:['royalty']},
+  {name:'Deep jungle',       frontage:14, range:0.15, medium:'land',  space:'medium', challenges:['animal']},
+  {name:'Colosseum',         frontage:16, range:0.10, medium:'land',  space:'medium', challenges:['sword']},
+  {name:'Atlantis',          frontage:20, range:0.30, medium:'water', space:'medium', challenges:['aquatic']},
+  {name:'Dragon\u2019s volcano', frontage:24, range:0.45, medium:'land', space:'open', challenges:['dragon','fire','earth']},
+  {name:'Open ocean',        frontage:40, range:0.55, medium:'water', space:'open',   challenges:['aquatic']},
+  {name:'Open sky',          frontage:48, range:0.85, medium:'air',   space:'open',   challenges:['flight']}
 ];
+const fieldsFor = rule => rule ? fields.filter(f=>f.challenges?.includes(rule)) : [];
+
+// What each army wears to fight under water or in the sky (owner direction, 2026-12-12: armies must bring
+// units who can fight there, e.g. scuba gear). Every army can fight on every ground, but how well depends on
+// its kit. The kit shows on the soldiers in the battle viewer. Game design values, not research claims.
+//   hit     multiplier on the army's blows
+//   ranged  extra multiplier on ranged fire (bullets and arrows are weak under water)
+//   evade   share of troop losses avoided by moving freely in their own element
+// The same `hit` also scales how well the troops screen their heroes: swimmers in scuba gear cannot
+// throw themselves in front of a blow the way natives can.
+const KITS = Object.freeze({
+  water: {
+    native: {id:'native', name:'Native swimmers', hit:1.2,  ranged:1,    evade:0.15, summary:'At home under water: they swim faster and hit harder than anyone in gear.'},
+    sealed: {id:'sealed', name:'Sealed suits',    hit:0.9,  ranged:0.80, summary:'Fight in sealed suits or machine bodies: steady, but their guns lose punch under water.'},
+    scuba:  {id:'scuba',  name:'Scuba gear',      hit:0.7,  ranged:0.60, summary:'Fight in scuba gear: slower blows, and their ranged weapons barely work under water.'},
+  },
+  air: {
+    native:  {id:'native',  name:'Born flyers',  hit:1.2,  ranged:1,    evade:0.15, summary:'They fly on their own or on mounts: at home in the open sky.'},
+    jetpack: {id:'jetpack', name:'Jetpacks',     hit:0.88, ranged:0.95, summary:'Fly on jetpacks: quick, but less steady than real flyers.'},
+    glider:  {id:'glider',  name:'Glider wings', hit:0.65, ranged:0.85, summary:'Fight on glider wings: they can stay up, but fight clumsily in the air.'},
+  },
+});
+// Armies not listed wear scuba gear under water and glider wings in the sky.
+const ARMY_KIT = Object.freeze({
+  water: {'gungan-grand-army':'native',
+          'trade-federation-b1':'sealed', 'ultron-sentries':'sealed', 'chitauri':'sealed', 'protoss-zealots':'sealed',
+          'raynors-raiders':'sealed', 'putty-patrol':'sealed', 'zergling-brood':'sealed'},
+  air:   {'pandoran-riders':'native', 'chitauri':'native', 'ultron-sentries':'native',
+          'imperial-stormtroopers':'jetpack', 'first-order':'jetpack', 'rebel-troopers':'jetpack', 'trade-federation-b1':'jetpack',
+          'raynors-raiders':'jetpack', 'protoss-zealots':'jetpack'},
+});
+// The kit an army fights in on this ground, or null on land.
+function kitFor(force, field) {
+  const medium=field?.medium;
+  if(!KITS[medium])return null;
+  const tier=ARMY_KIT[medium][force.id]||(medium==='water'?'scuba':'glider');
+  return {...KITS[medium][tier],medium};
+}
+// Which support can work there: no walkers, tanks or beasts under water or in the sky.
+const MEDIUM_SUPPORT = Object.freeze({water:['shield','burst'], air:['air']});
 
 // How each army fights (owner direction, 2026-12-11). A doctrine is a fighting style, not a rating: it
 // changes how the army's troops trade with the enemy's troops and how well they cover their heroes.
@@ -59,7 +112,7 @@ const SUPPORT = Object.freeze({
   'rebel-troopers':[{kind:'air',name:'Snowspeeder',minFrontage:24,every:3,kills:1,basis:'Hoth: snowspeeders harass the walkers'}],
   'host-of-valinor':[{kind:'air',heavy:true,name:'Great Eagles',minFrontage:24,every:3,kills:2,basis:'War of Wrath: the eagles of Manwe fly with the host'}],
   'angband-host':[{kind:'beast',name:'Wolf pack',minFrontage:12,every:3,kills:1,basis:'Silmarillion: wolves of Angband run with the orcs'}],
-  'morgul-host':[{kind:'beast',heavy:true,name:'Mordor trolls',every:4,kills:2,basis:'Siege of Gondor: trolls with the host'}],
+  'morgul-host':[{kind:'beast',heavy:true,name:'Mordor trolls',minFrontage:6,every:4,kills:2,basis:'Siege of Gondor: trolls with the host'}],
   'moria-orcs':[{kind:'beast',heavy:true,name:'Cave troll',maxFrontage:16,every:3,kills:2,basis:'Moria: the cave troll in the tomb chamber'}],
   'dora-milaje':[{kind:'beast',heavy:true,name:'War rhinos',minFrontage:16,every:3,kills:2,basis:'Wakanda: the border tribe rides rhinos'}],
 });
@@ -71,7 +124,9 @@ const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
 const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08, rivalScreen:0.5});
 // The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
 function supportFor(force, field) {
-  const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range;
+  const medium=MEDIUM_SUPPORT[field.medium];
+  const ok=u=>(u.minFrontage??0)<=field.frontage && (u.maxFrontage??Infinity)>=field.frontage && (u.minRange??0)<=field.range &&
+    (!medium||medium.includes(u.kind));
   const pick=(SUPPORT[force.id]||[]).find(ok);
   return pick?{...pick}:null;
 }
@@ -98,7 +153,7 @@ function validateForce(force) {
 function opportunity(force, field) {
   const r = force.ratings;
   return (r.meleeOffense * (1-field.range) + r.rangedOffense * field.range) *
-    (0.65 + r.mobility / 250) * Math.sqrt(Math.min(force.deployment.units / 5, field.frontage));
+    (0.65 + r.mobility / 250) * Math.sqrt(Math.min(force.deployment.units / 5, field.frontage)) * (kitFor(force, field)?.hit ?? 1);
 }
 function cpuPick(available, field, ownSupport, enemySupport) {
   const utility = (force, support) => opportunity(force, field) * support(force);
@@ -134,6 +189,7 @@ function startBattle(forces, teams, field, rng) {
     return command[i].rival?{...(d||{}),screen:(d?.screen||0.20)*COMMAND_EDGE.rivalScreen}:d;
   });
   const walker=forces.map(f=>supportFor(f,field));
+  const kits=forces.map(f=>kitFor(f,field));
   const walkerShots=[0,0], owed=[0,0], charged=[new Set(),new Set()];
   // V3: an item in the Commander's hands changes the army he leads (data/items.js, armyEffects).
   // Without one, `gear` is null and nothing below differs from a battle with no items.
@@ -200,6 +256,9 @@ function startBattle(forces, teams, field, rng) {
     // The attackers' style.
     let flanking=false;
     if(mine?.flank){flanking=rng()<mine.flank;hits*=flanking?mine.flankGain:mine.flankMiss;if(flanking)tactic.flank=true;}
+    // Under water or in the sky, the army's kit decides how well it fights there.
+    const kit=kits[side];
+    if(kit){hits*=kit.hit*(ranged?kit.ranged:1);tactic.kit=kit.id;}
     // First Order troopers are trained shots, unlike the Empire's.
     if(mine?.aim&&ranged)hits*=force.id==='first-order'?1:mine.aim;
     if(mine?.volley){hits*=ranged?mine.volley:mine.melee;if(ranged)tactic.volley=true;}
@@ -238,6 +297,7 @@ function startBattle(forces, teams, field, rng) {
       if(warded){unitLoss-=warded;tactic.warded=warded;}
     }
     if(unitLoss&&theirs?.evade)unitLoss-=Math.floor(unitLoss*theirs.evade);
+    if(unitLoss&&kits[other]?.evade)unitLoss-=Math.floor(unitLoss*kits[other].evade);
     // The defenders' item: troops kept standing, more of them under ranged fire, and an untouchable opening.
     if(gear){
       if(theirs2.opening>0){theirs2.opening--;theirs2.stats.prevented+=unitLoss;theirs2.stats.uses++;unitLoss=0;spared=true;tactic.spared=true;}
@@ -261,7 +321,7 @@ function startBattle(forces, teams, field, rng) {
     const area=effect.area||domain!=='physical' && ['Fire breath','Multiversal creation surge'].includes(attacker.ability?.move);
     const screen=!finisher && !attacker.powerStrike && domain==='physical' && defending.units>0;
     // An army made steadier by its Commander's item also screens its heroes better.
-    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*Math.min(.6,(theirs?.screen||0.20)*(1+(theirs2?.defense||0)))/4)):0;
+    const diverted=screen?4*Math.min(defending.units,Math.floor(damage*Math.min(.6,(theirs?.screen||0.20)*(1+(theirs2?.defense||0))*(kits[other]?.hit??1))/4)):0;
     // A line that absorbs a melee blow cuts down some of those who struck it.
     let riposte=0;
     if(!ranged&&!flanking&&!isTroops(attacker)&&theirs?.riposte&&defending.units>0){
@@ -320,8 +380,8 @@ function startBattle(forces, teams, field, rng) {
     return {transfer};
   }
   return {strike,defeat,isTroops,tactic:()=>lastTactic,
-    report:()=>({states,command,field:field.name,doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
+    report:()=>({states,command,field:field.name,medium:field.medium||'land',kits:kits.map(k=>k?{id:k.id,name:k.name,medium:k.medium}:null),doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
 }
 
-root.DA_ARMY_BATTLE={COMMAND_EDGE,forceIds,fields,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
+root.DA_ARMY_BATTLE={COMMAND_EDGE,forceIds,fields,fieldsFor,kitFor,KITS,ARMY_KIT,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
 })(globalThis);
