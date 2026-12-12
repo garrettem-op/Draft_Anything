@@ -554,12 +554,18 @@ function campaignHoldsAcceptedTag(c,acceptedTags){
   if(owned&&typeof owned.has==='function')return acceptedTags.some(tag=>owned.has(tag));
   return false;
 }
+function campaignPoolMembership(c){
+  // Mashup keeps the Games identity when a Pokémon is in both pools.
+  if(c.pool==='games'&&typeof getCands==='function'&&getCands('pokemon').some(p=>p.pool==='pokemon'&&p.n===c.n))
+    return ['games','pokemon'];
+  return [c.pool];
+}
 // Every Campaign stage passes through this same rule evaluator. Its explanation
 // drives rejection UI and tests, so the display can never disagree with scoring.
 function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
   const fail=(reason,source='campaign-rule')=>({allowed:false,reason,source});
   if(!c||!criteria)return fail('Character or challenge requirements are unavailable.');
-  if(Array.isArray(criteria.poolIds)&&!criteria.poolIds.includes(c.pool))
+  if(Array.isArray(criteria.poolIds)&&!campaignPoolMembership(c).some(pool=>criteria.poolIds.includes(pool)))
     return fail('This challenge requires a character from: '+criteria.poolIds.join(', ')+'.');
   if(criteria.trait){
     const record=campaignTraitEvidence(c,criteria.trait);
@@ -902,13 +908,6 @@ function renderCampaignSetup(){
 function campaignPickerPools(v) {
   return new Set(v.pickerPools || []);
 }
-function campaignPickerMembership(c) {
-  // Mashup deduplicates Pokemon also present in Games. Keep that same canonical
-  // character selectable under either source, without introducing a second ID.
-  const pools=[c.pool];
-  if(c.pool==='games' && getCands('pokemon').some(p=>p.n===c.n))pools.push('pokemon');
-  return pools.join(' ');
-}
 function campaignPickerMatches(row,q,pools) {
   return (!q || row.dataset.search.includes(q)) &&
     (!pools.size || row.dataset.pools.split(' ').some(p=>pools.has(p)));
@@ -970,7 +969,7 @@ function renderCampaignDraft(){
     <div class="picker-head"><div class="row" style="justify-content:space-between"><div><div class="eyebrow">Campaign draft</div><h3 class="h">${esc(pos.nm)}</h3></div><div class="row"><button class="btn small" data-act="camp-remove" ${v.roster[pos.id]?"":"disabled"}>Remove</button><button class="btn small" data-act="camp-close">Done</button></div></div><div class="needs">${needsText(pos).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(v.roster[pos.id],pos,{pickAct:'camp-pick',infoAct:'camp-info'})}
     <div class="picker-tools"><input id="camp-query" data-input="camp-query" type="text" value="${esc(v.query)}" placeholder="Search all ${all.length} characters" autocomplete="off" aria-label="Search characters">${campaignPickerFilterHTML(v)}</div>
-    <div class="picker-list-shell"><div class="plist hero-grid" id="camp-plist">${matches.map(c=>{const search=(c.n+" "+c.t).toLowerCase(),sources=campaignPickerMembership(c);const hidden=(q&&!search.includes(q))||(pools.size&&!sources.split(" ").some(p=>pools.has(p)));return `<div class="talent-entry" data-search="${esc(search)}" data-pools="${esc(sources)}" ${hidden?"hidden":""}><button class="cand" data-act="camp-pick" data-cid="${esc(c.id)}" ${blocked(c)||taken.has(c.id)&&v.roster[pos.id]?.id!==c.id?'disabled':''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span>${blocked(c)?'<span class="meta muted">'+esc(blocked(c))+'</span>':taken.has(c.id)?'<span class="meta muted">On roster</span>':''}</button><button type="button" class="btn info-button" data-act="camp-info" data-cid="${esc(c.id)}" aria-label="Where is ${esc(c.n)} from?" title="Character origin">ⓘ</button></div>`}).join('')}<div class="empty-state camp-no-matches" ${matches.some(c=>(!q||(c.n+' '+c.t).toLowerCase().includes(q))&&(!pools.size||campaignPickerMembership(c).split(' ').some(p=>pools.has(p))))?'hidden':''}>No characters match your search.</div></div>${pickerIndexHTML('camp-plist')}</div>
+    <div class="picker-list-shell"><div class="plist hero-grid" id="camp-plist">${matches.map(c=>{const search=(c.n+" "+c.t).toLowerCase(),sources=campaignPoolMembership(c);const hidden=(q&&!search.includes(q))||(pools.size&&!sources.some(p=>pools.has(p)));return `<div class="talent-entry" data-search="${esc(search)}" data-pools="${esc(sources.join(" "))}" ${hidden?"hidden":""}><button class="cand" data-act="camp-pick" data-cid="${esc(c.id)}" ${blocked(c)||taken.has(c.id)&&v.roster[pos.id]?.id!==c.id?'disabled':''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span>${blocked(c)?'<span class="meta muted">'+esc(blocked(c))+'</span>':taken.has(c.id)?'<span class="meta muted">On roster</span>':''}</button><button type="button" class="btn info-button" data-act="camp-info" data-cid="${esc(c.id)}" aria-label="Where is ${esc(c.n)} from?" title="Character origin">ⓘ</button></div>`}).join('')}<div class="empty-state camp-no-matches" ${matches.some(c=>(!q||(c.n+' '+c.t).toLowerCase().includes(q))&&(!pools.size||campaignPoolMembership(c).some(p=>pools.has(p))))?'hidden':''}>No characters match your search.</div></div>${pickerIndexHTML('camp-plist')}</div>
   </div>${lobbyTeamHTML(v.sport,cpuRoster,{theirs:true,name:st.rival,slots:allowedSet,key:'camp'})}</div><div class="sheet-backdrop open" data-act="camp-close"></div>`:
   `<div class="panel" style="padding:14px"><b>${filled===limit?'Roster ready':'Select a position on the field'}</b><p class="note" style="margin:6px 0 0">${filled}/${limit} selected. Tap a position to draft or replace; hold a filled position to drag and swap. Eligibility is checked in the active form when you submit. A Surge can qualify or disqualify a pick.</p></div>`;
   return `<section><div class="camp-exit-row"><button class="btn" data-act="camp-setup" aria-label="Exit the draft and go back to the Campaign overview">&larr; Exit to Campaign overview</button></div>${campaignProgress()}
