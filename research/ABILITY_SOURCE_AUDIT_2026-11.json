@@ -1,12 +1,12 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "f564d332178363e2a47d1000960bf22ac0a88490ee98571ff2610182de955809",
- "grants": 1371,
+ "indexDigest": "42d06e8f96b5ba6dab4386817f99451aca0031f737808b0ffeb2e1bf395ee8b5",
+ "grants": 1372,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 948,
+  "credible": 949,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
@@ -14,7 +14,7 @@
  "checkedBy": {
   "owner": 24,
   "review": 163,
-  "automated": 921,
+  "automated": 922,
   "none": 263
  },
  "byPool": {
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 110,
+   "credible": 111,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -167,7 +167,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 54,
+   "credible": 55,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 686,
+  "credible": 687,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +208,7 @@
  "hosts": {
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 523,
+  "community\t*.fandom.com": 524,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -1462,6 +1462,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Wears the vibranium nanotech Panther Habit"
+  },
+  {
+   "id": "mcu:Black Panther",
+   "pool": "mcu",
+   "character": "Black Panther",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/T%27Challa"
   },
   {
    "id": "mcu:Captain Marvel",

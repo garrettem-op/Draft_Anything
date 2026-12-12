@@ -119,3 +119,14 @@ test('sweep: every ledger decision (39 bases x 16 tags, 12 forms x 16 tags) is w
   }
   assert.equal(bases,39);assert.equal(forms,12);assert.equal(cells,51*16);
 });
+
+test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{
+  const panther=get('mcu:Black Panther');
+  for(const side of ['player','cpu']){
+    assert.equal(base(panther,'stealth',side).allowed,true,'Black Panther '+side);
+    for(const form of ["Intergalactic Emperor T'Challa",'Black Panther with Infinity Gauntlet','King of the Dead Black Panther']){
+      const r=surged(panther,form,'stealth',side);
+      assert.equal(r.allowed,true,form+' '+side+': '+(r.reason||''));
+    }
+  }
+});
