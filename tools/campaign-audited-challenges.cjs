@@ -30,6 +30,20 @@ function loadAudits() {
   return ctx.window.DA_CAMPAIGN_TAG_AUDITS || {};
 }
 
+// liveIdentities() follows loadGame(), which leaves out the Action Movies and Power Rangers
+// pools; the browser Mashup includes both, so their bases are audited too. Ranger forms
+// (mantles) are not in CAMPAIGN_VARIANTS and follow their base's record.
+function auditedIdentities(game) {
+  const live = liveIdentities(game);
+  const ctx = vm.createContext({ window: {} });
+  for (const f of ['data/new-pool-core.js', 'data/pools-action-movies.js', 'data/ranger-mantles.js'])
+    vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
+  const added = ctx.window.DA_ADDED_POOLS || {};
+  const extra = [];
+  for (const pool of ['actionmovies', 'rangers']) for (const e of (added[pool]?.entries || [])) extra.push(pool + ':' + e[0]);
+  return { ...live, extra, all: new Set([...live.all, ...extra]) };
+}
+
 function check(audits, live) {
   const problems = [], coverage = {};
   for (const tag of Object.keys(audits)) if (!AUDITED_TAGS.includes(tag)) problems.push('unknown audited tag ' + tag);
@@ -59,7 +73,7 @@ function check(audits, live) {
 
 function run(argv) {
   const game = loadGame();
-  const live = liveIdentities(game);
+  const live = auditedIdentities(game);
   const { problems, coverage } = check(loadAudits(), live);
   const mi = argv.indexOf('--missing');
   if (mi >= 0) { console.log((coverage[argv[mi + 1]]?.missing || []).join('\n')); return 0; }
@@ -73,4 +87,4 @@ function run(argv) {
 }
 
 if (require.main === module) process.exit(run(process.argv.slice(2)));
-module.exports = { AUDITED_TAGS, loadAudits, check, DIR };
+module.exports = { AUDITED_TAGS, loadAudits, check, auditedIdentities, DIR };
