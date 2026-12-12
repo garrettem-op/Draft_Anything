@@ -28,3 +28,24 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `95,88,99,70,92,99,94,90
 | Leadership | 88 | Commands the symbiote armies and dragons through a hive mind, but his own symbiotes rebelled and jailed him on Klyntar. | https://en.wikipedia.org/wiki/Knull |
 
 **King in All** (form, Queen in Black 2026): `clu +10, acc +6, iq +5`. The feigned defeat that let him kill Hela is the most calculated win in his record (Clutch, Game IQ), and the God of Light's power adds a ranged light weapon (Spear of Light) to his kit (Accuracy). Source: https://en.wikipedia.org/wiki/Queen_in_Black, https://screenrant.com/king-black-ultimate-form-knull/.
+
+## New character: Ghost Rider (Johnny Blaze) (MCU pool, added 2026-12-12)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `96,88,92,62,84,97,86,88,92,68,86,62`. Compared with Wolverine `80,86,92,54,86,99,...` (another regenerating brawler), Moon Knight `80,88,84,68,...` and Human Torch `99,82,60,52,...`. Research record: `research/option-c/batches/claude-mcu-20261212-ghost-rider.json`. The base is the original Ghost Rider, Johnny Blaze; Danny Ketch and Robbie Reyes are different hosts and would be their own roster entries.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 96 | The Hellcycle is his signature; on foot he moves far faster than a human (Heroes for Hire vol. 3 #2). | https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616) |
+| Agility | 88 | Dodged Thor's hammer (Avengers #214); a brawler, not an acrobat. | https://marvel.fandom.com/wiki/Avengers_Vol_1_214 |
+| Strength | 92 | Superhuman strength from Zarathos; below Hulk-class, since the World War Hulk fight went to the Hulk. | https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics |
+| Size | 62 | 6 ft 2 in and 220 lbs as the Rider (official profile); growth to Galactus's size is a separate power, tagged under giants. | https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics |
+| Leap | 84 | Drives up any vertical surface and jumps the Hellcycle; no flight of his own. | https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze) |
+| Endurance | 97 | Near-total invulnerability, no pain or fatigue, regrows limbs and skull (Ghost Rider vol. 6 #25). | https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616) |
+| Touch | 86 | Wields the hellfire chain and shotgun with skill; untrained but experienced hand-to-hand. | https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616) |
+| Accuracy | 88 | Hellfire blasts and a chain that reaches far and wraps foes; official profile lists marksmanship. | https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics |
+| Reflexes | 92 | Reacts to and dodges bullets (Ghost Rider vol. 5 #5); world-class stunt rider. | https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616) |
+| Game IQ | 68 | Occult knowledge but impulsive; says spells are not his specialty and his Thunderbolts spell backfired. | https://vengeanceunbound.blogspot.com/2015/12/thunderbolts-2013-20now.html |
+| Clutch | 86 | Sacrificed himself to stop Zadkiel (Heaven's on Fire), fought his way to Hell's throne, took on Galactus. | https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze) |
+| Leadership | 62 | A loner and reluctant teammate (Champions, Midnight Sons, Thunderbolts) who clashes with his brother Danny. | https://www.marvel.com/articles/comics/prepare-for-all-hells-to-break-loose-in-ghost-rider-1 |
+
+**King of Hell** (form, Damnation 2018 to Ghost Rider: King in Black 2021): `ldr +12, iq +3`. He ruled Hell as its warden, commanded its demons and former Ghost Riders against Mephisto, and held the throne against Lilith (Leadership); running Hell's affairs and outplaying Mephisto earns a small Game IQ rise. Sources: https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell, https://www.gamesradar.com/the-war-for-hell-ends-in-ghost-rider-king-in-black-1-spoilers.

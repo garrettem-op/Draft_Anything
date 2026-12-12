@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 265 |
-| Forms with at least one reviewed decision | 106 |
-| Reviewed form decisions | 142 |
+| Catalog forms | 266 |
+| Forms with at least one reviewed decision | 107 |
+| Reviewed form decisions | 147 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -84,6 +84,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
 | mcu:Gambit → Horseman Death | — | mortal |
+| mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
 | mcu:Hulk → Immortal Hulk | healing | — |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
 | mcu:Iron Man → Godbuster Iron Man | tech | — |

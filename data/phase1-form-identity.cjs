@@ -23,6 +23,8 @@ add('mcu','male','Ultron','Marvel Comics / What If...? Infinity Ultron robotic i
 add('mcu','male','Silver Surfer','Silver Surfer: Black (2019), Norrin Radd');
 // Knull is referred to as he in every source; the King in All is the same god.
 add('mcu','male','Knull','Queen in Black (2026): Knull as the King in All');
+// Johnny Blaze is the same man as King of Hell (Ghost Rider, 2019).
+add('mcu','male','Ghost Rider (Johnny Blaze)','Damnation (2018) and Ghost Rider (2019): Johnny Blaze as King of Hell');
 
 add('dc','female','Wonder Woman|Raven|Supergirl (Kara Zor-El)',
  'DC Comics stories depicting Diana, Raven and Kara in the indicated forms');
