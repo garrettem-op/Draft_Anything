@@ -45,6 +45,13 @@ const CAMPAIGN_EXTRA = [
 const CAMPAIGN_RULE_CRITERIA = Object.freeze(Object.fromEntries(
   [...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].map(stage=>[stage.rule,stage.criteria])
 ));
+// A challenge with its own ground is always fought there (army-beta/battle.js, `challenges` on each field):
+// Under the Sea in Atlantis or the open ocean, Skyborne in the open sky. Others draw any battlefield.
+// One rng draw either way.
+function campaignArmyField(st,rng){
+  const linked=DA_ARMY_BATTLE.fieldsFor?DA_ARMY_BATTLE.fieldsFor(st&&st.rule):[];
+  return linked.length?linked[Math.floor(rng()*linked.length)]:armyField(rng);
+}
 function campaignCriteria(rule){return CAMPAIGN_RULE_CRITERIA[rule]||null;}
 function campaignHasTheme(rule){return !!campaignCriteria(rule)?.acceptedTags?.length;} // Only these currently have server-side AI appeal support.
 // A commander may meet a themed challenge through demonstrated tactical expertise
@@ -1012,7 +1019,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   if(v.sport==='brawl'&&!armyId){
     const attempt=(Number(v.attempts?.[v.step])||0)+1;
     const rng=rngFrom(campaignCombatSeed(v,0,attempt));
-    const field=armyField(rng);
+    const field=campaignArmyField(st,rng);
     const cpuId=attempt%2===0?armyCpu(teamScore(v.sport,campaignCpuActiveRoster(v,st,first.roster,0)),field):null;
     armySelection={kind:'campaign',field,cpuId,excluded:cpuId?[cpuId]:[]};return;
   }
@@ -1065,7 +1072,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     score.rating+=tactics.yourPoints;
     oppScore.rating+=tactics.rivalPoints;
     if(v.sport==='brawl'){
-      score.armyId=armyId;score.armyField=index===0?field:armyField(rngFrom(gameSeed+':field'));
+      score.armyId=armyId;score.armyField=index===0?field:campaignArmyField(st,rngFrom(gameSeed+':field'));
       oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
       if(itemRoll){
         // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.

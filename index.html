@@ -1407,7 +1407,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
 <script src="army-beta/command.js?v=20261211-v3b"></script>
-<script src="army-beta/battle.js?v=20261211-v3h"></script>
+<script src="army-beta/battle.js?v=20261212-terrains"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
 <script src="data/item-users.js?v=20261211-v3f"></script>
 <script src="data/items.js?v=20261211-v3g"></script>
@@ -1416,13 +1416,13 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261211-dispositions"></script>
 <script src="data/campaign-disposition-notes.js?v=20261211-dispositions"></script>
-<script src="data/campaign.js?v=20261211-campaign-pools"></script>
+<script src="data/campaign.js?v=20261212-terrains"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261211c"></script>
 <script src="battle-viewer/avatars.js?v=20261211c"></script>
 <script src="battle-viewer/effects.js?v=20261211c"></script>
-<script src="battle-viewer/viewer.js?v=20261211-v3g"></script>
-<script src="battle-viewer/record.js?v=20261211-v3g"></script>
+<script src="battle-viewer/viewer.js?v=20261212-terrains"></script>
+<script src="battle-viewer/record.js?v=20261212-terrains"></script>
 <script src="battle-viewer/lobby.js?v=20261211-live"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -4547,10 +4547,11 @@ function armyCommanderOf(roster){const slot=SPORTS.brawl.pos.find(p=>p.coach)?.i
 // What the player can know before picking: how the army fights, what it brings to this ground, and
 // how it stands with the Commander they drafted. Words only; the numbers stay in the engine.
 function armyNotes(force,field,commander){
-  const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null;
+  const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null,kit=field&&DA_ARMY_BATTLE.kitFor?DA_ARMY_BATTLE.kitFor(force,field):null;
   const relation=commander?DA_ARMY_COMMAND.relation(force,commander.id):{kind:'neutral'};
   return [doctrine?doctrine.name+'. '+doctrine.summary:'',
     support?'Brings '+support.name+' on this ground.':'',
+    kit?kit.name+'. '+kit.summary:'',
     field&&!force.equipment.airTargets?'Cannot reach flying heroes.':'',
     relation.kind==='affinity'?commander.n+' is their own commander. They fight harder under '+commander.n+'.':
     relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':''].filter(Boolean);
