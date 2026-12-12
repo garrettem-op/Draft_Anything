@@ -40,7 +40,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Re-pinned 2026-12-11: the campaign tag disposition ledger (PRs #749/#751/#752/#754 additions) added 73 reviewed grants
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
 // Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
-const PINNED_INDEX_DIGEST = '88d9facbf82d9d21d6505d8e82abe6604183bcc29cf4781b087fa9bf8b5223a2';
+// Moved 2026-12-12: Ghost Rider (Johnny Blaze) added (flight, magic, psychic, fire, teleport, healing, giants grants in CHARACTER_ABILITY_RECORDS_GHOST_RIDER).
+const PINNED_INDEX_DIGEST = '6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

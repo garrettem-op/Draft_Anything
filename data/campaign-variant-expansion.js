@@ -2710,6 +2710,15 @@
       "continuity": "Marvel Comics",
       "source": "https://en.wikipedia.org/wiki/Queen_in_Black"
     }
+  ],
+  "mcu:Ghost Rider (Johnny Blaze)": [
+    {
+      "name": "King of Hell",
+      "changes": {"ldr": 12, "iq": 3},
+      "origin": "Damnation: Johnny Blaze - Ghost Rider (2018) and Ghost Rider (2019) · Johnny Blaze takes Mephisto's throne",
+      "continuity": "Marvel Comics",
+      "source": "https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

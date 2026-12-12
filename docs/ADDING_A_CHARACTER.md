@@ -26,6 +26,25 @@ The rest are process and must be answered in the PR description.
 - Status `reviewed` needs `reviewedBy` and `reviewNotes`. Validate with `node tools/v2-research-pipeline.cjs --validate`.
 
 ## 4. Abilities and Campaign tags
+> **Owner rule (GMAN, 2026-12-12): Campaign eligibility is a required part of every character add.** No new
+> character, and no new form, is accepted without a full Campaign eligibility audit: a sourced **yes** or a reasoned
+> **no** for every one of the 16 challenge tags below, stealth included. Nothing may be left unreviewed, and the game
+> must never show the new pick as "UNVERIFIED — evidence needed" on any tag challenge. Ghost Rider (Johnny Blaze) was
+> the first add under this rule.
+>
+> - **In the data:** a disposition record in `data/campaign-dispositions/*.cjs` (rules below). Each **yes** also needs a
+>   matching sourced record in `data/character-abilities.js` (base) or `data/variant-form-research.js` (form), so
+>   the reject screen shows a ruling instead of "unverified".
+> - **In the PR description:** a Campaign eligibility table for the base and for every form, one row per tag: tag,
+>   yes/no, the one-line reason, and the source with its locator (issue, scene, section). Call out every judgement
+>   call the owner may want to overturn.
+> - **Enforced:** `tests/campaign-tag-completeness.test.cjs` fails if a new identity lacks a complete 16-tag record, and
+>   `tests/campaign-tag-disposition-behavior.test.cjs` ("no required identity is ever shown as unverified") runs the
+>   production Campaign evaluator for every new and retroactive identity, all 16 tags, base pick and Variant Surge
+>   form, player and CPU, and fails on any verdict the game would label unverified.
+> - When further audited challenges are added (for example sword, undead or royalty), their per-character records
+>   become part of this step in the same way.
+
 - 16 decisions (4 traits: women, red, kids, mortal; 12 power families), each yes/no/needs-review with a concrete reason (`WHOLE_ROSTER_AUDIT_PROTOCOL.md`). **[test]** (`phase1-research-audit`)
 - **Campaign tag disposition (required, enforced).** Every new base character and every new variant form needs a record in `data/campaign-dispositions/*.cjs` with a documented decision for **all 16 tags**: women, red, kids, mortal, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants. **[test]** (`campaign-tag-completeness`, runs in CI on every PR)
   - Each record names the exact roster identity (`pool:Name` or `pool:Base|Form`), the continuity, and sources with a precise locator (page section, issue, scene or timestamp). Each tag is `d('yes'|'no', why, sources)` with a specific rationale of at least 60 characters, unique within the record. No placeholder text, and a "no" may not rest on absence of evidence.
@@ -59,6 +78,7 @@ The rest are process and must be answered in the PR description.
 
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
+- `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.
 

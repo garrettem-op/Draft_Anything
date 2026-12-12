@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (39 bases and 12 forms, 16 tags each; Knull and the King in All added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (40 bases and 13 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -99,7 +99,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (39 bases x 16 tags, 12 forms x 16 tags) is what the evaluator does',()=>{
+test('sweep: every ledger decision (40 bases x 16 tags, 13 forms x 16 tags) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -117,7 +117,7 @@ test('sweep: every ledger decision (39 bases x 16 tags, 12 forms x 16 tags) is w
       cells++;
     }
   }
-  assert.equal(bases,39);assert.equal(forms,12);assert.equal(cells,51*16);
+  assert.equal(bases,40);assert.equal(forms,13);assert.equal(cells,53*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{
@@ -128,5 +128,40 @@ test('Ghost Protocol: Black Panther and all three of his forms qualify for steal
       const r=surged(panther,form,'stealth',side);
       assert.equal(r.allowed,true,form+' '+side+': '+(r.reason||''));
     }
+  }
+});
+
+// Owner rule 2026-12-12: every new character ships with a full Campaign eligibility audit, so the game never shows a
+// new pick as "UNVERIFIED — evidence needed" on any of the 16 tag challenges (the Ghost Protocol stealth problem of
+// PRs #782/#783). A 'missing-*' source is exactly what the reject screen labels unverified (data/campaign.js).
+test('no required identity is ever shown as unverified: every reviewed tag gives a sourced verdict, base and form',()=>{
+  const {evaluate}=require('../tools/campaign-tag-disposition-lib.cjs');
+  const r=evaluate(game),L=loadLedger().records,openCells=new Set(r.open.map(o=>o.id+' '+o.tag));
+  const bad=[];let checked=0;
+  for(const key of [...r.fresh,...r.retro]){
+    const rec=L[key];
+    assert.ok(rec,key+': required identity has no disposition record');
+    const [id,form]=key.split('|'),c=get(id);
+    for(const tag of TAGS){
+      if(openCells.has(key+' '+tag)){assert.ok(r.retro.has(key),key+' '+tag+': a new identity may not ship an open tag');continue;}
+      for(const side of ['player','cpu']){
+        const v=form?surged(c,form,RULE[tag],side):base(c,RULE[tag],side);
+        if(String(v.source||'').startsWith('missing-'))bad.push(`${key} ${tag} (${side}): ${v.source}`);
+        checked++;
+      }
+    }
+  }
+  assert.deepEqual(bad,[],'Campaign would show these picks as unverified');
+  assert.ok(r.fresh.has('mcu:Ghost Rider (Johnny Blaze)')&&r.fresh.has('mcu:Ghost Rider (Johnny Blaze)|King of Hell'));
+  assert.ok(checked>=(r.fresh.size*16*2));
+});
+
+test('Ghost Rider (Johnny Blaze): hand-checked Campaign verdicts for the base and the King of Hell form',()=>{
+  const gr=get('mcu:Ghost Rider (Johnny Blaze)');
+  const want={fire:true,magic:true,psychic:true,healing:true,giants:true,flight:true,teleport:true,
+    aquatic:false,ice:false,electric:false,tech:false,stealth:false,women:false,red:false,kids:false,mortal:false};
+  for(const [tag,ok] of Object.entries(want))for(const side of ['player','cpu']){
+    assert.equal(!!base(gr,RULE[tag],side).allowed,ok,'base '+tag+' '+side);
+    assert.equal(!!surged(gr,'King of Hell',RULE[tag],side).allowed,ok,'King of Hell '+tag+' '+side);
   }
 });

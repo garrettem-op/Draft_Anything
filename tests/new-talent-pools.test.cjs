@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1352); // +100 Action Movies (PR #70), no name collisions
+  assert.equal(mashup.length,1353); // +100 Action Movies (PR #70), no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -242,10 +242,10 @@ test('every roster member is evaluated by all 34 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1352);
+  assert.equal(report.count,1353);
   assert.equal(report.ruleCount,34);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1352,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1353,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });

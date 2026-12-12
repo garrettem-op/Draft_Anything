@@ -709,6 +709,8 @@
     ["mcu:Mister Sinister|Clone and genetic assault", "disrupt"],
     ["mcu:Knull|Living abyss and All-Black", "area"],
     ["mcu:Knull|King in All|Union of light and darkness", "area"],
+    ["mcu:Ghost Rider (Johnny Blaze)|Hellfire and the Penance Stare", "disrupt"],
+    ["mcu:Ghost Rider (Johnny Blaze)|King of Hell|Damnation Stare", "disrupt"],
     ["mcu:Monica Rambeau|Energy absorption and redirection", "barrier"],
     ["mcu:Mordo|Draining another sorcerer's magic", "disrupt"],
     ["mcu:Ms. Marvel|Hard-light giant fists", "impact"],

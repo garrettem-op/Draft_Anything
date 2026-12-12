@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "88d9facbf82d9d21d6505d8e82abe6604183bcc29cf4781b087fa9bf8b5223a2",
- "grants": 1398,
+ "indexDigest": "6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820",
+ "grants": 1405,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 975,
+  "credible": 982,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 163,
+  "review": 170,
   "automated": 948,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 119,
+   "credible": 126,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -103,7 +103,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 131,
+   "credible": 132,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 144,
+   "credible": 145,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +119,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 96,
+   "credible": 97,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -135,7 +135,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 77,
+   "credible": 78,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 110,
+   "credible": 111,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -183,7 +183,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 53,
+   "credible": 54,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -191,7 +191,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 42,
+   "credible": 43,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 713,
+  "credible": 720,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +208,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 215,
-  "community\t*.fandom.com": 538,
+  "community\t*.fandom.com": 543,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
   "community\tvimeo.com": 1,
@@ -263,7 +263,8 @@
   "community\tmultiversus.wiki.gg": 1,
   "community\tcomicvine.gamespot.com": 12,
   "editorial\tcomicbook.com": 1,
-  "community\tcomicvine.com": 1
+  "community\tcomicvine.com": 1,
+  "community\tvengeanceunbound.blogspot.com": 2
  },
  "conditions": [
   {
@@ -354,6 +355,21 @@
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
    "proposedHandling": "count-base",
    "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:Ghost Rider (Johnny Blaze):flight",
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "flight",
+   "continuity": "Marvel Comics Earth-616: Ghost Rider vs. Galactus #1 (2025)",
+   "dependencyType": "self-transformation",
+   "dependency": "Vehicle-dependent: rides what his hellfire transforms",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "A form the character takes at will, by their own power.",
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
@@ -4109,6 +4125,99 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Knull_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html",
+   "gate": "candidate",
+   "gateNote": "Vehicle-dependent: rides what his hellfire transforms"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "pool": "mcu",
+   "character": "Ghost Rider (Johnny Blaze)",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html"
   },
   {
    "id": "toons:Bugs Bunny",
