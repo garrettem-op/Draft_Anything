@@ -181,6 +181,16 @@
       },
       "origin": "Doctor Strange in the Multiverse of Madness (2022) · alternate Strange",
       "continuity": "Marvel Cinematic Multiverse"
+    },
+    {
+      "name": "Damnation Ghost Rider",
+      "changes": {
+        "str": 10,
+        "end": 10
+      },
+      "origin": "Doctor Strange: Damnation (2018) · Stephen Strange turned into a Ghost Rider by Mephisto's Hotel Inferno",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Damnation"
     }
   ],
   "mcu:Black Panther": [
@@ -215,6 +225,16 @@
       },
       "origin": "Black Panther (2018) · Intergalactic Empire of Wakanda",
       "continuity": "Marvel Comics"
+    },
+    {
+      "name": "Damnation Ghost Rider",
+      "changes": {
+        "str": 10,
+        "end": 10
+      },
+      "origin": "Doctor Strange: Damnation (2018) · T'Challa turned into a Ghost Rider by Mephisto's Hotel Inferno",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Damnation"
     }
   ],
   "mcu:Scarlet Witch": [
@@ -251,6 +271,16 @@
       },
       "origin": "Captain America: Brave New World (2025) · shield-bearing Sam Wilson",
       "continuity": "Marvel Cinematic Universe"
+    },
+    {
+      "name": "Damnation Ghost Rider",
+      "changes": {
+        "str": 10,
+        "end": 10
+      },
+      "origin": "Doctor Strange: Damnation (2018) · Sam Wilson turned into a Ghost Rider by Mephisto's Hotel Inferno",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Damnation"
     }
   ],
   "mcu:Winter Soldier": [
@@ -538,6 +568,16 @@
       },
       "origin": "Uncanny X-Men (1982) #164 · Binary transformation",
       "continuity": "Earth-616"
+    },
+    {
+      "name": "Damnation Ghost Rider",
+      "changes": {
+        "str": 10,
+        "end": 10
+      },
+      "origin": "Doctor Strange: Damnation (2018) · Carol Danvers turned into a Ghost Rider by Mephisto's Hotel Inferno",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Damnation"
     }
   ],
   "mcu:Namor": [
@@ -2711,6 +2751,46 @@
       "source": "https://en.wikipedia.org/wiki/Queen_in_Black"
     }
   ],
+  "mcu:The Punisher": [
+    {
+      "name": "Cosmic Ghost Rider",
+      "changes": {
+        "spd": 15,
+        "str": 13,
+        "end": 5,
+        "lep": 12
+      },
+      "origin": "Thanos (vol. 2) #13 (2018) · Frank Castle of Earth-TRN666, a Ghost Rider with the Power Cosmic",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666)"
+    }
+  ],
+  "mcu:Phil Coulson": [
+    {
+      "name": "Ghost Rider (Phil Coulson)",
+      "changes": {
+        "str": 15,
+        "end": 15,
+        "spd": 10,
+        "agi": 8
+      },
+      "origin": "Agents of S.H.I.E.L.D. 4x22 \"World's End\" (2017) · Coulson hosts the Spirit of Vengeance to stop Aida",
+      "continuity": "Marvel Cinematic Universe",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance"
+    }
+  ],
+  "mcu:Hawkeye": [
+    {
+      "name": "Damnation Ghost Rider",
+      "changes": {
+        "str": 10,
+        "end": 10
+      },
+      "origin": "Doctor Strange: Damnation (2018) · Clint Barton turned into a Ghost Rider by Mephisto's Hotel Inferno",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Damnation"
+    }
+  ],
   "mcu:Ghost Rider (Johnny Blaze)": [
     {
       "name": "King of Hell",
@@ -2718,6 +2798,16 @@
       "origin": "Damnation: Johnny Blaze - Ghost Rider (2018) and Ghost Rider (2019) · Johnny Blaze takes Mephisto's throne",
       "continuity": "Marvel Comics",
       "source": "https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell"
+    },
+    {
+      "name": "Zombie Ghost Rider",
+      "changes": {
+        "iq": -12,
+        "end": 5
+      },
+      "origin": "Marvel Zombies (2005) · the Earth-2149 Johnny Blaze, infected by the zombie plague",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-2149)"
     }
   ]
 };

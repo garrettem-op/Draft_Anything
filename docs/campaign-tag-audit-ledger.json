@@ -776,13 +776,13 @@
   },
   "totals": {
     "characters": 1257,
-    "forms": 266,
+    "forms": 274,
     "abilityGranted": 1405,
     "abilityMissing": 13679,
     "traitGranted": 683,
-    "traitRejected": 5,
-    "traitUnreviewed": 4340,
-    "formTagsPending": 4256
+    "traitRejected": 11,
+    "traitUnreviewed": 4334,
+    "formTagsPending": 4384
   },
   "byPool": {
     "nba": {
@@ -5884,7 +5884,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Clint Barton is a man."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -5999,7 +6001,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Stephen Strange is a man, referred to as he in the films and comics."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -6034,7 +6038,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "T'Challa, King of Wakanda, is a man."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -6328,7 +6334,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Sam Wilson is a man."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -8896,7 +8904,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Phil Coulson is a man."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -9846,7 +9856,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Frank Castle is a man."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -47188,6 +47200,65 @@
           }
         },
         "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Damnation Ghost Rider",
+        "origin": "Doctor Strange: Damnation (2018) · Stephen Strange turned into a Ghost Rider by Mephisto's Hotel Inferno",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
       }
     ],
     "mcu:Captain America": [
@@ -49273,6 +49344,65 @@
           }
         },
         "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Damnation Ghost Rider",
+        "origin": "Doctor Strange: Damnation (2018) · T'Challa turned into a Ghost Rider by Mephisto's Hotel Inferno",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
       }
     ],
     "mcu:War Machine": [
@@ -49341,6 +49471,65 @@
         "name": "Captain America (Sam Wilson)",
         "origin": "Captain America: Brave New World (2025) · shield-bearing Sam Wilson",
         "continuity": "Marvel Cinematic Universe",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Damnation Ghost Rider",
+        "origin": "Doctor Strange: Damnation (2018) · Sam Wilson turned into a Ghost Rider by Mephisto's Hotel Inferno",
+        "continuity": "Marvel Comics",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {
@@ -50717,6 +50906,65 @@
         "origin": "Uncanny X-Men (1982) #164 · Binary transformation",
         "continuity": "Earth-616",
         "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Damnation Ghost Rider",
+        "origin": "Doctor Strange: Damnation (2018) · Carol Danvers turned into a Ghost Rider by Mephisto's Hotel Inferno",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {
             "decision": "needs-form-specific-review"
@@ -61585,10 +61833,252 @@
         "inheritedBaseTagsAreSuggestionsOnly": true
       }
     ],
+    "mcu:The Punisher": [
+      {
+        "name": "Cosmic Ghost Rider",
+        "origin": "Thanos (vol. 2) #13 (2018) · Frank Castle of Earth-TRN666, a Ghost Rider with the Power Cosmic",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Phil Coulson": [
+      {
+        "name": "Ghost Rider (Phil Coulson)",
+        "origin": "Agents of S.H.I.E.L.D. 4x22 \"World's End\" (2017) · Coulson hosts the Spirit of Vengeance to stop Aida",
+        "continuity": "Marvel Cinematic Universe",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Hawkeye": [
+      {
+        "name": "Damnation Ghost Rider",
+        "origin": "Doctor Strange: Damnation (2018) · Clint Barton turned into a Ghost Rider by Mephisto's Hotel Inferno",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
     "mcu:Ghost Rider (Johnny Blaze)": [
       {
         "name": "King of Hell",
         "origin": "Damnation: Johnny Blaze - Ghost Rider (2018) and Ghost Rider (2019) · Johnny Blaze takes Mephisto's throne",
+        "continuity": "Marvel Comics",
+        "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Zombie Ghost Rider",
+        "origin": "Marvel Zombies (2005) · the Earth-2149 Johnny Blaze, infected by the zombie plague",
         "continuity": "Marvel Comics",
         "combatAbilityRegistered": false,
         "abilityTags": {

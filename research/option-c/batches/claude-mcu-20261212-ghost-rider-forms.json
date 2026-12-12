@@ -1,0 +1,740 @@
+{
+ "batchId": "Claude manual-research batch mcu-ghost-rider-forms-20261212 (Ghost Rider forms of existing MCU-pool characters)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-12",
+ "method": "Marvel Wiki (Francis Castle (Earth-TRN666)), Wikipedia (Cosmic Ghost Rider), the Marvel Cinematic Universe Wiki (Spirit of Vengeance, Phil Coulson's Prosthetic Hand) and Den of Geek and ComicBook.com coverage of Agents of S.H.I.E.L.D. opened during research. Forms picked from the owner's review of the Marvel Wiki Ghost Rider page (2026-12-12). Damnation forms: Marvel Wiki event page (Damnation), Spirits of Vengeance race page and Doctor Strange: Damnation #2. Zombie Ghost Rider: Marvel Wiki Johnathon Blaze (Earth-2149).",
+ "characters": [
+  {
+   "id": "mcu:The Punisher|Cosmic Ghost Rider",
+   "continuity": "Marvel Comics Earth-TRN666 Frank Castle, displaced to Earth-616: Thanos (vol. 2) #13-18 (2018), Cosmic Ghost Rider (2018), Guardians of the Galaxy (vol. 6, 2019), Revenge of the Cosmic Ghost Rider (2020), Cosmic Ghost Rider (vol. 2, 2023), Imperial Guardians",
+   "summary": "In a future where Thanos killed nearly all life, Frank Castle died in Earth's last stand, sold his soul to Mephisto and became a Ghost Rider. Alone on a dead Earth for ages, he became Galactus's herald and gained the Power Cosmic, then served King Thanos after Galactus fell. Sent back in time by a variant of Odin, he tried to raise baby Thanos, fought alongside and against the Guardians of the Galaxy, and has roamed the cosmos punishing villains.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Power Cosmic energy blasts",
+     "Cosmic Penance Stare (\"Penance\"): incinerates sinners whether or not they feel remorse",
+     "Omnidirectional hellfire blasts",
+     "Chains forged from Cyttorak's bones",
+     "Telekinesis that dismantled a spaceship",
+     "Firearms"
+    ],
+    "range": "melee / ranged / interstellar"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability (Thanos vol. 2 #13)",
+     "Immortality as a Spirit of Vengeance; rebuilt his body from his skull (Revenge of the Cosmic Ghost Rider #1)"
+    ]
+   },
+   "weaknesses": [
+    "Death deities can command him because he is technically dead: Hela reduced him to a flaming skeleton (Guardians of the Galaxy vol. 6 #5-6)",
+    "Mental illness from ages alone on a dead Earth",
+    "A sufficiently powerful blow kills him: the Fallen One smashed him with Mjolnir (Thanos vol. 2 #17)"
+   ],
+   "depictions": [
+    {
+     "title": "Thanos (vol. 2) #13-18 (2018)",
+     "kind": "source"
+    },
+    {
+     "title": "Cosmic Ghost Rider (2018) and Cosmic Ghost Rider Destroys Marvel History (2019)",
+     "kind": "comic"
+    },
+    {
+     "title": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "kind": "comic"
+    },
+    {
+     "title": "Cosmic Ghost Rider (vol. 2, 2023) and Imperial Guardians (2024)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Hell Cycle that crosses interstellar distances (Thanos vol. 2 #13, #16)"
+   ],
+   "limitations": [
+    "His time travel came from a Time Stone shard he no longer has and from Odin"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666)",
+     "supports": "Origin (Thanos vol. 2 #16); Powers (hellfire, strength, durability, Penance Stare, immortality, meta possession of Avengers Mountain in Avengers vol. 8 #23, Cyttorak-bone chains, Power Cosmic: interstellar travel, energy projection, cosmic Penance, telekinesis in Revenge #1, resurrection in Imperial Guardians #1); weapon fabrication from Iron Man armor (Avengers vol. 8 #24); weaknesses; fights with the Fallen One, Hela, the Cosmic King and the Shi'ar."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cosmic_Ghost_Rider",
+     "supports": "Creators, first appearance in Thanos vol. 2 #13, origin, series list and fights (Fallen One, Hela, Shi'ar prison, Cosmic King)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Crossed the cosmos for centuries as Galactus's herald on his Hell Cycle (Thanos vol. 2 #16).",
+     "citation": "Marvel Wiki: Thanos Wins",
+     "depiction": "Thanos (vol. 2) #13-18 (2018)",
+     "source": 0
+    },
+    {
+     "claim": "Dismantled an entire spaceship with telekinesis and rebuilt his body from his skull (Revenge of the Cosmic Ghost Rider #1).",
+     "citation": "Marvel Wiki: Powers, Revenge of the Cosmic Ghost Rider",
+     "depiction": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "source": 0
+    },
+    {
+     "claim": "Possessed all of Avengers Mountain and the Iron Man armors in it, then built a gun from pieces of Tony Stark's armor (Avengers vol. 8 #23-24).",
+     "citation": "Marvel Wiki: Meta Possession, Weapon Fabrication",
+     "depiction": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "source": 0
+    },
+    {
+     "claim": "Killed the Cosmic King after getting the upper hand (Revenge of the Cosmic Ghost Rider #3-4).",
+     "citation": "Marvel Wiki: Revenge of the Cosmic Ghost Rider",
+     "depiction": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Fallen One",
+     "result": "loss",
+     "citation": "Marvel Wiki",
+     "note": "Smashed to bits with Mjolnir (Thanos vol. 2 #17).",
+     "depiction": "Thanos (vol. 2) #13-18 (2018)",
+     "source": 0
+    },
+    {
+     "opponent": "Hela",
+     "result": "loss",
+     "citation": "Marvel Wiki",
+     "note": "Her power over the dead left him a flaming skeleton (Guardians of the Galaxy vol. 6 #5).",
+     "depiction": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "source": 0
+    },
+    {
+     "opponent": "Cosmic King",
+     "result": "win",
+     "citation": "Marvel Wiki",
+     "note": "Killed him after a hard fight (Revenge of the Cosmic Ghost Rider #3-4).",
+     "depiction": "Guardians of the Galaxy (vol. 6, 2019), Avengers (vol. 8) #23-24 and Revenge of the Cosmic Ghost Rider (2020)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Omnidirectional hellfire blasts (Thanos vol. 2 #16).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Telekinesis that dismantled a spaceship (Revenge of the Cosmic Ghost Rider #1).",
+     "source": 0
+    },
+    {
+     "tag": "flight",
+     "claim": "Interstellar travel on the Hell Cycle (Thanos vol. 2 #13).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Rebuilt his body from his skull (Revenge of the Cosmic Ghost Rider #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Height and weight are not listed for this Frank Castle."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The Marvel Wiki character page cites an issue for every power used here; Wikipedia agrees on origin, series and fights.",
+   "formDifferences": "Frank Castle of a dead future, bonded to a Spirit of Vengeance and given the Power Cosmic by Galactus: hellfire, Cyttorak-bone chains, cosmic blasts, telekinesis, an incinerating Penance and interstellar travel on a Hell Cycle, with an undying body. His marksmanship, firearms and will to punish carry over from the base Punisher."
+  },
+  {
+   "id": "mcu:Phil Coulson|Ghost Rider (Phil Coulson)",
+   "continuity": "Marvel Cinematic Universe: Agents of S.H.I.E.L.D. season 4, episode 22 \"World's End\" (2017), with the cost revealed in season 5 episode 12",
+   "summary": "To stop Aida, the rogue Life Model Decoy who had made herself a human body, Phil Coulson made a deal with Robbie Reyes's Spirit of Vengeance. It passed into him for one fight: he turned into a flaming-skulled Ghost Rider and burned Aida to ashes, then the Spirit returned to Reyes. The possession cancelled the GH.325 that had kept Coulson alive since his resurrection, which doomed him.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Hellfire incineration",
+     "Superhuman strength of the Spirit's host"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Invulnerable body while the Spirit is in control (MCU Wiki, Spirit of Vengeance)"
+    ]
+   },
+   "weaknesses": [
+    "Held for one fight only",
+    "The possession burned out the GH.325 keeping him alive (season 5, episode 12)"
+   ],
+   "depictions": [
+    {
+     "title": "Agents of S.H.I.E.L.D. season 4 (2016-2017)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Appears beside Aida in an instant during the fight (Den of Geek review: transform, teleport, hellfire)"
+   ],
+   "limitations": [
+    "Temporary possession by Robbie Reyes's Spirit"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance",
+     "supports": "Hosts include Phil Coulson; Stopping Aida: Coulson's deal, incinerating Aida, cost to GH.325 (AoS 4x22, 5x12); Spirit powers: invulnerability, hellfire, dimensional travel; skulls undamaged on living hosts."
+    },
+    {
+     "url": "https://www.denofgeek.com/tv/agents-of-shield-season-4-episode-22-review-worlds-end/",
+     "supports": "World's End review: Reyes moves the Rider into Coulson, who transforms, teleports and burns Aida in about six seconds."
+    },
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Phil_Coulson%27s_Prosthetic_Hand",
+     "supports": "Coulson's prosthetic hand from season 3 on, with the energy shield added in season 4."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Burned Aida to ashes with hellfire after she boasted no one could kill her (Agents of S.H.I.E.L.D. 4x22 \"World's End\").",
+     "citation": "MCU Wiki: Spirit of Vengeance, Stopping Aida",
+     "depiction": "Agents of S.H.I.E.L.D. season 4 (2016-2017)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Aida",
+     "result": "win",
+     "citation": "MCU Wiki: Spirit of Vengeance",
+     "note": "Incinerated her (4x22).",
+     "depiction": "Agents of S.H.I.E.L.D. season 4 (2016-2017)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Incinerated Aida with hellfire (4x22).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The form is on screen for about one minute; no other powers are shown."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The MCU Wiki and the Den of Geek review agree on the deal, the transformation and Aida's death; the GH.325 cost is cited to season 5 episode 12 on the MCU Wiki.",
+   "formDifferences": "Coulson hosts the Spirit of Vengeance for one fight: a flaming skull, invulnerable body, superhuman strength and hellfire that incinerated Aida. His S.H.I.E.L.D. training, leadership and prosthetic hand carry over."
+  },
+  {
+   "id": "mcu:Doctor Strange|Damnation Ghost Rider",
+   "continuity": "Marvel Comics Earth-616: Doctor Strange: Damnation #1-4 (2018) and tie-ins (Doctor Strange #386-389, Ben Reilly: Scarlet Spider #15-17, Iron Fist #79-80)",
+   "summary": "Stephen Strange: Tortured by Mephisto after cheating at brimstone blackjack and turned into a Ghost Rider; freed, he defeats Mephisto one-on-one with the powers of all the damned Avengers granted by Johnny Blaze.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Sorcery with the Eye of Agamotto",
+     "Levitation with the Cloak"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit of Vengeance host durability and regenerative healing factor (race powers)"
+    ]
+   },
+   "weaknesses": [
+    "Under Mephisto's control; freed when the King of Hell recalls the Spirits (Damnation #4)"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "kind": "source"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Held only during the War of Damnation"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Damnation",
+     "supports": "Event synopsis: the five Avengers turned into Ghost Riders, Strange turned into one, hours of fighting the Midnight Sons, knocking Mephisto down, release when Johnny Blaze becomes King of Hell, Strange granted the damned Avengers' powers to beat Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Spirits_of_Vengeance",
+     "supports": "War of Damnation section; race powers of Spirit of Vengeance hosts (hellfire, regenerative healing factor, superhuman strength and durability, dimensional travel, Penance)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Doctor_Strange:_Damnation_Vol_1_2",
+     "supports": "Appearances: the Avengers possessed by Spirits of Vengeance; items in use (Captain Marvel's suit, Falcon's wings, Panther Habit, Hawkeye's bow and trick arrows, Cloak of Levitation, Eye of Agamotto)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Midnight Sons for hours alongside the other damned Avengers, then helped knock Mephisto down (Doctor Strange: Damnation #4).",
+     "citation": "Marvel Wiki: Damnation",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Midnight Sons",
+     "result": "draw",
+     "citation": "Marvel Wiki: Damnation",
+     "note": "Hours of fighting with no winner before the Spirits were recalled (Damnation #4).",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Turned into a Ghost Rider by Mephisto (Damnation #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Individual feats in the fight are not broken out per hero in the sources read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The event page and the Spirits of Vengeance page agree on who was turned and how it ended; gear in use comes from the Damnation #2 appearance list.",
+   "formDifferences": "Stephen Strange bonded to a Spirit of Vengeance by Mephisto: flaming skull, hellfire and the Rider's strength, durability and healing, with Stephen's own costume and gear."
+  },
+  {
+   "id": "mcu:Captain Marvel|Damnation Ghost Rider",
+   "continuity": "Marvel Comics Earth-616: Doctor Strange: Damnation #1-4 (2018) and tie-ins (Doctor Strange #386-389, Ben Reilly: Scarlet Spider #15-17, Iron Fist #79-80)",
+   "summary": "Carol Danvers: Engulfed by Hotel Inferno's influence and bonded to a Spirit of Vengeance, she fights the Midnight Sons as one of Mephisto's Ghost Riders until Johnny Blaze recalls the Spirits.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "cosmic"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Kree-hybrid energy blasts",
+     "Flight"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit of Vengeance host durability and regenerative healing factor (race powers)"
+    ]
+   },
+   "weaknesses": [
+    "Under Mephisto's control; freed when the King of Hell recalls the Spirits (Damnation #4)"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "kind": "source"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Held only during the War of Damnation"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Damnation",
+     "supports": "Event synopsis: the five Avengers turned into Ghost Riders, Strange turned into one, hours of fighting the Midnight Sons, knocking Mephisto down, release when Johnny Blaze becomes King of Hell, Strange granted the damned Avengers' powers to beat Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Spirits_of_Vengeance",
+     "supports": "War of Damnation section; race powers of Spirit of Vengeance hosts (hellfire, regenerative healing factor, superhuman strength and durability, dimensional travel, Penance)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Doctor_Strange:_Damnation_Vol_1_2",
+     "supports": "Appearances: the Avengers possessed by Spirits of Vengeance; items in use (Captain Marvel's suit, Falcon's wings, Panther Habit, Hawkeye's bow and trick arrows, Cloak of Levitation, Eye of Agamotto)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Midnight Sons for hours alongside the other damned Avengers, then helped knock Mephisto down (Doctor Strange: Damnation #4).",
+     "citation": "Marvel Wiki: Damnation",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Midnight Sons",
+     "result": "draw",
+     "citation": "Marvel Wiki: Damnation",
+     "note": "Hours of fighting with no winner before the Spirits were recalled (Damnation #4).",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Turned into a Ghost Rider by Mephisto (Damnation #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Individual feats in the fight are not broken out per hero in the sources read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The event page and the Spirits of Vengeance page agree on who was turned and how it ended; gear in use comes from the Damnation #2 appearance list.",
+   "formDifferences": "Carol Danvers bonded to a Spirit of Vengeance by Mephisto: flaming skull, hellfire and the Rider's strength, durability and healing, with Carol's own costume and gear."
+  },
+  {
+   "id": "mcu:Black Panther|Damnation Ghost Rider",
+   "continuity": "Marvel Comics Earth-616: Doctor Strange: Damnation #1-4 (2018) and tie-ins (Doctor Strange #386-389, Ben Reilly: Scarlet Spider #15-17, Iron Fist #79-80)",
+   "summary": "T'Challa: Bonded to a Spirit of Vengeance by Mephisto in Las Vegas, he fights the Midnight Sons in the Panther Habit until Johnny Blaze recalls the Spirits.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Vibranium claws and Panther Habit"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit of Vengeance host durability and regenerative healing factor (race powers)"
+    ]
+   },
+   "weaknesses": [
+    "Under Mephisto's control; freed when the King of Hell recalls the Spirits (Damnation #4)"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "kind": "source"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Held only during the War of Damnation"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Damnation",
+     "supports": "Event synopsis: the five Avengers turned into Ghost Riders, Strange turned into one, hours of fighting the Midnight Sons, knocking Mephisto down, release when Johnny Blaze becomes King of Hell, Strange granted the damned Avengers' powers to beat Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Spirits_of_Vengeance",
+     "supports": "War of Damnation section; race powers of Spirit of Vengeance hosts (hellfire, regenerative healing factor, superhuman strength and durability, dimensional travel, Penance)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Doctor_Strange:_Damnation_Vol_1_2",
+     "supports": "Appearances: the Avengers possessed by Spirits of Vengeance; items in use (Captain Marvel's suit, Falcon's wings, Panther Habit, Hawkeye's bow and trick arrows, Cloak of Levitation, Eye of Agamotto)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Midnight Sons for hours alongside the other damned Avengers, then helped knock Mephisto down (Doctor Strange: Damnation #4).",
+     "citation": "Marvel Wiki: Damnation",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Midnight Sons",
+     "result": "draw",
+     "citation": "Marvel Wiki: Damnation",
+     "note": "Hours of fighting with no winner before the Spirits were recalled (Damnation #4).",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Turned into a Ghost Rider by Mephisto (Damnation #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Individual feats in the fight are not broken out per hero in the sources read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The event page and the Spirits of Vengeance page agree on who was turned and how it ended; gear in use comes from the Damnation #2 appearance list.",
+   "formDifferences": "T'Challa bonded to a Spirit of Vengeance by Mephisto: flaming skull, hellfire and the Rider's strength, durability and healing, with T'Challa's own costume and gear."
+  },
+  {
+   "id": "mcu:Hawkeye|Damnation Ghost Rider",
+   "continuity": "Marvel Comics Earth-616: Doctor Strange: Damnation #1-4 (2018) and tie-ins (Doctor Strange #386-389, Ben Reilly: Scarlet Spider #15-17, Iron Fist #79-80)",
+   "summary": "Clint Barton: Bonded to a Spirit of Vengeance by Mephisto in Las Vegas, he fights the Midnight Sons with bow and trick arrows until Johnny Blaze recalls the Spirits.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Bow and trick arrows"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit of Vengeance host durability and regenerative healing factor (race powers)"
+    ]
+   },
+   "weaknesses": [
+    "Under Mephisto's control; freed when the King of Hell recalls the Spirits (Damnation #4)"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "kind": "source"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Held only during the War of Damnation"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Damnation",
+     "supports": "Event synopsis: the five Avengers turned into Ghost Riders, Strange turned into one, hours of fighting the Midnight Sons, knocking Mephisto down, release when Johnny Blaze becomes King of Hell, Strange granted the damned Avengers' powers to beat Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Spirits_of_Vengeance",
+     "supports": "War of Damnation section; race powers of Spirit of Vengeance hosts (hellfire, regenerative healing factor, superhuman strength and durability, dimensional travel, Penance)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Doctor_Strange:_Damnation_Vol_1_2",
+     "supports": "Appearances: the Avengers possessed by Spirits of Vengeance; items in use (Captain Marvel's suit, Falcon's wings, Panther Habit, Hawkeye's bow and trick arrows, Cloak of Levitation, Eye of Agamotto)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Midnight Sons for hours alongside the other damned Avengers, then helped knock Mephisto down (Doctor Strange: Damnation #4).",
+     "citation": "Marvel Wiki: Damnation",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Midnight Sons",
+     "result": "draw",
+     "citation": "Marvel Wiki: Damnation",
+     "note": "Hours of fighting with no winner before the Spirits were recalled (Damnation #4).",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Turned into a Ghost Rider by Mephisto (Damnation #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Individual feats in the fight are not broken out per hero in the sources read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The event page and the Spirits of Vengeance page agree on who was turned and how it ended; gear in use comes from the Damnation #2 appearance list.",
+   "formDifferences": "Clint Barton bonded to a Spirit of Vengeance by Mephisto: flaming skull, hellfire and the Rider's strength, durability and healing, with Clint's own costume and gear."
+  },
+  {
+   "id": "mcu:Falcon|Damnation Ghost Rider",
+   "continuity": "Marvel Comics Earth-616: Doctor Strange: Damnation #1-4 (2018) and tie-ins (Doctor Strange #386-389, Ben Reilly: Scarlet Spider #15-17, Iron Fist #79-80)",
+   "summary": "Sam Wilson: Bonded to a Spirit of Vengeance by Mephisto in Las Vegas, he fights the Midnight Sons on Falcon's wings until Johnny Blaze recalls the Spirits.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Winged aerial attacks"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spirit of Vengeance host durability and regenerative healing factor (race powers)"
+    ]
+   },
+   "weaknesses": [
+    "Under Mephisto's control; freed when the King of Hell recalls the Spirits (Damnation #4)"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "kind": "source"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Held only during the War of Damnation"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Damnation",
+     "supports": "Event synopsis: the five Avengers turned into Ghost Riders, Strange turned into one, hours of fighting the Midnight Sons, knocking Mephisto down, release when Johnny Blaze becomes King of Hell, Strange granted the damned Avengers' powers to beat Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Spirits_of_Vengeance",
+     "supports": "War of Damnation section; race powers of Spirit of Vengeance hosts (hellfire, regenerative healing factor, superhuman strength and durability, dimensional travel, Penance)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Doctor_Strange:_Damnation_Vol_1_2",
+     "supports": "Appearances: the Avengers possessed by Spirits of Vengeance; items in use (Captain Marvel's suit, Falcon's wings, Panther Habit, Hawkeye's bow and trick arrows, Cloak of Levitation, Eye of Agamotto)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Midnight Sons for hours alongside the other damned Avengers, then helped knock Mephisto down (Doctor Strange: Damnation #4).",
+     "citation": "Marvel Wiki: Damnation",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Midnight Sons",
+     "result": "draw",
+     "citation": "Marvel Wiki: Damnation",
+     "note": "Hours of fighting with no winner before the Spirits were recalled (Damnation #4).",
+     "depiction": "Doctor Strange: Damnation #1-4 (2018) and tie-ins",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Turned into a Ghost Rider by Mephisto (Damnation #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Individual feats in the fight are not broken out per hero in the sources read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "The event page and the Spirits of Vengeance page agree on who was turned and how it ended; gear in use comes from the Damnation #2 appearance list.",
+   "formDifferences": "Sam Wilson bonded to a Spirit of Vengeance by Mephisto: flaming skull, hellfire and the Rider's strength, durability and healing, with Sam's own costume and gear."
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider",
+   "continuity": "Marvel Comics Earth-2149: Marvel Zombies: Dead Days (2007), Ultimate Fantastic Four #23 (2005), Marvel Zombies (2005-2006), Marvel Zombies vs. Army of Darkness (2007), Marvel Zombies 3 #3 (2009)",
+   "summary": "The Earth-2149 Johnny Blaze joined Nick Fury's resistance to the zombie plague, was infected, and rode with the zombie hordes: the siege of Castle Doomstadt, the attack on Magneto's survivors and the assault on the Silver Surfer. Working for the Kingpin, he attacked Machine Man of Earth-616, was decapitated without dying, and likely died in Machine Man's explosion.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Hellfire generation",
+     "Flaming body",
+     "Zombie bite and hunger"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survived decapitation (Marvel Zombies 3 #3)"
+    ]
+   },
+   "weaknesses": [
+    "Could not break Castle Doom's magical defenses",
+    "Destroyed by Machine Man's explosion (Marvel Zombies 3 #3)"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Zombies (2005-2006) and Marvel Zombies: Dead Days (2007)",
+     "kind": "source"
+    },
+    {
+     "title": "Ultimate Fantastic Four #23 (2005), Marvel Zombies vs. Army of Darkness (2007), Marvel Zombies 3 #3 (2009)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Hell Cycle"
+   ],
+   "limitations": [
+    "Alternate-universe Johnny Blaze; feats of the Earth-616 Johnny Blaze are not credited to him"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-2149)",
+     "supports": "History with issue citations; Powers (Ghost Rider transformation, hellfire generation, flaming body); Transportation (Hell Cycle); putrefied flesh; decapitated by Machine Man and survives (Marvel Zombies 3 #3)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Survived decapitation by Machine Man (Marvel Zombies 3 #3).",
+     "citation": "Marvel Wiki: History",
+     "depiction": "Ultimate Fantastic Four #23 (2005), Marvel Zombies vs. Army of Darkness (2007), Marvel Zombies 3 #3 (2009)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Machine Man (Earth-616)",
+     "result": "loss",
+     "citation": "Marvel Wiki",
+     "note": "Decapitated quickly, then likely destroyed in the explosion.",
+     "depiction": "Ultimate Fantastic Four #23 (2005), Marvel Zombies vs. Army of Darkness (2007), Marvel Zombies 3 #3 (2009)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Hellfire generation and flaming body.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Survived decapitation.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "No Penance Stare use is recorded for this version."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "Single Marvel Wiki page with issue citations for each event.",
+   "formDifferences": "A zombified alternate-universe Johnny Blaze: rotting flesh under the flaming skeleton, hunger-driven, survives decapitation; keeps hellfire and the Hell Cycle."
+  }
+ ]
+}

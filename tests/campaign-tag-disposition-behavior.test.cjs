@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (40 bases and 13 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (40 bases and 21 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -99,7 +99,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (40 bases x 16 tags, 13 forms x 16 tags) is what the evaluator does',()=>{
+test('sweep: every ledger decision (40 bases x 16 tags, 21 forms x 16 tags) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -117,7 +117,7 @@ test('sweep: every ledger decision (40 bases x 16 tags, 13 forms x 16 tags) is w
       cells++;
     }
   }
-  assert.equal(bases,40);assert.equal(forms,13);assert.equal(cells,53*16);
+  assert.equal(bases,40);assert.equal(forms,21);assert.equal(cells,61*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{
@@ -164,5 +164,25 @@ test('Ghost Rider (Johnny Blaze): hand-checked Campaign verdicts for the base an
   for(const [tag,ok] of Object.entries(want))for(const side of ['player','cpu']){
     assert.equal(!!base(gr,RULE[tag],side).allowed,ok,'base '+tag+' '+side);
     assert.equal(!!surged(gr,'King of Hell',RULE[tag],side).allowed,ok,'King of Hell '+tag+' '+side);
+  }
+});
+
+test('Ghost Rider forms of existing characters: hand-checked Campaign verdicts after a Variant Surge',()=>{
+  // Written from research/option-c/batches/claude-mcu-20261212-ghost-rider-forms.json, not from the ledger.
+  // Red is yes for every Ghost Rider form by extension of the owner ruling on Johnny Blaze (2026-12-12).
+  const yes={
+    'mcu:The Punisher|Cosmic Ghost Rider':['flight','magic','psychic','fire','tech','healing','red'],
+    'mcu:Phil Coulson|Ghost Rider (Phil Coulson)':['fire','teleport','red'],
+    'mcu:Doctor Strange|Damnation Ghost Rider':['flight','magic','psychic','fire','teleport','healing','red'],
+    'mcu:Captain Marvel|Damnation Ghost Rider':['flight','fire','teleport','healing','women','red'],
+    'mcu:Black Panther|Damnation Ghost Rider':['fire','tech','healing','red'],
+    'mcu:Hawkeye|Damnation Ghost Rider':['fire','tech','healing','red'],
+    'mcu:Falcon|Damnation Ghost Rider':['flight','fire','tech','healing','red'],
+    'mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider':['fire','healing','red']
+  };
+  for(const [key,tags] of Object.entries(yes)){
+    const [id,form]=key.split('|'),c=get(id);
+    for(const tag of TAGS)for(const side of ['player','cpu'])
+      assert.equal(!!surged(c,form,RULE[tag],side).allowed,tags.includes(tag),key+' '+tag+' '+side);
   }
 });
