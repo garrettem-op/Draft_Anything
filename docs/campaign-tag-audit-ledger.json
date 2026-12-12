@@ -777,8 +777,8 @@
   "totals": {
     "characters": 1256,
     "forms": 265,
-    "abilityGranted": 1372,
-    "abilityMissing": 13700,
+    "abilityGranted": 1398,
+    "abilityMissing": 13674,
     "traitGranted": 682,
     "traitRejected": 5,
     "traitUnreviewed": 4337,
@@ -5651,7 +5651,9 @@
       },
       "Captain America": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -5661,7 +5663,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -6163,6 +6164,7 @@
         "abilities": {
           "granted": [
             "tech",
+            "stealth",
             "giants"
           ],
           "notGranted": [
@@ -6173,7 +6175,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing"
           ],
@@ -6916,7 +6917,9 @@
       },
       "Okoye": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -6926,7 +6929,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -7097,7 +7099,8 @@
       "Killmonger": {
         "abilities": {
           "granted": [
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -7107,7 +7110,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -8687,7 +8689,9 @@
       },
       "Zemo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -8697,7 +8701,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -8910,7 +8913,9 @@
       },
       "Peggy Carter": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -8920,7 +8925,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -11165,6 +11169,7 @@
       "Nightcrawler": {
         "abilities": {
           "granted": [
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -11176,7 +11181,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -11199,7 +11203,9 @@
       },
       "Gambit": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -11209,7 +11215,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -12425,7 +12430,9 @@
       },
       "Mulan": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -12435,7 +12442,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -14239,7 +14245,9 @@
       },
       "Remy": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -14249,7 +14257,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -21446,7 +21453,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -21455,7 +21463,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -21692,7 +21699,9 @@
       },
       "Lara Croft": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -21702,7 +21711,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -23511,7 +23519,9 @@
       },
       "Creeper": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -23521,7 +23531,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -30631,7 +30640,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -30640,7 +30650,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31356,7 +31365,9 @@
       },
       "Jyn Erso": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -31366,7 +31377,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31433,7 +31443,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31442,7 +31453,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31614,7 +31624,8 @@
           "granted": [
             "flight",
             "psychic",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31622,7 +31633,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -32593,7 +32603,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -32602,7 +32613,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -34778,7 +34788,9 @@
       },
       "Plastic Man": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34788,7 +34800,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -36785,6 +36796,7 @@
       "Clayface": {
         "abilities": {
           "granted": [
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -36796,7 +36808,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -38108,7 +38119,9 @@
       },
       "Faramir": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -38118,7 +38131,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -39730,6 +39742,7 @@
       "Ungoliant": {
         "abilities": {
           "granted": [
+            "stealth",
             "giants"
           ],
           "notGranted": [
@@ -39741,7 +39754,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing"
           ],
@@ -40423,6 +40435,7 @@
         "abilities": {
           "granted": [
             "magic",
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -40433,7 +40446,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -41817,6 +41829,7 @@
             "flight",
             "magic",
             "fire",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -41825,7 +41838,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -42971,7 +42983,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "stealth"
           ],
           "notGranted": [
             "psychic",
@@ -42980,7 +42993,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -43044,6 +43056,7 @@
           "granted": [
             "magic",
             "fire",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -43053,7 +43066,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],

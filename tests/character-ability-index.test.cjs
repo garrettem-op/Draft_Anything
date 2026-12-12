@@ -522,3 +522,14 @@ test('Jean Grey, Sam Eagle and Hoots the Owl qualify for Skyborne offline', () =
     assert.ok(game.tagIndex[c.pool][c.n].includes('natural-flight'), id);
   }
 });
+
+test('stealth sweep batch 1 (2026-12-12): sourced stealth feats reach Ghost Protocol', () => {
+  for (const id of ['mcu:Captain America', 'mcu:Okoye', 'mcu:Ant-Man', 'mcu:Zemo', 'mcu:Killmonger', 'mcu:Peggy Carter',
+    'mcu:Nightcrawler', 'mcu:Gambit', 'starwars:Jyn Erso', 'starwars:K-2SO', 'starwars:Cad Bane', 'starwars:Leia Organa',
+    'starwars:Sabine Wren', 'harrypotter:Hermione Granger', 'harrypotter:Gellert Grindelwald', 'harrypotter:Nymphadora Tonks',
+    'lotr:Lúthien Tinúviel', 'lotr:Ungoliant', 'lotr:Faramir', 'dc:Plastic Man', 'dc:Clayface', 'toons:Mulan', 'toons:Remy',
+    'games:Lara Croft', 'games:Aloy', 'games:Creeper']) {
+    assert.ok(game.abilities[id]?.some(f => f.tag === 'stealth' && f.source), id + ' needs a sourced stealth feat');
+    assert.equal(accepts(id, 'stealth'), true, id);
+  }
+});

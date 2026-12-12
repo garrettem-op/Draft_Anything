@@ -1,12 +1,12 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "42d06e8f96b5ba6dab4386817f99451aca0031f737808b0ffeb2e1bf395ee8b5",
- "grants": 1372,
+ "indexDigest": "88d9facbf82d9d21d6505d8e82abe6604183bcc29cf4781b087fa9bf8b5223a2",
+ "grants": 1398,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 949,
+  "credible": 975,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
@@ -14,7 +14,7 @@
  "checkedBy": {
   "owner": 24,
   "review": 163,
-  "automated": 922,
+  "automated": 948,
   "none": 263
  },
  "byPool": {
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 111,
+   "credible": 119,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 8,
    "corroborated": 10,
-   "credible": 44,
+   "credible": 46,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 25
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 166,
+   "credible": 169,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 109,
+   "credible": 114,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 22
@@ -77,7 +77,7 @@
   "dc": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 62,
+   "credible": 64,
    "needs-review": 70,
    "investigate": 0,
    "unsourced": 0
@@ -85,7 +85,7 @@
   "lotr": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 68,
+   "credible": 71,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -93,7 +93,7 @@
   "harrypotter": {
    "owner-ruling": 3,
    "corroborated": 0,
-   "credible": 150,
+   "credible": 153,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 0
@@ -167,7 +167,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 55,
+   "credible": 81,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -200,15 +200,17 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 687,
+  "credible": 713,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
+  "community\tminecraft.wiki": 1,
+  "community\ten.wikipedia.org": 215,
+  "community\t*.fandom.com": 538,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
-  "community\t*.fandom.com": 524,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -227,7 +229,6 @@
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
-  "community\ten.wikipedia.org": 204,
   "community\tautoassembly.org.uk": 1,
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
@@ -1269,6 +1270,19 @@
    "basis": "Builds and wears the Iron Man armors (Iron Man, 2008 onward)"
   },
   {
+   "id": "mcu:Captain America",
+   "pool": "mcu",
+   "character": "Captain America",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Steve_Rogers"
+  },
+  {
    "id": "mcu:Thor",
    "pool": "mcu",
    "character": "Thor",
@@ -1592,6 +1606,19 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man_Suit"
+  },
+  {
+   "id": "mcu:Ant-Man",
+   "pool": "mcu",
+   "character": "Ant-Man",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man"
   },
   {
    "id": "mcu:Ant-Man",
@@ -1986,6 +2013,19 @@
    "basis": "Flight"
   },
   {
+   "id": "mcu:Okoye",
+   "pool": "mcu",
+   "character": "Okoye",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Okoye"
+  },
+  {
    "id": "mcu:Shuri",
    "pool": "mcu",
    "character": "Shuri",
@@ -2019,6 +2059,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Erik_Killmonger"
+  },
+  {
+   "id": "mcu:Killmonger",
+   "pool": "mcu",
+   "character": "Killmonger",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -2711,6 +2764,19 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Yelena_Belova"
   },
   {
+   "id": "mcu:Zemo",
+   "pool": "mcu",
+   "character": "Zemo",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Helmut_Zemo"
+  },
+  {
    "id": "mcu:Sharon Carter",
    "pool": "mcu",
    "character": "Sharon Carter",
@@ -2748,6 +2814,19 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Nick_Fury"
+  },
+  {
+   "id": "mcu:Peggy Carter",
+   "pool": "mcu",
+   "character": "Peggy Carter",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Peggy_Carter"
   },
   {
    "id": "mcu:Ghost",
@@ -3801,6 +3880,19 @@
    "id": "mcu:Nightcrawler",
    "pool": "mcu",
    "character": "Nightcrawler",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nightcrawler_(character)"
+  },
+  {
+   "id": "mcu:Nightcrawler",
+   "pool": "mcu",
+   "character": "Nightcrawler",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -3809,6 +3901,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Nightcrawler_(character)"
+  },
+  {
+   "id": "mcu:Gambit",
+   "pool": "mcu",
+   "character": "Gambit",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)"
   },
   {
    "id": "mcu:Magneto",
@@ -4110,6 +4215,19 @@
     "community"
    ],
    "source": "https://disney.fandom.com/wiki/Hercules_(character)"
+  },
+  {
+   "id": "toons:Mulan",
+   "pool": "toons",
+   "character": "Mulan",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mulan_(1998_film)"
   },
   {
    "id": "toons:Moana",
@@ -4660,6 +4778,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Generates ice from moisture in the air (The Incredibles)"
+  },
+  {
+   "id": "toons:Remy",
+   "pool": "toons",
+   "character": "Remy",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ratatouille_(film)"
   },
   {
    "id": "toons:WALL-E",
@@ -6569,6 +6700,19 @@
    "source": "https://horizon.fandom.com/wiki/Aloy"
   },
   {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn"
+  },
+  {
    "id": "games:Ratchet",
    "pool": "games",
    "character": "Ratchet",
@@ -6703,6 +6847,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Spyro_(character)"
+  },
+  {
+   "id": "games:Lara Croft",
+   "pool": "games",
+   "character": "Lara Croft",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Tomb_Raider"
   },
   {
    "id": "games:Solid Snake",
@@ -7676,6 +7833,19 @@
    "source": "https://minecraft.fandom.com/wiki/Elytra",
    "gate": "candidate",
    "gateNote": "Requires Elytra item (rocket boosts for powered flight)"
+  },
+  {
+   "id": "games:Creeper",
+   "pool": "games",
+   "character": "Creeper",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Creeper"
   },
   {
    "id": "games:Calamity Ganon",
@@ -13090,6 +13260,19 @@
    "source": "https://starwars.com/news/from-a-certain-point-of-view-what-is-the-best-scene-in-star-wars-the-last-jedi"
   },
   {
+   "id": "starwars:Leia Organa",
+   "pool": "starwars",
+   "character": "Leia Organa",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Leia_Organa"
+  },
+  {
    "id": "starwars:Darth Vader",
    "pool": "starwars",
    "character": "Darth Vader",
@@ -13467,6 +13650,19 @@
    "source": "https://starwars.fandom.com/wiki/Gial_Ackbar"
   },
   {
+   "id": "starwars:Jyn Erso",
+   "pool": "starwars",
+   "character": "Jyn Erso",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Jyn_Erso"
+  },
+  {
    "id": "starwars:Cassian Andor",
    "pool": "starwars",
    "character": "Cassian Andor",
@@ -13519,6 +13715,19 @@
    "source": "https://starwars.fandom.com/wiki/K-2SO"
   },
   {
+   "id": "starwars:K-2SO",
+   "pool": "starwars",
+   "character": "K-2SO",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Jyn_Erso"
+  },
+  {
    "id": "starwars:Hera Syndulla",
    "pool": "starwars",
    "character": "Hera Syndulla",
@@ -13569,6 +13778,19 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/sabine-wren"
+  },
+  {
+   "id": "starwars:Sabine Wren",
+   "pool": "starwars",
+   "character": "Sabine Wren",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Sabine_Wren"
   },
   {
    "id": "starwars:Chopper",
@@ -13931,6 +14153,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cad_Bane"
+  },
+  {
+   "id": "starwars:Cad Bane",
+   "pool": "starwars",
+   "character": "Cad Bane",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -15083,6 +15318,19 @@
    "source": "https://en.wikipedia.org/wiki/Firestorm_(character)"
   },
   {
+   "id": "dc:Plastic Man",
+   "pool": "dc",
+   "character": "Plastic Man",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Plastic_Man"
+  },
+  {
    "id": "dc:Mister Miracle",
    "pool": "dc",
    "character": "Mister Miracle",
@@ -15891,6 +16139,19 @@
    "id": "dc:Clayface",
    "pool": "dc",
    "character": "Clayface",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Clayface"
+  },
+  {
+   "id": "dc:Clayface",
+   "pool": "dc",
+   "character": "Clayface",
    "tag": "healing",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -16508,6 +16769,19 @@
    "source": "https://en.wikipedia.org/wiki/Aragorn"
   },
   {
+   "id": "lotr:Faramir",
+   "pool": "lotr",
+   "character": "Faramir",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Faramir"
+  },
+  {
    "id": "lotr:Elrond",
    "pool": "lotr",
    "character": "Elrond",
@@ -16851,6 +17125,19 @@
    "id": "lotr:Ungoliant",
    "pool": "lotr",
    "character": "Ungoliant",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ungoliant"
+  },
+  {
+   "id": "lotr:Ungoliant",
+   "pool": "lotr",
+   "character": "Ungoliant",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "automated",
@@ -16913,6 +17200,19 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Lúthien"
+  },
+  {
+   "id": "lotr:Lúthien Tinúviel",
+   "pool": "lotr",
+   "character": "Lúthien Tinúviel",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Beren"
   },
   {
    "id": "lotr:Lúthien Tinúviel",
@@ -17416,6 +17716,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger"
+  },
+  {
+   "id": "harrypotter:Hermione Granger",
+   "pool": "harrypotter",
+   "character": "Hermione Granger",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -18320,6 +18633,19 @@
    "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks"
   },
   {
+   "id": "harrypotter:Nymphadora Tonks",
+   "pool": "harrypotter",
+   "character": "Nymphadora Tonks",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks"
+  },
+  {
    "id": "harrypotter:Aberforth Dumbledore",
    "pool": "harrypotter",
    "character": "Aberforth Dumbledore",
@@ -18353,6 +18679,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald"
+  },
+  {
+   "id": "harrypotter:Gellert Grindelwald",
+   "pool": "harrypotter",
+   "character": "Gellert Grindelwald",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
