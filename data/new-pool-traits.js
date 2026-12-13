@@ -102,7 +102,14 @@
    'red:lotr:Glaurung':{reason:'Glaurung is described as golden, not red.',url:'https://tolkiengateway.net/wiki/Glaurung',excluded:true},
    'red:games:Scorpion':{reason:'Scorpion’s signature design is yellow, not red.',url:'https://www.mortalkombat.com/',excluded:true},
    'red:starwars:Savage Opress':{reason:'Savage Opress has yellow and black markings, not red.',url:'https://www.starwars.com/databank/savage-opress',excluded:true},
-   'red:pokemon:Charmander':{reason:'Charmander is orange, not red.',url:'https://www.pokemon.com/us/pokedex/charmander',excluded:true}
+   'red:pokemon:Charmander':{reason:'Charmander is orange, not red.',url:'https://www.pokemon.com/us/pokedex/charmander',excluded:true},
+   // Base women verdicts for the Ghost Rider forms of existing characters (2026-12-12): a form inherits its base's women ruling.
+   'women:mcu:Doctor Strange':{reason:'Stephen Strange is a man, referred to as he in the films and comics.',url:'https://en.wikipedia.org/wiki/Doctor_Strange',excluded:true},
+   'women:mcu:Black Panther':{reason:"T'Challa, King of Wakanda, is a man.",url:'https://en.wikipedia.org/wiki/Black_Panther_(character)',excluded:true},
+   'women:mcu:Hawkeye':{reason:'Clint Barton is a man.',url:'https://en.wikipedia.org/wiki/Clint_Barton',excluded:true},
+   'women:mcu:Falcon':{reason:'Sam Wilson is a man.',url:'https://en.wikipedia.org/wiki/Sam_Wilson_(Marvel_Cinematic_Universe)',excluded:true},
+   'women:mcu:The Punisher':{reason:'Frank Castle is a man.',url:'https://en.wikipedia.org/wiki/Punisher',excluded:true},
+   'women:mcu:Phil Coulson':{reason:'Phil Coulson is a man.',url:'https://en.wikipedia.org/wiki/Phil_Coulson',excluded:true}
  });
  g.DA_CAMPAIGN_TRAIT_EVIDENCE=(candidate,trait)=>{
    if(!candidate?.pool||!candidate?.n||!trait)return null;
