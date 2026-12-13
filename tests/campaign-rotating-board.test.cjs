@@ -41,3 +41,19 @@ test('every production challenge retains full pool or has disjoint legal base ro
   assert.ok(picked.every(id=>v.board.ids.includes(id)),st.rule);
  }
 });
+test('Single Use and Draft Board stay switchable until the first fight, also after the round-one draft was opened',()=>{
+ const drafted=()=>fresh('toggle',{status:'setup',singleUse:true,rotatingBoard:true,roster:{p0:game.roster[0]},snake:{cpu:{p1:game.roster[1].id}},board:{step:0,ids:[game.roster[0].id]},attempts:{}});
+ const v=drafted();
+ assert.equal(run('campaignSettingsOpen(v)',{v}),true,'an opened draft does not lock the settings');
+ assert.equal(run('campaignSetSingleUse(v,false)',{v}),true);assert.equal(v.singleUse,false);
+ assert.deepEqual(Object.keys(v.roster),['p0'],'Single Use does not touch the draft');
+ assert.equal(run('campaignSetBoard(v,false)',{v}),true);assert.equal(v.rotatingBoard,false);
+ assert.deepEqual([Object.keys(v.roster).length,v.snake,v.board],[0,null,null],'a new board restarts the round-one draft');
+ assert.equal(run('campaignSetBoard(v,false)',{v}),false,'no change, no reset');
+ for(const locked of [{attempts:{0:1}},{history:[{ids:['x']}]},{step:1},{status:'draft'},{result:{win:false}},{defeat:{reason:'conceded'}}]){
+  const w=Object.assign(drafted(),locked);
+  assert.equal(run('campaignSetBoard(w,false)',{w}),false,JSON.stringify(locked));
+  assert.equal(run('campaignSetSingleUse(w,false)',{w}),false,JSON.stringify(locked));
+  assert.deepEqual([w.singleUse,w.rotatingBoard,Object.keys(w.roster).length],[true,true,1]);
+ }
+});
