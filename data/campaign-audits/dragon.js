@@ -761,6 +761,8 @@
  "mcu:Gammenon the Gatherer": ["no", "Gammenon the Gatherer (Celestial who collects specimens as life-seed) is not a dragon and never becomes one."],
  "mcu:Gamora": ["no", "Gamora (Deadliest woman in the galaxy) is not a dragon and never becomes one."],
  "mcu:Ghost": ["no", "Ghost (Phases through anything) is not a dragon and never becomes one."],
+ "mcu:Ghost Rider (Johnny Blaze)": ["no", "Ghost Rider (Johnny Blaze, stunt rider bonded to the demon Zarathos with a flaming skull and hellfire chain) is not a dragon and never becomes one."],
+ "mcu:Ghost Rider (Johnny Blaze)|King of Hell": ["no", "King of Hell, a form of Ghost Rider (Johnny Blaze) ruling Hell as its demonic monarch: neither a dragon nor a dragon transformation."],
  "mcu:Gilgamesh": ["no", "Gilgamesh (Strongest Eternal) is not a dragon and never becomes one."],
  "mcu:Gorr the God Butcher": ["no", "Gorr the God Butcher (Necrosword wielder) is not a dragon and never becomes one."],
  "mcu:Grandmaster": ["no", "Grandmaster (Runs the Contest of Champions) is not a dragon and never becomes one."],
