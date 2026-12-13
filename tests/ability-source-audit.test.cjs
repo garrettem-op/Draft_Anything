@@ -41,7 +41,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
 // Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
 // Moved 2026-12-12: Ghost Rider (Johnny Blaze) added (flight, magic, psychic, fire, teleport, healing, giants grants in CHARACTER_ABILITY_RECORDS_GHOST_RIDER).
-const PINNED_INDEX_DIGEST = '6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820';
+const PINNED_INDEX_DIGEST = '60b6a5240bc8f7a07c8473150e9341058bab35587ccdc38d5932ff5a72437f49';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

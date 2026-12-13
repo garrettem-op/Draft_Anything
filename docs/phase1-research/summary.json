@@ -24,19 +24,19 @@
     "base": 1257,
     "forms": 274,
     "cells": 24496,
-    "yes": 2289,
-    "no": 3941,
-    "needsReview": 18266,
-    "existingSourceYes": 1142,
+    "yes": 2291,
+    "no": 3943,
+    "needsReview": 18262,
+    "existingSourceYes": 1144,
     "existingCarryoverYes": 263,
     "existingTraitYes": 543,
     "individualFormYes": 138,
-    "individualFormNo": 115,
-    "explicitDisputeNo": 31,
+    "individualFormNo": 116,
+    "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 299,
+    "positiveEvidenceDerivedNo": 301,
     "formHolds": 6,
     "ledgerYes": 193,
     "ledgerNo": 630,
@@ -55,8 +55,8 @@
         "characters": 169,
         "forms": 84,
         "yes": 393,
-        "no": 553,
-        "needsReview": 3102
+        "no": 554,
+        "needsReview": 3101
       },
       "toons": {
         "characters": 134,
@@ -96,16 +96,16 @@
       "dc": {
         "characters": 104,
         "forms": 40,
-        "yes": 225,
-        "no": 244,
-        "needsReview": 1835
+        "yes": 226,
+        "no": 245,
+        "needsReview": 1833
       },
       "lotr": {
         "characters": 115,
         "forms": 8,
-        "yes": 128,
+        "yes": 129,
         "no": 132,
-        "needsReview": 1708
+        "needsReview": 1707
       },
       "harrypotter": {
         "characters": 106,

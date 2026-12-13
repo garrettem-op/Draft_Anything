@@ -24,6 +24,8 @@ function seeded(s){let n=2166136261;for(const x of String(s))n=Math.imul(n^x.cha
   return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296;};}
 const STARTERS=Array.from({length:5},(_,i)=>({id:'p'+i}));
 Object.assign(ctx,{
+  esc:value=>String(value),
+  URLSearchParams,
   SPORTS:{brawl:{pos:[...STARTERS,{id:'bn',bench:true,side:true},{id:'cmd',coach:true,side:true}]}},
   fitIn:(sport,c)=>c.a.reduce((s,x)=>s+x,0)/c.a.length,
   teamScore:()=>({rating:0}),rngFrom:seeded,saveCampaign:()=>{},
@@ -76,6 +78,34 @@ test('Shock Troopers clears Odin in Destroyer Armor through reviewed form eviden
     assert.equal(result.allowed,true);
     assert.equal(result.source,'campaign-variant-evidence');
     assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
+test('Arcane Assembly accepts Death and Oromë and explains why the Void is ineligible',()=>{
+  const death=get('dc','Death of the Endless');
+  const orome=get('lotr','Oromë');
+  const sentry=get('mcu','Sentry');
+  const form='The Void (Sentry)';
+  const rule='magic';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:death,p1:orome,p2:sentry},
+    surge:[{id:sentry.id,name:form}],validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    assert.equal(base(death,rule,v).allowed,true);
+    assert.equal(base(orome,rule,v).allowed,true);
+    assert.equal(run('characterAbilityTags(__c).includes("spellcaster")',{__c:death}),false);
+    assert.deepEqual([...run('campaignInvalidSlots()')],['p2']);
+    const active=surged(sentry,form,rule,v);
+    assert.equal(active.allowed,false);
+    assert.equal(active.source,'campaign-variant-evidence');
+    assert.match(active.reason,/serum/);
+    const notice=run('renderCampaignRejected()');
+    assert.match(notice,/1 ineligible · 0 unverified/);
+    assert.match(notice,/The Void \(Sentry\)/);
   }finally{
     ctx.S.campaign=previous;
   }

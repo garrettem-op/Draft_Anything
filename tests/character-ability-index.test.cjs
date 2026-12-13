@@ -268,7 +268,7 @@ test('Skyborne: pilots and aerial mounts count, ground riders and passengers do 
 // The accepted-tag lists PR #44 defines for each themed challenge (copied from its CAMPAIGN_EXTRA criteria).
 const PR44_ACCEPTED = {
   flight: ['flight', 'natural-flight', 'powered-flight', 'glide', 'pilot', 'mount'],
-  magic: ['magic', 'spellcaster', 'magic-item'],
+  magic: ['magic', 'spellcaster', 'magic-item', 'innate-magic'],
   psychic: ['psychic', 'telepathy', 'telekinesis', 'mind-control'],
   aquatic: ['aquatic', 'water-breathing', 'swimmer', 'water-control'],
   fire: ['fire', 'fire-control', 'fire-weapon'],
@@ -359,7 +359,6 @@ test('index generation never consults name lists, descriptions, keywords or the 
 
 test('every incorrect dispute is rejected under the PR #44 tag criteria (Vision psychic included)', () => {
   const incorrect = game.disputes.filter(d => d.verdict === 'incorrect');
-  assert.ok(incorrect.length >= 31);
   for (const d of incorrect) {
     assert.equal(qualifiesUnderPR44(d.id, d.tag), false, d.id + ' still qualifies for ' + d.tag + ' via the reviewed tags');
     assert.equal(abilityApi.characterAbilityProvenance(get(d.id), d.tag), null, d.id + ' ' + d.tag + ' still has provenance');

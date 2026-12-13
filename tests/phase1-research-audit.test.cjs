@@ -115,7 +115,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18294 -> 18293 on 2026-12-12: Black Panther stealth (Sambisa ambush, Civil War) reviewed to yes.
  // 18293 -> 18267 the same day: stealth sweep batch 1 reviewed 26 legacy-pool characters to yes (Action Movies is outside phase 1).
  // 18267 -> 18266 the same day: verified Odin in Destroyer Armor for Shock Troopers.
- assert.equal(load().summary.needsReview,18266);
+ // 18266 -> 18262 on 2026-12-13: Arcane Assembly resolved the two base grants, a derived DC classification and the Void form ruling.
+ assert.equal(load().summary.needsReview,18262);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
