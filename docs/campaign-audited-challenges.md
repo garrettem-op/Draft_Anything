@@ -30,4 +30,4 @@ Judgement calls the owner may overturn: lightsabers count as swords; Pokémon co
 
 ## Rollout
 
-One challenge tag per PR, matching the owner's rule for the original sixteen. Each audit PR adds a record for all 1,521 live identities (1,256 bases and 265 forms as of main ad02230), so the challenge goes live when it merges.
+One challenge tag per PR, matching the owner's rule for the original sixteen. Each audit PR adds a record for all 1,627 live identities (1,256 bases and 265 forms from the core roster, plus the 100 Action Movies and 6 Power Rangers bases the Mashup also draws from, as of main ad02230). Ranger mantle forms follow their base's record, so the challenge goes live when it merges.
