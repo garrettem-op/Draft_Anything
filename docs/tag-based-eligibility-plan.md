@@ -25,7 +25,7 @@ Split broad powers into precise tags so future challenges can combine them in in
 | --- | --- |
 | Flight | natural-flight (wings, innate), powered-flight (suit, jetpack, device), glide, pilot, mount |
 | Aquatic | water-breathing, swimmer, water-control |
-| Magic | spellcaster, magic-item |
+| Magic | spellcaster, magic-item, innate-magic (demonstrated supernatural magic without spellcasting or equipment) |
 | Psychic | telepathy, telekinesis, mind-control |
 | Tech | powered-armor, robot-or-ai, cyborg, gadgets, inventor |
 | Stealth | invisibility, infiltration |

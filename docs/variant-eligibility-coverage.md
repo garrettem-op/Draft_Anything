@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 274 |
-| Forms with at least one reviewed decision | 115 |
-| Reviewed form decisions | 247 |
-| Forms with no reviewed decision (follow-up) | 159 |
+| Forms with at least one reviewed decision | 116 |
+| Reviewed form decisions | 248 |
+| Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -108,6 +108,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
 | mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
+| mcu:Sentry → The Void (Sentry) | — | magic |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
@@ -150,7 +151,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (159)
+## Forms with no reviewed decision (158)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -226,7 +227,7 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | mcu:Namor | Phoenix Five Namor |
 | mcu:Odin | Young Odin (Prehistoric Avengers) |
 | mcu:Scarlet Witch | Darkhold Scarlet Witch; Scarlet Witch of Wundagore |
-| mcu:Sentry | Death Seed Sentry; The Void (Sentry) |
+| mcu:Sentry | Death Seed Sentry |
 | mcu:Silver Surfer | Silver Surfer Black |
 | mcu:Spider-Man | Symbiote Spider-Man |
 | mcu:Thanos | Heart of the Universe Thanos; King Thanos |

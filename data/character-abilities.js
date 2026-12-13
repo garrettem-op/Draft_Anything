@@ -1593,6 +1593,9 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
   "dc:Dream of the Endless": [
     {"tag": "magic", "tags": ["magic-item"], "kind": "magic-item", "feat": "Wields his helm, pouch of sand and ruby; won back his helm by out-thinking Choronzon in The Sandman #4 (1989).", "source": "https://en.wikipedia.org/wiki/Dream_(character)", "continuity": "The Sandman (Vertigo)", "limitation": "Weakened after his imprisonment", "audit": "2026-11-r2"},
   ],
+  "dc:Death of the Endless": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "At Dream's request, Death deliberately lets Hob Gadling live indefinitely. Hob still meets Dream centuries after their first encounter.", "scene": "The Sandman season 1, episode 6, The Sound of Her Wings: the 1389 tavern encounter and later reunions", "source": "https://www.netflix.com/tudum/articles/the-sandman-season-2-cast", "continuity": "Netflix's The Sandman (2022), adapting The Sandman #13", "limitation": "A discretionary reprieve from death. The scene establishes no combat attack.", "verification": "credible", "audit": "2026-12-arcane-assembly"},
+  ],
   "dc:Static": [
     {"tag": "electric", "tags": ["electric-control"], "kind": "electric-control", "feat": "Generates and controls electricity and magnetism; debuted in Static #1 (Milestone, 1993).", "source": "https://en.wikipedia.org/wiki/Static_(DC_Comics)", "continuity": "Milestone / DC", "limitation": "Water can short his powers", "audit": "2026-11-r2"},
     {"tag": "flight", "tags": ["powered-flight"], "kind": "powered-flight", "feat": "Flies by riding a magnetized metal disc.", "source": "https://en.wikipedia.org/wiki/Static_(DC_Comics)", "continuity": "Milestone / DC", "limitation": "Needs a metal disc", "audit": "2026-11-r2"},
@@ -1698,6 +1701,9 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
   "lotr:Ungoliant": [
     {"tag": "stealth", "tags": ["infiltration"], "kind": "concealing darkness", "feat": "In The Silmarillion she shrouds herself and Melkor in impenetrable darkness so they evade the Valar as they come to the Two Trees, which she then drains.", "scene": "The Silmarillion, ch. 8 'Of the Darkening of Valinor'", "source": "https://en.wikipedia.org/wiki/Ungoliant", "continuity": "The Silmarillion (1977)", "audit": "2026-12"},
     {"tag": "giants", "tags": ["size-change"], "kind": "size-change", "feat": "Swells to a vast shape after draining the Two Trees (Silm. ch. 9).", "source": "https://lotr.fandom.com/wiki/Ungoliant", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
+  ],
+  "lotr:Oromë": [
+    {"tag": "magic", "tags": ["magic-item"], "kind": "magic-item", "feat": "Oromë sounds Valaróma while riding through the unlit lands of Arda. The mountains echo and the shadows of evil flee.", "scene": "The Silmarillion, Quenta Silmarillion chapter 1, Of the Beginning of Days: Oromë's ride across Arda", "source": "https://martijn.coppoolse.com/books/paragraph/55380", "continuity": "Tolkien's The Silmarillion (1977)", "limitation": "The feat uses Valaróma. Melkor's servants regroup after Oromë passes.", "verification": "credible", "audit": "2026-12-arcane-assembly"},
   ],
   "lotr:Finrod Felagund": [
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Contested Sauron in a duel of songs of power (Silm. ch. 19).", "source": "https://en.wikipedia.org/wiki/Finrod_Felagund", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
@@ -3577,7 +3583,6 @@ const CHARACTER_ABILITY_DISPUTES = Object.freeze([
   {id:"dc:Doctor Manhattan", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Doctor Manhattan's powers are quantum and physical (Watchmen); nothing in the source is magic or sorcery.", source:"https://en.wikipedia.org/wiki/Doctor_Manhattan", audit:"2026-11-r2"},
   {id:"lotr:Galadriel", tag:"healing", verdict:"incorrect", reason:"Seed-list grant. Tolkien gives Galadriel no healing feat; her powers are Nenya, foresight and mind-speech.", source:"https://lotr.fandom.com/wiki/Galadriel", audit:"2026-11-r2"},
   {id:"lotr:Tulkas", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tulkas's power is overwhelming physical strength; the Valaquenta says he uses no weapon and gives him no sorcery.", source:"https://lotr.fandom.com/wiki/Tulkas", audit:"2026-11-r2"},
-  {id:"lotr:Oromë", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Oromë is a hunter and horseman; his horn Valaróma is not described as sorcery.", source:"https://lotr.fandom.com/wiki/Orom\u00eb", audit:"2026-11-r2"},
   {id:"lotr:Nessa", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Nessa is known only for speed and dance.", source:"https://lotr.fandom.com/wiki/Nessa", audit:"2026-11-r2"},
   {id:"lotr:Tilion", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tilion is a hunter who steers the Moon; no sorcery is described.", source:"https://lotr.fandom.com/wiki/Tilion", audit:"2026-11-r2"},
   {id:"lotr:Arien", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Arien is a spirit of fire who guides the Sun; she qualifies for fire and Skyborne, but no sorcery is described.", source:"https://en.wikipedia.org/wiki/Maiar", audit:"2026-11-r2"},
@@ -3629,7 +3634,6 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
   {id:"dc:Trigon", tag:"flight", note:"Round 3, re-queued after PR #56 review: Wikipedia lists flight only in a power summary ('can fly, generate energy blasts, teleport') and names no issue, story or episode. Needs a scene where Trigon himself flies or levitates.", source:"https://en.wikipedia.org/wiki/Trigon_(comics)"},
   {id:"dc:Trigon", tag:"psychic", note:"Seed-list grant removed pending a documented telepathy scene.", source:"https://en.wikipedia.org/wiki/Trigon", audit:"2026-11-r2"},
   {id:"dc:The Spectre", tag:"healing", note:"Seed-list grant removed pending a documented healing scene.", source:"https://en.wikipedia.org/wiki/Spectre_(DC_Comics)", audit:"2026-11-r2"},
-  {id:"dc:Death of the Endless", tag:"magic", note:"Needs an owner ruling: Death is a personification, not a spellcaster.", source:"https://en.wikipedia.org/wiki/Death_(DC_Comics)", audit:"2026-11-r2"},
   {id:"dc:Doctor Fate", tag:"psychic", note:"Telepathy appears in some eras; a specific scene is needed.", source:"https://en.wikipedia.org/wiki/Doctor_Fate", audit:"2026-11-r2"},
   {id:"lotr:Quickbeam", tag:"giants", note:"Round 3: Tolkien Gateway gives only 'Tall'; no page states a height or size comparison for Quickbeam. Treebeard's 14 ft does not carry over.", source:"https://tolkiengateway.net/wiki/Quickbeam"},
 
@@ -3650,7 +3654,7 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
    tag from its own family. Elemental families are separate, so an ice feat can never prove fire. */
 const CHARACTER_ABILITY_TAG_FAMILIES = Object.freeze({
   flight: Object.freeze(['natural-flight', 'powered-flight', 'glide', 'pilot', 'mount']),
-  magic: Object.freeze(['spellcaster', 'magic-item']),
+  magic: Object.freeze(['spellcaster', 'magic-item', 'innate-magic']),
   psychic: Object.freeze(['telepathy', 'telekinesis', 'mind-control']),
   aquatic: Object.freeze(['water-breathing', 'swimmer', 'water-control']),
   fire: Object.freeze(['fire-control', 'fire-weapon']),
@@ -4713,7 +4717,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Doctor Manhattan": ["flight", "natural-flight", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
     "Lucifer Morningstar": ["magic", "spellcaster", "teleport", "self-teleport"],
     "Dream of the Endless": ["magic", "magic-item", "teleport", "self-teleport"],
-    "Death of the Endless": [],
+    "Death of the Endless": ["magic", "innate-magic"],
     "Perpetua": ["teleport", "self-teleport", "teleports-others", "dimensional-transport"],
     "Static": ["flight", "powered-flight", "electric", "electric-control"],
     "Black Lightning": ["electric", "electric-control"],
@@ -4830,7 +4834,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Irmo (Lórien)": ["magic", "spellcaster"],
     "Estë": ["magic", "spellcaster", "healing", "heals-others"],
     "Nienna": ["magic", "spellcaster", "healing", "heals-others"],
-    "Oromë": [],
+    "Oromë": ["magic", "magic-item"],
     "Vána": ["magic", "spellcaster"],
     "Tulkas": [],
     "Nessa": [],

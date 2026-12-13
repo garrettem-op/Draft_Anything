@@ -188,6 +188,11 @@
             "kind": "ability",
             "key": "magic-item",
             "scope": "character"
+          },
+          {
+            "kind": "ability",
+            "key": "innate-magic",
+            "scope": "character"
           }
         ]
       },
@@ -766,6 +771,7 @@
       "magic",
       "spellcaster",
       "magic-item",
+      "innate-magic",
       "psychic",
       "telepathy",
       "telekinesis",
@@ -907,8 +913,8 @@
   "totals": {
     "characters": 1257,
     "forms": 274,
-    "abilityGranted": 1405,
-    "abilityMissing": 13679,
+    "abilityGranted": 1407,
+    "abilityMissing": 13677,
     "traitGranted": 683,
     "traitRejected": 11,
     "traitUnreviewed": 4334,
@@ -37614,10 +37620,11 @@
       },
       "Death of the Endless": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -41680,10 +41687,11 @@
       },
       "Oromë": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",

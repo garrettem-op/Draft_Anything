@@ -20,6 +20,8 @@ const galar='https://swordshield.pokemon.com/en-us/pokemon-galar-region/gigantam
 const sonic='https://sonic.sega.jp/SonicChannel/character/supersonic.html';
 const sonicManual='https://manuals.sega.com/wp-content/uploads/2022/06/SM_Sonic_Origin_En_220617.pdf';
 
+no('mcu:Sentry','The Void (Sentry)','magic','In Marvel Earth-616, the Void is Bob Reynolds’s dark alter ego after his transformation by serum. Dark Avengers #13 opens with Angel of Death imagery, while #14 shows Osborn’s duplicate serum reactivating the Void. The Siege form’s darkness and mental attacks are powers of that alter ego.','https://share.marvel.com/comics/discover/2463/sentry');
+
 // Contrasts are material: a regular Snorlax is under eight feet, but Gigantamax Snorlax is 114+ feet.
 yes('pokemon:Snorlax','Gigantamax Snorlax','giants','Official Gigantamax Snorlax height is 114 ft 10 in+, explicitly far beyond the challenge threshold.',galar);
 yes('pokemon:Vulpix','Alolan Vulpix','ice','Alolan Vulpix is Ice type and freezes prey with extremely cold breath.','https://sg.portal-pokemon.com/pokedex/0037_1/');
