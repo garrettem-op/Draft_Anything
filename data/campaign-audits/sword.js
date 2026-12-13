@@ -761,6 +761,8 @@
  "mcu:Gammenon the Gatherer": ["no", "Gammenon the Gatherer (Celestial who collects specimens as life-seed) does not fight with a sword."],
  "mcu:Gamora": ["yes", "Guardians of the Galaxy (2014): fights Ronan's forces and Nebula with her sword; in the comics she wields the Godslayer.", "https://en.wikipedia.org/wiki/Gamora"],
  "mcu:Ghost": ["no", "Ghost (Phases through anything) does not fight with a sword."],
+ "mcu:Ghost Rider (Johnny Blaze)": ["no", "Ghost Rider (Johnny Blaze) fights with a hellfire chain, a shotgun, his motorcycle and the Penance Stare, not a sword."],
+ "mcu:Ghost Rider (Johnny Blaze)|King of Hell": ["no", "King of Hell, a form of Ghost Rider (Johnny Blaze): rules Hell with hellfire and his chain, does not fight with a sword in this form."],
  "mcu:Gilgamesh": ["no", "Gilgamesh (Strongest Eternal) does not fight with a sword."],
  "mcu:Gorr the God Butcher": ["yes", "Thor: Love and Thunder (2022): kills gods with All-Black the Necrosword.", "https://en.wikipedia.org/wiki/Gorr_the_God_Butcher"],
  "mcu:Grandmaster": ["no", "Grandmaster (Runs the Contest of Champions) does not fight with a sword."],
