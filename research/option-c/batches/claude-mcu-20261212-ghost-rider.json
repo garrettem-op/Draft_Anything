@@ -1,0 +1,341 @@
+{
+ "batchId": "Claude manual-research batch mcu-ghost-rider-20261212 (Ghost Rider, Johnny Blaze, and his King of Hell form)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-12",
+ "method": "Wikipedia (Ghost Rider (Johnny Blaze)), the Marvel Wiki pages for Johnathon Blaze (Earth-616) and Ghost Rider Vol 9 #1, Marvel.com's character profile and King of Hell article, and issue reviews (Vengeance Unbound, GamesRadar, FandomWire, The Avocado) opened during research. Each feat names its issue and depiction; claims the pages did not support were left out.",
+ "characters": [
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)",
+   "continuity": "Marvel Comics Earth-616 Johnny Blaze, the original Ghost Rider (Marvel Spotlight #5, 1972, through Ghost Rider: Final Vengeance, 2024, and Ghost Rider vs. Galactus, 2025); the Sony films (2007, 2012) read for contrast only",
+   "summary": "Stunt rider Johnny Blaze sold his soul to Mephisto to save his surrogate father Crash Simpson and was bonded to the Spirit of Vengeance Zarathos. As Ghost Rider his flesh burns away to a flaming skull: he projects hellfire, wields a hellfire chain, rides a Hellcycle up any surface and turns the Penance Stare on the guilty, making them relive all the pain they caused. He regenerates from almost any wound. He rode with the Champions, the Midnight Sons, the Spirits of Vengeance and the Thunderbolts, ruled Hell as its King after Damnation (2018-2021), and in 2025 grew to Galactus's size to fight him.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Hellfire projection: fireballs, waves and explosions of soul-burning fire",
+     "Penance Stare: the guilty relive all the pain they caused",
+     "Hellfire chain: grows, cuts and binds at range",
+     "Hellcycle: rides up any surface, rams and fires chains",
+     "Hellfire shotgun and hellfire-infused weapons",
+     "Size alteration: grew to Galactus's size",
+     "Superhuman strength"
+    ],
+    "range": "melee / ranged / vehicle"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-total invulnerability to physical damage and immunity to fire",
+     "Regeneration of lost limbs and his skull",
+     "Feels no pain or fatigue as the Rider",
+     "Absorbs fire, not only hellfire"
+    ]
+   },
+   "weaknesses": [
+    "Heaven-forged or blessed weapons can mutilate him (Zadkiel's weapons, Ghost Rider vol. 6 #25)",
+    "The Penance Stare fails on the soulless and the remorseless: Hulk in World War Hulk (Ghost Rider #13, 2007) and Galactus (Ghost Rider vs. Galactus #1, 2025)",
+    "Covering his eye sockets blocks the stare (Savage Avengers #21)",
+    "Separating the Spirit returns Johnny to an ordinary mortal",
+    "Spells are not his specialty: his Thunderbolts gateway spell backfired"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Spotlight #5-11 and Ghost Rider (1973-1983)",
+     "kind": "source"
+    },
+    {
+     "title": "Ghost Rider (2006-2009, Daniel Way and Jason Aaron) and Ghost Riders: Heaven's on Fire (2009)",
+     "kind": "comic"
+    },
+    {
+     "title": "Thunderbolts (2012-2014, Charles Soule) and Avengers (1963) #214",
+     "kind": "comic"
+    },
+    {
+     "title": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "kind": "comic"
+    },
+    {
+     "title": "Ghost Rider: Final Vengeance (2024) and Ghost Rider vs. Galactus (2025)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Hellcycle that drives up any surface and across water (Wikipedia, Powers and abilities)",
+    "Hellfire-transformed rocket ridden into space (Ghost Rider vs. Galactus #1, 2025)",
+    "A gateway spell that carried him and the Thunderbolts to Hell (Thunderbolts #20.NOW)"
+   ],
+   "limitations": [
+    "The Rider needs a host; Johnny alone is mortal"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze)",
+     "supports": "Creators and first appearance (Marvel Spotlight #5); Mephisto deal and Zarathos bond; Champions, Midnight Sons, Spirits of Vengeance, Heaven's on Fire, Thunderbolts and Damnation; Powers and abilities (strength, invulnerability, regeneration, hellfire, Hellcycle on vertical surfaces and water, chain, Penance Stare); costume design (Ploog: 'as black as I possibly could'); Nicolas Cage films."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+     "supports": "Named powers with issue citations: superhuman speed (Heroes for Hire vol. 3 #2), reflexes (Ghost Rider vol. 5 #5), agility (Avengers #214), regeneration (Ghost Rider vol. 6 #25), hellfire projection and constructs, magic (Thunderbolts vol. 3 #20.NOW), Penance Stare effects and limits, Damnation Stare as King of Hell (Ghost Rider vol. 9 #2, #7), size alteration (Ghost Rider vol. 2 #71; Uncanny Avengers Annual #1; Ghost Rider vs. Galactus #1); weaknesses; mystic chain and Hellcycle."
+    },
+    {
+     "url": "https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics",
+     "supports": "Official profile: Ghost Rider 6'2\", 220 lbs; powers listed as superhuman strength, healing factor, pyrokinesis and marksmanship; Penance Stare; hellfire chain and motorcycle; biography."
+    },
+    {
+     "url": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html",
+     "supports": "Ghost Rider vs. Galactus (2025) #1: Johnny Blaze transforms a launching rocket and rides it into space, grows to Galactus's size, his Penance Stare has no effect because Galactus feels no guilt, and Uatu teleports him back to Earth."
+    },
+    {
+     "url": "https://vengeanceunbound.blogspot.com/2015/12/thunderbolts-2013-20now.html",
+     "supports": "Thunderbolts #20.NOW: Blaze draws a five-point mystical gateway, warns that spells are not his specialty, and the backfired spell transports the Thunderbolts to Hell."
+    },
+    {
+     "url": "https://fandomwire.com/ghost-rider-can-beat-even-the-world-breaker-hulk-with-his-penance-stare-but-under-one-condition/",
+     "supports": "Ghost Rider #13 (2007), World War Hulk: Johnny Blaze does not defeat the Hulk; the Penance Stare has no effect because the Hulk has killed no one."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Avengers_Vol_1_214",
+     "supports": "Avengers #214: Ghost Rider injures Angel, traps Captain America and Tigra with hellfire in a box canyon, escapes the Avengers, and stands down only when Angel appeals to Johnny."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell",
+     "supports": "Damnation: Johnny Blaze - Ghost Rider #1 (2018): Blaze and the Rider fight through Hell, merge to defeat Typhaon and take Mephisto's throne; he frees possessed souls and has former Ghost Riders torment Mephisto."
+    },
+    {
+     "url": "https://www.gamesradar.com/the-war-for-hell-ends-in-ghost-rider-king-in-black-1-spoilers",
+     "supports": "Ghost Rider: King in Black #1 (2021): the reigning King of Hell rides out with Mephisto in his chains, uses the Damnation Stare on Knull's symbiotes and ends the war for Hell; Mephisto retakes the throne."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Grew to Galactus's size, fought him with hellfire and grappled him to use the Penance Stare (Ghost Rider vs. Galactus #1, 2025).",
+     "citation": "Vengeance Unbound: Ghost Rider vs. Galactus #1",
+     "depiction": "Ghost Rider: Final Vengeance (2024) and Ghost Rider vs. Galactus (2025)",
+     "source": 3
+    },
+    {
+     "claim": "Transformed a launching rocket with hellfire and rode it into space (Ghost Rider vs. Galactus #1, 2025).",
+     "citation": "Vengeance Unbound: Ghost Rider vs. Galactus #1",
+     "depiction": "Ghost Rider: Final Vengeance (2024) and Ghost Rider vs. Galactus (2025)",
+     "source": 3
+    },
+    {
+     "claim": "Cast a mystical gateway spell that carried the Thunderbolts to Hell, although it backfired (Thunderbolts #20.NOW).",
+     "citation": "Vengeance Unbound: Thunderbolts #20.NOW; Marvel Wiki: Magic",
+     "depiction": "Thunderbolts (2012-2014, Charles Soule) and Avengers (1963) #214",
+     "source": 4
+    },
+    {
+     "claim": "Dodged Thor's hammer and escaped the Avengers after trapping Captain America and Tigra in a box canyon with hellfire (Avengers #214).",
+     "citation": "Marvel Wiki: Avengers Vol 1 214",
+     "depiction": "Thunderbolts (2012-2014, Charles Soule) and Avengers (1963) #214",
+     "source": 6
+    },
+    {
+     "claim": "Turned the Penance Stare on an angel and made it explode (Ghost Rider vol. 6 #18).",
+     "citation": "Marvel Wiki: Penance Stare",
+     "depiction": "Ghost Rider (2006-2009, Daniel Way and Jason Aaron) and Ghost Riders: Heaven's on Fire (2009)",
+     "source": 1
+    },
+    {
+     "claim": "Regrew his body after wounds from Zadkiel's heavenly weapons (Ghost Rider vol. 6 #25).",
+     "citation": "Marvel Wiki: Regeneration",
+     "depiction": "Ghost Rider (2006-2009, Daniel Way and Jason Aaron) and Ghost Riders: Heaven's on Fire (2009)",
+     "source": 1
+    },
+    {
+     "claim": "Fought through Hell, defeated Typhaon and took Mephisto's throne as King of Hell (Damnation: Johnny Blaze - Ghost Rider #1, 2018).",
+     "citation": "Marvel.com: How Johnny Blaze became the King of Hell",
+     "depiction": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "source": 7
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hulk",
+     "result": "loss",
+     "citation": "FandomWire: Ghost Rider vs. World Breaker Hulk",
+     "note": "Did not defeat the Hulk in World War Hulk; the Penance Stare failed because the Hulk had killed no one (Ghost Rider #13, 2007).",
+     "depiction": "Ghost Rider (2006-2009, Daniel Way and Jason Aaron) and Ghost Riders: Heaven's on Fire (2009)",
+     "source": 5
+    },
+    {
+     "opponent": "Galactus",
+     "result": "mixed",
+     "citation": "Vengeance Unbound: Ghost Rider vs. Galactus #1",
+     "note": "Grew to his size and traded blasts, but the Penance Stare had no effect and Uatu ended the fight by sending Blaze back to Earth.",
+     "depiction": "Ghost Rider: Final Vengeance (2024) and Ghost Rider vs. Galactus (2025)",
+     "source": 3
+    },
+    {
+     "opponent": "Thor",
+     "result": "mixed",
+     "citation": "Marvel Wiki: Avengers Vol 1 214",
+     "note": "Dodged Thor's hammer and escaped the Avengers; the fight ended when Angel talked Johnny down (Avengers #214).",
+     "depiction": "Thunderbolts (2012-2014, Charles Soule) and Avengers (1963) #214",
+     "source": 6
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Hellfire projection from his eyes, mouth, hands and chest is his main attack, and he absorbs any fire.",
+     "source": 1
+    },
+    {
+     "tag": "magic",
+     "claim": "Cast a mystical gateway spell in Thunderbolts #20.NOW; wields a mystic hellfire chain.",
+     "source": 4
+    },
+    {
+     "tag": "psychic",
+     "claim": "The Penance Stare forces the guilty to relive the pain they caused and has forced information and identities out of victims (Ghost Rider Annual vol. 2 #1; Ghost Rider vol. 10 #17).",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates lost limbs and his skull (Ghost Rider vol. 6 #25).",
+     "source": 1
+    },
+    {
+     "tag": "giants",
+     "claim": "Grew to Galactus's size (Ghost Rider vs. Galactus #1, 2025).",
+     "source": 3
+    },
+    {
+     "tag": "flight",
+     "claim": "Rode a hellfire-transformed rocket into space (Ghost Rider vs. Galactus #1, 2025).",
+     "source": 3
+    },
+    {
+     "tag": "teleport",
+     "claim": "His gateway spell transported him and the Thunderbolts to Hell (Thunderbolts #20.NOW).",
+     "source": 4
+    }
+   ],
+   "unknowns": [
+    "The Sony films (Ghost Rider, 2007; Ghost Rider: Spirit of Vengeance, 2012, Nicolas Cage) are outside this pool's research scope (not Marvel Studios, not a comic) and add no feats here. Ryan Gosling's announced MCU Johnny Blaze has not been released.",
+    "Danny Ketch, Robbie Reyes and Alejandra Jones are different hosts, not forms of Johnny Blaze; powers only they show (Alejandra's lightning, Robbie's Hell Charger portal trunk) are not credited to him.",
+    "Several Marvel Wiki power entries (strength 25 tons, dimensional vortexes) carry no issue citation and are not used for tags."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "Wikipedia and the Marvel Wiki agree on the origin, hellfire, chain, Hellcycle, regeneration and Penance Stare. Size change, the rocket ride and the Penance Stare failing on Galactus come from the Vengeance Unbound review of Ghost Rider vs. Galactus #1, matching the Marvel Wiki's size-alteration citation. The Thunderbolts gateway spell is cited by both the Marvel Wiki and Vengeance Unbound."
+  },
+  {
+   "id": "mcu:Ghost Rider (Johnny Blaze)|King of Hell",
+   "continuity": "Marvel Comics Earth-616: Damnation: Johnny Blaze - Ghost Rider #1 (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black #1 (2021), Johnny Blaze's reign as King of Hell",
+   "summary": "After Mephisto killed him in Damnation, Johnny Blaze and the Rider fought through Hell, merged to defeat Typhaon and took the empty throne. As King of Hell and its warden he gained the Damnation Stare, which judges demons and sends them back to Hell, sharper sin perception and authority over other Spirits of Vengeance, and wore a more demonic look with horns like a crown on his burning skull. He hunted demons that escaped to Earth, fought Lilith for the throne, and gave it back to Mephisto at the end of Ghost Rider: King in Black #1.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Damnation Stare: judges demons and sends the guilty straight to Hell",
+     "Hellfire chains",
+     "Hellfire projection",
+     "Command of Hell's demons and former Ghost Riders",
+     "Stripping another Spirit of Vengeance from its host"
+    ],
+    "range": "melee / ranged / army through Hell's forces"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-total invulnerability and regeneration, carried over from the base",
+     "Hell's throne and its forces"
+    ]
+   },
+   "weaknesses": [
+    "Using the Damnation Stare on demons corrupts him toward Mephisto's control (Ghost Rider vol. 9 #7)",
+    "Heaven-forged weapons, carried over from the base"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Crosses between Hell and Earth through Hell's portals (Ghost Rider vol. 9 #1)",
+    "Hellcycle, carried over from the base"
+   ],
+   "limitations": [
+    "Held only for his reign, about 2018 to 2021, before Mephisto retook the throne"
+   ],
+   "sources": [
+    {
+     "url": "https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell",
+     "supports": "How he took the throne (Damnation: Johnny Blaze - Ghost Rider #1), freed possessed souls and set former Ghost Riders on Mephisto."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+     "supports": "King of Hell powers: Damnation Stare (Ghost Rider vol. 9 #2, #7), enhanced sin perception, control over other Spirits of Vengeance; corruption weakness (vol. 9 #7)."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Ghost_Rider_Vol_9_1",
+     "supports": "Ghost Rider (2019) #1: horns like a crown on his skull; chains and hellfire against escaped demons; falls through a portal from Hell to Earth to hunt them."
+    },
+    {
+     "url": "https://the-avocado.org/2021/10/26/comic-book-review-ghost-rider-volume-one-king-of-hell/",
+     "supports": "Review of Ghost Rider Vol. 1: King of Hell: the redesign is 'scary, sinister, and more demonic looking'; Lilith's play for the throne."
+    },
+    {
+     "url": "https://www.gamesradar.com/the-war-for-hell-ends-in-ghost-rider-king-in-black-1-spoilers",
+     "supports": "Ghost Rider: King in Black #1: the reigning King of Hell, his chains and Damnation Stare, the end of the war for Hell and Mephisto's return to the throne."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took Hell's throne after defeating Typhaon (Damnation: Johnny Blaze - Ghost Rider #1, 2018).",
+     "citation": "Marvel.com: How Johnny Blaze became the King of Hell",
+     "depiction": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Stripped Danny Ketch of his Spirit of Vengeance (Ghost Rider vol. 9 #2).",
+     "citation": "Marvel Wiki: King of Hell powers",
+     "depiction": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "source": 1
+    },
+    {
+     "claim": "Used the Damnation Stare on Knull's symbiotes and ended the war for Hell (Ghost Rider: King in Black #1, 2021).",
+     "citation": "GamesRadar: the war for Hell ends",
+     "depiction": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "source": 4
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Typhaon",
+     "result": "win",
+     "citation": "Marvel.com: How Johnny Blaze became the King of Hell",
+     "note": "Blaze and the Rider merged to defeat him on the way to the throne.",
+     "depiction": "Doctor Strange: Damnation and Damnation: Johnny Blaze - Ghost Rider (2018), Ghost Rider (2019) #1-7 and Ghost Rider: King in Black (2021)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "The Damnation Stare judges demons and sends them back to Hell (Ghost Rider vol. 9 #2, #7).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "No height change is recorded for the form; the horned skull is a design change.",
+    "Which issue ends the reign is given only as Ghost Rider: King in Black #1 (2021), where Mephisto retakes the throne."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-12",
+   "reviewNotes": "Marvel.com, the Marvel Wiki and GamesRadar agree on how he took the throne, what the Damnation Stare does and how the reign ended. The horned-crown look is from the Marvel Wiki issue page and the Avocado review.",
+   "formDifferences": "Adds the King of Hell's authority: the Damnation Stare, sharper sin perception, command of Hell's demons and power over other Spirits of Vengeance, with a horned, crown-like skull. Hellfire, chain, Hellcycle, strength and regeneration carry over from the same Johnny Blaze and Rider."
+  }
+ ]
+}
