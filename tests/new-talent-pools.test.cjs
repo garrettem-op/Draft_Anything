@@ -249,3 +249,38 @@ test('every roster member is evaluated by all 44 Campaign challenges with explai
     assert.equal(counts.eligible+counts.rejected,1353,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });
+
+test('Here Be Dragons is fully audited, live, and qualifies only its audited dragons',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/dragon.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'dragon')).map(c=>c.pool+':'+c.n).sort();
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='dragon');
+    return {ok,missing:campaignAuditMissing('dragon'),live:campaignAuditLive('dragon'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','dragon')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' dragons for a limit of '+r.limit);
+  for(const id of ['lotr:Smaug','games:Spyro','toons:Mushu','toons:Maleficent','games:Dovahkiin','pokemon:Dragonite','harrypotter:Norbert (Norberta)'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['toons:Po','games:Bowser','pokemon:Gyarados','lotr:Bilbo Baggins','harrypotter:Charlie Weasley'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
+
+test('The Swordsmen is fully audited, live, and keeps knives, claws and spears out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/sword.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'sword')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='sword');
+    return {ok,live:campaignAuditLive('sword'),inRotation:campaignEligibleStageIds('brawl').includes(stage)};
+  })()`);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  for(const id of ['lotr:Aragorn','starwars:Darth Vader','games:Link','toons:Mulan','dc:Wonder Woman','actionmovies:Maximus Decimus Meridius'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
+    assert.ok(!r.ok.includes(id),id);
+});

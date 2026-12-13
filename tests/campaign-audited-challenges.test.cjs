@@ -78,8 +78,9 @@ test('only audit records qualify: no legacy tags, appeals or missing data',()=>{
 
 test('committed audit records are well formed and name live identities',()=>{
   const {loadGame}=require('../tools/ability-audit-lib.cjs');
-  const {liveIdentities}=require('../tools/campaign-tag-disposition-lib.cjs');
-  const {problems}=tool.check(tool.loadAudits(),liveIdentities(loadGame()));
+  const live=tool.auditedIdentities(loadGame());
+  assert.ok(live.extra.some(id=>id.startsWith('actionmovies:'))&&live.extra.some(id=>id.startsWith('rangers:')),'Mashup-only pools are audited too');
+  const {problems}=tool.check(tool.loadAudits(),live);
   assert.deepEqual(problems,[]);
 });
 
