@@ -1690,6 +1690,16 @@
       "comics": "Primordial god of the Void who forged All-Black from a Celestial's head and invaded Earth in King in Black",
       "suggestedPrimary": "comics",
       "primary": null
+    },
+    {
+      "id": "mcu:ghost-rider-johnny-blaze",
+      "name": "Ghost Rider (Johnny Blaze)",
+      "gap": 3,
+      "direction": "up",
+      "film": "Nicolas Cage in Sony's Ghost Rider (2007) and Ghost Rider: Spirit of Vengeance (2012); Ryan Gosling's announced MCU Johnny Blaze is unreleased",
+      "comics": "Original Spirit of Vengeance since 1972: hellfire, Penance Stare, King of Hell (2018-2021), grew to Galactus's size (2025)",
+      "suggestedPrimary": "comics",
+      "primary": null
     }
   ],
   "ownerDecision": {
