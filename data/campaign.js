@@ -37,7 +37,21 @@ const CAMPAIGN_EXTRA = [
   {name:'Animated Avengers',rule:'animated-party',criteria:{poolIds:['toons','muppets','games']},blurb:'Cartoons, Muppets and video games only — no direct Marvel or DC pool picks.',rival:'The Saturday Squad'},
   {name:'Legends & Monsters',rule:'mythical-three',criteria:{poolIds:['lotr','harrypotter','pokemon']},blurb:'Choose from Tolkien, Harry Potter or Pokémon. Three fantastical worlds, one team.',rival:'The Ancient Beasts'},
   {name:'Triple Crossover',rule:'triple-threat',criteria:{minDistinctPools:3},blurb:'Your lineup must represent at least THREE different talent pools. No single universe can carry the whole team.',rival:'The Multiverse'},
-  {name:'Brains Before Brawn',rule:'brains-not-brawn',criteria:{stats:[{attribute:'iq',op:'gte',value:85},{attribute:'str',op:'lte',value:85}]},blurb:'Game IQ 85 or better, but Strength 85 or lower. Win with the mind, not raw power.',rival:'The Think Tank'}
+  {name:'Brains Before Brawn',rule:'brains-not-brawn',criteria:{stats:[{attribute:'iq',op:'gte',value:85},{attribute:'str',op:'lte',value:85}]},blurb:'Game IQ 85 or better, but Strength 85 or lower. Win with the mind, not raw power.',rival:'The Think Tank'},
+  // Audited challenges (2026-12). Only a roster-wide audit record can qualify a pick: no
+  // description keywords, legacy lists or appeals. Each stays out of the rotation until
+  // every live identity has a sourced yes or a reasoned no (see campaignAuditLive).
+  // Standards: docs/campaign-audited-challenges.md. Records: data/campaign-audits/<tag>.js.
+  {name:'The Swordsmen',rule:'sword',criteria:{auditedTag:'sword'},blurb:'Every pick must fight with a sword. Lightsabers and energy blades count; knives, axes, spears and claws do not.',rival:'The Blademasters'},
+  {name:'Here Be Dragons',rule:'dragon',criteria:{auditedTag:'dragon'},blurb:'Every pick must be a dragon, be able to turn into one, or be Dragonborn. Riding or slaying a dragon does not count.',rival:'The Hoard'},
+  {name:'Bullseye',rule:'archer',criteria:{auditedTag:'archer'},blurb:'Every pick must fight with a bow or crossbow.',rival:'The Quiver'},
+  {name:'Quick Draw',rule:'gunslinger',criteria:{auditedTag:'gunslinger'},blurb:'Every pick must fire a handheld gun or blaster in combat. Vehicle and ship weapons do not count.',rival:'The Outlaws'},
+  {name:'Dojo Masters',rule:'martial-arts',criteria:{auditedTag:'martial-arts'},blurb:'Every pick must be trained in a martial art or formal hand-to-hand combat and use it in a fight.',rival:'The Black Belts'},
+  {name:'Shifting Shapes',rule:'shapeshifter',criteria:{auditedTag:'shapeshifter'},blurb:'Every pick must be able to change into other people, creatures or objects. Growing or shrinking alone, or one fixed transformation, does not count.',rival:'The Mimics'},
+  {name:'Royal Court',rule:'royalty',criteria:{auditedTag:'royalty'},blurb:'Every pick must hold a royal title by birth, marriage or reign: king, queen, prince, princess, emperor and the like.',rival:'The Crown'},
+  {name:'Graveyard Shift',rule:'undead',criteria:{auditedTag:'undead'},blurb:'Every pick must be undead, a ghost or a spirit of the dead: vampires, zombies, wraiths and liches included. Coming back to life does not count.',rival:'The Restless'},
+  {name:'Earthshakers',rule:'earth',criteria:{auditedTag:'earth'},blurb:'Every pick must control earth, stone or sand, or have a body of rock.',rival:'The Landslide'},
+  {name:'Animal Instincts',rule:'animal',criteria:{auditedTag:'animal'},blurb:'Every pick must be an animal or creature, an animal hybrid, or able to turn into an animal.',rival:'The Pack'}
 ];
 // Challenge data is the sole source of accepted tags and numeric constraints.
 // Broad tags remain accepted while Claude adds granular ability sub-tags.
@@ -352,10 +366,32 @@ function campaignCommanderEffect(sport,roster,rule,baseRating){
 function campaignStageById(id){
   return id<CAMPAIGN_STAGES.length?CAMPAIGN_STAGES[id]:CAMPAIGN_EXTRA[id-CAMPAIGN_STAGES.length];
 }
+// Roster-wide audit records for audited challenges: {tag:{'pool:Name'|'pool:Name|Form':['yes',feat,url]|['no',reason]}}.
+function campaignTagAudit(tag){
+  const all=typeof window!=='undefined'?window.DA_CAMPAIGN_TAG_AUDITS:null;
+  return all&&Object.hasOwn(all,tag)?all[tag]:null;
+}
+function campaignAuditRecord(tag,id){
+  const audit=campaignTagAudit(tag);
+  const rec=audit&&Object.hasOwn(audit,id)?audit[id]:null;
+  return Array.isArray(rec)&&(rec[0]==='yes'||rec[0]==='no')?rec:null;
+}
+// Identities in the live Mashup roster (plus their catalog forms) still lacking a yes/no for tag.
+function campaignAuditMissing(tag){
+  const ids=(typeof getCands==='function'?getCands('mashup'):[]).map(c=>c.pool+':'+c.n);
+  const variants=typeof CAMPAIGN_VARIANTS!=='undefined'?CAMPAIGN_VARIANTS:null;
+  if(variants)for(const id of [...ids])for(const f of variants[id]||[])ids.push(id+'|'+f.name);
+  return ids.filter(id=>!campaignAuditRecord(tag,id));
+}
+// An audited challenge joins the rotation only once nobody in the roster is unaudited.
+function campaignAuditLive(tag){
+  return !!campaignTagAudit(tag)&&campaignAuditMissing(tag).length===0;
+}
 function campaignEligibleStageIds(sport){
   const last=CAMPAIGN_STAGES.length-1;
   return [...CAMPAIGN_STAGES.slice(0,-1).map((_,i)=>i),
     ...CAMPAIGN_EXTRA.map((_,i)=>CAMPAIGN_STAGES.length+i)]
+    .filter(i=>{const tag=campaignStageById(i).criteria?.auditedTag;return !tag||campaignAuditLive(tag);})
     .filter(i=>campaignCandidates(campaignStageById(i).rule).length>=2*campaignLimit(sport,campaignStageById(i).rule));
 }
 function campaignStages(){
@@ -604,6 +640,12 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
           campaignDispositionNote(c,rule)?'reviewed-disposition':'missing-ability-evidence');
     }
   }
+  if(criteria.auditedTag){
+    const rec=campaignAuditRecord(criteria.auditedTag,c.pool+':'+c.n);
+    if(!rec)return fail('This character has not been audited for this challenge yet.','missing-audit');
+    if(rec[0]==='no')return fail('Reviewed: '+rec[1],'reviewed-audit');
+    return {allowed:true,reason:'Audited: '+rec[1],source:'campaign-audit'};
+  }
   return {allowed:true,reason:'Verified against the Campaign criteria.',source:'campaign-eligibility'};
 }
 function campaignMatchesCriteria(c,criteria,rule){
@@ -650,6 +692,14 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   }
   if(initial.source==='commander-specialty'||rule==='underdog'||rule==='women')return initial;
   const criteria=campaignCriteria(rule);
+  if(criteria?.auditedTag){
+    // A form carries its own audit record; the challenge cannot go live while one is missing.
+    const rec=campaignAuditRecord(criteria.auditedTag,base.pool+':'+base.n+'|'+active.n);
+    if(!rec)return initial;
+    return rec[0]==='yes'
+      ?{allowed:true,reason:active.n+' qualifies in this form. Audited: '+rec[1],source:'campaign-audit'}
+      :{allowed:false,reason:active.n+' does not qualify in this form. Reviewed: '+rec[1],source:'reviewed-audit'};
+  }
   // Numerical challenges read the transformed attributes.
   if(criteria?.stats)return campaignEligibilityResult(active,rule,pos,side,v);
   const formKey=base.pool+':'+base.n+'|'+active.n;

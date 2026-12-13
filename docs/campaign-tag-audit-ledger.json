@@ -634,6 +634,126 @@
             "scope": "character"
           }
         ]
+      },
+      {
+        "name": "The Swordsmen",
+        "rule": "sword",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "sword",
+            "scope": "character",
+            "records": "data/campaign-audits/sword.js"
+          }
+        ]
+      },
+      {
+        "name": "Here Be Dragons",
+        "rule": "dragon",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "dragon",
+            "scope": "character",
+            "records": "data/campaign-audits/dragon.js"
+          }
+        ]
+      },
+      {
+        "name": "Bullseye",
+        "rule": "archer",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "archer",
+            "scope": "character",
+            "records": "data/campaign-audits/archer.js"
+          }
+        ]
+      },
+      {
+        "name": "Quick Draw",
+        "rule": "gunslinger",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "gunslinger",
+            "scope": "character",
+            "records": "data/campaign-audits/gunslinger.js"
+          }
+        ]
+      },
+      {
+        "name": "Dojo Masters",
+        "rule": "martial-arts",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "martial-arts",
+            "scope": "character",
+            "records": "data/campaign-audits/martial-arts.js"
+          }
+        ]
+      },
+      {
+        "name": "Shifting Shapes",
+        "rule": "shapeshifter",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "shapeshifter",
+            "scope": "character",
+            "records": "data/campaign-audits/shapeshifter.js"
+          }
+        ]
+      },
+      {
+        "name": "Royal Court",
+        "rule": "royalty",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "royalty",
+            "scope": "character",
+            "records": "data/campaign-audits/royalty.js"
+          }
+        ]
+      },
+      {
+        "name": "Graveyard Shift",
+        "rule": "undead",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "undead",
+            "scope": "character",
+            "records": "data/campaign-audits/undead.js"
+          }
+        ]
+      },
+      {
+        "name": "Earthshakers",
+        "rule": "earth",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "earth",
+            "scope": "character",
+            "records": "data/campaign-audits/earth.js"
+          }
+        ]
+      },
+      {
+        "name": "Animal Instincts",
+        "rule": "animal",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "animal",
+            "scope": "character",
+            "records": "data/campaign-audits/animal.js"
+          }
+        ]
       }
     ],
     "abilityTags": [
@@ -764,7 +884,17 @@
     "groupRules": [
       "short",
       "final",
-      "triple-threat"
+      "triple-threat",
+      "sword",
+      "dragon",
+      "archer",
+      "gunslinger",
+      "martial-arts",
+      "shapeshifter",
+      "royalty",
+      "undead",
+      "earth",
+      "animal"
     ]
   },
   "status": "PHASE_1_IN_PROGRESS",

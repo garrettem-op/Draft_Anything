@@ -28,8 +28,8 @@ for(const [pool,n] of [...[...api.CAMPAIGN_WOMEN,...api.CAMPAIGN_RED,...api.CAMP
 }
 catalog=entries.map(([pool,n],i)=>({id:'id'+i,n,pool:pool||(i%3?'mcu':'nba'),a:Array(12).fill(i%3?93:70)}));
 test('twenty-four additional ability and universe-based challenges are defined',()=>{
- assert.equal(api.CAMPAIGN_EXTRA.length,24);
- assert.equal(new Set(api.CAMPAIGN_EXTRA.map(x=>x.rule)).size,24);
+ assert.equal(api.CAMPAIGN_EXTRA.length,34);
+ assert.equal(new Set(api.CAMPAIGN_EXTRA.map(x=>x.rule)).size,34);
  assert.ok(api.CAMPAIGN_EXTRA.some(x=>x.rule==='muppetforce'));
 });
 test('random order has ten unique stages with final gauntlet last',()=>{
