@@ -63,6 +63,24 @@ test('Legends & Monsters accepts Pokémon kept under their Games identities in A
   }
 });
 
+test('Shock Troopers clears Odin in Destroyer Armor through reviewed form evidence',()=>{
+  const odin=get('mcu','Odin');
+  const form='Odin in Destroyer Armor';
+  const rule='electric';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{[pos.id]:odin},surge:[{id:odin.id,name:form}]});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    const result=surged(odin,form,rule,v);
+    assert.equal(result.allowed,true);
+    assert.equal(result.source,'campaign-variant-evidence');
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
 test('Seeing Red accepts Shao Kahn before and after surging to General Shao',()=>{
   const shao=get('games','Shao Kahn');
   assert.equal(base(shao,'red').allowed,true);
