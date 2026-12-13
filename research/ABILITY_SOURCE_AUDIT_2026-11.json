@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820",
- "grants": 1405,
+ "indexDigest": "60b6a5240bc8f7a07c8473150e9341058bab35587ccdc38d5932ff5a72437f49",
+ "grants": 1407,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 982,
+  "credible": 984,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 170,
+  "review": 172,
   "automated": 948,
   "none": 263
  },
@@ -77,7 +77,7 @@
   "dc": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 64,
+   "credible": 65,
    "needs-review": 70,
    "investigate": 0,
    "unsourced": 0
@@ -85,7 +85,7 @@
   "lotr": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 71,
+   "credible": 72,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -111,7 +111,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 145,
+   "credible": 147,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 720,
+  "credible": 721,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -251,6 +251,8 @@
   "game-data\tbulbapedia.bulbagarden.net": 1,
   "community\tstarwars.archivum.wiki": 1,
   "community\tcomics.org": 1,
+  "official\tnetflix.com": 1,
+  "community\tmartijn.coppoolse.com": 1,
   "community\thp-lexicon.org": 1,
   "editorial\tsparknotes.com": 3,
   "community\tharrypotterstats.com": 1,
@@ -16622,6 +16624,19 @@
    "source": "https://dc.fandom.com/wiki/Dream_(New_Earth)"
   },
   {
+   "id": "dc:Death of the Endless",
+   "pool": "dc",
+   "character": "Death of the Endless",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.netflix.com/tudum/articles/the-sandman-season-2-cast"
+  },
+  {
    "id": "dc:Perpetua",
    "pool": "dc",
    "character": "Perpetua",
@@ -17634,6 +17649,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Nienna"
+  },
+  {
+   "id": "lotr:Oromë",
+   "pool": "lotr",
+   "character": "Oromë",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://martijn.coppoolse.com/books/paragraph/55380"
   },
   {
    "id": "lotr:Vána",

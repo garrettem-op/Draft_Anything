@@ -4979,7 +4979,7 @@ function characterAbilityEvidence(candidate, tag) {
 const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // official: the rights holder or its licensed publications
   'starwars.com':'official', 'marvel.com':'official', 'd23.com':'official', 'disneyplus.com':'official',
-  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'primagames.com':'official',
+  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'primagames.com':'official', 'netflix.com':'official',
   // game-data: values reproduced mechanically from the games (learnsets, Pokédex text)
   'pokemondb.net':'game-data',
   // dialogue: screenplays and transcribed dialogue of the work itself
@@ -4998,7 +4998,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
-  'silmarillionwritersguild.org':'community', 'vimeo.com':'community',
+  'silmarillionwritersguild.org':'community', 'vimeo.com':'community', 'martijn.coppoolse.com':'community',
 });
 const CHARACTER_ABILITY_SOURCE_TYPES = Object.freeze(['official', 'game-data', 'dialogue', 'editorial', 'community']);
 /* Source type for one URL: a listed host, any *.fandom.com wiki ('community'), or null when unclassified. */

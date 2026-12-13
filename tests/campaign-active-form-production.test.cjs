@@ -25,6 +25,7 @@ function seeded(s){let n=2166136261;for(const x of String(s))n=Math.imul(n^x.cha
 const STARTERS=Array.from({length:5},(_,i)=>({id:'p'+i}));
 Object.assign(ctx,{
   esc:value=>String(value),
+  URLSearchParams,
   SPORTS:{brawl:{pos:[...STARTERS,{id:'bn',bench:true,side:true},{id:'cmd',coach:true,side:true}]}},
   fitIn:(sport,c)=>c.a.reduce((s,x)=>s+x,0)/c.a.length,
   teamScore:()=>({rating:0}),rngFrom:seeded,saveCampaign:()=>{},
