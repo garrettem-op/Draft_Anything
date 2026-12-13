@@ -129,6 +129,7 @@ yes('dc:Batman','The Darkest Knight','teleport','Doctor Manhattan\u2019s powers 
 no('dc:Batman','The Darkest Knight','mortal','Manhattan-class cosmic powers; not an ordinary human.','Dark Nights: Death Metal (2020)');
 yes('dc:Superman','Superman Blue','electric','Superman\u2019s electric energy-being transformation projects and manipulates electricity.','Superman (1987) #123\u2013125 (1997)');
 no('dc:Superman','Superman Blue','red','The energy form wears a blue-and-white containment suit with no red.','Superman (1987) #123 (1997)');
+yes('mcu:Odin','Odin in Destroyer Armor','electric','Earth-616 Odin calls down lightning to strike one of Thug Thatcher’s men in Journey into Mystery #89. Thor #300 depicts the same Odin operating the Destroyer armor, so the form qualifies through Odin’s own lightning ability.','https://marvel.fandom.com/wiki/Journey_Into_Mystery_Vol_1_89');
 yes('mcu:Odin','Odin in Destroyer Armor','giants','Odin enters the Destroyer and absorbs the life forces of Asgard, growing to a colossal size to fight the Celestials.','https://en.wikipedia.org/wiki/Destroyer_(Thor)');
 yes('mcu:Spider-Man','Cosmic Spider-Man (Captain Universe)','flight','As Captain Universe, the Enigma Force lets Spider-Man fly.','The Amazing Spider-Man (1963) #327\u2013329 (1989)');
 yes('mcu:Wolverine','Hellverine (Logan)','fire','Possessed by Bagra-ghul, Logan carries Ghost Rider-style hellfire, with flaming claws and skull.','https://www.thepopverse.com/wolverine-hellverine-marvel-ghost-rider');

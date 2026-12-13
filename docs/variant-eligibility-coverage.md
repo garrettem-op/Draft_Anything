@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 274 |
 | Forms with at least one reviewed decision | 115 |
-| Reviewed form decisions | 246 |
+| Reviewed form decisions | 247 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -104,7 +104,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |
 | mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |
-| mcu:Odin → Odin in Destroyer Armor | giants | — |
+| mcu:Odin → Odin in Destroyer Armor | electric, giants | — |
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
 | mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
