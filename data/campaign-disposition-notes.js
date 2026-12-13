@@ -1811,6 +1811,74 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Gammenon is not an ordinary mortal."
   ]
  },
+ "mcu:Ghost Rider (Johnny Blaze)": {
+  "aquatic": [
+   "no",
+   "Riding the Hellcycle across the surface of water is a vehicle trick; his powers are hellfire, the chain, the stare and regeneration, and nothing lets him breathe, swim or fight underwater."
+  ],
+  "ice": [
+   "no",
+   "Every attack on record is hellfire, the burning chain, the Penance Stare or brute strength; his fire immunity and fire absorption are the opposite of a cold or freezing power."
+  ],
+  "electric": [
+   "no",
+   "His attacks are hellfire, the chain and the stare; the lightning-summoning Ghost Rider is Alejandra Jones, a different host, so it is not credited to Johnny Blaze."
+  ],
+  "tech": [
+   "no",
+   "His bike and shotgun are mundane objects remade by hellfire, and the Hellcycle runs on that fire rather than machinery; he is a stunt rider, not an inventor or armored fighter."
+  ],
+  "stealth": [
+   "no",
+   "He fights in the open: in Avengers #214 he challenges Angel to a race and lures Captain America and Tigra into a box canyon in plain sight, and the burning skull and roaring Hellcycle announce him."
+  ],
+  "women": [
+   "no",
+   "Johnny Blaze is a man, a stunt motorcyclist referred to as he in every source, and the official profile gives his male stats."
+  ],
+  "kids": [
+   "no",
+   "He takes on the curse as an adult professional stunt rider after his deal with Mephisto and has stayed an adult in every story since 1972."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the Spirit of Vengeance he has superhuman strength, near-invulnerability, regeneration and hellfire, so the roster's Ghost Rider is not an ordinary human."
+  ]
+ },
+ "mcu:Ghost Rider (Johnny Blaze)|King of Hell": {
+  "aquatic": [
+   "no",
+   "His reign is fought in Hell, in the streets of Earth and against Lilith and Knull's symbiotes; the throne adds judgment and command of demons, with no water or underwater power."
+  ],
+  "ice": [
+   "no",
+   "The new powers are judgment, sin sense and command of Hell, all of them hellfire-based like the base's; none freezes or chills."
+  ],
+  "electric": [
+   "no",
+   "In King in Black #1 he fights with spectral chains and the Damnation Stare; the throne's powers are judgment and hellfire, not lightning."
+  ],
+  "tech": [
+   "no",
+   "Hell's throne gives him demons, judgment and mystic chains; Kuder's design changes are a horned skull, and his bike stays a hellfire Hellcycle rather than a machine."
+  ],
+  "stealth": [
+   "no",
+   "He rules openly as warden of Hell and rides out at the head of the war, with Mephisto dragged behind him in chains in King in Black #1."
+  ],
+  "women": [
+   "no",
+   "The King of Hell is Johnny Blaze, referred to as he and as Danny Ketch's older brother throughout the 2019 series."
+  ],
+  "kids": [
+   "no",
+   "He takes the throne as the adult Johnny Blaze after decades as Ghost Rider, older brother to Danny Ketch."
+  ],
+  "mortal": [
+   "no",
+   "He is the supernatural ruler of a Hell dimension bonded to a Spirit of Vengeance, the opposite of an ordinary human."
+  ]
+ },
  "mcu:Hargen the Measurer": {
   "flight": [
    "unresolved",

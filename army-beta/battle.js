@@ -164,6 +164,9 @@ function startBattle(forces, teams, field, rng) {
     const side=attacker.side, other=target.side, force=forces[side], enemy=forces[other];
     const company=current(attacker.id,side);
     const defending=current(target.id,other);
+    // The surviving troops can be wiped out by army-side losses (walker fire, a guard's soak) while their
+    // fighter still shows hit points; a blow on them then just finishes the fighter instead of crashing the match.
+    if(company?.alive && isTroops(target) && !defending?.alive) return Math.max(1,target.hp|0);
     if(!company?.alive || !defending?.alive) throw new Error('Inactive army target');
     // Additional impacts, friendly fire and beams that reach past the front line are hero strikes, not fresh
     // company volleys: the target's own troops are not engaged by a backline hit.

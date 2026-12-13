@@ -1210,6 +1210,8 @@
     ["mcu:Falcon|Captain America (Sam Wilson)",[],[],null,["expert","Shield throwing and ricochet strikes",1],"https://en.wikipedia.org/wiki/Sam_Wilson_(Marvel_Cinematic_Universe)",["standard","Wings fold into a shield"]],
     ["mcu:Galactus",[],[],null,null,"https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps",null,["extreme","God-like durability against conventional attacks"],null],
     ["mcu:Gamora",[],[],null,["master","Master swordswoman with the Godslayer blade",1],"https://en.wikipedia.org/wiki/Gamora_(Marvel_Cinematic_Universe)",null,["superhuman","Enhanced durability"],null],
+    ["mcu:Ghost Rider (Johnny Blaze)",[],[],null,null,"https://en.wikipedia.org/wiki/Ghost_Rider_(Johnny_Blaze)",null,["extreme","Near-total invulnerability to physical damage and immunity to fire"],null],
+    ["mcu:Ghost Rider (Johnny Blaze)|King of Hell",[],[],null,null,"https://www.marvel.com/articles/comics/how-johnny-blaze-became-the-king-of-hell",null,["extreme","Near-total invulnerability and regeneration, carried over from the…"],null],
     ["mcu:Gilgamesh",[],["psychic"],null,null,"https://en.wikipedia.org/wiki/Gilgamesh_(Marvel_Cinematic_Universe)",null,["extreme","Immense physical durability"],null],
     ["mcu:Gorr the God Butcher",[],[],null,["expert","Necrosword slashes",1],"https://en.wikipedia.org/wiki/Gorr_the_God_Butcher",null,["superhuman","Regenerative durability granted by the Necrosword"],null],
     ["mcu:Green Goblin",[],[],null,["trained","Glider Ramming and Blade Strikes"],"https://en.wikipedia.org/wiki/Green_Goblin_in_other_media",null,["superhuman","Superhuman durability and pain tolerance"],null],

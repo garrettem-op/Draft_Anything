@@ -3438,9 +3438,105 @@ const CHARACTER_ABILITY_RECORDS_KNULL = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_GHOST_RIDER = {
+  "mcu:Ghost Rider (Johnny Blaze)": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He transforms a launching rocket with hellfire and rides it into space to reach Galactus (Ghost Rider vs. Galactus #1, 2025).",
+      "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html",
+      "continuity": "Marvel Comics Earth-616: Ghost Rider vs. Galactus #1 (2025)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Vehicle-dependent: rides what his hellfire transforms"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Casts a five-point mystical gateway spell that carries the Thunderbolts to Hell (Thunderbolts vol. 3 #20.NOW); the Marvel Wiki lists Magic among his powers.",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616: Thunderbolts (2012-2014)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Spells are not his specialty; this one backfired"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "soul-reading gaze",
+      "feat": "The Penance Stare forces the guilty to relive every pain they caused and has pulled identities and information out of victims (Ghost Rider Annual vol. 2 #1; Ghost Rider vol. 10 #17).",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 Johnny Blaze (Ghost Rider, 1972-2025)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Fails on the remorseless and the soulless (Hulk, Galactus); blocked if his eye sockets are covered"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Projects hellfire from his eyes, mouth, hands and chest as fireballs, waves and explosions, and absorbs any fire (Marvel Super-Heroes vol. 2 #11).",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 Johnny Blaze (Ghost Rider, 1972-2025)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Hellfire burns the soul first; blessed foes resist it"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals",
+        "teleports-others"
+      ],
+      "kind": "gateway spell",
+      "feat": "His mystical gateway spell transports him and the Thunderbolts from Earth to Hell (Thunderbolts vol. 3 #20.NOW).",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616: Thunderbolts (2012-2014)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Misfired: it was meant to bring Mercy to them"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrows lost limbs and his skull with hellfire, recovering even from Zadkiel's heavenly weapons (Ghost Rider vol. 6 #25).",
+      "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 Johnny Blaze (Ghost Rider, 1972-2025)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Self-healing only; Heaven-forged weapons can still mutilate him"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "Grows until he is comparable in size to Galactus (Ghost Rider vs. Galactus #1, 2025); also grew in Uncanny Avengers Annual #1.",
+      "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html",
+      "continuity": "Marvel Comics Earth-616: Ghost Rider vs. Galactus #1 (2025)",
+      "verification": "credible",
+      "audit": "2026-12-ghost-rider",
+      "limitation": "Temporary growth; his normal height is 6 ft 2 in"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3879,6 +3975,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Erik Selvig": [],
     "Bullseye": [],
     "Knull": ["flight", "natural-flight", "mount", "psychic", "mind-control", "healing", "self-regeneration"],
+    "Ghost Rider (Johnny Blaze)": ["flight", "pilot", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],
@@ -4895,7 +4992,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
-  'harrypotterstats.com':'community', 'comics.org':'community',
+  'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
   'silmarillionwritersguild.org':'community', 'vimeo.com':'community',
 });
