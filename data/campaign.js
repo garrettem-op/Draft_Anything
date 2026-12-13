@@ -944,21 +944,54 @@ function campaignProgress(){
     <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${campaignStages().map((ch,i)=>`<span class="chip" title="${esc(ch.name)}" style="${i<done?'border-color:var(--good);color:var(--good)':i===v.step&&v.status!=='complete'?'border-color:var(--accent-strong)':''}">${i+1}. ${esc(ch.name)}</span>`).join('')}</div>
   </div>`;
 }
+// Single Use and the Draft Board are open until the first fight of a new campaign: opening the round-one draft and
+// coming back to this page must not lock them. Once a fight is played, or a challenge is won, they are fixed.
+function campaignSettingsOpen(v=S.campaign){
+  return v.step===0&&v.status==='setup'&&!v.defeat&&!v.result&&!(v.history||[]).length&&!v.attempts?.[0];
+}
+// Switching the board changes who can be drafted, so the round-one draft starts over on the new board.
+function campaignSetBoard(v,on){
+  if(!campaignSettingsOpen(v)||v.rotatingBoard===!!on)return false;
+  v.rotatingBoard=!!on;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
+  return true;
+}
+function campaignSetSingleUse(v,on){
+  if(!campaignSettingsOpen(v))return false;
+  v.singleUse=!!on;
+  return true;
+}
+// The Campaign overview wears the hero-select lobby's frame and colours: sports as hex tiles, the two
+// campaign rules as lobby switches, one Lock in-style button. The long rules text folds away.
 function renderCampaignSetup(){
-  const v=S.campaign,existing=v.step>0||v.status!=='setup';
-  return `<section class="setup">
-    <div class="mode-intro panel"><b>Championship · Campaign</b><span>Every new campaign draws nine themed challenges from the eligible pool, prioritizing ones you have not seen recently, then finishes with the two-boss Multiverse Siege. Win ten different challenges in order to claim the campaign crown. Every stage changes who qualifies or how many players you get. The list never reveals eligibility; you must know your picks. Both teams follow the same challenge and campaign-history restrictions. You and the CPU snake draft from one shared pool every challenge; the first pick alternates by round. CPU picks cannot repeat from previous rounds. Your characters can appear in two winning lineups unless Single Use is enabled; the finale always bans your previous winners. Retries use fresh combat randomness against the same drafted opponent. If no legal lineup remains, the campaign ends. You can also concede a campaign. Completed wins remain saved on this device.</span></div>
-    <div class="panel rules" style="margin-bottom:16px"><div class="field-label"><span>Championship mode</span><div class="seg"><button data-act="c-kind" data-v="classic">Perfect Season</button><button data-act="c-kind" data-v="campaign" aria-pressed="true">Campaign · 10 challenges</button></div></div></div>
-    ${campaignProgress()}
-    <div class="step"><div class="step-head"><span class="n">1</span><h2 class="h">Pick a sport</h2></div>
-      <div class="sports">${SPORT_ORDER.map(k=>`<button class="sport" data-act="camp-sport" data-sport="${k}" aria-pressed="${v.sport===k}" ${campaignSportValid(k)?'':'disabled title="Not enough eligible characters for all ten challenges"'}><span class="glyph">${sportGlyph(k)}</span><b>${esc(SPORTS[k].name)}</b><span>${campaignSportValid(k)?'10 campaign challenges':'Not enough eligible characters'}</span></button>`).join('')}</div>
-      <p class="note">Campaign drafts from the All-Star Mashup (all built-in universes), so themed rounds always have a broad selection. Changing sports starts a new campaign.</p>
+  const v=S.campaign,existing=v.step>0||v.status!=='setup',open=campaignSettingsOpen(v),picks=Object.keys(v.roster||{}).length;
+  const sw=(act,on,labels)=>`<div class="seg">${labels.map((label,i)=>`<button data-act="${act}" data-v="${i}" aria-pressed="${!!on===!!i}" ${open?'':'disabled'}>${label}</button>`).join('')}</div>`;
+  const lockNote=open?'':'<p class="note camp-locked">Locked once a campaign is under way. Restart from challenge 1 to change these.</p>';
+  return `<section class="setup camp-lobby">
+    <div class="camp-hero">
+      <div class="eyebrow">Championship · Campaign</div>
+      <input class="camp-team-input" data-input="camp-team" maxlength="32" value="${esc(v.teamName)}" placeholder="The Challengers" aria-label="Team name">
+      <p class="note">Ten themed challenges, one shared draft against the CPU each time. Win all ten to take the crown.</p>
+      <div class="seg camp-kind" role="group" aria-label="Championship mode"><button data-act="c-kind" data-v="classic">Perfect Season</button><button data-act="c-kind" data-v="campaign" aria-pressed="true">Campaign · 10 challenges</button></div>
     </div>
-    <div class="step"><div class="step-head"><span class="n">2</span><h2 class="h">Your team</h2></div><div class="panel rules"><label class="field-label"><span>Team name</span><input data-input="camp-team" maxlength="32" value="${esc(v.teamName)}" placeholder="The Challengers"></label></div></div>
-    <div class="panel rules" style="margin-bottom:16px"><div class="field-label"><span>Campaign-wide single use</span><div class="seg"><button data-act="camp-single-use" data-v="0" aria-pressed="${!v.singleUse}" ${existing?'disabled':''}>Off</button><button data-act="camp-single-use" data-v="1" aria-pressed="${!!v.singleUse}" ${existing?'disabled':''}>On</button></div></div><p class="note">On: once either side uses a character in a completed challenge, neither side may draft that identity again. Variants count as the same character. Set before beginning a new campaign.</p></div>
-    <div class="panel rules"><div class="field-label"><span>Draft Board</span><div class="seg"><button data-act="camp-board" data-v="0" aria-pressed="${!v.rotatingBoard}" ${existing||v.snake||v.board?'disabled':''}>Classic</button><button data-act="camp-board" data-v="1" aria-pressed="${!!v.rotatingBoard}" ${existing||v.snake||v.board?'disabled':''}>Rotating Board</button></div></div><p class="note">Both teams draft from the same randomized board each challenge. Ratings and challenge rules stay unchanged.</p></div>
+    ${campaignProgress()}
+    <div class="camp-block"><h2 class="camp-h">Pick a sport</h2>
+      <div class="sports camp-sports">${SPORT_ORDER.map(k=>`<button class="sport" data-act="camp-sport" data-sport="${k}" aria-pressed="${v.sport===k}" ${campaignSportValid(k)?'':'disabled title="Not enough eligible characters for all ten challenges"'}><span class="glyph">${sportGlyph(k)}</span><b>${esc(SPORTS[k].name)}</b>${campaignSportValid(k)?'':'<span>Not enough eligible characters</span>'}</button>`).join('')}</div>
+      <p class="note">Every campaign drafts from the All-Star Mashup. Changing sports starts a new campaign.</p>
+    </div>
+    <div class="camp-block"><h2 class="camp-h">Campaign rules</h2>
+      <div class="camp-rule"><div class="camp-rule-head"><b>Single Use</b>${sw('camp-single-use',v.singleUse,['Off','On'])}</div><p class="note">On: once either side uses a character in a finished challenge, nobody can draft them again. Variants count as the same character.</p></div>
+      <div class="camp-rule"><div class="camp-rule-head"><b>Draft Board</b>${sw('camp-board',v.rotatingBoard,['Classic','Rotating Board'])}</div><p class="note">Rotating Board: both teams draft from the same randomized board each challenge.${open&&picks?' Switching boards restarts your challenge 1 draft.':''}</p></div>
+      ${lockNote}
+    </div>
+    <details class="panel da-aux camp-how"><summary>How Campaign works</summary>
+      <p>Every new campaign draws nine themed challenges from the eligible pool, prioritizing ones you have not seen recently, then finishes with the two-boss Multiverse Siege. Win ten different challenges in order to claim the campaign crown.</p>
+      <p>Every stage changes who qualifies or how many players you get. The list never reveals eligibility; you must know your picks. Both teams follow the same challenge and campaign-history restrictions.</p>
+      <p>You and the CPU snake draft from one shared pool every challenge; the first pick alternates by round. CPU picks cannot repeat from previous rounds. Your characters can appear in two winning lineups unless Single Use is enabled; the finale always bans your previous winners.</p>
+      <p>Retries use fresh combat randomness against the same drafted opponent. If no legal lineup remains, the campaign ends. You can also concede a campaign. Completed wins remain saved on this device.</p>
+    </details>
     ${renderCampaignDefeatHistory()}
-    <div class="cta-row"><button class="btn primary big" data-act="camp-start">${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}<span class="note">Win all ten matchups to become Campaign Champion.</span></div>
+    <div class="cta-row camp-cta"><button class="btn primary big hero-lock" data-act="camp-start">${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}</div>
   </section>`;
 }
 // Search state is local to the picker; the campaign roster and eligibility are unchanged.
@@ -1029,9 +1062,12 @@ function renderCampaignDraft(){
     <div class="picker-list-shell"><div class="plist hero-grid" id="camp-plist">${matches.map(c=>{const search=(c.n+" "+c.t).toLowerCase(),sources=campaignPoolMembership(c);const hidden=(q&&!search.includes(q))||(pools.size&&!sources.some(p=>pools.has(p)));return `<div class="talent-entry" data-search="${esc(search)}" data-pools="${esc(sources.join(" "))}" ${hidden?"hidden":""}><button class="cand" data-act="camp-pick" data-cid="${esc(c.id)}" ${blocked(c)||taken.has(c.id)&&v.roster[pos.id]?.id!==c.id?'disabled':''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span>${blocked(c)?'<span class="meta muted">'+esc(blocked(c))+'</span>':taken.has(c.id)?'<span class="meta muted">On roster</span>':''}</button><button type="button" class="btn info-button" data-act="camp-info" data-cid="${esc(c.id)}" aria-label="Where is ${esc(c.n)} from?" title="Character origin">ⓘ</button></div>`}).join('')}<div class="empty-state camp-no-matches" ${matches.some(c=>(!q||(c.n+' '+c.t).toLowerCase().includes(q))&&(!pools.size||campaignPoolMembership(c).some(p=>pools.has(p))))?'hidden':''}>No characters match your search.</div></div>${pickerIndexHTML('camp-plist')}</div>
   </div>${lobbyTeamHTML(v.sport,cpuRoster,{theirs:true,name:st.rival,slots:allowedSet,key:'camp'})}</div><div class="sheet-backdrop open" data-act="camp-close"></div>`:
   `<div class="panel" style="padding:14px"><b>${filled===limit?'Roster ready':'Select a position on the field'}</b><p class="note" style="margin:6px 0 0">${filled}/${limit} selected. Tap a position to draft or replace; hold a filled position to drag and swap. Eligibility is checked in the active form when you submit. A Surge can qualify or disqualify a pick.</p></div>`;
-  return `<section><div class="camp-exit-row"><button class="btn" data-act="camp-setup" aria-label="Exit the draft and go back to the Campaign overview">&larr; Exit to Campaign overview</button></div>${campaignProgress()}
+  return `<section><div class="camp-exit-row"><button class="btn" data-act="camp-setup" aria-label="Exit the draft and go back to the Campaign overview">&larr; Exit to Campaign overview</button></div>
     ${v.history.some(h=>!h.ids?.length||!h.cpuIds?.length)?'<p class="note">Some older saved rounds have missing lineup records. Recoverable characters are blocked, but a new campaign is required for fully reliable history enforcement.</p>':''}
-    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p><p class="note" style="margin:8px 0 0">${all.length} characters to choose from${v.rotatingBoard?' · Rotating Board':''} · ${limit} roster spots · Opponent: ${esc(st.rival)}.</p>${minPools?`<p class="note" style="margin:8px 0 0"><b>Universe alliance: ${distinctPools}/${minPools} pools represented.</b> All roster positions, including commander and reinforcement, count.</p>`:''}<p class="note" style="margin:8px 0 0">Coaches and commanders may qualify through challenge-specific tactics and improve their team. Other roster positions must meet the normal requirements. Tactical specialties are revealed after submission. Your picks: ${v.singleUse?"single use across both sides":"maximum two winning lineups; none repeated in finale"}. CPU picks cannot repeat across rounds.</p></div>
+    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p></div>
+    ${campaignSurgeSlots(v).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
+    <div class="board-head"><div class="title"><span class="eyebrow">Campaign · All-Star Mashup</span><h2 class="h">${esc(v.teamName||'Your team')}</h2></div><span class="chip num">${filled}/${limit}</span>${filled===limit&&(!opponent||st.criteria?.encounters===2&&!second)?'<button class="btn" data-act="camp-redraft">Repair CPU draft</button>':''}<button class="btn" data-act="camp-concede">Concede campaign</button><button class="btn" data-act="camp-setup">Campaign overview</button><button class="btn primary" data-act="camp-play" ${valid&&opponent&&(st.criteria?.encounters!==2||second)?'':'disabled'}>Submit lineup & play</button></div>
+    <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>
     <div class="panel" style="padding:14px 16px;margin-bottom:14px">
       <div class="eyebrow">Shared snake draft · Opponent picks</div>
       <p class="note">CPU picks: ${Object.keys(v.snake?.cpu||{}).length}/${limit} · ${v.step%2?'CPU':'You'} picked first. Drafted CPU characters are unavailable.</p>
@@ -1041,9 +1077,9 @@ function renderCampaignDraft(){
       <p class="note" style="margin:6px 0">${esc(tactic.description)}. Counterplay: <b>${esc(tactic.counterLabel)}</b>.</p>
       <p class="note" style="margin:6px 0 0">Both rosters obey the challenge rules. Once drafted, CPU picks are locked for retries. You can replace your own picks with unclaimed characters.</p>
     </div>
-    ${campaignSurgeSlots(v).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
-    <div class="board-head"><div class="title"><span class="eyebrow">Campaign · All-Star Mashup</span><h2 class="h">${esc(v.teamName||'Your team')}</h2></div><span class="chip num">${filled}/${limit}</span>${filled===limit&&(!opponent||st.criteria?.encounters===2&&!second)?'<button class="btn" data-act="camp-redraft">Repair CPU draft</button>':''}<button class="btn" data-act="camp-concede">Concede campaign</button><button class="btn" data-act="camp-setup">Campaign overview</button><button class="btn primary" data-act="camp-play" ${valid&&opponent&&(st.criteria?.encounters!==2||second)?'':'disabled'}>Submit lineup & play</button></div>
-    <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>${renderCampaignSurgeDialog(v)}
+    <details class="panel da-aux camp-fine"><summary>Challenge details</summary><p class="note" style="margin:8px 0 0">${all.length} characters to choose from${v.rotatingBoard?' · Rotating Board':''} · ${limit} roster spots · Opponent: ${esc(st.rival)}.</p>${minPools?`<p class="note" style="margin:8px 0 0"><b>Universe alliance: ${distinctPools}/${minPools} pools represented.</b> All roster positions, including commander and reinforcement, count.</p>`:''}<p class="note" style="margin:8px 0 0">Coaches and commanders may qualify through challenge-specific tactics and improve their team. Other roster positions must meet the normal requirements. Tactical specialties are revealed after submission. Your picks: ${v.singleUse?"single use across both sides":"maximum two winning lineups; none repeated in finale"}. CPU picks cannot repeat across rounds.</p></details>
+    ${campaignProgress()}
+    ${renderCampaignSurgeDialog(v)}
   </section>`;
 }
 function campaignPlay(armyId,field,cpuArmyId,itemDecision){
@@ -1139,8 +1175,10 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
       ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc(x.n)).join('')}</p>`;
-    const report=itemReportHTML(game.combat,[v.teamName||'Your team',name])+armyReportHTML(game.combat,[v.teamName||'Your team',name])+daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
-      note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary
+    // The item and army reports sit inside the report's "Full breakdown" fold for a fight.
+    const report=daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
+      note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary,
+      contextHTML:itemReportHTML(game.combat,[v.teamName||'Your team',name])+armyReportHTML(game.combat,[v.teamName||'Your team',name])
     });
     return {win,name,ourPoints,theirPoints,commander,tactics,muppetTeam:score.muppetTeam,
       opponentNames:Object.values(rivalRoster).map(c=>c.n),cpuIds:Object.values(rivalRoster).map(c=>c.id),
@@ -1298,7 +1336,6 @@ function renderCampaignResults(){
       <div class="big">${r.win?'<em>You win</em>':'You lose'}</div>
       ${r.finalRounds?.length?`<p>${r.finalRounds.filter(x=>x.win).length} of ${r.finalRounds.length} opponents defeated</p>`:''}
     </div>
-    ${r.muppetTeam?.percent?`<div class="panel" style="padding:12px 16px;margin:12px 0"><b>MuppetForce camaraderie · +${r.muppetTeam.percent.toFixed(2)}% team rating</b><p class="note">${r.muppetTeam.performers} Muppet teammate(s) added +${r.muppetTeam.points.toFixed(2)} rating points. This bonus applies to the team, while individual MuppetForce multiplies position fit.</p></div>`:''}
     <div class="cta-row">
       ${r.win?`<button class="btn primary" data-act="camp-next">${v.step===9?'Claim championship':'Next challenge'}</button>`:`<button class="btn primary" data-act="camp-retry">Try again</button><button class="btn" data-act="camp-edit">Edit lineup</button><button class="btn" data-act="camp-concede">Concede campaign</button>`}
       <button class="btn" data-act="camp-setup">Campaign overview</button>
@@ -1309,6 +1346,7 @@ function renderCampaignResults(){
            ${round.report||archived(r.report)}
         </details>`).join('')}
       </div>`:r.reportVersion===2?r.report:archived(r.report)}
+    ${r.muppetTeam?.percent?`<div class="panel" style="padding:12px 16px;margin:12px 0"><b>MuppetForce camaraderie · +${r.muppetTeam.percent.toFixed(2)}% team rating</b><p class="note">${r.muppetTeam.performers} Muppet teammate(s) added +${r.muppetTeam.points.toFixed(2)} rating points. This bonus applies to the team, while individual MuppetForce multiplies position fit.</p></div>`:''}
   </section>`;
 }
 

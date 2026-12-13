@@ -25,7 +25,7 @@ const renderField=Function('SPORTS','tokenSVG','surfaceSVG','esc',
 test('H2H volleyball displays coach before court and once only',()=>{
  const view=renderField('volleyball',{}, {coachFirst:true,interactive:true});
  assert.match(view,/class="sideline h2h-coach-first"/);
- assert.ok(view.indexOf('data-slot="hc"')<view.indexOf('class="field "'));
+ assert.ok(view.indexOf('data-slot="hc"')<view.indexOf('class="field"'));
  assert.ok(view.indexOf('data-slot="hc"')<view.indexOf('data-slot="bn"'));
  assert.equal((view.match(/data-slot="hc"/g)||[]).length,1);
  for(const slot of ['s','hc','bn','mb2'])assert.match(view,new RegExp('data-slot="'+slot+'"'));
@@ -36,7 +36,7 @@ test('other sports and standard view preserve existing coach sideline order',()=
   const view=renderField(sport,{}, {interactive:true});
   assert.doesNotMatch(view,/h2h-coach-first/);
   assert.equal((view.match(/data-slot="hc"/g)||[]).length,1);
-  assert.ok(view.indexOf('class="field "')<view.indexOf('data-slot="hc"'));
+  assert.ok(view.indexOf('class="field"')<view.indexOf('data-slot="hc"'));
  }
 });
 test('H2H caller passes coach-first only for volleyball and uses local scroll on mobile',()=>{

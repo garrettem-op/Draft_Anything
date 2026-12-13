@@ -104,7 +104,7 @@ async function flow(browser,name,context){
  const report=page.locator('.item-report').first();
  await report.waitFor({state:'attached'});
  // The two-fight finale folds each fight's report away; open the first.
- await page.evaluate(()=>{const fold=document.querySelector('.item-report').closest('details');if(fold)fold.open=true;});
+ await page.evaluate(()=>{for(let fold=document.querySelector('.item-report').closest('details');fold;fold=fold.parentElement.closest('details'))fold.open=true;}); // the item report sits in the report's Full breakdown fold
  await report.waitFor();
  const text=await report.textContent();
  assert.ok(text.includes(first),'the report names the item');

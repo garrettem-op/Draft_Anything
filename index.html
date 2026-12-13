@@ -1086,6 +1086,28 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .da-match-browser { display:grid; gap:6px; }
 .da-match-browser .field-label { margin:2px 0 0; }
 .da-match-outcome { margin:3px 0; font-size:14px; }
+.da-simple .da-damage { display:grid; gap:16px; margin:4px 0 6px; }
+.da-damage-team { display:grid; gap:7px; min-width:0; }
+.da-damage-team h4 { margin:0 0 2px; font-size:15px; color:var(--you); display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+.da-damage-team.is-opponent h4 { color:var(--opp); }
+.da-damage-team h4 small { color:var(--muted); font-size:11.5px; font-weight:600; }
+.da-damage-row { display:flex; align-items:center; gap:9px; min-width:0; }
+.da-damage-row .av { flex:none; width:34px; height:34px; }
+.da-damage-main { flex:1 1 auto; min-width:0; display:grid; gap:4px; }
+.da-damage-name { font-size:13.5px; font-weight:650; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.da-damage-name small { color:var(--muted); font-weight:600; font-size:11px; text-transform:uppercase; letter-spacing:.06em; margin-left:4px; }
+.da-damage-track { height:11px; border-radius:6px; overflow:hidden; background:rgba(128,128,128,.2); }
+.da-damage-track>span { display:block; height:100%; min-width:2px; border-radius:6px; background:var(--you); }
+.da-damage-team.is-opponent .da-damage-track>span { background:var(--opp); }
+.da-damage-row>b { flex:none; min-width:3ch; text-align:right; font-size:13px; }
+.da-damage-row.is-out .av, .da-damage-row.is-out .da-damage-name, .da-damage-row.is-out .da-damage-track { opacity:.5; }
+.da-simple-h { margin:18px 0 8px; padding-top:14px; border-top:1px solid var(--line); font-size:15px; }
+.da-story.da-novel { padding:0 2px 12px; font-family:Georgia,"Iowan Old Style","Times New Roman",serif; font-size:16px; line-height:1.62; }
+.da-story.da-novel p { margin:0 0 .85em; text-indent:1.3em; }
+.da-story.da-novel p:first-child, .da-story.da-novel p.note { text-indent:0; }
+.da-full > summary { font-weight:600; color:var(--muted); }
+.camp-fine { margin:14px 0; } html.lobby-page .board { margin-bottom:14px; }
+@media (min-width:700px){ .da-simple .da-damage { grid-template-columns:1fr 1fr; } }
 .da-aux { padding:11px 14px; }
 .da-aux-content { display:grid; gap:12px; padding:3px 0 12px; }
 .da-aux-content .panel { margin:0; }
@@ -1327,6 +1349,74 @@ canvas.lobby-lineup.strip { display: none; }
   .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
 }
 
+/* ---- Hero-select look for the whole Campaign page and for the field in every mode ---- */
+html.lobby-page { --bg: #0b0c1c; --panel: #141834; --panel2: #1b2046; --ink: #ffffff; --muted: #9aa3c7; --line: #2b3163; --accent: #f2c81e; --accent-strong: #ffd84a; --accent-ink: #1b1b24;
+  --you: #4da3ff; --opp: #ff5a4d; --good: #4cc27f; --warn: #e7b13e; --bad: #ff6b5e; --focus: #8fb0ff; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35); color-scheme: dark; }
+html.lobby-page body { background: #0b0c1c radial-gradient(ellipse at 50% -10%, #252a66 0, #0b0c1c 62%) fixed; }
+html.lobby-page .panel { background: rgba(20, 24, 52, .82); border-color: var(--line); border-radius: 16px; }
+html.lobby-page .seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+html.lobby-page .seg button[disabled] { opacity: .5; }
+html.lobby-page .btn { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+html.lobby-page .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+html.lobby-page .btn.primary[disabled] { opacity: .45; }
+html.lobby-page .chip { background: var(--panel2); border-color: var(--line); color: var(--ink); }
+html.lobby-page .eyebrow { color: #7f8cff; }
+html.lobby-page input[type="text"], html.lobby-page input:not([type]) { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+.camp-lobby { display: grid; gap: 14px; }
+.camp-lobby > .panel { margin: 0 !important; }
+.camp-hero, .camp-block { padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: rgba(20, 24, 52, .82); }
+.camp-hero { display: grid; gap: 10px; }
+.camp-hero .note, .camp-block .note { margin: 0; }
+html.lobby-page .camp-hero input.camp-team-input { width: 100%; min-width: 0; padding: 2px 0 6px; border: 0; border-bottom: 2px solid var(--line); border-radius: 0; background: none; color: #4da3ff; font: 800 32px/1.05 var(--f-display, system-ui); letter-spacing: .02em; }
+html.lobby-page .camp-hero input.camp-team-input:focus { outline: none; border-bottom-color: #7f8cff; }
+.camp-h { margin: 0 0 12px; font: 700 12px var(--f-body, system-ui); letter-spacing: .08em; text-transform: uppercase; color: #7f8cff; }
+.camp-sports { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 12px 4px; margin-bottom: 12px; }
+.camp-sports .sport, .camp-sports .sport[aria-pressed="true"] { justify-items: center; text-align: center; gap: 6px; padding: 4px 0; border: 0; border-radius: 12px; background: none; box-shadow: none; outline: 0; overflow: visible; color: var(--ink); }
+.camp-sports .sport .glyph { width: 66px; height: 73px; display: grid; place-items: center; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(#5a63b8, #2a2f70); color: #fff; }
+.camp-sports .sport[aria-pressed="true"] .glyph { background: linear-gradient(#fff, var(--accent)); color: var(--accent-ink); }
+.camp-sports .sport b { font: 600 12.5px/1.15 var(--f-body, system-ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.camp-sports .sport[aria-pressed="true"] b { color: #fff; font-weight: 800; }
+.camp-sports .sport span:not(.glyph) { font-size: 10px; }
+.camp-sports .sport[disabled] { opacity: .38; }
+.camp-sports .sport:focus-visible .glyph { outline: 0; filter: drop-shadow(0 0 6px #7f8cff); }
+.camp-rule + .camp-rule { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.camp-rule-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.camp-rule-head b { font-size: 16px; }
+.camp-rule .note { margin-top: 8px; }
+.camp-rule .seg button { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+.camp-locked { margin-top: 12px !important; color: var(--accent-strong) !important; }
+.camp-how p { margin: 10px 0 0; color: var(--muted); }
+.camp-cta { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 3; }
+.camp-cta .hero-lock { flex: 1 1 220px; padding: 15px 20px; font-size: 19px; font-weight: 800; box-shadow: 0 6px 22px rgba(0,0,0,.5); }
+
+.field-wrap.hero-field { --panel: #141834; --panel2: #1b2046; --ink: #ffffff; --muted: #9aa3c7; --line: #2b3163; --accent: #f2c81e; --bad: #ff6b5e; --hex-a: #3f7fe0; --hex-b: #12406e; --glow: 77,163,255;
+  --chalk: rgba(160,178,255,.5); --wood: #141a3d; --wood2: #171e45; --paint: #222a68; --hoop: #f2c81e; --turf: #13183a; --turf2: #171d45; --los: #4da3ff; --first: #f2c81e; --dirt: #1d2452; --wall: #333c80;
+  --ice: #141a3e; --boards: #3a4390; --rink-red: #ff5a4d; --rink-blue: #4da3ff; --crease: #1f2760; --vb: #171d48; --vb-free: #0e1130; --net: #333c80; --post: #9aa3c7; --pit: #171c44; --pit-out: #0b0c1c; --pit-ring: #3a4390;
+  color: var(--ink); }
+.field-wrap.hero-field.theirs { --hex-a: #e0594a; --hex-b: #661a12; --glow: 255,90,77; }
+.hero-field .field { background: #0b0c1c; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 0 26px rgba(110,124,255,.22); }
+.hero-field .field::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 100%, rgba(var(--glow),.24), rgba(var(--glow),0) 68%); }
+.hero-field .node { --d: clamp(40px, 15cqw, 84px); }
+.hero-field.dense .node { --d: clamp(30px, 10.5cqw, 60px); }
+.hero-field .node.empty .disc, .hero-field .node.empty.forced .disc, .hero-field .node.empty.active .disc { width: calc(var(--d) * .8); height: calc(var(--d) * .88); border: 0; border-radius: 0; box-shadow: none; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(var(--hex-a), var(--hex-b)); color: #8f9aff; text-shadow: none; font-size: calc(var(--d) * .26); opacity: .9; }
+.hero-field .node.empty.active .disc, .hero-field .node.empty.forced .disc { background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(#fff, var(--accent)); color: #fff; opacity: 1; }
+.hero-field .node.filled::before { content: ""; position: absolute; left: 50%; top: calc(var(--d) * .9); width: calc(var(--d) * .7); height: calc(var(--d) * .18); transform: translate(-50%, -50%); border-radius: 50%; background: rgba(var(--glow), .38); filter: blur(3px); pointer-events: none; }
+.hero-field .node.filled .disc.disc-fig { filter: drop-shadow(0 3px 3px rgba(0,0,0,.5)); }
+.hero-field .node .disc-fig .hero-fig { width: 150%; height: 150%; left: -25%; top: -42%; }
+.hero-field .node.filled.active .disc.disc-fig { filter: drop-shadow(0 0 3px #7f8cff) drop-shadow(0 0 7px #7f8cff); }
+.hero-field .node .tag { background: rgba(11,12,28,.82); border: 1px solid var(--line); border-radius: 6px; color: #fff; }
+.hero-field .node .tag b { color: #8f9aff; }
+.hero-field .sideline .side-node { background: #141834; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); }
+.hero-field .side-node .disc { width: 40px; height: 44px; border: 0; border-radius: 0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(var(--hex-a), var(--hex-b)); color: #8f9aff; font-size: 13px; filter: none; overflow: hidden; }
+.hero-field .side-node.filled .disc.side-hex { background: linear-gradient(var(--hex-a), var(--hex-b)); display: grid; place-items: center; }
+.hero-field .side-node .side-hex .hero-fig { width: 36px; height: 36px; }
+.hero-field .side-node.active { border-color: #7f8cff; background: rgba(120,132,255,.16); box-shadow: 0 0 14px rgba(110,124,255,.35); }
+.hero-field .side-node .lbl b { color: var(--ink); }
+.hero-field .side-node:not(.filled) .lbl b { color: var(--muted); font-weight: 600; }
+html.draft-active .hero-field .side-node .disc { width: 28px; height: 31px; font-size: 11px; }
+html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; height: 25px; }
+
 /* Version 3 army and item screens: the hero-select lobby's frame, colours and Lock in. */
 .picker.lobby.v3-lobby .lobby-main { overflow: hidden; }
 .v3-lobby .v3-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 12px 18px 8px; border-bottom: 1px solid var(--line); }
@@ -1427,7 +1517,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/campaign-audits/undead.js?v=20261212-audited"></script>
 <script src="data/campaign-audits/earth.js?v=20261212-audited"></script>
 <script src="data/campaign-audits/animal.js?v=20261212-audited"></script>
-<script src="data/campaign.js?v=20261213-audited-terrains"></script>
+<script src="data/campaign.js?v=20261213-lobby-look-audited"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261211c"></script>
 <script src="battle-viewer/avatars.js?v=20261211c"></script>
@@ -1445,7 +1535,7 @@ canvas.lobby-lineup.strip { display: none; }
 <script src="data/campaign-variant-expansion.js?v=20261209-motaro"></script>
 <script src="data/variant-abilities.js?v=20261203-rangers"></script>
 <script src="data/campaign-strategy.js?v=20261203-rangers"></script>
-<script src="data/after-action.js?v=20261211-battle-viewer"></script>
+<script src="data/after-action.js?v=20261212-simple-story"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
@@ -4531,7 +4621,7 @@ function renderField(sportKey, roster, o = {}) {
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
     const gr = '';
-    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig', full: true, px: 168 })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" style="left:${p.x}%;top:${p.y}%" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}${c ? `<span class="tag"><b>${p.ab}</b> <span class="nm">${esc(c.n)}</span></span>` : ''}${gr}</button>`;
   };
   const side = p => {
@@ -4539,13 +4629,14 @@ function renderField(sportKey, roster, o = {}) {
     const cls = ['side-node', c ? 'filled' : '', o.sel === p.id ? 'active' : '', o.invalidSlots?.has(p.id) ? 'invalid' : '', o.forced === p.id || (o.targets && !c) ? 'forced' : '', o.variantSlots?.has(p.id) ? 'variant-ready' : '', o.variantShakeSlot===p.id?'campaign-surge-shake':''].join(' ');
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
-    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc side-hex' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c?': '+esc(c.n):' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}<span class="lbl"><small>${esc(p.nm)}${p.id === 'mb2' ? ' · subs for libero' : p.bench ? ' · lifts the whole squad' : ''}</small><b>${c ? esc(c.n) : 'Open'}</b></span></button>`;
   };
   const sides=sp.pos.filter(p=>p.side);
-  return `<div class="field-wrap ${dense ? 'dense' : ''}" style="--team:${team}">
+  // The field wears the hero-select lobby's look in every mode: a dark stage, the drafted figures standing on it.
+  return `<div class="field-wrap hero-field ${dense ? 'dense' : ''} ${o.team === 'opp' ? 'theirs' : ''}" style="--team:${team}">
     ${o.coachFirst?`<div class="sideline h2h-coach-first">${sides.filter(p=>p.coach).map(side).join('')}</div>`:''}
-    <div class="field ${sportKey === 'hockey' ? 'light' : ''}" style="aspect-ratio:${sp.aspect};--field-ratio:${sp.aspect}">${surfaceSVG(sportKey)}${sp.pos.filter(p => !p.side).map(node).join('')}</div>
+    <div class="field" style="aspect-ratio:${sp.aspect};--field-ratio:${sp.aspect}">${surfaceSVG(sportKey)}${sp.pos.filter(p => !p.side).map(node).join('')}</div>
     <div class="sideline">${sides.filter(p=>!o.coachFirst||!p.coach).map(side).join('')}</div>
   </div>`;
 }
@@ -6303,6 +6394,8 @@ function render() {
   else main = renderH2H();
   const draftActive = (armySelection || itemSelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
+  // The Campaign overview and its draft wear the hero-select lobby's colours across the whole page.
+  document.documentElement.classList.toggle('lobby-page', !armySelection && !itemSelection && S.mode==='champ' && S.champ.campaignMode && !S.campaign.defeat && (S.campaign.status==='setup' || S.campaign.status==='draft'));
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
   const h2hScrollable = S.mode==='h2h' && S.h2h.stage==='room' && S.h2h.contest?.status==='drafting';
@@ -6582,8 +6675,11 @@ document.addEventListener('click', e => {
         S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
       }
       break;
-    case 'camp-board': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake&&!S.campaign.board)S.campaign.rotatingBoard=t.dataset.v==='1';break;
-    case 'camp-single-use': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake)S.campaign.singleUse=t.dataset.v==='1';break;
+    case 'camp-board': { const v=S.campaign,on=t.dataset.v==='1';
+      if(!campaignSettingsOpen(v)||v.rotatingBoard===on)break;
+      if(Object.keys(v.roster).length&&!window.confirm('Switch the draft board? Your challenge 1 picks will be cleared and the draft starts over.'))break;
+      campaignSetBoard(v,on);break; }
+    case 'camp-single-use': campaignSetSingleUse(S.campaign,t.dataset.v==='1');break;
     case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
     case 'camp-start': if(S.campaign.defeat){S.campaign.status='defeated';break;} if(!S.campaign.stageOrder)S.campaign.stageOrder=campaignNewOrder(S.campaign.sport); S.campaign.status = S.campaign.result ? 'results' : S.campaign.step >= 10 ? 'complete' : 'draft'; break;
     case 'camp-reset': campaignReset(); break;
