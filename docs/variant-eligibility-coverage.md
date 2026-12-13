@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 266 |
-| Forms with at least one reviewed decision | 107 |
-| Reviewed form decisions | 147 |
+| Catalog forms | 274 |
+| Forms with at least one reviewed decision | 115 |
+| Reviewed form decisions | 246 |
 | Forms with no reviewed decision (follow-up) | 159 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -79,12 +79,18 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
 | mcu:Beast → Cat-Beast | — | mortal |
+| mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
+| mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
 | mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
+| mcu:Doctor Strange → Damnation Ghost Rider | fire, healing, red | aquatic, ice, electric, tech, stealth, giants, kids, mortal |
+| mcu:Falcon → Damnation Ghost Rider | fire, healing, red | mortal, magic, psychic, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Gambit → Horseman Death | — | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
+| mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
+| mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
 | mcu:Hulk → Immortal Hulk | healing | — |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
 | mcu:Iron Man → Godbuster Iron Man | tech | — |
@@ -99,11 +105,13 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |
 | mcu:Odin → Odin in Destroyer Armor | giants | — |
+| mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
 | mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
+| mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Thor → Rune King Thor | magic | — |
 | mcu:Ultron → Infinity Ultron | tech | — |
 | mcu:Wolverine → Hellverine (Logan) | fire | — |
