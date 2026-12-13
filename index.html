@@ -1473,6 +1473,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/mcu-celestials-profiles.js"></script>
 <script src="data/mcu-xmen-profiles.js"></script>
 <script src="data/mcu-knull-profiles.js"></script>
+<script src="data/mcu-ghost-rider-profiles.js"></script>
 <script src="data/toons-profiles.js"></script>
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/starwars-profiles.js"></script>
@@ -1497,7 +1498,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
 <script src="army-beta/command.js?v=20261211-v3b"></script>
-<script src="army-beta/battle.js?v=20261211-v3h"></script>
+<script src="army-beta/battle.js?v=20261212-terrains"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
 <script src="data/item-users.js?v=20261211-v3f"></script>
 <script src="data/items.js?v=20261211-v3g"></script>
@@ -1506,13 +1507,23 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261211-dispositions"></script>
 <script src="data/campaign-disposition-notes.js?v=20261211-dispositions"></script>
-<script src="data/campaign.js?v=20261212-lobby-look"></script>
+<script src="data/campaign-audits/sword.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/dragon.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/archer.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/gunslinger.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/martial-arts.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/shapeshifter.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/royalty.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/undead.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/earth.js?v=20261212-audited"></script>
+<script src="data/campaign-audits/animal.js?v=20261212-audited"></script>
+<script src="data/campaign.js?v=20261213-lobby-look-audited"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261211c"></script>
 <script src="battle-viewer/avatars.js?v=20261211c"></script>
 <script src="battle-viewer/effects.js?v=20261211c"></script>
-<script src="battle-viewer/viewer.js?v=20261211-v3g"></script>
-<script src="battle-viewer/record.js?v=20261211-v3g"></script>
+<script src="battle-viewer/viewer.js?v=20261212-terrains"></script>
+<script src="battle-viewer/record.js?v=20261212-terrains"></script>
 <script src="battle-viewer/lobby.js?v=20261211-live"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -2162,6 +2173,7 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ["Erik Selvig","","Astrophysicist and Thor's old friend",[35,38,38,55,25,45,70,55,50,95,40,60]],
 ["Bullseye","","Assassin who never misses",[80,90,72,58,78,85,92,99,96,80,88,45]],
 ["Knull","","God of the symbiotes, the King in Black",[95,88,99,70,92,99,94,90,90,92,80,88]],
+["Ghost Rider (Johnny Blaze)","","Spirit of Vengeance with a hellfire chain",[96,88,92,62,84,97,86,88,92,68,86,62]],
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
@@ -2978,7 +2990,7 @@ const FIGHT_TAGS = {
     'Sersi': 'M', 'Sprite': 'M', 'Monica Rambeau': 'FR', 'America Chavez': 'C', 'Echo': 'C', 'Kingpin': 'C', 'Daredevil': 'C',
     'Jessica Jones': 'C', 'Luke Cage': 'C', 'Iron Fist': 'CM', 'The Punisher': 'RX', 'Deadpool': 'CRX', 'Wolverine': 'C', 'Professor X': 'M',
     'Cassandra Nova': 'M', 'Elektra': 'C', 'Miek': 'C', 'Sentry': 'FC', 'Bill Foster': 'C', 'Jean Grey': 'MF', 'Doctor Doom': 'TMF',
-    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Knull': 'FMC',
+    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM',
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
@@ -4638,10 +4650,11 @@ function armyCommanderOf(roster){const slot=SPORTS.brawl.pos.find(p=>p.coach)?.i
 // What the player can know before picking: how the army fights, what it brings to this ground, and
 // how it stands with the Commander they drafted. Words only; the numbers stay in the engine.
 function armyNotes(force,field,commander){
-  const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null;
+  const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null,kit=field&&DA_ARMY_BATTLE.kitFor?DA_ARMY_BATTLE.kitFor(force,field):null;
   const relation=commander?DA_ARMY_COMMAND.relation(force,commander.id):{kind:'neutral'};
   return [doctrine?doctrine.name+'. '+doctrine.summary:'',
     support?'Brings '+support.name+' on this ground.':'',
+    kit?kit.name+'. '+kit.summary:'',
     field&&!force.equipment.airTargets?'Cannot reach flying heroes.':'',
     relation.kind==='affinity'?commander.n+' is their own commander. They fight harder under '+commander.n+'.':
     relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':''].filter(Boolean);

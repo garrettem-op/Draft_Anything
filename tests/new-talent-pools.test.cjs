@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1352); // +100 Action Movies (PR #70), no name collisions
+  assert.equal(mashup.length,1353); // +100 Action Movies (PR #70), no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -223,7 +223,7 @@ test('Commanders may qualify through concrete team support, without personal cha
 });
 
 
-test('every roster member is evaluated by all 34 Campaign challenges with explainable outcomes',()=>{
+test('every roster member is evaluated by all 44 Campaign challenges with explainable outcomes',()=>{
   const h=harness();
   const report=h.evaluate(`(()=>{
     const characters=getCands('mashup');
@@ -242,10 +242,45 @@ test('every roster member is evaluated by all 34 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1352);
-  assert.equal(report.ruleCount,34);
+  assert.equal(report.count,1353);
+  assert.equal(report.ruleCount,44);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1352,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1353,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
+});
+
+test('Here Be Dragons is fully audited, live, and qualifies only its audited dragons',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/dragon.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'dragon')).map(c=>c.pool+':'+c.n).sort();
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='dragon');
+    return {ok,missing:campaignAuditMissing('dragon'),live:campaignAuditLive('dragon'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','dragon')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' dragons for a limit of '+r.limit);
+  for(const id of ['lotr:Smaug','games:Spyro','toons:Mushu','toons:Maleficent','games:Dovahkiin','pokemon:Dragonite','harrypotter:Norbert (Norberta)'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['toons:Po','games:Bowser','pokemon:Gyarados','lotr:Bilbo Baggins','harrypotter:Charlie Weasley'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
+
+test('The Swordsmen is fully audited, live, and keeps knives, claws and spears out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/sword.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'sword')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='sword');
+    return {ok,live:campaignAuditLive('sword'),inRotation:campaignEligibleStageIds('brawl').includes(stage)};
+  })()`);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  for(const id of ['lotr:Aragorn','starwars:Darth Vader','games:Link','toons:Mulan','dc:Wonder Woman','actionmovies:Maximus Decimus Meridius'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
+    assert.ok(!r.ok.includes(id),id);
 });
