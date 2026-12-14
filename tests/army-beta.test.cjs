@@ -80,7 +80,8 @@ test('the Reinforcement replaces the first fallen hero at once and acts before a
       const bench=teams[side].rows.find(r=>r.pos.bench&&r.cand);
       const coach=teams[side].rows.find(r=>r.pos.coach&&r.cand);
       const heroes=new Map(teams[side].rows.filter(r=>r.cand&&!r.pos.bench&&!r.pos.coach).map(r=>[r.cand.id,r.pos.id]));
-      const firstKo=events.findIndex(e=>(e.type==='hit'&&e.ko&&e.side===1-side&&heroes.has(e.target))||(e.type==='rebound'&&e.ko&&e.side===1-side&&heroes.has(e.target)));
+      // A mind-controlled teammate's friendly-fire KO counts too (Cassandra Nova; surfaced by the 2026-12-14 roster adds).
+      const firstKo=events.findIndex(e=>(e.type==='hit'||e.type==='rebound')&&e.ko&&heroes.has(e.target)&&(e.side===1-side||(e.friendlyFire&&e.side===side)));
       const at=events.findIndex(e=>e.type==='reinforce'&&e.side===side);
       if(firstKo<0){assert.equal(at,-1);continue;}
       if(!bench){assert.equal(at,-1);continue;}

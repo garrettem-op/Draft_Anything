@@ -1502,6 +1502,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/mcu-top45-profiles.js"></script>
 <script src="data/roster-december-profiles.js"></script>
 <script src="data/toons-profiles.js"></script>
+<script src="data/toons-top45-profiles.js"></script>
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/starwars-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
@@ -2218,7 +2219,7 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
-POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '134 animated legends, from Looney Tunes to Disney classics', entries: [
+POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '152 animated legends, from Looney Tunes to Disney classics', entries: [
 ["Bugs Bunny","🐰","Wisecracking trickster",[90,97,50,35,88,84,95,88,96,97,97,82]],
 ["Daffy Duck","🦆","Perpetually despicable",[74,85,40,30,70,95,66,60,72,52,24,40]],
 ["Road Runner","💨","Beep beep",[99,98,30,30,80,99,40,40,98,72,90,40]],
@@ -2353,6 +2354,24 @@ POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '134 an
 ["Bob Belcher","🍔","Burger chef",[44,50,50,54,40,87,97,60,60,78,74,74]],
 ["Rick Sanchez","","Smartest man in the universe",[99,85,85,56,99,78,99,99,92,99,66,30]],
 ["Morty","","Aw geez",[66,66,36,44,50,69,50,50,67,64,45,30]],
+["Twilight Sparkle","","Alicorn princess of friendship and master of magic",[80,72,40,40,70,70,92,90,82,95,88,92]],
+["Rainbow Dash","","Fastest flier in Equestria, Element of Loyalty",[99,92,60,38,85,80,70,72,92,62,90,70]],
+["Pinkie Pie","","Party pony who bends cartoon physics",[85,92,55,38,92,90,72,70,85,60,80,70]],
+["Flame Princess","","Fire elemental ruler of the Fire Kingdom",[80,80,60,48,80,80,72,82,84,62,74,70]],
+["Megamind","","Blue alien supervillain genius turned hero",[60,62,40,46,50,60,84,80,72,99,80,85]],
+["Ice King","","Crown-powered ice wizard of the Ice Kingdom",[65,55,40,52,60,75,70,78,60,45,50,40]],
+["Light Fury","","White dragon who vanishes behind her own plasma",[97,95,70,75,90,82,80,88,95,70,80,60]],
+["Dragon (Shrek)","","Fire-breathing dragon who guarded Fiona's castle",[80,60,95,95,80,95,60,80,70,55,72,50]],
+["Shere Khan","","Man-hating tiger of The Jungle Book",[85,85,85,75,85,85,78,60,85,82,70,70]],
+["Princess Bubblegum","","Candy Kingdom scientist and monarch",[60,62,55,48,60,80,85,82,70,99,85,95]],
+["Manny (Ice Age)","","Woolly mammoth leader of the herd",[50,40,95,95,40,90,55,50,55,70,80,85]],
+["The Mask","","Stanley Ipkiss transformed by Loki's mask into a living cartoon",[95,99,80,55,95,99,90,90,99,80,85,60]],
+["White Diamond","","Supreme ruler of the Gem empire",[75,60,99,99,70,99,85,95,85,96,90,99]],
+["Pink Diamond","","Youngest Diamond, secretly Rose Quartz",[78,75,90,85,78,90,80,78,80,85,85,90]],
+["Lapis Lazuli","","Water-controlling Gem with water wings",[85,80,70,50,80,85,80,85,82,75,80,55]],
+["Amethyst","","Shapeshifting Crystal Gem with a whip",[78,85,80,45,82,85,82,80,82,55,75,45]],
+["The Iron Giant","","Giant alien robot who chose to be Superman",[70,50,99,99,70,99,60,85,70,60,95,60]],
+["Captain Planet","","Eco-hero summoned by the Planeteers' rings",[95,85,95,62,95,95,80,85,90,75,90,85]],
 ]};
 
 // The Muppets: The Muppet Show and films, Muppets Tonight, Sesame Street, Fraggle Rock, Emmet Otter.
@@ -3035,6 +3054,7 @@ const FIGHT_TAGS = {
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
+    'Twilight Sparkle': 'MF', 'Rainbow Dash': 'F', 'Pinkie Pie': 'C', 'Flame Princess': 'MF', 'Megamind': 'TR', 'Ice King': 'MF', 'Light Fury': 'FR', 'Dragon (Shrek)': 'FR', 'Shere Khan': 'C', 'Princess Bubblegum': 'TM', 'Manny (Ice Age)': 'C', 'The Mask': 'MC', 'White Diamond': 'MR', 'Pink Diamond': 'M', 'Lapis Lazuli': 'MF', 'Amethyst': 'C', 'The Iron Giant': 'FRT', 'Captain Planet': 'FM',
     'Bugs Bunny': 'XC', 'Wile E. Coyote': 'XT', 'Tasmanian Devil': 'C', 'Tweety': 'F', 'Yosemite Sam': 'RX', 'Marvin the Martian': 'RXT',
     'Elmer Fudd': 'R', 'Mickey Mouse': 'M', 'Hercules': 'C', 'Mulan': 'CX', 'Simba': 'C', 'Baloo': 'C', 'Tarzan': 'C', 'Maui': 'MCF',
     'Elsa': 'MR', 'Stitch': 'RTC', 'Buzz Lightyear': 'RF', 'Mr. Incredible': 'C', 'Elastigirl': 'C', 'Violet': 'M', 'Frozone': 'R',

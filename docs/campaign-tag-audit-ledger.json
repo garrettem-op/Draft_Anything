@@ -911,13 +911,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1282,
+    "characters": 1300,
     "forms": 299,
-    "abilityGranted": 1479,
-    "abilityMissing": 13905,
-    "traitGranted": 693,
+    "abilityGranted": 1518,
+    "abilityMissing": 14082,
+    "traitGranted": 705,
     "traitRejected": 11,
-    "traitUnreviewed": 4424,
+    "traitUnreviewed": 4484,
     "formTagsPending": 4784
   },
   "byPool": {
@@ -17017,6 +17017,658 @@
             "decision": "yes",
             "basis": "built-in-campaign-traits",
             "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Twilight Sparkle": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "teleport"
+          ],
+          "notGranted": [
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Rainbow Dash": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Pinkie Pie": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Flame Princess": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "fire"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Megamind": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Ice King": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "ice",
+            "electric"
+          ],
+          "notGranted": [
+            "psychic",
+            "aquatic",
+            "fire",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Light Fury": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "fire",
+            "stealth"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dragon (Shrek)": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "fire",
+            "giants"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Shere Khan": {
+        "abilities": {
+          "granted": [
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Princess Bubblegum": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Manny (Ice Age)": {
+        "abilities": {
+          "granted": [
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Mask": {
+        "abilities": {
+          "granted": [
+            "magic",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "White Diamond": {
+        "abilities": {
+          "granted": [
+            "psychic",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Pink Diamond": {
+        "abilities": {
+          "granted": [
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Lapis Lazuli": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "aquatic"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Amethyst": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Iron Giant": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Captain Planet": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "aquatic",
+            "fire"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
           },
           "mortal": {
             "decision": "needs-individual-review"

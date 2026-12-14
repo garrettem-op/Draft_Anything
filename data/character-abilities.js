@@ -4465,9 +4465,550 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_TOONS45 = {
+  "toons:Twilight Sparkle": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "As an alicorn since Magical Mystery Cure she flies on her own wings, and flew against Tirek in Twilight's Kingdom (My Little Pony Wiki).",
+      "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "The most powerful unicorn spellcaster in Equestria and the Element of Magic, casting levitation, shields and transformation spells (Wikipedia).",
+      "source": "https://en.wikipedia.org/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Her teleportation spell blinks her across rooms and towns, a signature spell from the first season on (My Little Pony Wiki).",
+      "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Rainbow Dash": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A pegasus who flies at supersonic speed and broke the sound barrier with a Sonic Rainboom (Sonic Rainboom, S1E16).",
+      "source": "https://en.wikipedia.org/wiki/Rainbow_Dash",
+      "continuity": "Rainbow Dash in My Little Pony: Friendship Is Magic (2010-2019), its film and IDW comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Flame Princess": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies by propelling herself on her own flames in her fights across Ooo (Adventure Time Wiki: Flame Princess).",
+      "source": "https://adventuretime.fandom.com/wiki/Flame_Princess",
+      "continuity": "Flame Princess (Phoebe) in Adventure Time (2010-2018) and its continuations",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "A fire elemental whose body is living flame and who throws fireballs; she burned through the Ice Kingdom in Incendium (Adventure Time Wiki).",
+      "source": "https://adventuretime.fandom.com/wiki/Flame_Princess",
+      "continuity": "Flame Princess (Phoebe) in Adventure Time (2010-2018) and its continuations",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Megamind": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He fights with his own inventions: the de-gun, brainbots, a holographic disguise watch and an invisible car (Megamind, 2010).",
+      "source": "https://en.wikipedia.org/wiki/Megamind",
+      "continuity": "Megamind in Megamind (2010), Megamind: The Button of Doom (2011) and Megamind vs. the Doom Syndicate (2024)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "His holographic watch disguised him as Bernard and as Metro Man, fooling Roxanne and the city (Megamind, 2010).",
+      "source": "https://en.wikipedia.org/wiki/Megamind",
+      "continuity": "Megamind in Megamind (2010), Megamind: The Button of Doom (2011) and Megamind vs. the Doom Syndicate (2024)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Ice King": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He flies by flapping his beard in many episodes (Adventure Time Wiki: Ice King).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His power comes from a magic crown, an enchanted artifact, and he casts ice spells with it (Wikipedia: Ice King).",
+      "source": "https://en.wikipedia.org/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He throws ice bolts and builds ice constructs with the crown's magic (Adventure Time Wiki: Ice King).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Besides ice, he shoots lightning from his hands with the crown's power in several episodes (Adventure Time Wiki: Ice King, abilities).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Light Fury": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A Fury-class dragon who flies at great speed, out-flying Toothless in The Hidden World (HTTYD Wiki).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She fires plasma blasts, the Fury species' fire, to attack and to cloak herself (HTTYD Wiki: Light Fury).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "She turns invisible by heating her scales in her own plasma blast and stalks Toothless unseen (The Hidden World, HTTYD Wiki).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Dragon (Shrek)": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies with Shrek and Donkey on her back to crash Fiona's wedding (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She breathes fire to guard Fiona's castle and chase Shrek and Donkey (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A huge dragon who swallows Farquaad whole and carries Shrek and Donkey on her back (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Shere Khan": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He stalks his prey silently through the grass before pouncing, as when he hunts Mowgli (Disney Wiki: Shere Khan).",
+      "source": "https://disney.fandom.com/wiki/Shere_Khan",
+      "continuity": "Shere Khan in Disney's The Jungle Book (1967), The Jungle Book 2 (2003) and TaleSpin (1990-1991)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Princess Bubblegum": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "The Candy Kingdom's chief scientist, she builds robots, the Gumball Guardians and weapons (Adventure Time Wiki).",
+      "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum",
+      "continuity": "Princess Bonnibel Bubblegum in Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Her gum body regenerates, and she rebuilt herself after losing much of her mass (Adventure Time Wiki: Princess Bubblegum).",
+      "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum",
+      "continuity": "Princess Bonnibel Bubblegum in Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Manny (Ice Age)": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A woolly mammoth well over eight feet tall who towers over Sid and Diego (Ice Age Wiki: Manny).",
+      "source": "https://iceage.fandom.com/wiki/Manny",
+      "continuity": "Manny in the Ice Age films (2002-2016) and The Ice Age Adventures of Buck Wild (2022)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:The Mask": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His powers come from the Mask of Loki, a magical artifact of the Norse trickster god (The Mask franchise, Wikipedia).",
+      "source": "https://en.wikipedia.org/wiki/The_Mask_(franchise)",
+      "continuity": "The Mask (Stanley Ipkiss) in The Mask: Animated Series (1995-1997), continuing the 1994 film, and the Dark Horse Mask comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "He recovers instantly from being flattened, shot or blown up, with cartoon invulnerability (The Mask: Animated Series).",
+      "source": "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series",
+      "continuity": "The Mask (Stanley Ipkiss) in The Mask: Animated Series (1995-1997), continuing the 1994 film, and the Dark Horse Mask comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:White Diamond": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "She drains a Gem's color with a ray from her eyes and controls it so it mimics her moves and speech (Change Your Mind; Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "She can reverse the corruption of Gems, healing them alongside the other Diamonds (Steven Universe Wiki: White Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "The tallest of the Diamonds, towering over ordinary Gems many times their size (Steven Universe Wiki: White Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Pink Diamond": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She hid her identity for thousands of years as Rose Quartz, posing as a Quartz soldier even to most Crystal Gems (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Her tears heal injuries, which Pearl says she used even in Diamond form (Steven Universe Wiki: Pink Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Smaller than the other Diamonds, she still towered over standard Gems in her Diamond form (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Lapis Lazuli": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies on wings made of water and carried Steven through the sky (Steven Universe Wiki: Lapis Lazuli).",
+      "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli",
+      "continuity": "Lapis Lazuli in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "She controls water at will, raised the entire ocean and held Jasper at the bottom of the sea as Malachite (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli",
+      "continuity": "Lapis Lazuli in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:The Iron Giant": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies on rocket jets from his feet and flew up to intercept the nuclear missile (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "He is an alien war robot with built-in ray weapons and rocket flight (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His scattered parts find each other and reassemble him after the explosion (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A robot about 50 feet tall (The Iron Giant, 1999) (The Iron Giant, The Iron Giant (1999)).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Captain Planet": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He flies at great speed to every disaster (Captain Planet and the Planeteers).",
+      "source": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "He commands water among the combined powers of the five rings and fights in the sea (Captain Planet Wiki).",
+      "source": "https://captainplanet.fandom.com/wiki/Captain_Planet",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He wields the fire ring's power and turns into the elements, fire included (Captain Planet Wiki).",
+      "source": "https://captainplanet.fandom.com/wiki/Captain_Planet",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -5052,6 +5593,24 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bob Belcher": [],
     "Rick Sanchez": ["flight", "pilot", "tech", "gadgets", "inventor", "teleport", "portals", "teleports-others"],
     "Morty": ["teleport", "portals"],
+    "Twilight Sparkle": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
+    "Rainbow Dash": ["flight", "natural-flight"],
+    "Pinkie Pie": [],
+    "Flame Princess": ["flight", "natural-flight", "fire", "fire-control"],
+    "Megamind": ["tech", "inventor", "stealth", "infiltration"],
+    "Ice King": ["flight", "natural-flight", "magic", "magic-item", "ice", "ice-control", "electric", "electric-control"],
+    "Light Fury": ["flight", "natural-flight", "fire", "fire-control", "stealth", "invisibility"],
+    "Dragon (Shrek)": ["flight", "natural-flight", "fire", "fire-control", "giants", "giant-sized"],
+    "Shere Khan": ["stealth", "infiltration"],
+    "Princess Bubblegum": ["tech", "inventor", "healing", "self-regeneration"],
+    "Manny (Ice Age)": ["giants", "giant-sized"],
+    "The Mask": ["magic", "magic-item", "healing", "self-regeneration"],
+    "White Diamond": ["psychic", "mind-control", "healing", "heals-others", "giants", "giant-sized"],
+    "Pink Diamond": ["stealth", "infiltration", "healing", "heals-others", "giants", "giant-sized"],
+    "Lapis Lazuli": ["flight", "natural-flight", "aquatic", "water-control"],
+    "Amethyst": [],
+    "The Iron Giant": ["flight", "powered-flight", "tech", "robot-or-ai", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Captain Planet": ["flight", "natural-flight", "aquatic", "water-control", "fire", "fire-control"],
   }),
   muppets: Object.freeze({
     "Kermit the Frog": [],

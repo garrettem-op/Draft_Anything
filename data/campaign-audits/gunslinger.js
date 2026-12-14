@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "As the Red Hulk he fights with fists and heat rather than firearms."],
  "mcu:Mephisto": ["no", "He uses no firearms."],
  "mcu:Colossus": ["no", "He uses no firearms."],
- "mcu:Miles Morales": ["no", "He uses web-shooters and venom strikes, not firearms."]
+ "mcu:Miles Morales": ["no", "He uses web-shooters and venom strikes, not firearms."],
+ "toons:Twilight Sparkle": ["no", "Never fires a gun in a fight."],
+ "toons:Rainbow Dash": ["no", "Never fires a gun in a fight."],
+ "toons:Pinkie Pie": ["no", "Never fires a gun in a fight."],
+ "toons:Flame Princess": ["no", "Never fires a gun in a fight."],
+ "toons:Megamind": ["yes", "His signature weapon is the de-gun, a ray gun he fires in Megamind (2010).", "https://en.wikipedia.org/wiki/Megamind"],
+ "toons:Ice King": ["no", "Never fires a gun in a fight."],
+ "toons:Light Fury": ["no", "Never fires a gun in a fight."],
+ "toons:Dragon (Shrek)": ["no", "Never fires a gun in a fight."],
+ "toons:Shere Khan": ["no", "Never fires a gun in a fight."],
+ "toons:Princess Bubblegum": ["no", "Never fires a gun in a fight."],
+ "toons:Manny (Ice Age)": ["no", "Never fires a gun in a fight."],
+ "toons:The Mask": ["yes", "He pulls Tommy guns and other firearms from his pockets and fires them in The Mask: Animated Series.", "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series"],
+ "toons:White Diamond": ["no", "Never fires a gun in a fight."],
+ "toons:Pink Diamond": ["no", "Never fires a gun in a fight."],
+ "toons:Lapis Lazuli": ["no", "Never fires a gun in a fight."],
+ "toons:Amethyst": ["no", "Never fires a gun in a fight."],
+ "toons:The Iron Giant": ["no", "Never fires a gun in a fight."],
+ "toons:Captain Planet": ["no", "Never fires a gun in a fight."]
 };
 })(typeof window!=='undefined'?window:globalThis);

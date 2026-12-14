@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "He never uses a bow."],
  "mcu:Mephisto": ["no", "He never uses a bow."],
  "mcu:Colossus": ["no", "He never uses a bow."],
- "mcu:Miles Morales": ["no", "He never uses a bow."]
+ "mcu:Miles Morales": ["no", "He never uses a bow."],
+ "toons:Twilight Sparkle": ["no", "Never fights with a bow."],
+ "toons:Rainbow Dash": ["no", "Never fights with a bow."],
+ "toons:Pinkie Pie": ["no", "Never fights with a bow."],
+ "toons:Flame Princess": ["no", "Never fights with a bow."],
+ "toons:Megamind": ["no", "Never fights with a bow."],
+ "toons:Ice King": ["no", "Never fights with a bow."],
+ "toons:Light Fury": ["no", "Never fights with a bow."],
+ "toons:Dragon (Shrek)": ["no", "Never fights with a bow."],
+ "toons:Shere Khan": ["no", "Never fights with a bow."],
+ "toons:Princess Bubblegum": ["no", "Never fights with a bow."],
+ "toons:Manny (Ice Age)": ["no", "Never fights with a bow."],
+ "toons:The Mask": ["no", "Never fights with a bow."],
+ "toons:White Diamond": ["no", "Never fights with a bow."],
+ "toons:Pink Diamond": ["no", "Never fights with a bow."],
+ "toons:Lapis Lazuli": ["no", "Never fights with a bow."],
+ "toons:Amethyst": ["no", "Never fights with a bow."],
+ "toons:The Iron Giant": ["no", "Never fights with a bow."],
+ "toons:Captain Planet": ["no", "Never fights with a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1691,6 +1691,24 @@
  "mcu:Red Hulk": ["no", "He is a gamma-mutated human, not a dragon."],
  "mcu:Mephisto": ["no", "He is a demon, not a dragon."],
  "mcu:Colossus": ["no", "A human mutant, not a dragon."],
- "mcu:Miles Morales": ["no", "A human teenager, not a dragon."]
+ "mcu:Miles Morales": ["no", "A human teenager, not a dragon."],
+ "toons:Twilight Sparkle": ["no", "Not a dragon in any depiction."],
+ "toons:Rainbow Dash": ["no", "Not a dragon in any depiction."],
+ "toons:Pinkie Pie": ["no", "Not a dragon in any depiction."],
+ "toons:Flame Princess": ["no", "Not a dragon in any depiction."],
+ "toons:Megamind": ["no", "Not a dragon in any depiction."],
+ "toons:Ice King": ["no", "Not a dragon in any depiction."],
+ "toons:Light Fury": ["yes", "She is a dragon of the Fury species in How to Train Your Dragon: The Hidden World (2019).", "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"],
+ "toons:Dragon (Shrek)": ["yes", "She is a fire-breathing dragon who guarded Fiona's tower in Shrek (2001).", "https://en.wikipedia.org/wiki/Dragon_(Shrek)"],
+ "toons:Shere Khan": ["no", "Not a dragon in any depiction."],
+ "toons:Princess Bubblegum": ["no", "Not a dragon in any depiction."],
+ "toons:Manny (Ice Age)": ["no", "Not a dragon in any depiction."],
+ "toons:The Mask": ["no", "Not a dragon in any depiction."],
+ "toons:White Diamond": ["no", "Not a dragon in any depiction."],
+ "toons:Pink Diamond": ["no", "Not a dragon in any depiction."],
+ "toons:Lapis Lazuli": ["no", "Not a dragon in any depiction."],
+ "toons:Amethyst": ["no", "Not a dragon in any depiction."],
+ "toons:The Iron Giant": ["no", "Not a dragon in any depiction."],
+ "toons:Captain Planet": ["no", "Not a dragon in any depiction."]
 };
 })(typeof window!=='undefined'?window:globalThis);

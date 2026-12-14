@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "A living man who has never died and returned."],
  "mcu:Mephisto": ["no", "A demon, never a dead person brought back."],
  "mcu:Colossus": ["no", "He died of the Legacy cure but was returned alive."],
- "mcu:Miles Morales": ["no", "Turned into a vampire in Blood Hunt (2024) but cured, so he is counted as living."]
+ "mcu:Miles Morales": ["no", "Turned into a vampire in Blood Hunt (2024) but cured, so he is counted as living."],
+ "toons:Twilight Sparkle": ["no", "A living pony princess."],
+ "toons:Rainbow Dash": ["no", "A living being, never brought back from death."],
+ "toons:Pinkie Pie": ["no", "A living being, never brought back from death."],
+ "toons:Flame Princess": ["no", "A living being, never brought back from death."],
+ "toons:Megamind": ["no", "A living being, never brought back from death."],
+ "toons:Ice King": ["no", "A living being, never brought back from death."],
+ "toons:Light Fury": ["no", "A living being, never brought back from death."],
+ "toons:Dragon (Shrek)": ["no", "A living being, never brought back from death."],
+ "toons:Shere Khan": ["no", "A living being, never brought back from death."],
+ "toons:Princess Bubblegum": ["no", "A living being, never brought back from death."],
+ "toons:Manny (Ice Age)": ["no", "A living being, never brought back from death."],
+ "toons:The Mask": ["no", "A living being, never brought back from death."],
+ "toons:White Diamond": ["no", "A living being, never brought back from death."],
+ "toons:Pink Diamond": ["no", "A living being, never brought back from death."],
+ "toons:Lapis Lazuli": ["no", "A living being, never brought back from death."],
+ "toons:Amethyst": ["no", "A living being, never brought back from death."],
+ "toons:The Iron Giant": ["no", "A living being, never brought back from death."],
+ "toons:Captain Planet": ["no", "A living being, never brought back from death."]
 };
 })(typeof window!=='undefined'?window:globalThis);

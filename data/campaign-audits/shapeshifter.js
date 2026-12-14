@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "He changes only between Ross and his fixed Red Hulk body."],
  "mcu:Mephisto": ["yes", "His listed powers include shapeshifting; he posed as Satan to create Ghost Rider (Marvel Spotlight #5, Wikipedia: Mephisto).", "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"],
  "mcu:Colossus": ["no", "He changes only between flesh and his fixed steel form."],
- "mcu:Miles Morales": ["no", "His camouflage changes his color, not his shape."]
+ "mcu:Miles Morales": ["no", "His camouflage changes his color, not his shape."],
+ "toons:Twilight Sparkle": ["no", "Keeps one fixed shape and form."],
+ "toons:Rainbow Dash": ["no", "Keeps one fixed shape and form."],
+ "toons:Pinkie Pie": ["no", "Keeps one fixed shape and form."],
+ "toons:Flame Princess": ["no", "Keeps one fixed shape and form."],
+ "toons:Megamind": ["no", "His disguises are holograms, not a change of shape."],
+ "toons:Ice King": ["no", "Keeps one fixed shape and form."],
+ "toons:Light Fury": ["no", "Keeps one fixed shape and form."],
+ "toons:Dragon (Shrek)": ["no", "Keeps one fixed shape and form."],
+ "toons:Shere Khan": ["no", "Keeps one fixed shape and form."],
+ "toons:Princess Bubblegum": ["yes", "Her gum body can stretch and reshape, as shown in Adventure Time (Adventure Time Wiki: Princess Bubblegum).", "https://adventuretime.fandom.com/wiki/Princess_Bubblegum"],
+ "toons:Manny (Ice Age)": ["no", "Keeps one fixed shape and form."],
+ "toons:The Mask": ["yes", "He reshapes his body at will, turning into objects and characters (The Mask: Animated Series, Wikipedia).", "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series"],
+ "toons:White Diamond": ["no", "Keeps one fixed shape and form."],
+ "toons:Pink Diamond": ["yes", "She shapeshifted into Rose Quartz by rotating her gemstone, a disguise she kept for millennia (Steven Universe Wiki).", "https://steven-universe.fandom.com/wiki/Pink_Diamond"],
+ "toons:Lapis Lazuli": ["no", "Keeps one fixed shape and form."],
+ "toons:Amethyst": ["yes", "The best shapeshifter of the Crystal Gems, she becomes the Purple Puma and many animals (Steven Universe Wiki: Amethyst).", "https://steven-universe.fandom.com/wiki/Amethyst"],
+ "toons:The Iron Giant": ["no", "Keeps one fixed shape and form."],
+ "toons:Captain Planet": ["no", "Keeps one fixed shape and form."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -43,6 +43,7 @@
   "index.html": "f50a523101dcd4224749bc19a2a25b4a0a14703986a4955c5a9bf4a08605e640"
  },
  "diverged": {
+  "data/toon-force.js": "ToonForce profiles for The Mask and Pinkie Pie, added with the Toons batch of the top-45 characters on 2026-12-14 (GMAN request).",
   "data/games-profiles.js": "Character Guides for the eight Street Fighter characters added on 2026-12-08 (owner request).",
   "data/phase1-form-identity.cjs": "Form identity entries for the Ken, Akuma, Cammy and Sakura Street Fighter forms added 2026-12-08.",
   "data/after-action.js": "Battle report states Version 2 research proficiency and documented weaknesses (#695).",
