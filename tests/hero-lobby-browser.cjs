@@ -122,9 +122,8 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
 
    // Campaign: an exit at the top of the draft, the same grid, and the battle plays in the viewer.
    await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign.sport='brawl';S.campaign.stageOrder=campaignNewOrder('brawl');S.campaign.status='draft';S.campaign.roster={};render();});
-   // A fresh challenge opens straight into the hero-select screen; closing it shows the field and the exit.
-   await page.locator('.picker.open.lobby #camp-plist.hero-grid .cand').first().waitFor();
-   await page.locator('[data-act="camp-close"]').first().click();
+   // The Draft Board and exit are available before opening any slot.
+   assert.equal(await page.locator('#camp-plist').count(),0,name+': Campaign starts on the board');
    const exit=page.locator('.camp-exit-row [data-act="camp-setup"]');
    await exit.waitFor();
    const exitBox=await exit.boundingBox(),progress=await page.locator('.camp-exit-row + *').boundingBox();

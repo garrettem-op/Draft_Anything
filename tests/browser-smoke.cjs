@@ -197,6 +197,10 @@ const server=http.createServer((req,res)=>{
   assert.ok(styles.poor.pts<-.15&&styles.poor.match==='Poor fit','Expected mismatched roster to be penalized');
   await page.locator('button[data-act="c-kind"][data-v="campaign"]').click();
   await page.locator('button[data-act="camp-start"]').click();
+  const firstChallenge=await page.evaluate(()=>campaignStage().name);
+  await page.getByRole('heading',{name:firstChallenge,exact:true}).waitFor();
+  assert.equal(await page.locator('#camp-plist').count(),0,'A new Campaign must show its board before the picker');
+  assert.equal(await page.evaluate(()=>window.scrollY),0,'The draft must open at the challenge rules');
   // Opening a candidate picker must preserve page scroll and must not enable a stale
   // fixed-viewport mode left over from other Championship drafts.
   const opening=await page.evaluate(()=>{
@@ -718,6 +722,23 @@ const server=http.createServer((req,res)=>{
   assert.ok(Math.abs(optionC.sum-1)<1e-12&&optionC.mirrored,'Option C probabilities must be complementary and side-symmetric');
   assert.ok(optionC.reconciled,'Option C effect ledger must reconcile to the Version 1 rating');
   console.log('Option C shadow evaluator: browser parity OK ('+optionC.recorded+' games observed, status '+optionC.status+').');
+  // A completed-round fixture drives the same Next challenge button used after a win.
+  await page.evaluate(()=>{
+    S.mode='champ';
+    S.champ.campaignMode=true;
+    S.campaign={...campaignDefault(),status:'results',stageOrder:[0,1,2,3,4,5,6,7,8,9],
+      result:{win:true,ourPoints:100,theirPoints:90,ids:['nba:fixture-player'],cpuIds:['nba:fixture-rival']}};
+    render();
+  });
+  await page.getByRole('button',{name:'Next challenge',exact:true}).click();
+  assert.equal(await page.evaluate(()=>S.campaign.step),1);
+  const nextChallenge=await page.evaluate(()=>campaignStage().name);
+  await page.getByRole('heading',{name:nextChallenge,exact:true}).waitFor();
+  assert.equal(await page.locator('#camp-plist').count(),0,'Next challenge must show its board before the picker');
+  await page.locator('.field button[data-act="slot"]:not([disabled])').first().click();
+  await page.locator('#camp-plist .cand').first().waitFor();
+  await page.getByRole('button',{name:'Done',exact:true}).click();
+  assert.equal(await page.locator('#camp-plist').count(),0,'Done must return to the board even before the first pick');
   assert.equal(errors.length,0,'Browser JS errors: '+errors.join('; '));
   process.stdout.write('Browser gameplay smoke test passed: mobile campaign draft, A-Z, info scroll, simulated result.\\n');
  } finally {
