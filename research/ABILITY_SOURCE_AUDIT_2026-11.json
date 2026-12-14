@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "af9dc7c8de5293483a77cb6ce62e61c320c0e702fdea876723c1f32ce15f3d7e",
- "grants": 1532,
+ "indexDigest": "b6e64d28f05c9a782fb5cd88d84f95b8757d1721f3a194297760e054ae15e3ed",
+ "grants": 1533,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1109,
+  "credible": 1110,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 296,
+  "review": 297,
   "automated": 949,
   "none": 263
  },
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 8,
    "corroborated": 10,
-   "credible": 85,
+   "credible": 86,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 25
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 94,
+   "credible": 95,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -216,7 +216,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 839,
+  "credible": 840,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -224,7 +224,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 256,
-  "community\t*.fandom.com": 608,
+  "community\t*.fandom.com": 609,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 8,
   "community\tvimeo.com": 1,
@@ -4964,6 +4964,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)"
+  },
+  {
+   "id": "toons:Aladdin",
+   "pool": "toons",
+   "character": "Aladdin",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://movies.fandom.com/wiki/Aladdin_(1992)/Transcript"
   },
   {
    "id": "toons:Genie",

@@ -2399,6 +2399,7 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
    owned item, a stolen item, a wish-granted form or a self-transformation (docs/disney-additions.md). */
 const CHARACTER_ABILITY_RECORDS_DISNEY = {
   "toons:Aladdin": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Aladdin slips through the throne-room window with Abu while Jasmine distracts Jafar, then moves toward the lamp before Jafar notices him.", "scene": "Aladdin (1992): the throne-room infiltration during the climax", "source": "https://movies.fandom.com/wiki/Aladdin_(1992)/Transcript", "continuity": "Disney's Aladdin (1992)", "limitation": "Jasmine provides the distraction; Jafar eventually spots Aladdin in the reflection of her crown.", "verification": "credible", "audit": "2026-12"},
     {"tag": "flight", "tags": ["mount"], "kind": "mount", "feat": "Rides the Magic Carpet out of the collapsing, lava-filled Cave of Wonders, flies Jasmine around the world, and after Jafar exiles him to a frozen wasteland rides it back to Agrabah to fight Jafar for the lamp.", "source": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)", "scene": "Aladdin (1992): the Cave of Wonders escape; the 'A Whole New World' flight; the return from the frozen wasteland.", "continuity": "Disney's Aladdin (1992)", "limitation": "Needs Carpet; no flight of his own", "verification": "credible", "audit": "2026-11-disney"},
   ],
   "toons:Genie": [
@@ -5688,7 +5689,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Maui": ["flight", "natural-flight", "magic", "magic-item"],
     "Elsa": ["magic", "spellcaster", "ice", "ice-control"],
     "Stitch": ["flight", "pilot", "tech", "gadgets"],
-    "Aladdin": ["flight", "mount"],
+    "Aladdin": ["flight", "mount", "stealth", "infiltration"],
     "Jasmine": [],
     "Genie": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "giants", "size-change"],
     "Jafar": ["magic", "spellcaster", "magic-item", "psychic", "mind-control", "fire", "fire-control", "giants", "size-change"],
@@ -6675,6 +6676,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
 // Source-linked records for Action Movies, which is not yet in the legacy generated audit index.
 // This narrow supplemental grant must not imply that the entire pool has been audited.
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
+  'actionmovies:The Professor': Object.freeze([Object.freeze({"tag": "stealth", "tags": [], "kind": "field concealment", "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.", "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation", "source": "https://www.filmsite.org/series-bourne.html", "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative", "audit": "2026-12"})]),
+  'actionmovies:Jason Bourne': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.", "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office", "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80", "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)", "audit": "2026-12"})]),
   'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
   'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
   'actionmovies:Dutch Schaefer': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "thermal camouflage", "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.", "scene": "Predator (1987): the mud-camouflage ambush", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Mud only hides his heat signature from thermal vision", "audit": "2026-12"})]),
@@ -6706,7 +6709,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'catalog.afi.com':'editorial', 'gamesradar.com':'editorial',
+  'catalog.afi.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',

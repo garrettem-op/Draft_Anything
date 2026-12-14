@@ -913,8 +913,8 @@
   "totals": {
     "characters": 1308,
     "forms": 299,
-    "abilityGranted": 1532,
-    "abilityMissing": 14164,
+    "abilityGranted": 1533,
+    "abilityMissing": 14163,
     "traitGranted": 709,
     "traitRejected": 11,
     "traitUnreviewed": 4512,
@@ -13307,7 +13307,8 @@
       "Aladdin": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -13317,7 +13318,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"

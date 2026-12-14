@@ -117,7 +117,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18267 -> 18266 the same day: verified Odin in Destroyer Armor for Shock Troopers.
  // 18266 -> 18262 on 2026-12-13: Arcane Assembly resolved the two base grants, a derived DC classification and the Void form ruling.
  // 18262 -> 18260 the same day: verified Apocalypse and the Kuurth form for Giant Problems.
- assert.equal(load().summary.needsReview,18260);
+ // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
+ assert.equal(load().summary.needsReview,18259);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
