@@ -17,7 +17,7 @@ test('every reviewed DC character matches the review table, with a reason and a 
   vm.runInContext(read('data/new-pool-core.js'), cx);
   vm.runInContext(read('data/pools-dc.js'), cx);
   const entries = cx.window.DA_ADDED_POOLS.dc.entries;
-  assert.equal(entries.length, 104);
+  assert.equal(entries.length, 105);
   const a = (n) => { const e = entries.find((x) => x[0] === n); assert.ok(e, 'no DC character ' + n); return e[3]; };
   const rows = [...read('docs/dc-attribute-review.md').matchAll(/^\| ([^|]+) \| `([^`]+)` \| ([^|]+) \| (https:\/\/\S+) \|$/gm)];
   assert.ok(rows.length >= 75, 'expected the full review table, got ' + rows.length);

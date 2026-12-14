@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "e23a35c88ad57b4bda7ebbd8d91c3dc67a16889fa001bed9db3fdfbf852423a3",
- "grants": 1408,
+ "indexDigest": "e2f5b239e65d1715576856db2fbc93d7f3ce2c79cb1d571a4db1308dc2d915a7",
+ "grants": 1428,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 985,
+  "credible": 1005,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 172,
+  "review": 192,
   "automated": 949,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 127,
+   "credible": 142,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -77,7 +77,7 @@
   "dc": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 65,
+   "credible": 69,
    "needs-review": 70,
    "investigate": 0,
    "unsourced": 0
@@ -97,13 +97,21 @@
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 0
+  },
+  "actionmovies": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 1,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
   }
  },
  "byTag": {
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 132,
+   "credible": 137,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +119,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 147,
+   "credible": 148,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +127,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 98,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -135,7 +143,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 78,
+   "credible": 79,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -143,7 +151,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 70,
+   "credible": 71,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -151,7 +159,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 79,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -159,7 +167,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 69,
+   "credible": 72,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -167,7 +175,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 82,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -175,7 +183,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 111,
+   "credible": 112,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -183,7 +191,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 54,
+   "credible": 57,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -191,7 +199,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 44,
+   "credible": 46,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,7 +208,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 722,
+  "credible": 739,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -208,7 +216,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 215,
-  "community\t*.fandom.com": 543,
+  "community\t*.fandom.com": 551,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
   "community\tvimeo.com": 1,
@@ -261,12 +269,17 @@
   "dialogue\tmoviemistakes.com": 1,
   "editorial\tnbclosangeles.com": 1,
   "editorial\ttcm.com": 5,
-  "community\tdcuguide.com": 1,
+  "community\tdcuguide.com": 3,
   "community\tmultiversus.wiki.gg": 1,
   "community\tcomicvine.gamespot.com": 13,
   "editorial\tcomicbook.com": 1,
   "community\tcomicvine.com": 1,
-  "community\tvengeanceunbound.blogspot.com": 2
+  "community\tvengeanceunbound.blogspot.com": 2,
+  "community\tmightyavengers.net": 2,
+  "editorial\tcatalog.afi.com": 1,
+  "community\tuncannyxmen.net": 4,
+  "editorial\tgamesradar.com": 2,
+  "community\tcomicbookrealm.com": 1
  },
  "conditions": [
   {
@@ -1192,6 +1205,51 @@
    "continuity": "Milestone / DC",
    "dependencyType": "equipment",
    "dependency": "Needs a metal disc",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:flight",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "flight",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:psychic",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "psychic",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:giants",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "giants",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -4101,6 +4159,201 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mightyavengers.net/glossary/characters/blade"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mightyavengers.net/glossary/characters/blade"
+  },
+  {
+   "id": "mcu:Vulcan",
+   "pool": "mcu",
+   "character": "Vulcan",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/vulcan"
+  },
+  {
+   "id": "mcu:Vulcan",
+   "pool": "mcu",
+   "character": "Vulcan",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/vulcan"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)",
+   "pool": "mcu",
+   "character": "Gladiator (Marvel)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/gladiator"
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)",
+   "pool": "mcu",
+   "character": "Gladiator (Marvel)",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/gladiator"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicbookrealm.com/report/character/905/wonder%2Bman"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
   },
   {
    "id": "mcu:Knull",
@@ -16785,6 +17038,64 @@
    "source": "https://en.wikipedia.org/wiki/Gorilla_Grodd"
   },
   {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dcuguide.com/Green_Lantern_Power_Rings"
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+  },
+  {
    "id": "lotr:Frodo Baggins",
    "pool": "lotr",
    "character": "Frodo Baggins",
@@ -19835,6 +20146,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Magical_creatures_in_Harry_Potter"
+  },
+  {
+   "id": "actionmovies:Connor MacLeod",
+   "pool": "actionmovies",
+   "character": "Connor MacLeod",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://catalog.afi.com/Film/57357-"
   }
  ]
 }

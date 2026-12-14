@@ -19,6 +19,7 @@ Version 2 is Version 1's code with documented additions, not a rewrite. `tests/v
 | `data/variant-form-research.js` | Ancient Hero’s Aspect Link eligibility with exact form identity and source notes |
 | `data/after-action.js` | Report states proficiency and documented weaknesses |
 | `data/bench-chemistry.js` | Owner-approved bench rework (2026-11-15) |
+| `data/pools-action-movies.js` | Connor MacLeod joins Action Movies with his sourced Highlander portrayal |
 | `data/pools-dc.js`, `data/pools-middle-earth.js`, `data/pools-harry-potter.js` | Attribute reviews |
 | `index.html` | Loads Option C and archetype groups; research switch; Head-to-Head host setting; three hand-authored attribute rows |
 

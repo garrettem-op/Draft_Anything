@@ -64,7 +64,7 @@ function harness(){
 
 test('new pools are seeded, have 64+ entries, and use all twelve attribute slots',()=>{
   const h=harness();
-  assert.equal(h.evaluate("getCands('dc').length"),104);
+  assert.equal(h.evaluate("getCands('dc').length"),105);
   assert.equal(h.evaluate("getCands('lotr').length"),115);
   assert.equal(h.evaluate("getCands('harrypotter').length"),106);
   for(const pool of newly){
@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1353); // +100 Action Movies (PR #70), no name collisions
+  assert.equal(mashup.length,1360); // includes all seven new fighters, no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -147,7 +147,7 @@ test('all new pool characters can be evaluated against twelve offline power them
       }
     }
   }
-  assert.equal(checks,325*12);
+  assert.equal(checks,326*12);
   assert.equal(h.paid(),0);
 });
 
@@ -242,11 +242,11 @@ test('every roster member is evaluated by all 44 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1353);
+  assert.equal(report.count,1360);
   assert.equal(report.ruleCount,44);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1353,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1360,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });
 

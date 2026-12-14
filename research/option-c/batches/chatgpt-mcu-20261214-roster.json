@@ -1,0 +1,1142 @@
+{
+ "batchId": "chatgpt-mcu-20261214-roster",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "ChatGPT",
+ "method": "Source-linked continuity research, with gameplay implications recorded separately from canonical feats.",
+ "characters": [
+  {
+   "id": "mcu:Blade",
+   "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+   "summary": "Dhampir vampire hunter with a katana and a bionic hand. Operates as Ronin while helping the Mighty Avengers confront the Deathwalkers.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Daywalker katana",
+     "Dhampir senses and recovery, close-range blade skill, firearms and the bionic hand"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability and accelerated self-healing",
+     "Expert swordsmanship and vampire tracking"
+    ]
+   },
+   "weaknesses": [
+    "Concealment and silver-based anti-vampire weapons are situational tools. Varnae can overpower him through possession in Blood Hunt.",
+    "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+   ],
+   "sources": [
+    {
+     "url": "https://www.mightyavengers.net/glossary/characters/blade",
+     "supports": "Powers & Abilities; Affiliations: Eric Brooks is a dhampir with enhanced physical attributes and recuperation, a bionic hand, and expertise with edged weapons."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Tomb of Dracula #10",
+     "kind": "source"
+    },
+    {
+     "title": "Nightstalkers",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mighty Avengers (2013)",
+     "kind": "comic"
+    },
+    {
+     "title": "Blood Hunt (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blade (1998) and the Wesley Snipes trilogy",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Operates as Ronin while helping the Mighty Avengers confront the Deathwalkers.",
+     "citation": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt",
+     "depiction": "Mighty Avengers (2013)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Operates under the Ronin disguise during his undercover inquiry into the Deathwalkers in Mighty Avengers.",
+     "source": 1
+    },
+    {
+     "tag": "tech",
+     "claim": "Uses a bionic hand after losing his own, alongside specialized vampire-hunting equipment.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Vulcan",
+   "continuity": "Marvel Comics Earth-616 Gabriel Summers after Deadly Genesis, including his tenure as Shi’ar Majestor",
+   "summary": "Gabriel Summers, Omega-level energy manipulator and Shi’ar emperor. Contests Black Bolt aboard the T-Bomb and is later found alive in the void after its detonation.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Omega energy reversal",
+     "Concussive energy, discharges of light, heat and electricity, shielding and absorption"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Energy absorption and redirection",
+     "Energy shield that sustains him in the vacuum of space"
+    ]
+   },
+   "weaknesses": [
+    "Gladiator reached him and took out an eye with a physical attack. Flight and energy shields leave windows to exploit.",
+    "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."
+   ],
+   "sources": [
+    {
+     "url": "https://uncannyxmen.net/characters/vulcan",
+     "supports": "Powers; Biography: Deadly Genesis and rise of the Shi’ar Emperor: Documents Gabriel’s energy manipulation, flight, electromagnetism, force fields and reign as Shi’ar Emperor."
+    },
+    {
+     "url": "https://uncannyxmen.net/glossary/characters/vulcan-iv",
+     "supports": "Powers & Abilities; Notes on War of Kings #6: Documents heat, electricity, shutting down mutant energy and survival after fighting Black Bolt aboard the T-Bomb."
+    },
+    {
+     "url": "https://www.mightyavengers.net/character-related-topics/death-chart-events",
+     "supports": "Deadly Genesis, X-Men: Deadly Genesis #1–6: The teen recruits free Cyclops, but Krakoa overwhelms them and Darwin keeps Kid Vulcan in stasis."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1",
+     "supports": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire: Kallark briefly bonds with the Uni-Power to race Susan Storm and later defeats Vulcan in melee."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "X-Men: Deadly Genesis (2006)",
+     "kind": "source"
+    },
+    {
+     "title": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire",
+     "kind": "comic"
+    },
+    {
+     "title": "War of Kings (2009)",
+     "kind": "comic"
+    },
+    {
+     "title": "X-Men: Red (2022)",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Contests Black Bolt aboard the T-Bomb and is later found alive in the void after its detonation.",
+     "citation": "Powers & Abilities; Notes on War of Kings #6",
+     "depiction": "War of Kings (2009)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Controls electromagnetic and gravity fields to propel himself through air and space.",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Amplifies electrical fields into controlled discharges as part of his documented energy spectrum.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Surtur",
+   "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+   "summary": "Ruler of Muspelheim wielding the Twilight Sword. Threatens Asgard with Twilight and the Eternal Flame; Odin, Loki and Thor fight together to stop him.",
+   "offense": {
+    "domains": [
+     "elemental"
+    ],
+    "techniques": [
+     "Twilight Sword conflagration",
+     "Living flame, arcane travel, physical might and the forged Twilight Sword"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme durability and living flame physiology",
+     "Intangibility and size alteration"
+    ]
+   },
+   "weaknesses": [
+    "Ymir’s weapon and Surtur’s neutralize one another through Strange’s intervention. Twilight can also harm its owner.",
+    "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+     "supports": "Attributes: Powers and Abilities; Spell of Fire and Ice: Lists flame, flight, portals, shapeshifting, giant physiology and swordsmanship; Ymir supplies the ice in Strange’s clash."
+    },
+    {
+     "url": "https://avengers.toys/encyclopedia/characters/surtur/",
+     "supports": "Walt Simonson’s Surtur Saga, Thor #349–353; In the films: Describes the Twilight Sword and the battle against Odin, Thor and Loki; distinguishes the screen version’s crown and Eternal Flame."
+    },
+    {
+     "url": "https://www.siggraph.org/news/the-fun-and-fiery-opening-of-thor-ragnarok/",
+     "supports": "Thor: Ragnarok opening and Eternal Flame production comments: The effects team deliberately made the opening Surtur diminished and later restored through the Eternal Flame."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Journey into Mystery #97–99",
+     "kind": "source"
+    },
+    {
+     "title": "Thor #349–353",
+     "kind": "comic"
+    },
+    {
+     "title": "Thor: Ragnarok (2017)",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Threatens Asgard with Twilight and the Eternal Flame; Odin, Loki and Thor fight together to stop him.",
+     "citation": "Walt Simonson’s Surtur Saga, Thor #349–353; In the films",
+     "depiction": "Thor #349–353",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Earth-616 Powers explicitly gives him levitation and high-speed aerial movement.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Uses arcane powers to summon his enchanted blade and open passages within the Nine Worlds.",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Creates and controls intense heat and flames through his living flame physiology.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Opens interdimensional portals connecting locations in the Nine Worlds.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Earth-616 depicts him at enormous scale and explicitly gives him the power to alter his size.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)",
+   "continuity": "Marvel Comics Earth-616 Kallark of the Shi’ar, including his tenure as Majestor",
+   "summary": "Kallark, the Strontian champion of the Shi’ar Imperial Guard. Overpowers Vulcan after Vulcan cuts through other Imperial Guard members.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Strontian heat vision",
+     "Confidence-sensitive Strontian force, flight, focused heat vision and freezing breath"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme Strontian durability",
+     "High-speed flight and reflexes"
+    ]
+   },
+   "weaknesses": [
+    "Reed Richards exploits self-doubt during the Fantastic Four encounter; the profile also cites a rare radiation that drains Strontian power.",
+    "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."
+   ],
+   "sources": [
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator",
+     "supports": "Powers, costume gallery and Majestor biography: Confirms Strontian physiology, confidence, flight, heat vision, freezing breath and leadership of the Shi’ar."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1",
+     "supports": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire: Kallark briefly bonds with the Uni-Power to race Susan Storm and later defeats Vulcan in melee."
+    },
+    {
+     "url": "https://marveldirectory.com/profile.php?slug=kallark-616",
+     "supports": "History and Known Powers: Fantastic Four #249–250: Kallark fights the Fantastic Four and uses flight and enormous physical strength as leader of the Imperial Guard."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "X-Men #107",
+     "kind": "source"
+    },
+    {
+     "title": "Fantastic Four #249–250",
+     "kind": "comic"
+    },
+    {
+     "title": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire",
+     "kind": "comic"
+    },
+    {
+     "title": "War of Kings (2009)",
+     "kind": "comic"
+    },
+    {
+     "title": "Captain Universe: Invisible Woman #1",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Overpowers Vulcan after Vulcan cuts through other Imperial Guard members.",
+     "citation": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire",
+     "depiction": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Strontian augmentation gives him self-powered flight and survival in vacuum.",
+     "source": 0
+    },
+    {
+     "tag": "ice",
+     "claim": "His augmented lung capacity produces freezing breath, expressly listed in his powers.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+   "summary": "Simon Williams, ionic-powered Avenger and actor. Returns to aid Wanda and weakens Morgan le Fay’s grip on the Avengers.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Ionic-powered haymaker",
+     "Ionic augmentation and super-strength with early jet-assisted flight"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme ionic durability",
+     "Ionic physiology can reconstitute after some defeats"
+    ]
+   },
+   "weaknesses": [
+    "Ionic disruption is a documented vulnerability; he has also needed Wanda to help reconstitute after severe dispersal.",
+    "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+     "supports": "What are Wonder Man’s powers? Comics and final episode comparison: Compares the early comics jetpack, later ionic embodiment, super strength and the MCU Simon’s energy bursts and powered flight."
+    },
+    {
+     "url": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+     "supports": "Powers; Equipment; Weaknesses; Origin: Describes ionic physiology, a Stark jet harness, susceptibility to attacks disrupting ionic energy, and the original Zemo experiment."
+    },
+    {
+     "url": "https://mightyavengers.net/comics/issue/avengers-3rd-series-3",
+     "supports": "Avengers vol. 3 #3, Fata Morgana: A returned Wonder Man helps Wanda break Morgan le Fay’s hold over the Avengers."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Avengers #9 (1964)",
+     "kind": "source"
+    },
+    {
+     "title": "West Coast Avengers",
+     "kind": "comic"
+    },
+    {
+     "title": "Avengers vol. 3 #3 (1998)",
+     "kind": "comic"
+    },
+    {
+     "title": "Wonder Man (Marvel Television, 2026)",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Returns to aid Wanda and weakens Morgan le Fay’s grip on the Avengers.",
+     "citation": "Avengers vol. 3 #3, Fata Morgana",
+     "depiction": "Avengers vol. 3 #3 (1998)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Early comics show him flying on a jet harness, while later ionic control lets him fly under his own power.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "His original combat flight depends on Stark’s shoulder-mounted jet equipment.",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Simon can recover or reconstitute through his ionic physiology, as in the post-death Avengers return.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "mcu:Blade|Switchblade",
+   "continuity": "Marvel Comics Earth-616, Darkhold-transformed Eric Brooks",
+   "summary": "Darkhold-enabled absorption and physical attacks against the supernatural. Invokes the Darkhold and becomes a supernatural predator that takes the magical abilities of defeated victims.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Darkhold power harvest",
+     "Darkhold-enabled absorption and physical attacks against the supernatural"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability and accelerated self-healing",
+     "Expert swordsmanship and vampire tracking"
+    ]
+   },
+   "weaknesses": [
+    "Concealment and silver-based anti-vampire weapons are situational tools. Varnae can overpower him through possession in Blood Hunt.",
+    "Power theft requires defeating a supernatural victim. The arena attack does not grant the opponent’s full power set."
+   ],
+   "sources": [
+    {
+     "url": "https://www.keycollectorcomics.com/issue/nightstalkers-1-10,330511/",
+     "supports": "Nightstalkers #10 synopsis: Blade uses the Darkhold and becomes Switchblade, able to absorb magic from supernatural victims."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    },
+    {
+     "url": "https://www.mightyavengers.net/glossary/characters/blade",
+     "supports": "Powers & Abilities; Affiliations: Eric Brooks is a dhampir with enhanced physical attributes and recuperation, a bionic hand, and expertise with edged weapons."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Nightstalkers #10 and Midnight Sons: Midnight Massacre",
+     "kind": "source"
+    },
+    {
+     "title": "Tomb of Dracula #10",
+     "kind": "comic"
+    },
+    {
+     "title": "Nightstalkers",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mighty Avengers (2013)",
+     "kind": "comic"
+    },
+    {
+     "title": "Blood Hunt (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blade (1998) and the Wesley Snipes trilogy",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Invokes the Darkhold and becomes a supernatural predator that takes the magical abilities of defeated victims.",
+     "citation": "Nightstalkers #10 synopsis",
+     "depiction": "Nightstalkers #10 and Midnight Sons: Midnight Massacre",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+     "source": 2
+    },
+    {
+     "tag": "magic",
+     "claim": "Invokes a Darkhold page and gains explicitly magical power absorption from the resulting transformation.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Darkhold-enabled absorption and physical attacks against the supernatural. Power theft requires defeating a supernatural victim. The arena attack does not grant the opponent’s full power set."
+  },
+  {
+   "id": "mcu:Blade|Varnae-Possessed Blade",
+   "continuity": "Marvel Comics Earth-616 Eric Brooks while occupied by Varnae",
+   "summary": "Vampiric sorcery, a ritual with the living Darkhold, and the Bloodcoven offensive. Uses Blade as a vessel, leads the Bloodcoven, and tries to complete a ritual with the living Darkhold.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "First Vampire’s ritual assault",
+     "Vampiric sorcery, a ritual with the living Darkhold, and the Bloodcoven offensive"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability and accelerated self-healing",
+     "Expert swordsmanship and vampire tracking"
+    ]
+   },
+   "weaknesses": [
+    "Concealment and silver-based anti-vampire weapons are situational tools. Varnae can overpower him through possession in Blood Hunt.",
+    "Bloodline and Miles interrupt the ritual. Darkforce light-blocking depends on separate conduits, and the living Darkhold is an external artifact."
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Blood_Hunt",
+     "supports": "Blood Hunt #4–5: Temple of the First Blasphemy: Varnae has taken Blade as a vessel, leads the vampire uprising, and needs the living Darkhold to complete his ritual."
+    },
+    {
+     "url": "https://www.comics.org/issue/2649227/",
+     "supports": "Blood Hunt: Red Band #5, character credits: Separates Eric Brooks from Varnae, who is possessing him in the climax."
+    },
+    {
+     "url": "https://www.mightyavengers.net/glossary/characters/blade",
+     "supports": "Powers & Abilities; Affiliations: Eric Brooks is a dhampir with enhanced physical attributes and recuperation, a bionic hand, and expertise with edged weapons."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Blood Hunt (2024) #4–5",
+     "kind": "source"
+    },
+    {
+     "title": "Tomb of Dracula #10",
+     "kind": "comic"
+    },
+    {
+     "title": "Nightstalkers",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mighty Avengers (2013)",
+     "kind": "comic"
+    },
+    {
+     "title": "Blood Hunt (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blade (1998) and the Wesley Snipes trilogy",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Uses Blade as a vessel, leads the Bloodcoven, and tries to complete a ritual with the living Darkhold.",
+     "citation": "Blood Hunt #4–5: Temple of the First Blasphemy",
+     "depiction": "Blood Hunt (2024) #4–5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+     "source": 2
+    },
+    {
+     "tag": "magic",
+     "claim": "Varnae channels vampiric sorcery in Blade’s body and seeks the living Darkhold to complete his ritual.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Vampiric sorcery, a ritual with the living Darkhold, and the Bloodcoven offensive. Bloodline and Miles interrupt the ritual. Darkforce light-blocking depends on separate conduits, and the living Darkhold is an external artifact."
+  },
+  {
+   "id": "mcu:Blade|Blade Knight",
+   "continuity": "Marvel Studios Marvel Zombies (2025), Eric Brooks as Khonshu’s avatar",
+   "summary": "Sword and crescent weapons backed by Khonshu’s avatar mantle. Fights the undead as Khonshu’s chosen avatar, using the Moon Knight identity and his own sword.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Khonshu’s crescent blade",
+     "Sword and crescent weapons backed by Khonshu’s avatar mantle"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability and accelerated self-healing",
+     "Expert swordsmanship and vampire tracking"
+    ]
+   },
+   "weaknesses": [
+    "Concealment and silver-based anti-vampire weapons are situational tools. Varnae can overpower him through possession in Blood Hunt.",
+    "The divine mantle is conferred by Khonshu. Its presence does not confer every power shown by a different Moon Knight."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-ending-explained-scarlet-witch-blade-knight-cure/",
+     "supports": "Who is Blade Knight, and how does he relate to Moon Knight?: Identifies Blade as Khonshu’s avatar in the animated Marvel Zombies continuity."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    },
+    {
+     "url": "https://www.mightyavengers.net/glossary/characters/blade",
+     "supports": "Powers & Abilities; Affiliations: Eric Brooks is a dhampir with enhanced physical attributes and recuperation, a bionic hand, and expertise with edged weapons."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+     "supports": "Attributes; Paraphernalia; History: Mighty Avengers, Blood Hunt: Documents the bionic hand, guns and katana, disguise as Ronin, dhampir physiology, and Varnae taking control."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Zombies (2025), episodes 2–4",
+     "kind": "source"
+    },
+    {
+     "title": "Tomb of Dracula #10",
+     "kind": "comic"
+    },
+    {
+     "title": "Nightstalkers",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mighty Avengers (2013)",
+     "kind": "comic"
+    },
+    {
+     "title": "Blood Hunt (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blade (1998) and the Wesley Snipes trilogy",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Fights the undead as Khonshu’s chosen avatar, using the Moon Knight identity and his own sword.",
+     "citation": "Who is Blade Knight, and how does he relate to Moon Knight?",
+     "depiction": "Marvel Zombies (2025), episodes 2–4",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+     "source": 2
+    },
+    {
+     "tag": "magic",
+     "claim": "Khonshu chooses Blade as his avatar and supplies the supernatural Moon Knight mantle.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Sword and crescent weapons backed by Khonshu’s avatar mantle. The divine mantle is conferred by Khonshu. Its presence does not confer every power shown by a different Moon Knight."
+  },
+  {
+   "id": "mcu:Vulcan|Kid Vulcan",
+   "continuity": "Marvel Comics Earth-616, Gabriel during Xavier’s first Krakoa rescue",
+   "summary": "Trainee energy burst. Helps rescue Cyclops before Krakoa overwhelms Xavier’s recruits, years before the M-Day energy revives Gabriel.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Trainee energy burst",
+     "Trainee energy burst"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Energy absorption and redirection",
+     "Energy shield that sustains him in the vacuum of space"
+    ]
+   },
+   "weaknesses": [
+    "Gladiator reached him and took out an eye with a physical attack. Flight and energy shields leave windows to exploit.",
+    "His early projection lacks adult output and control. Darwin’s protection at Krakoa is an outside intervention."
+   ],
+   "sources": [
+    {
+     "url": "https://www.mightyavengers.net/character-related-topics/death-chart-events",
+     "supports": "Deadly Genesis, X-Men: Deadly Genesis #1–6: The teen recruits free Cyclops, but Krakoa overwhelms them and Darwin keeps Kid Vulcan in stasis."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/vulcan",
+     "supports": "Powers; Biography: Deadly Genesis and rise of the Shi’ar Emperor: Documents Gabriel’s energy manipulation, flight, electromagnetism, force fields and reign as Shi’ar Emperor."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/vulcan",
+     "supports": "Powers; Biography: Deadly Genesis and rise of the Shi’ar Emperor: Documents Gabriel’s energy manipulation, flight, electromagnetism, force fields and reign as Shi’ar Emperor."
+    },
+    {
+     "url": "https://uncannyxmen.net/glossary/characters/vulcan-iv",
+     "supports": "Powers & Abilities; Notes on War of Kings #6: Documents heat, electricity, shutting down mutant energy and survival after fighting Black Bolt aboard the T-Bomb."
+    },
+    {
+     "url": "https://www.mightyavengers.net/character-related-topics/death-chart-events",
+     "supports": "Deadly Genesis, X-Men: Deadly Genesis #1–6: The teen recruits free Cyclops, but Krakoa overwhelms them and Darwin keeps Kid Vulcan in stasis."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1",
+     "supports": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire: Kallark briefly bonds with the Uni-Power to race Susan Storm and later defeats Vulcan in melee."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "X-Men: Deadly Genesis #1–6, Xavier’s first rescue team",
+     "kind": "source"
+    },
+    {
+     "title": "X-Men: Deadly Genesis (2006)",
+     "kind": "comic"
+    },
+    {
+     "title": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire",
+     "kind": "comic"
+    },
+    {
+     "title": "War of Kings (2009)",
+     "kind": "comic"
+    },
+    {
+     "title": "X-Men: Red (2022)",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Helps rescue Cyclops before Krakoa overwhelms Xavier’s recruits, years before the M-Day energy revives Gabriel.",
+     "citation": "Deadly Genesis, X-Men: Deadly Genesis #1–6",
+     "depiction": "X-Men: Deadly Genesis #1–6, Xavier’s first rescue team",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Controls electromagnetic and gravity fields to propel himself through air and space.",
+     "source": 2
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Trainee energy burst. His early projection lacks adult output and control. Darwin’s protection at Krakoa is an outside intervention."
+  },
+  {
+   "id": "mcu:Surtur|Eternal Flame Surtur",
+   "continuity": "Marvel Cinematic Universe, Surtur restored by the Eternal Flame",
+   "summary": "Ragnarok sword slam. Rises over Asgard, overwhelms Hela and drives Twilight into the realm, destroying it in the fulfillment of Ragnarok.",
+   "offense": {
+    "domains": [
+     "elemental"
+    ],
+    "techniques": [
+     "Ragnarok sword slam",
+     "Ragnarok sword slam"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme durability against Hela’s giant blades",
+     "Living flame body restored through the crown"
+    ]
+   },
+   "weaknesses": [
+    "Ymir’s weapon and Surtur’s neutralize one another through Strange’s intervention. Twilight can also harm its owner.",
+    "This is a post-restoration state. The Asgard destruction feat informs area pressure without granting an instant win."
+   ],
+   "sources": [
+    {
+     "url": "https://avengers.toys/encyclopedia/characters/surtur/",
+     "supports": "Walt Simonson’s Surtur Saga, Thor #349–353; In the films: Describes the Twilight Sword and the battle against Odin, Thor and Loki; distinguishes the screen version’s crown and Eternal Flame."
+    },
+    {
+     "url": "https://www.siggraph.org/news/the-fun-and-fiery-opening-of-thor-ragnarok/",
+     "supports": "Thor: Ragnarok opening and Eternal Flame production comments: The effects team deliberately made the opening Surtur diminished and later restored through the Eternal Flame."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+     "supports": "Attributes: Powers and Abilities; Spell of Fire and Ice: Lists flame, flight, portals, shapeshifting, giant physiology and swordsmanship; Ymir supplies the ice in Strange’s clash."
+    },
+    {
+     "url": "https://avengers.toys/encyclopedia/characters/surtur/",
+     "supports": "Walt Simonson’s Surtur Saga, Thor #349–353; In the films: Describes the Twilight Sword and the battle against Odin, Thor and Loki; distinguishes the screen version’s crown and Eternal Flame."
+    },
+    {
+     "url": "https://www.siggraph.org/news/the-fun-and-fiery-opening-of-thor-ragnarok/",
+     "supports": "Thor: Ragnarok opening and Eternal Flame production comments: The effects team deliberately made the opening Surtur diminished and later restored through the Eternal Flame."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Thor: Ragnarok (2017), Loki reunites crown and Eternal Flame",
+     "kind": "source"
+    },
+    {
+     "title": "Journey into Mystery #97–99",
+     "kind": "comic"
+    },
+    {
+     "title": "Thor #349–353",
+     "kind": "comic"
+    },
+    {
+     "title": "Thor: Ragnarok (2017)",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Rises over Asgard, overwhelms Hela and drives Twilight into the realm, destroying it in the fulfillment of Ragnarok.",
+     "citation": "Walt Simonson’s Surtur Saga, Thor #349–353; In the films",
+     "depiction": "Thor: Ragnarok (2017), Loki reunites crown and Eternal Flame",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "The restored giant is engulfed in fire and drives his blazing sword into Asgard.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "When restored by the Eternal Flame, he rises above Asgard’s palace and towers over Hela.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Ragnarok sword slam. This is a post-restoration state. The Asgard destruction feat informs area pressure without granting an instant win."
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)|Captain Universe Gladiator",
+   "continuity": "Marvel Comics Earth-616 Kallark while temporarily bonded to the Uni-Power",
+   "summary": "Temporary Uni-Power augmentation and high-speed interception. Bonds with the Uni-Power long enough to race Susan Storm to the West Coast to respond to the tsunami.",
+   "offense": {
+    "domains": [
+     "cosmic"
+    ],
+    "techniques": [
+     "Uni-Power intercept",
+     "Temporary Uni-Power augmentation and high-speed interception"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Strontian durability reinforced by the temporary Uni-Power"
+    ]
+   },
+   "weaknesses": [
+    "Reed Richards exploits self-doubt during the Fantastic Four encounter; the profile also cites a rare radiation that drains Strontian power.",
+    "Krosakis captures Kallark and absorbs the Uni-Power. The flight feat is evidence for speed, with arena damage bounded."
+   ],
+   "sources": [
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1",
+     "supports": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire: Kallark briefly bonds with the Uni-Power to race Susan Storm and later defeats Vulcan in melee."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator",
+     "supports": "Powers, costume gallery and Majestor biography: Confirms Strontian physiology, confidence, flight, heat vision, freezing breath and leadership of the Shi’ar."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator",
+     "supports": "Powers, costume gallery and Majestor biography: Confirms Strontian physiology, confidence, flight, heat vision, freezing breath and leadership of the Shi’ar."
+    },
+    {
+     "url": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1",
+     "supports": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire: Kallark briefly bonds with the Uni-Power to race Susan Storm and later defeats Vulcan in melee."
+    },
+    {
+     "url": "https://marveldirectory.com/profile.php?slug=kallark-616",
+     "supports": "History and Known Powers: Fantastic Four #249–250: Kallark fights the Fantastic Four and uses flight and enormous physical strength as leader of the Imperial Guard."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Captain Universe: Invisible Woman #1 and Captain Universe: Silver Surfer #1",
+     "kind": "source"
+    },
+    {
+     "title": "X-Men #107",
+     "kind": "comic"
+    },
+    {
+     "title": "Fantastic Four #249–250",
+     "kind": "comic"
+    },
+    {
+     "title": "Uncanny X-Men: Rise and Fall of the Shi’ar Empire",
+     "kind": "comic"
+    },
+    {
+     "title": "War of Kings (2009)",
+     "kind": "comic"
+    },
+    {
+     "title": "Captain Universe: Invisible Woman #1",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Bonds with the Uni-Power long enough to race Susan Storm to the West Coast to respond to the tsunami.",
+     "citation": "Captain Universe: Invisible Woman #1; Captain Universe: Silver Surfer #1; Rise and Fall of the Shi’ar Empire",
+     "depiction": "Captain Universe: Invisible Woman #1 and Captain Universe: Silver Surfer #1",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Strontian augmentation gives him self-powered flight and survival in vacuum.",
+     "source": 2
+    },
+    {
+     "tag": "ice",
+     "claim": "His augmented lung capacity produces freezing breath, expressly listed in his powers.",
+     "source": 2
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Temporary Uni-Power augmentation and high-speed interception. Krosakis captures Kallark and absorbs the Uni-Power. The flight feat is evidence for speed, with arena damage bounded."
+  },
+  {
+   "id": "mcu:Wonder Man|Pure Ionic Wonder Man",
+   "continuity": "Marvel Comics Earth-616 Simon Williams manifesting as ionic energy",
+   "summary": "Ionic energy discharge. Manifests a pure ionic body, projecting and controlling ionic energy rather than relying on the old flight harness.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Ionic energy discharge",
+     "Ionic energy discharge"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Ionic dispersion and reconstitution",
+     "Extreme durability subject to ionic destabilization"
+    ]
+   },
+   "weaknesses": [
+    "Ionic disruption is a documented vulnerability; he has also needed Wanda to help reconstitute after severe dispersal.",
+    "Ionic-energy disruption is a direct threat to this body, and reconstitution does not automatically reverse an arena loss."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+     "supports": "What are Wonder Man’s powers? Comics and final episode comparison: Compares the early comics jetpack, later ionic embodiment, super strength and the MCU Simon’s energy bursts and powered flight."
+    },
+    {
+     "url": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+     "supports": "Powers; Equipment; Weaknesses; Origin: Describes ionic physiology, a Stark jet harness, susceptibility to attacks disrupting ionic energy, and the original Zemo experiment."
+    },
+    {
+     "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+     "supports": "What are Wonder Man’s powers? Comics and final episode comparison: Compares the early comics jetpack, later ionic embodiment, super strength and the MCU Simon’s energy bursts and powered flight."
+    },
+    {
+     "url": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+     "supports": "Powers; Equipment; Weaknesses; Origin: Describes ionic physiology, a Stark jet harness, susceptibility to attacks disrupting ionic energy, and the original Zemo experiment."
+    },
+    {
+     "url": "https://mightyavengers.net/comics/issue/avengers-3rd-series-3",
+     "supports": "Avengers vol. 3 #3, Fata Morgana: A returned Wonder Man helps Wanda break Morgan le Fay’s hold over the Avengers."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Avengers vol. 3, the reconstituted ionic Simon Williams",
+     "kind": "source"
+    },
+    {
+     "title": "Avengers #9 (1964)",
+     "kind": "comic"
+    },
+    {
+     "title": "West Coast Avengers",
+     "kind": "comic"
+    },
+    {
+     "title": "Avengers vol. 3 #3 (1998)",
+     "kind": "comic"
+    },
+    {
+     "title": "Wonder Man (Marvel Television, 2026)",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Manifests a pure ionic body, projecting and controlling ionic energy rather than relying on the old flight harness.",
+     "citation": "What are Wonder Man’s powers? Comics and final episode comparison",
+     "depiction": "Avengers vol. 3, the reconstituted ionic Simon Williams",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Pure ionic Simon manifests powered flight directly from his body, with no jet harness required.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Ionic energy can reconstitute his physical presence after dispersal under documented conditions.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Ionic energy discharge. Ionic-energy disruption is a direct threat to this body, and reconstitution does not automatically reverse an arena loss."
+  },
+  {
+   "id": "mcu:Wonder Man|Zombie Wonder Man",
+   "continuity": "Marvel Zombies comics Earth-2149, infected Simon Williams",
+   "summary": "Undead ionic rush. Joins the zombie assault on Castle Doomstadt as an infected former Avenger.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Undead ionic rush",
+     "Undead ionic rush"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Undead body that keeps moving despite trauma"
+    ]
+   },
+   "weaknesses": [
+    "Ionic disruption is a documented vulnerability; he has also needed Wanda to help reconstitute after severe dispersal.",
+    "Undead hunger overrides restraint. The Doomstadt depiction documents group assault, with no independent energy-projectile feat."
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Simon_Williams_(Earth-2149)",
+     "supports": "History: Castle Doomstadt siege; Marvel Zombies vs. The Army of Darkness #3–4: The zombified Wonder Man joins the undead mob that attacks Castle Doomstadt."
+    },
+    {
+     "url": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+     "supports": "Powers; Equipment; Weaknesses; Origin: Describes ionic physiology, a Stark jet harness, susceptibility to attacks disrupting ionic energy, and the original Zemo experiment."
+    },
+    {
+     "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+     "supports": "What are Wonder Man’s powers? Comics and final episode comparison: Compares the early comics jetpack, later ionic embodiment, super strength and the MCU Simon’s energy bursts and powered flight."
+    },
+    {
+     "url": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+     "supports": "Powers; Equipment; Weaknesses; Origin: Describes ionic physiology, a Stark jet harness, susceptibility to attacks disrupting ionic energy, and the original Zemo experiment."
+    },
+    {
+     "url": "https://mightyavengers.net/comics/issue/avengers-3rd-series-3",
+     "supports": "Avengers vol. 3 #3, Fata Morgana: A returned Wonder Man helps Wanda break Morgan le Fay’s hold over the Avengers."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Zombies vs. The Army of Darkness #3–4, Castle Doomstadt siege",
+     "kind": "source"
+    },
+    {
+     "title": "Avengers #9 (1964)",
+     "kind": "comic"
+    },
+    {
+     "title": "West Coast Avengers",
+     "kind": "comic"
+    },
+    {
+     "title": "Avengers vol. 3 #3 (1998)",
+     "kind": "comic"
+    },
+    {
+     "title": "Wonder Man (Marvel Television, 2026)",
+     "kind": "sequel"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Joins the zombie assault on Castle Doomstadt as an infected former Avenger.",
+     "citation": "History: Castle Doomstadt siege; Marvel Zombies vs. The Army of Darkness #3–4",
+     "depiction": "Marvel Zombies vs. The Army of Darkness #3–4, Castle Doomstadt siege",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "researchStatus": "provisional",
+   "formDifferences": "Undead ionic rush. Undead hunger overrides restraint. The Doomstadt depiction documents group assault, with no independent energy-projectile feat."
+  }
+ ]
+}

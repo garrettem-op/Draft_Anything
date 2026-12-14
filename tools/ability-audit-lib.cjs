@@ -10,16 +10,16 @@ const ROOT = path.resolve(__dirname, '..');
 const LEGACY_POOL_IDS = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars'];
 // Pools registered by data/new-pool-core.js (DC, Middle-earth, Harry Potter, ...).
 const ADDED_POOL_IDS = ['dc', 'lotr', 'harrypotter'];
-const POOL_IDS = [...LEGACY_POOL_IDS, ...ADDED_POOL_IDS];
-// Pools the V2 research pipeline covers in addition to POOL_IDS. They load only when a caller asks
-// (loadGame({ extraPools })), so the ability and Campaign audits keep their current scope and snapshots.
-// Action Movies (PR #70) was never added to the research queue; V2 step 2 needs its profiles.
+const POOL_IDS = [...LEGACY_POOL_IDS, ...ADDED_POOL_IDS, 'actionmovies'];
+// Research and completeness checks include the founding Action Movies roster.
+// Campaign audits cover new Action Movies entries while the founding entries
+// remain grandfathered in the existing character-completeness baseline.
 const RESEARCH_EXTRA_POOL_IDS = ['actionmovies'];
 const EXTRA_POOL_FILES = { actionmovies: 'data/pools-action-movies.js' };
 const POWER_TAGS = ['flight', 'magic', 'psychic', 'aquatic', 'fire', 'ice', 'electric',
   'tech', 'stealth', 'teleport', 'healing', 'giants'];
 // Same order as the <script> tags in index.html.
-const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/toons-profiles.js', 'data/games-profiles.js', 'data/starwars-profiles.js',
+const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/games-profiles.js', 'data/starwars-profiles.js',
   'data/new-pool-core.js', 'data/pools-dc.js', 'data/pools-middle-earth.js', 'data/pools-harry-potter.js',
   'data/new-pool-traits.js', 'data/new-pool-powers.js',
   'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js',
@@ -29,6 +29,9 @@ function read(p) { return fs.readFileSync(path.join(ROOT, p), 'utf8'); }
 
 function loadGame(opts = {}) {
   const extraPools = opts.extraPools || [];
+  const actionMoviesBacklog = extraPools.includes('actionmovies') ? new Set() : new Set(
+    JSON.parse(read('docs/character-completeness-baseline.json')).grandfathered.filter(id => id.startsWith('actionmovies:'))
+  );
   for (const p of extraPools) if (!EXTRA_POOL_FILES[p]) throw new Error('Unknown extra pool ' + p);
   const ctx = vm.createContext({
     window: { DA_CHARACTER_GUIDES: {} },
@@ -40,7 +43,7 @@ function loadGame(opts = {}) {
   for (const f of DATA_FILES) {
     vm.runInContext(read(f), ctx, { filename: f });
     // Same position as in index.html: added pool files load right after pools-harry-potter.js.
-    if (f === 'data/pools-harry-potter.js') for (const p of extraPools) vm.runInContext(read(EXTRA_POOL_FILES[p]), ctx, { filename: EXTRA_POOL_FILES[p] });
+    if (f === 'data/pools-harry-potter.js') vm.runInContext(read(EXTRA_POOL_FILES.actionmovies), ctx, { filename: EXTRA_POOL_FILES.actionmovies });
   }
   const html = read('index.html');
   vm.runInContext('var POOLS=Object.assign({}, window.DA_ADDED_POOLS);', ctx);
@@ -53,9 +56,10 @@ function loadGame(opts = {}) {
   const pools = vm.runInContext('POOLS', ctx);
   const lore = vm.runInContext('window.DA_POOL_LORE || {}', ctx);
   const roster = [];
-  for (const pool of [...POOL_IDS, ...extraPools]) {
+  for (const pool of POOL_IDS) {
     if (!pools[pool]) throw new Error('Pool ' + pool + ' did not load');
     for (const e of pools[pool].entries) {
+      if (pool === 'actionmovies' && actionMoviesBacklog.has(pool + ':' + e[0])) continue;
       // Mirrors buildCandidates in index.html: lore "short" replaces the roster blurb when present.
       const short = lore[pool]?.[e[0]]?.short;
       roster.push({ id: pool + ':' + e[0], pool, n: e[0], t: (typeof short === 'string' && short.trim()) || e[2], a: e[3],

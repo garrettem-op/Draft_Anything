@@ -754,4 +754,12 @@ add('Gorilla Grodd',
  ['Strong-willed minds and psychic shielding can resist him'],
  ['Gorilla_Grodd']);
 
+add('Kilowog',
+ 'Bolovaxian scientist and Green Lantern who trains recruits with his power ring',
+ 'Kilowog represents Sector 674 and teaches Green Lantern recruits to shape their will into constructs. He stands against Hal Jordan during Emerald Twilight and later returns to train a new Corps.',
+ ['Bolovaxian strength and stamina','Ring-powered flight and hard-light constructs','A communal mind link with fellow Bolovaxians'],
+ ['Confronted Hal Jordan in Green Lantern vol. 3 #50.','Trains new Green Lanterns to handle their power rings.'],
+ ['His ring depends on charge and concentration.','The communal mind link is limited to Bolovaxians.'],
+ ['https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns','https://dc.fandom.com/wiki/Kilowog_(New_Earth)']);
+
 })(window.DA_POOL_LORE.dc);

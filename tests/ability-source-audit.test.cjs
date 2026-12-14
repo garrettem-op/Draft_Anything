@@ -42,7 +42,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
 // Moved 2026-12-12: Ghost Rider (Johnny Blaze) added (flight, magic, psychic, fire, teleport, healing, giants grants in CHARACTER_ABILITY_RECORDS_GHOST_RIDER).
 // Moved 2026-12-13: added the sourced Apocalypse giant-size transformation.
-const PINNED_INDEX_DIGEST = 'e23a35c88ad57b4bda7ebbd8d91c3dc67a16889fa001bed9db3fdfbf852423a3';
+// Moved 2026-12-14: sourced grants for the seven new fighters.
+const PINNED_INDEX_DIGEST = 'e2f5b239e65d1715576856db2fbc93d7f3ce2c79cb1d571a4db1308dc2d915a7';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);
