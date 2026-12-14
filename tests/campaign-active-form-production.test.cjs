@@ -65,6 +65,27 @@ test('Legends & Monsters accepts Pokémon kept under their Games identities in A
   }
 });
 
+test('Ghost Protocol accepts Aladdin, the Professor and Jason Bourne without an appeal',()=>{
+  const rule='stealth';
+  const actionRoster=loadGame({extraPools:['actionmovies']}).roster;
+  const picks=[get('toons','Aladdin'),...['The Professor','Jason Bourne'].map(name=>
+    actionRoster.find(c=>c.id==='actionmovies:'+name))];
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:picks[0],p1:picks[1],p2:picks[2]},validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    for(const c of picks){
+      assert.ok(run('characterAbilityEvidence(__c,"stealth").source',{__c:c}),c.id);
+      for(const side of ['player','cpu']) assert.equal(base(c,rule,v,side).allowed,true,c.id+' '+side);
+    }
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+    assert.equal(run('renderCampaignRejected()'),'');
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
 test('Shock Troopers clears Odin in Destroyer Armor through reviewed form evidence',()=>{
   const odin=get('mcu','Odin');
   const form='Odin in Destroyer Armor';
