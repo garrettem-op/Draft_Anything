@@ -150,7 +150,7 @@ test('variant catalog refers to actual roster characters and well-labeled altern
    for(const m of html.slice(entries,end).matchAll(/^\["([^"]+)"/gm))roster.add(pool+':'+m[1]);
  }
  const newer=vm.createContext({window:{}});
- for(const file of ['new-pool-core.js','pools-dc.js','pools-middle-earth.js','pools-harry-potter.js','pools-action-movies.js']){
+ for(const file of ['new-pool-core.js','pools-dc.js','pools-middle-earth.js','pools-harry-potter.js','pools-action-movies.js','pools-anime.js']){
    vm.runInContext(fs.readFileSync(path.join(root,'data',file),'utf8'),newer,{filename:file});
  }
  for(const [pool,p] of Object.entries(newer.window.DA_ADDED_POOLS)){

@@ -2976,6 +2976,100 @@
       "continuity": "Marvel Comics",
       "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-2149)"
     }
+  ],
+  "anime:Goku": [
+    {
+      "name": "Great Ape",
+      "changes": {"str": 3, "siz": 15, "agi": -12, "tch": -15, "iq": -15, "acc": -10},
+      "origin": "Saiyan tail and a full moon (Dragon Ball, Pilaf and Emperor Pilaf saga)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Great_Ape"
+    },
+    {
+      "name": "Super Saiyan",
+      "changes": {"str": 2, "spd": 2, "clu": -3},
+      "origin": "Super Saiyan 1 to 3, first awakened against Frieza on Namek (Dragon Ball ch. 317)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan"
+    },
+    {
+      "name": "Super Saiyan 4",
+      "changes": {"str": 3, "end": 2, "clu": 2},
+      "origin": "Dragon Ball Daima (2024-2025), Demon Realm",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://comicbook.com/anime/news/dragon-ball-daima-super-saiyan-4-explained"
+    },
+    {
+      "name": "Super Saiyan Blue",
+      "changes": {"str": 3, "spd": 3, "tch": 2, "clu": 3},
+      "origin": "Super Saiyan God ki with Super Saiyan power (Dragon Ball Super, Resurrection 'F')",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue"
+    },
+    {
+      "name": "Ultra Instinct",
+      "changes": {"agi": 3, "ref": 1, "tch": 2, "clu": 2},
+      "origin": "Tournament of Power (Dragon Ball Super ep. 109-131; manga ch. 39-41)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Ultra_Instinct"
+    }
+  ],
+  "anime:Frieza": [
+    {
+      "name": "Golden Frieza",
+      "changes": {"str": 2, "spd": 2, "end": 2},
+      "origin": "Resurrection 'F' (2015) after four months of training",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Golden_Frieza"
+    },
+    {
+      "name": "Black Frieza",
+      "changes": {"str": 3, "spd": 3, "end": 3, "tch": 2},
+      "origin": "Ten years of training in the Hyperbolic Time Chamber (Dragon Ball Super manga ch. 87)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://comicbook.com/anime/news/dragon-ball-super-chapter-87-spoilers-black-frieza-explained"
+    }
+  ],
+  "anime:Piccolo": [
+    {
+      "name": "Orange Piccolo",
+      "changes": {"str": 3, "end": 3, "siz": 4},
+      "origin": "Dragon Ball Super: Super Hero (2022), awakened by Shenron's wish",
+      "continuity": "Akira Toriyama canon",
+      "source": "https://dragonball.fandom.com/wiki/Orange_Piccolo"
+    }
+  ],
+  "anime:Ichigo Kurosaki": [
+    {
+      "name": "Bankai (Tensa Zangetsu)",
+      "changes": {"spd": 3, "agi": 3, "str": 2},
+      "origin": "Bankai learned with Urahara's Tenshintai in three days (Bleach, Soul Society arc)",
+      "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; teenage Ichigo is the roster default",
+      "source": "https://bleach.fandom.com/wiki/Zangetsu_(Ichigo%27s_Zanpakut%C5%8D)"
+    },
+    {
+      "name": "Vasto Lorde Ichigo",
+      "changes": {"str": 3, "spd": 3, "end": 3, "iq": -15, "clu": -10},
+      "origin": "Full Hollowfication after Ulquiorra killed him (Bleach ch. 348-353)",
+      "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; teenage Ichigo is the roster default",
+      "source": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki"
+    },
+    {
+      "name": "Mugetsu (Final Getsuga Tenshō)",
+      "changes": {"spd": 3, "str": 3, "end": 3, "tch": 2},
+      "origin": "Final Getsuga Tenshō against Aizen (Bleach ch. 418-423)",
+      "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; teenage Ichigo is the roster default",
+      "source": "https://bleach.fandom.com/wiki/Mugetsu"
+    }
+  ],
+  "anime:Tobi (Obito Uchiha)": [
+    {
+      "name": "Ten-Tails Jinchūriki Obito",
+      "changes": {"str": 6, "end": 6, "spd": 4},
+      "origin": "Fourth Shinobi World War, sealing the Ten-Tails into himself (Naruto ch. 639)",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War; the masked Tobi of Akatsuki is the roster default",
+      "source": "https://naruto.fandom.com/wiki/Ten-Tails"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

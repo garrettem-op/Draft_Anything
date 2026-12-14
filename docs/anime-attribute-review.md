@@ -1,0 +1,20 @@
+# Anime attribute review (2026-12-14)
+
+Every Anime pool character was rated individually from the series it comes from, everything that continues it and any comic depiction (owner ruling 2026-11-20). Each row lists the full attribute line stored in `data/pools-anime.js`. These are editorial ratings on the game's 1-99 scale and are never shown to players.
+
+Attribute order: spd agi str siz lep end tch acc ref iq clu ldr.
+
+| Character | Attributes | Evidence | Source |
+| --- | --- | --- | --- |
+| Goku | `spd=97,agi=96,str=97,siz=58,lep=99,end=98,tch=97,acc=92,ref=98,iq=62,clu=97,ldr=78` | Dragon Ball: fastest-growing fighter of the series; wins the Tournament of Power and trades blows with gods like Beerus and Jiren. A poor planner outside a fight, so Game IQ stays low. | https://en.wikipedia.org/wiki/Goku |
+| Saitama | `spd=99,agi=95,str=99,siz=58,lep=99,end=99,tch=78,acc=88,ref=97,iq=60,clu=88,ldr=50` | One-Punch Man: ends Boros and every other foe with a single punch and is never hurt; little technique beyond raw power, and he has no interest in leading anyone. | https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man) |
+| Satoru Gojo | `spd=97,agi=96,str=84,siz=68,lep=96,end=90,tch=99,acc=98,ref=99,iq=95,clu=93,ldr=80` | Jujutsu Kaisen: Limitless and the Six Eyes make him untouchable; wins with Infinite Void in a fraction of a second and leads the students at Jujutsu High. | https://en.wikipedia.org/wiki/Satoru_Gojo |
+| Frieza | `spd=97,agi=94,str=96,siz=42,lep=99,end=97,tch=92,acc=96,ref=95,iq=90,clu=76,ldr=93` | Dragon Ball: galactic emperor who destroyed Planet Vegeta and commands a huge army; cunning, ruthless and quick to train himself past Goku. | https://en.wikipedia.org/wiki/Frieza |
+| Ichigo Kurosaki | `spd=96,agi=94,str=90,siz=66,lep=95,end=94,tch=92,acc=86,ref=95,iq=68,clu=94,ldr=80` | Bleach: substitute Soul Reaper who beats Byakuya, Ulquiorra and Aizen; an instinctive swordsman more than a tactician. | https://en.wikipedia.org/wiki/Ichigo_Kurosaki |
+| Piccolo | `spd=89,agi=88,str=87,siz=80,lep=94,end=92,tch=91,acc=90,ref=90,iq=92,clu=86,ldr=86` | Dragon Ball: Namekian warrior, strategist and Gohan's teacher; keeps up with but trails Goku, and plans the Z Fighters' fights against Cell and the Red Ribbon Army. | https://en.wikipedia.org/wiki/Piccolo_(Dragon_Ball) |
+| Tobi (Obito Uchiha) | `spd=92,agi=94,str=78,siz=64,lep=90,end=88,tch=96,acc=93,ref=95,iq=93,clu=88,ldr=90` | Naruto Shippuden: Kamui lets him phase through attacks and teleport; plots the Fourth Great Ninja War and commands the Akatsuki from the shadows. | https://en.wikipedia.org/wiki/Obito_Uchiha |
+| Hit | `spd=97,agi=98,str=90,siz=72,lep=94,end=93,tch=99,acc=99,ref=99,iq=92,clu=96,ldr=66` | Dragon Ball Super: legendary assassin whose Time-Skip freezes time for a fraction of a second; precise, patient and hard to land a hit on. | https://dragonball.fandom.com/wiki/Hit |
+| Jinbe | `spd=80,agi=82,str=95,siz=94,lep=80,end=96,tch=94,acc=86,ref=88,iq=86,clu=92,ldr=94` | One Piece: Fish-Man karate master and former Warlord; immensely strong in and out of water and a respected leader of the Sun Pirates and the Fish-Man Island cause. | https://onepiece.fandom.com/wiki/Jinbe |
+| Shenron | `spd=70,agi=55,str=85,siz=99,lep=90,end=90,tch=40,acc=40,ref=45,iq=90,clu=60,ldr=55` | Dragon Ball: the Eternal Dragon who grants wishes; huge and godlike in what it can grant, but it never fights, so its combat ratings stay low. | https://dragonball.fandom.com/wiki/Shenron |
+| Koro-sensei | `spd=99,agi=99,str=78,siz=74,lep=97,end=90,tch=97,acc=92,ref=99,iq=98,clu=88,ldr=94` | Assassination Classroom: moves at Mach 20 and regenerates; a gifted teacher who outthinks the whole class trying to kill him. | https://en.wikipedia.org/wiki/Koro-sensei |
+| Doraemon | `spd=48,agi=50,str=45,siz=30,lep=55,end=62,tch=88,acc=62,ref=55,iq=78,clu=55,ldr=58` | Doraemon: robot cat from the 22nd century who wins with gadgets from his four-dimensional pocket, not with strength or speed. | https://en.wikipedia.org/wiki/Doraemon_(character) |

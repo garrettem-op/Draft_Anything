@@ -53,7 +53,8 @@ test('in real seeded fights a rival Commander costs the army: fewer wins and mor
     for(const kind of ['affinity','neutral','rival']){
       DA_ARMY_COMMAND.relation=(force,id)=>force.id==='last-alliance'&&id?{kind,basis:'fixture'}:real(force,id);
       let wins=0,enemy=0,flags=null;
-      for(let i=0;i<60;i++){
+      // 120 seeded rosters (was 60): the Anime pool add reshuffled the rosters and 60 left the rival effect inside noise.
+      for(let i=0;i<120;i++){
         const roster=randomRosters('brawl',getCands('mashup'),1,rngFrom('v3-command:roster:'+i))[0];
         const A=teamScore('brawl',roster),B=teamScore('brawl',roster);
         A.armyId='last-alliance';B.armyId='angband-host';A.armyField=DA_ARMY_BATTLE.fields[i%5];

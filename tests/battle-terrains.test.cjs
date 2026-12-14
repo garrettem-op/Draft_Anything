@@ -95,7 +95,9 @@ test('kit changes how the troops trade: in their element an army comes out ahead
       }
       return sum/n;
     }`);
-  const N=60,trade=(a,b,name,dry)=>app.run(`kitTrade('${a}','${b}','${name}',${dry},${N})`);
+  // 240 seeded fights (was 60): adding the Anime pool reshuffled the random rosters and 60 fights left the sky kit
+  // within noise for the Pandoran riders (0.078 vs 0.066); 240 measures the effect itself.
+  const N=240,trade=(a,b,name,dry)=>app.run(`kitTrade('${a}','${b}','${name}',${dry},${N})`);
   for(const [a,b,name,better] of [['gungan-grand-army','spartans-300-film','Atlantis',true],['pandoran-riders','rohirrim','Open sky',true],['spartans-300-film','zergling-brood','Open ocean',false]]){
     const wet=trade(a,b,name,false),dry=trade(a,b,name,true);
     assert.ok(better?wet<dry:wet>dry,a+' vs '+b+' on '+name+': '+wet.toFixed(3)+' with kit, '+dry.toFixed(3)+' without');

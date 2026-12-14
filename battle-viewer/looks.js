@@ -896,6 +896,20 @@
       'farfetch-d': 'sp=c skin=brown ears=none face=bill belly=cream prop=club propCol=felt h=0.7', 'dodrio': 'sp=c skin=brown ears=none face=beak hair=black hs=mohawk', 'muk': 'sp=c skin=purple ears=none face=ghost bulk=1.5 h=0.9', 'cloyster': 'sp=c skin=violet ears=horns face=none shell',
       'lickitung': 'sp=c skin=pink ears=none face=trunk belly=cream tail bulk=1.3', 'seaking': 'sp=c skin=orange ears=fin face=horn belly=white tail', 'dewgong': 'sp=c skin=white ears=none face=horn tail aura=ice', 'omastar': 'sp=c skin=sky ears=none face=fangs shell tentacles',
     },
+    anime: {
+      'goku': 'hair=black hs=spiky out=orange chest=orange sleeveless=1 belt=blue gloves=blue boots=blue acc=blue bulk=1.15 aura=energy',
+      'saitama': 'bald face=plain out=yellow belt=dark gloves=red boots=red cape=white back=cape',
+      'satoru-gojo': 'hair=white hs=spiky face=domino mask=black out=black belt=dark boots=black',
+      'frieza': 'sp=c skin=white ears=none face=plain hg=dome helm=purple out=white chest=purple tail h=0.8',
+      'ichigo-kurosaki': 'hair=ginger hs=spiky out=black sleeves=black belt=white boots=black prop=sword',
+      'piccolo': 'sp=c skin=green ears=pointy face=plain out=purple belt=blue cape=white back=cape hg=dome helm=white boots=brown h=1.1',
+      'tobi-obito-uchiha': 'hair=black hs=short hg=fullmask helm=orange out=black chest=red gloves=dark boots=dark',
+      'hit': 'sp=c skin=purple ears=none face=plain hg=dome helm=dkbrown out=dkbrown chest=purple boots=dark h=1.15',
+      'jinbe': 'sp=c skin=blue face=plain hair=black hs=long out=orange chest=blue sleeves=blue belt=dark bulk=1.45 h=1.3',
+      'shenron': 'sp=c skin=green ears=pointy face=fangs crest=lime tail h=1.4 bulk=1.4 aura=energy',
+      'koro-sensei': 'sp=c skin=yellow ears=none face=plain hg=crown helm=black out=black collar=lime h=1.2 bulk=1.3',
+      'doraemon': 'sp=r skin=blue out=white belly=white ears=none face=plain collar=red nose=red h=0.7 bulk=1.3'
+    },
     rangers: {},
   };
 
