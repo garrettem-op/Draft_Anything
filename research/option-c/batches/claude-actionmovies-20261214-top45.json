@@ -1,0 +1,797 @@
+{
+ "batchId": "Claude manual-research batch actionmovies-20261214-top45",
+ "schemaVersion": 1,
+ "pool": "actionmovies",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia, the AFI Catalog and the franchise wikis (Super Mario Wiki, Stephen King Wiki, Universal Studios Wiki, Avatar Wiki). Each feat names its film, game or comic.",
+ "characters": [
+  {
+   "id": "actionmovies:Hellboy",
+   "continuity": "Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics; the 2019 reboot is not counted; the roster version is the Hellboy (2004) film",
+   "summary": "Hellboy is Anung Un Rama, a demon summoned to Earth in 1944 and raised by Professor Broom as an agent of the B.P.R.D. His stone Right Hand of Doom is the key to the Ogdru Jahad. He shrugs off fire, heals quickly, carries the oversized revolver called the Samaritan and fights with relics and charms. In the comics (The Wild Hunt) he takes up Excalibur as the heir of Arthur's line.",
+   "offense": {
+    "domains": [
+     "melee",
+     "magic"
+    ],
+    "techniques": [
+     "Right Hand of Doom punches",
+     "The Samaritan revolver",
+     "Holy relics and charms",
+     "Excalibur (comics)"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fire immunity",
+     "Rapid healing from nearly all injuries"
+    ]
+   },
+   "weaknesses": [
+    "Poor aim",
+    "Impulsive"
+   ],
+   "depictions": [
+    {
+     "title": "Hellboy (2004)",
+     "kind": "source"
+    },
+    {
+     "title": "Hellboy II: The Golden Army (2008)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Mike Mignola's Hellboy comics (1993-)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Strong leaps"
+   ],
+   "limitations": [
+    "Can still be wounded by ordinary weapons"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hellboy",
+     "supports": "Hellboy: Right Hand of Doom, true name, fire immunity, healing factor, the Samaritan, Excalibur in The Wild Hunt, Hellboy in Hell, film history."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hellboy_(2004_film)",
+     "supports": "Hellboy (2004 film): Ron Perlman, Sammael, Rasputin."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought and destroyed the regenerating hound Sammael through the Moscow and New York subways.",
+     "citation": "Hellboy (2004) (Wikipedia: Hellboy (2004 film))",
+     "depiction": "Hellboy (2004)",
+     "source": 1
+    },
+    {
+     "claim": "Took up Excalibur as Arthur's heir to lead Britain against Nimue.",
+     "citation": "Hellboy: The Wild Hunt (2008-2009) (Wikipedia: Hellboy)",
+     "depiction": "Mike Mignola's Hellboy comics (1993-)",
+     "source": 0
+    },
+    {
+     "claim": "Fought his way through Hell after his death and was resurrected.",
+     "citation": "Hellboy in Hell (2012-2016) (Wikipedia: Hellboy)",
+     "depiction": "Mike Mignola's Hellboy comics (1993-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Sammael",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hellboy (2004)",
+     "depiction": "Hellboy (2004)",
+     "source": 1
+    },
+    {
+     "opponent": "Prince Nuada",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hellboy II: The Golden Army (2008)",
+     "depiction": "Hellboy II: The Golden Army (2008)",
+     "source": 1
+    },
+    {
+     "opponent": "Nimue",
+     "result": "loss",
+     "citation": "See source",
+     "note": "The Storm and the Fury (2011), killed as he slew her",
+     "depiction": "Mike Mignola's Hellboy comics (1993-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "He fights with holy relics and charms and wields Excalibur in The Wild Hunt; his Right Hand of Doom is a mystic artifact (Wikipedia: Hellboy).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "A healing factor lets him recover quickly from nearly all injuries and makes him immune to disease (Wikipedia: Hellboy).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2019 reboot and the 2024 film The Crooked Man are separate continuities and are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1990 miniseries and the novel are separate depictions and are not counted; the roster version is the It: Chapter One (2017) film",
+   "summary": "Pennywise is the form chosen by It, an ancient entity that wakes every 27 years to feed on the children of Derry. It shapeshifts into each victim's fear, casts illusions, hypnotises with the deadlights and drives people like Henry Bowers to violence. The Losers' Club wounded it in 2016 and destroyed it in It Chapter Two by shrinking it with mockery and crushing its heart.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Shapeshifting into fears",
+     "Illusions",
+     "Deadlights hypnosis",
+     "Influencing minds"
+    ],
+    "range": "melee / psychic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Recovers from a bolt gun shot to the head and impalement"
+    ]
+   },
+   "weaknesses": [
+    "Weakened when victims stop fearing it",
+    "Shrinks when mocked"
+   ],
+   "depictions": [
+    {
+     "title": "It: Chapter One (2017)",
+     "kind": "source"
+    },
+    {
+     "title": "It Chapter Two (2019)",
+     "kind": "sequel"
+    },
+    {
+     "title": "It: Welcome to Derry (2025)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Moves through the sewers and appears anywhere in Derry"
+   ],
+   "limitations": [
+    "Bound to Derry and its feeding cycle"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/It_(character)",
+     "supports": "It (character): film depictions (2017, 2019), Welcome to Derry (2025), deadlights, defeat by mockery and heart crushing."
+    },
+    {
+     "url": "https://stephenking.fandom.com/wiki/It_(Creature)",
+     "supports": "Stephen King Wiki: It's forms and abilities."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took the form of each Loser's worst fear, from the leper to the painting woman.",
+     "citation": "It (2017) (Wikipedia: It (character))",
+     "depiction": "It: Chapter One (2017)",
+     "source": 0
+    },
+    {
+     "claim": "Grew into a towering clown-spider hybrid in the cavern beneath Neibolt Street.",
+     "citation": "It Chapter Two (2019) (Wikipedia: It (character))",
+     "depiction": "It Chapter Two (2019)",
+     "source": 0
+    },
+    {
+     "claim": "Hypnotised Beverly with the deadlights, leaving her floating in its lair.",
+     "citation": "It (2017) (Stephen King Wiki)",
+     "depiction": "It: Chapter One (2017)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Losers' Club",
+     "result": "loss",
+     "citation": "See source",
+     "note": "It (2017), beaten back into the sewers",
+     "depiction": "It: Chapter One (2017)",
+     "source": 0
+    },
+    {
+     "opponent": "The Losers' Club",
+     "result": "loss",
+     "citation": "See source",
+     "note": "It Chapter Two (2019), heart crushed",
+     "depiction": "It Chapter Two (2019)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Its deadlights hypnotise anyone who looks into them, and it casts fear illusions on the Losers (Wikipedia: It (character)).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "It recovers from a bolt gun shot to the head and an impaling in It (2017) and returns whole in Chapter Two (Stephen King Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "giants",
+     "claim": "It grows into a towering clown-spider hybrid in It Chapter Two (Wikipedia: It (character)).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 1990 miniseries (Tim Curry) and the 1986 novel are separate depictions."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:Frankenstein's Monster",
+   "continuity": "The Monster in Universal's Frankenstein (1931) and its sequels from Bride of Frankenstein (1935) to Abbott and Costello Meet Frankenstein (1948), with comic adaptations of the Universal films; the roster version is the Frankenstein (1931) film",
+   "summary": "Henry Frankenstein builds the Monster from corpses and brings it to life with lightning. Hounded by villagers, it kills Fritz and Dr. Waldman and is trapped in the burning windmill, yet it survives into Bride of Frankenstein. Lightning restores its strength in The Ghost of Frankenstein, and it fights the Wolf Man in Frankenstein Meets the Wolf Man (1943).",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Crushing strength",
+     "Strangling grip"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survives the burning windmill and the flooded dungeon"
+    ]
+   },
+   "weaknesses": [
+    "Fears fire",
+    "Slow and clumsy",
+    "Childlike mind"
+   ],
+   "depictions": [
+    {
+     "title": "Frankenstein (1931)",
+     "kind": "source"
+    },
+    {
+     "title": "Bride of Frankenstein (1935)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Frankenstein Meets the Wolf Man (1943)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Walking only"
+   ],
+   "limitations": [
+    "Weakens without electrical recharge in the sequels"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Frankenstein%27s_monster",
+     "supports": "Frankenstein's monster: the Universal films and Karloff's portrayal."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/3925-FRANKENSTEIN",
+     "supports": "AFI Catalog: Frankenstein (1931) plot."
+    },
+    {
+     "url": "https://universalstudios.fandom.com/wiki/Frankenstein%27s_monster",
+     "supports": "Universal Studios Wiki: the Monster across the Universal sequels."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brought to life by lightning in Henry Frankenstein's tower laboratory.",
+     "citation": "Frankenstein (1931) (AFI Catalog)",
+     "depiction": "Frankenstein (1931)",
+     "source": 1
+    },
+    {
+     "claim": "Survived the burning windmill and escaped into the countryside.",
+     "citation": "Bride of Frankenstein (1935) (Wikipedia: Frankenstein's monster)",
+     "depiction": "Frankenstein (1931)",
+     "source": 0
+    },
+    {
+     "claim": "Was restored to full strength by a lightning strike.",
+     "citation": "The Ghost of Frankenstein (1942) (Universal Studios Wiki)",
+     "depiction": "Frankenstein (1931)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Fritz",
+     "result": "win",
+     "citation": "See source",
+     "note": "Frankenstein (1931)",
+     "depiction": "Frankenstein (1931)",
+     "source": 1
+    },
+    {
+     "opponent": "The Wolf Man",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Frankenstein Meets the Wolf Man (1943), the fight ends when the dam bursts",
+     "depiction": "Frankenstein (1931)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Mary Shelley's 1818 novel and later reboots such as Victor Frankenstein (2015) are separate depictions."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:RoboCop",
+   "continuity": "RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus The Terminator 1992, BOOM! 2013-2014); the 2014 reboot is not counted; the roster version is the RoboCop (1987) film",
+   "summary": "Officer Alex Murphy is killed by Clarence Boddicker's gang and rebuilt by OCP as RoboCop. His titanium armor shrugs off small-arms fire, his targeting system makes him a perfect shot with the Auto-9, and his directives hold him back until he breaks free to arrest Dick Jones. He destroys Cain in RoboCop 2 and flies with a jetpack against the Rehab in RoboCop 3.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "Auto-9 machine pistol",
+     "Targeting system",
+     "Data spike",
+     "Jetpack (RoboCop 3)"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Titanium-laminated Kevlar armor",
+     "Cybernetic titanium-alloy armor shrugs off small-arms fire"
+    ]
+   },
+   "weaknesses": [
+    "Directive 4 blocks him from arresting OCP officers",
+    "Slow and heavy"
+   ],
+   "depictions": [
+    {
+     "title": "RoboCop (1987)",
+     "kind": "source"
+    },
+    {
+     "title": "RoboCop 2 (1990)",
+     "kind": "sequel"
+    },
+    {
+     "title": "RoboCop 3 (1993)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Police cruiser",
+    "Jetpack in RoboCop 3"
+   ],
+   "limitations": [
+    "Needs repair and baby-food paste; heavy weapons can break him"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/RoboCop_(character)",
+     "supports": "RoboCop (character): Alex Murphy, armor, Auto-9, directives, films and comics."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/RoboCop_3",
+     "supports": "RoboCop 3: jetpack flight against the Rehab and the Otomo androids."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Clarence Boddicker and fired Dick Jones out of the OCP tower window.",
+     "citation": "RoboCop (1987) (Wikipedia: RoboCop (character))",
+     "depiction": "RoboCop (1987)",
+     "source": 0
+    },
+    {
+     "claim": "Tore the brain out of the cyborg Cain.",
+     "citation": "RoboCop 2 (1990) (Wikipedia: RoboCop (character))",
+     "depiction": "RoboCop 2 (1990)",
+     "source": 0
+    },
+    {
+     "claim": "Flew a jetpack against the Rehab and defeated the Otomo ninja androids.",
+     "citation": "RoboCop 3 (1993) (Wikipedia: RoboCop 3)",
+     "depiction": "RoboCop 2 (1990)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Clarence Boddicker",
+     "result": "win",
+     "citation": "See source",
+     "note": "RoboCop (1987)",
+     "depiction": "RoboCop (1987)",
+     "source": 0
+    },
+    {
+     "opponent": "ED-209",
+     "result": "win",
+     "citation": "See source",
+     "note": "RoboCop (1987)",
+     "depiction": "RoboCop (1987)",
+     "source": 0
+    },
+    {
+     "opponent": "Cain (RoboCop 2)",
+     "result": "win",
+     "citation": "See source",
+     "note": "RoboCop 2 (1990)",
+     "depiction": "RoboCop 2 (1990)",
+     "source": 0
+    },
+    {
+     "opponent": "Skynet",
+     "result": "win",
+     "citation": "See source",
+     "note": "RoboCop Versus The Terminator (1992)",
+     "depiction": "RoboCop 3 (1993)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "A jetpack lets him fly into battle against the Rehab in RoboCop 3 (Wikipedia: RoboCop 3).",
+     "source": 1
+    },
+    {
+     "tag": "tech",
+     "claim": "A cyborg in titanium armor with a targeting system, data spike and Auto-9 built by OCP (Wikipedia: RoboCop (character)).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2014 reboot and the 1994 TV series are separate continuities."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (2009) film",
+   "summary": "Neytiri is the daughter of Eytukan, the Omaticaya clan leader, and Mo'at, its spiritual leader. A master hunter and archer, she trains Jake Sully, rides her ikran Seze into battle and kills Colonel Quaritch with two arrows to save Jake. She later leads her family's fight against the RDA's return.",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Na'vi longbow",
+     "Knife fighting",
+     "Ikran riding",
+     "Tsaheylu bond with animals"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Na'vi agility and reflexes"
+    ]
+   },
+   "weaknesses": [
+    "Grief and rage after losing family",
+    "Vulnerable to Earth gunfire"
+   ],
+   "depictions": [
+    {
+     "title": "Avatar (2009)",
+     "kind": "source"
+    },
+    {
+     "title": "Avatar: The Way of Water (2022)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Avatar: Fire and Ash (2025)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Rides the ikran Seze",
+    "Climbs and leaps through the forest"
+   ],
+   "limitations": [
+    "Na'vi are ordinary mortals of Pandora"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Neytiri",
+     "supports": "Neytiri: Omaticaya, daughter of Eytukan and Mo'at, archer, killing Quaritch, sequels."
+    },
+    {
+     "url": "https://james-camerons-avatar.fandom.com/wiki/Neytiri",
+     "supports": "Avatar Wiki: Neytiri's skills, ikran Seze and appearances."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Colonel Quaritch with two arrows to save Jake.",
+     "citation": "Avatar (2009) (Wikipedia: Neytiri)",
+     "depiction": "Avatar (2009)",
+     "source": 0
+    },
+    {
+     "claim": "Led a charge on her ikran in the Battle of the Tree of Souls.",
+     "citation": "Avatar (2009) (Avatar Wiki)",
+     "depiction": "Avatar (2009)",
+     "source": 1
+    },
+    {
+     "claim": "Fought the RDA on the tulkun hunting ship to rescue her children.",
+     "citation": "Avatar: The Way of Water (2022) (Wikipedia: Neytiri)",
+     "depiction": "Avatar: The Way of Water (2022)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Colonel Miles Quaritch",
+     "result": "win",
+     "citation": "See source",
+     "note": "Avatar (2009)",
+     "depiction": "Avatar (2009)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Rides her ikran Seze through the skies and into the Battle of the Tree of Souls (Avatar Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "stealth",
+     "claim": "A hunter who stalks Jake unseen through the night forest before saving him from the viperwolves (Avatar Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "giants",
+     "claim": "Na'vi like Neytiri stand about three meters tall, well over the eight-foot giants line (Wikipedia: Neytiri).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Video games such as Frontiers of Pandora star other Na'vi."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:Snake Eyes",
+   "continuity": "Snake Eyes (Ray Park) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eyes reboot is not counted; the roster version is the G.I. Joe: The Rise of Cobra (2009) film",
+   "summary": "Snake Eyes is the masked, silent commando of G.I. Joe. Trained by the Arashikage clan alongside Storm Shadow, he is a master of the sword, holds black belts in twelve fighting systems and is equally skilled with firearms and explosives. He defeated Storm Shadow in The Rise of Cobra and captured him in Retaliation.",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Katana and sword fighting",
+     "Ninjutsu",
+     "Firearms and explosives",
+     "Silent infiltration"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Elite reflexes and training"
+    ]
+   },
+   "weaknesses": [
+    "Mute"
+   ],
+   "depictions": [
+    {
+     "title": "G.I. Joe: The Rise of Cobra (2009)",
+     "kind": "source"
+    },
+    {
+     "title": "G.I. Joe: Retaliation (2013)",
+     "kind": "sequel"
+    },
+    {
+     "title": "G.I. Joe comics (Marvel 1982-1994, IDW 2009-)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Ninja parkour"
+   ],
+   "limitations": [
+    "An ordinary human body"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)",
+     "supports": "Snake Eyes (G.I. Joe): Arashikage training, weapons, twelve fighting systems, films, comics, notable fights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Storm Shadow in their duel beneath the polar ice.",
+     "citation": "G.I. Joe: The Rise of Cobra (2009) (Wikipedia: Snake Eyes)",
+     "depiction": "G.I. Joe: The Rise of Cobra (2009)",
+     "source": 0
+    },
+    {
+     "claim": "Captured Storm Shadow in the Himalayas.",
+     "citation": "G.I. Joe: Retaliation (2013) (Wikipedia: Snake Eyes)",
+     "depiction": "G.I. Joe: Retaliation (2013)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated an armored Cobra Commander.",
+     "citation": "G.I. Joe: A Real American Hero #150 (Marvel) (Wikipedia: Snake Eyes)",
+     "depiction": "G.I. Joe comics (Marvel 1982-1994, IDW 2009-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Storm Shadow",
+     "result": "win",
+     "citation": "See source",
+     "note": "G.I. Joe: The Rise of Cobra (2009)",
+     "depiction": "G.I. Joe: The Rise of Cobra (2009)",
+     "source": 0
+    },
+    {
+     "opponent": "Firefly",
+     "result": "win",
+     "citation": "See source",
+     "note": "World War III arc (IDW)",
+     "depiction": "G.I. Joe comics (Marvel 1982-1994, IDW 2009-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Moves silently as a ninja infiltrator; his creed is move with the wind and you will never be heard (Wikipedia: Snake Eyes).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Henry Golding's 2021 Snake Eyes is a reboot with another origin."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  },
+  {
+   "id": "actionmovies:Storm Shadow",
+   "continuity": "Storm Shadow (Lee Byung-hun) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eyes reboot is not counted; the roster version is the G.I. Joe: The Rise of Cobra (2009) film",
+   "summary": "Storm Shadow (Thomas Arashikage) is Snake Eyes' sword brother and rival from the Arashikage clan. As Cobra's assassin he fights with katana, bow and shuriken. He survives his defeat in The Rise of Cobra, turns on Cobra in Retaliation and kills Zartan alongside the Joes.",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Twin katanas",
+     "Longbow",
+     "Shuriken",
+     "Ninjutsu"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Elite reflexes and training"
+    ]
+   },
+   "weaknesses": [
+    "Driven by revenge for the Hard Master"
+   ],
+   "depictions": [
+    {
+     "title": "G.I. Joe: The Rise of Cobra (2009)",
+     "kind": "source"
+    },
+    {
+     "title": "G.I. Joe: Retaliation (2013)",
+     "kind": "sequel"
+    },
+    {
+     "title": "G.I. Joe comics (Marvel 1982-1994, IDW 2009-)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Ninja parkour"
+   ],
+   "limitations": [
+    "An ordinary human body"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)",
+     "supports": "Storm Shadow (G.I. Joe): Arashikage, weapons (bow, katana, shuriken, sai, nunchaku), films, comics, costume."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Zartan to avenge the Hard Master.",
+     "citation": "G.I. Joe: Retaliation (2013) (Wikipedia: Storm Shadow)",
+     "depiction": "G.I. Joe: Retaliation (2013)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Snake Eyes in the Cobra base beneath the polar ice.",
+     "citation": "G.I. Joe: The Rise of Cobra (2009) (Wikipedia: Storm Shadow)",
+     "depiction": "G.I. Joe: The Rise of Cobra (2009)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Snake Eyes",
+     "result": "loss",
+     "citation": "See source",
+     "note": "G.I. Joe: The Rise of Cobra (2009)",
+     "depiction": "G.I. Joe: The Rise of Cobra (2009)",
+     "source": 0
+    },
+    {
+     "opponent": "Zartan",
+     "result": "win",
+     "citation": "See source",
+     "note": "G.I. Joe: Retaliation (2013)",
+     "depiction": "G.I. Joe: Retaliation (2013)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "A ninja assassin trained by the Arashikage clan to strike unseen for Cobra (Wikipedia: Storm Shadow).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Andrew Koji's 2021 version is a reboot."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  }
+ ]
+}

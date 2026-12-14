@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Keeps one fixed shape and form."],
  "toons:Amethyst": ["yes", "The best shapeshifter of the Crystal Gems, she becomes the Purple Puma and many animals (Steven Universe Wiki: Amethyst).", "https://steven-universe.fandom.com/wiki/Amethyst"],
  "toons:The Iron Giant": ["no", "Keeps one fixed shape and form."],
- "toons:Captain Planet": ["no", "Keeps one fixed shape and form."]
+ "toons:Captain Planet": ["no", "Keeps one fixed shape and form."],
+ "games:Wario": ["yes", "Wario Land II and 3 transform him into Fat, Flat, Puffy, Zombie, Vampire and Bat Wario among other forms (Super Mario Wiki: Wario).", "https://www.mariowiki.com/Wario"],
+ "actionmovies:Hellboy": ["no", "Keeps one fixed shape and form."],
+ "actionmovies:Pennywise": ["yes", "It becomes each victim's fear, from the leper and the painting woman to a headless boy, in It (2017) (Wikipedia: It (character)).", "https://en.wikipedia.org/wiki/It_(character)"],
+ "actionmovies:Frankenstein's Monster": ["no", "Keeps one fixed shape and form."],
+ "actionmovies:RoboCop": ["no", "Keeps one fixed shape and form."],
+ "actionmovies:Neytiri": ["no", "Keeps one fixed shape and form."],
+ "actionmovies:Snake Eyes": ["no", "Keeps one fixed shape and form."],
+ "actionmovies:Storm Shadow": ["no", "Keeps one fixed shape and form."]
 };
 })(typeof window!=='undefined'?window:globalThis);

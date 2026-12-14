@@ -168,6 +168,12 @@
  ["toons:Amethyst", "Whip lash", "melee", 2, 0.24, ["melee"], 3, "https://steven-universe.fandom.com/wiki/Amethyst", "Smaller than other Quartzes."],
  ["toons:The Iron Giant", "Defensive ray", "tech", 4, 0.3, ["tech", "energy"], 4, "https://en.wikipedia.org/wiki/The_Iron_Giant", "His weapons activate when he is attacked."],
  ["toons:Captain Planet", "Elemental fist", "elemental", 3, 0.28, ["elemental", "melee"], 3, "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers", "Pollution weakens him until he is cleaned."],
+// Wario and Action Movies top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-*-20261214-top45.json.
+ ["actionmovies:Hellboy", "Right Hand of Doom", "melee", 3, 0.28, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Hellboy", "Poor aim; he can still be wounded by ordinary weapons."],
+ ["actionmovies:Pennywise", "Deadlights", "psychic", 3, 0.28, ["psychic"], 3, "https://en.wikipedia.org/wiki/It_(character)", "Loses power when its victims stop fearing it."],
+ ["actionmovies:Frankenstein's Monster", "Crushing grip", "melee", 2, 0.2, ["melee"], 4, "https://en.wikipedia.org/wiki/Frankenstein%27s_monster", "Slow and clumsy; driven off by fire."],
+ ["actionmovies:RoboCop", "Auto-9 burst", "tech", 2, 0.26, ["tech", "melee"], 3, "https://en.wikipedia.org/wiki/RoboCop_(character)", "Directive 4 and heavy weapons can stop him."],
+ ["actionmovies:Neytiri", "Na'vi longbow", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Neytiri", "Vulnerable to Earth gunfire and armor."],
  // Ghost Rider forms of existing characters (2026-12-12): sourced from research/option-c/batches/claude-mcu-20261212-ghost-rider-forms.json.
  ["mcu:The Punisher|Cosmic Ghost Rider", "Cosmic Penance and Power Cosmic hellfire", "cosmic", 4, 0.3, ["cosmic", "magic"], 3, "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666)", "Death deities can command him because he is technically dead (Hela, Guardians of the Galaxy vol. 6 #5); a big enough blow destroys him (the Fallen One with Mjolnir, Thanos vol. 2 #17)."],
  ["mcu:Phil Coulson|Ghost Rider (Phil Coulson)", "Hellfire incineration", "magic", 3, 0.24, ["magic", "elemental"], 3, "https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance", "Held for one fight only; the possession burned out the GH.325 keeping him alive."],

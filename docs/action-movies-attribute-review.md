@@ -90,3 +90,150 @@ Highlander (1986), Christopher Lambert’s adult Immortal before the Prize.
 | ldr | 76 | Seasoned ally and mentor |
 
 [Highlander (1986) film synopsis: training and final duel](https://catalog.afi.com/Film/57357-) · [Highlander (1986): Ramírez training, the Gathering and final Highlands scene](https://www.imdb.com/title/tt0091203/plotsummary/)
+
+### Hellboy
+
+Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 70 | Movement speed in the film |
+| agi | 72 | Agility in the film |
+| str | 94 | Breaks stone and hounds with the Right Hand of Doom |
+| siz | 80 | Body size |
+| lep | 72 | Jumping |
+| end | 96 | Healing factor and fire immunity |
+| tch | 85 | Decades of B.P.R.D. monster fighting |
+| acc | 58 | Admits his aim is poor |
+| ref | 82 | Reactions |
+| iq | 78 | Tactical sense |
+| clu | 90 | Composure under pressure |
+| ldr | 72 | Leadership |
+
+[Hellboy](https://en.wikipedia.org/wiki/Hellboy) · [Hellboy (2004 film)](https://en.wikipedia.org/wiki/Hellboy_(2004_film))
+
+### Pennywise
+
+Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025)
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 75 | Movement speed in the film |
+| agi | 80 | Agility in the film |
+| str | 72 | Strength in the film |
+| siz | 70 | Body size |
+| lep | 72 | Jumping |
+| end | 95 | Recovers from a bolt gun to the head |
+| tch | 70 | Fighting technique |
+| acc | 72 | Accuracy |
+| ref | 86 | Reactions |
+| iq | 88 | Plans its feeding over centuries |
+| clu | 90 | Composure under pressure |
+| ldr | 60 | Works alone through fear |
+
+[It (character)](https://en.wikipedia.org/wiki/It_(character)) · [Stephen King Wiki](https://stephenking.fandom.com/wiki/It_(Creature))
+
+### Frankenstein's Monster
+
+The Monster in Universal's Frankenstein (1931) and its sequels from Bride of Frankenstein (1935) to Abbott and Costello Meet Frankenstein (1948), with comic adaptations of the Universal films
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 45 | Lumbering walk |
+| agi | 40 | Agility in the film |
+| str | 92 | Overpowers men and breaks free of chains |
+| siz | 82 | Body size |
+| lep | 48 | Jumping |
+| end | 94 | Durability and stamina |
+| tch | 40 | Fighting technique |
+| acc | 35 | Accuracy |
+| ref | 45 | Reactions |
+| iq | 30 | Childlike mind |
+| clu | 55 | Composure under pressure |
+| ldr | 30 | Follows Ygor, never leads |
+
+[Frankenstein's monster](https://en.wikipedia.org/wiki/Frankenstein%27s_monster) · [AFI Catalog](https://catalog.afi.com/Film/3925-FRANKENSTEIN) · [Universal Studios Wiki](https://universalstudios.fandom.com/wiki/Frankenstein%27s_monster)
+
+### RoboCop
+
+RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus The Terminator 1992, BOOM! 2013-2014)
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 45 | Heavy, deliberate walk |
+| agi | 40 | Stiff cyborg movement |
+| str | 90 | Strength in the film |
+| siz | 74 | Body size |
+| lep | 35 | Too heavy to jump |
+| end | 97 | Titanium armor shrugs off gunfire |
+| tch | 82 | Fighting technique |
+| acc | 97 | Computer targeting with the Auto-9 |
+| ref | 80 | Reactions |
+| iq | 82 | Tactical sense |
+| clu | 92 | Composure under pressure |
+| ldr | 78 | Leadership |
+
+[RoboCop (character)](https://en.wikipedia.org/wiki/RoboCop_(character)) · [RoboCop 3](https://en.wikipedia.org/wiki/RoboCop_3)
+
+### Neytiri
+
+Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 90 | Movement speed in the film |
+| agi | 94 | Runs and climbs through the canopy |
+| str | 80 | Strength in the film |
+| siz | 86 | About three meters tall |
+| lep | 92 | Jumping |
+| end | 88 | Durability and stamina |
+| tch | 90 | Fighting technique |
+| acc | 96 | Kills Quaritch with two arrows |
+| ref | 94 | Reactions |
+| iq | 82 | Tactical sense |
+| clu | 90 | Composure under pressure |
+| ldr | 82 | Leadership |
+
+[Neytiri](https://en.wikipedia.org/wiki/Neytiri) · [Avatar Wiki](https://james-camerons-avatar.fandom.com/wiki/Neytiri)
+
+### Snake Eyes
+
+Snake Eyes (Ray Park) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 86 | Movement speed in the film |
+| agi | 97 | Agility in the film |
+| str | 74 | Human-scale strength |
+| siz | 62 | Body size |
+| lep | 88 | Jumping |
+| end | 88 | Durability and stamina |
+| tch | 98 | Black belts in twelve fighting systems |
+| acc | 94 | Accuracy |
+| ref | 97 | Beats Storm Shadow in their duels |
+| iq | 85 | Tactical sense |
+| clu | 96 | Composure under pressure |
+| ldr | 76 | Leadership |
+
+[Snake Eyes (G.I. Joe)](https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe))
+
+### Storm Shadow
+
+Storm Shadow (Lee Byung-hun) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 85 | Movement speed in the film |
+| agi | 96 | Agility in the film |
+| str | 74 | Strength in the film |
+| siz | 62 | Body size |
+| lep | 87 | Jumping |
+| end | 86 | Durability and stamina |
+| tch | 97 | Arashikage swordsmanship |
+| acc | 94 | Accuracy |
+| ref | 95 | Close to Snake Eyes in their duels |
+| iq | 84 | Tactical sense |
+| clu | 92 | Composure under pressure |
+| ldr | 80 | Leads the Arashikage after the Hard Master |
+
+[Storm Shadow (G.I. Joe)](https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe))

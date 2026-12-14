@@ -5006,9 +5006,207 @@ const CHARACTER_ABILITY_RECORDS_TOONS45 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_MIXED45 = {
+  "games:Wario": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "The Jet pot lets him fly across stages in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+      "source": "https://www.mariowiki.com/Wario",
+      "continuity": "Wario across Super Mario Land 2 (1992), the Wario Land series (1994-2008), Wario World (2003), WarioWare (2003-) and Super Smash Bros. (2008-)",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "The Dragon pot lets him breathe fire at enemies in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+      "source": "https://www.mariowiki.com/Wario",
+      "continuity": "Wario across Super Mario Land 2 (1992), the Wario Land series (1994-2008), Wario World (2003), WarioWare (2003-) and Super Smash Bros. (2008-)",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Hellboy": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He fights with holy relics and charms and wields Excalibur in The Wild Hunt; his Right Hand of Doom is a mystic artifact (Wikipedia: Hellboy).",
+      "source": "https://en.wikipedia.org/wiki/Hellboy",
+      "continuity": "Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics; the 2019 reboot is not counted; the roster",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "A healing factor lets him recover quickly from nearly all injuries and makes him immune to disease (Wikipedia: Hellboy).",
+      "source": "https://en.wikipedia.org/wiki/Hellboy",
+      "continuity": "Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics; the 2019 reboot is not counted; the roster",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Pennywise": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Its deadlights hypnotise anyone who looks into them, and it casts fear illusions on the Losers (Wikipedia: It (character)).",
+      "source": "https://en.wikipedia.org/wiki/It_(character)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It recovers from a bolt gun shot to the head and an impaling in It (2017) and returns whole in Chapter Two (Stephen King Wiki).",
+      "source": "https://stephenking.fandom.com/wiki/It_(Creature)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "It grows into a towering clown-spider hybrid in It Chapter Two (Wikipedia: It (character)).",
+      "source": "https://en.wikipedia.org/wiki/It_(character)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:RoboCop": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "A jetpack lets him fly into battle against the Rehab in RoboCop 3 (Wikipedia: RoboCop 3).",
+      "source": "https://en.wikipedia.org/wiki/RoboCop_3",
+      "continuity": "RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus ",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "A cyborg in titanium armor with a targeting system, data spike and Auto-9 built by OCP (Wikipedia: RoboCop (character)).",
+      "source": "https://en.wikipedia.org/wiki/RoboCop_(character)",
+      "continuity": "RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus ",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Neytiri": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "Rides her ikran Seze through the skies and into the Battle of the Tree of Souls (Avatar Wiki).",
+      "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A hunter who stalks Jake unseen through the night forest before saving him from the viperwolves (Avatar Wiki).",
+      "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Na'vi like Neytiri stand about three meters tall, well over the eight-foot giants line (Wikipedia: Neytiri).",
+      "source": "https://en.wikipedia.org/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Snake Eyes": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Moves silently as a ninja infiltrator; his creed is move with the wind and you will never be heard (Wikipedia: Snake Eyes).",
+      "source": "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)",
+      "continuity": "Snake Eyes (Ray Park) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eyes reboo",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Storm Shadow": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A ninja assassin trained by the Arashikage clan to strike unseen for Cobra (Wikipedia: Storm Shadow).",
+      "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)",
+      "continuity": "Storm Shadow (Lee Byung-hun) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eye",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -5851,6 +6049,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Goro": ["fire", "fire-control", "giants", "giant-sized"],
     "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Motaro": ["teleport", "self-teleport"],
+    "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],
@@ -6463,6 +6662,13 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   }),
   actionmovies: Object.freeze({
     "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
+    "Hellboy": ["magic", "magic-item", "healing", "self-regeneration"],
+    "Pennywise": ["psychic", "mind-control", "healing", "self-regeneration", "giants", "size-change"],
+    "Frankenstein's Monster": [],
+    "RoboCop": ["flight", "powered-flight", "tech", "cyborg"],
+    "Neytiri": ["flight", "mount", "stealth", "infiltration", "giants", "giant-sized"],
+    "Snake Eyes": ["stealth", "infiltration"],
+    "Storm Shadow": ["stealth", "infiltration"],
   }),
 });
 /* END GENERATED ABILITY INDEX */

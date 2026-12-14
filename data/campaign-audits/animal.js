@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Not an animal or animal hybrid."],
  "toons:Amethyst": ["no", "Not an animal or animal hybrid."],
  "toons:The Iron Giant": ["no", "Not an animal or animal hybrid."],
- "toons:Captain Planet": ["no", "Not an animal or animal hybrid."]
+ "toons:Captain Planet": ["no", "Not an animal or animal hybrid."],
+ "games:Wario": ["yes", "As Vampire Wario in Wario Land 3 he turns into a bat and flies (Super Mario Wiki: Wario).", "https://www.mariowiki.com/Wario"],
+ "actionmovies:Hellboy": ["no", "Not an animal or animal hybrid."],
+ "actionmovies:Pennywise": ["yes", "Its final form in It Chapter Two is a giant spider-clown hybrid (Wikipedia: It (character)).", "https://en.wikipedia.org/wiki/It_(character)"],
+ "actionmovies:Frankenstein's Monster": ["no", "Not an animal or animal hybrid."],
+ "actionmovies:RoboCop": ["no", "Not an animal or animal hybrid."],
+ "actionmovies:Neytiri": ["no", "Not an animal or animal hybrid."],
+ "actionmovies:Snake Eyes": ["no", "Not an animal or animal hybrid."],
+ "actionmovies:Storm Shadow": ["no", "Not an animal or animal hybrid."]
 };
 })(typeof window!=='undefined'?window:globalThis);

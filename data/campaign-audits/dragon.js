@@ -1709,6 +1709,14 @@
  "toons:Lapis Lazuli": ["no", "Not a dragon in any depiction."],
  "toons:Amethyst": ["no", "Not a dragon in any depiction."],
  "toons:The Iron Giant": ["no", "Not a dragon in any depiction."],
- "toons:Captain Planet": ["no", "Not a dragon in any depiction."]
+ "toons:Captain Planet": ["no", "Not a dragon in any depiction."],
+ "games:Wario": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Hellboy": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Pennywise": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Frankenstein's Monster": ["no", "Not a dragon in any depiction."],
+ "actionmovies:RoboCop": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Neytiri": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Snake Eyes": ["no", "Not a dragon in any depiction."],
+ "actionmovies:Storm Shadow": ["no", "Not a dragon in any depiction."]
 };
 })(typeof window!=='undefined'?window:globalThis);

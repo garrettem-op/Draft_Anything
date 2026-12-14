@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Never fights with a bow."],
  "toons:Amethyst": ["no", "Never fights with a bow."],
  "toons:The Iron Giant": ["no", "Never fights with a bow."],
- "toons:Captain Planet": ["no", "Never fights with a bow."]
+ "toons:Captain Planet": ["no", "Never fights with a bow."],
+ "games:Wario": ["no", "Never fights with a bow."],
+ "actionmovies:Hellboy": ["no", "Never fights with a bow."],
+ "actionmovies:Pennywise": ["no", "Never fights with a bow."],
+ "actionmovies:Frankenstein's Monster": ["no", "Never fights with a bow."],
+ "actionmovies:RoboCop": ["no", "Never fights with a bow."],
+ "actionmovies:Neytiri": ["yes", "Shoots Colonel Quaritch with two arrows from her Na'vi longbow in Avatar (2009) (Wikipedia: Neytiri).", "https://en.wikipedia.org/wiki/Neytiri"],
+ "actionmovies:Snake Eyes": ["no", "Never fights with a bow."],
+ "actionmovies:Storm Shadow": ["yes", "The longbow is one of his signature weapons, and his stolen arrow killed the Hard Master (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"]
 };
 })(typeof window!=='undefined'?window:globalThis);
