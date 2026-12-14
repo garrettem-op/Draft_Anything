@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "Naruto's ninja world has no firearms, and he fights with ninjutsu and a war fan."],
  "anime:Jinbe": ["no", "He fights bare-handed with Fish-Man Karate and never fires a gun."],
  "anime:Koro-sensei": ["no", "He dodges students' guns but fires none himself."],
- "anime:Doraemon": ["no", "His Air Cannon is worn on his arm like a tube; he fights with gadgets rather than a gun."]
+ "anime:Doraemon": ["no", "His Air Cannon is worn on his arm like a tube; he fights with gadgets rather than a gun."],
+ "mcu:Venom": ["no", "He fights with the symbiote's own body and does not fire guns in his fights."],
+ "mcu:Venom|King in Black": ["no", "He fights with the symbiote's own body and does not fire guns in his fights."],
+ "mcu:Carnage": ["no", "He kills with symbiote blades and tendrils, not firearms."],
+ "mcu:Red Hulk": ["no", "As the Red Hulk he fights with fists and heat rather than firearms."],
+ "mcu:Mephisto": ["no", "He uses no firearms."],
+ "mcu:Colossus": ["no", "He uses no firearms."],
+ "mcu:Miles Morales": ["no", "He uses web-shooters and venom strikes, not firearms."]
 };
 })(typeof window!=='undefined'?window:globalThis);

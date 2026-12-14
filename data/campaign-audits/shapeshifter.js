@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "He hides behind masks rather than changing shape."],
  "anime:Jinbe": ["no", "He keeps the same Fish-Man body; he has no Devil Fruit that changes his shape."],
  "anime:Koro-sensei": ["no", "He wears disguises and changes color, but stays the same creature."],
- "anime:Doraemon": ["no", "He uses gadgets to shrink or disguise, but stays himself."]
+ "anime:Doraemon": ["no", "He uses gadgets to shrink or disguise, but stays himself."],
+ "mcu:Venom": ["yes", "The symbiote reshapes his body and morphs disguises, including passing as ordinary clothes (Wikipedia: Eddie Brock, powers).", "https://en.wikipedia.org/wiki/Eddie_Brock"],
+ "mcu:Venom|King in Black": ["yes", "The symbiote reshapes his body and morphs disguises, including passing as ordinary clothes (Wikipedia: Eddie Brock, powers).", "https://en.wikipedia.org/wiki/Eddie_Brock"],
+ "mcu:Carnage": ["yes", "The symbiote gives him limited shapeshifting, reshaping his limbs into blades and his body into camouflage (Wikipedia: Cletus Kasady).", "https://en.wikipedia.org/wiki/Cletus_Kasady"],
+ "mcu:Red Hulk": ["no", "He changes only between Ross and his fixed Red Hulk body."],
+ "mcu:Mephisto": ["yes", "His listed powers include shapeshifting; he posed as Satan to create Ghost Rider (Marvel Spotlight #5, Wikipedia: Mephisto).", "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"],
+ "mcu:Colossus": ["no", "He changes only between flesh and his fixed steel form."],
+ "mcu:Miles Morales": ["no", "His camouflage changes his color, not his shape."]
 };
 })(typeof window!=='undefined'?window:globalThis);

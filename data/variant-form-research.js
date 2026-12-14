@@ -174,6 +174,16 @@ yes('mcu:Knull','King in All','psychic','He reclaims his King in Black powers, i
 yes('mcu:Knull','King in All','healing','His regenerative healing factor is part of the King in Black powers he takes back from Hela.','https://marvel.fandom.com/wiki/Knull_(Earth-616)');
 no('mcu:Knull','King in All','mortal','The King in All is a primordial god holding both the God of Light\'s power and the living abyss, not an ordinary human.','https://en.wikipedia.org/wiki/Queen_in_Black');
 no('mcu:Knull','King in All','red','Queen in Black draws Knull in white and blue armor once he holds the Illuminated\'s light, not in red.','https://en.wikipedia.org/wiki/Queen_in_Black');
+// Marvel top-45 forms (2026-12-14). Each line restates the matching entry in data/campaign-dispositions/mcu-top45.cjs.
+yes("mcu:Venom","King in Black","flight","He flew Knull into the core of the Sun after his revival by the God of Light (King in Black #5, Marvel Database: Edward Brock).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
+yes("mcu:Venom","King in Black","psychic","As King in Black he senses and talks to symbiotes and their hosts through the hive mind and pilots them remotely (Marvel Database).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
+yes("mcu:Venom","King in Black","aquatic","The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).","https://en.wikipedia.org/wiki/Eddie_Brock");
+yes("mcu:Venom","King in Black","stealth","The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).","https://en.wikipedia.org/wiki/Eddie_Brock");
+yes("mcu:Venom","King in Black","healing","His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
+no("mcu:Venom","King in Black","women","Eddie Brock is a man in every depiction, including the Tom Hardy films.","https://en.wikipedia.org/wiki/Eddie_Brock");
+no("mcu:Venom","King in Black","red","Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure.","https://en.wikipedia.org/wiki/Eddie_Brock");
+no("mcu:Venom","King in Black","kids","Eddie is a grown reporter, an adult in the comics and the films alike.","https://en.wikipedia.org/wiki/Eddie_Brock");
+no("mcu:Venom","King in Black","mortal","Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human.","https://en.wikipedia.org/wiki/Eddie_Brock");
 // Anime pool forms (2026-12-14). Each line restates the matching entry in data/campaign-dispositions/anime.cjs.
 no("anime:Goku","Great Ape","flight","The Great Ape is a heavy ape that leaps and smashes on the ground; Goku never flies in this form, and his flight came years after his tail was gone.","https://dragonball.fandom.com/wiki/Great_Ape");
 no("anime:Goku","Great Ape","psychic","The form has no self-control and recognizes no one, so it shows none of the mind-reading or ki-sensing Goku learned later.","https://dragonball.fandom.com/wiki/Great_Ape");

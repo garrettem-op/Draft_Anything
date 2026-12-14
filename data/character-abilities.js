@@ -4206,9 +4206,268 @@ const CHARACTER_ABILITY_RECORDS_ANIME = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
+  "mcu:Venom": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).",
+      "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Carnage": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He used dark magic from the Darkhold to banish Flash Thompson to the Darkhold Dimension (Carnage, 2023, #4; Marvel.com).",
+      "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "From inside the symbiote hive mind he telepathically controlled several symbiotes and corrupted Phage and Agony (Extreme Carnage Alpha #1).",
+      "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The symbiote camouflages him and slips past Spider-Man's spider-sense, letting him strike unseen (Wikipedia: Cletus Kasady).",
+      "source": "https://en.wikipedia.org/wiki/Cletus_Kasady",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "The symbiote kept him alive after the Sentry tore him in half and has rebuilt him after repeated deaths (Wikipedia: Cletus Kasady).",
+      "source": "https://en.wikipedia.org/wiki/Cletus_Kasady",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Red Hulk": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Anger makes him radiate rising heat; he melted desert sand into a glass disc dozens of feet across (Hulk vol. 2 #6).",
+      "source": "https://en.wikipedia.org/wiki/Red_Hulk",
+      "continuity": "General Thaddeus \"Thunderbolt\" Ross as the Red Hulk: Marvel Comics Earth-616 from Hulk (2008) #1, plus Captain America: Brave New World (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Marvel.com lists a rapid healing factor among the Red Hulk's powers, alongside his gamma durability.",
+      "source": "https://www.marvel.com/articles/comics/how-thaddeus-thunderbolt-ross-became-red-hulk-explained",
+      "continuity": "General Thaddeus \"Thunderbolt\" Ross as the Red Hulk: Marvel Comics Earth-616 from Hulk (2008) #1, plus Captain America: Brave New World (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Mephisto": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He levitates and rises through the air in his clashes with the Silver Surfer, moving freely without wings.",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He wields vast magic, alters time and reality and rewrote Spider-Man's marriage out of history (One More Day; Wikipedia: Mephisto).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "His powers include illusions and memory manipulation; he tricked the Silver Surfer into believing he was dead (Silver Surfer #133-137).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Hellfire is his signature weapon as lord of a fiery Hell, the same infernal fire he bound into Ghost Rider (Marvel.com).",
+      "source": "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He appears and vanishes at will, crossing between his Hell and Earth to strike deals with his victims (Wikipedia: Mephisto).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He healed the dying May Parker in One More Day and regenerates his own body in his domain (Infinity Gauntlet #5).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "His powers include size-shifting, and he looms to enormous size over heroes in his own realm (Wikipedia: Mephisto, powers).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Miles Morales": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "His venom strike channels bioelectric energy through his gloves and webbing to paralyze foes, and the mega venom blast bursts outward (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He fights with web-shooters, first Peter Parker's from May Parker and later a S.H.I.E.L.D. set (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "His camouflage matches his surroundings, clothes included, making him effectively invisible (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -4651,6 +4910,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Wonder Man": ["flight", "natural-flight", "tech", "gadgets", "healing", "self-regeneration"],
     "Knull": ["flight", "natural-flight", "mount", "psychic", "mind-control", "healing", "self-regeneration"],
     "Ghost Rider (Johnny Blaze)": ["flight", "pilot", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
+    "Venom": ["aquatic", "water-breathing", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Carnage": ["magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Red Hulk": ["fire", "fire-control", "healing", "self-regeneration"],
+    "Mephisto": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "self-teleport", "healing", "heals-others", "giants", "size-change"],
+    "Colossus": [],
+    "Miles Morales": ["electric", "electric-control", "tech", "gadgets", "stealth", "invisibility"],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],

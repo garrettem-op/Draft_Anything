@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (59 bases and 45 forms, 16 tags each; the Anime pool's 12 characters and 12 forms added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (65 bases and 46 forms, 16 tags each; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -58,8 +58,12 @@ const EXPECTED_BASE=[
   ['anime:Goku','teleport',true],['anime:Goku','magic',false],['anime:Satoru Gojo','healing',true],['anime:Satoru Gojo','teleport',true],
   ['anime:Ichigo Kurosaki','kids',true],['anime:Ichigo Kurosaki','magic',false],['anime:Tobi (Obito Uchiha)','teleport',true],
   ['anime:Saitama','flight',false],['anime:Saitama','mortal',false],['anime:Jinbe','aquatic',true],['anime:Doraemon','tech',true],
+  // Marvel top-45 batch (2026-12-14)
+  ['mcu:Venom','stealth',true],['mcu:Venom','flight',false],['mcu:Carnage','red',true],['mcu:Carnage','magic',true],['mcu:Red Hulk','fire',true],['mcu:Red Hulk','giants',false],
+  ['mcu:Mephisto','teleport',true],['mcu:Mephisto','giants',true],['mcu:Colossus','giants',false],['mcu:Miles Morales','electric',true],['mcu:Miles Morales','kids',true],['mcu:Miles Morales','psychic',false],
 ];
 const EXPECTED_FORM=[
+  ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
   ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
   ['anime:Goku','Ultra Instinct','teleport',true],['anime:Ichigo Kurosaki','Vasto Lorde Ichigo','healing',true],
   ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
@@ -106,7 +110,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (59 bases x 16 tags, 45 forms x 16 tags, Anime pool 12 bases and 12 forms added 2026-12-14) is what the evaluator does',()=>{
+test('sweep: every ledger decision (65 bases x 16 tags, 46 forms x 16 tags, Anime pool and Marvel top-45 batch added 2026-12-14) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -124,7 +128,7 @@ test('sweep: every ledger decision (59 bases x 16 tags, 45 forms x 16 tags, Anim
       cells++;
     }
   }
-  assert.equal(bases,59);assert.equal(forms,45);assert.equal(cells,104*16);
+  assert.equal(bases,65);assert.equal(forms,46);assert.equal(cells,111*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

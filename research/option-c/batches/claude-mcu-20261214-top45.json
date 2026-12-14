@@ -1,0 +1,877 @@
+{
+ "batchId": "Claude manual-research batch mcu-20261214-top45 (Venom, Carnage, Red Hulk, Mephisto, Colossus, Miles Morales and the King in Black form)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia, the Marvel Database and Marvel.com articles, covering the comics and every film or game depiction. Each feat names its issue or film.",
+ "characters": [
+  {
+   "id": "mcu:Venom",
+   "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hardy Venom films; Eddie bonded to the Venom symbiote as the roster default",
+   "summary": "Disgraced reporter Eddie Brock bonded with the alien symbiote Spider-Man had rejected and became Venom, first Spider-Man's deadliest foe and then the Lethal Protector. The symbiote gives him Spider-Man's powers, camouflage, shapeshifting and immunity to the spider-sense. In King in Black (2021) the God of Light revived him and he killed Knull, becoming the new King in Black.",
+   "offense": {
+    "domains": [
+     "physical",
+     "biological"
+    ],
+    "techniques": [
+     "Symbiote tendrils and claws",
+     "Organic webbing",
+     "Camouflage and disguises",
+     "Wall-crawling",
+     "Spider-sense immunity"
+    ],
+    "range": "melee / short range tendrils and webbing"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerative healing factor",
+     "Symbiote armor absorbs blows"
+    ]
+   },
+   "weaknesses": [
+    "High-pitched sonic frequencies weaken the symbiote and can stun or kill Eddie",
+    "Overusing webbing drains the symbiote"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Web-swinging and wall-crawling"
+   ],
+   "limitations": [
+    "Sonics and intense heat can separate the bond"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eddie_Brock",
+     "supports": "Eddie Brock: Venom powers (strength, webbing, camouflage, disguises, filtering air underwater, spider-sense immunity), sonic weakness, story and films."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)",
+     "supports": "Marvel Database: Powers section (regenerative healing factor, hive-mind as King in Black) and King in Black #5 victory over Knull."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/King_in_Black",
+     "supports": "King in Black (2020-2021) event summary: Knull invades Earth and Eddie defeats him."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Revealed himself to Spider-Man and fought him to a standstill in his full debut.",
+     "citation": "The Amazing Spider-Man #299-300 (1988) (Wikipedia: Eddie Brock)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Killed the symbiotes Hybrid and Scream.",
+     "citation": "Venom #15 (2012) (Wikipedia: Eddie Brock)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Reconstituted himself from charred bones through his regenerative healing factor.",
+     "citation": "Marvel Database: Edward Brock, Powers",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Killed Knull by flying him into the core of the Sun after the God of Light revived him.",
+     "citation": "King in Black #5 (2021) (Marvel Database: Edward Brock)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Spider-Man (Peter Parker)",
+     "result": "mixed",
+     "citation": "See source",
+     "note": "Many clashes from The Amazing Spider-Man #300 on",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 0
+    },
+    {
+     "opponent": "Knull",
+     "result": "win",
+     "citation": "See source",
+     "note": "King in Black #5 (2021)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Carnage",
+     "result": "win",
+     "citation": "See source",
+     "note": "Venom: Let There Be Carnage (2021): Venom devours the Carnage symbiote",
+     "depiction": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Spider-Man 3 (2007, Topher Grace) is a separate continuity and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  },
+  {
+   "id": "mcu:Venom|King in Black",
+   "continuity": "Eddie Brock as Venom; form: King in Black (King in Black #5 (2021) onward: Eddie kills Knull and becomes the god of the symbiote hive)",
+   "summary": "Revived by the God of Light, Eddie flew Knull into the Sun and destroyed him, inheriting the symbiote hive. As King in Black he senses billions of symbiotes and their hosts and can pilot symbiote avatars of himself.",
+   "offense": {
+    "domains": [
+     "physical",
+     "biological"
+    ],
+    "techniques": [
+     "Hive-mind telepathy",
+     "Remote-piloted symbiote avatars",
+     "Cosmic Venom battle-axe"
+    ],
+    "range": "melee / short range tendrils and webbing"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerative healing and return from death"
+    ]
+   },
+   "weaknesses": [
+    "The hive connection ages his human body rapidly"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Web-swinging and wall-crawling"
+   ],
+   "limitations": [
+    "Sonics and intense heat can separate the bond"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/King_in_Black",
+     "supports": "King in Black #5: Eddie destroys Knull and becomes the King in Black."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)",
+     "supports": "Marvel Database: King in Black powers (hive-mind telepathy, remote piloting) and the battle with Knull."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fused Mjolnir and the Silver Surfer's board into a battle-axe, overpowered Knull and flew him into the Sun.",
+     "citation": "King in Black #5 (2021) (Marvel Database: Edward Brock)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "He flew Knull into the core of the Sun after his revival by the God of Light (King in Black #5, Marvel Database: Edward Brock).",
+     "source": 1
+    },
+    {
+     "tag": "psychic",
+     "claim": "As King in Black he senses and talks to symbiotes and their hosts through the hive mind and pilots them remotely (Marvel Database).",
+     "source": 1
+    },
+    {
+     "tag": "aquatic",
+     "claim": "The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Spider-Man 3 (2007, Topher Grace) is a separate continuity and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs.",
+   "formDifferences": "Gains hive-mind telepathy over the symbiotes, flight and the throne of the hive; the human body ages fast under the strain."
+  },
+  {
+   "id": "mcu:Carnage",
+   "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2022-2023), plus the Woody Harrelson films",
+   "summary": "Serial killer Cletus Kasady bonded with the offspring of the Venom symbiote in prison and became Carnage, more violent than Venom. He led the killing spree of Maximum Carnage, survived being torn in half by the Sentry, and in Absolute Carnage hunted every former symbiote host for their codices. He later used the hive mind to control symbiotes and the Darkhold's dark magic.",
+   "offense": {
+    "domains": [
+     "physical",
+     "biological"
+    ],
+    "techniques": [
+     "Symbiote blades and axes formed from his body",
+     "Tendrils",
+     "Camouflage",
+     "Wall-crawling and webbing",
+     "Codex absorption"
+    ],
+    "range": "melee / short range tendrils"
+   },
+   "defense": {
+    "mechanisms": [
+     "Symbiote healing kept him alive after the Sentry tore him in half",
+     "Spider-sense immunity"
+    ]
+   },
+   "weaknesses": [
+    "Sonic attacks separate him from the symbiote",
+    "His madness makes him reckless"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "kind": "source"
+    },
+    {
+     "title": "Venom (2018) and Venom: Let There Be Carnage (2021), Woody Harrelson",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Web-swinging and wall-crawling"
+   ],
+   "limitations": [
+    "Sonic weapons and fire break the bond"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cletus_Kasady",
+     "supports": "Cletus Kasady: symbiote powers (Spider-Man's powers, limited shapeshifting, camouflage, spider-sense immunity), sonic weakness, Maximum Carnage, survived being torn in half by Sentry, films."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained",
+     "supports": "Marvel.com: codices in Absolute Carnage #1, hive-mind control of symbiotes in Extreme Carnage Alpha #1 (2021), Darkhold magic in Carnage (2023) #4."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Absolute_Carnage",
+     "supports": "Absolute Carnage (2019) event summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Led the killing spree of Maximum Carnage across the Spider-Man titles.",
+     "citation": "Maximum Carnage (1993) (Wikipedia: Cletus Kasady)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 0
+    },
+    {
+     "claim": "Survived being torn in half by the Sentry, kept alive by the symbiote.",
+     "citation": "New Avengers (Wikipedia: Cletus Kasady)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 0
+    },
+    {
+     "claim": "Telepathically controlled several symbiotes from inside the hive mind.",
+     "citation": "Extreme Carnage Alpha #1 (2021) (Marvel.com)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 1
+    },
+    {
+     "claim": "Banished Flash Thompson to the Darkhold Dimension with dark magic.",
+     "citation": "Carnage (2023) #4 (Marvel.com)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Venom",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Venom: Let There Be Carnage (2021)",
+     "depiction": "Venom (2018) and Venom: Let There Be Carnage (2021), Woody Harrelson",
+     "source": 0
+    },
+    {
+     "opponent": "Sentry",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Torn in half (Wikipedia: Cletus Kasady)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "He used dark magic from the Darkhold to banish Flash Thompson to the Darkhold Dimension (Carnage, 2023, #4; Marvel.com).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "From inside the symbiote hive mind he telepathically controlled several symbiotes and corrupted Phage and Agony (Extreme Carnage Alpha #1).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "The symbiote camouflages him and slips past Spider-Man's spider-sense, letting him strike unseen (Wikipedia: Cletus Kasady).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "The symbiote kept him alive after the Sentry tore him in half and has rebuilt him after repeated deaths (Wikipedia: Cletus Kasady).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Grendel and Knull cult revival is counted as the same Cletus Kasady."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  },
+  {
+   "id": "mcu:Red Hulk",
+   "continuity": "General Thaddeus \"Thunderbolt\" Ross as the Red Hulk: Marvel Comics Earth-616 from Hulk (2008) #1, plus Captain America: Brave New World (2025)",
+   "summary": "General Thaddeus Ross, the Hulk's longtime hunter, became the Red Hulk. Unlike Bruce Banner he keeps his military mind: he killed the Abomination, briefly stole the Silver Surfer's Power Cosmic and absorbed gamma energy from foes. Anger makes him hotter rather than stronger. He joined the Avengers and formed the Thunderbolts, and he transformed in the White House in Captain America: Brave New World.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Hulk-level strength (about 100 tons)",
+     "Heat radiation that grows with his anger",
+     "Energy and gamma absorption",
+     "Military tactics"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hulk-class durability",
+     "Rapid healing factor"
+    ]
+   },
+   "weaknesses": [
+    "At very high heat he weakens and can be knocked out",
+    "Overheating limits how long he can rage"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "kind": "source"
+    },
+    {
+     "title": "Captain America: Brave New World (2025), Harrison Ford",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Huge leaps"
+   ],
+   "limitations": [
+    "Rage heats him toward collapse instead of making him stronger"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Red_Hulk",
+     "supports": "Red Hulk: powers (Hulk-level strength, radiation absorption, heat that grows with anger), Hulk vol. 2 #6 glass disc, reveal in Hulk vol. 2 #23, Brave New World."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/how-thaddeus-thunderbolt-ross-became-red-hulk-explained",
+     "supports": "Marvel.com: intelligence, 100-ton strength, rapid healing factor, energy absorption, killed the Abomination, stole the Power Cosmic, Thunderbolts (2012) #1."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thunderbolt_Ross",
+     "supports": "Thunderbolt Ross: career and film portrayals (William Hurt, Harrison Ford)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Melted desert sand into a glass disc dozens of feet across with his heat.",
+     "citation": "Hulk vol. 2 #6 (Wikipedia: Red Hulk)",
+     "depiction": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "source": 0
+    },
+    {
+     "claim": "Killed the Abomination.",
+     "citation": "Hulk (2008) #1 (Marvel.com)",
+     "depiction": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "source": 1
+    },
+    {
+     "claim": "Briefly stole the Silver Surfer's board and Power Cosmic.",
+     "citation": "Hulk (2008) (Marvel.com)",
+     "depiction": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "source": 1
+    },
+    {
+     "claim": "Transformed in the White House and fought Sam Wilson's Captain America.",
+     "citation": "Captain America: Brave New World (2025) (Wikipedia: Red Hulk)",
+     "depiction": "Captain America: Brave New World (2025), Harrison Ford",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Abomination",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hulk (2008) #1",
+     "depiction": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "source": 1
+    },
+    {
+     "opponent": "Hulk",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Overheated and knocked out (Wikipedia: Red Hulk)",
+     "depiction": "Marvel Comics Earth-616: Hulk (2008) #1 onward, Avengers, Thunderbolts (2012) and later appearances",
+     "source": 0
+    },
+    {
+     "opponent": "Captain America (Sam Wilson)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Brave New World (2025)",
+     "depiction": "Captain America: Brave New World (2025), Harrison Ford",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Anger makes him radiate rising heat; he melted desert sand into a glass disc dozens of feet across (Hulk vol. 2 #6).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Marvel.com lists a rapid healing factor among the Red Hulk's powers, alongside his gamma durability.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "William Hurt's human Ross in earlier MCU films is the same man before the transformation and adds no Red Hulk feats."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  },
+  {
+   "id": "mcu:Mephisto",
+   "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+   "summary": "Mephisto is the demon ruler of a Hell dimension who trades in souls. He bonded Zarathos to Johnny Blaze, erased Peter Parker and Mary Jane's marriage in One More Day, schemed against the Silver Surfer for decades and gathered the multiversal Council of Reds. He wields vast magic, shapeshifting, illusions and reality alteration, and regenerates in his own domain.",
+   "offense": {
+    "domains": [
+     "magic",
+     "psychic",
+     "elemental"
+    ],
+    "techniques": [
+     "Hellfire",
+     "Vast magic and reality alteration",
+     "Shapeshifting and size-shifting",
+     "Illusions and memory manipulation",
+     "Soul deals"
+    ],
+    "range": "melee / ranged / reality-scale"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates in his own domain if destroyed",
+     "Immortality"
+    ]
+   },
+   "weaknesses": [
+    "Cannot control a being's will without a pact",
+    "Pure-hearted souls like the Silver Surfer resist him"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "kind": "source"
+    },
+    {
+     "title": "Ironheart (2025), Sacha Baron Cohen",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleportation between Hell and Earth",
+    "Levitation"
+   ],
+   "limitations": [
+    "His power is greatest in his own realm"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+     "supports": "Mephisto: powers (vast magic, shapeshifting, size-shifting, illusions, memory manipulation, regeneration), One More Day, Silver Surfer, Ghost Rider, Heroes Reborn, Council of Reds, Ironheart."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer",
+     "supports": "Marvel.com: Mephisto as king and lord of Hell, his realm and schemes."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Erased Peter Parker and Mary Jane's marriage from history in exchange for saving Aunt May.",
+     "citation": "The Amazing Spider-Man #544-545 (2007-2008) (Wikipedia: Mephisto)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    },
+    {
+     "claim": "Bonded the demon Zarathos to Johnny Blaze, creating Ghost Rider.",
+     "citation": "Marvel Spotlight #5 (1972) (Wikipedia: Mephisto)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    },
+    {
+     "claim": "Regenerated after his body was destroyed during the Infinity Gauntlet saga.",
+     "citation": "Infinity Gauntlet #5 (1991) (Wikipedia: Mephisto)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    },
+    {
+     "claim": "Inspired the multiversal Masters of Evil and led the Council of Reds.",
+     "citation": "Avengers vol. 8 #51-54 (2022) (Wikipedia: Mephisto)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Silver Surfer",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Silver Surfer #133-137 (1997-1998)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    },
+    {
+     "opponent": "Johnny Blaze",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Doctor Strange: Damnation #4 (2018): overthrown as ruler of Hell",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    },
+    {
+     "opponent": "Avengers",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Avengers Assemble Omega (2023)",
+     "depiction": "Marvel Comics Earth-616: Silver Surfer #3 (1968) onward, Ghost Rider, One More Day, Heroes Reborn and Avengers (2018-2023)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "He levitates and rises through the air in his clashes with the Silver Surfer, moving freely without wings.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "He wields vast magic, alters time and reality and rewrote Spider-Man's marriage out of history (One More Day; Wikipedia: Mephisto).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "His powers include illusions and memory manipulation; he tricked the Silver Surfer into believing he was dead (Silver Surfer #133-137).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Hellfire is his signature weapon as lord of a fiery Hell, the same infernal fire he bound into Ghost Rider (Marvel.com).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "He appears and vanishes at will, crossing between his Hell and Earth to strike deals with his victims (Wikipedia: Mephisto).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "He healed the dying May Parker in One More Day and regenerates his own body in his domain (Infinity Gauntlet #5).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "His powers include size-shifting, and he looms to enormous size over heroes in his own realm (Wikipedia: Mephisto, powers).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film devils such as Peter Fonda's Mephistopheles (2007) are separate continuities and are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  },
+  {
+   "id": "mcu:Colossus",
+   "continuity": "Piotr Rasputin as Colossus: Marvel Comics Earth-616 from Giant-Size X-Men #1 (1975), plus the X-Men and Deadpool films",
+   "summary": "Russian mutant Piotr Rasputin turns his whole body into organic steel, becoming a 7 ft 7 in powerhouse who needs no food, water or air while armored. A mainstay of the X-Men, he became one of the Phoenix Five in Avengers vs. X-Men, briefly served as the Juggernaut of Cyttorak and sacrificed himself to spread the cure for the Legacy Virus.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Organic steel body",
+     "Superhuman strength",
+     "Fastball-style teamwork throws"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Organic steel resists bullets, impacts, electricity and some magic"
+    ]
+   },
+   "weaknesses": [
+    "Extreme heat followed by supercooling damages him",
+    "Antarctic Vibranium forces him back to flesh"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "kind": "source"
+    },
+    {
+     "title": "X-Men films (2000-2014) and Deadpool, Deadpool 2 and Deadpool & Wolverine (2016-2024)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running"
+   ],
+   "limitations": [
+    "Must armor his whole body at once"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Colossus_(character)",
+     "supports": "Colossus: organic steel (7 ft 7 in, more than double weight), no need for food, water or oxygen, Phoenix Five, Juggernaut stint, Legacy Virus sacrifice, weaknesses, films."
+    },
+    {
+     "url": "https://www.marvel.com/characters/colossus-piotr-rasputin",
+     "supports": "Marvel.com character profile: Piotr Rasputin."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Became one of the Phoenix Five in Avengers vs. X-Men.",
+     "citation": "Avengers vs. X-Men (2012) (Wikipedia: Colossus)",
+     "depiction": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "source": 0
+    },
+    {
+     "claim": "As the Juggernaut of Cyttorak, pushed back Cain Marko.",
+     "citation": "Fear Itself tie-ins (2011) (Wikipedia: Colossus)",
+     "depiction": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "source": 0
+    },
+    {
+     "claim": "Sacrificed himself to release the airborne cure for the Legacy Virus.",
+     "citation": "Uncanny X-Men #390 (2001) (Wikipedia: Colossus)",
+     "depiction": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hulk",
+     "result": "loss",
+     "citation": "See source",
+     "note": "World War Hulk (2007): Hulk broke his forearms",
+     "depiction": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "source": 0
+    },
+    {
+     "opponent": "Juggernaut (Cain Marko)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Maneuvered over a sea cliff (Wikipedia: Colossus)",
+     "depiction": "Marvel Comics Earth-616: Giant-Size X-Men #1 (1975) onward, Avengers vs. X-Men (2012) and later X-Men series",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The Phoenix Five powers were temporary and are not part of his base kit."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac games",
+   "summary": "Bitten by a genetically altered spider, Brooklyn teenager Miles Morales took up the mantle of Spider-Man after Peter Parker's death in the Ultimate universe and moved to the main Marvel universe after Secret Wars. Besides Spider-Man's powers he has the venom strike, camouflage that makes him invisible and a Venom-Saber energy blade. He co-founded the Champions.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Venom strike and mega venom blast",
+     "Camouflage invisibility",
+     "Web-shooters",
+     "Spider-sense",
+     "Venom-Saber energy blade"
+    ],
+    "range": "melee / short range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Spider-sense",
+     "Spider agility"
+    ]
+   },
+   "weaknesses": [
+    "The mega venom blast leaves him dizzy and needing to recharge",
+    "His spider-sense is weaker than Peter Parker's"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
+     "kind": "source"
+    },
+    {
+     "title": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Marvel's Spider-Man: Miles Morales (2020) and Marvel's Spider-Man 2 (2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Web-swinging and wall-crawling"
+   ],
+   "limitations": [
+    "Still a teenager balancing school and family"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Miles_Morales",
+     "supports": "Miles Morales: venom strike, mega venom blast, camouflage, spider-sense, web-shooters, Venom-Saber in Miles Morales: Spider-Man vol. 2 #5 (2023), age 13 to 16, feats and adaptations."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Miles_Morales_(Earth-1610)",
+     "supports": "Marvel Database: Miles Morales powers and history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Drove off Venom in their first fight with his venom strike.",
+     "citation": "Ultimate Comics: Spider-Man (Wikipedia: Miles Morales)",
+     "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
+     "source": 0
+    },
+    {
+     "claim": "Survived the end of two universes and fought Doctor Doom on Battleworld.",
+     "citation": "Secret Wars (2015) (Wikipedia: Miles Morales)",
+     "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated the Kingpin and saved the multiverse from the collider as the new Spider-Man.",
+     "citation": "Spider-Man: Into the Spider-Verse (2018) (Wikipedia: Miles Morales)",
+     "depiction": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
+     "source": 0
+    },
+    {
+     "claim": "Manifested the Venom-Saber energy blade.",
+     "citation": "Miles Morales: Spider-Man vol. 2 #5 (2023) (Wikipedia: Miles Morales)",
+     "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Venom",
+     "result": "win",
+     "citation": "See source",
+     "note": "First encounter, Ultimate Comics: Spider-Man (Wikipedia: Miles Morales)",
+     "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
+     "source": 0
+    },
+    {
+     "opponent": "Kingpin",
+     "result": "win",
+     "citation": "See source",
+     "note": "Into the Spider-Verse (2018)",
+     "depiction": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "His venom strike channels bioelectric energy through his gloves and webbing to paralyze foes, and the mega venom blast bursts outward (Wikipedia: Miles Morales).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "He fights with web-shooters, first Peter Parker's from May Parker and later a S.H.I.E.L.D. set (Wikipedia: Miles Morales).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "His camouflage matches his surroundings, clothes included, making him effectively invisible (Wikipedia: Miles Morales).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Kid Arachnid and Spin from animated series are separate continuities and are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mcu-top45.cjs."
+  }
+ ]
+}

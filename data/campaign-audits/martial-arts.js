@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "As the jinchūriki he fights with Truth-Seeking Balls and raw power rather than taijutsu."],
  "anime:Jinbe": ["yes", "A master of Fish-Man Karate and Fish-Man Jujutsu, who used them against Who's-Who at Onigashima (One Piece ch. 1023-1024).", "https://onepiece.fandom.com/wiki/Fish-Man_Karate"],
  "anime:Koro-sensei": ["yes", "As the Reaper he was the world's top assassin, trained in killing techniques he later teaches Class 3-E (Assassination Classroom ch. 137-140).", "https://en.wikipedia.org/wiki/Koro-sensei"],
- "anime:Doraemon": ["no", "A clumsy robot cat with no martial arts training."]
+ "anime:Doraemon": ["no", "A clumsy robot cat with no martial arts training."],
+ "mcu:Venom": ["no", "A brawler who wins with symbiote strength and ferocity, without a trained martial art."],
+ "mcu:Venom|King in Black": ["no", "A brawler who wins with symbiote strength and ferocity, without a trained martial art."],
+ "mcu:Carnage": ["no", "A frenzied brawler with no trained martial art."],
+ "mcu:Red Hulk": ["no", "He relies on raw strength and military tactics, not a martial art."],
+ "mcu:Mephisto": ["no", "He relies on sorcery and deals, not martial arts."],
+ "mcu:Colossus": ["no", "He fights as a strongman trained in team tactics, not a martial artist."],
+ "mcu:Miles Morales": ["no", "He fights with spider agility and improvisation, not a formal martial art."]
 };
 })(typeof window!=='undefined'?window:globalThis);

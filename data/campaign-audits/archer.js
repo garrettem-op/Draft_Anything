@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "He fights with ninjutsu, a war fan and chains and never uses a bow."],
  "anime:Jinbe": ["no", "He fights bare-handed with Fish-Man Karate and never uses a bow."],
  "anime:Koro-sensei": ["no", "He fights with tentacles and speed and never uses a bow."],
- "anime:Doraemon": ["no", "He fights with gadgets from his pocket and never uses a bow."]
+ "anime:Doraemon": ["no", "He fights with gadgets from his pocket and never uses a bow."],
+ "mcu:Venom": ["no", "He never uses a bow; his ranged attacks are webbing and tendrils."],
+ "mcu:Venom|King in Black": ["no", "He never uses a bow; his ranged attacks are webbing and tendrils."],
+ "mcu:Carnage": ["no", "He never uses a bow."],
+ "mcu:Red Hulk": ["no", "He never uses a bow."],
+ "mcu:Mephisto": ["no", "He never uses a bow."],
+ "mcu:Colossus": ["no", "He never uses a bow."],
+ "mcu:Miles Morales": ["no", "He never uses a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

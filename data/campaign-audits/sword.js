@@ -1684,6 +1684,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "He fights with a gunbai war fan, chains and later a shakujō staff, not a sword."],
  "anime:Jinbe": ["no", "He fights bare-handed with Fish-Man Karate."],
  "anime:Koro-sensei": ["no", "He fights with tentacles and speed, not a sword."],
- "anime:Doraemon": ["no", "A gadget user who carries no sword in his own fights."]
+ "anime:Doraemon": ["no", "A gadget user who carries no sword in his own fights."],
+ "mcu:Venom": ["no", "He fights with symbiote claws, fangs and tendrils, not with a sword."],
+ "mcu:Venom|King in Black": ["no", "He fights with symbiote claws, fangs and tendrils, not with a sword."],
+ "mcu:Carnage": ["no", "His blades and axes are shapes of his own symbiote body, not a sword he wields."],
+ "mcu:Red Hulk": ["no", "He fights bare-handed with gamma strength, carrying no sword."],
+ "mcu:Mephisto": ["no", "He fights with magic and hellfire, not a sword."],
+ "mcu:Colossus": ["no", "He fights bare-handed with his steel body."],
+ "mcu:Miles Morales": ["yes", "He manifests the Venom-Saber, an energy sword, in Miles Morales: Spider-Man vol. 2 #5 (2023).", "https://en.wikipedia.org/wiki/Miles_Morales"]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "His elements are fire and wood, not earth."],
  "anime:Jinbe": ["no", "He controls water with Fish-Man Jujutsu, not earth, stone or sand."],
  "anime:Koro-sensei": ["no", "His kit is speed, tentacles and regeneration, with no earth or stone control."],
- "anime:Doraemon": ["no", "He has no power over earth, stone or sand of his own."]
+ "anime:Doraemon": ["no", "He has no power over earth, stone or sand of his own."],
+ "mcu:Venom": ["no", "He has no power over earth, stone or sand."],
+ "mcu:Venom|King in Black": ["no", "He has no power over earth, stone or sand."],
+ "mcu:Carnage": ["no", "He has no power over earth or stone."],
+ "mcu:Red Hulk": ["no", "He shakes the ground with blows but has no power over earth."],
+ "mcu:Mephisto": ["no", "He has no power over earth or stone."],
+ "mcu:Colossus": ["no", "Organic steel is his own body, not control over earth or metal."],
+ "mcu:Miles Morales": ["no", "He has no power over earth."]
 };
 })(typeof window!=='undefined'?window:globalThis);

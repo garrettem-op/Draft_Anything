@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "A human ninja with no animal traits or animal transformation."],
  "anime:Jinbe": ["yes", "A whale shark Fish-Man, half human and half whale shark (One Piece Wiki: Jinbe).", "https://onepiece.fandom.com/wiki/Jinbe"],
  "anime:Koro-sensei": ["yes", "A tentacled, octopus-like creature after the antimatter experiment (Wikipedia: Koro-sensei).", "https://en.wikipedia.org/wiki/Koro-sensei"],
- "anime:Doraemon": ["no", "A robot made to look like a cat, a machine rather than an animal."]
+ "anime:Doraemon": ["no", "A robot made to look like a cat, a machine rather than an animal."],
+ "mcu:Venom": ["no", "Eddie is a human and the symbiote an alien, not an animal."],
+ "mcu:Venom|King in Black": ["no", "Eddie is a human and the symbiote an alien, not an animal."],
+ "mcu:Carnage": ["no", "Kasady is human and the symbiote is an alien, not an animal."],
+ "mcu:Red Hulk": ["no", "He is a human transformed by gamma radiation."],
+ "mcu:Mephisto": ["no", "A demon in humanoid form, not an animal."],
+ "mcu:Colossus": ["no", "A human mutant."],
+ "mcu:Miles Morales": ["no", "He has spider powers but stays a human boy."]
 };
 })(typeof window!=='undefined'?window:globalThis);
