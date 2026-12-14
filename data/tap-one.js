@@ -139,7 +139,12 @@ const TapOne = (function tapOneFactory() {
   }
   function best(poolId) { const b = readJSON(BEST_KEY + '.' + poolId); return Number.isInteger(b) ? b : null; }
   function recordBest(poolId, score) { const b = best(poolId); if (b == null || score < b) writeJSON(BEST_KEY + '.' + poolId, score); }
-  function fresh(poolId) { return buildRun(newSeed(), getCands(poolId), poolId); }
+  // The setup's power tier filter (data/power-tier-filter.js) applies to new runs; too few left falls back to the whole roster.
+  function runCands(poolId) {
+    const all = getCands(poolId), some = typeof draftCands === 'function' ? draftCands(poolId) : all;
+    return some.length >= HAND * ROUNDS ? some : all;
+  }
+  function fresh(poolId) { return buildRun(newSeed(), runCands(poolId), poolId); }
   function loadRun(poolId) {
     const run = readJSON(RUN_KEY + '.' + poolId);
     const ids = new Set(getCands(poolId).map(c => c.id));
@@ -249,6 +254,7 @@ const TapOne = (function tapOneFactory() {
     return '<section class="to-shell">'
       + '<div class="mode-intro panel"><b>Tap One</b><span>Eight categories, four characters each. Tap the one who is best at it. Your score is how far you land from the best pick, so 0 is a perfect build.</span></div>'
       + poolSwitchHTML(state)
+      + (typeof tierFilterPanel === 'function' ? '<details class="to-tiers"><summary>Power tiers</summary>' + tierFilterPanel(state.pool, 'tap') + '</details>' : '')
       + (done(run) ? resultHTML(run, state, look) : playHTML(run, look)) + '</section>';
   }
 
