@@ -146,7 +146,12 @@
        continuity:v.continuity||''
      };
    }
-   if(candidate.variantBase)return null;
+   if(candidate.variantBase){
+     // A form with a reviewed attack row (keyed 'pool:Base|Form') fights with it. Without this lookup the
+     // row was unreachable: a form with no variant-abilities entry got no signature attack at all.
+     const formRec=CORE[String(candidate.pool||'')+':'+String(candidate.variantBase)+'|'+String(candidate.n||'')];
+     return formRec?{...formRec,guard:formRec.guard.slice(),weakTo:[],wearStart:0,wearRate:0}:null;
+   }
    const rec=CORE[String(candidate.pool||'')+':'+String(candidate.n||'')];
    return rec?{...rec,guard:rec.guard.slice(),weakTo:[],wearStart:0,wearRate:0}:derivedAbilityOf(candidate);
  }
