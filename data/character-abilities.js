@@ -3550,9 +3550,225 @@ const CHARACTER_ABILITY_RECORDS_GHOST_RIDER = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER = {
+  "mcu:Blade": [
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "Uses a bionic hand after losing his own, alongside specialized vampire-hunting equipment.",
+      "source": "https://www.mightyavengers.net/glossary/characters/blade",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    },
+    {
+      "tag": "stealth",
+      "kind": "infiltration",
+      "feat": "Operates under the Ronin disguise during his undercover inquiry into the Deathwalkers in Mighty Avengers.",
+      "source": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    },
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+      "source": "https://www.mightyavengers.net/glossary/characters/blade",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    }
+  ],
+  "actionmovies:Connor MacLeod": [
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "His first fatal battlefield wound closes and he revives, establishing the Immortals’ supernatural recovery.",
+      "source": "https://catalog.afi.com/Film/57357-",
+      "continuity": "Highlander (1986), Christopher Lambert’s adult Immortal before the Prize",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."
+    }
+  ],
+  "mcu:Vulcan": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Controls electromagnetic and gravity fields to propel himself through air and space.",
+      "source": "https://uncannyxmen.net/characters/vulcan",
+      "continuity": "Marvel Comics Earth-616 Gabriel Summers after Deadly Genesis, including his tenure as Shi’ar Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."
+    },
+    {
+      "tag": "electric",
+      "kind": "electric-control",
+      "feat": "Amplifies electrical fields into controlled discharges as part of his documented energy spectrum.",
+      "source": "https://uncannyxmen.net/characters/vulcan",
+      "continuity": "Marvel Comics Earth-616 Gabriel Summers after Deadly Genesis, including his tenure as Shi’ar Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."
+    }
+  ],
+  "mcu:Surtur": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Earth-616 Powers explicitly gives him levitation and high-speed aerial movement.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "magic",
+      "kind": "spellcaster",
+      "feat": "Uses arcane powers to summon his enchanted blade and open passages within the Nine Worlds.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "fire",
+      "kind": "fire-control",
+      "feat": "Creates and controls intense heat and flames through his living flame physiology.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "teleport",
+      "kind": "portals",
+      "feat": "Opens interdimensional portals connecting locations in the Nine Worlds.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "giants",
+      "kind": "size-change",
+      "feat": "Earth-616 depicts him at enormous scale and explicitly gives him the power to alter his size.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    }
+  ],
+  "dc:Kilowog": [
+    {
+      "tag": "flight",
+      "kind": "powered-flight",
+      "feat": "A Green Lantern power ring provides powered flight through atmosphere and space.",
+      "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "psychic",
+      "kind": "telepathy",
+      "feat": "Bolovaxian physiology lets him communally link minds with his own people; it does not control opponents.",
+      "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "The Guardians’ rechargeable power ring makes his combat constructs and protective field.",
+      "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "giants",
+      "kind": "natural-giant",
+      "feat": "The New Earth physical profile lists Kilowog at 8 ft 3 in, above the Giants threshold.",
+      "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    }
+  ],
+  "mcu:Gladiator (Marvel)": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Strontian augmentation gives him self-powered flight and survival in vacuum.",
+      "source": "https://uncannyxmen.net/characters/gladiator",
+      "continuity": "Marvel Comics Earth-616 Kallark of the Shi’ar, including his tenure as Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."
+    },
+    {
+      "tag": "ice",
+      "kind": "ice-control",
+      "feat": "His augmented lung capacity produces freezing breath, expressly listed in his powers.",
+      "source": "https://uncannyxmen.net/characters/gladiator",
+      "continuity": "Marvel Comics Earth-616 Kallark of the Shi’ar, including his tenure as Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."
+    }
+  ],
+  "mcu:Wonder Man": [
+    {
+      "tag": "flight",
+      "kind": "powered-flight",
+      "feat": "Early comics show him flying on a jet harness, while later ionic control lets him fly under his own power.",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    },
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "His original combat flight depends on Stark’s shoulder-mounted jet equipment.",
+      "source": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    },
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "Simon can recover or reconstitute through his ionic physiology, as in the post-death Avengers return.",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3988,6 +4204,11 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],
+    "Blade": ["tech", "cyborg", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Vulcan": ["flight", "natural-flight", "electric", "electric-control"],
+    "Surtur": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "teleport", "portals", "giants", "giant-sized", "size-change"],
+    "Gladiator (Marvel)": ["flight", "natural-flight", "ice", "ice-control"],
+    "Wonder Man": ["flight", "natural-flight", "tech", "gadgets", "healing", "self-regeneration"],
     "Knull": ["flight", "natural-flight", "mount", "psychic", "mind-control", "healing", "self-regeneration"],
     "Ghost Rider (Johnny Blaze)": ["flight", "pilot", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
   }),
@@ -4735,6 +4956,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Killer Frost": ["ice", "ice-control"],
     "Captain Cold": ["ice", "ice-weapon", "tech", "gadgets"],
     "Gorilla Grodd": ["psychic", "telepathy", "mind-control"],
+    "Kilowog": ["flight", "natural-flight", "psychic", "telepathy", "tech", "gadgets", "giants", "giant-sized"],
   }),
   lotr: Object.freeze({
     "Frodo Baggins": ["stealth", "invisibility"],
@@ -4961,6 +5183,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Obscurus": [],
     "Fluffy": ["giants", "giant-sized"],
   }),
+  actionmovies: Object.freeze({
+    "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
+  }),
 });
 /* END GENERATED ABILITY INDEX */
 // Source-linked records for Action Movies, which is not yet in the legacy generated audit index.
@@ -4997,6 +5222,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
+  'catalog.afi.com':'editorial', 'gamesradar.com':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',
@@ -5006,6 +5232,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
+  'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
   'silmarillionwritersguild.org':'community', 'vimeo.com':'community', 'martijn.coppoolse.com':'community',

@@ -36,18 +36,18 @@ test('evidence indexes must point at real sources and supports must not echo the
 test('Action Movies identities are in the research manifest and queue first',()=>{
  const a=pipe.audit();
  const am=a.ids.filter(id=>id.startsWith('actionmovies:'));
- assert.equal(am.length,100);
+ assert.equal(am.length,104);
  assert.ok(am.includes('actionmovies:Achilles'));
  const next=pipe.nextBatch(a,10);
  if(!am.every(id=>a.records.has(id)))assert.equal(next.pool,'actionmovies');
- // Ability and Campaign audits keep their scope: the default loadGame() still excludes the pool.
+ // The Campaign audit adds new Action Movies picks while the founding roster stays grandfathered.
  const {loadGame}=require('../tools/ability-audit-lib.cjs');
- assert.ok(!loadGame().roster.some(r=>r.pool==='actionmovies'));
+ assert.deepEqual(loadGame().roster.filter(r=>r.pool==='actionmovies').map(r=>r.id),['actionmovies:Connor MacLeod']);
 });
 test('film-pool records must name the roster film, say it is the film, and give its year',()=>{
  const {loadGame,RESEARCH_EXTRA_POOL_IDS}=require('../tools/ability-audit-lib.cjs');
  const films=pipe.filmAnchors(loadGame({extraPools:RESEARCH_EXTRA_POOL_IDS}));
- assert.equal(films.size,100);
+ assert.equal(films.size,101);
  for(const id of ['actionmovies:Achilles','actionmovies:Conan','actionmovies:The Bride (Beatrix Kiddo)','actionmovies:Rama'])assert.ok(films.has(id),id+' must be a real roster id so the checks below are not vacuous');
  const roster=new Set(['actionmovies:Achilles','actionmovies:Conan','actionmovies:The Bride (Beatrix Kiddo)','actionmovies:Rama','mcu:Iron Man']);
  const rec=(id,continuity)=>({id,continuity,summary:'A documented fighter whose combat record comes from one film.',offense:{domains:['melee']},defense:{mechanisms:['armor']},weaknesses:['not established'],sources:[{url:'https://en.wikipedia.org/wiki/Troy_(film)',supports:'Plot summary of the film describing the character'}],researchStatus:'provisional'});

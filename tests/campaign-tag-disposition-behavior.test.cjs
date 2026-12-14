@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (40 bases and 21 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (47 bases and 33 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -99,7 +99,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (40 bases x 16 tags, 21 forms x 16 tags) is what the evaluator does',()=>{
+test('sweep: every ledger decision (47 bases x 16 tags, 33 forms x 16 tags) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -117,7 +117,7 @@ test('sweep: every ledger decision (40 bases x 16 tags, 21 forms x 16 tags) is w
       cells++;
     }
   }
-  assert.equal(bases,40);assert.equal(forms,21);assert.equal(cells,61*16);
+  assert.equal(bases,47);assert.equal(forms,33);assert.equal(cells,80*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

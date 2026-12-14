@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 274 |
-| Forms with at least one reviewed decision | 116 |
-| Reviewed form decisions | 249 |
+| Catalog forms | 286 |
+| Forms with at least one reviewed decision | 128 |
+| Reviewed form decisions | 322 |
 | Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -34,6 +34,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 
 | Form | Qualifies | Does not qualify |
 | --- | --- | --- |
+| actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
+| actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
+| actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |
 | dc:Batman → Hellbat Armor Batman | tech | — |
@@ -41,6 +44,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Batman → Red Death Batman | red | mortal |
 | dc:Batman → The Darkest Knight | flight, teleport | mortal |
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
+| dc:Kilowog → Dark Lantern | magic, giants | red, kids, mortal, flight, psychic, tech |
 | dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
 | dc:Superman → Superman Blue | electric | red |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
@@ -80,6 +84,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
 | mcu:Beast → Cat-Beast | — | mortal |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
+| mcu:Blade → Blade Knight | magic, healing | red, kids, mortal, tech, stealth |
+| mcu:Blade → Switchblade | magic, healing | red, kids, mortal, tech, stealth |
+| mcu:Blade → Varnae-Possessed Blade | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
 | mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
 | mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
@@ -90,6 +97,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Gambit → Horseman Death | — | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
+| mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |
 | mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
 | mcu:Hulk → Immortal Hulk | healing | — |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
@@ -111,11 +119,15 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Sentry → The Void (Sentry) | — | magic |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |
+| mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Thor → Rune King Thor | magic | — |
 | mcu:Ultron → Infinity Ultron | tech | — |
+| mcu:Vulcan → Kid Vulcan | kids, flight | red, mortal, electric |
 | mcu:Wolverine → Hellverine (Logan) | fire | — |
+| mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |
+| mcu:Wonder Man → Zombie Wonder Man | — | red, kids, mortal, flight, tech, healing |
 | pokemon:Aerodactyl → Mega Aerodactyl | flight | — |
 | pokemon:Alakazam → Mega Alakazam | psychic | — |
 | pokemon:Beedrill → Mega Beedrill | flight | — |

@@ -65,3 +65,28 @@ These are editorial ratings on the game's 1–99 scale, judged from the named fi
 | Mad Dog | `agi=95,siz=45,end=95,tch=98,ref=96,clu=92,ldr=50` | The Raid: Redemption: small, relentless enforcer who prefers fists to guns and takes two trained fighters at once. |
 | Andi | `tch=84,iq=86` | The Raid: Redemption: the gang's brains and Tama's lieutenant; a capable fighter. |
 | Tama Riyadi | `iq=86,ldr=84` | The Raid: Redemption: crime lord who runs the tower block by fear and plays his lieutenants against each other. |
+
+## December 14 roster ratings
+
+Scores use the game’s 1–99 scale. Each row pairs the rating with the evidence that informed it.
+
+### Connor MacLeod
+
+Highlander (1986), Christopher Lambert’s adult Immortal before the Prize.
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 78 | Human running speed |
+| agi | 84 | Experienced dueling footwork |
+| str | 76 | Human-scale sword exchanges |
+| siz | 63 | Human reach |
+| lep | 72 | Athletic human jumping |
+| end | 93 | Immortal wound recovery |
+| tch | 94 | Centuries of sword handling |
+| acc | 82 | Precise cuts at melee range |
+| ref | 90 | Reactions against the kurgan |
+| iq | 87 | Experience across centuries of duels |
+| clu | 94 | Composure in the gathering |
+| ldr | 76 | Seasoned ally and mentor |
+
+[Highlander (1986) film synopsis: training and final duel](https://catalog.afi.com/Film/57357-) · [Highlander (1986): Ramírez training, the Gathering and final Highlands scene](https://www.imdb.com/title/tt0091203/plotsummary/)

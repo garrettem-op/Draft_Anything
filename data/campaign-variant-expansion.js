@@ -5,6 +5,173 @@
  */
 (function(root){
   const DATA = {
+  "mcu:Blade": [
+    {
+      "name": "Switchblade",
+      "changes": {
+        "str": 6,
+        "end": 3,
+        "clu": -9,
+        "acc": -5
+      },
+      "origin": "Nightstalkers #10 and Midnight Sons: Midnight Massacre",
+      "continuity": "Marvel Comics Earth-616, Darkhold-transformed Eric Brooks",
+      "source": "https://www.keycollectorcomics.com/issue/nightstalkers-1-10,330511/"
+    },
+    {
+      "name": "Varnae-Possessed Blade",
+      "changes": {
+        "str": 8,
+        "iq": 5,
+        "ldr": 12,
+        "end": 3
+      },
+      "origin": "Blood Hunt (2024) #4–5",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks while occupied by Varnae",
+      "source": "https://marvel.fandom.com/wiki/Blood_Hunt"
+    },
+    {
+      "name": "Blade Knight",
+      "changes": {
+        "end": 3,
+        "clu": 4,
+        "tch": 3
+      },
+      "origin": "Marvel Zombies (2025), episodes 2–4",
+      "continuity": "Marvel Studios Marvel Zombies (2025), Eric Brooks as Khonshu’s avatar",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-ending-explained-scarlet-witch-blade-knight-cure/"
+    }
+  ],
+  "actionmovies:Connor MacLeod": [
+    {
+      "name": "Dark Quickening",
+      "changes": {
+        "str": 4,
+        "end": 3,
+        "ref": 3,
+        "clu": -12,
+        "ldr": -15
+      },
+      "origin": "Highlander (Dynamite) #6–9: Dark Quickening",
+      "continuity": "Dynamite Highlander comics, Connor under the Kurgan’s Dark Quickening",
+      "source": "https://highlander.fandom.com/wiki/Highlander_(comics)"
+    },
+    {
+      "name": "Winner of the Prize",
+      "changes": {
+        "iq": 11,
+        "end": -15,
+        "ref": 4,
+        "ldr": 8
+      },
+      "origin": "Highlander (1986), the Prize and closing Highlands scene",
+      "continuity": "Highlander (1986), closing scene after Connor defeats the Kurgan",
+      "source": "https://www.imdb.com/title/tt0091203/plotsummary/"
+    },
+    {
+      "name": "Sorcerer’s Quickening",
+      "changes": {
+        "tch": 3,
+        "iq": 7,
+        "acc": 4,
+        "clu": 5
+      },
+      "origin": "Highlander: The Final Dimension, refinery duel and final Quickening",
+      "continuity": "Highlander: The Final Dimension (1994), Connor after defeating Kane",
+      "source": "https://www.imdb.com/title/tt0110027/faq/"
+    }
+  ],
+  "mcu:Vulcan": [
+    {
+      "name": "Kid Vulcan",
+      "changes": {
+        "spd": -8,
+        "agi": -3,
+        "str": -7,
+        "end": -10,
+        "acc": -8,
+        "iq": -10,
+        "ldr": -15
+      },
+      "origin": "X-Men: Deadly Genesis #1–6, Xavier’s first rescue team",
+      "continuity": "Marvel Comics Earth-616, Gabriel during Xavier’s first Krakoa rescue",
+      "source": "https://www.mightyavengers.net/character-related-topics/death-chart-events"
+    }
+  ],
+  "mcu:Surtur": [
+    {
+      "name": "Eternal Flame Surtur",
+      "changes": {
+        "spd": -5,
+        "agi": -12,
+        "tch": -5,
+        "acc": -8,
+        "lep": -8,
+        "clu": 5
+      },
+      "origin": "Thor: Ragnarok (2017), Loki reunites crown and Eternal Flame",
+      "continuity": "Marvel Cinematic Universe, Surtur restored by the Eternal Flame",
+      "source": "https://avengers.toys/encyclopedia/characters/surtur/"
+    }
+  ],
+  "dc:Kilowog": [
+    {
+      "name": "Dark Lantern",
+      "changes": {
+        "spd": -8,
+        "end": 2,
+        "iq": -6,
+        "clu": -10,
+        "ldr": -15
+      },
+      "origin": "Green Lantern: Legacy: The Last Will & Testament of Hal Jordan (2002)",
+      "continuity": "DC Comics New Earth, Kilowog’s spirit serving the Brotherhood of the Cold Flame",
+      "source": "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame"
+    }
+  ],
+  "mcu:Gladiator (Marvel)": [
+    {
+      "name": "Captain Universe Gladiator",
+      "changes": {
+        "agi": 5,
+        "end": 1,
+        "acc": 4,
+        "ref": 2,
+        "clu": 7
+      },
+      "origin": "Captain Universe: Invisible Woman #1 and Captain Universe: Silver Surfer #1",
+      "continuity": "Marvel Comics Earth-616 Kallark while temporarily bonded to the Uni-Power",
+      "source": "https://uncannyxmen.net/characters/gladiator/biography/page/0/1"
+    }
+  ],
+  "mcu:Wonder Man": [
+    {
+      "name": "Pure Ionic Wonder Man",
+      "changes": {
+        "agi": 7,
+        "acc": 8,
+        "ref": 5,
+        "iq": 2,
+        "end": 1
+      },
+      "origin": "Avengers vol. 3, the reconstituted ionic Simon Williams",
+      "continuity": "Marvel Comics Earth-616 Simon Williams manifesting as ionic energy",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
+    },
+    {
+      "name": "Zombie Wonder Man",
+      "changes": {
+        "agi": -5,
+        "end": 1,
+        "tch": -10,
+        "iq": -11,
+        "ldr": -14
+      },
+      "origin": "Marvel Zombies vs. The Army of Darkness #3–4, Castle Doomstadt siege",
+      "continuity": "Marvel Zombies comics Earth-2149, infected Simon Williams",
+      "source": "https://marvel.fandom.com/wiki/Simon_Williams_(Earth-2149)"
+    }
+  ],
   "mcu:Iron Man": [
     {
       "name": "Model Prime Iron Man",
