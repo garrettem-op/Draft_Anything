@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "50f44f7417802df116c5ee303229bdcc1a276b8eb0a22cbbfd227bce7c73901f",
- "grants": 1460,
+ "indexDigest": "9d4682ae1e536f76ada15043cdb65b8810721259d176dd54f1c60664608a939f",
+ "grants": 1479,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1037,
+  "credible": 1056,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 224,
+  "review": 243,
   "automated": 949,
   "none": 263
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 142,
+   "credible": 161,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 146,
+   "credible": 147,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -127,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 151,
+   "credible": 153,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -135,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 102,
+   "credible": 104,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -143,7 +143,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 25,
+   "credible": 26,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -151,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 80,
+   "credible": 82,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -167,7 +167,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 79,
+   "credible": 80,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 73,
+   "credible": 74,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 84,
+   "credible": 87,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -191,7 +191,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 116,
+   "credible": 117,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 61,
+   "credible": 65,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 49,
+   "credible": 50,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -216,17 +216,17 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 771,
+  "credible": 786,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 218,
-  "community\t*.fandom.com": 580,
+  "community\ten.wikipedia.org": 232,
+  "community\t*.fandom.com": 581,
   "official\tstarwars.com": 32,
-  "official\tmarvel.com": 4,
+  "official\tmarvel.com": 8,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -4494,6 +4494,253 @@
     "community"
    ],
    "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eddie_Brock"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eddie_Brock"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cletus_Kasady"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cletus_Kasady"
+  },
+  {
+   "id": "mcu:Red Hulk",
+   "pool": "mcu",
+   "character": "Red Hulk",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Red_Hulk"
+  },
+  {
+   "id": "mcu:Red Hulk",
+   "pool": "mcu",
+   "character": "Red Hulk",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/how-thaddeus-thunderbolt-ross-became-red-hulk-explained"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
   },
   {
    "id": "toons:Bugs Bunny",

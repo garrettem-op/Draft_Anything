@@ -345,6 +345,18 @@
   "toons:Sulley": {
    "grade": "hardy",
    "mechanism": "Thick furry hide absorbing minor blows"
+  },
+  "mcu:Colossus": {
+   "grade": "superhuman",
+   "mechanism": "Organic steel resists bullets, impacts, electricity and some magic"
+  },
+  "mcu:Red Hulk": {
+   "grade": "extreme",
+   "mechanism": "Hulk-class durability"
+  },
+  "mcu:Carnage": {
+   "grade": "superhuman",
+   "mechanism": "Symbiote healing kept him alive after the Sentry tore him in half"
   }
  },
  "noDurability": {

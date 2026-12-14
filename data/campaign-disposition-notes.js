@@ -3645,6 +3645,118 @@ const notes={
    "Bonded to a Spirit of Vengeance Captain Marvel has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
+ "mcu:Carnage": {
+  "flight": [
+   "no",
+   "Carnage web-swings and climbs; he moves by tendrils and webbing, keeping to walls and rooftops rather than the air."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land and rooftop killer; his symbiote kit is blades, tendrils and webbing for street fights, not underwater combat."
+  ],
+  "fire": [
+   "no",
+   "Fire is one of the things that breaks his bond; he cuts and slashes with symbiote blades and throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His weapons are blades and tendrils grown from the symbiote, and none of them freezes or chills a target."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers and shapeshifting; it produces no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "He grows every weapon from the symbiote itself and scorns gadgets and machines."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging, climbing and running; he crosses distance only on foot or by webs."
+  ],
+  "giants": [
+   "no",
+   "Carnage stays at a lean man's height, well below the eight-foot giants line, even at his most monstrous."
+  ],
+  "women": [
+   "no",
+   "Cletus Kasady is a man in every comic since The Amazing Spider-Man #361 (1992)."
+  ],
+  "kids": [
+   "no",
+   "Kasady is an adult serial killer serving life sentences when he bonds with the symbiote."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he is superhumanly strong and heals from wounds that would kill a human."
+  ]
+ },
+ "mcu:Colossus": {
+  "flight": [
+   "no",
+   "A heavy steel bruiser who runs and leaps; he is carried or thrown by teammates rather than flying."
+  ],
+  "magic": [
+   "no",
+   "His steel form is a mutant power; his time as Cyttorak's Juggernaut was a temporary avatar role, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "His mutation changes his body into steel; he reads and controls no minds."
+  ],
+  "aquatic": [
+   "no",
+   "He needs no air while armored, but he is a land fighter with no swimming or underwater combat skill of note."
+  ],
+  "fire": [
+   "no",
+   "Heat is a danger to him when followed by rapid cooling; he throws no flame of his own."
+  ],
+  "ice": [
+   "no",
+   "Freezing after extreme heat is one of his weaknesses, and he generates no cold of his own."
+  ],
+  "electric": [
+   "no",
+   "His steel body resists electricity, which is protection rather than a power to generate it."
+  ],
+  "tech": [
+   "no",
+   "He fights bare-handed with his steel body and relies on no gadgets or armor suits."
+  ],
+  "stealth": [
+   "no",
+   "A gleaming steel giant who charges into battle in full view of the enemy."
+  ],
+  "teleport": [
+   "no",
+   "He crosses distance by running or by being thrown by Wolverine and his teammates."
+  ],
+  "healing": [
+   "no",
+   "His steel form resists harm, but injuries such as the forearms the Hulk broke must heal like a man's."
+  ],
+  "giants": [
+   "no",
+   "In steel form he is 7 ft 7 in, just under the eight-foot giants line, and he cannot grow larger."
+  ],
+  "women": [
+   "no",
+   "Piotr Rasputin is a man, Illyana's older brother, in every depiction."
+  ],
+  "red": [
+   "no",
+   "His look is the silver of organic steel; his classic suit is red and yellow, but the steel skin dominates the figure."
+  ],
+  "kids": [
+   "no",
+   "He is an adult X-Man in the comics and in Deadpool & Wolverine, though young when he first joined."
+  ],
+  "mortal": [
+   "no",
+   "A mutant whose steel body shrugs off bullets and falls, beyond ordinary human limits."
+  ]
+ },
  "mcu:Doctor Strange|Damnation Ghost Rider": {
   "aquatic": [
    "no",
@@ -4391,6 +4503,86 @@ const notes={
    "The King in All is a primordial god holding both the God of Light's power and the living abyss, the opposite of an ordinary human."
   ]
  },
+ "mcu:Mephisto": {
+  "aquatic": [
+   "no",
+   "He is a demon of hellfire and sorcery whose battles take place in Hell and on land, never under the sea."
+  ],
+  "ice": [
+   "no",
+   "His elemental weapon is hellfire; cold and frost play no part in his arsenal of magic and illusion."
+  ],
+  "electric": [
+   "no",
+   "His attacks are hellfire, magic and illusion; lightning and electricity belong to other gods and demons."
+  ],
+  "tech": [
+   "no",
+   "He works through magic and soul contracts and has no use for machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "He works in the open through bargains and disguises rather than sneaking; his disguises are counted under shapeshifting."
+  ],
+  "women": [
+   "no",
+   "Mephisto takes a male form and is referred to as he throughout Marvel Comics."
+  ],
+  "kids": [
+   "no",
+   "An ancient demon lord, shown as an adult since his first appearance in 1968."
+  ],
+  "mortal": [
+   "no",
+   "An immortal demon who regenerates when destroyed, nothing like an ordinary human."
+  ]
+ },
+ "mcu:Miles Morales": {
+  "flight": [
+   "no",
+   "He web-swings and clings to walls; he travels the city by webs, not by flying or gliding."
+  ],
+  "magic": [
+   "no",
+   "His powers come from a genetically engineered spider bite, which is science rather than magic."
+  ],
+  "psychic": [
+   "no",
+   "His spider-sense warns him of danger, a reflex warning like Peter Parker's, which reads no other minds."
+  ],
+  "aquatic": [
+   "no",
+   "He is a city web-slinger whose kit offers no way to breathe or fight underwater."
+  ],
+  "fire": [
+   "no",
+   "His venom strike is bioelectric energy, and none of his powers produces flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His powers are spider abilities, bioelectric venom and camouflage, none of which freezes anything."
+  ],
+  "teleport": [
+   "no",
+   "He swings and climbs across the city and has no power to vanish and reappear elsewhere."
+  ],
+  "healing": [
+   "no",
+   "He is tough and agile, but he recovers from injuries at a normal pace and relies on others for care."
+  ],
+  "giants": [
+   "no",
+   "Miles is a slim teenager of ordinary height, far below the eight-foot giants line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "Miles Morales is a teenage boy in every depiction, from Ultimate Fallout #4 (2011) to his Earth-616 series."
+  ],
+  "mortal": [
+   "no",
+   "His spider powers give him superhuman strength, agility and a venom strike, beyond any ordinary teen."
+  ]
+ },
  "mcu:Nezarr the Calculator": {
   "flight": [
    "unresolved",
@@ -4551,6 +4743,60 @@ const notes={
   "mortal": [
    "no",
    "While the Spirit holds him he has its invulnerable body and hellfire, so the form is not an ordinary human even though base Coulson is."
+  ]
+ },
+ "mcu:Red Hulk": {
+  "flight": [
+   "no",
+   "He covers ground with Hulk-style leaps; his body is heavy and earthbound between jumps."
+  ],
+  "magic": [
+   "no",
+   "His power is gamma radiation and science; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He keeps Ross's military intellect, which is tactical skill rather than telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land brawler and soldier; his powers give him no way to breathe or fight under water."
+  ],
+  "ice": [
+   "no",
+   "He generates heat, the opposite of cold, and none of his powers freezes anything."
+  ],
+  "electric": [
+   "no",
+   "He absorbs radiation and energy but projects no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "As Red Hulk he fights with his body; his military hardware stays with the human general."
+  ],
+  "stealth": [
+   "no",
+   "A towering red brute who smashes through Helicarriers and city streets in full view."
+  ],
+  "teleport": [
+   "no",
+   "He travels by running and leaping and has no way to cross space instantly."
+  ],
+  "giants": [
+   "no",
+   "He is Hulk-sized, about seven feet in the comics, under the eight-foot giants line, and he does not grow."
+  ],
+  "women": [
+   "no",
+   "Thaddeus Ross is a man, Betty Ross's father, in comics and film."
+  ],
+  "kids": [
+   "no",
+   "Ross is a veteran general, a grandfather-aged man when he becomes the Red Hulk."
+  ],
+  "mortal": [
+   "no",
+   "As Red Hulk he lifts about 100 tons and survives Hulk-level punishment, far beyond human limits."
   ]
  },
  "mcu:Surtur": {
@@ -4793,6 +5039,106 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Tiamut is not an ordinary mortal."
+  ]
+ },
+ "mcu:Venom": {
+  "flight": [
+   "no",
+   "Base Venom web-swings and crawls up walls; the draconic wings came only after contact with Knull, and his flight belongs to the King in Black form."
+  ],
+  "magic": [
+   "no",
+   "His powers come from an alien symbiote from Klyntar, a biological bond; he casts no spells and studies no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "His only telepathic link is with his own symbiote; reading or controlling other minds came with the King in Black hive mind, cataloged as a form."
+  ],
+  "fire": [
+   "no",
+   "Fire and heat are among the symbiote's dangers; Venom fights with claws, tendrils and webbing, never with flame."
+  ],
+  "ice": [
+   "no",
+   "His arsenal is strength, tendrils, webbing and camouflage, and none of it freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers plus shapeshifting; it throws no lightning and channels no electricity."
+  ],
+  "tech": [
+   "no",
+   "Everything he uses is grown by the symbiote, including the organic webbing that replaces Spider-Man's web-shooters."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging and wall-crawling; he moves through space only by those physical means."
+  ],
+  "giants": [
+   "no",
+   "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale."
+  ],
+  "women": [
+   "no",
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
+  ],
+  "red": [
+   "no",
+   "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure."
+  ],
+  "kids": [
+   "no",
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human."
+  ]
+ },
+ "mcu:Venom|King in Black": {
+  "magic": [
+   "no",
+   "His powers come from an alien symbiote from Klyntar, a biological bond; he casts no spells and studies no sorcery."
+  ],
+  "fire": [
+   "no",
+   "Fire and heat are among the symbiote's dangers; Venom fights with claws, tendrils and webbing, never with flame."
+  ],
+  "ice": [
+   "no",
+   "His arsenal is strength, tendrils, webbing and camouflage, and none of it freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers plus shapeshifting; it throws no lightning and channels no electricity."
+  ],
+  "tech": [
+   "no",
+   "Everything he uses is grown by the symbiote, including the organic webbing that replaces Spider-Man's web-shooters."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging and wall-crawling; he moves through space only by those physical means."
+  ],
+  "giants": [
+   "no",
+   "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale."
+  ],
+  "women": [
+   "no",
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
+  ],
+  "red": [
+   "no",
+   "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure."
+  ],
+  "kids": [
+   "no",
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human."
   ]
  },
  "mcu:Vulcan": {

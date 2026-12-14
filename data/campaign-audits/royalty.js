@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "A member of the Uchiha clan, a ninja family of Konoha, not royalty."],
  "anime:Jinbe": ["no", "Former captain and Warlord, but no royal title; he serves Queen Otohime's kingdom rather than ruling it."],
  "anime:Koro-sensei": ["no", "A homeroom teacher and former assassin, with no royal title."],
- "anime:Doraemon": ["no", "A robot companion to Nobita, with no royal title."]
+ "anime:Doraemon": ["no", "A robot companion to Nobita, with no royal title."],
+ "mcu:Venom": ["no", "Base Venom holds no crown; the King in Black title is cataloged as a form."],
+ "mcu:Venom|King in Black": ["yes", "Killing Knull made Eddie the King in Black, god and ruler of the symbiote hive (King in Black #5, 2021).", "https://en.wikipedia.org/wiki/King_in_Black"],
+ "mcu:Carnage": ["no", "He styles himself a god of chaos but holds no crown or throne."],
+ "mcu:Red Hulk": ["no", "A general and later president, never a monarch."],
+ "mcu:Mephisto": ["yes", "He rules his own Hell dimension as its king and lord until Johnny Blaze overthrew him (Marvel.com: Mephisto, king of Hell).", "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer"],
+ "mcu:Colossus": ["no", "A Siberian farm boy with no royal title."],
+ "mcu:Miles Morales": ["no", "A Brooklyn kid with no royal title."]
 };
 })(typeof window!=='undefined'?window:globalThis);

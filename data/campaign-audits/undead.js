@@ -47,6 +47,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "He was believed dead but survived; he did not come back as a spirit."],
  "anime:Jinbe": ["no", "A living Fish-Man warrior who has never died."],
  "anime:Koro-sensei": ["no", "A living tentacled being for the whole school year, not a ghost or undead."],
- "anime:Doraemon": ["no", "A working robot, not a ghost or undead creature."]
+ "anime:Doraemon": ["no", "A working robot, not a ghost or undead creature."],
+ "mcu:Venom": ["no", "He is a living man bonded to a living symbiote."],
+ "mcu:Venom|King in Black": ["no", "He is a living man bonded to a living symbiote."],
+ "mcu:Carnage": ["no", "Each revival restores him as a living man; he is never a walking corpse."],
+ "mcu:Red Hulk": ["no", "A living man who has never died and returned."],
+ "mcu:Mephisto": ["no", "A demon, never a dead person brought back."],
+ "mcu:Colossus": ["no", "He died of the Legacy cure but was returned alive."],
+ "mcu:Miles Morales": ["no", "Turned into a vampire in Blood Hunt (2024) but cured, so he is counted as living."]
 };
 })(typeof window!=='undefined'?window:globalThis);

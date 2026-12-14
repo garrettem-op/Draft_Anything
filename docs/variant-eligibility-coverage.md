@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 298 |
-| Forms with at least one reviewed decision | 140 |
-| Reviewed form decisions | 392 |
+| Catalog forms | 299 |
+| Forms with at least one reviewed decision | 141 |
+| Reviewed form decisions | 400 |
 | Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -136,6 +136,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Thor → Rune King Thor | magic | — |
 | mcu:Ultron → Infinity Ultron | tech | — |
+| mcu:Venom → King in Black | flight, psychic, aquatic, stealth, healing | red, kids, mortal |
 | mcu:Vulcan → Kid Vulcan | kids, flight | red, mortal, electric |
 | mcu:Wolverine → Hellverine (Logan) | fire | — |
 | mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |

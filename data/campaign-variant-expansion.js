@@ -3070,6 +3070,15 @@
       "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War; the masked Tobi of Akatsuki is the roster default",
       "source": "https://naruto.fandom.com/wiki/Ten-Tails"
     }
+  ],
+  "mcu:Venom": [
+    {
+      "name": "King in Black",
+      "changes": {"ldr": 12, "iq": 5, "end": 3},
+      "origin": "King in Black #5 (2021) onward: Eddie kills Knull and becomes the god of the symbiote hive",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/King_in_Black"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

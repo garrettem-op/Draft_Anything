@@ -1684,6 +1684,13 @@
  "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": ["no", "A human Uchiha ninja, not a dragon in any form."],
  "anime:Jinbe": ["no", "A whale shark Fish-Man, a sea creature hybrid rather than a dragon."],
  "anime:Koro-sensei": ["no", "A tentacled, octopus-like creature, not a dragon."],
- "anime:Doraemon": ["no", "A robot cat from the 22nd century, not a dragon."]
+ "anime:Doraemon": ["no", "A robot cat from the 22nd century, not a dragon."],
+ "mcu:Venom": ["no", "He is a man bonded to an alien symbiote; the dragon symbiotes belong to Knull."],
+ "mcu:Venom|King in Black": ["no", "He is a man bonded to an alien symbiote; the dragon symbiotes belong to Knull."],
+ "mcu:Carnage": ["no", "He is a man bonded to a symbiote; the dragons belong to Knull."],
+ "mcu:Red Hulk": ["no", "He is a gamma-mutated human, not a dragon."],
+ "mcu:Mephisto": ["no", "He is a demon, not a dragon."],
+ "mcu:Colossus": ["no", "A human mutant, not a dragon."],
+ "mcu:Miles Morales": ["no", "A human teenager, not a dragon."]
 };
 })(typeof window!=='undefined'?window:globalThis);
