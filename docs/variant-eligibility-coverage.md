@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 274 |
 | Forms with at least one reviewed decision | 116 |
-| Reviewed form decisions | 248 |
+| Reviewed form decisions | 249 |
 | Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -98,7 +98,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Iron Man → Nanotech Mark L | tech | — |
 | mcu:Iron Man → Superior Iron Man | tech | — |
 | mcu:Juggernaut → Captain Universe | — | mortal |
-| mcu:Juggernaut → Kuurth, Breaker of Stone | magic | — |
+| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants | — |
 | mcu:Juggernaut → Trion Juggernaut | magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |

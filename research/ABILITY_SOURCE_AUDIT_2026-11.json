@@ -1,12 +1,12 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "60b6a5240bc8f7a07c8473150e9341058bab35587ccdc38d5932ff5a72437f49",
- "grants": 1407,
+ "indexDigest": "e23a35c88ad57b4bda7ebbd8d91c3dc67a16889fa001bed9db3fdfbf852423a3",
+ "grants": 1408,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 984,
+  "credible": 985,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
@@ -14,7 +14,7 @@
  "checkedBy": {
   "owner": 24,
   "review": 172,
-  "automated": 948,
+  "automated": 949,
   "none": 263
  },
  "byPool": {
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 126,
+   "credible": 127,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -191,7 +191,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 43,
+   "credible": 44,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,7 +200,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 721,
+  "credible": 722,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -263,7 +263,7 @@
   "editorial\ttcm.com": 5,
   "community\tdcuguide.com": 1,
   "community\tmultiversus.wiki.gg": 1,
-  "community\tcomicvine.gamespot.com": 12,
+  "community\tcomicvine.gamespot.com": 13,
   "editorial\tcomicbook.com": 1,
   "community\tcomicvine.com": 1,
   "community\tvengeanceunbound.blogspot.com": 2
@@ -4049,6 +4049,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/x-factor-67-endgame-part-3-lunar-opposition/4000-34316/"
   },
   {
    "id": "mcu:Juggernaut",

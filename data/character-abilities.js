@@ -3302,6 +3302,16 @@ const CHARACTER_ABILITY_RECORDS_XMEN = {
   ],
   "mcu:Apocalypse": [
     {
+      "tag": "giants",
+      "tags": ["size-change"],
+      "kind": "size-change",
+      "feat": "Apocalypse appears at giant size, towering over X-Factor when they reach his lunar chamber.",
+      "scene": "X-Factor #67 (1991), Endgame Part 3: Lunar Opposition, final scene",
+      "source": "https://comicvine.gamespot.com/x-factor-67-endgame-part-3-lunar-opposition/4000-34316/",
+      "continuity": "Marvel Comics, Earth-616",
+      "audit": "2026-12"
+    },
+    {
       "tag": "healing",
       "tags": [
         "self-regeneration"
@@ -3972,7 +3982,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Magneto": ["flight", "natural-flight", "electric", "electric-control"],
     "Mystique": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Sabretooth": ["healing", "self-regeneration"],
-    "Apocalypse": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Apocalypse": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "size-change"],
     "Juggernaut": ["magic", "magic-item"],
     "Mister Sinister": ["psychic", "telepathy", "telekinesis", "healing", "self-regeneration"],
     "Captain Carter": [],
