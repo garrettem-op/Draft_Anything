@@ -56,6 +56,7 @@
   "data/campaign.js": "Optional Campaign rotating board setup, persistence, player availability and legal roster witnesses (#726).",
   "data/character-abilities.js": "Captain Rex has a sourced advanced-equipment grant for the Tech Titans campaign challenge.",
   "data/new-pool-traits.js": "Owner-approved Young Guns standard Link classification and explicit Power Girl exclusion.",
+  "data/pool-lore-dc.js": "Adds Kilowog’s sourced profile to the DC draft-card lore.",
   "data/pools-action-movies.js": "December 14 roster expansion adds Christopher Lambert’s Connor MacLeod from Highlander.",
   "data/pools-dc.js": "Version 2 DC attribute review (docs/dc-attribute-review.md).",
   "data/pools-harry-potter.js": "Version 2 Harry Potter attribute review (docs/harry-potter-attribute-review.md).",
