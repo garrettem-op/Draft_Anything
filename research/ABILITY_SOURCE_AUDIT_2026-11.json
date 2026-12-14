@@ -13,8 +13,8 @@
  },
  "checkedBy": {
   "owner": 24,
-  "review": 296,
-  "automated": 950,
+  "review": 297,
+  "automated": 949,
   "none": 263
  },
  "byPool": {
@@ -4971,7 +4971,7 @@
    "character": "Aladdin",
    "tag": "stealth",
    "status": "credible",
-   "checkedBy": "automated",
+   "checkedBy": "review",
    "priority": 1,
    "sourceTypes": [
     "community"

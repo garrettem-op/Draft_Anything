@@ -43,11 +43,11 @@ Owner ruling, 2026-11-10: the goal is an accurate character knowledge database, 
 | Checked by | Grants | Meaning |
 | --- | ---: | --- |
 | owner | 24 | An owner ruling. Final. |
-| review | 296 | A person read the sources and set the label. |
-| automated | 950 | Rules only: documentation triage, not a fact-check. |
+| review | 297 | A person read the sources and set the label. |
+| automated | 949 | Rules only: documentation triage, not a fact-check. |
 | none | 263 | Carry-over with no source link. |
 
-**1144 grants are documented (owner-ruling, corroborated or credible).** That is documentation triage. Only 320 were checked by a person; the rest are traceable claims that have not been independently fact-checked.
+**1144 grants are documented (owner-ruling, corroborated or credible).** That is documentation triage. Only 321 were checked by a person; the rest are traceable claims that have not been independently fact-checked.
 
 ### Grants that cite community sources only (971)
 
