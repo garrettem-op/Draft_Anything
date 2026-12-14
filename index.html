@@ -6412,6 +6412,7 @@ function render() {
   if (lastFocus) { const el = document.getElementById(lastFocus.id); if (el && el.tagName === 'INPUT') { el.focus({preventScroll:true}); try { el.setSelectionRange(lastFocus.s, lastFocus.e); } catch { } } }
   if(window.scrollX!==scrollX||window.scrollY!==scrollY)window.scrollTo(scrollX,scrollY);
   if (S.mode === 'tapone' && typeof TapOne !== 'undefined') TapOne.afterRender();
+  window.DA_BATTLE_THEATER?.afterRender(app);
 }
 function refreshPlist() {
   const el = $('#plist'); if (!el) return;
@@ -6982,6 +6983,6 @@ function handleJoinLink() {
 
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
-<script src="battle-viewer/ingame.js?v=20261211c"></script>
+<script src="battle-viewer/ingame.js?v=20261213-battle-first"></script>
 </body>
 </html>
