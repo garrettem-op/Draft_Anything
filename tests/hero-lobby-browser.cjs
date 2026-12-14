@@ -112,13 +112,26 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    // The field shows the drafted figures.
    assert.ok(await page.locator('.field-wrap .disc-fig canvas.hero-fig').count()>=2,name+': the field shows figures');
 
-   // Dealt Hand: the three cards carry figures and still pick on one tap.
-   await page.evaluate(()=>{S.mode='deal';Object.assign(S.champ,{sport:'brawl',poolId:'mashup',stage:'draft',roster:{},sel:null,hand:null,handSel:null,query:''});render();});
-   await page.locator('.deal-popup .hand-card').first().waitFor();
-   assert.equal(await page.locator('.deal-popup .hand-card .tc-figure canvas.hero-fig').count(),3,name+': each dealt card has a figure');
-   await page.waitForTimeout(900);
-   await page.locator('.deal-popup .hand-card').first().click();
-   assert.ok(await page.evaluate(()=>!!S.champ.handSel),name+': a dealt card is chosen with one tap');
+   // Dealt Hand: the same hero-select lobby. The three dealt cards are the grid, a tap previews, Lock in
+   // chooses, and the open spots in your team column place the card.
+   await page.evaluate(()=>{S.mode='deal';dealLobbyClosed=false;Object.assign(S.champ,{sport:'brawl',poolId:'mashup',stage:'draft',roster:{},sel:null,hand:null,handSel:null,query:''});render();});
+   await page.locator('.deal-lobby .deal-grid .cand').first().waitFor();
+   assert.equal(await page.locator('.deal-lobby .deal-grid .cand canvas.hero-fig').count(),3,name+': each dealt card has a figure');
+   assert.equal(await page.locator('.deal-lobby .lobby-team.theirs').count(),1,name+': a rival stands opposite you');
+   await page.locator('.deal-lobby .deal-grid .cand').first().click();
+   assert.equal(await page.evaluate(()=>S.champ.handSel),null,name+': a tap previews only');
+   await page.locator('.deal-lobby .hero-lock').click();
+   assert.ok(await page.evaluate(()=>!!S.champ.handSel),name+': Lock in chooses the card');
+   assert.ok(await page.locator('.deal-lobby .lobby-team.mine .lobby-slot.target').count()>=1,name+': open spots are offered for placement');
+   const placed=await page.evaluate(()=>S.champ.handSel);
+   await page.locator('.deal-lobby .lobby-team.mine .lobby-slot.target').first().click();
+   assert.ok(await page.evaluate(id=>Object.values(S.champ.roster).some(c=>c.id===id),placed),name+': tapping an open spot places the card');
+   await page.locator('.deal-lobby .deal-grid .cand').first().waitFor();
+   assert.equal(await page.evaluate(()=>document.documentElement.classList.contains('lobby-page')),true,name+': the Dealt Hand board wears the lobby colours');
+   await page.locator('[data-act="hand-lobby-close"]').click();
+   assert.equal(await page.locator('.deal-lobby').count(),0,name+': the lobby closes to show the field');
+   await page.locator('.board-head [data-act="hand-lobby-open"]').click();
+   await page.locator('.deal-lobby').waitFor();
 
    // Campaign: an exit at the top of the draft, the same grid, and the battle plays in the viewer.
    await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign.sport='brawl';S.campaign.stageOrder=campaignNewOrder('brawl');S.campaign.status='draft';S.campaign.roster={};render();});

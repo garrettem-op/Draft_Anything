@@ -5,7 +5,7 @@
  * own pick action, so nothing about drafting rules lives here. No character numbers are shown.
  *
  *   hex(c)            -> HTML for a small figure portrait (drawn when it scrolls into view)
- *   previewHTML(o)    -> HTML for the preview strip of a picker ({pickAct, infoAct, slot, slotName, current})
+ *   previewHTML(o)    -> HTML for the preview strip of a picker ({pickAct, infoAct, slot, slotName, current, readOnly, label, note})
  *   lineupHTML(o)     -> HTML for a team's live line-up canvas ({kind:'group'|'strip', team, key, sel, picks:[[slot, character|null]]})
  *   lineup()          -> what the line-ups drew last frame (for tests)
  *   sync()            -> draw pending figures and refresh the preview (runs by itself after every render)
@@ -47,7 +47,8 @@
     if (!ready()) return '';
     if (o.current) known.set(o.current.id, o.current);
     return '<div class="picker-current hero-preview" aria-live="polite" data-pick-act="' + esc(o.pickAct) + '" data-info-act="' + esc(o.infoAct || '') + '" data-slot="' + esc(o.slot || '') +
-      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? o.current.id : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') + '></div>';
+      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? o.current.id : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') +
+      (o.label ? ' data-label="' + esc(o.label) + '"' : '') + (o.note ? ' data-note="' + esc(o.note) + '"' : '') + '></div>';
   }
   function fillPreview(box) {
     const slot = box.dataset.slot;
@@ -66,8 +67,8 @@
     if (!c) { box.innerHTML = '<p class="hero-preview-hint">Tap a character to see them, then lock in your pick.</p>'; return; }
     const info = box.dataset.infoAct ? '<button type="button" class="btn info-button" data-act="' + esc(box.dataset.infoAct) + '" data-cid="' + esc(c.id) + '" aria-label="Where is ' + esc(c.n) + ' from?" title="Character origin">&#9432;</button>' : '';
     box.innerHTML = hex(c, { cls: 'hero-stage', full: true, px: 240 }) +
-      '<span class="who"><small>' + (cid ? '' : 'Currently at ' + esc(box.dataset.slotName) + ' · ') + esc(typeof root.universeLabel === 'function' ? root.universeLabel(c.pool) : '') + '</small><b>' + esc(c.n) + '</b><small>' + esc(c.t || '') + '</small></span>' +
-      '<span class="hero-preview-actions">' + info + (cid && !box.dataset.readOnly ? '<button type="button" class="btn primary hero-lock" data-act="' + esc(box.dataset.pickAct) + '" data-cid="' + esc(c.id) + '">Lock in</button>' : cid ? '' : '<span class="note">Selected</span>') + '</span>';
+      '<span class="who"><small>' + (cid ? '' : box.dataset.label ? esc(box.dataset.label) + ' · ' : 'Currently at ' + esc(box.dataset.slotName) + ' · ') + esc(typeof root.universeLabel === 'function' ? root.universeLabel(c.pool) : '') + '</small><b>' + esc(c.n) + '</b><small>' + esc(c.t || '') + '</small></span>' +
+      '<span class="hero-preview-actions">' + info + (cid && !box.dataset.readOnly ? '<button type="button" class="btn primary hero-lock" data-act="' + esc(box.dataset.pickAct) + '" data-cid="' + esc(c.id) + '">Lock in</button>' : cid ? '' : '<span class="note">' + esc(box.dataset.note || 'Selected') + '</span>') + '</span>';
   }
   function sync() {
     if (!ready()) return;
