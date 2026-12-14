@@ -2053,7 +2053,9 @@
   // SAME Apex/Empowered ranks this engine applies, instead of keeping a second list.
   // supportOf (fight rule 8) is exported read-only for the same reason: the evaluator reports the engine's own reading.
   const supportKindOf=c=>fightRulesOn()?supportOf(c):null;
-  const api={moveEffect,resolveBrawlCombat,supportKindOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
+  // signatureOf (read-only) lets the setup's power tier filter classify characters by the attack this engine uses.
+  const signatureOf=c=>abilityFor(c);
+  const api={moveEffect,resolveBrawlCombat,supportKindOf,signatureOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
   if(root)root.DA_BRAWL_COMBAT=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

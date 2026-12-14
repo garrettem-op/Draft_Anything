@@ -448,6 +448,7 @@ function loadCampaign(){
   if(!v.attempts||typeof v.attempts!=='object')v.attempts={};
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
+  v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignRecoverHistory(v);
   if(v.result?.ids?.length)campaignRecordUsage(v,v.result);
@@ -460,7 +461,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -676,7 +677,7 @@ function campaignEligibilityResult(c,rule,pos=null,side='player',v=S.campaign){
 function campaignAllowed(c,rule,pos=null,side='player',v=S.campaign){
   return campaignEligibilityResult(c,rule,pos,side,v).allowed;
 }
-function campaignCandidates(rule){return getCands('mashup').filter(c=>campaignAllowed(c,rule));}
+function campaignCandidates(rule){return campaignTierPool(getCands('mashup')).filter(c=>campaignAllowed(c,rule));}
 function campaignSportValid(sport){return campaignEligibleStageIds(sport).length>=9;}
 // Active-form (Variant Surge) eligibility.
 // Form-specific evidence comes from one reviewed, source-linked dataset (data/variant-form-research.js),
@@ -956,6 +957,22 @@ function campaignSetBoard(v,on){
   v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
   return true;
 }
+// Power tiers (setup filter shared with every mode, data/power-tier-filter.js). null means every tier. Locked with the
+// other campaign rules; changing it clears the round-one draft and redraws the challenges, since eligibility changes.
+function campaignTierSetting(tiers){
+  const api=typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER:null;
+  return api&&Array.isArray(tiers)&&!api.isAll(tiers)?api.normalize(tiers):null;
+}
+function campaignTierPool(list,v=typeof S!=='undefined'?S.campaign:null){
+  return v?.tiers&&typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filter(list,v.tiers):list;
+}
+function campaignSetTiers(v,tiers){
+  const next=campaignTierSetting(tiers);
+  if(!campaignSettingsOpen(v)||String(next)===String(v.tiers))return false;
+  v.tiers=next;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+  return true;
+}
 function campaignSetSingleUse(v,on){
   if(!campaignSettingsOpen(v))return false;
   v.singleUse=!!on;
@@ -982,6 +999,7 @@ function renderCampaignSetup(){
     <div class="camp-block"><h2 class="camp-h">Campaign rules</h2>
       <div class="camp-rule"><div class="camp-rule-head"><b>Single Use</b>${sw('camp-single-use',v.singleUse,['Off','On'])}</div><p class="note">On: once either side uses a character in a finished challenge, nobody can draft them again. Variants count as the same character.</p></div>
       <div class="camp-rule"><div class="camp-rule-head"><b>Draft Board</b>${sw('camp-board',v.rotatingBoard,['Classic','Rotating Board'])}</div><p class="note">Rotating Board: both teams draft from the same randomized board each challenge.${open&&picks?' Switching boards restarts your challenge 1 draft.':''}</p></div>
+      ${typeof tierFilterPanel==='function'?tierFilterPanel('mashup','camp',v.sport):''}
       ${lockNote}
     </div>
     <details class="panel da-aux camp-how"><summary>How Campaign works</summary>

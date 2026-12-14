@@ -63,7 +63,8 @@
   "data/pools-middle-earth.js": "Version 2 Middle-earth attribute review (docs/middle-earth-attribute-review.md).",
   "data/variant-abilities.js": "Resolve documented Ranger incarnation signatures through the shared ability evaluator.",
   "data/variant-form-research.js": "Owner-approved Ancient Hero Aspect armor eligibility with exact form identity and sources.",
-  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md)."
+  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md).",
+  "data/tap-one.js": "Power tier filter (2026-12-14, owner request): new Tap One runs draw only from the power tiers the player allows at setup."
  },
  "tests": [
   "tests/ability-source-audit.test.cjs",
