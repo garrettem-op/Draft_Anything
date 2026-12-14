@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "He shakes the ground with blows but has no power over earth."],
  "mcu:Mephisto": ["no", "He has no power over earth or stone."],
  "mcu:Colossus": ["no", "Organic steel is his own body, not control over earth or metal."],
- "mcu:Miles Morales": ["no", "He has no power over earth."]
+ "mcu:Miles Morales": ["no", "He has no power over earth."],
+ "toons:Twilight Sparkle": ["no", "Has no power over earth, stone or sand."],
+ "toons:Rainbow Dash": ["no", "Has no power over earth, stone or sand."],
+ "toons:Pinkie Pie": ["no", "Has no power over earth, stone or sand."],
+ "toons:Flame Princess": ["no", "Has no power over earth, stone or sand."],
+ "toons:Megamind": ["no", "Has no power over earth, stone or sand."],
+ "toons:Ice King": ["no", "Has no power over earth, stone or sand."],
+ "toons:Light Fury": ["no", "Has no power over earth, stone or sand."],
+ "toons:Dragon (Shrek)": ["no", "Has no power over earth, stone or sand."],
+ "toons:Shere Khan": ["no", "Has no power over earth, stone or sand."],
+ "toons:Princess Bubblegum": ["no", "Has no power over earth, stone or sand."],
+ "toons:Manny (Ice Age)": ["no", "Has no power over earth, stone or sand."],
+ "toons:The Mask": ["no", "Has no power over earth, stone or sand."],
+ "toons:White Diamond": ["no", "Has no power over earth, stone or sand."],
+ "toons:Pink Diamond": ["no", "Has no power over earth, stone or sand."],
+ "toons:Lapis Lazuli": ["no", "Has no power over earth, stone or sand."],
+ "toons:Amethyst": ["no", "Has no power over earth, stone or sand."],
+ "toons:The Iron Giant": ["no", "Has no power over earth, stone or sand."],
+ "toons:Captain Planet": ["yes", "He commands the earth power of the Planeteers' rings, shaping rock and soil (Captain Planet Wiki).", "https://captainplanet.fandom.com/wiki/Captain_Planet"]
 };
 })(typeof window!=='undefined'?window:globalThis);

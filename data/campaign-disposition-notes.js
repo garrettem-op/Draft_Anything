@@ -6000,6 +6000,990 @@ const notes={
    "no",
    "He was immortal on Mortis and loses that only when the Father uses the Dagger; he also flies and wields lightning."
   ]
+ },
+ "toons:Amethyst": {
+  "flight": [
+   "no",
+   "She leaps and spins but cannot fly (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "magic": [
+   "no",
+   "Her powers are Gem biology, not spells (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "She has no mind powers (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her whip, not gadgets (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "stealth": [
+   "no",
+   "A loud brawler who charges in (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "Warp pads move all Gems; she has no personal teleport (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "healing": [
+   "no",
+   "Gems regenerate their forms, but she shows no healing power for others."
+  ],
+  "giants": [
+   "no",
+   "The shortest of the Crystal Gems (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "red": [
+   "no",
+   "She is purple with lavender hair (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "kids": [
+   "no",
+   "Youngest of the Crystal Gems but over five thousand years old."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem who shapeshifts, not a human (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
+ },
+ "toons:Captain Planet": {
+  "magic": [
+   "no",
+   "He is born from the Planeteers' elemental rings given by Gaia; the series frames it as nature's power, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "The heart ring is about empathy; he shows no mind control (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "ice": [
+   "no",
+   "His elements are earth, fire, wind and water; ice is not one of them."
+  ],
+  "electric": [
+   "no",
+   "His powers are the five ring elements, not lightning (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "tech": [
+   "no",
+   "He relies on elemental powers, not machines (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "stealth": [
+   "no",
+   "A shining blue hero who arrives in a blaze (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "teleport": [
+   "no",
+   "He flies everywhere (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "healing": [
+   "no",
+   "He heals only by being cleaned of pollution, not by his own power."
+  ],
+  "giants": [
+   "no",
+   "About man-sized, though he can transform into elements (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "women": [
+   "no",
+   "Captain Planet is male (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "red": [
+   "no",
+   "His skin is blue, his hair green and his costume red-trimmed; blue dominates."
+  ],
+  "kids": [
+   "no",
+   "An adult hero (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "mortal": [
+   "no",
+   "An elemental superhero created from the rings, not a human (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ]
+ },
+ "toons:Dragon (Shrek)": {
+  "magic": [
+   "no",
+   "A natural dragon with no spells (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "psychic": [
+   "no",
+   "She shows no mind powers (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "aquatic": [
+   "no",
+   "A castle dragon with no water ability (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "ice": [
+   "no",
+   "Her breath is fire, not ice (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "electric": [
+   "no",
+   "She has no lightning (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "tech": [
+   "no",
+   "She uses no tools or machines (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "stealth": [
+   "no",
+   "A huge dragon impossible to miss (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "teleport": [
+   "no",
+   "She flies everywhere she goes (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "healing": [
+   "no",
+   "She shows no healing power (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "red": [
+   "no",
+   "Her scales are a pinkish red and the chart reads her as pink; the game files her under pink."
+  ],
+  "kids": [
+   "no",
+   "An adult dragon who marries and becomes a mother (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "mortal": [
+   "no",
+   "A huge fire-breathing dragon, not a human (Dragon (Shrek), Shrek films (2001-2010))."
+  ]
+ },
+ "toons:Flame Princess": {
+  "magic": [
+   "no",
+   "Her fire is her elemental nature, not spellcasting (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "psychic": [
+   "no",
+   "A fire elemental with no mind reading or telekinesis (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "Water douses her; she cannot fight underwater (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "ice": [
+   "no",
+   "Fire is her element and ice is her opposite; she never freezes anything."
+  ],
+  "electric": [
+   "no",
+   "Her power is flame and heat, not lightning or electricity (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her own fire and uses no gadgets (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "A blazing figure who lights up everything around her (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "She travels by flying on flames, never by teleporting (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "healing": [
+   "no",
+   "She shows no power to heal herself or others (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "She can flare to a larger burning size in rage, but she is a teenager of ordinary height in daily life."
+  ],
+  "red": [
+   "no",
+   "Her signature look is orange and yellow flames; the chart and the series art read her as orange."
+  ],
+  "mortal": [
+   "no",
+   "A fire elemental made of living flame, not an ordinary human."
+  ]
+ },
+ "toons:Ice King": {
+  "psychic": [
+   "no",
+   "His crown gives ice magic, not mind reading (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "He lives in ice mountains and does not fight underwater (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "fire": [
+   "no",
+   "Ice is his element; he throws no fire (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "tech": [
+   "no",
+   "He uses magic and no gadgets (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself loudly and is easily seen (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying, never teleporting (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "healing": [
+   "no",
+   "He has no healing power (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "A tall old man, not giant-sized (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "women": [
+   "no",
+   "Simon Petrikov is a man (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "red": [
+   "no",
+   "He has blue skin, a white beard and a blue robe; a few red gems sit on his gold crown."
+  ],
+  "kids": [
+   "no",
+   "An elderly man, more than a thousand years old (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "mortal": [
+   "no",
+   "The crown makes him an immortal ice wizard, not an ordinary human."
+  ]
+ },
+ "toons:Lapis Lazuli": {
+  "magic": [
+   "no",
+   "Her powers are Gem biology, not spells (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "She has no mind powers (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "Water is her element, the opposite of fire (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "Her hydrokinesis shapes liquid water; ice constructs are rare and not her signature power."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with water, not gadgets (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "stealth": [
+   "no",
+   "She fights openly with towering water (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "She flies; she does not teleport (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "healing": [
+   "no",
+   "She has no healing power (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "giants": [
+   "no",
+   "A Gem of ordinary Gem size; her water constructs can be huge but she is not."
+  ],
+  "red": [
+   "no",
+   "She is blue from skin to dress (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "kids": [
+   "no",
+   "A Gem thousands of years old (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem who controls water, not a human (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
+ },
+ "toons:Light Fury": {
+  "magic": [
+   "no",
+   "A natural dragon whose abilities are biology, not magic (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "psychic": [
+   "no",
+   "She communicates by body language with other dragons, not telepathy."
+  ],
+  "aquatic": [
+   "no",
+   "A sky dragon with no underwater ability (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "ice": [
+   "no",
+   "Her fire is plasma; she has no ice breath (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "electric": [
+   "no",
+   "Her blasts are plasma fire, not lightning (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "tech": [
+   "no",
+   "A wild animal that uses no tools (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "teleport": [
+   "no",
+   "She vanishes by cloaking, not by teleporting (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "healing": [
+   "no",
+   "She has no healing ability (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "giants": [
+   "no",
+   "About the size of Toothless, a horse-sized dragon (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "red": [
+   "no",
+   "She is white with blue-tinged eyes; red is absent (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "kids": [
+   "no",
+   "A fully grown dragon who becomes a mother (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "mortal": [
+   "no",
+   "A fire-breathing dragon, not a human (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ]
+ },
+ "toons:Manny (Ice Age)": {
+  "flight": [
+   "no",
+   "A heavy mammoth who walks everywhere (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "magic": [
+   "no",
+   "A natural mammoth without magic (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "aquatic": [
+   "no",
+   "He swims across the sea in Continental Drift but cannot breathe underwater."
+  ],
+  "fire": [
+   "no",
+   "He has no fire power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "ice": [
+   "no",
+   "He lives in the ice age but has no power over ice (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "electric": [
+   "no",
+   "He has no electric power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "tech": [
+   "no",
+   "He uses no tools (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "stealth": [
+   "no",
+   "A huge mammoth who cannot hide (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "teleport": [
+   "no",
+   "He walks everywhere (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "healing": [
+   "no",
+   "He has no healing power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "women": [
+   "no",
+   "Manny is male, Ellie's husband and Peaches's father (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "red": [
+   "no",
+   "He has brown fur (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "kids": [
+   "no",
+   "A grown mammoth and father (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "mortal": [
+   "no",
+   "A talking mammoth, not a human (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ]
+ },
+ "toons:Megamind": {
+  "flight": [
+   "no",
+   "He flies only in his hover car or with a jetpack; he has no flight of his own."
+  ],
+  "magic": [
+   "no",
+   "An alien scientist whose every trick is technology (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "psychic": [
+   "no",
+   "A brilliant mind, but he reads and controls no other minds (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "aquatic": [
+   "no",
+   "He has no way to breathe or fight underwater (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "fire": [
+   "no",
+   "His weapons dehydrate, zap and disguise; he throws no fire (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "ice": [
+   "no",
+   "None of his inventions freezes targets (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "electric": [
+   "no",
+   "His de-gun dehydrates rather than electrocutes, and he has no electric power of his own."
+  ],
+  "teleport": [
+   "no",
+   "He travels by hover car and jetpack, never by teleporting (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "giants": [
+   "no",
+   "A slim alien of about human height with a huge head (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "women": [
+   "no",
+   "Megamind is male, referred to as he throughout the films (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "red": [
+   "no",
+   "His skin is blue and his costume black; red is absent from his look."
+  ],
+  "kids": [
+   "no",
+   "An adult supervillain in his films (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "mortal": [
+   "no",
+   "A blue-skinned alien, not a human (Megamind, Megamind (2010) and its sequels)."
+  ]
+ },
+ "toons:Pink Diamond": {
+  "flight": [
+   "no",
+   "She has no flight of her own; Rose Quartz rode Lion and ships."
+  ],
+  "magic": [
+   "no",
+   "Her powers are Gem biology rather than spellcasting (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "Her scream and healing tears are physical Gem powers, not mind control."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her own powers and, as Rose, a sword and shield."
+  ],
+  "teleport": [
+   "no",
+   "Warp pads move all Gems; she has no personal teleport (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "red": [
+   "no",
+   "She is pink from hair to dress; the chart reads her as pink."
+  ],
+  "kids": [
+   "no",
+   "Youngest of the Diamonds, but thousands of years old (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem with healing and shapeshifting powers, not a human."
+  ]
+ },
+ "toons:Pinkie Pie": {
+  "flight": [
+   "no",
+   "An earth pony who bounces and bounds; she flies only by balloon or a borrowed spell, never on her own."
+  ],
+  "magic": [
+   "no",
+   "Earth ponies cast no spells; her impossible gags are cartoon physics, which the game handles as ToonForce."
+  ],
+  "psychic": [
+   "no",
+   "Her Pinkie Sense is a twitchy hunch about what is coming, not reading or controlling minds."
+  ],
+  "aquatic": [
+   "no",
+   "A land pony with no way to breathe or fight underwater (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "fire": [
+   "no",
+   "Her party cannon fires confetti and streamers, not flame (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "ice": [
+   "no",
+   "She has no cold powers; her tricks are party gags and bouncing."
+  ],
+  "electric": [
+   "no",
+   "None of her gags produces lightning or electricity (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "tech": [
+   "no",
+   "Her party cannon is a comedy prop that appears from nowhere, not a built gadget."
+  ],
+  "stealth": [
+   "no",
+   "She is loud, pink and constantly announcing herself (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "teleport": [
+   "no",
+   "Her popping up in impossible places is a running visual gag, which the game counts as ToonForce rather than a teleport power."
+  ],
+  "healing": [
+   "no",
+   "She shrugs off slapstick but has no healing power (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "red": [
+   "no",
+   "Her coat and curly mane are both pink, a lighter shade than red."
+  ],
+  "kids": [
+   "no",
+   "A young adult mare working at Sugarcube Corner (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "mortal": [
+   "no",
+   "A talking cartoon pony who breaks physics at will, beyond an ordinary human."
+  ]
+ },
+ "toons:Princess Bubblegum": {
+  "flight": [
+   "no",
+   "She travels on foot or by vehicle; she has no flight of her own."
+  ],
+  "magic": [
+   "no",
+   "A scientist who distrusts magic and uses science (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds; her edge is scientific genius (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "She has no underwater ability (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "A monarch who leads openly (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "She has no teleportation (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "A young woman of ordinary height (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "red": [
+   "no",
+   "She is pink from hair to dress (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "kids": [
+   "no",
+   "Her normal form is an adult woman; a younger form appears only when she loses gum mass."
+  ],
+  "mortal": [
+   "no",
+   "An immortal candy being made of gum, not a human (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ]
+ },
+ "toons:Rainbow Dash": {
+  "magic": [
+   "no",
+   "A pegasus athlete; her speed and weather work are physical skills, and she casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds and moves nothing with her thoughts; her talents are speed and flying."
+  ],
+  "aquatic": [
+   "no",
+   "A sky pony who flies and races; she has no way to breathe or fight underwater."
+  ],
+  "fire": [
+   "no",
+   "Her Sonic Rainboom is a rainbow shockwave of speed, not flame or heat."
+  ],
+  "ice": [
+   "no",
+   "Weather duty has her push snow clouds, but she creates no ice of her own as a weapon."
+  ],
+  "electric": [
+   "no",
+   "She bucks storm clouds into place for weather teams rather than throwing lightning herself."
+  ],
+  "tech": [
+   "no",
+   "She flies on her own wings and uses no gadgets or machines (Rainbow Dash, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "stealth": [
+   "no",
+   "A show-off who flies in loud and fast, the opposite of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "She crosses distance by flying very fast, never by vanishing and reappearing."
+  ],
+  "healing": [
+   "no",
+   "She recovers from crashes like any pony; she has no healing power."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size (Rainbow Dash, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "red": [
+   "no",
+   "Her coat is sky blue with a rainbow mane; red is one stripe among six in her mane."
+  ],
+  "kids": [
+   "no",
+   "A young adult mare with a weather job who later joins the Wonderbolts."
+  ],
+  "mortal": [
+   "no",
+   "A flying pegasus who breaks the sound barrier, beyond any ordinary human."
+  ]
+ },
+ "toons:Shere Khan": {
+  "flight": [
+   "no",
+   "A tiger that runs and pounces, never flies (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "magic": [
+   "no",
+   "A natural tiger without magic (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "psychic": [
+   "no",
+   "He shows no mind powers; Kaa is the hypnotist (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "aquatic": [
+   "no",
+   "A land predator who hunts in the jungle (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "fire": [
+   "no",
+   "Fire is what he fears most, the thing that drives him off (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "ice": [
+   "no",
+   "He has no cold powers (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "electric": [
+   "no",
+   "He has no electric powers (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "tech": [
+   "no",
+   "A tiger that uses no tools; in TaleSpin he owns a company but does not fight with machines."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "giants": [
+   "no",
+   "A large tiger, far below giant size (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "women": [
+   "no",
+   "Shere Khan is male (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "red": [
+   "no",
+   "He is orange with black stripes (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "kids": [
+   "no",
+   "A grown tiger (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "mortal": [
+   "no",
+   "A talking tiger, not a human; the challenge is for ordinary humans."
+  ]
+ },
+ "toons:The Iron Giant": {
+  "magic": [
+   "no",
+   "An alien machine whose powers are technology (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "aquatic": [
+   "no",
+   "He falls into the sea once but has no underwater ability (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "fire": [
+   "no",
+   "His weapons are energy rays, not flame (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "ice": [
+   "no",
+   "He has no ice power (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "electric": [
+   "no",
+   "He absorbs a power station's shock but does not throw electricity."
+  ],
+  "stealth": [
+   "no",
+   "A 50-foot robot that cannot hide (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "teleport": [
+   "no",
+   "He flies; he does not teleport (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "women": [
+   "no",
+   "The Giant is referred to as he (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "red": [
+   "no",
+   "He is gray-blue metal with no red (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "kids": [
+   "no",
+   "A war machine with a child's innocence but no child (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "mortal": [
+   "no",
+   "A giant alien robot, not a human (The Iron Giant, The Iron Giant (1999))."
+  ]
+ },
+ "toons:The Mask": {
+  "flight": [
+   "no",
+   "He spins as a tornado and leaps, but he does not fly as a power in his own fights."
+  ],
+  "psychic": [
+   "no",
+   "His gags warp reality physically; he reads no minds (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "aquatic": [
+   "no",
+   "He has no underwater ability of his own (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "fire": [
+   "no",
+   "His gags produce props and weapons, not his own flame power."
+  ],
+  "ice": [
+   "no",
+   "He has no ice power (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "electric": [
+   "no",
+   "He has no electric power (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "tech": [
+   "no",
+   "His props come from magic pockets, not built gadgets (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "stealth": [
+   "no",
+   "A loud green showman who hogs attention (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "teleport": [
+   "no",
+   "His impossible speed and pop-ups are cartoon physics, which the game counts as ToonForce."
+  ],
+  "giants": [
+   "no",
+   "Normally man-sized; size gags are momentary (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "women": [
+   "no",
+   "Stanley Ipkiss is a man (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "red": [
+   "no",
+   "His face is green and his signature suit is yellow (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "kids": [
+   "no",
+   "Stanley is an adult bank clerk (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "mortal": [
+   "no",
+   "Wearing the Mask of Loki gives him reality-warping magic, beyond a human."
+  ]
+ },
+ "toons:Twilight Sparkle": {
+  "psychic": [
+   "no",
+   "Her levitation is unicorn magic channelled through her horn, which the series treats as spellcasting rather than a mental power."
+  ],
+  "aquatic": [
+   "no",
+   "A land and sky pony whose spells do not let her breathe or fight underwater in her own adventures."
+  ],
+  "fire": [
+   "no",
+   "Her signature magic is levitation, teleportation and shields; fire spells are not part of her repertoire in battle."
+  ],
+  "ice": [
+   "no",
+   "None of her listed spells freezes or chills; ice and winter belong to other ponies' weather work."
+  ],
+  "electric": [
+   "no",
+   "She casts magic beams and shields; lightning comes from pegasus weather teams, not her spells."
+  ],
+  "tech": [
+   "no",
+   "She solves problems with magic and books, using no gadgets or machines in her fights."
+  ],
+  "stealth": [
+   "no",
+   "A scholar who confronts threats openly with her friends rather than sneaking or hiding."
+  ],
+  "healing": [
+   "no",
+   "Her spells shield and move things; healing magic is shown from other ponies and the princesses."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size, small beside the humans of the films."
+  ],
+  "red": [
+   "no",
+   "Her coat is lavender purple with a dark blue mane streaked with purple and pink; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "She is a young adult mare, a scholar living on her own in Ponyville and later a ruling princess."
+  ],
+  "mortal": [
+   "no",
+   "An alicorn princess with powerful magic and flight, nothing like an ordinary human."
+  ]
+ },
+ "toons:White Diamond": {
+  "flight": [
+   "no",
+   "She floats inside white capsules, which may be her ship's technology; she does not fly in her own fights."
+  ],
+  "magic": [
+   "no",
+   "Gem powers are alien light-based biology rather than spellcasting in Steven Universe."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power; that belongs to Lapis Lazuli and Blue Diamond's court."
+  ],
+  "fire": [
+   "no",
+   "Her power is light and control, not flame (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "Her rays are light, not lightning (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She commands the empire's technology but fights with her own powers."
+  ],
+  "stealth": [
+   "no",
+   "A towering glowing ruler impossible to miss (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "She travels by ship and capsule, not by teleporting herself."
+  ],
+  "red": [
+   "no",
+   "She is white from skin to dress with black accents; red is absent."
+  ],
+  "kids": [
+   "no",
+   "An ancient ruler over thousands of years old (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem with immense powers, not a human (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
  }
 };
 const frozen=Object.freeze(notes);

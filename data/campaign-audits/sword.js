@@ -1691,6 +1691,24 @@
  "mcu:Red Hulk": ["no", "He fights bare-handed with gamma strength, carrying no sword."],
  "mcu:Mephisto": ["no", "He fights with magic and hellfire, not a sword."],
  "mcu:Colossus": ["no", "He fights bare-handed with his steel body."],
- "mcu:Miles Morales": ["yes", "He manifests the Venom-Saber, an energy sword, in Miles Morales: Spider-Man vol. 2 #5 (2023).", "https://en.wikipedia.org/wiki/Miles_Morales"]
+ "mcu:Miles Morales": ["yes", "He manifests the Venom-Saber, an energy sword, in Miles Morales: Spider-Man vol. 2 #5 (2023).", "https://en.wikipedia.org/wiki/Miles_Morales"],
+ "toons:Twilight Sparkle": ["no", "Fights without a sword in every appearance."],
+ "toons:Rainbow Dash": ["no", "Fights without a sword in every appearance."],
+ "toons:Pinkie Pie": ["no", "Fights without a sword in every appearance."],
+ "toons:Flame Princess": ["no", "Fights without a sword in every appearance."],
+ "toons:Megamind": ["no", "Fights without a sword in every appearance."],
+ "toons:Ice King": ["no", "Fights without a sword in every appearance."],
+ "toons:Light Fury": ["no", "Fights without a sword in every appearance."],
+ "toons:Dragon (Shrek)": ["no", "Fights without a sword in every appearance."],
+ "toons:Shere Khan": ["no", "Fights without a sword in every appearance."],
+ "toons:Princess Bubblegum": ["no", "Fights without a sword in every appearance."],
+ "toons:Manny (Ice Age)": ["no", "Fights without a sword in every appearance."],
+ "toons:The Mask": ["no", "Fights without a sword in every appearance."],
+ "toons:White Diamond": ["no", "Fights without a sword in every appearance."],
+ "toons:Pink Diamond": ["yes", "As Rose Quartz she fought with Rose's sword in the Gem War (Steven Universe Wiki: Rose Quartz).", "https://steven-universe.fandom.com/wiki/Rose_Quartz"],
+ "toons:Lapis Lazuli": ["no", "Fights without a sword in every appearance."],
+ "toons:Amethyst": ["no", "Fights without a sword in every appearance."],
+ "toons:The Iron Giant": ["no", "Fights without a sword in every appearance."],
+ "toons:Captain Planet": ["no", "Fights without a sword in every appearance."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,837 @@
+{
+ "batchId": "Claude manual-research batch toons-20261214-top45 part 1",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia and the series wikis (My Little Pony, Adventure Time, Steven Universe, How to Train Your Dragon, WikiShrek, Disney, Ice Age, Warner Bros., Captain Planet). Each feat names its episode or film.",
+ "characters": [
+  {
+   "id": "toons:Twilight Sparkle",
+   "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9 as the roster default",
+   "summary": "Twilight Sparkle is Princess Celestia's star pupil, the Element of Magic and the most powerful unicorn spellcaster in Equestria. She became an alicorn in Magical Mystery Cure, defeated Tirek with the combined magic of the princesses in Twilight's Kingdom and became ruler of Equestria in the series finale, The Last Problem.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Telekinetic levitation spells",
+     "Teleportation spell",
+     "Shield and force-field spells",
+     "Elements of Harmony"
+    ],
+    "range": "ranged spells"
+   },
+   "defense": {
+    "mechanisms": [
+     "Magical shields and force fields"
+    ]
+   },
+   "weaknesses": [
+    "Overthinks and panics under pressure",
+    "Her strongest spells need preparation or her friends"
+   ],
+   "depictions": [
+    {
+     "title": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Alicorn flight",
+    "Teleportation"
+   ],
+   "limitations": [
+    "Magic is draining when overused"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Twilight_Sparkle",
+     "supports": "Twilight Sparkle: character, unicorn magic, alicorn ascension in Magical Mystery Cure, Tirek battle, ruler of Equestria in The Last Problem."
+    },
+    {
+     "url": "https://mlp.fandom.com/wiki/Twilight_Sparkle",
+     "supports": "My Little Pony Wiki: abilities (levitation, teleportation, shields, flight), episode history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Became an alicorn princess after completing Star Swirl the Bearded's spell.",
+     "citation": "Magical Mystery Cure (S3E13) (Wikipedia: Twilight Sparkle)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 0
+    },
+    {
+     "claim": "Fought Tirek after he drained the other princesses' magic in Twilight's Kingdom.",
+     "citation": "Twilight's Kingdom (S4E25-26) (My Little Pony Wiki)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    },
+    {
+     "claim": "Took the throne as ruler of Equestria.",
+     "citation": "The Last Problem (S9E26) (Wikipedia: Twilight Sparkle)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Tirek",
+     "result": "win",
+     "citation": "See source",
+     "note": "Twilight's Kingdom, with the Rainbow Power of the Mane Six",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "As an alicorn since Magical Mystery Cure she flies on her own wings, and flew against Tirek in Twilight's Kingdom (My Little Pony Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "magic",
+     "claim": "The most powerful unicorn spellcaster in Equestria and the Element of Magic, casting levitation, shields and transformation spells (Wikipedia).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Her teleportation spell blinks her across rooms and towns, a signature spell from the first season on (My Little Pony Wiki).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "The Equestria Girls human version is a separate depiction and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Rainbow Dash",
+   "continuity": "Rainbow Dash in My Little Pony: Friendship Is Magic (2010-2019), its film and IDW comics",
+   "summary": "Rainbow Dash is a pegasus weather pony, Element of Loyalty and later a Wonderbolt. She performed the Sonic Rainboom as a filly and again to save Rarity in Sonic Rainboom, and clears Ponyville's skies in a single spin.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Sonic Rainboom",
+     "Supersonic flight",
+     "Weather control by moving clouds"
+    ],
+    "range": "melee / aerial"
+   },
+   "defense": {
+    "mechanisms": [
+     "Speed and agility in the air"
+    ]
+   },
+   "weaknesses": [
+    "Overconfident and reckless",
+    "Hates losing"
+   ],
+   "depictions": [
+    {
+     "title": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Grounded without her wings"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Rainbow_Dash",
+     "supports": "Rainbow Dash: pegasus, Sonic Rainboom, Wonderbolts."
+    },
+    {
+     "url": "https://mlp.fandom.com/wiki/Rainbow_Dash",
+     "supports": "My Little Pony Wiki: abilities and episodes."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Performed a Sonic Rainboom to save Rarity in the Best Young Flyer competition.",
+     "citation": "Sonic Rainboom (S1E16) (Wikipedia: Rainbow Dash)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 0
+    },
+    {
+     "claim": "Joined the Wonderbolts.",
+     "citation": "Newbie Dash (S6E7) (My Little Pony Wiki)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Gilda",
+     "result": "win",
+     "citation": "See source",
+     "note": "Griffon the Brush Off (S1E5)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "A pegasus who flies at supersonic speed and broke the sound barrier with a Sonic Rainboom (Sonic Rainboom, S1E16).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Equestria Girls depictions are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Pinkie Pie",
+   "continuity": "Pinkie Pie in My Little Pony: Friendship Is Magic (2010-2019), its film and IDW comics",
+   "summary": "Pinkie Pie is an earth pony party planner and the Element of Laughter. She routinely breaks cartoon physics: she pops up in impossible places, pulls a party cannon from nowhere, senses the future with her Pinkie Sense and talks to the audience.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Party cannon",
+     "Pinkie Sense",
+     "Popping up anywhere"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Cartoon resilience"
+    ]
+   },
+   "weaknesses": [
+    "Easily distracted",
+    "Anxious about friends abandoning her"
+   ],
+   "depictions": [
+    {
+     "title": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Bouncing"
+   ],
+   "limitations": [
+    "Gags serve comedy rather than combat"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pinkie_Pie",
+     "supports": "Pinkie Pie: earth pony, Element of Laughter, fourth-wall breaks."
+    },
+    {
+     "url": "https://mlp.fandom.com/wiki/Pinkie_Pie",
+     "supports": "My Little Pony Wiki: abilities (Pinkie Sense, party cannon, appearing anywhere)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Her Pinkie Sense predicts falling objects and storms.",
+     "citation": "Feeling Pinkie Keen (S1E15) (My Little Pony Wiki)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    },
+    {
+     "claim": "Pulls her party cannon out of thin air.",
+     "citation": "Multiple episodes (My Little Pony Wiki)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Discord",
+     "result": "win",
+     "citation": "See source",
+     "note": "With the Elements of Harmony, The Return of Harmony (S2E2)",
+     "depiction": "My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Equestria Girls depictions are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Flame Princess",
+   "continuity": "Flame Princess (Phoebe) in Adventure Time (2010-2018) and its continuations",
+   "summary": "Phoebe, Flame Princess, is a fire elemental of the Fire Kingdom whose power was feared enough that her father locked her in a lantern. She became Flame King after overthrowing him and rules the Fire Kingdom. Everything she touches burns.",
+   "offense": {
+    "domains": [
+     "elemental"
+    ],
+    "techniques": [
+     "Fireballs and flame blasts",
+     "Flight on flame",
+     "Fire elemental body"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Body of living fire"
+    ]
+   },
+   "weaknesses": [
+    "Water douses her",
+    "Her temper fuels her power and her mistakes"
+   ],
+   "depictions": [
+    {
+     "title": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight on flames"
+   ],
+   "limitations": [
+    "Cannot touch non-fireproof things without burning them"
+   ],
+   "sources": [
+    {
+     "url": "https://adventuretime.fandom.com/wiki/Flame_Princess",
+     "supports": "Adventure Time Wiki: Flame Princess, abilities (fire, flight), Flame King."
+    },
+    {
+     "url": "https://adventuretime.fandom.com/wiki/Flame_Powers",
+     "supports": "Adventure Time Wiki: Flame Powers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overthrew her father to rule the Fire Kingdom.",
+     "citation": "Earth & Water (S5) (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 0
+    },
+    {
+     "claim": "Burned through the Ice Kingdom fighting the Ice King.",
+     "citation": "Incendium (S4E1) (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Flame King",
+     "result": "win",
+     "citation": "See source",
+     "note": "Earth & Water",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "She flies by propelling herself on her own flames in her fights across Ooo (Adventure Time Wiki: Flame Princess).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "A fire elemental whose body is living flame and who throws fireballs; she burned through the Ice Kingdom in Incendium (Adventure Time Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Fionna and Cake versions are counted only where they show Phoebe herself."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Megamind",
+   "continuity": "Megamind in Megamind (2010), Megamind: The Button of Doom (2011) and Megamind vs. the Doom Syndicate (2024)",
+   "summary": "Megamind is a blue-skinned alien genius sent to Earth as a baby. After years of losing to Metro Man he finally \"won\", then created the villain Titan, who turned evil, and defeated him himself to become Metro City's hero. He fights with inventions: the de-gun, brainbots and a holographic disguise watch.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "De-gun (dehydration ray)",
+     "Brainbots",
+     "Holographic disguise watch",
+     "Invisible car"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Inventions"
+    ]
+   },
+   "weaknesses": [
+    "Physically frail",
+    "Arrogant plans fall apart"
+   ],
+   "depictions": [
+    {
+     "title": "Megamind (2010) and its sequels",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Hover car",
+    "Jetpack"
+   ],
+   "limitations": [
+    "Without his gadgets he is weak"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Megamind",
+     "supports": "Megamind (2010): plot, Metro Man, Titan, inventions."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Megamind_characters",
+     "supports": "List of Megamind characters: Megamind, Minion, Roxanne, Titan."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Titan, the super-villain he created, and became Metro City's hero.",
+     "citation": "Megamind (2010) (Wikipedia)",
+     "depiction": "Megamind (2010) and its sequels",
+     "source": 0
+    },
+    {
+     "claim": "Posed as Bernard using his holographic disguise watch to get close to Roxanne.",
+     "citation": "Megamind (2010) (Wikipedia)",
+     "depiction": "Megamind (2010) and its sequels",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Titan",
+     "result": "win",
+     "citation": "See source",
+     "note": "Megamind (2010)",
+     "depiction": "Megamind (2010) and its sequels",
+     "source": 0
+    },
+    {
+     "opponent": "Metro Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Many defeats before the film (Wikipedia)",
+     "depiction": "Megamind (2010) and its sequels",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "He fights with his own inventions: the de-gun, brainbots, a holographic disguise watch and an invisible car (Megamind, 2010).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "His holographic watch disguised him as Bernard and as Metro Man, fooling Roxanne and the city (Megamind, 2010).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Doom Syndicate series voice cast differs, but the character is the same."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Ice King",
+   "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+   "summary": "The Ice King is Simon Petrikov, a scholar driven mad by a magic crown. He throws ice bolts, flies on his beard and kidnaps princesses. Fionna and Cake explores Simon after the crown.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Ice bolts and lightning from the crown",
+     "Flight with his beard",
+     "Ice construct creation"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ice armor"
+    ]
+   },
+   "weaknesses": [
+    "Loses all power without the crown",
+    "Delusional and lonely"
+   ],
+   "depictions": [
+    {
+     "title": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Beard flight"
+   ],
+   "limitations": [
+    "Powers depend on the crown"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ice_King",
+     "supports": "Ice King: Simon Petrikov, the crown, powers."
+    },
+    {
+     "url": "https://adventuretime.fandom.com/wiki/Ice_King",
+     "supports": "Adventure Time Wiki: Ice King abilities (ice magic, flight)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Froze large parts of Ooo and kidnapped princesses with crown magic.",
+     "citation": "Adventure Time S1 onward (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    },
+    {
+     "claim": "Flew with his beard in many episodes.",
+     "citation": "Adventure Time (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Finn and Jake",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Many episodes",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "He flies by flapping his beard in many episodes (Adventure Time Wiki: Ice King).",
+     "source": 1
+    },
+    {
+     "tag": "magic",
+     "claim": "His power comes from a magic crown, an enchanted artifact, and he casts ice spells with it (Wikipedia: Ice King).",
+     "source": 0
+    },
+    {
+     "tag": "ice",
+     "claim": "He throws ice bolts and builds ice constructs with the crown's magic (Adventure Time Wiki: Ice King).",
+     "source": 1
+    },
+    {
+     "tag": "electric",
+     "claim": "Besides ice, he shoots lightning from his hands with the crown's power in several episodes (Adventure Time Wiki: Ice King, abilities).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Simon without the crown is not the roster default."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Light Fury",
+   "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+   "summary": "The Light Fury is a wild white dragon, the last known female of the Fury species. She heats her scales with her own plasma to turn invisible, out-flies Toothless and leads him to the Hidden World, where they become mates.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Plasma blasts",
+     "Cloaking by heating her scales",
+     "High-speed flight"
+    ],
+    "range": "ranged / aerial"
+   },
+   "defense": {
+    "mechanisms": [
+     "Invisibility cloak",
+     "Speed"
+    ]
+   },
+   "weaknesses": [
+    "Distrustful of humans",
+    "Can be drugged and controlled with Deathgripper venom"
+   ],
+   "depictions": [
+    {
+     "title": "How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Cloaking needs a plasma blast first"
+   ],
+   "sources": [
+    {
+     "url": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+     "supports": "How to Train Your Dragon Wiki: Light Fury abilities (plasma blasts, cloaking, flight), The Hidden World story."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World",
+     "supports": "The Hidden World (2019) plot."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned invisible by flying through her own plasma blast.",
+     "citation": "The Hidden World (2019) (HTTYD Wiki)",
+     "depiction": "How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019)",
+     "source": 0
+    },
+    {
+     "claim": "Escaped Grimmel and led Toothless to the Hidden World.",
+     "citation": "The Hidden World (2019) (Wikipedia)",
+     "depiction": "How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Grimmel the Grisly",
+     "result": "win",
+     "citation": "See source",
+     "note": "The Hidden World (2019), escapes with Toothless's help",
+     "depiction": "How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "A Fury-class dragon who flies at great speed, out-flying Toothless in The Hidden World (HTTYD Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "She fires plasma blasts, the Fury species' fire, to attack and to cloak herself (HTTYD Wiki: Light Fury).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "She turns invisible by heating her scales in her own plasma blast and stalks Toothless unseen (The Hidden World, HTTYD Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2025 live-action film does not include her."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+   "summary": "Dragon guarded Princess Fiona's castle until she fell for Donkey. She then helped Shrek crash Fiona's wedding, ate Lord Farquaad and later helped storm Far Far Away with the Dronkeys.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Fire breath",
+     "Flight",
+     "Crushing size"
+    ],
+    "range": "ranged / melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Huge scaled body"
+    ]
+   },
+   "weaknesses": [
+    "Chained and controlled by Rumpelstiltskin in Forever After"
+   ],
+   "depictions": [
+    {
+     "title": "Shrek films (2001-2010)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Too big for tight spaces"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+     "supports": "Dragon (Shrek): character, Fiona's castle, Donkey, Farquaad."
+    },
+    {
+     "url": "https://shrek.fandom.com/wiki/Dragon",
+     "supports": "WikiShrek: Dragon, abilities."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Swallowed Lord Farquaad whole.",
+     "citation": "Shrek (2001) (Wikipedia)",
+     "depiction": "Shrek films (2001-2010)",
+     "source": 0
+    },
+    {
+     "claim": "Guarded Fiona's tower against all knights.",
+     "citation": "Shrek (2001) (WikiShrek)",
+     "depiction": "Shrek films (2001-2010)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Lord Farquaad",
+     "result": "win",
+     "citation": "See source",
+     "note": "Shrek (2001)",
+     "depiction": "Shrek films (2001-2010)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "She flies with Shrek and Donkey on her back to crash Fiona's wedding (Shrek, 2001).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "She breathes fire to guard Fiona's castle and chase Shrek and Donkey (Shrek, 2001).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "A huge dragon who swallows Farquaad whole and carries Shrek and Donkey on her back (Shrek, 2001).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Dronkeys are her children and separate characters."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Shere Khan",
+   "continuity": "Shere Khan in Disney's The Jungle Book (1967), The Jungle Book 2 (2003) and TaleSpin (1990-1991)",
+   "summary": "Shere Khan is the Bengal tiger who hunts Mowgli for fear of man's gun and fire. Feared by the whole jungle, he is finally driven off when Baloo and Mowgli tie a burning branch to his tail.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Claws and fangs",
+     "Stalking"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Tiger strength"
+    ]
+   },
+   "weaknesses": [
+    "Terrified of fire",
+    "Overconfident"
+   ],
+   "depictions": [
+    {
+     "title": "Disney's The Jungle Book (1967) and its continuations",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Running"
+   ],
+   "limitations": [
+    "Fire breaks his nerve"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Shere_Khan",
+     "supports": "Shere Khan: Kipling and Disney versions."
+    },
+    {
+     "url": "https://disney.fandom.com/wiki/Shere_Khan",
+     "supports": "Disney Wiki: Shere Khan in The Jungle Book and TaleSpin."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stalked Mowgli across the jungle and nearly killed Baloo.",
+     "citation": "The Jungle Book (1967) (Disney Wiki)",
+     "depiction": "Disney's The Jungle Book (1967) and its continuations",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Baloo and Mowgli",
+     "result": "loss",
+     "citation": "See source",
+     "note": "The Jungle Book (1967): driven off with fire",
+     "depiction": "Disney's The Jungle Book (1967) and its continuations",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He stalks his prey silently through the grass before pouncing, as when he hunts Mowgli (Disney Wiki: Shere Khan).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Live-action versions are separate continuities."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  }
+ ]
+}

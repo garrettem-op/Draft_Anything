@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "9d4682ae1e536f76ada15043cdb65b8810721259d176dd54f1c60664608a939f",
- "grants": 1479,
+ "indexDigest": "9e27254d16ddc5a83b492f16df837a2274d2b25b592060e23d4625e23c8c50b1",
+ "grants": 1518,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1056,
+  "credible": 1095,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 243,
+  "review": 282,
   "automated": 949,
   "none": 263
  },
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 8,
    "corroborated": 10,
-   "credible": 46,
+   "credible": 85,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 25
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 147,
+   "credible": 156,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -127,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 153,
+   "credible": 156,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -135,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 104,
+   "credible": 105,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -143,7 +143,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 26,
+   "credible": 28,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -151,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 82,
+   "credible": 86,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -159,7 +159,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 71,
+   "credible": 72,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -167,7 +167,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 80,
+   "credible": 81,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 74,
+   "credible": 77,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 87,
+   "credible": 91,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -191,7 +191,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 117,
+   "credible": 118,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 65,
+   "credible": 70,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 50,
+   "credible": 55,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -216,15 +216,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 786,
+  "credible": 825,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 232,
-  "community\t*.fandom.com": 581,
+  "community\ten.wikipedia.org": 247,
+  "community\t*.fandom.com": 605,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 8,
   "community\tvimeo.com": 1,
@@ -5998,6 +5998,513 @@
     "community"
    ],
    "source": "https://rickandmorty.fandom.com/wiki/Morty_Smith"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Rainbow Dash",
+   "pool": "toons",
+   "character": "Rainbow Dash",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rainbow_Dash"
+  },
+  {
+   "id": "toons:Flame Princess",
+   "pool": "toons",
+   "character": "Flame Princess",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Flame_Princess"
+  },
+  {
+   "id": "toons:Flame Princess",
+   "pool": "toons",
+   "character": "Flame Princess",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Flame_Princess"
+  },
+  {
+   "id": "toons:Megamind",
+   "pool": "toons",
+   "character": "Megamind",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Megamind"
+  },
+  {
+   "id": "toons:Megamind",
+   "pool": "toons",
+   "character": "Megamind",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Megamind"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Shere Khan",
+   "pool": "toons",
+   "character": "Shere Khan",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Shere_Khan"
+  },
+  {
+   "id": "toons:Princess Bubblegum",
+   "pool": "toons",
+   "character": "Princess Bubblegum",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum"
+  },
+  {
+   "id": "toons:Princess Bubblegum",
+   "pool": "toons",
+   "character": "Princess Bubblegum",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum"
+  },
+  {
+   "id": "toons:Manny (Ice Age)",
+   "pool": "toons",
+   "character": "Manny (Ice Age)",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://iceage.fandom.com/wiki/Manny"
+  },
+  {
+   "id": "toons:The Mask",
+   "pool": "toons",
+   "character": "The Mask",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mask_(franchise)"
+  },
+  {
+   "id": "toons:The Mask",
+   "pool": "toons",
+   "character": "The Mask",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Lapis Lazuli",
+   "pool": "toons",
+   "character": "Lapis Lazuli",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli"
+  },
+  {
+   "id": "toons:Lapis Lazuli",
+   "pool": "toons",
+   "character": "Lapis Lazuli",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://captainplanet.fandom.com/wiki/Captain_Planet"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://captainplanet.fandom.com/wiki/Captain_Planet"
   },
   {
    "id": "muppets:Animal",

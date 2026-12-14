@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "A general and later president, never a monarch."],
  "mcu:Mephisto": ["yes", "He rules his own Hell dimension as its king and lord until Johnny Blaze overthrew him (Marvel.com: Mephisto, king of Hell).", "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer"],
  "mcu:Colossus": ["no", "A Siberian farm boy with no royal title."],
- "mcu:Miles Morales": ["no", "A Brooklyn kid with no royal title."]
+ "mcu:Miles Morales": ["no", "A Brooklyn kid with no royal title."],
+ "toons:Twilight Sparkle": ["yes", "Crowned Princess Twilight Sparkle in Magical Mystery Cure and became ruler of Equestria in The Last Problem (Wikipedia).", "https://en.wikipedia.org/wiki/Twilight_Sparkle"],
+ "toons:Rainbow Dash": ["no", "Holds no royal title or throne."],
+ "toons:Pinkie Pie": ["no", "Holds no royal title or throne."],
+ "toons:Flame Princess": ["yes", "A princess of the Fire Kingdom who overthrew her father to rule it as Flame King (Adventure Time Wiki).", "https://adventuretime.fandom.com/wiki/Flame_Princess"],
+ "toons:Megamind": ["no", "Holds no royal title or throne."],
+ "toons:Ice King": ["yes", "He rules the Ice Kingdom as its self-styled king (Wikipedia: Ice King).", "https://en.wikipedia.org/wiki/Ice_King"],
+ "toons:Light Fury": ["no", "Holds no royal title or throne."],
+ "toons:Dragon (Shrek)": ["no", "Holds no royal title or throne."],
+ "toons:Shere Khan": ["no", "Holds no royal title or throne."],
+ "toons:Princess Bubblegum": ["yes", "The princess and ruler of the Candy Kingdom (Wikipedia: Princess Bubblegum).", "https://en.wikipedia.org/wiki/Princess_Bubblegum"],
+ "toons:Manny (Ice Age)": ["no", "Holds no royal title or throne."],
+ "toons:The Mask": ["no", "Holds no royal title or throne."],
+ "toons:White Diamond": ["yes", "She leads the Great Diamond Authority, supreme ruler over all Gems including the other Diamonds (Steven Universe Wiki).", "https://steven-universe.fandom.com/wiki/White_Diamond"],
+ "toons:Pink Diamond": ["yes", "One of the four Diamonds of the Great Diamond Authority, rulers of the Gem empire (Steven Universe Wiki).", "https://steven-universe.fandom.com/wiki/Pink_Diamond"],
+ "toons:Lapis Lazuli": ["no", "Holds no royal title or throne."],
+ "toons:Amethyst": ["no", "Holds no royal title or throne."],
+ "toons:The Iron Giant": ["no", "Holds no royal title or throne."],
+ "toons:Captain Planet": ["no", "Holds no royal title or throne."]
 };
 })(typeof window!=='undefined'?window:globalThis);

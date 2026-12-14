@@ -45,7 +45,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-14: sourced grants for the seven new fighters.
 // Moved 2026-12-14: the Anime pool added (12 characters; grants in CHARACTER_ABILITY_RECORDS_ANIME).
 // Moved 2026-12-14: Marvel top-45 batch added (Venom, Carnage, Red Hulk, Mephisto, Colossus, Miles Morales; CHARACTER_ABILITY_RECORDS_MARVEL45).
-const PINNED_INDEX_DIGEST = '9d4682ae1e536f76ada15043cdb65b8810721259d176dd54f1c60664608a939f';
+// Moved 2026-12-14: Toons top-45 batch added (18 characters; CHARACTER_ABILITY_RECORDS_TOONS45).
+const PINNED_INDEX_DIGEST = '9e27254d16ddc5a83b492f16df837a2274d2b25b592060e23d4625e23c8c50b1';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

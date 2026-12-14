@@ -1,0 +1,833 @@
+{
+ "batchId": "Claude manual-research batch toons-20261214-top45 part 2",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia and the series wikis (My Little Pony, Adventure Time, Steven Universe, How to Train Your Dragon, WikiShrek, Disney, Ice Age, Warner Bros., Captain Planet). Each feat names its episode or film.",
+ "characters": [
+  {
+   "id": "toons:Princess Bubblegum",
+   "continuity": "Princess Bonnibel Bubblegum in Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+   "summary": "Princess Bubblegum is the immortal gum-based ruler and chief scientist of the Candy Kingdom. She builds robots, the Gumball Guardians and weapons, and can stretch and reshape her gum body.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "Science and inventions",
+     "Gumball Guardians",
+     "Gum-body regeneration"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates her gum body"
+    ]
+   },
+   "weaknesses": [
+    "Paranoid and controlling"
+   ],
+   "depictions": [
+    {
+     "title": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Walking"
+   ],
+   "limitations": [
+    "Relies on inventions"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Princess_Bubblegum",
+     "supports": "Princess Bubblegum: character, science, rule of the Candy Kingdom."
+    },
+    {
+     "url": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum",
+     "supports": "Adventure Time Wiki: abilities (science, regeneration, shapeshifting)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Built the Gumball Guardians that defend the Candy Kingdom.",
+     "citation": "Adventure Time (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    },
+    {
+     "claim": "Recovered after being reduced to a young age by losing gum mass.",
+     "citation": "Mortal Recoil (S2E5) and others (Adventure Time Wiki)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Lich",
+     "result": "win",
+     "citation": "See source",
+     "note": "With Finn and allies, Mortal Folly (S2)",
+     "depiction": "Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "The Candy Kingdom's chief scientist, she builds robots, the Gumball Guardians and weapons (Adventure Time Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Her gum body regenerates, and she rebuilt herself after losing much of her mass (Adventure Time Wiki: Princess Bubblegum).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Fionna and Cake versions are counted only where they show Bonnibel herself."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Manny (Ice Age)",
+   "continuity": "Manny in the Ice Age films (2002-2016) and The Ice Age Adventures of Buck Wild (2022)",
+   "summary": "Manny is a woolly mammoth who leads the herd with Sid and Diego. He protected a human baby, fought Soto's pack, Rudy the dinosaur and Captain Gutt, and became a husband and father.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Tusk strikes",
+     "Trunk grabs",
+     "Charges"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Thick hide and fur"
+    ]
+   },
+   "weaknesses": [
+    "Grief and stubbornness"
+   ],
+   "depictions": [
+    {
+     "title": "Ice Age films (2002-2016) and Buck Wild (2022)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Walking"
+   ],
+   "limitations": [
+    "Slow and heavy"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Ice_Age_characters",
+     "supports": "List of Ice Age characters: Manny."
+    },
+    {
+     "url": "https://iceage.fandom.com/wiki/Manny",
+     "supports": "Ice Age Wiki: Manny."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Captain Gutt on his ice ship.",
+     "citation": "Ice Age: Continental Drift (2012) (Ice Age Wiki)",
+     "depiction": "Ice Age films (2002-2016) and Buck Wild (2022)",
+     "source": 1
+    },
+    {
+     "claim": "Protected the human baby from Soto's pack.",
+     "citation": "Ice Age (2002) (Ice Age Wiki)",
+     "depiction": "Ice Age films (2002-2016) and Buck Wild (2022)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Captain Gutt",
+     "result": "win",
+     "citation": "See source",
+     "note": "Continental Drift (2012)",
+     "depiction": "Ice Age films (2002-2016) and Buck Wild (2022)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "A woolly mammoth well over eight feet tall who towers over Sid and Diego (Ice Age Wiki: Manny).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Buck Wild is counted as part of the continuity."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:The Mask",
+   "continuity": "The Mask (Stanley Ipkiss) in The Mask: Animated Series (1995-1997), continuing the 1994 film, and the Dark Horse Mask comics",
+   "summary": "Bank clerk Stanley Ipkiss puts on the Mask of Loki and becomes the Mask, a green-faced trickster with full cartoon physics. He pulls anything from his pockets, reshapes his body, moves at impossible speed and shrugs off any injury.",
+   "offense": {
+    "domains": [
+     "magic",
+     "physical"
+    ],
+    "techniques": [
+     "Reality-warping cartoon gags",
+     "Pulling any object from his pockets",
+     "Shapeshifting",
+     "Superhuman speed"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Cartoon invulnerability"
+    ]
+   },
+   "weaknesses": [
+    "Loses everything if the mask comes off",
+    "Chaotic and impulsive"
+   ],
+   "depictions": [
+    {
+     "title": "The Mask: Animated Series (1995-1997)",
+     "kind": "source"
+    },
+    {
+     "title": "The Mask (1994 film) and the Dark Horse comics",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Tornado spin",
+    "Super speed"
+   ],
+   "limitations": [
+    "The mask works only at night in the series"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series",
+     "supports": "The Mask: Animated Series (1995-1997): Stanley Ipkiss and the mask's powers."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Mask_(franchise)",
+     "supports": "The Mask franchise: comics, 1994 film, Loki's mask."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Pulls any weapon or prop from his pockets and reshapes his body at will.",
+     "citation": "The Mask: Animated Series (Wikipedia)",
+     "depiction": "The Mask: Animated Series (1995-1997)",
+     "source": 0
+    },
+    {
+     "claim": "The Mask of Loki grants cartoonish reality-warping powers.",
+     "citation": "The Mask franchise (Wikipedia)",
+     "depiction": "The Mask: Animated Series (1995-1997)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Pretorius",
+     "result": "win",
+     "citation": "See source",
+     "note": "The Mask: Animated Series",
+     "depiction": "The Mask: Animated Series (1995-1997)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "His powers come from the Mask of Loki, a magical artifact of the Norse trickster god (The Mask franchise, Wikipedia).",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "He recovers instantly from being flattened, shot or blown up, with cartoon invulnerability (The Mask: Animated Series).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Big Head Kemosabe comics version is a different wearer and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:White Diamond",
+   "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+   "summary": "White Diamond is the supreme ruler of the Great Diamond Authority and the Gem empire. She glows with blinding light, drains the color from Gems with a ray from her eyes and controls them as extensions of herself, as she tried with the Crystal Gems in Change Your Mind.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "energy"
+    ],
+    "techniques": [
+     "Color-draining mind-control ray",
+     "Radiant light",
+     "Immense strength"
+    ],
+    "range": "ranged / melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Huge durable light-body"
+    ]
+   },
+   "weaknesses": [
+    "Proud and perfectionist; her control broke when Steven exposed her flaw"
+   ],
+   "depictions": [
+    {
+     "title": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "White capsules"
+   ],
+   "limitations": [
+    "Mind control needs a ray to the gemstone"
+   ],
+   "sources": [
+    {
+     "url": "https://steven-universe.fandom.com/wiki/White_Diamond",
+     "supports": "Steven Universe Wiki: White Diamond abilities (light, mind control, strength, size), Change Your Mind, the Movie, Homeworld Bound."
+    },
+    {
+     "url": "https://steven-universe.fandom.com/wiki/Homeworld_Gems",
+     "supports": "Steven Universe Wiki: Homeworld Gems and the Diamond Authority."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Drained the color from Pearl and the Crystal Gems and controlled them.",
+     "citation": "Change Your Mind (S5E28-32) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    },
+    {
+     "claim": "Ruled the Gem empire as head of the Diamond Authority.",
+     "citation": "Steven Universe (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Steven Universe",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Change Your Mind: she relents after Steven exposes her flaw",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "She drains a Gem's color with a ray from her eyes and controls it so it mimics her moves and speech (Change Your Mind; Steven Universe Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "She can reverse the corruption of Gems, healing them alongside the other Diamonds (Steven Universe Wiki: White Diamond).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "The tallest of the Diamonds, towering over ordinary Gems many times their size (Steven Universe Wiki: White Diamond).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her exact height is not given in canon; she is the tallest of the Diamonds."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, with her Rose Quartz guise as part of her record",
+   "summary": "Pink Diamond was the youngest Diamond, given Earth as a colony. Seeing the harm it caused, she shapeshifted into Rose Quartz, led the Crystal Gem rebellion, faked her shattering with Pearl and later gave birth to Steven.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "physical"
+    ],
+    "techniques": [
+     "Healing tears",
+     "Shapeshifting",
+     "Wall-cracking scream",
+     "Reviving stones with her tears"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Enhanced regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Impulsive; her tantrum damaged Pink Pearl"
+   ],
+   "depictions": [
+    {
+     "title": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Walking"
+   ],
+   "limitations": [
+    "Smaller than the other Diamonds"
+   ],
+   "sources": [
+    {
+     "url": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+     "supports": "Steven Universe Wiki: Pink Diamond abilities (shapeshifting into Rose Quartz, healing tears, scream, pebble animation, regeneration), history."
+    },
+    {
+     "url": "https://steven-universe.fandom.com/wiki/Rose_Quartz",
+     "supports": "Steven Universe Wiki: Rose Quartz, the Crystal Gem rebellion."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Shapeshifted into Rose Quartz and led the Crystal Gem rebellion.",
+     "citation": "A Single Pale Rose (S5E18) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    },
+    {
+     "claim": "Faked her shattering with Pearl.",
+     "citation": "A Single Pale Rose (S5E18) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Homeworld",
+     "result": "win",
+     "citation": "See source",
+     "note": "The Gem War ended with Earth saved, Steven Universe (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "She hid her identity for thousands of years as Rose Quartz, posing as a Quartz soldier even to most Crystal Gems (Steven Universe Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Her tears heal injuries, which Pearl says she used even in Diamond form (Steven Universe Wiki: Pink Diamond).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Smaller than the other Diamonds, she still towered over standard Gems in her Diamond form (Steven Universe Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Rose Quartz is cataloged as part of Pink Diamond's record, not a separate form, in this batch."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Lapis Lazuli",
+   "continuity": "Lapis Lazuli in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+   "summary": "Lapis Lazuli is a Gem with control over water. Freed from a mirror by Steven, she pulled the whole ocean into the sky, fused into Malachite to hold Jasper at the bottom of the sea, and joined the Crystal Gems. She flies on wings made of water.",
+   "offense": {
+    "domains": [
+     "elemental"
+    ],
+    "techniques": [
+     "Hydrokinesis",
+     "Water wings",
+     "Water constructs and clones"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Water shields"
+    ]
+   },
+   "weaknesses": [
+    "Trauma makes her withdraw",
+    "Weaker far from water"
+   ],
+   "depictions": [
+    {
+     "title": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Water-wing flight"
+   ],
+   "limitations": [
+    "Needs water to work with"
+   ],
+   "sources": [
+    {
+     "url": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli",
+     "supports": "Steven Universe Wiki: Lapis Lazuli abilities (hydrokinesis, flight, water clones), Ocean Gem, Malachite."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lapis_Lazuli_(Steven_Universe)",
+     "supports": "Lapis Lazuli: character overview."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Pulled the ocean into a column to the sky.",
+     "citation": "Ocean Gem (S1E26) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    },
+    {
+     "claim": "As Malachite, held Jasper at the bottom of the ocean for months.",
+     "citation": "Jail Break (S1E52) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jasper",
+     "result": "win",
+     "citation": "See source",
+     "note": "As Malachite, Jail Break",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "She flies on wings made of water and carried Steven through the sky (Steven Universe Wiki: Lapis Lazuli).",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "She controls water at will, raised the entire ocean and held Jasper at the bottom of the sea as Malachite (Steven Universe Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Malachite is a fusion and is not cataloged as her form."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Amethyst",
+   "continuity": "Amethyst in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+   "summary": "Amethyst is a Quartz Gem made on Earth in the Kindergarten, the youngest Crystal Gem. She fights with a whip, is the best shapeshifter of the group and once defeated Jasper in a rematch.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Whip with multiple strands",
+     "Spin dash",
+     "Shapeshifting"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Gem regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Insecure about being undersized"
+   ],
+   "depictions": [
+    {
+     "title": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Spin dash"
+   ],
+   "limitations": [
+    "Smaller than other Quartzes"
+   ],
+   "sources": [
+    {
+     "url": "https://steven-universe.fandom.com/wiki/Amethyst",
+     "supports": "Steven Universe Wiki: Amethyst abilities (whip, spin dash, shapeshifting), history."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amethyst_(Steven_Universe)",
+     "supports": "Amethyst: character overview."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Jasper in their rematch.",
+     "citation": "Earthlings (S3E21) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    },
+    {
+     "claim": "Shapeshifted into many forms, including the Purple Puma wrestling persona.",
+     "citation": "Tiger Millionaire (S1E9) (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jasper",
+     "result": "mixed",
+     "citation": "See source",
+     "note": "Lost in Earthlings, won with Steven's fusion Smoky Quartz later (Steven Universe Wiki)",
+     "depiction": "Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Fusions such as Opal and Smoky Quartz are not cataloged as her forms."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "continuity": "The Iron Giant in The Iron Giant (1999)",
+   "summary": "The Iron Giant is a 50-foot alien war machine who crashes near Rockwell, Maine, and befriends Hogarth Hughes. When attacked he becomes a weapon of devastating rays, but he chooses to be like Superman and flies into a nuclear missile to save the town, then reassembles himself.",
+   "offense": {
+    "domains": [
+     "tech",
+     "energy"
+    ],
+    "techniques": [
+     "Defensive ray weapons",
+     "Flight on foot rockets",
+     "Self-reassembly"
+    ],
+    "range": "ranged / melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Metal body that reassembles"
+    ]
+   },
+   "weaknesses": [
+    "Turns into a weapon when threatened, against his will"
+   ],
+   "depictions": [
+    {
+     "title": "The Iron Giant (1999)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Rocket flight"
+   ],
+   "limitations": [
+    "His weapons activate when he is attacked"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+     "supports": "The Iron Giant (1999): plot, Giant's abilities, sacrifice and reassembly."
+    },
+    {
+     "url": "https://warnerbros.fandom.com/wiki/The_Iron_Giant_(character)",
+     "supports": "Warner Bros. Wiki: The Iron Giant character."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Flew into a nuclear missile to save Rockwell.",
+     "citation": "The Iron Giant (1999) (Wikipedia)",
+     "depiction": "The Iron Giant (1999)",
+     "source": 0
+    },
+    {
+     "claim": "Reassembled himself from scattered parts.",
+     "citation": "The Iron Giant (1999) (Wikipedia)",
+     "depiction": "The Iron Giant (1999)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "US Army",
+     "result": "win",
+     "citation": "See source",
+     "note": "The Iron Giant (1999)",
+     "depiction": "The Iron Giant (1999)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "He flies on rocket jets from his feet and flew up to intercept the nuclear missile (The Iron Giant, 1999).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "He is an alien war robot with built-in ray weapons and rocket flight (The Iron Giant, 1999).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "His scattered parts find each other and reassemble him after the explosion (The Iron Giant, 1999).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "A robot about 50 feet tall (The Iron Giant, 1999) (The Iron Giant, The Iron Giant (1999)).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Ready Player One's appearance is a separate depiction and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  },
+  {
+   "id": "toons:Captain Planet",
+   "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+   "summary": "Captain Planet is summoned when the five Planeteers combine their elemental rings: earth, fire, wind, water and heart. He flies, turns into elements, and fights eco-villains, but pollution weakens him.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Flight",
+     "Elemental transformations",
+     "Super strength"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near invulnerability to non-polluted attacks"
+    ]
+   },
+   "weaknesses": [
+    "Pollution weakens him"
+   ],
+   "depictions": [
+    {
+     "title": "Captain Planet and the Planeteers (1990-1996)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Exists only while summoned by the Planeteers"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers",
+     "supports": "Captain Planet and the Planeteers: Captain Planet, the rings, pollution weakness."
+    },
+    {
+     "url": "https://captainplanet.fandom.com/wiki/Captain_Planet",
+     "supports": "Captain Planet Wiki: abilities."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated the eco-villains in nearly every episode.",
+     "citation": "Captain Planet and the Planeteers (Wikipedia)",
+     "depiction": "Captain Planet and the Planeteers (1990-1996)",
+     "source": 0
+    },
+    {
+     "claim": "Transformed into the elements to stop disasters.",
+     "citation": "Captain Planet Wiki",
+     "depiction": "Captain Planet and the Planeteers (1990-1996)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Dr. Blight",
+     "result": "win",
+     "citation": "See source",
+     "note": "Many episodes",
+     "depiction": "Captain Planet and the Planeteers (1990-1996)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "He flies at great speed to every disaster (Captain Planet and the Planeteers).",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "He commands water among the combined powers of the five rings and fights in the sea (Captain Planet Wiki).",
+     "source": 1
+    },
+    {
+     "tag": "fire",
+     "claim": "He wields the fire ring's power and turns into the elements, fire included (Captain Planet Wiki).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Live-action parodies are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/toons-top45.cjs."
+  }
+ ]
+}

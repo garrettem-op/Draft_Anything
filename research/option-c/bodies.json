@@ -357,6 +357,10 @@
   "mcu:Carnage": {
    "grade": "superhuman",
    "mechanism": "Symbiote healing kept him alive after the Sentry tore him in half"
+  },
+  "toons:Manny (Ice Age)": {
+   "grade": "hardy",
+   "mechanism": "Thick hide and fur"
   }
  },
  "noDurability": {

@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "He relies on raw strength and military tactics, not a martial art."],
  "mcu:Mephisto": ["no", "He relies on sorcery and deals, not martial arts."],
  "mcu:Colossus": ["no", "He fights as a strongman trained in team tactics, not a martial artist."],
- "mcu:Miles Morales": ["no", "He fights with spider agility and improvisation, not a formal martial art."]
+ "mcu:Miles Morales": ["no", "He fights with spider agility and improvisation, not a formal martial art."],
+ "toons:Twilight Sparkle": ["no", "Fights without a trained martial art."],
+ "toons:Rainbow Dash": ["no", "Fights without a trained martial art."],
+ "toons:Pinkie Pie": ["no", "Fights without a trained martial art."],
+ "toons:Flame Princess": ["no", "Fights without a trained martial art."],
+ "toons:Megamind": ["no", "Fights without a trained martial art."],
+ "toons:Ice King": ["no", "Fights without a trained martial art."],
+ "toons:Light Fury": ["no", "Fights without a trained martial art."],
+ "toons:Dragon (Shrek)": ["no", "Fights without a trained martial art."],
+ "toons:Shere Khan": ["no", "Fights without a trained martial art."],
+ "toons:Princess Bubblegum": ["no", "Fights without a trained martial art."],
+ "toons:Manny (Ice Age)": ["no", "Fights without a trained martial art."],
+ "toons:The Mask": ["no", "Fights without a trained martial art."],
+ "toons:White Diamond": ["no", "Fights without a trained martial art."],
+ "toons:Pink Diamond": ["no", "Fights without a trained martial art."],
+ "toons:Lapis Lazuli": ["no", "Fights without a trained martial art."],
+ "toons:Amethyst": ["no", "Fights without a trained martial art."],
+ "toons:The Iron Giant": ["no", "Fights without a trained martial art."],
+ "toons:Captain Planet": ["no", "Fights without a trained martial art."]
 };
 })(typeof window!=='undefined'?window:globalThis);

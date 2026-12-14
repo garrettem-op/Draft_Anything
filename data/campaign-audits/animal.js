@@ -54,6 +54,24 @@
  "mcu:Red Hulk": ["no", "He is a human transformed by gamma radiation."],
  "mcu:Mephisto": ["no", "A demon in humanoid form, not an animal."],
  "mcu:Colossus": ["no", "A human mutant."],
- "mcu:Miles Morales": ["no", "He has spider powers but stays a human boy."]
+ "mcu:Miles Morales": ["no", "He has spider powers but stays a human boy."],
+ "toons:Twilight Sparkle": ["yes", "She is a pony, a unicorn turned alicorn, in My Little Pony: Friendship Is Magic (Wikipedia: Twilight Sparkle).", "https://en.wikipedia.org/wiki/Twilight_Sparkle"],
+ "toons:Rainbow Dash": ["yes", "She is a pegasus pony in My Little Pony: Friendship Is Magic (Wikipedia: Rainbow Dash).", "https://en.wikipedia.org/wiki/Rainbow_Dash"],
+ "toons:Pinkie Pie": ["yes", "She is an earth pony in My Little Pony: Friendship Is Magic (Wikipedia: Pinkie Pie).", "https://en.wikipedia.org/wiki/Pinkie_Pie"],
+ "toons:Flame Princess": ["no", "Not an animal or animal hybrid."],
+ "toons:Megamind": ["no", "Not an animal or animal hybrid."],
+ "toons:Ice King": ["no", "Not an animal or animal hybrid."],
+ "toons:Light Fury": ["yes", "A wild dragon, a creature of the animal kingdom of the How to Train Your Dragon world (HTTYD Wiki).", "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"],
+ "toons:Dragon (Shrek)": ["yes", "A dragon, a beast of the Shrek fairy-tale world (WikiShrek: Dragon).", "https://shrek.fandom.com/wiki/Dragon"],
+ "toons:Shere Khan": ["yes", "He is a Bengal tiger in Disney's The Jungle Book (1967) (Disney Wiki).", "https://disney.fandom.com/wiki/Shere_Khan"],
+ "toons:Princess Bubblegum": ["no", "Not an animal or animal hybrid."],
+ "toons:Manny (Ice Age)": ["yes", "He is a woolly mammoth in the Ice Age films (Ice Age Wiki: Manny).", "https://iceage.fandom.com/wiki/Manny"],
+ "toons:The Mask": ["no", "Not an animal or animal hybrid."],
+ "toons:White Diamond": ["no", "Not an animal or animal hybrid."],
+ "toons:Pink Diamond": ["no", "Not an animal or animal hybrid."],
+ "toons:Lapis Lazuli": ["no", "Not an animal or animal hybrid."],
+ "toons:Amethyst": ["no", "Not an animal or animal hybrid."],
+ "toons:The Iron Giant": ["no", "Not an animal or animal hybrid."],
+ "toons:Captain Planet": ["no", "Not an animal or animal hybrid."]
 };
 })(typeof window!=='undefined'?window:globalThis);

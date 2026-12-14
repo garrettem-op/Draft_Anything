@@ -4,6 +4,16 @@
  * Ratings are provisional gameplay design and named works, not official canonical stats.
  */
 const TOON_FORCE_PROFILES=Object.freeze({
+  "Pinkie Pie": [
+    80,
+    "Friendship Is Magic: pops up in impossible places, produces a party cannon from nowhere and talks to the audience.",
+    "Her gags are for laughs and rarely decide a real fight."
+  ],
+  "The Mask": [
+    96,
+    "The Mask: Animated Series: pulls anything from his pockets, reshapes his body and shrugs off being flattened or blown up.",
+    "Everything ends the moment the mask comes off."
+  ],
   "Bugs Bunny": [
     99,
     "Looney Tunes shorts: survives and reverses spectacular sight gags through cartoon timing.",
@@ -228,6 +238,22 @@ const TOON_FORCE_PROFILES=Object.freeze({
 // Six fields: comic control, gag recovery, body deformation, props/space,
 // fourth-wall awareness, and translational sports applicability.
 const TOON_FORCE_FACETS=Object.freeze({
+  "Pinkie Pie": [
+    86,
+    80,
+    72,
+    80,
+    92,
+    55
+  ],
+  "The Mask": [
+    96,
+    96,
+    92,
+    88,
+    90,
+    70
+  ],
   "Bugs Bunny": [
     98,
     96,
