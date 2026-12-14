@@ -1,0 +1,122 @@
+{
+ "batchId": "Claude manual-research batch games-20261214-top45",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia, the AFI Catalog and the franchise wikis (Super Mario Wiki, Stephen King Wiki, Universal Studios Wiki, Avatar Wiki). Each feat names its film, game or comic.",
+ "characters": [
+  {
+   "id": "games:Wario",
+   "continuity": "Wario across Super Mario Land 2 (1992), the Wario Land series (1994-2008), Wario World (2003), WarioWare (2003-) and Super Smash Bros. (2008-)",
+   "summary": "Wario is Mario's greedy rival. He debuted as the villain of Super Mario Land 2 and starred in the Wario Land platformers, where he shoulder-bashes and ground-pounds through enemies and survives being transformed by hazards. Garlic restores his strength, and in Smash he rides his motorcycle and unleashes the Wario Waft.",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Shoulder bash",
+     "Ground pound",
+     "Piledriver",
+     "Wario Waft",
+     "Bull, Jet and Dragon pots"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-indestructible in Wario Land II and 3, where hazards transform him instead of harming him"
+    ]
+   },
+   "weaknesses": [
+    "Greedy and easily distracted by treasure",
+    "Slow and clumsy"
+   ],
+   "depictions": [
+    {
+     "title": "Wario Land series (1994-2008)",
+     "kind": "source"
+    },
+    {
+     "title": "Super Mario Land 2 (1992)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Dash",
+    "Jet pot flight",
+    "Motorcycle"
+   ],
+   "limitations": [
+    "Power-ups are temporary",
+    "Transformations come from hazards, not his own will"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wario",
+     "supports": "Wario: debut in Super Mario Land 2, Wario Land series, WarioWare, Smash Bros."
+    },
+    {
+     "url": "https://www.mariowiki.com/Wario",
+     "supports": "Super Mario Wiki: abilities (shoulder bash, ground pound, pots, transformations)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Shoulder-bashed and ground-pounded his way through Kitchen Island with the Bull, Jet and Dragon pots.",
+     "citation": "Wario Land: Super Mario Land 3 (1994) (Super Mario Wiki: Wario)",
+     "depiction": "Wario Land series (1994-2008)",
+     "source": 1
+    },
+    {
+     "claim": "Cannot lose a life in Wario Land II; hazards turn him into Flaming, Zombie or Vampire Wario instead.",
+     "citation": "Wario Land II (1998) (Wikipedia: Wario)",
+     "depiction": "Wario Land series (1994-2008)",
+     "source": 0
+    },
+    {
+     "claim": "Took over Mario's castle in Mario Land.",
+     "citation": "Super Mario Land 2: 6 Golden Coins (1992) (Wikipedia: Wario)",
+     "depiction": "Wario Land series (1994-2008)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mario",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Super Mario Land 2: 6 Golden Coins (1992)",
+     "depiction": "Wario Land series (1994-2008)",
+     "source": 0
+    },
+    {
+     "opponent": "Captain Syrup",
+     "result": "win",
+     "citation": "See source",
+     "note": "Wario Land: Super Mario Land 3 (1994)",
+     "depiction": "Wario Land series (1994-2008)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "The Jet pot lets him fly across stages in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+     "source": 1
+    },
+    {
+     "tag": "fire",
+     "claim": "The Dragon pot lets him breathe fire at enemies in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "WarioWare minigame cameos are not treated as combat feats."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14. Campaign rulings are in data/campaign-dispositions/mixed-top45.cjs."
+  }
+ ]
+}

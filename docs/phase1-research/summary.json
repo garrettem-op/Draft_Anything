@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1300,
+    "base": 1308,
     "forms": 299,
-    "cells": 25584,
-    "yes": 2483,
-    "no": 4841,
+    "cells": 25712,
+    "yes": 2501,
+    "no": 4951,
     "needsReview": 18260,
-    "existingSourceYes": 1255,
+    "existingSourceYes": 1269,
     "existingCarryoverYes": 263,
-    "existingTraitYes": 565,
+    "existingTraitYes": 569,
     "individualFormYes": 197,
     "individualFormNo": 234,
     "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 316,
+    "positiveEvidenceDerivedNo": 318,
     "formHolds": 6,
-    "ledgerYes": 383,
-    "ledgerNo": 1528,
+    "ledgerYes": 401,
+    "ledgerNo": 1638,
     "ledgerUnresolved": 153,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -73,10 +73,10 @@
         "needsReview": 1482
       },
       "games": {
-        "characters": 135,
+        "characters": 136,
         "forms": 70,
-        "yes": 332,
-        "no": 477,
+        "yes": 334,
+        "no": 491,
         "needsReview": 2471
       },
       "pokemon": {
@@ -122,10 +122,10 @@
         "needsReview": 0
       },
       "actionmovies": {
-        "characters": 1,
+        "characters": 8,
         "forms": 3,
-        "yes": 5,
-        "no": 59,
+        "yes": 21,
+        "no": 155,
         "needsReview": 0
       }
     }

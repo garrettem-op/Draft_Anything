@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Holds no royal title or throne."],
  "toons:Amethyst": ["no", "Holds no royal title or throne."],
  "toons:The Iron Giant": ["no", "Holds no royal title or throne."],
- "toons:Captain Planet": ["no", "Holds no royal title or throne."]
+ "toons:Captain Planet": ["no", "Holds no royal title or throne."],
+ "games:Wario": ["no", "Holds no royal title or throne."],
+ "actionmovies:Hellboy": ["yes", "Morgana names him the heir of Mordred and rightful ruler of England, and he takes up Excalibur in The Wild Hunt (Wikipedia: Hellboy).", "https://en.wikipedia.org/wiki/Hellboy"],
+ "actionmovies:Pennywise": ["no", "Holds no royal title or throne."],
+ "actionmovies:Frankenstein's Monster": ["no", "Holds no royal title or throne."],
+ "actionmovies:RoboCop": ["no", "Holds no royal title or throne."],
+ "actionmovies:Neytiri": ["yes", "Daughter of the Omaticaya clan leader Eytukan, raised to inherit the clan's leadership with her mate (Wikipedia: Neytiri).", "https://en.wikipedia.org/wiki/Neytiri"],
+ "actionmovies:Snake Eyes": ["no", "Holds no royal title or throne."],
+ "actionmovies:Storm Shadow": ["no", "Holds no royal title or throne."]
 };
 })(typeof window!=='undefined'?window:globalThis);

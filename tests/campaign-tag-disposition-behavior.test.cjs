@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (83 bases and 46 forms, 16 tags each; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form and the Toons top-45 batch of 18 characters added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (91 bases and 46 forms, 16 tags each; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form the Toons top-45 batch of 18 characters, and Wario plus the Action Movies seven added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -64,6 +64,9 @@ const EXPECTED_BASE=[
   ['toons:Twilight Sparkle','flight',true],['toons:Twilight Sparkle','teleport',true],['toons:Twilight Sparkle','women',true],['toons:Flame Princess','fire',true],['toons:Flame Princess','kids',true],
   ['toons:Ice King','ice',true],['toons:Light Fury','stealth',true],['toons:Dragon (Shrek)','giants',true],['toons:White Diamond','psychic',true],['toons:Lapis Lazuli','aquatic',true],
   ['toons:The Iron Giant','tech',true],['toons:Megamind','tech',true],['toons:Shere Khan','mortal',false],['toons:Pinkie Pie','teleport',false],
+  // Wario and the Action Movies seven (2026-12-14)
+  ['games:Wario','fire',true],['games:Wario','mortal',false],['actionmovies:Hellboy','red',true],['actionmovies:Hellboy','healing',true],['actionmovies:Pennywise','psychic',true],['actionmovies:Pennywise','women',false],
+  ['actionmovies:RoboCop','tech',true],['actionmovies:RoboCop','flight',true],['actionmovies:Neytiri','giants',true],['actionmovies:Neytiri','women',true],['actionmovies:Snake Eyes','mortal',true],['actionmovies:Storm Shadow','stealth',true],
   ['mcu:Mephisto','teleport',true],['mcu:Mephisto','giants',true],['mcu:Colossus','giants',false],['mcu:Miles Morales','electric',true],['mcu:Miles Morales','kids',true],['mcu:Miles Morales','psychic',false],
 ];
 const EXPECTED_FORM=[
@@ -114,7 +117,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (83 bases x 16 tags, 46 forms x 16 tags, Anime pool and Marvel and Toons top-45 batches added 2026-12-14) is what the evaluator does',()=>{
+test('sweep: every ledger decision (91 bases x 16 tags, 46 forms x 16 tags, Anime pool and the Marvel, Toons and mixed top-45 batches added 2026-12-14) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -132,7 +135,7 @@ test('sweep: every ledger decision (83 bases x 16 tags, 46 forms x 16 tags, Anim
       cells++;
     }
   }
-  assert.equal(bases,83);assert.equal(forms,46);assert.equal(cells,129*16);
+  assert.equal(bases,91);assert.equal(forms,46);assert.equal(cells,137*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

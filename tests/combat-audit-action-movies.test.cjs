@@ -14,7 +14,7 @@ test('Action Movies leadership follows the films, not the archetype template',()
   vm.runInContext(read('data/new-pool-core.js'),cx);
   vm.runInContext(read('data/pools-action-movies.js'),cx);
   const entries=cx.window.DA_ADDED_POOLS.actionmovies.entries;
-  assert.equal(entries.length,101);
+  assert.equal(entries.length,108);
   const a=n=>entries.find(e=>e[0]===n)[3];
   const commandFit=n=>{const x=a(n);return (4*at(x,'iq')+4*at(x,'ldr')+2*at(x,'clu'))/10;};
   assert.ok(at(a('Leonidas'),'ldr')>=95);

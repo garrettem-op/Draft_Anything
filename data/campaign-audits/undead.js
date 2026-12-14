@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "A living being, never brought back from death."],
  "toons:Amethyst": ["no", "A living being, never brought back from death."],
  "toons:The Iron Giant": ["no", "A living being, never brought back from death."],
- "toons:Captain Planet": ["no", "A living being, never brought back from death."]
+ "toons:Captain Planet": ["no", "A living being, never brought back from death."],
+ "games:Wario": ["no", "His Zombie and Vampire states are brief transformations of a living man."],
+ "actionmovies:Hellboy": ["no", "He died in The Storm and the Fury but came back as a living demon, which the challenge excludes."],
+ "actionmovies:Pennywise": ["no", "An ancient living entity from outside the universe, not a ghost or a walking corpse."],
+ "actionmovies:Frankenstein's Monster": ["yes", "A creature assembled from corpses and reanimated by lightning, the classic walking dead of Universal's Frankenstein (1931) (AFI Catalog).", "https://catalog.afi.com/Film/3925-FRANKENSTEIN"],
+ "actionmovies:RoboCop": ["no", "Rebuilt as a living cyborg with a human brain, not a ghost or a walking corpse."],
+ "actionmovies:Neytiri": ["no", "A living being, never a ghost or walking dead."],
+ "actionmovies:Snake Eyes": ["no", "A living being, never a ghost or walking dead."],
+ "actionmovies:Storm Shadow": ["no", "Believed dead after being shot by the Baroness in the comics, he was found alive, never a ghost or a walking corpse."]
 };
 })(typeof window!=='undefined'?window:globalThis);

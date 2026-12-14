@@ -247,6 +247,404 @@ const notes={
    "Connor can age after the Gathering but acquires worldwide thought awareness. The No Powers Allowed challenge excludes people with that ability."
   ]
  },
+ "actionmovies:Frankenstein's Monster": {
+  "flight": [
+   "no",
+   "A lumbering creature that walks everywhere and never flies (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "magic": [
+   "no",
+   "It was made by science and electricity in Frankenstein's laboratory, not by sorcery."
+  ],
+  "psychic": [
+   "no",
+   "It has a slow, childlike mind and no mental powers (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "aquatic": [
+   "no",
+   "It survives the flooded mill pit but has no swimming or water powers."
+  ],
+  "fire": [
+   "no",
+   "It fears fire and is driven back by the villagers' torches (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "ice": [
+   "no",
+   "It is found frozen in ice in Frankenstein Meets the Wolf Man, but has no cold powers."
+  ],
+  "electric": [
+   "no",
+   "Lightning gives it life and strength, but it never wields electricity against foes."
+  ],
+  "tech": [
+   "no",
+   "A creature of the laboratory who uses no machines himself (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "stealth": [
+   "no",
+   "A huge, stomping figure who cannot hide from the villagers (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "teleport": [
+   "no",
+   "It travels on foot through the countryside (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "healing": [
+   "no",
+   "It survives burning and drowning by toughness, and needs recharging rather than healing itself."
+  ],
+  "giants": [
+   "no",
+   "Over six feet with heavy boots, tall but short of the roughly eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "The Monster is male; its intended mate is the Bride (Wikipedia: Frankenstein's monster)."
+  ],
+  "red": [
+   "no",
+   "Green-gray skin and a dark suit; red plays no part in its look."
+  ],
+  "kids": [
+   "no",
+   "An adult-sized creature built from adult corpses (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "mortal": [
+   "no",
+   "A reanimated creature built from corpses with superhuman strength, not an ordinary human."
+  ]
+ },
+ "actionmovies:Hellboy": {
+  "flight": [
+   "no",
+   "He leaps and climbs but never flies under his own power in the films or comics."
+  ],
+  "psychic": [
+   "no",
+   "He has no telepathy or mind control; psychic work falls to his B.P.R.D. colleagues."
+  ],
+  "aquatic": [
+   "no",
+   "He relies on Abe Sapien for underwater work and has no water powers himself."
+  ],
+  "fire": [
+   "no",
+   "He is immune to fire and survives Liz Sherman's flames, but he does not project or wield fire as a weapon."
+  ],
+  "ice": [
+   "no",
+   "Nothing in his films or comics gives him freezing or cold powers."
+  ],
+  "electric": [
+   "no",
+   "He is immune to electrocution but never wields electricity as an attack."
+  ],
+  "tech": [
+   "no",
+   "His Samaritan revolver is a handgun; he uses no armor, gadgets or machines beyond it."
+  ],
+  "stealth": [
+   "no",
+   "A seven-foot red demon who announces himself and fights head-on."
+  ],
+  "teleport": [
+   "no",
+   "He travels by plane, car and on foot; he never teleports himself."
+  ],
+  "giants": [
+   "no",
+   "A large, heavily built demon but well short of the roughly eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Hellboy is male, the son of the demon Azzael and the witch Sarah Hughes (Wikipedia: Hellboy)."
+  ],
+  "kids": [
+   "no",
+   "An adult B.P.R.D. agent; the infant Hellboy is only shown in the 1944 prologue."
+  ],
+  "mortal": [
+   "no",
+   "A demon with a healing factor, fire immunity and superhuman strength, not an ordinary human."
+  ]
+ },
+ "actionmovies:Neytiri": {
+  "magic": [
+   "no",
+   "Eywa's link is a biological network in the films; Neytiri casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Her tsaheylu link with animals is a physical neural bond, not telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "She swims with the Metkayina but has no water powers of her own."
+  ],
+  "fire": [
+   "no",
+   "She fights with bow and knife; fire belongs to the Mangkwan clan in Fire and Ash."
+  ],
+  "ice": [
+   "no",
+   "Nothing in the films gives her cold or freezing powers (Neytiri, Avatar (2009))."
+  ],
+  "electric": [
+   "no",
+   "She fights with bow, knife and ikran; no electric weapon or power appears in any film."
+  ],
+  "tech": [
+   "no",
+   "She distrusts and avoids human technology (Neytiri, Avatar (2009))."
+  ],
+  "teleport": [
+   "no",
+   "She runs, climbs and rides; she never teleports (Neytiri, Avatar (2009))."
+  ],
+  "healing": [
+   "no",
+   "Healing belongs to her mother Mo'at and Eywa, not to Neytiri."
+  ],
+  "red": [
+   "no",
+   "Her skin is blue with darker stripes; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "An adult huntress and later a mother (Neytiri, Avatar (2009))."
+  ],
+  "mortal": [
+   "no",
+   "A three-meter Na'vi with strength and agility beyond human physiology."
+  ]
+ },
+ "actionmovies:Pennywise": {
+  "flight": [
+   "no",
+   "It makes its victims float, but in the films it moves by walking, crawling and appearing through the sewers rather than flying."
+  ],
+  "magic": [
+   "no",
+   "It is an ancient cosmic entity; its powers come from its own nature, and the Ritual of Chüd is magic used against it."
+  ],
+  "aquatic": [
+   "no",
+   "It lives in Derry's sewers but shows no water powers or swimming feats in the films."
+  ],
+  "fire": [
+   "no",
+   "It conjures nothing like fire in either film; its attacks are bites, illusions and terror."
+  ],
+  "ice": [
+   "no",
+   "Nothing in the films or the series gives it cold or freezing powers."
+  ],
+  "electric": [
+   "no",
+   "It flickers the lights in its lair but never attacks with electricity."
+  ],
+  "tech": [
+   "no",
+   "An ancient creature that uses no machines or devices (Pennywise, It: Chapter One (2017))."
+  ],
+  "stealth": [
+   "no",
+   "It hides in sewers and drains, but it hunts by appearing openly in a victim's fear."
+  ],
+  "teleport": [
+   "no",
+   "It appears all over Derry through illusions and the sewers; the films never establish true teleportation."
+  ],
+  "women": [
+   "no",
+   "It is generally referred to as he and appears as a male clown in the films (Wikipedia: It (character))."
+  ],
+  "red": [
+   "no",
+   "Its clown suit and face are white with orange-red hair; white is the defining look."
+  ],
+  "kids": [
+   "no",
+   "An ancient entity that preys on children, not a child itself."
+  ],
+  "mortal": [
+   "no",
+   "An ancient shapeshifting entity, nothing like an ordinary human."
+  ]
+ },
+ "actionmovies:RoboCop": {
+  "magic": [
+   "no",
+   "A cyborg built by OCP engineers; nothing magical in any film or comic."
+  ],
+  "psychic": [
+   "no",
+   "He links into computers with his data spike but has no mind powers."
+  ],
+  "aquatic": [
+   "no",
+   "Too heavy to swim; he has no water feats in the films (RoboCop, RoboCop (1987))."
+  ],
+  "fire": [
+   "no",
+   "His weapons are guns and the Cobra cannon; he wields no flames of his own."
+  ],
+  "ice": [
+   "no",
+   "No freezing or cold weapon appears in his arsenal (RoboCop, RoboCop (1987))."
+  ],
+  "electric": [
+   "no",
+   "He is vulnerable to electric shocks and does not attack with electricity."
+  ],
+  "stealth": [
+   "no",
+   "A clanking armored cop who walks straight into gunfire (RoboCop, RoboCop (1987))."
+  ],
+  "teleport": [
+   "no",
+   "He drives a police cruiser and flies a jetpack; he never teleports."
+  ],
+  "healing": [
+   "no",
+   "Damage must be repaired by OCP technicians; he does not regenerate."
+  ],
+  "giants": [
+   "no",
+   "About human height inside his armor, well short of the giants line."
+  ],
+  "women": [
+   "no",
+   "Alex Murphy is a man, a husband and father before his death (Wikipedia: RoboCop (character))."
+  ],
+  "red": [
+   "no",
+   "Silver-gray titanium armor; red plays no part in his look (RoboCop, RoboCop (1987))."
+  ],
+  "kids": [
+   "no",
+   "An adult Detroit police officer, a husband and father before his death."
+  ],
+  "mortal": [
+   "no",
+   "A cyborg with armor and computer targeting, beyond an ordinary human body."
+  ]
+ },
+ "actionmovies:Snake Eyes": {
+  "flight": [
+   "no",
+   "He jumps from aircraft but never flies or pilots in his fights."
+  ],
+  "magic": [
+   "no",
+   "A trained human commando with no magic (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "psychic": [
+   "no",
+   "His senses are trained, not psychic (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "aquatic": [
+   "no",
+   "He fights under the polar ice in diving gear but has no water powers."
+  ],
+  "fire": [
+   "no",
+   "He uses guns and explosives, not fire powers (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "ice": [
+   "no",
+   "No cold powers in any depiction (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "electric": [
+   "no",
+   "He uses no electric weapons (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "tech": [
+   "no",
+   "He relies on blades and guns, not armor or gadgets (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot and by aircraft, never by teleporting (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "healing": [
+   "no",
+   "An ordinary human who recovers only with rest and medical care."
+  ],
+  "giants": [
+   "no",
+   "A man of ordinary human size (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "women": [
+   "no",
+   "Snake Eyes is a man (Wikipedia: Snake Eyes) (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "red": [
+   "no",
+   "He wears an all-black suit and mask (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "kids": [
+   "no",
+   "An adult soldier; his childhood training is a flashback only."
+  ]
+ },
+ "actionmovies:Storm Shadow": {
+  "flight": [
+   "no",
+   "He climbs and leaps across rooftops but never flies (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "magic": [
+   "no",
+   "A trained ninja with no magic (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "aquatic": [
+   "no",
+   "No water powers in any depiction (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "fire": [
+   "no",
+   "He fights with blades and arrows, not fire (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "ice": [
+   "no",
+   "No cold powers in any depiction (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "electric": [
+   "no",
+   "He uses no electric weapons (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "tech": [
+   "no",
+   "He relies on blades, bow and shuriken, not armor or gadgets."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot, never by teleporting (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "healing": [
+   "no",
+   "An ordinary human who heals slowly (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "giants": [
+   "no",
+   "A man of ordinary human size (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "women": [
+   "no",
+   "Storm Shadow is a man, Thomas Arashikage (Wikipedia: Storm Shadow)."
+  ],
+  "red": [
+   "no",
+   "He wears an all-white uniform and mask (Wikipedia: Storm Shadow)."
+  ],
+  "kids": [
+   "no",
+   "An adult ninja; his childhood rivalry is a flashback only (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ]
+ },
  "anime:Doraemon": {
   "magic": [
    "no",
@@ -3215,6 +3613,64 @@ const notes={
   "mortal": [
    "unresolved",
    "Same fact as her magic ruling: the origin of the Energy Rings in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
+  ]
+ },
+ "games:Wario": {
+  "magic": [
+   "no",
+   "His powers are brute strength, garlic and item pots; he casts no spells of his own."
+  ],
+  "psychic": [
+   "no",
+   "A brawler with no mind powers in any game; he solves everything with his shoulder."
+  ],
+  "aquatic": [
+   "no",
+   "He swims in Wario Land stages but has no water powers or underwater breathing of his own."
+  ],
+  "ice": [
+   "no",
+   "Ice Wario in Wario Land II is a hazard that freezes him, not a power he wields."
+  ],
+  "electric": [
+   "no",
+   "Electric Wario is a hazard state that zaps him, not an attack he controls."
+  ],
+  "tech": [
+   "no",
+   "He rides a motorcycle in Smash, but builds and wields no gadgets or armor in his fights."
+  ],
+  "stealth": [
+   "no",
+   "A loud, greedy brawler who barges in rather than hides (Wario, Wario Land series (1994-2008))."
+  ],
+  "teleport": [
+   "no",
+   "He dashes, bounces and flies with pots, but never teleports."
+  ],
+  "healing": [
+   "no",
+   "Garlic restores his strength between fights; he does not regenerate in battle."
+  ],
+  "giants": [
+   "no",
+   "A stocky man the size of Mario, broader but not giant (Wario, Wario Land series (1994-2008))."
+  ],
+  "women": [
+   "no",
+   "Wario is a man, Mario's male rival, referred to as he throughout (Wikipedia: Wario)."
+  ],
+  "red": [
+   "no",
+   "He wears yellow and purple with a yellow cap; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "An adult treasure hunter and business owner in WarioWare (Wario, Wario Land series (1994-2008))."
+  ],
+  "mortal": [
+   "no",
+   "In Wario Land II and 3 he cannot be killed and survives being burned, frozen, flattened and turned into a zombie, beyond any ordinary human."
   ]
  },
  "games:Zangief": {

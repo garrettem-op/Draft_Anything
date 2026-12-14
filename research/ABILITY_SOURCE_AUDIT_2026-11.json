@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "9e27254d16ddc5a83b492f16df837a2274d2b25b592060e23d4625e23c8c50b1",
- "grants": 1518,
+ "indexDigest": "af9dc7c8de5293483a77cb6ce62e61c320c0e702fdea876723c1f32ce15f3d7e",
+ "grants": 1532,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1095,
+  "credible": 1109,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 282,
+  "review": 296,
   "automated": 949,
   "none": 263
  },
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 169,
+   "credible": 171,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -109,7 +109,7 @@
   "actionmovies": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 1,
+   "credible": 13,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 156,
+   "credible": 159,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -127,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 156,
+   "credible": 157,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -135,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 105,
+   "credible": 106,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -151,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 86,
+   "credible": 87,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 77,
+   "credible": 78,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 91,
+   "credible": 94,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 70,
+   "credible": 72,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 55,
+   "credible": 57,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -216,15 +216,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 825,
+  "credible": 839,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 247,
-  "community\t*.fandom.com": 605,
+  "community\ten.wikipedia.org": 256,
+  "community\t*.fandom.com": 608,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 8,
   "community\tvimeo.com": 1,
@@ -250,7 +250,7 @@
   "community\tlooneytuneswiki.com": 1,
   "community\thalopedia.org": 3,
   "community\twarcraft.wiki.gg": 2,
-  "community\tmariowiki.com": 13,
+  "community\tmariowiki.com": 15,
   "community\ttheportalwiki.com": 3,
   "community\tbkbrent.com": 1,
   "community\tdoomwiki.org": 1,
@@ -9746,6 +9746,32 @@
     "community"
    ],
    "source": "https://neoencyclopedia.fandom.com/wiki/Motaro"
+  },
+  {
+   "id": "games:Wario",
+   "pool": "games",
+   "character": "Wario",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Wario"
+  },
+  {
+   "id": "games:Wario",
+   "pool": "games",
+   "character": "Wario",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Wario"
   },
   {
    "id": "pokemon:Charmander",
@@ -21337,6 +21363,162 @@
     "editorial"
    ],
    "source": "https://catalog.afi.com/Film/57357-"
+  },
+  {
+   "id": "actionmovies:Hellboy",
+   "pool": "actionmovies",
+   "character": "Hellboy",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hellboy"
+  },
+  {
+   "id": "actionmovies:Hellboy",
+   "pool": "actionmovies",
+   "character": "Hellboy",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hellboy"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/It_(character)"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://stephenking.fandom.com/wiki/It_(Creature)"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/It_(character)"
+  },
+  {
+   "id": "actionmovies:RoboCop",
+   "pool": "actionmovies",
+   "character": "RoboCop",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/RoboCop_3"
+  },
+  {
+   "id": "actionmovies:RoboCop",
+   "pool": "actionmovies",
+   "character": "RoboCop",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/RoboCop_(character)"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Snake Eyes",
+   "pool": "actionmovies",
+   "character": "Snake Eyes",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"
+  },
+  {
+   "id": "actionmovies:Storm Shadow",
+   "pool": "actionmovies",
+   "character": "Storm Shadow",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"
   }
  ]
 }

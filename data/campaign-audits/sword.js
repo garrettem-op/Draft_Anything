@@ -1709,6 +1709,14 @@
  "toons:Lapis Lazuli": ["no", "Fights without a sword in every appearance."],
  "toons:Amethyst": ["no", "Fights without a sword in every appearance."],
  "toons:The Iron Giant": ["no", "Fights without a sword in every appearance."],
- "toons:Captain Planet": ["no", "Fights without a sword in every appearance."]
+ "toons:Captain Planet": ["no", "Fights without a sword in every appearance."],
+ "games:Wario": ["no", "Fights without a sword in every appearance."],
+ "actionmovies:Hellboy": ["yes", "Wields Excalibur against Nimue's forces after drawing it in Hellboy: The Wild Hunt (Wikipedia: Hellboy).", "https://en.wikipedia.org/wiki/Hellboy"],
+ "actionmovies:Pennywise": ["no", "Fights without a sword in every appearance."],
+ "actionmovies:Frankenstein's Monster": ["no", "Fights without a sword in every appearance."],
+ "actionmovies:RoboCop": ["no", "Fights without a sword in every appearance."],
+ "actionmovies:Neytiri": ["no", "Fights without a sword in every appearance."],
+ "actionmovies:Snake Eyes": ["yes", "Duels Storm Shadow sword to sword beneath the polar ice in The Rise of Cobra (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
+ "actionmovies:Storm Shadow": ["yes", "Fights Snake Eyes with his katanas in The Rise of Cobra (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"]
 };
 })(typeof window!=='undefined'?window:globalThis);

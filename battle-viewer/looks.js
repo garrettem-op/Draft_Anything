@@ -497,6 +497,13 @@
       'fleur-delacour': 'hair=blond hs=long out=sky hg=beret helm=sky prop=wand',
     },
     actionmovies: {
+      'hellboy': 'skin=#b8322a hair=black hs=bun ears=horns out=brown chest=dkbrown gloves=gray prop=gun bulk=1.35 h=1.15',
+      'pennywise': 'skin=#f2f2ee hair=orange hs=curly face=grin out=white collar=white prop=balloon h=1.05',
+      'frankenstein-s-monster': 'skin=#8fa58a hair=black hs=flat out=black bulk=1.35 h=1.15',
+      'robocop': 'sp=r skin=#9aa0aa hg=helmet helm=grey out=grey chest=grey prop=gun bulk=1.2',
+      'neytiri': 'skin=#4a7fc8 hair=black hs=braid ears=pointed out=dkbrown prop=bow h=1.35',
+      'snake-eyes': 'hg=mask helm=black out=black chest=black prop=sword',
+      'storm-shadow': 'hg=mask helm=white out=white belt=black prop=sword',
       'achilles': 'hg=helmetopen helm=bronze crest=black hair=blond bare out=dkbrown chest=bronze prop=spear bulk=1.25',
       'hector': 'hg=helmetopen helm=bronze crest=dkbrown hair=dkbrown face=beard out=navy chest=bronze prop=spear',
       'paris': 'hair=dkbrown hs=curly out=navy chest=bronze prop=bow',
@@ -552,6 +559,7 @@
       'leonidas': 'hair=dkbrown hg=helmetopen helm=bronze crest=dkbrown bare out=dkbrown cape=red back=cape face=beard prop=spear bulk=1.3',
     },
     games: {
+      'wario': 'hair=brown face=mustache hg=cap helm=yellow out=yellow legs=purple gloves=white boots=green bulk=1.35 h=0.9',
       'mario': 'hair=dkbrown hg=cap helm=red out=royal sleeves=red gloves=white boots=brown face=moustache bulk=1.15 h=0.85',
       'luigi': 'hair=dkbrown hg=cap helm=green out=royal sleeves=green gloves=white boots=brown face=moustache h=0.95',
       'princess-peach': 'hair=blond hs=long hg=crown out=pink chest=pink gloves=white',

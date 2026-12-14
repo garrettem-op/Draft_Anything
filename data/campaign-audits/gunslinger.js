@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Never fires a gun in a fight."],
  "toons:Amethyst": ["no", "Never fires a gun in a fight."],
  "toons:The Iron Giant": ["no", "Never fires a gun in a fight."],
- "toons:Captain Planet": ["no", "Never fires a gun in a fight."]
+ "toons:Captain Planet": ["no", "Never fires a gun in a fight."],
+ "games:Wario": ["no", "Never fires a gun in a fight."],
+ "actionmovies:Hellboy": ["yes", "Fires his oversized revolver, the Samaritan, at monsters throughout Hellboy (2004) and The Golden Army (Wikipedia: Hellboy).", "https://en.wikipedia.org/wiki/Hellboy"],
+ "actionmovies:Pennywise": ["no", "Never fires a gun in a fight."],
+ "actionmovies:Frankenstein's Monster": ["no", "Never fires a gun in a fight."],
+ "actionmovies:RoboCop": ["yes", "Fires his holstered Auto-9 machine pistol with computer targeting against Boddicker's gang in RoboCop (1987) (Wikipedia: RoboCop (character)).", "https://en.wikipedia.org/wiki/RoboCop_(character)"],
+ "actionmovies:Neytiri": ["no", "Never fires a gun in a fight."],
+ "actionmovies:Snake Eyes": ["yes", "Equally skilled with firearms; he fires submachine guns in the Paris chase of The Rise of Cobra (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
+ "actionmovies:Storm Shadow": ["no", "Never fires a gun in a fight."]
 };
 })(typeof window!=='undefined'?window:globalThis);

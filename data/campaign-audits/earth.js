@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Has no power over earth, stone or sand."],
  "toons:Amethyst": ["no", "Has no power over earth, stone or sand."],
  "toons:The Iron Giant": ["no", "Has no power over earth, stone or sand."],
- "toons:Captain Planet": ["yes", "He commands the earth power of the Planeteers' rings, shaping rock and soil (Captain Planet Wiki).", "https://captainplanet.fandom.com/wiki/Captain_Planet"]
+ "toons:Captain Planet": ["yes", "He commands the earth power of the Planeteers' rings, shaping rock and soil (Captain Planet Wiki).", "https://captainplanet.fandom.com/wiki/Captain_Planet"],
+ "games:Wario": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Hellboy": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Pennywise": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Frankenstein's Monster": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:RoboCop": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Neytiri": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Snake Eyes": ["no", "Has no power over earth, stone or sand."],
+ "actionmovies:Storm Shadow": ["no", "Has no power over earth, stone or sand."]
 };
 })(typeof window!=='undefined'?window:globalThis);

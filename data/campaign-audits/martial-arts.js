@@ -72,6 +72,14 @@
  "toons:Lapis Lazuli": ["no", "Fights without a trained martial art."],
  "toons:Amethyst": ["no", "Fights without a trained martial art."],
  "toons:The Iron Giant": ["no", "Fights without a trained martial art."],
- "toons:Captain Planet": ["no", "Fights without a trained martial art."]
+ "toons:Captain Planet": ["no", "Fights without a trained martial art."],
+ "games:Wario": ["no", "Fights without a trained martial art."],
+ "actionmovies:Hellboy": ["no", "Fights without a trained martial art."],
+ "actionmovies:Pennywise": ["no", "Fights without a trained martial art."],
+ "actionmovies:Frankenstein's Monster": ["no", "Fights without a trained martial art."],
+ "actionmovies:RoboCop": ["no", "Fights without a trained martial art."],
+ "actionmovies:Neytiri": ["no", "Fights without a trained martial art."],
+ "actionmovies:Snake Eyes": ["yes", "Holds black belts in twelve fighting systems including ninjutsu and uses them against Storm Shadow (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
+ "actionmovies:Storm Shadow": ["yes", "A master of ninjutsu trained by the Arashikage clan, using it in every duel with Snake Eyes (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"]
 };
 })(typeof window!=='undefined'?window:globalThis);
