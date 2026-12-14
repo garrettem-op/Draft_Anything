@@ -4216,7 +4216,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "water-breathing",
       "feat": "The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).",
       "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
-      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
@@ -4229,7 +4229,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "infiltration",
       "feat": "The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).",
       "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
-      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
@@ -4242,7 +4242,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "self-regeneration",
       "feat": "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).",
       "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)",
-      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hard",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
@@ -4432,7 +4432,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "electric-control",
       "feat": "His venom strike channels bioelectric energy through his gloves and webbing to paralyze foes, and the mega venom blast bursts outward (Wikipedia: Miles Morales).",
       "source": "https://en.wikipedia.org/wiki/Miles_Morales",
-      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
@@ -4445,7 +4445,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "gadgets",
       "feat": "He fights with web-shooters, first Peter Parker's from May Parker and later a S.H.I.E.L.D. set (Wikipedia: Miles Morales).",
       "source": "https://en.wikipedia.org/wiki/Miles_Morales",
-      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
@@ -4458,7 +4458,7 @@ const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
       "kind": "invisibility",
       "feat": "His camouflage matches his surroundings, clothes included, making him effectively invisible (Wikipedia: Miles Morales).",
       "source": "https://en.wikipedia.org/wiki/Miles_Morales",
-      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac gam",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
       "verification": "credible",
       "audit": "2026-12-marvel-top45",
       "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."

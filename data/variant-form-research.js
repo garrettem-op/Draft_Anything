@@ -180,9 +180,9 @@ yes("mcu:Venom","King in Black","psychic","As King in Black he senses and talks 
 yes("mcu:Venom","King in Black","aquatic","The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).","https://en.wikipedia.org/wiki/Eddie_Brock");
 yes("mcu:Venom","King in Black","stealth","The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).","https://en.wikipedia.org/wiki/Eddie_Brock");
 yes("mcu:Venom","King in Black","healing","His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
-no("mcu:Venom","King in Black","women","Eddie Brock is a man in every depiction, including the Tom Hardy films.","https://en.wikipedia.org/wiki/Eddie_Brock");
+no("mcu:Venom","King in Black","women","Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after.","https://en.wikipedia.org/wiki/Eddie_Brock");
 no("mcu:Venom","King in Black","red","Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure.","https://en.wikipedia.org/wiki/Eddie_Brock");
-no("mcu:Venom","King in Black","kids","Eddie is a grown reporter, an adult in the comics and the films alike.","https://en.wikipedia.org/wiki/Eddie_Brock");
+no("mcu:Venom","King in Black","kids","Eddie is a grown reporter, an adult in every comic since his 1988 debut.","https://en.wikipedia.org/wiki/Eddie_Brock");
 no("mcu:Venom","King in Black","mortal","Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human.","https://en.wikipedia.org/wiki/Eddie_Brock");
 // Anime pool forms (2026-12-14). Each line restates the matching entry in data/campaign-dispositions/anime.cjs.
 no("anime:Goku","Great Ape","flight","The Great Ape is a heavy ape that leaps and smashes on the ground; Goku never flies in this form, and his flight came years after his tail was gone.","https://dragonball.fandom.com/wiki/Great_Ape");

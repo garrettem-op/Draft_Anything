@@ -18,9 +18,9 @@ Full 16-tag Campaign verdicts with reasons and sources for Venom (and his King i
 | teleport | no | He travels by web-swinging and wall-crawling; he moves through space only by those physical means. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | healing | yes | His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock). | https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616) |
 | giants | no | Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale. | https://en.wikipedia.org/wiki/Eddie_Brock |
-| women | no | Eddie Brock is a man in every depiction, including the Tom Hardy films. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| women | no | Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | red | no | Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure. | https://en.wikipedia.org/wiki/Eddie_Brock |
-| kids | no | Eddie is a grown reporter, an adult in the comics and the films alike. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| kids | no | Eddie is a grown reporter, an adult in every comic since his 1988 debut. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | mortal | no | Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human. | https://en.wikipedia.org/wiki/Eddie_Brock |
 
 Audited challenges (10): yes = shapeshifter; no on the rest.
@@ -46,9 +46,9 @@ Carries over: The same man, Eddie Brock, keeps his identity, and aquatic, stealt
 | teleport | no | He travels by web-swinging and wall-crawling; he moves through space only by those physical means. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | healing | yes | His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock). | https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616) |
 | giants | no | Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale. | https://en.wikipedia.org/wiki/Eddie_Brock |
-| women | no | Eddie Brock is a man in every depiction, including the Tom Hardy films. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| women | no | Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | red | no | Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure. | https://en.wikipedia.org/wiki/Eddie_Brock |
-| kids | no | Eddie is a grown reporter, an adult in the comics and the films alike. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| kids | no | Eddie is a grown reporter, an adult in every comic since his 1988 debut. | https://en.wikipedia.org/wiki/Eddie_Brock |
 | mortal | no | Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human. | https://en.wikipedia.org/wiki/Eddie_Brock |
 
 Audited challenges (10): yes = shapeshifter, royalty; no on the rest.
@@ -70,7 +70,7 @@ Audited challenges (10): yes = shapeshifter, royalty; no on the rest.
 | teleport | no | He travels by web-swinging, climbing and running; he crosses distance only on foot or by webs. | https://en.wikipedia.org/wiki/Cletus_Kasady |
 | healing | yes | The symbiote kept him alive after the Sentry tore him in half and has rebuilt him after repeated deaths (Wikipedia: Cletus Kasady). | https://en.wikipedia.org/wiki/Cletus_Kasady |
 | giants | no | Carnage stays at a lean man's height, well below the eight-foot giants line, even at his most monstrous. | https://en.wikipedia.org/wiki/Cletus_Kasady |
-| women | no | Cletus Kasady is a man in the comics and in Woody Harrelson's film portrayal alike. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| women | no | Cletus Kasady is a man in every comic since The Amazing Spider-Man #361 (1992). | https://en.wikipedia.org/wiki/Cletus_Kasady |
 | red | yes | The Carnage symbiote is blood red with black streaks, his signature look since 1992 (Wikipedia: Cletus Kasady). | https://en.wikipedia.org/wiki/Cletus_Kasady |
 | kids | no | Kasady is an adult serial killer serving life sentences when he bonds with the symbiote. | https://en.wikipedia.org/wiki/Cletus_Kasady |
 | mortal | no | Bonded to the symbiote he is superhumanly strong and heals from wounds that would kill a human. | https://en.wikipedia.org/wiki/Cletus_Kasady |
@@ -144,7 +144,7 @@ Audited challenges (10): yes = shapeshifter, royalty; no on the rest.
 | giants | no | In steel form he is 7 ft 7 in, just under the eight-foot giants line, and he cannot grow larger. | https://en.wikipedia.org/wiki/Colossus_(character) |
 | women | no | Piotr Rasputin is a man, Illyana's older brother, in every depiction. | https://en.wikipedia.org/wiki/Colossus_(character) |
 | red | no | His look is the silver of organic steel; his classic suit is red and yellow, but the steel skin dominates the figure. | https://en.wikipedia.org/wiki/Colossus_(character) |
-| kids | no | He is an adult X-Man in the comics and films, though young when he first joined. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| kids | no | He is an adult X-Man in the comics and in Deadpool & Wolverine, though young when he first joined. | https://en.wikipedia.org/wiki/Colossus_(character) |
 | mortal | no | A mutant whose steel body shrugs off bullets and falls, beyond ordinary human limits. | https://en.wikipedia.org/wiki/Colossus_(character) |
 
 Audited challenges (10): yes = none; no on the rest.
@@ -166,8 +166,8 @@ Audited challenges (10): yes = none; no on the rest.
 | teleport | no | He swings and climbs across the city and has no power to vanish and reappear elsewhere. | https://en.wikipedia.org/wiki/Miles_Morales |
 | healing | no | He is tough and agile, but he recovers from injuries at a normal pace and relies on others for care. | https://en.wikipedia.org/wiki/Miles_Morales |
 | giants | no | Miles is a slim teenager of ordinary height, far below the eight-foot giants line, and he never grows. | https://en.wikipedia.org/wiki/Miles_Morales |
-| women | no | Miles Morales is a teenage boy in every depiction, from the Ultimate comics to the Spider-Verse films. | https://en.wikipedia.org/wiki/Miles_Morales |
-| red | yes | His signature Spider-Man suit is black with a red spider emblem and red webbing, as in Into the Spider-Verse (Wikipedia: Miles Morales). | https://en.wikipedia.org/wiki/Miles_Morales |
+| women | no | Miles Morales is a teenage boy in every depiction, from Ultimate Fallout #4 (2011) to his Earth-616 series. | https://en.wikipedia.org/wiki/Miles_Morales |
+| red | yes | His signature Spider-Man suit is black with a red spider emblem and red webbing, worn since Ultimate Comics: Spider-Man (Wikipedia: Miles Morales). | https://en.wikipedia.org/wiki/Miles_Morales |
 | kids | yes | He debuted as a 13-year-old and is 16 in the main Marvel continuity (Wikipedia: Miles Morales). | https://en.wikipedia.org/wiki/Miles_Morales |
 | mortal | no | His spider powers give him superhuman strength, agility and a venom strike, beyond any ordinary teen. | https://en.wikipedia.org/wiki/Miles_Morales |
 

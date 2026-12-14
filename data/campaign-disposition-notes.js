@@ -3680,7 +3680,7 @@ const notes={
   ],
   "women": [
    "no",
-   "Cletus Kasady is a man in the comics and in Woody Harrelson's film portrayal alike."
+   "Cletus Kasady is a man in every comic since The Amazing Spider-Man #361 (1992)."
   ],
   "kids": [
    "no",
@@ -3750,7 +3750,7 @@ const notes={
   ],
   "kids": [
    "no",
-   "He is an adult X-Man in the comics and films, though young when he first joined."
+   "He is an adult X-Man in the comics and in Deadpool & Wolverine, though young when he first joined."
   ],
   "mortal": [
    "no",
@@ -4576,7 +4576,7 @@ const notes={
   ],
   "women": [
    "no",
-   "Miles Morales is a teenage boy in every depiction, from the Ultimate comics to the Spider-Verse films."
+   "Miles Morales is a teenage boy in every depiction, from Ultimate Fallout #4 (2011) to his Earth-616 series."
   ],
   "mortal": [
    "no",
@@ -5080,7 +5080,7 @@ const notes={
   ],
   "women": [
    "no",
-   "Eddie Brock is a man in every depiction, including the Tom Hardy films."
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
   ],
   "red": [
    "no",
@@ -5088,7 +5088,7 @@ const notes={
   ],
   "kids": [
    "no",
-   "Eddie is a grown reporter, an adult in the comics and the films alike."
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
   ],
   "mortal": [
    "no",
@@ -5126,7 +5126,7 @@ const notes={
   ],
   "women": [
    "no",
-   "Eddie Brock is a man in every depiction, including the Tom Hardy films."
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
   ],
   "red": [
    "no",
@@ -5134,7 +5134,7 @@ const notes={
   ],
   "kids": [
    "no",
-   "Eddie is a grown reporter, an adult in the comics and the films alike."
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
   ],
   "mortal": [
    "no",

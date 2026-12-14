@@ -6,11 +6,12 @@ const { d, S } = require('./_helpers.cjs');
 module.exports = { records: {
   "mcu:Venom": {
     identity: "mcu:Venom",
-    continuity: "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hardy Venom films; Eddie bonded to the Venom symbiote as the roster default",
+    continuity: "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being the only depiction in scope (Sony's Venom films are a separate continuity); Eddie bonded to the Venom symbiote as the roster default",
     sources: {
       b0: S("https://en.wikipedia.org/wiki/Eddie_Brock", "Eddie Brock: Venom powers (strength, webbing, camouflage, disguises, filtering air underwater, spider-sense immunity), sonic weakness, story and films."),
       b1: S("https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)", "Marvel Database: Powers section (regenerative healing factor, hive-mind as King in Black) and King in Black #5 victory over Knull."),
       b2: S("https://en.wikipedia.org/wiki/King_in_Black", "King in Black (2020-2021) event summary: Knull invades Earth and Eddie defeats him."),
+      b3: S("https://en.wikipedia.org/wiki/Absolute_Carnage", "Absolute Carnage (2019) event summary: Carnage hunts former symbiote hosts for their codices and is defeated by Venom."),
     },
     tags: {
       "flight": d("no", "Base Venom web-swings and crawls up walls; the draconic wings came only after contact with Knull, and his flight belongs to the King in Black form.", ["b1"]),
@@ -25,15 +26,15 @@ module.exports = { records: {
       "teleport": d("no", "He travels by web-swinging and wall-crawling; he moves through space only by those physical means.", ["b0"]),
       "healing": d("yes", "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).", ["b1"]),
       "giants": d("no", "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale.", ["b0"]),
-      "women": d("no", "Eddie Brock is a man in every depiction, including the Tom Hardy films.", ["b0"]),
+      "women": d("no", "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after.", ["b0"]),
       "red": d("no", "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure.", ["b0"]),
-      "kids": d("no", "Eddie is a grown reporter, an adult in the comics and the films alike.", ["b0"]),
+      "kids": d("no", "Eddie is a grown reporter, an adult in every comic since his 1988 debut.", ["b0"]),
       "mortal": d("no", "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human.", ["b0"]),
     }
   },
   "mcu:Venom|King in Black": {
     identity: "mcu:Venom|King in Black",
-    continuity: "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hardy Venom films; Eddie bonded to the Venom symbiote as the roster default; this record covers the King in Black form (King in Black #5 (2021) onward: Eddie kills Knull and becomes the god of the symbiote hive)",
+    continuity: "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being the only depiction in scope (Sony's Venom films are a separate continuity); Eddie bonded to the Venom symbiote as the roster default; this record covers the King in Black form (King in Black #5 (2021) onward: Eddie kills Knull and becomes the god of the symbiote hive)",
     formDelta: { changes: "Gains hive-mind telepathy over the symbiotes, flight and the throne of the hive; the human body ages fast under the strain.", carriesOver: "The same man, Eddie Brock, keeps his identity, and aquatic, stealth, healing carry over from the base record; traits are judged on this form's own look." },
     sources: {
       f0: S("https://en.wikipedia.org/wiki/King_in_Black", "King in Black #5: Eddie destroys Knull and becomes the King in Black."),
@@ -41,6 +42,7 @@ module.exports = { records: {
       b0: S("https://en.wikipedia.org/wiki/Eddie_Brock", "Eddie Brock: Venom powers (strength, webbing, camouflage, disguises, filtering air underwater, spider-sense immunity), sonic weakness, story and films."),
       b1: S("https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)", "Marvel Database: Powers section (regenerative healing factor, hive-mind as King in Black) and King in Black #5 victory over Knull."),
       b2: S("https://en.wikipedia.org/wiki/King_in_Black", "King in Black (2020-2021) event summary: Knull invades Earth and Eddie defeats him."),
+      b3: S("https://en.wikipedia.org/wiki/Absolute_Carnage", "Absolute Carnage (2019) event summary: Carnage hunts former symbiote hosts for their codices and is defeated by Venom."),
     },
     tags: {
       "flight": d("yes", "He flew Knull into the core of the Sun after his revival by the God of Light (King in Black #5, Marvel Database: Edward Brock).", ["f1"]),
@@ -55,15 +57,15 @@ module.exports = { records: {
       "teleport": d("no", "He travels by web-swinging and wall-crawling; he moves through space only by those physical means.", ["b0"]),
       "healing": d("yes", "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).", ["b1"]),
       "giants": d("no", "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale.", ["b0"]),
-      "women": d("no", "Eddie Brock is a man in every depiction, including the Tom Hardy films.", ["b0"]),
+      "women": d("no", "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after.", ["b0"]),
       "red": d("no", "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure.", ["b0"]),
-      "kids": d("no", "Eddie is a grown reporter, an adult in the comics and the films alike.", ["b0"]),
+      "kids": d("no", "Eddie is a grown reporter, an adult in every comic since his 1988 debut.", ["b0"]),
       "mortal": d("no", "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human.", ["b0"]),
     }
   },
   "mcu:Carnage": {
     identity: "mcu:Carnage",
-    continuity: "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2022-2023), plus the Woody Harrelson films",
+    continuity: "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2022-2023); Sony's Venom films are a separate continuity and are not counted",
     sources: {
       b0: S("https://en.wikipedia.org/wiki/Cletus_Kasady", "Cletus Kasady: symbiote powers (Spider-Man's powers, limited shapeshifting, camouflage, spider-sense immunity), sonic weakness, Maximum Carnage, survived being torn in half by Sentry, films."),
       b1: S("https://www.marvel.com/articles/comics/carnage-symbiote-god-explained", "Marvel.com: codices in Absolute Carnage #1, hive-mind control of symbiotes in Extreme Carnage Alpha #1 (2021), Darkhold magic in Carnage (2023) #4."),
@@ -82,7 +84,7 @@ module.exports = { records: {
       "teleport": d("no", "He travels by web-swinging, climbing and running; he crosses distance only on foot or by webs.", ["b0"]),
       "healing": d("yes", "The symbiote kept him alive after the Sentry tore him in half and has rebuilt him after repeated deaths (Wikipedia: Cletus Kasady).", ["b0"]),
       "giants": d("no", "Carnage stays at a lean man's height, well below the eight-foot giants line, even at his most monstrous.", ["b0"]),
-      "women": d("no", "Cletus Kasady is a man in the comics and in Woody Harrelson's film portrayal alike.", ["b0"]),
+      "women": d("no", "Cletus Kasady is a man in every comic since The Amazing Spider-Man #361 (1992).", ["b0"]),
       "red": d("yes", "The Carnage symbiote is blood red with black streaks, his signature look since 1992 (Wikipedia: Cletus Kasady).", ["b0"]),
       "kids": d("no", "Kasady is an adult serial killer serving life sentences when he bonds with the symbiote.", ["b0"]),
       "mortal": d("no", "Bonded to the symbiote he is superhumanly strong and heals from wounds that would kill a human.", ["b0"]),
@@ -143,7 +145,7 @@ module.exports = { records: {
   },
   "mcu:Colossus": {
     identity: "mcu:Colossus",
-    continuity: "Piotr Rasputin as Colossus: Marvel Comics Earth-616 from Giant-Size X-Men #1 (1975), plus the X-Men and Deadpool films",
+    continuity: "Piotr Rasputin as Colossus: Marvel Comics Earth-616 from Giant-Size X-Men #1 (1975), plus Deadpool & Wolverine (2024); the earlier Fox X-Men and Deadpool films are a separate continuity",
     sources: {
       b0: S("https://en.wikipedia.org/wiki/Colossus_(character)", "Colossus: organic steel (7 ft 7 in, more than double weight), no need for food, water or oxygen, Phoenix Five, Juggernaut stint, Legacy Virus sacrifice, weaknesses, films."),
       b1: S("https://www.marvel.com/characters/colossus-piotr-rasputin", "Marvel.com character profile: Piotr Rasputin."),
@@ -163,13 +165,13 @@ module.exports = { records: {
       "giants": d("no", "In steel form he is 7 ft 7 in, just under the eight-foot giants line, and he cannot grow larger.", ["b0"]),
       "women": d("no", "Piotr Rasputin is a man, Illyana's older brother, in every depiction.", ["b0"]),
       "red": d("no", "His look is the silver of organic steel; his classic suit is red and yellow, but the steel skin dominates the figure.", ["b0"]),
-      "kids": d("no", "He is an adult X-Man in the comics and films, though young when he first joined.", ["b0"]),
+      "kids": d("no", "He is an adult X-Man in the comics and in Deadpool & Wolverine, though young when he first joined.", ["b0"]),
       "mortal": d("no", "A mutant whose steel body shrugs off bullets and falls, beyond ordinary human limits.", ["b0"]),
     }
   },
   "mcu:Miles Morales": {
     identity: "mcu:Miles Morales",
-    continuity: "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac games",
+    continuity: "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games are separate continuities and are not counted",
     sources: {
       b0: S("https://en.wikipedia.org/wiki/Miles_Morales", "Miles Morales: venom strike, mega venom blast, camouflage, spider-sense, web-shooters, Venom-Saber in Miles Morales: Spider-Man vol. 2 #5 (2023), age 13 to 16, feats and adaptations."),
       b1: S("https://marvel.fandom.com/wiki/Miles_Morales_(Earth-1610)", "Marvel Database: Miles Morales powers and history."),
@@ -187,8 +189,8 @@ module.exports = { records: {
       "teleport": d("no", "He swings and climbs across the city and has no power to vanish and reappear elsewhere.", ["b0"]),
       "healing": d("no", "He is tough and agile, but he recovers from injuries at a normal pace and relies on others for care.", ["b0"]),
       "giants": d("no", "Miles is a slim teenager of ordinary height, far below the eight-foot giants line, and he never grows.", ["b0"]),
-      "women": d("no", "Miles Morales is a teenage boy in every depiction, from the Ultimate comics to the Spider-Verse films.", ["b0"]),
-      "red": d("yes", "His signature Spider-Man suit is black with a red spider emblem and red webbing, as in Into the Spider-Verse (Wikipedia: Miles Morales).", ["b0"]),
+      "women": d("no", "Miles Morales is a teenage boy in every depiction, from Ultimate Fallout #4 (2011) to his Earth-616 series.", ["b0"]),
+      "red": d("yes", "His signature Spider-Man suit is black with a red spider emblem and red webbing, worn since Ultimate Comics: Spider-Man (Wikipedia: Miles Morales).", ["b0"]),
       "kids": d("yes", "He debuted as a 13-year-old and is 16 in the main Marvel continuity (Wikipedia: Miles Morales).", ["b0"]),
       "mortal": d("no", "His spider powers give him superhuman strength, agility and a venom strike, beyond any ordinary teen.", ["b0"]),
     }

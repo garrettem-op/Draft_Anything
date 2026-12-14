@@ -7,7 +7,7 @@
  "characters": [
   {
    "id": "mcu:Venom",
-   "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, plus the Tom Hardy Venom films; Eddie bonded to the Venom symbiote as the roster default",
+   "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being the only depiction in scope (Sony's Venom films are a separate continuity); Eddie bonded to the Venom symbiote as the roster default",
    "summary": "Disgraced reporter Eddie Brock bonded with the alien symbiote Spider-Man had rejected and became Venom, first Spider-Man's deadliest foe and then the Lethal Protector. The symbiote gives him Spider-Man's powers, camouflage, shapeshifting and immunity to the spider-sense. In King in Black (2021) the God of Light revived him and he killed Knull, becoming the new King in Black.",
    "offense": {
     "domains": [
@@ -37,10 +37,6 @@
     {
      "title": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
      "kind": "source"
-    },
-    {
-     "title": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
-     "kind": "sequel"
     }
    ],
    "mobility": [
@@ -61,6 +57,10 @@
     {
      "url": "https://en.wikipedia.org/wiki/King_in_Black",
      "supports": "King in Black (2020-2021) event summary: Knull invades Earth and Eddie defeats him."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Absolute_Carnage",
+     "supports": "Absolute Carnage (2019) event summary: Carnage hunts former symbiote hosts for their codices and is defeated by Venom."
     }
    ],
    "feats": [
@@ -110,9 +110,9 @@
      "opponent": "Carnage",
      "result": "win",
      "citation": "See source",
-     "note": "Venom: Let There Be Carnage (2021): Venom devours the Carnage symbiote",
-     "depiction": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
-     "source": 0
+     "note": "Absolute Carnage #5 (2019)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
+     "source": 3
     }
    ],
    "campaignTags": [
@@ -168,10 +168,6 @@
     {
      "title": "Marvel Comics Earth-616: The Amazing Spider-Man #299-300 (1988) onward, Venom series and King in Black (2020-2021)",
      "kind": "source"
-    },
-    {
-     "title": "Venom (2018), Venom: Let There Be Carnage (2021) and Venom: The Last Dance (2024), Tom Hardy",
-     "kind": "sequel"
     }
    ],
    "mobility": [
@@ -237,7 +233,7 @@
   },
   {
    "id": "mcu:Carnage",
-   "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2022-2023), plus the Woody Harrelson films",
+   "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2022-2023); Sony's Venom films are a separate continuity and are not counted",
    "summary": "Serial killer Cletus Kasady bonded with the offspring of the Venom symbiote in prison and became Carnage, more violent than Venom. He led the killing spree of Maximum Carnage, survived being torn in half by the Sentry, and in Absolute Carnage hunted every former symbiote host for their codices. He later used the hive mind to control symbiotes and the Darkhold's dark magic.",
    "offense": {
     "domains": [
@@ -267,10 +263,6 @@
     {
      "title": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
      "kind": "source"
-    },
-    {
-     "title": "Venom (2018) and Venom: Let There Be Carnage (2021), Woody Harrelson",
-     "kind": "sequel"
     }
    ],
    "mobility": [
@@ -324,9 +316,9 @@
      "opponent": "Venom",
      "result": "loss",
      "citation": "See source",
-     "note": "Venom: Let There Be Carnage (2021)",
-     "depiction": "Venom (2018) and Venom: Let There Be Carnage (2021), Woody Harrelson",
-     "source": 0
+     "note": "Absolute Carnage #5 (2019)",
+     "depiction": "Marvel Comics Earth-616: The Amazing Spider-Man #361 (1992) onward, Maximum Carnage, Absolute Carnage, Extreme Carnage and Carnage (2022-2023)",
+     "source": 2
     },
     {
      "opponent": "Sentry",
@@ -651,7 +643,7 @@
   },
   {
    "id": "mcu:Colossus",
-   "continuity": "Piotr Rasputin as Colossus: Marvel Comics Earth-616 from Giant-Size X-Men #1 (1975), plus the X-Men and Deadpool films",
+   "continuity": "Piotr Rasputin as Colossus: Marvel Comics Earth-616 from Giant-Size X-Men #1 (1975), plus Deadpool & Wolverine (2024); the earlier Fox X-Men and Deadpool films are a separate continuity",
    "summary": "Russian mutant Piotr Rasputin turns his whole body into organic steel, becoming a 7 ft 7 in powerhouse who needs no food, water or air while armored. A mainstay of the X-Men, he became one of the Phoenix Five in Avengers vs. X-Men, briefly served as the Juggernaut of Cyttorak and sacrificed himself to spread the cure for the Legacy Virus.",
    "offense": {
     "domains": [
@@ -679,7 +671,7 @@
      "kind": "source"
     },
     {
-     "title": "X-Men films (2000-2014) and Deadpool, Deadpool 2 and Deadpool & Wolverine (2016-2024)",
+     "title": "Deadpool & Wolverine (2024), the MCU's Colossus",
      "kind": "sequel"
     }
    ],
@@ -748,7 +740,7 @@
   },
   {
    "id": "mcu:Miles Morales",
-   "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015), plus the Spider-Verse films and Insomniac games",
+   "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games are separate continuities and are not counted",
    "summary": "Bitten by a genetically altered spider, Brooklyn teenager Miles Morales took up the mantle of Spider-Man after Peter Parker's death in the Ultimate universe and moved to the main Marvel universe after Secret Wars. Besides Spider-Man's powers he has the venom strike, camouflage that makes him invisible and a Venom-Saber energy blade. He co-founded the Champions.",
    "offense": {
     "domains": [
@@ -778,14 +770,6 @@
     {
      "title": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
      "kind": "source"
-    },
-    {
-     "title": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
-     "kind": "sequel"
-    },
-    {
-     "title": "Marvel's Spider-Man: Miles Morales (2020) and Marvel's Spider-Man 2 (2023)",
-     "kind": "sequel"
     }
    ],
    "mobility": [
@@ -818,9 +802,9 @@
      "source": 0
     },
     {
-     "claim": "Defeated the Kingpin and saved the multiverse from the collider as the new Spider-Man.",
-     "citation": "Spider-Man: Into the Spider-Verse (2018) (Wikipedia: Miles Morales)",
-     "depiction": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
+     "claim": "Co-founded the Champions and reversed Kamala Khan's and Viv Vision's deaths with a cosmic do-over.",
+     "citation": "Champions (2019) (Wikipedia: Miles Morales)",
+     "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
      "source": 0
     },
     {
@@ -837,14 +821,6 @@
      "citation": "See source",
      "note": "First encounter, Ultimate Comics: Spider-Man (Wikipedia: Miles Morales)",
      "depiction": "Marvel Comics: Ultimate Fallout #4 (2011) onward on Earth-1610, Earth-616 after Secret Wars (2015), Miles Morales: Spider-Man (2018-2025)",
-     "source": 0
-    },
-    {
-     "opponent": "Kingpin",
-     "result": "win",
-     "citation": "See source",
-     "note": "Into the Spider-Verse (2018)",
-     "depiction": "Spider-Man: Into the Spider-Verse (2018) and Across the Spider-Verse (2023)",
      "source": 0
     }
    ],

@@ -169,7 +169,7 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `94,97,85,58,96,86,88,86
 | Accuracy | 86 | Web-shooters and venom strikes at short range. | https://en.wikipedia.org/wiki/Miles_Morales |
 | Reflexes | 96 | Spider-sense, weaker than Peter's. | https://en.wikipedia.org/wiki/Miles_Morales |
 | Game IQ | 82 | Smart student who plans with the Champions. | https://en.wikipedia.org/wiki/Miles_Morales |
-| Clutch | 84 | Saved the multiverse in Into the Spider-Verse. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Clutch | 84 | Fought on through Secret Wars and Blood Hunt. | https://en.wikipedia.org/wiki/Miles_Morales |
 | Leadership | 70 | Co-founded the Champions. | https://en.wikipedia.org/wiki/Miles_Morales |
 
 **King in Black** (Venom form, King in Black #5 2021 onward): `ldr +12, iq +5, end +3`. He rules the symbiote hive and pilots avatars through it (Leadership, Game IQ), and returns from death through his bond with the hive (Endurance). Sources: https://en.wikipedia.org/wiki/King_in_Black, https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616).
