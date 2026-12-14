@@ -577,10 +577,14 @@ const server=http.createServer((req,res)=>{
   // The Dealt Hand choices each expose origin info without selecting a card.
   await page.locator('button[data-act="mode"][data-mode="deal"]').click();
   await page.locator('button[data-act="c-start"]').click();
-  await page.locator('.hand-option').first().waitFor();
-  assert.equal(await page.locator('.hand-option [data-act="hand-info"]').count(),3,'Missing a Dealt Hand information icon');
+  // The hand opens in the hero-select lobby: a tap previews a card and its origin info, without choosing it.
+  await page.locator('.deal-lobby .deal-grid .cand').first().waitFor();
+  assert.equal(await page.locator('.deal-lobby .deal-grid .cand').count(),3,'Dealt Hand should show three cards');
   const selectedBefore=await page.evaluate(()=>S.champ.handSel);
-  await page.locator('.hand-option [data-act="hand-info"]').first().click();
+  await page.locator('.deal-lobby .deal-grid .cand').first().click();
+  await page.locator('.deal-lobby .hero-preview [data-act="hand-info"]').waitFor();
+  assert.equal(await page.evaluate(()=>S.champ.handSel),selectedBefore,'Previewing a card chose it');
+  await page.locator('.deal-lobby .hero-preview [data-act="hand-info"]').click();
   await page.locator('.modal [data-act="hand-info-close"]').first().waitFor();
   assert.equal(await page.evaluate(()=>S.champ.handSel),selectedBefore,'Opening Info selected the hand card');
   await page.locator('.modal [data-act="hand-info-close"]').first().click();
@@ -594,7 +598,7 @@ const server=http.createServer((req,res)=>{
       const thor=getCands('mashup').find(c=>c.pool==='mcu'&&c.n==='Thor');
       const slot=SPORTS[c.sport].pos.find(p=>!p.coach).id;
       c.roster={[slot]:thor};
-      if(mode==='deal')c.handSel=c.hand[0].id;
+      if(mode==='deal'){c.handSel=c.hand[0].id;dealLobbyClosed=true;}
       render();return slot;
     },mode);
     const node=page.locator('.field-wrap .variant-ready[data-slot="'+slot+'"]');
