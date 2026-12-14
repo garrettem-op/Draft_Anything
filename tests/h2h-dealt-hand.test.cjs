@@ -47,5 +47,5 @@ test('Head-to-Head requires valid selected card in both client and lease-guarded
  assert.match(html,/case 'h-hand-reselect':/);
  assert.match(html,/makePick\(slot,h\.handPick,false,k\)/);
  assert.match(html,/h2hDealtHand\(d,k\)\.some\(c=>c\.id===t\.dataset\.cid\)/);
- assert.match(html,/renderH2HHandPopup\(d,me,k\)/);
+ assert.match(html,/renderH2HHandPopup\(d,me,k[,)]/);
 });

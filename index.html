@@ -1315,6 +1315,29 @@ canvas.lobby-lineup.strip { display: none; }
 .lobby-team .lobby-slots { flex: 0 1 auto; }
 .lobby-team.live .lobby-hex { width: 44px; height: 49px; } .lobby-team.live .lobby-hex .lobby-fig, .lobby-team.live .lobby-hex > i { width: 39px; height: 44px; font-size: 13px; } .lobby-team.live .lobby-hex .lobby-fig .hero-fig { width: 38px; height: 38px; } .lobby-team.live .lobby-slot { padding: 2px 8px; }
 .lobby-team.live .lobby-slots { gap: 3px; }
+.lobby-slot.target { border-color: var(--accent); background: rgba(242,200,30,.10); box-shadow: 0 0 12px rgba(242,200,30,.35); }
+.lobby-slot.target .lobby-who b { color: var(--accent-strong); }
+.deal-lobby .lobby-team.mine .lobby-slot[disabled] { opacity: 1; }
+.deal-lobby .hero-preview-actions { flex: 0 1 170px; min-width: 0; } .deal-lobby .hero-preview-actions .note { white-space: normal; color: var(--accent-strong); font-weight: 700; }
+/* A dealt hand inside the lobby: three big tiles instead of the full roster grid. */
+.picker.lobby .picker-list-shell .plist.hero-grid.deal-grid { grid-template-columns: repeat(3, minmax(0, 200px)); justify-content: center; gap: 14px; padding: 18px 12px; }
+.picker.lobby .hero-grid.deal-grid .cand { min-height: 0; gap: 6px; padding: 10px 6px; border: 1px solid var(--line); border-radius: 14px; background: rgba(27,32,70,.6); }
+.picker.lobby .hero-grid.deal-grid .cand .av { width: 112px; height: 124px; }
+.picker.lobby .hero-grid.deal-grid .cand .av .hero-fig { width: 104px; height: 104px; }
+.picker.lobby .hero-grid.deal-grid .cand .who b { font-size: 14px; white-space: normal; color: var(--ink); }
+.picker.lobby .hero-grid.deal-grid .cand .meta { font-size: 11px; color: var(--muted); white-space: normal; }
+.picker.lobby .hero-grid.deal-grid .cand.sel { border-color: var(--accent); box-shadow: 0 0 16px rgba(242,200,30,.3); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen { opacity: 1; border-color: var(--accent); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen .av { background: linear-gradient(#fff, var(--accent)); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen .meta { color: var(--accent-strong); font-weight: 700; }
+/* Head-to-Head's pick clock at the top of the lobby. */
+.picker.lobby .lobby-main > .clock { margin: 0; border-radius: 0; border: 0; border-bottom: 1px solid var(--line); background: rgba(11,12,28,.6); color: var(--ink); }
+@media (max-width: 760px) {
+  .picker.lobby .picker-list-shell .plist.hero-grid.deal-grid { gap: 6px; padding: 8px 4px; }
+  .picker.lobby .hero-grid.deal-grid .cand .av { width: 76px; height: 84px; }
+  .picker.lobby .hero-grid.deal-grid .cand .av .hero-fig { width: 70px; height: 70px; }
+  .picker.lobby .hero-grid.deal-grid .cand .who b { font-size: 12px; }
+}
 @media (max-width: 899px) {
   /* Phone: the teams become two rows of portraits across the top. */
   .picker.open.lobby, .picker.open.lobby:not(:has(.lobby-team.theirs)) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); gap: 6px; padding: max(8px, env(safe-area-inset-top)) 8px max(6px, env(safe-area-inset-bottom)); }
@@ -1525,7 +1548,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/effects.js?v=20261211c"></script>
 <script src="battle-viewer/viewer.js?v=20261212-terrains"></script>
 <script src="battle-viewer/record.js?v=20261212-terrains"></script>
-<script src="battle-viewer/lobby.js?v=20261211-live"></script>
+<script src="battle-viewer/lobby.js?v=20261214-all-modes"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js?v=20261214-tiers"></script>
@@ -5071,6 +5094,7 @@ function placeFromHand(slot, cid) {
   c.roster[slot] = cand;
   c.hand = [];
   c.pickIdx++;
+  dealLobbyClosed = false; // the next hand opens in the hero-select screen
   advanceDraft();
 }
 // Random-roster rival: a random available candidate in a random open spot.
@@ -5174,12 +5198,55 @@ function handPanelHTML() {
 
 
 /* A new hand opens as a three-card dialog; position placement stays on the field. */
+// A dealt hand in the Campaign's hero-select lobby: your team down one side, a rival down the other,
+// the dealt cards as the grid, a large preview and Lock in. Once a card is locked in, the open spots in
+// your team column are where it goes. o: {sport, roster, name, theirs, theirName, cards, chosen, pickAct,
+// infoAct, eyebrow, actions, key, headExtra, round}.
+function dealLobbyHTML(o) {
+  const chosen = o.chosen ? o.cards.find(x => x.id === o.chosen) : null;
+  const preview = chosen
+    ? DA_HERO_LOBBY.previewHTML({ pickAct: o.pickAct, slot: 'deal-placing', current: chosen, readOnly: true, label: 'Locked in', note: 'Tap an open spot in your team to place them' })
+    : DA_HERO_LOBBY.previewHTML({ pickAct: o.pickAct, infoAct: o.infoAct, slot: 'deal:' + o.round, current: null });
+  const grid = o.cards.map(x => {
+    const pool = getPool(x.pool), origin = pool ? pool.short || pool.name : '';
+    return `<button class="cand ${chosen && chosen.id === x.id ? 'chosen' : ''}" data-act="${esc(o.pickAct)}" data-cid="${esc(x.id)}" ${chosen ? 'disabled' : ''}>${avatar(x)}<span class="who"><b>${esc(x.n)}</b><small>${esc(x.t)}</small></span><span class="meta">${chosen && chosen.id === x.id ? 'Locked in' : esc(origin)}</span></button>`;
+  }).join('');
+  return `<div class="panel picker open lobby deal-lobby" role="dialog" aria-modal="true" aria-label="Choose a character from your three-card hand">
+    ${lobbyTeamHTML(o.sport, o.roster, { name: o.name, key: o.key, placing: !!chosen, readOnly: !chosen })}
+    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><div class="eyebrow">${esc(o.eyebrow)}</div><h3 class="h">${chosen ? 'Place ' + esc(chosen.n) : 'Choose your character'}</h3></div>
+      <div class="row" style="flex-wrap:nowrap">${o.actions || ''}</div></div></div>
+      ${preview}
+      <div class="picker-list-shell"><div class="plist hero-grid deal-grid">${grid}</div></div></div>
+    ${o.theirs ? lobbyTeamHTML(o.sport, o.theirs, { theirs: true, name: o.theirName, key: o.key }) : ''}
+  </div>`;
+}
+// The rival shown opposite you in a Dealt Hand draft: whoever picked just before you (or picks next).
+function dealRival(c) {
+  if (!Array.isArray(c.queue) || !Array.isArray(c.ai)) return null;
+  for (let j = c.pickIdx - 1; j >= 0; j--) if (c.queue[j] !== 0) return c.queue[j] - 1;
+  for (let j = c.pickIdx + 1; j < c.queue.length; j++) if (c.queue[j] !== 0) return c.queue[j] - 1;
+  return null;
+}
+let dealLobbyClosed = false; // the player closed the Dealt Hand lobby to use the field (until the next hand)
 function renderDealPopup() {
   const c = S.champ;
-  if (!handMode() || c.stage !== 'draft' || c.handSel || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
+  if (!handMode() || c.stage !== 'draft' || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
       rosterFull(c.sport, c.roster)) return '';
   const sp = SPORTS[c.sport];
   const filled = sp.pos.filter(p => c.roster[p.id]).length;
+  if (window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready()) {
+    handDealPending = false;
+    if (dealLobbyClosed) return '';
+    const rival = dealRival(c);
+    return dealLobbyHTML({ sport: c.sport, roster: c.roster, name: c.teamName || suggestedTeamName(c.poolId), key: 'deal',
+      theirs: rival != null ? c.ai[rival] : null, theirName: rival != null ? 'Rival ' + (rival + 1) : '',
+      cards: c.hand, chosen: c.handSel, pickAct: 'hand-pick', infoAct: 'hand-info', round: c.pickIdx,
+      eyebrow: `Dealt Hand · Round ${filled + 1} of ${sp.pos.length}`,
+      actions: (c.handSel ? '<button class="btn small" data-act="hand-reselect">Change character</button>'
+        : `<button type="button" class="btn small" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough other cards left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button>`)
+        + '<button type="button" class="btn small" data-act="hand-lobby-close" aria-label="Close to see the field">Field</button>' });
+  }
+  if (c.handSel) return '';
   const animateDeal = handDealPending;
   handDealPending = false;
   return `<div class="modal-back deal-popup-back">
@@ -5212,7 +5279,7 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
     const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
     if (o.theirs && !o.act) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
     if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
-    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''} ${o.placing && !c ? 'target' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c || o.placing && c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
   }).join('');
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
@@ -5231,15 +5298,15 @@ function pickerHTML(o) {
   const sp = SPORTS[o.sportKey];
   if (!o.sel) return '';
   const pos = sp.pos.find(p => p.id === o.sel);
-  // Head-to-Head keeps the sheet (its pick clock must stay in view); everywhere else this is the full-screen lobby.
-  return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName, key: 'champ' }) : ''}
-    <div class="lobby-main"><div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
+  // Every draft uses the full-screen hero-select lobby (Head-to-Head shows its pick clock inside it).
+  return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName, key: o.key || 'champ' }) : ''}
+    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly})}
     <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${(o.cands || draftCands(o.poolId)).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
     <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div></div>
-    ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName, key: 'champ' }) : ''}`;
+    ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName, key: o.key || 'champ' }) : ''}`;
 }
 function plistHTML(o) {
   const sp = SPORTS[o.sportKey], pos = sp.pos.find(p => p.id === o.sel);
@@ -5270,13 +5337,13 @@ function renderChampDraft() {
   const panel = handMode() ? `<div class="panel deal-placement-panel">
     <div class="eyebrow">Dealt Hand · Round ${filled + 1} of ${sp.pos.length}</div>
     <h3 class="h">${selectedHandCharacter ? 'Place ' + esc(selectedHandCharacter.n) : full ? 'Roster complete' : 'Choose your card'}</h3>
-    <p class="note">${selectedHandCharacter ? 'Tap any open position on the field. Your pick is only final once placed.' : full ? 'Ready to simulate your championship.' : 'Your three cards are ready in the selection popup.'}</p>
-    ${selectedHandCharacter ? '<button class="btn" data-act="hand-reselect">Change character</button>' : ''}
+    <p class="note">${selectedHandCharacter ? 'Tap any open position on the field. Your pick is only final once placed.' : full ? 'Ready to simulate your championship.' : 'Your three cards are waiting in the hero-select screen.'}</p>
+    <div class="row">${full ? '' : '<button class="btn primary" data-act="hand-lobby-open">' + (selectedHandCharacter ? 'Back to hero select' : 'Show my hand') + '</button>'}${selectedHandCharacter ? '<button class="btn" data-act="hand-reselect">Change character</button>' : ''}</div>
   </div>` : c.sel
     ? `<div class="panel picker open lobby">${pickerHTML({ lobby: true, sportKey: c.sport, poolId: c.poolId, sel: c.sel, roster: c.roster, teamName: c.teamName, taken: champTaken(), showRatings: c.showRatings, query: c.query, canRemove: !!c.roster[c.sel], closeAct: 'c-close', pickAct: 'c-pick' })}</div><div class="sheet-backdrop open" data-act="c-close"></div>`
     : `<div class="panel" style="padding:14px"><b>${full?'Roster ready':'Build your lineup on the field'}</b><p class="note" style="margin:7px 0">${filled}/${sp.pos.length} selected. Tap a field position to draft or replace; hold a filled position to drag and swap.</p>${full?'':`<button class="linkish" data-act="c-random">Fill the rest at random</button>`}</div>`;
   return `<div class="board-head"><div class="title"><span class="eyebrow">${handMode() ? 'Dealt Hand' : 'Championship · fan-cast'} · ${esc(sp.name)} · ${esc(pool ? pool.short || pool.name : '')}</span><h2 class="h">${esc(c.teamName || (handMode() ? suggestedTeamName(c.poolId) : 'Your team'))}</h2></div>
-      <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}` : ""}
+      <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}${dealLobbyClosed && !full && c.hand?.length ? `<button class="btn primary" data-act="hand-lobby-open">${selectedHandCharacter ? 'Hero select' : 'Show my hand'}</button>` : ''}` : ""}
       <button class="btn" data-act="c-setup">Change setup</button>
       ${handMode() ? `<button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Simulate championship</button>` : `<button class="btn" data-act="c-share" ${full ? '' : 'disabled'}>Share lineup</button><button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Play the season</button>`}</div>
     ${boardSurgeSlots(c).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
@@ -5675,10 +5742,18 @@ function h2hDealtHand(d,k=d.picks.length) {
   for(let i=remaining.length-1;i>0;i--){const j=Math.floor(fallbackRng()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]];}
   return current.concat(remaining.slice(0,HAND_SIZE-current.length));
 }
-function renderH2HHandPopup(d,me,k){
-  if(d.rules?.style!=='hand'||sideForPick(k,d)!==me||S.h2h.handPick)return '';
+function renderH2HHandPopup(d,me,k,clock=''){
+  if(d.rules?.style!=='hand'||sideForPick(k,d)!==me)return '';
   const cards=h2hDealtHand(d,k);
   if(!cards.length)return '';
+  if(window.DA_HERO_LOBBY&&DA_HERO_LOBBY.ready()){
+    const opp=me==='guest'?'host':'guest';
+    return dealLobbyHTML({sport:d.sport,roster:rosterOf(d,me),name:contestName(d,me),theirs:rosterOf(d,opp),theirName:contestName(d,opp),key:'h2h',
+      cards,chosen:S.h2h.handPick,pickAct:'h-hand-select',infoAct:'h-hand-info',round:k,headExtra:clock,
+      eyebrow:`Head-to-Head · Dealt Hand · Pick ${k+1}`,
+      actions:S.h2h.handPick?'<button class="btn small" data-act="h-hand-reselect">Change character</button>':''});
+  }
+  if(S.h2h.handPick)return '';
   return `<div class="modal-back deal-popup-back h2h-deal-back">
     <div class="modal board hand deal-popup" role="dialog" aria-modal="true" aria-label="Head-to-Head three-card hand">
       <div class="deal-popup-heading"><div class="eyebrow">Head-to-Head · Dealt Hand · Pick ${k+1}</div>
@@ -6013,12 +6088,15 @@ function renderRoom() {
   const handCharacter=handMode&&myTurn?h2hDealtHand(d,k).find(c=>c.id===S.h2h.handPick):null;
   if(handMode&&!handCharacter)S.h2h.handPick=null;
   const sel = handMode?null:S.h2h.sel;
-  const picker = !handMode&&sel ? `<div class="panel picker open">${pickerHTML({ sportKey: d.sport, poolId: d.poolId, cands: contestCands(d), sel, roster: myR, taken, query: S.h2h.query, title: myTurn ? 'Your pick' : 'Scouting while you wait', closeAct: forced && myTurn ? null : 'h-close', pickAct: 'h-pick', readOnly: !myTurn })}</div><div class="sheet-backdrop open" data-act="h-close"></div>` : '';
+  // The pick clock moves into the hero-select lobby while it is open, so it stays in view.
+  const lobby = !!(window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready());
+  const lobbyOpen = lobby && (!handMode ? !!sel : myTurn && h2hDealtHand(d,k).length > 0);
+  const picker = !handMode&&sel ? `<div class="panel picker open ${lobby ? 'lobby' : ''}">${pickerHTML({ lobby, key: 'h2h', cands: contestCands(d), headExtra: lobby ? clock : '', teamName: contestName(d, me || 'host'), oppRoster: lobby ? oppR : null, oppName: contestName(d, oppSide), sportKey: d.sport, poolId: d.poolId, sel, roster: myR, taken, query: S.h2h.query, title: myTurn ? 'Your pick' : 'Scouting while you wait', closeAct: forced && myTurn ? null : 'h-close', pickAct: 'h-pick', readOnly: !myTurn })}</div><div class="sheet-backdrop open" data-act="h-close"></div>` : '';
   const handBar=handMode ? `<div class="h2h-hand-selection">${handCharacter
     ? `<span><b>Selected:</b> ${esc(handCharacter.n)} · Tap an empty position to place</span><button class="btn small" data-act="h-hand-reselect">Reselect card</button>`
     : `<span>${myTurn?'Choose one of your three cards to continue':'Opponent is choosing from their hand'}</span>`}</div>` : '';
-  return head('') + clock + handBar + renderH2HCourt(d,me||'host',false,sel,myTurn?forced:null) + picker
-    + (handMode?renderH2HHandPopup(d,me,k):'');
+  return head('') + (lobbyOpen ? '' : clock) + handBar + renderH2HCourt(d,me||'host',false,sel,myTurn?forced:null) + picker
+    + (handMode?renderH2HHandPopup(d,me,k,lobbyOpen?clock:''):'');
 }
 function renderH2HCourt(d,side,powers=false,sel=null,forced=null){
   const sp=SPORTS[d.sport],opp=side==='host'?'guest':'host',showOpp=!!S.h2h.viewOpp;
@@ -6418,7 +6496,11 @@ function render() {
   const draftActive = (armySelection || itemSelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
   // The Campaign overview and its draft wear the hero-select lobby's colours across the whole page.
-  document.documentElement.classList.toggle('lobby-page', !armySelection && !itemSelection && S.mode==='champ' && S.champ.campaignMode && !S.campaign.defeat && (S.campaign.status==='setup' || S.campaign.status==='draft'));
+  // Every other draft board wears the same colours: Championship, Dealt Hand and Head-to-Head drafts.
+  const campaignLobby = S.mode==='champ' && S.champ.campaignMode && !S.campaign.defeat && (S.campaign.status==='setup' || S.campaign.status==='draft');
+  const draftBoard = (S.mode==='champ' && !S.champ.campaignMode || S.mode==='deal') && S.champ.stage==='draft'
+    || S.mode==='h2h' && S.h2h.stage==='room' && (S.h2h.contest?.status==='drafting' || S.h2h.contest?.status==='powers');
+  document.documentElement.classList.toggle('lobby-page', !armySelection && !itemSelection && (campaignLobby || draftBoard));
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
   const h2hScrollable = S.mode==='h2h' && S.h2h.stage==='room' && S.h2h.contest?.status==='drafting';
@@ -6843,6 +6925,8 @@ document.addEventListener('click', e => {
     case 'c-pool': if (c.poolId !== t.dataset.pool) { c.poolId = t.dataset.pool; resetDraft(); } S.gen.open = false; break;
     case 'c-rivals': if (c.rivals !== t.dataset.v) { c.rivals = t.dataset.v; if (c.queue) resetDraft(); } break;
     case 'hand-info': S.handInfoId = t.dataset.cid; break;
+    case 'hand-lobby-close': dealLobbyClosed = true; break;
+    case 'hand-lobby-open': dealLobbyClosed = false; break;
     case 'hand-info-close': S.handInfoId=null; break;
     case 'hand-pick': {
       // The popup chooses a character only; the player places them on the field.
@@ -6878,6 +6962,7 @@ document.addEventListener('click', e => {
       if ((S.mode==='champ'||handMode())&&c.stage==='draft'&&boardSurgeSlots(c).has(t.dataset.slot)) {c.surgeDialog=t.dataset.slot;c.sel=null;break;}
       if (handMode()) {
         const slot = t.dataset.slot;
+        if (!c.roster[slot] && !c.handSel) { dealLobbyClosed = false; break; } // an open spot with no card chosen: back to the hand
         if (c.roster[slot] || !c.handSel) break;
         placeFromHand(slot, c.handSel);
       }
