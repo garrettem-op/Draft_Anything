@@ -43,7 +43,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-12: Ghost Rider (Johnny Blaze) added (flight, magic, psychic, fire, teleport, healing, giants grants in CHARACTER_ABILITY_RECORDS_GHOST_RIDER).
 // Moved 2026-12-13: added the sourced Apocalypse giant-size transformation.
 // Moved 2026-12-14: sourced grants for the seven new fighters.
-const PINNED_INDEX_DIGEST = 'e2f5b239e65d1715576856db2fbc93d7f3ce2c79cb1d571a4db1308dc2d915a7';
+// Moved 2026-12-14: the Anime pool added (12 characters; grants in CHARACTER_ABILITY_RECORDS_ANIME).
+const PINNED_INDEX_DIGEST = '50f44f7417802df116c5ee303229bdcc1a276b8eb0a22cbbfd227bce7c73901f';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

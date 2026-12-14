@@ -67,6 +67,7 @@ const POOL_SOURCES={
  pokemon:'Pokémon games and anime',
  lotr:'J.R.R. Tolkien\'s Middle-earth writings',
  harrypotter:'Harry Potter books and films',
+ anime:'the manga and anime series the character comes from',
  nba:'NBA career',
 };
 const inScope=id=>!SCOPE_EXEMPT_POOLS.has(String(id).split(':')[0]);

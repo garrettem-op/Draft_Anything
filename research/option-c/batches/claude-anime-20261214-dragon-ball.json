@@ -1,0 +1,1447 @@
+{
+ "batchId": "Claude manual-research batch anime-20261214-dragon-ball (Anime pool: 12 characters and 12 forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia and the series wikis (Dragon Ball Wiki, One-Punch Man Wiki, Jujutsu Kaisen Wiki, Bleach Wiki, Naruto Wiki, One Piece Wiki, Assassination Classroom Wiki, Doraemon Wiki) plus Comicbook.com and Siliconera for 2022-2025 events. Each feat names its chapter or episode.",
+ "characters": [
+  {
+   "id": "anime:Goku",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; adult Goku as the roster default",
+   "summary": "Son Goku is a Saiyan raised on Earth who became the strongest martial artist in his universe. He won the 23rd World Martial Arts Tournament against Piccolo, defeated Frieza on Namek as the first Super Saiyan in a thousand years, and in Dragon Ball Super reached god forms and Ultra Instinct, eliminating Jiren in the Tournament of Power alongside Frieza. Dragon Ball Daima turned him child-sized for a trip to the Demon Realm, where he unlocked Super Saiyan 4.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Kamehameha ki wave",
+     "Spirit Bomb (Genki Dama)",
+     "Kaio-ken power multiplier",
+     "Instant Transmission teleportation",
+     "Turtle School and King Kai martial arts",
+     "Flight by ki (Bukūjutsu)",
+     "Power Pole (Nyoibō) staff fighting"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Saiyan durability that grows after every near-death recovery (zenkai)",
+     "Ki sensing to read opponents' power and position",
+     "Afterimage technique and extreme speed for evasion"
+    ]
+   },
+   "weaknesses": [
+    "Lets opponents power up and fights for the challenge, which nearly cost Earth against Cell and Frieza",
+    "The Kaio-ken and new forms strain his body",
+    "A heart virus nearly killed him before the Androids saga",
+    "Weak to Saiyan tail grabs as a child, before training it out"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Goku",
+     "supports": "Character overview, creation, Dragon Ball through Super and Daima story summary, abilities (Kamehameha, Spirit Bomb, Kaio-ken, Instant Transmission, Super Saiyan forms)."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Goku",
+     "supports": "Dragon Ball Wiki: techniques list, power section, every saga with chapter and episode references, Battle record."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Instant_Transmission",
+     "supports": "Instant Transmission: learned on Yardrat after the Namek saga, first used against the Androids; needs a ki signature to lock on."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Daima",
+     "supports": "Dragon Ball Daima: Goku is turned small by the Supreme Kai and goes to the Demon Realm; Super Saiyan 4 revealed late in the series."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Won the 23rd World Martial Arts Tournament by defeating Piccolo in the final.",
+     "citation": "Dragon Ball ch. 194 (Wikipedia: Goku, Dragon Ball section)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Frieza on Namek after becoming the first Super Saiyan in a thousand years.",
+     "citation": "Dragon Ball ch. 317-329; Dragon Ball Z ep. 95",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Instant Transmission learned from the Yardrats, used to carry Cell off Earth before Cell self-destructs.",
+     "citation": "Dragon Ball ch. 412; Dragon Ball Wiki: Instant Transmission",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 2
+    },
+    {
+     "claim": "Fought Beerus as a Super Saiyan God in Battle of Gods and was spared.",
+     "citation": "Dragon Ball Super ep. 13-14 (Dragon Ball Wiki: Goku)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    },
+    {
+     "claim": "Eliminated Jiren with Frieza in the Tournament of Power after reaching Ultra Instinct.",
+     "citation": "Dragon Ball Super ep. 129-131 (Wikipedia: Goku)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "Reached Super Saiyan 4 in the Demon Realm while child-sized.",
+     "citation": "Dragon Ball Daima ep. 18-19 (Wikipedia: Dragon Ball Daima)",
+     "depiction": "Dragon Ball Daima (2024-2025 anime)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Piccolo (Piccolo Jr.)",
+     "result": "win",
+     "citation": "See source",
+     "note": "23rd World Martial Arts Tournament final, Dragon Ball ch. 194",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "opponent": "Frieza",
+     "result": "win",
+     "citation": "See source",
+     "note": "Namek, Dragon Ball ch. 329",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "opponent": "Cell",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Cell Games: he forfeits and Gohan wins (Dragon Ball ch. 401)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    },
+    {
+     "opponent": "Beerus",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Battle of Gods: Beerus wins but spares Earth (Dragon Ball Super ep. 14)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    },
+    {
+     "opponent": "Jiren",
+     "result": "win",
+     "citation": "See source",
+     "note": "With Frieza, Tournament of Power (Dragon Ball Super ep. 131)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Goku|Great Ape",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; form: Great Ape (Saiyan tail and a full moon (Dragon Ball, Pilaf and Emperor Pilaf saga))",
+   "summary": "As a boy with his tail, Goku turned into a giant rampaging ape under the full moon, wrecked Pilaf's castle and later the tournament grounds, and killed his grandfather Gohan without knowing it. He has no control of himself in the form.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Mouth energy wave",
+     "Crushing blows and stomps from a building-sized body"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Massive body that shrugs off ordinary weapons"
+    ]
+   },
+   "weaknesses": [
+    "Cutting the tail ends the form at once",
+    "No control: attacks friends and foes alike"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Great_Ape",
+     "supports": "Dragon Ball Wiki: Great Ape transformation, tail and Blutz waves, Goku's transformations at Pilaf's castle and the 21st tournament."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Goku",
+     "supports": "Childhood transformations and the death of Grandpa Gohan."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned into a Great Ape at Pilaf's castle and destroyed it before Yamcha and Puar cut off his tail.",
+     "citation": "Dragon Ball ch. 21-23 (Dragon Ball Wiki: Great Ape)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Transformed during the 21st World Martial Arts Tournament final against Jackie Chun, who destroyed the moon to stop him.",
+     "citation": "Dragon Ball ch. 52 (Wikipedia: Goku)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "A building-sized ape that towered over Pilaf's castle and the tournament arena (Dragon Ball ch. 21-23 and ch. 52).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A building-sized ape with no self-control instead of a disciplined martial artist; it fires an energy wave from its mouth. It needs his tail and a full moon, and in the canon it is only shown when Goku is a child."
+  },
+  {
+   "id": "anime:Goku|Super Saiyan",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; form: Super Saiyan (Super Saiyan 1 to 3, first awakened against Frieza on Namek (Dragon Ball ch. 317))",
+   "summary": "Goku first became a Super Saiyan in rage at Krillin's death on Namek. The golden-haired form multiplies his power; he later mastered it, reached Super Saiyan 2 and 3 against Majin Buu, and uses the grades as steps before his god forms.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Super Saiyan Kamehameha",
+     "Dragon Fist (Super Saiyan 3)",
+     "Instant Transmission",
+     "Turtle School and King Kai martial arts"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Multiplied durability and speed"
+    ]
+   },
+   "weaknesses": [
+    "Super Saiyan 3 burns through his energy and time on Earth",
+    "The rage that triggers it can make him reckless"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan",
+     "supports": "Dragon Ball Wiki: Super Saiyan grades 1 to 3, Goku's awakening against Frieza and his Super Saiyan 3 against Majin Buu."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Goku",
+     "supports": "Story summary: Namek saga, Cell games, Majin Buu saga."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Awakened as a Super Saiyan and overwhelmed Frieza on Namek.",
+     "citation": "Dragon Ball ch. 317 (Dragon Ball Wiki: Super Saiyan)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Fought Kid Buu as a Super Saiyan 3 before finishing him with the Spirit Bomb.",
+     "citation": "Dragon Ball ch. 506-517 (Wikipedia: Goku)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Golden hair and aura and a large power multiplier; he grows more aggressive. Super Saiyan 2 adds lightning sparks and Super Saiyan 3 long hair but drains energy fast. Martial arts, flight, telepathy and Instant Transmission carry over."
+  },
+  {
+   "id": "anime:Goku|Super Saiyan 4",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; form: Super Saiyan 4 (Dragon Ball Daima (2024-2025), Demon Realm)",
+   "summary": "In Dragon Ball Daima Goku regrows his tail in the Demon Realm and reaches Super Saiyan 4 against Gomah, the first canon appearance of the form originally from GT. It combines Great Ape power with his own control.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Super Saiyan 4 Kamehameha",
+     "Turtle School and King Kai martial arts"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Great Ape power in a small, controlled body"
+    ]
+   },
+   "weaknesses": [
+    "Needs his tail; Daima explains it as a tail-dependent form"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://comicbook.com/anime/news/dragon-ball-daima-super-saiyan-4-explained",
+     "supports": "Comicbook.com: how Daima makes Super Saiyan 4 canon and ties it to Goku's tail."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Daima",
+     "supports": "Dragon Ball Daima episode summary: Goku against Gomah in the Demon Realm."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_4",
+     "supports": "Dragon Ball Wiki: Super Saiyan 4 appearance and Daima debut."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned Super Saiyan 4 in the Demon Realm and fought Gomah.",
+     "citation": "Dragon Ball Daima ep. 18-19 (Comicbook.com)",
+     "depiction": "Dragon Ball Daima (2024-2025 anime)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Red fur covers his upper body, his tail returns and his hair grows wild and black; the power of the Great Ape is held in his normal-sized body with full control. Ki, flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Goku|Super Saiyan Blue",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; form: Super Saiyan Blue (Super Saiyan God ki with Super Saiyan power (Dragon Ball Super, Resurrection 'F'))",
+   "summary": "After the Super Saiyan God ritual in Battle of Gods, Goku learned from Whis to hold god ki inside the Super Saiyan form. As Super Saiyan Blue he fought Golden Frieza, Hit, Goku Black and Jiren.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "God Kamehameha",
+     "Blue Kaio-ken",
+     "Instant Transmission Kamehameha",
+     "Turtle School and King Kai martial arts"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Divine ki that lesser fighters cannot sense"
+    ]
+   },
+   "weaknesses": [
+    "Drains stamina fast at first, which let Frieza's soldier shoot him on Earth (Resurrection 'F')",
+    "Kaio-ken stacking injures him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue",
+     "supports": "Dragon Ball Wiki: Super Saiyan Blue (Super Saiyan God Super Saiyan), first use against Golden Frieza, Blue Kaio-ken against Hit."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Goku",
+     "supports": "Story summary for Dragon Ball Super."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Golden Frieza as Super Saiyan Blue and recovered after Frieza destroyed Earth when Whis rewound time.",
+     "citation": "Dragon Ball Super ep. 24-27 (Dragon Ball Wiki: Super Saiyan Blue)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "Used Blue Kaio-ken to break Hit's Time-Skip in the Universe 6 tournament.",
+     "citation": "Dragon Ball Super ep. 39 (Dragon Ball Wiki: Super Saiyan Blue)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Blue hair and aura from god ki, calmer control and a large increase over Super Saiyan; the Kaio-ken can stack on it at great strain. Ki, flight, telepathy and Instant Transmission carry over."
+  },
+  {
+   "id": "anime:Goku|Ultra Instinct",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daima; form: Ultra Instinct (Tournament of Power (Dragon Ball Super ep. 109-131; manga ch. 39-41))",
+   "summary": "Ultra Instinct is the angels' technique where the body moves and fights without conscious thought. Goku first touched it against Jiren in the Tournament of Power and, with silver hair, mastered it long enough to push Jiren to the edge.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Autonomous dodging and counters",
+     "Silver Dragon Flash (manga)",
+     "Kamehameha"
+    ],
+    "range": "melee / ranged / planetary-scale ki blasts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Body evades attacks by instinct before he thinks"
+    ]
+   },
+   "weaknesses": [
+    "He cannot hold the mastered form for long and collapses afterwards",
+    "Emotion and fatigue break it"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Instant Transmission to anyone whose ki he can sense"
+   ],
+   "limitations": [
+    "Must sense a target's ki to lock on with Instant Transmission",
+    "Senzu beans, not his own power, heal him"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Ultra_Instinct",
+     "supports": "Dragon Ball Wiki: Ultra Instinct Sign and Mastered Ultra Instinct, Tournament of Power, manga Moro arc."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Goku",
+     "supports": "Tournament of Power summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Reached Mastered Ultra Instinct and overwhelmed Jiren before the form wore off.",
+     "citation": "Dragon Ball Super ep. 129-130 (Dragon Ball Wiki: Ultra Instinct)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "In the manga Moro arc, finished Moro with Ultra Instinct.",
+     "citation": "Dragon Ball Super manga ch. 64-66 (Dragon Ball Wiki: Ultra Instinct)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is a non-Toriyama continuation contradicted by Super and Daima; its feats are not counted.",
+    "Exact power scaling between Super manga and anime differs; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Silver hair and eyes; his body dodges and counters on its own, which turns him from a power fighter into a perfect defender and counter-puncher. Ki, flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Frieza",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super Hero era; his final form is the roster default",
+   "summary": "Frieza is the tyrant emperor of the Planet Trade Organization who destroyed Planet Vegeta and the Saiyans. On Namek he fought Goku in his final form, lost, and was later revived in Resurrection 'F' with a golden form. He joined Universe 7 in the Tournament of Power and in the Granolah arc returned with Black Frieza to defeat Goku and Vegeta in one blow.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Death Beam fingertip ray",
+     "Death Ball planet-destroying sphere",
+     "Telekinesis",
+     "Destructo-disc (Death Saucer)",
+     "Tail strikes"
+    ],
+    "range": "melee / ranged / planet-destroying"
+   },
+   "defense": {
+    "mechanisms": [
+     "Can survive in space",
+     "Durability that survived the explosion of Namek"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance: he toys with foes, which cost him on Namek and on Earth",
+    "Low stamina in his golden form before training",
+    "He had never trained before Resurrection 'F'"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Travel through space unaided"
+   ],
+   "limitations": [
+    "Needed a medical rebuild (Mecha Frieza) after Namek"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Frieza",
+     "supports": "Wikipedia: creation, role in Dragon Ball Z and Super, forms, the destruction of Planet Vegeta."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Frieza",
+     "supports": "Dragon Ball Wiki: powers (telekinesis, Death Beam, Death Ball, space survival), forms, battles with chapter and episode references."
+    },
+    {
+     "url": "https://comicbook.com/anime/news/dragon-ball-super-chapter-87-spoilers-black-frieza-explained",
+     "supports": "Dragon Ball Super ch. 87: Black Frieza defeats Goku and Vegeta in one blow."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed Planet Vegeta, wiping out the Saiyans.",
+     "citation": "Dragon Ball ch. 307-308; Bardock flashback (Wikipedia: Frieza)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Destroyed Namek's core with a Death Ball and survived the planet's explosion.",
+     "citation": "Dragon Ball ch. 320-329 (Dragon Ball Wiki: Frieza)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    },
+    {
+     "claim": "Teamed with Goku to eliminate Jiren in the Tournament of Power.",
+     "citation": "Dragon Ball Super ep. 131 (Wikipedia: Frieza)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Namek, Dragon Ball ch. 329",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "opponent": "Future Trunks",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Cut down on Earth as Mecha Frieza (Dragon Ball ch. 331)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "opponent": "Goku and Vegeta",
+     "result": "win",
+     "citation": "See source",
+     "note": "As Black Frieza, one blow each (Dragon Ball Super ch. 87)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers in every battle on Namek and Earth, and he crossed space under his own power (Dragon Ball Wiki: Frieza, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Uses telekinesis to hurl Goku and lift and throw boulders on Namek, listed as one of his powers (Dragon Ball ch. 320-325; Dragon Ball Wiki: Frieza).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His earlier suppression forms (first to third) and the Mecha Frieza rebuild are not cataloged; they are weaker states shown once each."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Frieza|Golden Frieza",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super Hero era; form: Golden Frieza (Resurrection 'F' (2015) after four months of training)",
+   "summary": "Revived by his army, Frieza trained for the first time and unlocked a golden form to take revenge on Goku. He destroyed Earth when he lost, and Whis rewound time.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Golden Death Beam",
+     "Death Ball",
+     "Telekinesis"
+    ],
+    "range": "melee / ranged / planet-destroying"
+   },
+   "defense": {
+    "mechanisms": [
+     "Golden durability"
+    ]
+   },
+   "weaknesses": [
+    "Early on the form drained his stamina"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Travel through space unaided"
+   ],
+   "limitations": [
+    "Needed a medical rebuild (Mecha Frieza) after Namek"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Golden_Frieza",
+     "supports": "Dragon Ball Wiki: Golden Frieza, Resurrection 'F', Tournament of Power."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frieza",
+     "supports": "Resurrection 'F' summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered Goku as Golden Frieza, then destroyed Earth after Vegeta and Goku beat him.",
+     "citation": "Resurrection 'F' (Dragon Ball Super ep. 24-27)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers in every battle on Namek and Earth, and he crossed space under his own power (Dragon Ball Wiki: Frieza, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Uses telekinesis to hurl Goku and lift and throw boulders on Namek, listed as one of his powers (Dragon Ball ch. 320-325; Dragon Ball Wiki: Frieza).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His earlier suppression forms (first to third) and the Mecha Frieza rebuild are not cataloged; they are weaker states shown once each."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A golden body with a large power increase; at first he tires fast, a weakness he later trained out. Flight, telekinesis and ki attacks carry over."
+  },
+  {
+   "id": "anime:Frieza|Black Frieza",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super Hero era; form: Black Frieza (Ten years of training in the Hyperbolic Time Chamber (Dragon Ball Super manga ch. 87))",
+   "summary": "After about ten years of training in a Hyperbolic Time Chamber, Frieza returned in the Granolah arc in a black form and knocked out Ultra Ego Vegeta and True Ultra Instinct Goku with one blow each, then Gas.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Black Death Beam",
+     "Telekinesis"
+    ],
+    "range": "melee / ranged / planet-destroying"
+   },
+   "defense": {
+    "mechanisms": [
+     "Black Frieza durability"
+    ]
+   },
+   "weaknesses": [
+    "Shown in only a few chapters"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki",
+    "Travel through space unaided"
+   ],
+   "limitations": [
+    "Needed a medical rebuild (Mecha Frieza) after Namek"
+   ],
+   "sources": [
+    {
+     "url": "https://comicbook.com/anime/news/dragon-ball-super-chapter-87-spoilers-black-frieza-explained",
+     "supports": "Comicbook.com on Dragon Ball Super ch. 87: Black Frieza ends Gas and defeats Goku and Vegeta."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Black_Frieza",
+     "supports": "Dragon Ball Wiki: Black Frieza appearance and training."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Ended Gas and knocked out Goku and Vegeta with one blow each.",
+     "citation": "Dragon Ball Super manga ch. 87 (Comicbook.com)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers in every battle on Namek and Earth, and he crossed space under his own power (Dragon Ball Wiki: Frieza, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Uses telekinesis to hurl Goku and lift and throw boulders on Namek, listed as one of his powers (Dragon Ball ch. 320-325; Dragon Ball Wiki: Frieza).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His earlier suppression forms (first to third) and the Mecha Frieza rebuild are not cataloged; they are weaker states shown once each."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A black body and the largest jump of his forms, beyond Goku and Vegeta at the time. Flight, telekinesis and ki attacks carry over."
+  },
+  {
+   "id": "anime:Piccolo",
+   "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+   "summary": "Piccolo is the reincarnation of the Demon King Piccolo, a Namekian who began as Goku's enemy, lost to him in the 23rd World Martial Arts Tournament and became Gohan's teacher and a Z Fighter. He merged with Nail and Kami, guarded Earth through the Cell and Buu sagas, and in Super Hero awakened Orange Piccolo.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "psychic",
+     "magic"
+    ],
+    "techniques": [
+     "Special Beam Cannon (Makankōsappō)",
+     "Hellzone Grenade",
+     "Masenko and ki blasts",
+     "Namekian limb regeneration",
+     "Giant Form (Great Namekian)",
+     "Magic Materialization of clothes and weights",
+     "Telepathy"
+    ],
+    "range": "melee / ranged / piercing beams"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regrows lost limbs",
+     "Strategic caution and keen hearing"
+    ]
+   },
+   "weaknesses": [
+    "Loud high-pitched sounds hurt his sensitive ears",
+    "Regeneration uses up his energy",
+    "Bound to Kami's life until the Dragon Balls were made separate"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki"
+   ],
+   "limitations": [
+    "Regenerating a limb costs stamina"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Piccolo_(Dragon_Ball)",
+     "supports": "Wikipedia: origin as Piccolo Jr., mentor to Gohan, fusions with Nail and Kami, Super Hero."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Piccolo",
+     "supports": "Dragon Ball Wiki: techniques (Special Beam Cannon, Hellzone Grenade, regeneration, Giant Form, Magic Materialization, telepathy), battles with chapter references."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Super_Hero",
+     "supports": "Super Hero (2022): Piccolo's power-up from Shenron, Orange Piccolo against Cell Max."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Grew into a giant and fought Goku in the 23rd World Martial Arts Tournament final.",
+     "citation": "Dragon Ball ch. 186-194 (Dragon Ball Wiki: Piccolo)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    },
+    {
+     "claim": "Killed Raditz with the Special Beam Cannon while Goku held him.",
+     "citation": "Dragon Ball ch. 213 (Wikipedia: Piccolo)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Regrew his arm after Nappa and Frieza's attacks.",
+     "citation": "Dragon Ball ch. 220 and ch. 297 (Dragon Ball Wiki: Piccolo)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku",
+     "result": "loss",
+     "citation": "See source",
+     "note": "23rd World Martial Arts Tournament final (Dragon Ball ch. 194)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    },
+    {
+     "opponent": "Raditz",
+     "result": "win",
+     "citation": "See source",
+     "note": "With Goku (Dragon Ball ch. 213)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "opponent": "Android 17",
+     "result": "mixed",
+     "citation": "See source",
+     "note": "Fought him evenly after merging with Kami until Cell interrupted (Dragon Ball ch. 375-377)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, and he taught Gohan to fly (Dragon Ball Wiki: Piccolo, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Uses Magic Materialization to create clothes, weighted training gear and Gohan's first gi out of nothing (Dragon Ball ch. 205-207; Dragon Ball Wiki: Piccolo).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Speaks telepathically to Gohan and others and read Kami's and Goku's plans by telepathy (Dragon Ball Wiki: Piccolo, Telepathy).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Namekian regeneration lets him regrow lost arms, as he did after Nappa's attack and against Frieza (Dragon Ball ch. 220, ch. 297).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "His Giant Form makes him tower over the arena against Goku in the 23rd tournament (Dragon Ball ch. 186-188).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT is outside the counted continuity."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Piccolo|Orange Piccolo",
+   "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022); form: Orange Piccolo (Dragon Ball Super: Super Hero (2022), awakened by Shenron's wish)",
+   "summary": "Piccolo had Shenron unlock his latent power, awakening Orange Piccolo, a form whose giant version fought Cell Max until Gohan finished it.",
+   "offense": {
+    "domains": [
+     "energy",
+     "magic",
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Special Beam Cannon",
+     "Orange giant form",
+     "Regeneration"
+    ],
+    "range": "melee / ranged / piercing beams"
+   },
+   "defense": {
+    "mechanisms": [
+     "Greater durability"
+    ]
+   },
+   "weaknesses": [
+    "Was overpowered by Cell Max until Gohan arrived"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight by ki"
+   ],
+   "limitations": [
+    "Regenerating a limb costs stamina"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Orange_Piccolo",
+     "supports": "Dragon Ball Wiki: Orange Piccolo and Orange giant form against Cell Max."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Super_Hero",
+     "supports": "Super Hero plot summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "As giant Orange Piccolo, held Cell Max down so Gohan could finish it.",
+     "citation": "Dragon Ball Super: Super Hero (Wikipedia plot)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, and he taught Gohan to fly (Dragon Ball Wiki: Piccolo, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Uses Magic Materialization to create clothes, weighted training gear and Gohan's first gi out of nothing (Dragon Ball ch. 205-207; Dragon Ball Wiki: Piccolo).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Speaks telepathically to Gohan and others and read Kami's and Goku's plans by telepathy (Dragon Ball Wiki: Piccolo, Telepathy).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Namekian regeneration lets him regrow lost arms, as he did after Nappa's attack and against Frieza (Dragon Ball ch. 220, ch. 297).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "His Giant Form makes him tower over the arena against Goku in the 23rd tournament (Dragon Ball ch. 186-188).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT is outside the counted continuity."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Orange skin, more muscle and a power boost; his giant form grows huge. Regeneration, flight, telepathy and his techniques carry over."
+  },
+  {
+   "id": "anime:Hit",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Super, Universe 6 vs 7 tournament, the hit on Goku and the Tournament of Power (anime and manga)",
+   "summary": "Hit is Universe 6's legendary assassin, said to have a thousand years of experience. In the Universe 6 vs Universe 7 tournament he beat Frieza and Vegeta using Time-Skip, and he later took a contract to kill Goku. In the Tournament of Power he fought Jiren to buy time.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "reality"
+    ],
+    "techniques": [
+     "Time-Skip: stops time for a fraction of a second",
+     "Time Cage: traps a foe in a pocket dimension",
+     "Pressure-point strikes that stop the heart",
+     "Invisible strikes"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Shifts his body into another dimension to let blows pass",
+     "Adapts and extends his Time-Skip during a fight"
+    ]
+   },
+   "weaknesses": [
+    "Time-Skip lasts well under a second at first",
+    "Goku learned to read and break it with Kaio-ken",
+    "Jiren overpowered him in the Tournament of Power"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Takes contracts for money and keeps to his code"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Hit",
+     "supports": "Dragon Ball Wiki: Hit, Time-Skip, Time Cage, battles with Frieza, Vegeta, Goku and Jiren with episode references."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Time-Skip",
+     "supports": "Dragon Ball Wiki: how Time-Skip works and its 0.1 to 0.5 second limit."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+     "supports": "Wikipedia: Hit entry (Universe 6 assassin)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Frieza and Vegeta in the Universe 6 vs 7 tournament.",
+     "citation": "Dragon Ball Super ep. 37-38 (Dragon Ball Wiki: Hit)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Goku with a pressure-point strike on a contract before Goku restarted his own heart.",
+     "citation": "Dragon Ball Super ep. 71-72 (Dragon Ball Wiki: Hit)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Frieza",
+     "result": "win",
+     "citation": "See source",
+     "note": "Universe 6 vs 7 tournament (Dragon Ball Super ep. 37)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "opponent": "Vegeta",
+     "result": "win",
+     "citation": "See source",
+     "note": "Universe 6 vs 7 tournament (Dragon Ball Super ep. 38)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "opponent": "Jiren",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Tournament of Power (Dragon Ball Super ep. 114)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies to meet Goku and fights in the air during their contract duel (Dragon Ball Super ep. 72; Dragon Ball Wiki: Hit, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "A legendary assassin who strikes unseen: his invisible blows and hidden approach let him kill Goku on contract (Dragon Ball Super ep. 71-72).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His home planet and exact age are never confirmed in the canon read."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Shenron",
+   "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+   "summary": "Shenron is the Eternal Dragon summoned when the seven Dragon Balls made by Kami (later Dende) are gathered. He grants wishes within his creator's power: he revived Goku and the fighters killed by the Saiyans and Cell and gave Piccolo his Super Hero power-up. He has no interest in fighting and vanishes once the wish is granted.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Wish granting",
+     "Resurrection of the dead"
+    ],
+    "range": "none (does not fight)"
+   },
+   "defense": {
+    "mechanisms": [
+     "Disappears and turns back into the Dragon Balls after the wish"
+    ]
+   },
+   "weaknesses": [
+    "Cannot grant a wish beyond the power of his creator",
+    "Dies if his creator dies",
+    "Cannot revive someone a second time (until Dende's upgrade)"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flies as he is summoned and disperses"
+   ],
+   "limitations": [
+    "Exists only while summoned"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Shenron",
+     "supports": "Dragon Ball Wiki: Shenron, his wishes, limits and creators."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+     "supports": "Wikipedia: Shenron entry in the list of Dragon Ball characters."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brought Goku back to life after the Raditz fight.",
+     "citation": "Dragon Ball ch. 216-217 (Dragon Ball Wiki: Shenron)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Revived everyone Cell killed after the Cell Games.",
+     "citation": "Dragon Ball ch. 418 (Dragon Ball Wiki: Shenron)",
+     "depiction": "Dragon Ball (manga 1984-1995) and its anime adaptations Dragon Ball and Dragon Ball Z",
+     "source": 0
+    },
+    {
+     "claim": "Unlocked Piccolo's latent power in Super Hero.",
+     "citation": "Dragon Ball Super: Super Hero (Dragon Ball Wiki: Shenron)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "A serpentine dragon who rises into the sky when summoned and coils in the air above the Dragon Balls (Dragon Ball Wiki: Shenron).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A magical wish-granting dragon created by Kami's Dragon Balls, who restores life and grants wishes by magic (Dragon Ball Wiki: Shenron).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Restores the dead to life and health, as he did for Goku and for everyone Cell killed (Dragon Ball ch. 216-217, ch. 418).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "An enormous serpent dragon who fills the sky above Goku and his friends (Dragon Ball Wiki: Shenron, Appearance).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "He never fights, so no combat results exist."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  }
+ ]
+}

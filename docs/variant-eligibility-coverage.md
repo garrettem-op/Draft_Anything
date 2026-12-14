@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 286 |
-| Forms with at least one reviewed decision | 128 |
-| Reviewed form decisions | 322 |
+| Catalog forms | 298 |
+| Forms with at least one reviewed decision | 140 |
+| Reviewed form decisions | 392 |
 | Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -37,6 +37,18 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
+| anime:Frieza → Golden Frieza | flight, psychic | red, kids, mortal |
+| anime:Goku → Great Ape | giants, kids | flight, psychic, teleport, red, mortal |
+| anime:Goku → Super Saiyan | flight, psychic, teleport | red, kids, mortal |
+| anime:Goku → Super Saiyan 4 | flight, psychic, teleport, red | kids, mortal |
+| anime:Goku → Super Saiyan Blue | flight, psychic, teleport | red, kids, mortal |
+| anime:Goku → Ultra Instinct | flight, psychic, teleport | red, kids, mortal |
+| anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
+| anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
+| anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
+| anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
+| anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |
 | dc:Batman → Hellbat Armor Batman | tech | — |

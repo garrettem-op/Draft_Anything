@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "e2f5b239e65d1715576856db2fbc93d7f3ce2c79cb1d571a4db1308dc2d915a7",
- "grants": 1428,
+ "indexDigest": "50f44f7417802df116c5ee303229bdcc1a276b8eb0a22cbbfd227bce7c73901f",
+ "grants": 1460,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1005,
+  "credible": 1037,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 192,
+  "review": 224,
   "automated": 949,
   "none": 263
  },
@@ -98,6 +98,14 @@
    "investigate": 0,
    "unsourced": 0
   },
+  "anime": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 32,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
+  },
   "actionmovies": {
    "owner-ruling": 0,
    "corroborated": 0,
@@ -111,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 137,
+   "credible": 146,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -119,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 148,
+   "credible": 151,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -127,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 98,
+   "credible": 102,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -135,7 +143,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 24,
+   "credible": 25,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -143,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 79,
+   "credible": 80,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -167,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 72,
+   "credible": 73,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -175,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 82,
+   "credible": 84,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -183,7 +191,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 112,
+   "credible": 116,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -191,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 57,
+   "credible": 61,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -199,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 46,
+   "credible": 49,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -208,15 +216,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 739,
+  "credible": 771,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 215,
-  "community\t*.fandom.com": 551,
+  "community\ten.wikipedia.org": 218,
+  "community\t*.fandom.com": 580,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 4,
   "community\tvimeo.com": 1,
@@ -20146,6 +20154,422 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Magical_creatures_in_Harry_Potter"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Instant_Transmission"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Frieza",
+   "pool": "anime",
+   "character": "Frieza",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Frieza"
+  },
+  {
+   "id": "anime:Frieza",
+   "pool": "anime",
+   "character": "Frieza",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Frieza"
+  },
+  {
+   "id": "anime:Ichigo Kurosaki",
+   "pool": "anime",
+   "character": "Ichigo Kurosaki",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kamui"
+  },
+  {
+   "id": "anime:Hit",
+   "pool": "anime",
+   "character": "Hit",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Hit"
+  },
+  {
+   "id": "anime:Hit",
+   "pool": "anime",
+   "character": "Hit",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Hit"
+  },
+  {
+   "id": "anime:Jinbe",
+   "pool": "anime",
+   "character": "Jinbe",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Jinbe"
+  },
+  {
+   "id": "anime:Jinbe",
+   "pool": "anime",
+   "character": "Jinbe",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Jinbe"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Koro-sensei",
+   "pool": "anime",
+   "character": "Koro-sensei",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei"
+  },
+  {
+   "id": "anime:Koro-sensei",
+   "pool": "anime",
+   "character": "Koro-sensei",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doraemon_(character)"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doraemon_(character)"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
   },
   {
    "id": "actionmovies:Connor MacLeod",

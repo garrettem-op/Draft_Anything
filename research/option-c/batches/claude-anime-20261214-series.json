@@ -1,0 +1,1160 @@
+{
+ "batchId": "Claude manual-research batch anime-20261214-series (Anime pool: 12 characters and 12 forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-14",
+ "method": "Wikipedia and the series wikis (Dragon Ball Wiki, One-Punch Man Wiki, Jujutsu Kaisen Wiki, Bleach Wiki, Naruto Wiki, One Piece Wiki, Assassination Classroom Wiki, Doraemon Wiki) plus Comicbook.com and Siliconera for 2022-2025 events. Each feat names its chapter or episode.",
+ "characters": [
+  {
+   "id": "anime:Saitama",
+   "continuity": "ONE and Yusuke Murata's One-Punch Man (Murata manga, ONE webcomic and the anime); the manga is the main reference",
+   "summary": "Saitama is a hero for fun who trained until he could defeat any opponent with one punch, losing his hair and his sense of excitement. He joined the Hero Association at C-Class while quietly defeating world-level threats: the Deep Sea King, Boros's invasion and, in the manga, the Monster Association and Cosmic Fear Garou.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Normal Punch",
+     "Consecutive Normal Punches",
+     "Serious Series: Serious Punch, Serious Table Flip, Serious Sneeze",
+     "Superhuman leaps across continents and to the Moon"
+    ],
+    "range": "melee / shockwave"
+   },
+   "defense": {
+    "mechanisms": [
+     "Takes Boros's planet-destroying Collapsing Star Roaring Cannon without harm",
+     "Has never been seriously hurt"
+    ]
+   },
+   "weaknesses": [
+    "Boredom: he wants a real fight and is careless with the city and his reputation",
+    "Forgets names and misses supermarket sales",
+    "Has no ranged attack other than the shockwave of his punches"
+   ],
+   "depictions": [
+    {
+     "title": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "kind": "source"
+    },
+    {
+     "title": "One-Punch Man anime (2015-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Leaps from the Moon back to Earth",
+    "Runs on ground at extreme speed"
+   ],
+   "limitations": [
+    "Cannot fly; he jumps"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)",
+     "supports": "Wikipedia: concept, training regimen, Hero Association rank, fights with the Deep Sea King, Boros, and Garou."
+    },
+    {
+     "url": "https://onepunchman.fandom.com/wiki/Saitama",
+     "supports": "One-Punch Man Wiki: abilities (strength, speed, durability, leaping, Serious Series), battles with chapter numbers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated the Deep Sea King with one punch after the S-Class heroes fell.",
+     "citation": "One-Punch Man ch. 30 (One-Punch Man Wiki: Saitama)",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 1
+    },
+    {
+     "claim": "Survived Boros's Collapsing Star Roaring Cannon and killed him with a Serious Punch that split the clouds over the planet.",
+     "citation": "One-Punch Man ch. 47 (Wikipedia: Saitama)",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 0
+    },
+    {
+     "claim": "Leapt from the Moon back to Earth during the Boros fight.",
+     "citation": "One-Punch Man ch. 47 (One-Punch Man Wiki: Saitama)",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated Cosmic Fear Garou, then used a Zero Punch to go back in time and save Genos.",
+     "citation": "One-Punch Man manga ch. 168 (One-Punch Man Wiki: Saitama)",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Boros",
+     "result": "win",
+     "citation": "See source",
+     "note": "One-Punch Man ch. 47",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 0
+    },
+    {
+     "opponent": "Deep Sea King",
+     "result": "win",
+     "citation": "See source",
+     "note": "One-Punch Man ch. 30",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 1
+    },
+    {
+     "opponent": "Garou (Cosmic Fear Mode)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Manga ch. 166-168",
+     "depiction": "One-Punch Man (ONE webcomic 2009-, Yusuke Murata manga 2012-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The true limit of his strength is left open by the series on purpose."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+   "summary": "Satoru Gojo is the strongest jujutsu sorcerer of his era, a teacher at Tokyo Jujutsu High born with the Six Eyes and the Limitless technique. He was sealed in the Prison Realm during the Shibuya Incident, released, and fought Ryomen Sukuna in the Shinjuku Showdown, where he was killed by Sukuna's world-cutting slash (ch. 236).",
+   "offense": {
+    "domains": [
+     "energy",
+     "reality",
+     "magic"
+    ],
+    "techniques": [
+     "Limitless: Infinity barrier",
+     "Cursed Technique Lapse: Blue (attraction)",
+     "Cursed Technique Reversal: Red (repulsion)",
+     "Hollow Technique: Purple",
+     "Domain Expansion: Unlimited Void",
+     "Reverse Cursed Technique healing",
+     "Six Eyes perception"
+    ],
+    "range": "melee / ranged / domain"
+   },
+   "defense": {
+    "mechanisms": [
+     "Infinity stops attacks before they touch him",
+     "Reverse Cursed Technique heals near-fatal wounds"
+    ]
+   },
+   "weaknesses": [
+    "Sealed by the Prison Realm when distracted by Geto's body (Shibuya)",
+    "Sukuna's world-cutting slash cut through Infinity and killed him",
+    "Arrogance and burnout from constant Six Eyes use"
+   ],
+   "depictions": [
+    {
+     "title": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "kind": "source"
+    },
+    {
+     "title": "Jujutsu Kaisen anime (MAPPA, 2020-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Levitation and flight with Limitless",
+    "Teleport-like movement using Blue"
+   ],
+   "limitations": [
+    "Dead as of chapter 236"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Satoru_Gojo",
+     "supports": "Wikipedia: Gojo's creation, abilities (Limitless, Six Eyes, Unlimited Void), role in Shibuya and the Shinjuku Showdown, death."
+    },
+    {
+     "url": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+     "supports": "Jujutsu Kaisen Wiki: abilities, techniques, battles with chapter numbers."
+    },
+    {
+     "url": "https://www.siliconera.com/jujutsu-kaisen-chapter-236-spoilers-what-happens-to-satoru-gojo/",
+     "supports": "Siliconera: Jujutsu Kaisen ch. 236 confirms Gojo's death to Sukuna."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Healed himself with Reverse Cursed Technique after Toji Fushiguro nearly killed him, then killed Toji.",
+     "citation": "Jujutsu Kaisen ch. 75-76 (Jujutsu Kaisen Wiki: Satoru Gojo)",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 1
+    },
+    {
+     "claim": "Trapped Jogo in Unlimited Void and overwhelmed him.",
+     "citation": "Jujutsu Kaisen ch. 15 (Wikipedia: Satoru Gojo)",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 0
+    },
+    {
+     "claim": "Cleared hundreds of cursed spirits and non-sorcerers in Shibuya in seconds.",
+     "citation": "Jujutsu Kaisen ch. 89 (Jujutsu Kaisen Wiki: Satoru Gojo)",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 1
+    },
+    {
+     "claim": "Fought Sukuna to near-victory before being killed by the world-cutting slash.",
+     "citation": "Jujutsu Kaisen ch. 223-236 (Siliconera)",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Toji Fushiguro",
+     "result": "win",
+     "citation": "See source",
+     "note": "After a first loss, ch. 75-76",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 1
+    },
+    {
+     "opponent": "Jogo",
+     "result": "win",
+     "citation": "See source",
+     "note": "ch. 15",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 0
+    },
+    {
+     "opponent": "Ryomen Sukuna",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Shinjuku Showdown, ch. 236",
+     "depiction": "Jujutsu Kaisen manga (2018-2024) and Jujutsu Kaisen 0",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Uses Limitless to float and fly, hovering over Shibuya and fighting Sukuna in mid-air (Jujutsu Kaisen ch. 89, ch. 225; Jujutsu Kaisen Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A jujutsu sorcerer who casts cursed techniques and a Domain Expansion, Unlimited Void, the series' form of sorcery (Wikipedia: Satoru Gojo, Abilities).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Uses Blue's attraction to move instantly across Shibuya and between floors, which the wiki calls teleportation (Jujutsu Kaisen ch. 84-89; Jujutsu Kaisen Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Mastered Reverse Cursed Technique to heal a slit throat and pierced skull against Toji (Jujutsu Kaisen ch. 75).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Gojo's fate after ch. 236 is final in the canon; the epilogue confirms he stayed dead."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Ichigo Kurosaki",
+   "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; teenage Ichigo is the roster default",
+   "summary": "Ichigo Kurosaki is a 15-year-old who becomes a Substitute Soul Reaper after Rukia gives him her powers. He invaded the Soul Society to save her, defeated Byakuya, fought Ulquiorra in Hueco Mundo, sacrificed his powers to defeat Aizen with the Final Getsuga Tenshō, regained them, and helped defeat Yhwach in the Thousand-Year Blood War.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Zangetsu (zanpakutō) swordsmanship",
+     "Getsuga Tenshō energy slash",
+     "Hollow mask (Vizard) power-up",
+     "Flash Step (shunpo) speed"
+    ],
+    "range": "melee / ranged slashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Huge spiritual pressure (reiatsu)",
+     "Hollow mask boosts durability"
+    ]
+   },
+   "weaknesses": [
+    "Cannot use Kidō spells",
+    "Inner Hollow threatened to take him over",
+    "Reckless; relies on growing mid-fight"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime and Bleach: Thousand-Year Blood War (2022-2026)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Stands and runs on air using spirit particles",
+    "Flash Step"
+   ],
+   "limitations": [
+    "Lost his powers for 17 months after Aizen"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ichigo_Kurosaki",
+     "supports": "Wikipedia: Ichigo's story through the Soul Society, Arrancar and Thousand-Year Blood War arcs."
+    },
+    {
+     "url": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki",
+     "supports": "Bleach Wiki: powers and abilities, Zangetsu, Hollowfication, battles with chapter numbers."
+    },
+    {
+     "url": "https://bleach.fandom.com/wiki/Zangetsu_(Ichigo%27s_Zanpakut%C5%8D)",
+     "supports": "Bleach Wiki: Zangetsu Shikai and Bankai (Tensa Zangetsu)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Byakuya Kuchiki to save Rukia.",
+     "citation": "Bleach ch. 177-179 (Bleach Wiki: Ichigo)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated Grimmjow in Hueco Mundo.",
+     "citation": "Bleach ch. 286 (Wikipedia: Ichigo)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    },
+    {
+     "claim": "Fought in the air over fake Karakura Town against Aizen.",
+     "citation": "Bleach ch. 391-422 (Bleach Wiki: Ichigo)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Byakuya Kuchiki",
+     "result": "win",
+     "citation": "See source",
+     "note": "Bleach ch. 179",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 1
+    },
+    {
+     "opponent": "Grimmjow",
+     "result": "win",
+     "citation": "See source",
+     "note": "Bleach ch. 286",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    },
+    {
+     "opponent": "Ulquiorra",
+     "result": "win",
+     "citation": "See source",
+     "note": "As Vasto Lorde, ch. 350-353",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 1
+    },
+    {
+     "opponent": "Aizen",
+     "result": "win",
+     "citation": "See source",
+     "note": "Final Getsuga Tenshō, ch. 418-423",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2026 anime finale follows the manga; no new feats were added beyond it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu)",
+   "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; form: Bankai (Tensa Zangetsu) (Bankai learned with Urahara's Tenshintai in three days (Bleach, Soul Society arc))",
+   "summary": "Ichigo learned Bankai in three days to fight Byakuya. Tensa Zangetsu compresses his power into a slim black blade and long coat for enormous speed and black Getsuga Tenshō. In the Thousand-Year Blood War his reforged true Bankai splits into two blades.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Black Getsuga Tenshō",
+     "Tensa Zangetsu speed",
+     "Hollow mask"
+    ],
+    "range": "melee / ranged slashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Speed that outpaces captains"
+    ]
+   },
+   "weaknesses": [
+    "Draining when held long"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime and Bleach: Thousand-Year Blood War (2022-2026)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Stands and runs on air using spirit particles",
+    "Flash Step"
+   ],
+   "limitations": [
+    "Lost his powers for 17 months after Aizen"
+   ],
+   "sources": [
+    {
+     "url": "https://bleach.fandom.com/wiki/Zangetsu_(Ichigo%27s_Zanpakut%C5%8D)",
+     "supports": "Bleach Wiki: Bankai Tensa Zangetsu and true Bankai."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ichigo_Kurosaki",
+     "supports": "Soul Society and Thousand-Year Blood War summaries."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Byakuya Kuchiki with Bankai and his Hollow's surge.",
+     "citation": "Bleach ch. 177-179 (Bleach Wiki: Zangetsu)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2026 anime finale follows the manga; no new feats were added beyond it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A slim black daitō and long black coat; much greater speed and a black Getsuga Tenshō. Air-walking and his sword style carry over."
+  },
+  {
+   "id": "anime:Ichigo Kurosaki|Vasto Lorde Ichigo",
+   "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; form: Vasto Lorde Ichigo (Full Hollowfication after Ulquiorra killed him (Bleach ch. 348-353))",
+   "summary": "After Ulquiorra blew a hole through his chest, Ichigo rose as a fully Hollowfied Vasto Lorde, a horned white creature with no self-control that regenerated instantly and tore Ulquiorra apart.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Cero",
+     "High-speed regeneration",
+     "Zangetsu strikes"
+    ],
+    "range": "melee / ranged slashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Instant regeneration"
+    ]
+   },
+   "weaknesses": [
+    "No self-control: attacked Uryū"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime and Bleach: Thousand-Year Blood War (2022-2026)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Stands and runs on air using spirit particles",
+    "Flash Step"
+   ],
+   "limitations": [
+    "Lost his powers for 17 months after Aizen"
+   ],
+   "sources": [
+    {
+     "url": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki",
+     "supports": "Bleach Wiki: full Hollowfication against Ulquiorra (ch. 348-353)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ichigo_Kurosaki",
+     "supports": "Arrancar arc summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Regenerated from a fatal wound and overwhelmed Ulquiorra in his second release.",
+     "citation": "Bleach ch. 350-353 (Bleach Wiki: Ichigo)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerated the hole Ulquiorra blew through his chest instantly as a full Hollow (Bleach ch. 350-351).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2026 anime finale follows the manga; no new feats were added beyond it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A white Hollow body with long horns, a tail-like mane and a hole in the chest; instant regeneration and Cero blasts, but no self-control. His sword skill gives way to instinct."
+  },
+  {
+   "id": "anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō)",
+   "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War; form: Mugetsu (Final Getsuga Tenshō) (Final Getsuga Tenshō against Aizen (Bleach ch. 418-423))",
+   "summary": "Ichigo fused with Zangetsu in the Dangai to become the Final Getsuga Tenshō, with long black hair and bandages, and used Mugetsu to break Aizen, losing his powers afterwards.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Mugetsu",
+     "Getsuga Tenshō from his arm"
+    ],
+    "range": "melee / ranged slashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Aizen could not perceive his strength"
+    ]
+   },
+   "weaknesses": [
+    "Using it costs him all his Soul Reaper powers"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime and Bleach: Thousand-Year Blood War (2022-2026)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Stands and runs on air using spirit particles",
+    "Flash Step"
+   ],
+   "limitations": [
+    "Lost his powers for 17 months after Aizen"
+   ],
+   "sources": [
+    {
+     "url": "https://bleach.fandom.com/wiki/Mugetsu",
+     "supports": "Bleach Wiki: Mugetsu and the Final Getsuga Tenshō."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ichigo_Kurosaki",
+     "supports": "Aizen fight summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Broke Aizen with Mugetsu so Urahara's seal could take hold.",
+     "citation": "Bleach ch. 418-422 (Bleach Wiki: Mugetsu)",
+     "depiction": "Bleach manga (2001-2016)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2026 anime finale follows the manga; no new feats were added beyond it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "Long black hair, bandaged arm and a blade made of his own power; an overwhelming jump in strength at the cost of losing all his powers. Air-walking carries over."
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War; the masked Tobi of Akatsuki is the roster default",
+   "summary": "Obito Uchiha was Kakashi's teammate, believed dead, who was saved by Madara Uchiha and became the masked Tobi. He released the Nine-Tails on Konoha, controlled the Fourth Mizukage, manipulated Akatsuki and started the Fourth Shinobi World War. He became the Ten-Tails jinchūriki before Naruto pulled him back and he died shielding Naruto and Kakashi.",
+   "offense": {
+    "domains": [
+     "reality",
+     "elemental",
+     "psychic",
+     "physical"
+    ],
+    "techniques": [
+     "Kamui space-time ninjutsu: warping, teleportation and intangibility",
+     "Sharingan genjutsu and hypnosis",
+     "Fire Release: Great Fireball Technique",
+     "Wood Release from Hashirama's cells",
+     "Gunbai fan and chain fighting",
+     "Rinnegan techniques"
+    ],
+    "range": "melee / ranged / space-time"
+   },
+   "defense": {
+    "mechanisms": [
+     "Kamui intangibility lets attacks pass through him for up to about five seconds",
+     "Hashirama cells in his body"
+    ]
+   },
+   "weaknesses": [
+    "Must become solid to attack, and Minato and Naruto used that window",
+    "Kakashi shares the same Kamui dimension",
+    "Grief over Rin drives him"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Kamui teleportation"
+   ],
+   "limitations": [
+    "Intangibility has a time limit"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Obito_Uchiha",
+     "supports": "Wikipedia: Obito's story, Tobi persona, Nine-Tails attack, Fourth War, death."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+     "supports": "Naruto Wiki: abilities (Kamui, Sharingan, Fire Release, Wood Release), battles with chapter numbers."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Kamui",
+     "supports": "Naruto Wiki: Kamui warping, intangibility and its limits."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Infiltrated Konoha on the night of Naruto's birth and released the Nine-Tails from Kushina.",
+     "citation": "Naruto ch. 500-503 (Naruto Wiki: Obito)",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 1
+    },
+    {
+     "claim": "Controlled the Fourth Mizukage Yagura with his Sharingan.",
+     "citation": "Naruto ch. 600 (Naruto Wiki: Obito)",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 1
+    },
+    {
+     "claim": "Fought Minato as the masked man and used Kamui to phase through attacks.",
+     "citation": "Naruto ch. 501-503 (Naruto Wiki: Kamui)",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Minato Namikaze",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Night of the Nine-Tails, ch. 503",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Konan",
+     "result": "win",
+     "citation": "See source",
+     "note": "ch. 509-511",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Naruto and Kakashi",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Fourth Shinobi World War, ch. 598-599",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Used his Sharingan to put the Fourth Mizukage under his control and to control the Nine-Tails (Naruto ch. 503, ch. 600).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "An Uchiha who uses Fire Release: Great Fireball and other fire techniques in the Fourth Shinobi War (Naruto Wiki: Obito, Nature Transformation).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Slipped into Konoha unseen on the night of Naruto's birth and hid his identity behind the Tobi mask for years (Naruto ch. 500-503).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Kamui warps him and others instantly to and from its own dimension (Naruto Wiki: Kamui).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted beyond the manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War; form: Ten-Tails Jinchūriki Obito (Fourth Shinobi World War, sealing the Ten-Tails into himself (Naruto ch. 639))",
+   "summary": "Obito sealed the Ten-Tails into his own body, becoming its jinchūriki with the Six Paths power and Truth-Seeking Balls, and fought the Allied Shinobi Forces until Naruto pulled the tailed beasts' chakra out of him.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "psychic",
+     "reality"
+    ],
+    "techniques": [
+     "Truth-Seeking Balls",
+     "Six Paths Senjutsu",
+     "Flight"
+    ],
+    "range": "melee / ranged / space-time"
+   },
+   "defense": {
+    "mechanisms": [
+     "Truth-Seeking Balls negate ninjutsu"
+    ]
+   },
+   "weaknesses": [
+    "Naruto and the allied shinobi tore the tailed beasts' chakra from him"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Kamui teleportation"
+   ],
+   "limitations": [
+    "Intangibility has a time limit"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Ten-Tails",
+     "supports": "Naruto Wiki: Ten-Tails and Obito as its jinchūriki."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Obito_Uchiha",
+     "supports": "Fourth War summary."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Held off the allied shinobi and the reanimated Hokage as the Ten-Tails jinchūriki.",
+     "citation": "Naruto ch. 639-653 (Naruto Wiki: Ten-Tails)",
+     "depiction": "Naruto and Naruto Shippuden manga (1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies freely as the Ten-Tails jinchūriki over the battlefield (Naruto ch. 640-645).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted beyond the manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs.",
+   "formDifferences": "A white body, horns and Truth-Seeking Balls; he flies and wields Six Paths power instead of Kamui stealth. Sharingan and Rinnegan remain."
+  },
+  {
+   "id": "anime:Jinbe",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, from Impel Down and Marineford through Wano and Egghead, as helmsman of the Straw Hat Pirates",
+   "summary": "Jinbe is a whale shark Fish-Man, a master of Fish-Man Karate and Fish-Man Jujutsu, former captain of the Sun Pirates and former Warlord of the Sea. He fought beside Ace and Luffy at Marineford, joined the Straw Hats after Whole Cake Island and fought Who's-Who at Onigashima in Wano.",
+   "offense": {
+    "domains": [
+     "physical",
+     "elemental"
+    ],
+    "techniques": [
+     "Fish-Man Karate: shock waves through water in the air and in bodies",
+     "Fish-Man Jujutsu: controlling currents and water",
+     "Vagabond Drill",
+     "Haki"
+    ],
+    "range": "melee / water waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fish-Man durability",
+     "Armament Haki"
+    ]
+   },
+   "weaknesses": [
+    "Took serious wounds from Akainu protecting Luffy",
+    "Loyalty pulls him into his allies' fights"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Swims faster than ships"
+   ],
+   "limitations": [
+    "Strongest in or near water"
+   ],
+   "sources": [
+    {
+     "url": "https://onepiece.fandom.com/wiki/Jinbe",
+     "supports": "One Piece Wiki: Jinbe, Fish-Man Karate and Jujutsu, battles with chapter numbers, height 301 cm."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Fish-Man_Karate",
+     "supports": "One Piece Wiki: Fish-Man Karate."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_One_Piece_characters",
+     "supports": "Wikipedia: Jinbe entry."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Who's-Who at Onigashima.",
+     "citation": "One Piece ch. 1023-1024 (One Piece Wiki: Jinbe)",
+     "depiction": "One Piece manga (1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Held off Big Mom's forces so the Straw Hats could escape Whole Cake Island.",
+     "citation": "One Piece ch. 900-901 (One Piece Wiki: Jinbe)",
+     "depiction": "One Piece manga (1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Moved the sea with Fish-Man Jujutsu to carry the Straw Hats' ship.",
+     "citation": "One Piece ch. 901 (One Piece Wiki: Fish-Man Karate)",
+     "depiction": "One Piece manga (1997-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Who's-Who",
+     "result": "win",
+     "citation": "See source",
+     "note": "Wano, ch. 1024",
+     "depiction": "One Piece manga (1997-)",
+     "source": 0
+    },
+    {
+     "opponent": "Akainu",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Marineford, ch. 577-580",
+     "depiction": "One Piece manga (1997-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "A whale shark Fish-Man who breathes under water and controls currents with Fish-Man Jujutsu (One Piece Wiki: Jinbe).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "He stands 301 cm (about 9 ft 10 in) tall, towering over the Straw Hats (One Piece Wiki: Jinbe).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Egghead and Elbaf arc feats are still in serialization."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Koro-sensei",
+   "continuity": "Yūsei Matsui's Assassination Classroom manga (2012-2016) and anime",
+   "summary": "Koro-sensei is a tentacled being who destroyed 70% of the Moon and threatened to destroy Earth, then became homeroom teacher of Kunugigaoka's Class 3-E, whose students must assassinate him within a year. He was once the human assassin known as the Reaper, transformed by an antimatter experiment.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Mach 20 movement",
+     "Tentacle strikes and regeneration",
+     "Complete Defense Form (crystal shell)",
+     "Former Reaper assassination skills"
+    ],
+    "range": "melee / Mach 20"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates tentacles instantly",
+     "Complete Defense Form survives anything for 24 hours"
+    ]
+   },
+   "weaknesses": [
+    "Anti-sensei knives and BB pellets destroy his cells",
+    "Swells and slows when wet",
+    "Gets flustered and changes color when embarrassed"
+   ],
+   "depictions": [
+    {
+     "title": "Assassination Classroom manga (2012-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Assassination Classroom anime (2015-2016)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flies at Mach 20"
+   ],
+   "limitations": [
+    "Promised not to harm his students"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Koro-sensei",
+     "supports": "Wikipedia: Koro-sensei, origin as the Reaper, abilities and weaknesses."
+    },
+    {
+     "url": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei",
+     "supports": "Assassination Classroom Wiki: abilities (Mach 20, regeneration, flight), forms, fights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed 70% of the Moon in the antimatter accident that created him.",
+     "citation": "Assassination Classroom ch. 1, ch. 137 (Wikipedia: Koro-sensei)",
+     "depiction": "Assassination Classroom manga (2012-2016)",
+     "source": 0
+    },
+    {
+     "claim": "Flew to Hawaii and back for snacks within a class break.",
+     "citation": "Assassination Classroom ch. 1-3 (Assassination Classroom Wiki: Koro-sensei)",
+     "depiction": "Assassination Classroom manga (2012-2016)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated the second Reaper and Yanagisawa, who had the same tentacle power.",
+     "citation": "Assassination Classroom ch. 172-175 (Assassination Classroom Wiki: Koro-sensei)",
+     "depiction": "Assassination Classroom manga (2012-2016)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Reaper II and Kotaro Yanagisawa",
+     "result": "win",
+     "citation": "See source",
+     "note": "ch. 172-175",
+     "depiction": "Assassination Classroom manga (2012-2016)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at Mach 20, crossing the world in minutes, as on his trips to Hawaii between classes (Assassination Classroom ch. 1-3).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates tentacles and wounds almost instantly, a named ability on his wiki page (Assassination Classroom Wiki: Koro-sensei).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "He is killed by Nagisa at the end, by his own choice."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  },
+  {
+   "id": "anime:Doraemon",
+   "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+   "summary": "Doraemon is a robotic cat sent from the 22nd century to help the boy Nobita Nobi. From his four-dimensional pocket he pulls futuristic gadgets: the Anywhere Door, the Take-copter, the Time Machine, the Small Light and many more. In the long-form films he and Nobita save worlds with those gadgets.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "Four-dimensional pocket of gadgets",
+     "Anywhere Door",
+     "Take-copter flight",
+     "Air Cannon",
+     "Small Light and Big Light"
+    ],
+    "range": "gadget-dependent"
+   },
+   "defense": {
+    "mechanisms": [
+     "Robot body"
+    ]
+   },
+   "weaknesses": [
+    "Terrified of mice since one chewed off his ears",
+    "Panics and pulls the wrong gadget",
+    "Gadgets can break or be stolen"
+   ],
+   "depictions": [
+    {
+     "title": "Doraemon manga (1969-1996)",
+     "kind": "source"
+    },
+    {
+     "title": "Doraemon anime series and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Take-copter flight",
+    "Anywhere Door"
+   ],
+   "limitations": [
+    "Every power comes from a gadget"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Doraemon_(character)",
+     "supports": "Wikipedia: Doraemon character, origin, pocket, gadgets."
+    },
+    {
+     "url": "https://doraemon.fandom.com/wiki/Doraemon",
+     "supports": "Doraemon Wiki: profile, gadgets, fear of mice."
+    },
+    {
+     "url": "https://doraemon.fandom.com/wiki/Anywhere_Door",
+     "supports": "Doraemon Wiki: Anywhere Door."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Opens the Anywhere Door to travel instantly to any place.",
+     "citation": "Doraemon manga (Doraemon Wiki: Anywhere Door)",
+     "depiction": "Doraemon manga (1969-1996)",
+     "source": 2
+    },
+    {
+     "claim": "Flies with the Take-copter in countless stories and films.",
+     "citation": "Doraemon manga and films (Wikipedia: Doraemon)",
+     "depiction": "Doraemon manga (1969-1996)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies with the Take-copter, a propeller gadget from his pocket, throughout the manga and films (Wikipedia: Doraemon).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "A 22nd-century robot whose four-dimensional pocket holds futuristic gadgets (Wikipedia: Doraemon).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "The Anywhere Door moves him instantly to any place he names (Doraemon Wiki: Anywhere Door).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Film-specific gadgets are counted only where named."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-14",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-14; the wiki and Wikipedia accounts agree on the events cited. Campaign rulings are in data/campaign-dispositions/anime.cjs."
+  }
+ ]
+}

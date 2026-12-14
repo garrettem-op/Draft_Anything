@@ -247,6 +247,1330 @@ const notes={
    "Connor can age after the Gathering but acquires worldwide thought awareness. The No Powers Allowed challenge excludes people with that ability."
   ]
  },
+ "anime:Doraemon": {
+  "magic": [
+   "no",
+   "His wonders are 22nd-century science gadgets from his pocket, not magic or spells."
+  ],
+  "psychic": [
+   "no",
+   "His gadgets do the work; he has no telepathy or telekinesis of his own."
+  ],
+  "aquatic": [
+   "no",
+   "A robot cat who needs a gadget to breathe or move freely under water."
+  ],
+  "fire": [
+   "no",
+   "His kit is gadgets from the future, and he produces no fire of his own."
+  ],
+  "ice": [
+   "no",
+   "His kit is gadgets from the future, and he has no freezing power of his own."
+  ],
+  "electric": [
+   "no",
+   "A robot, but he fires no electricity or lightning in his stories."
+  ],
+  "stealth": [
+   "no",
+   "He is a bright blue robot cat who uses his gadgets openly in front of everyone."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability of his own; any cure comes from a gadget."
+  ],
+  "giants": [
+   "no",
+   "He is 129.3 cm tall, about the height of the children he looks after."
+  ],
+  "women": [
+   "no",
+   "Doraemon is referred to as he, Nobita's robot companion; Dorami is his sister."
+  ],
+  "red": [
+   "no",
+   "He is blue and white with a red nose and red collar as small accents on the blue."
+  ],
+  "kids": [
+   "no",
+   "A robot built in the 22nd century to look after Nobita, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A robot built in a 22nd-century factory to care for Nobita, not a human being of any kind."
+  ]
+ },
+ "anime:Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "His final form is white with purple plates; nothing about his look is red."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Frieza|Black Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "The form turns his whole body black with purple plates, a black look rather than a red one."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Frieza|Golden Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "The form turns his whole body gold with purple plates, a golden look rather than a red one."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "His look is an orange gi with a blue undershirt and belt and spiky black hair; red appears only on the Super Saiyan 4 form, which is cataloged apart."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Great Ape": {
+  "flight": [
+   "no",
+   "The Great Ape is a heavy ape that leaps and smashes on the ground; Goku never flies in this form, and his flight came years after his tail was gone."
+  ],
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "psychic": [
+   "no",
+   "The form has no self-control and recognizes no one, so it shows none of the mind-reading or ki-sensing Goku learned later."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Instant Transmission came years later on Yardrat, long after his tail was removed; the ape only leaps and stomps."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The Great Ape has brown fur and red eyes; the red eyes are a detail on a brown animal."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "Lightning sparks crackle in the Super Saiyan 2 aura as a visual effect; Goku throws ki waves in the form and never fires electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The form gives him golden hair and a golden aura over the same orange and blue gi."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan 4": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "kids": [
+   "no",
+   "He is still adult Goku inside Daima's child-sized body, and the Super Saiyan 4 body is drawn as a grown man."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan Blue": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The form gives him blue hair and a blue aura; Blue Kaio-ken adds a red outline only for a burst."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Ultra Instinct": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "Ultra Instinct turns his hair and eyes silver over the orange and blue gi."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Hit": {
+  "magic": [
+   "no",
+   "His Time-Skip is a trained assassin's technique described as stopping time, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "He reads opponents through combat experience; nothing in his kit is telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on the tournament stage and in the city; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "His attacks are invisible punches and pressure-point strikes, never flame."
+  ],
+  "ice": [
+   "no",
+   "Time-Skip and Time Cage stop time or trap foes in a dimension; they freeze nothing with cold."
+  ],
+  "electric": [
+   "no",
+   "He uses no lightning; his strikes are physical and ki-backed."
+  ],
+  "tech": [
+   "no",
+   "He fights with his body and his time technique and uses no weapons or gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Time-Skip makes him seem to vanish because time stops for everyone else; he moves through that time rather than teleporting."
+  ],
+  "healing": [
+   "no",
+   "He recovers between fights but has no healing power of his own."
+  ],
+  "giants": [
+   "no",
+   "He is tall, but drawn at human scale beside Goku and Frieza."
+  ],
+  "women": [
+   "no",
+   "Hit is referred to as he throughout Dragon Ball Super, and is voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "He is purple-skinned with a long purple-brown coat and a hat, so purple leads his whole look."
+  ],
+  "kids": [
+   "no",
+   "An assassin with about a thousand years of experience, adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "An alien assassin who stops time, nothing like an ordinary human."
+  ]
+ },
+ "anime:Ichigo Kurosaki": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Orange hair and black Soul Reaper robes; nothing red defines his look."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu)": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Tensa Zangetsu dresses him in a long black coat with red trim on the inside, a black look overall."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō)": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Long black hair, black robes and red chains around his arm; black dominates."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "A white Hollow body with red markings on the mask; white is the defining look."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Jinbe": {
+  "flight": [
+   "no",
+   "He swims and leaps but never flies; he travels by sea and on the Thousand Sunny."
+  ],
+  "magic": [
+   "no",
+   "Fish-Man Karate is a martial art; he has no spells or Devil Fruit."
+  ],
+  "psychic": [
+   "no",
+   "Observation Haki lets him sense presences, but he reads and controls no minds."
+  ],
+  "fire": [
+   "no",
+   "He fights with water currents and karate shock waves and never uses flame."
+  ],
+  "ice": [
+   "no",
+   "His Fish-Man Jujutsu moves currents of water and never freezes them into ice."
+  ],
+  "electric": [
+   "no",
+   "His karate and jujutsu use water and shock waves, with no lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A martial artist who fights bare-handed, with no machines or gadgets in his fights."
+  ],
+  "stealth": [
+   "no",
+   "A huge, honourable warrior who fights openly at Marineford and Wano."
+  ],
+  "teleport": [
+   "no",
+   "He moves by swimming and running and has no teleport or instant movement."
+  ],
+  "healing": [
+   "no",
+   "He donated his blood to save Luffy after Marineford, but he has no healing power of his own."
+  ],
+  "women": [
+   "no",
+   "Jinbe is a man, the former captain of the Sun Pirates and now helmsman of the Straw Hat Pirates."
+  ],
+  "red": [
+   "no",
+   "Blue skin in a kimono that changes outfit; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "An adult former Warlord of the Sea, 46 years old during the Wano arc."
+  ],
+  "mortal": [
+   "no",
+   "A Fish-Man with superhuman strength and Haki, not an ordinary human."
+  ]
+ },
+ "anime:Koro-sensei": {
+  "magic": [
+   "no",
+   "His body comes from an antimatter science experiment, not magic."
+  ],
+  "psychic": [
+   "no",
+   "He reads his students through close observation and teaching, not telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "Water is his weakness: it makes his cells swell and slows him down."
+  ],
+  "fire": [
+   "no",
+   "He fights with tentacles and speed and has no flame or heat powers."
+  ],
+  "ice": [
+   "no",
+   "His kit is speed, tentacles and regeneration, with no freezing power."
+  ],
+  "electric": [
+   "no",
+   "His kit is speed, tentacles and regeneration, with no lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "His power is biological, from antimatter tentacle cells, not machinery."
+  ],
+  "stealth": [
+   "no",
+   "His disguises fool no one and he is loud and flamboyant in class."
+  ],
+  "teleport": [
+   "no",
+   "He moves so fast he leaves afterimages, but it is speed, not teleportation."
+  ],
+  "giants": [
+   "no",
+   "Tall beside his students, but around adult height for a teacher; he does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Koro-sensei is referred to as he, and was the male assassin known as the Reaper."
+  ],
+  "red": [
+   "no",
+   "His default face is bright yellow; he turns red only briefly when angry."
+  ],
+  "kids": [
+   "no",
+   "An adult teacher and former professional assassin, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A Mach 20 tentacled being who regenerates instantly, not an ordinary human."
+  ]
+ },
+ "anime:Piccolo": {
+  "aquatic": [
+   "no",
+   "A Namekian who needs only water to drink; he has no swimming or underwater fighting ability and fights on land and in the air."
+  ],
+  "fire": [
+   "no",
+   "His Special Beam Cannon and Hellzone Grenade are ki beams and spheres, not flames."
+  ],
+  "ice": [
+   "no",
+   "His powers are ki, regeneration, size change, telepathy and materialization; none freezes an opponent."
+  ],
+  "electric": [
+   "no",
+   "He throws ki beams and blasts and uses no lightning or electrical attack in any of his fights."
+  ],
+  "tech": [
+   "no",
+   "A Namekian warrior who fights with his own body and ki; he uses no machines or gadgets in battle."
+  ],
+  "stealth": [
+   "no",
+   "He watches from cliffs and fights openly; his feats are duels and team battles, not infiltration."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying; Instant Transmission belongs to Goku and the Kais, and Piccolo never uses it."
+  ],
+  "women": [
+   "no",
+   "Namekians reproduce asexually, but Piccolo is consistently referred to as he and voiced by men."
+  ],
+  "red": [
+   "no",
+   "He is a green Namekian with a white cape and turban over a purple gi, with no red in his design."
+  ],
+  "kids": [
+   "no",
+   "The roster Piccolo is the adult Z Fighter and Gohan's mentor, grown within a few years of his birth."
+  ],
+  "mortal": [
+   "no",
+   "A Namekian alien with ki, regeneration and giant form, nothing like an ordinary human."
+  ]
+ },
+ "anime:Piccolo|Orange Piccolo": {
+  "aquatic": [
+   "no",
+   "A Namekian who needs only water to drink; he has no swimming or underwater fighting ability and fights on land and in the air."
+  ],
+  "fire": [
+   "no",
+   "His Special Beam Cannon and Hellzone Grenade are ki beams and spheres, not flames."
+  ],
+  "ice": [
+   "no",
+   "His powers are ki, regeneration, size change, telepathy and materialization; none freezes an opponent."
+  ],
+  "electric": [
+   "no",
+   "He throws ki beams and blasts and uses no lightning or electrical attack in any of his fights."
+  ],
+  "tech": [
+   "no",
+   "A Namekian warrior who fights with his own body and ki; he uses no machines or gadgets in battle."
+  ],
+  "stealth": [
+   "no",
+   "He watches from cliffs and fights openly; his feats are duels and team battles, not infiltration."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying; Instant Transmission belongs to Goku and the Kais, and Piccolo never uses it."
+  ],
+  "women": [
+   "no",
+   "Namekians reproduce asexually, but Piccolo is consistently referred to as he and voiced by men."
+  ],
+  "red": [
+   "no",
+   "The form turns his green skin orange under the same purple gi."
+  ],
+  "kids": [
+   "no",
+   "The roster Piccolo is the adult Z Fighter and Gohan's mentor, grown within a few years of his birth."
+  ],
+  "mortal": [
+   "no",
+   "A Namekian alien with ki, regeneration and giant form, nothing like an ordinary human."
+  ]
+ },
+ "anime:Saitama": {
+  "flight": [
+   "no",
+   "He leaps rather than flies: he jumped from the Moon back to Earth in the Boros fight, and he cannot steer in the air."
+  ],
+  "magic": [
+   "no",
+   "His power comes from his training routine, push-ups, sit-ups, squats and running, with no spells or magic involved."
+  ],
+  "psychic": [
+   "no",
+   "He has no telepathy or telekinesis; every one of his fights is won with punches and kicks."
+  ],
+  "aquatic": [
+   "no",
+   "He fought the Deep Sea King on land in the rain; he has no water ability."
+  ],
+  "fire": [
+   "no",
+   "His attacks are punches and the shockwaves they create, and none of them produces flames."
+  ],
+  "ice": [
+   "no",
+   "He has no freezing power; his kit is strength, speed and durability."
+  ],
+  "electric": [
+   "no",
+   "He throws no electricity; his Serious Series moves are punches, a sneeze and a table flip."
+  ],
+  "tech": [
+   "no",
+   "He uses no gadgets or machines of his own; Genos is the cyborg of the pair, not Saitama."
+  ],
+  "stealth": [
+   "no",
+   "He fights openly and is regularly overlooked rather than hidden; he has no stealth feats."
+  ],
+  "teleport": [
+   "no",
+   "His Zero Punch time travel against Garou is a copied cosmic technique used once; he moves by running and leaping."
+  ],
+  "healing": [
+   "no",
+   "He is almost never hurt, but he has no power that heals himself or others."
+  ],
+  "giants": [
+   "no",
+   "An ordinary-sized man in a yellow suit beside his fellow heroes."
+  ],
+  "women": [
+   "no",
+   "Saitama is a man in every depiction, drawn as a bald young man in a yellow suit."
+  ],
+  "red": [
+   "no",
+   "His look is a yellow suit with a white cape and red gloves; the gloves and boots are accents on yellow."
+  ],
+  "kids": [
+   "no",
+   "He is a 25-year-old adult hero who lives alone in an apartment in City Z."
+  ],
+  "mortal": [
+   "no",
+   "His strength exceeds any normal human; he punches through planets' skies."
+  ]
+ },
+ "anime:Satoru Gojo": {
+  "psychic": [
+   "no",
+   "His Six Eyes perceive cursed energy in detail but read no minds, and Unlimited Void floods the senses rather than controlling thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in cities and inside his domain; he has no water power."
+  ],
+  "fire": [
+   "no",
+   "Red and Purple are repulsion and erasure techniques, not flames."
+  ],
+  "ice": [
+   "no",
+   "Infinity slows things to a stop through space, not cold; nothing he does freezes."
+  ],
+  "electric": [
+   "no",
+   "His techniques are attraction, repulsion and erasure of space; none is lightning."
+  ],
+  "tech": [
+   "no",
+   "He fights with cursed energy and his own body alone and carries no devices or weapons."
+  ],
+  "stealth": [
+   "no",
+   "A famous, flamboyant sorcerer who walks into fights openly; even his blindfold is to rest his Six Eyes."
+  ],
+  "giants": [
+   "no",
+   "A tall man at about 190 cm, but drawn at human scale beside his students."
+  ],
+  "women": [
+   "no",
+   "Gojo is a man, the teacher of Yuji Itadori, Megumi Fushiguro and Nobara Kugisaki."
+  ],
+  "red": [
+   "no",
+   "White hair, black uniform and blindfold; Red is the name of a technique, not his look."
+  ],
+  "kids": [
+   "no",
+   "He is a 28-year-old teacher at Tokyo Jujutsu High in the main story, an adult throughout."
+  ],
+  "mortal": [
+   "no",
+   "The strongest sorcerer of his era with Limitless and the Six Eyes, nothing like an ordinary human."
+  ]
+ },
+ "anime:Shenron": {
+  "psychic": [
+   "no",
+   "He grants wishes spoken to him; he reads no minds and controls none."
+  ],
+  "aquatic": [
+   "no",
+   "He appears in the sky over the Dragon Balls, never in water."
+  ],
+  "fire": [
+   "no",
+   "He breathes no fire and makes no flames; his only acts are wishes."
+  ],
+  "ice": [
+   "no",
+   "He has no cold or freezing ability; his acts are wishes and resurrections."
+  ],
+  "electric": [
+   "no",
+   "The sky darkens when he appears, but he throws no lightning."
+  ],
+  "tech": [
+   "no",
+   "A magical dragon, not a machine; the Dragon Balls are magic stones."
+  ],
+  "stealth": [
+   "no",
+   "A sky-filling dragon who appears with darkness and thunder, the opposite of hidden."
+  ],
+  "teleport": [
+   "no",
+   "He brings people back to life rather than moving them; the wishes that moved fighters between worlds were Porunga's on Namek."
+  ],
+  "women": [
+   "no",
+   "Shenron is referred to as he and speaks in a deep male voice."
+  ],
+  "red": [
+   "no",
+   "He is green with red eyes; the eyes are a detail on a green dragon."
+  ],
+  "kids": [
+   "no",
+   "An ancient magical dragon created by Kami long before the story begins, not a child in any sense."
+  ],
+  "mortal": [
+   "no",
+   "A magical wish-granting dragon who only exists while summoned, not a human being at all."
+  ]
+ },
+ "anime:Tobi (Obito Uchiha)": {
+  "flight": [
+   "no",
+   "He moves through Kamui and on foot; he flies only as the Ten-Tails jinchūriki, which is a separate catalog form."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, not spellcasting."
+  ],
+  "aquatic": [
+   "no",
+   "Water Release belongs to others; Obito fights on land and through Kamui."
+  ],
+  "ice": [
+   "no",
+   "His nature transformations are fire and wood, neither of them ice."
+  ],
+  "electric": [
+   "no",
+   "Kakashi's lightning is not his; Obito uses fire, wood and space-time ninjutsu."
+  ],
+  "tech": [
+   "no",
+   "A ninja who uses chakra, a gunbai fan and chains, not machines."
+  ],
+  "healing": [
+   "no",
+   "Hashirama's cells kept him alive after the rock fall, but he has no technique that heals himself in battle."
+  ],
+  "giants": [
+   "no",
+   "An adult man of ordinary height, drawn at the same scale as Kakashi and Minato."
+  ],
+  "women": [
+   "no",
+   "Obito Uchiha is a man, Kakashi Hatake's former teammate on Team Minato and later the masked Tobi."
+  ],
+  "red": [
+   "no",
+   "An orange spiral mask and a black Akatsuki cloak with red clouds; orange and black lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Tobi is the adult masked man of Akatsuki, not child Obito of Kakashi Gaiden."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
+ "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": {
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "In this form he fights directly with tailed-beast power and controls no one's mind."
+  ],
+  "aquatic": [
+   "no",
+   "Water Release belongs to others; Obito fights on land and through Kamui."
+  ],
+  "fire": [
+   "no",
+   "The form fights with Truth-Seeking Balls and Six Paths power, not fire techniques."
+  ],
+  "ice": [
+   "no",
+   "His nature transformations are fire and wood, neither of them ice."
+  ],
+  "electric": [
+   "no",
+   "Kakashi's lightning is not his; Obito uses fire, wood and space-time ninjutsu."
+  ],
+  "tech": [
+   "no",
+   "A ninja who uses chakra, a gunbai fan and chains, not machines."
+  ],
+  "stealth": [
+   "no",
+   "As the jinchūriki he fights in plain sight of the whole allied army, without the mask or hiding."
+  ],
+  "teleport": [
+   "no",
+   "In this form he fights with Truth-Seeking Balls and flight on the open battlefield rather than warping through Kamui."
+  ],
+  "healing": [
+   "no",
+   "Hashirama's cells kept him alive after the rock fall, but he has no technique that heals himself in battle."
+  ],
+  "giants": [
+   "no",
+   "An adult man of ordinary height, drawn at the same scale as Kakashi and Minato."
+  ],
+  "women": [
+   "no",
+   "Obito Uchiha is a man, Kakashi Hatake's former teammate on Team Minato and later the masked Tobi."
+  ],
+  "red": [
+   "no",
+   "A white body with black markings and red Sharingan eye; white leads the look."
+  ],
+  "kids": [
+   "no",
+   "The roster Tobi is the adult masked man of Akatsuki, not child Obito of Kakashi Gaiden."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
  "dc:Kilowog": {
   "magic": [
    "no",

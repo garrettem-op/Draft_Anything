@@ -3766,9 +3766,449 @@ const CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_ANIME = {
+  "anime:Goku": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+      "source": "https://dragonball.fandom.com/wiki/Goku",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+      "source": "https://dragonball.fandom.com/wiki/Goku",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+      "source": "https://dragonball.fandom.com/wiki/Instant_Transmission",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Frieza": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers in every battle on Namek and Earth, and he crossed space under his own power (Dragon Ball Wiki: Frieza, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Frieza",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "Uses telekinesis to hurl Goku and lift and throw boulders on Namek, listed as one of his powers (Dragon Ball ch. 320-325; Dragon Ball Wiki: Frieza).",
+      "source": "https://dragonball.fandom.com/wiki/Frieza",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Piccolo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in every battle from the Saiyan saga on, and he taught Gohan to fly (Dragon Ball Wiki: Piccolo, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Uses Magic Materialization to create clothes, weighted training gear and Gohan's first gi out of nothing (Dragon Ball ch. 205-207; Dragon Ball Wiki: Piccolo).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Speaks telepathically to Gohan and others and read Kami's and Goku's plans by telepathy (Dragon Ball Wiki: Piccolo, Telepathy).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Namekian regeneration lets him regrow lost arms, as he did after Nappa's attack and against Frieza (Dragon Ball ch. 220, ch. 297).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "His Giant Form makes him tower over the arena against Goku in the 23rd tournament (Dragon Ball ch. 186-188).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Hit": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies to meet Goku and fights in the air during their contract duel (Dragon Ball Super ep. 72; Dragon Ball Wiki: Hit, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Hit",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Super, Universe 6 vs 7 tournament, the hit on Goku and the Tournament of Power (anime and manga)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A legendary assassin who strikes unseen: his invisible blows and hidden approach let him kill Goku on contract (Dragon Ball Super ep. 71-72).",
+      "source": "https://dragonball.fandom.com/wiki/Hit",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Super, Universe 6 vs 7 tournament, the hit on Goku and the Tournament of Power (anime and manga)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Shenron": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A serpentine dragon who rises into the sky when summoned and coils in the air above the Dragon Balls (Dragon Ball Wiki: Shenron).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A magical wish-granting dragon created by Kami's Dragon Balls, who restores life and grants wishes by magic (Dragon Ball Wiki: Shenron).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Restores the dead to life and health, as he did for Goku and for everyone Cell killed (Dragon Ball ch. 216-217, ch. 418).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "An enormous serpent dragon who fills the sky above Goku and his friends (Dragon Ball Wiki: Shenron, Appearance).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Satoru Gojo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Uses Limitless to float and fly, hovering over Shibuya and fighting Sukuna in mid-air (Jujutsu Kaisen ch. 89, ch. 225; Jujutsu Kaisen Wiki).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A jujutsu sorcerer who casts cursed techniques and a Domain Expansion, Unlimited Void, the series' form of sorcery (Wikipedia: Satoru Gojo, Abilities).",
+      "source": "https://en.wikipedia.org/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Uses Blue's attraction to move instantly across Shibuya and between floors, which the wiki calls teleportation (Jujutsu Kaisen ch. 84-89; Jujutsu Kaisen Wiki).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Mastered Reverse Cursed Technique to heal a slit throat and pierced skull against Toji (Jujutsu Kaisen ch. 75).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Ichigo Kurosaki": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+      "source": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki",
+      "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Tobi (Obito Uchiha)": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Used his Sharingan to put the Fourth Mizukage under his control and to control the Nine-Tails (Naruto ch. 503, ch. 600).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "An Uchiha who uses Fire Release: Great Fireball and other fire techniques in the Fourth Shinobi War (Naruto Wiki: Obito, Nature Transformation).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Slipped into Konoha unseen on the night of Naruto's birth and hid his identity behind the Tobi mask for years (Naruto ch. 500-503).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "Kamui warps him and others instantly to and from its own dimension (Naruto Wiki: Kamui).",
+      "source": "https://naruto.fandom.com/wiki/Kamui",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Jinbe": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "A whale shark Fish-Man who breathes under water and controls currents with Fish-Man Jujutsu (One Piece Wiki: Jinbe).",
+      "source": "https://onepiece.fandom.com/wiki/Jinbe",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Impel Down and Marineford through Wano and Egghead, as helmsman of the Straw Hat Pirates",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He stands 301 cm (about 9 ft 10 in) tall, towering over the Straw Hats (One Piece Wiki: Jinbe).",
+      "source": "https://onepiece.fandom.com/wiki/Jinbe",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Impel Down and Marineford through Wano and Egghead, as helmsman of the Straw Hat Pirates",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Koro-sensei": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at Mach 20, crossing the world in minutes, as on his trips to Hawaii between classes (Assassination Classroom ch. 1-3).",
+      "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei",
+      "continuity": "Yūsei Matsui's Assassination Classroom manga (2012-2016) and anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates tentacles and wounds almost instantly, a named ability on his wiki page (Assassination Classroom Wiki: Koro-sensei).",
+      "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei",
+      "continuity": "Yūsei Matsui's Assassination Classroom manga (2012-2016) and anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Doraemon": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "Flies with the Take-copter, a propeller gadget from his pocket, throughout the manga and films (Wikipedia: Doraemon).",
+      "source": "https://en.wikipedia.org/wiki/Doraemon_(character)",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "A 22nd-century robot whose four-dimensional pocket holds futuristic gadgets (Wikipedia: Doraemon).",
+      "source": "https://en.wikipedia.org/wiki/Doraemon_(character)",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "The Anywhere Door moves him instantly to any place he names (Doraemon Wiki: Anywhere Door).",
+      "source": "https://doraemon.fandom.com/wiki/Anywhere_Door",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -5182,6 +5622,20 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Zouwu": ["giants", "giant-sized"],
     "Obscurus": [],
     "Fluffy": ["giants", "giant-sized"],
+  }),
+  anime: Object.freeze({
+    "Goku": ["flight", "natural-flight", "psychic", "telepathy", "teleport", "self-teleport"],
+    "Saitama": [],
+    "Satoru Gojo": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Frieza": ["flight", "natural-flight", "psychic", "telekinesis"],
+    "Ichigo Kurosaki": ["flight", "natural-flight"],
+    "Piccolo": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telepathy", "healing", "self-regeneration", "giants", "size-change"],
+    "Tobi (Obito Uchiha)": ["psychic", "mind-control", "fire", "fire-control", "stealth", "infiltration", "teleport", "dimensional-transport"],
+    "Hit": ["flight", "natural-flight", "stealth", "infiltration"],
+    "Jinbe": ["aquatic", "water-breathing", "giants", "giant-sized"],
+    "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
+    "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
   }),
   actionmovies: Object.freeze({
     "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
