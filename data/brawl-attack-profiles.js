@@ -5,6 +5,26 @@
 (function(root){
  'use strict';
  const entries=[
+ // December 14 roster additions and distinct forms.
+ ["mcu:Blade", "Daywalker katana", "melee", 2, 0.19, ["melee"], 3, "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)", "His dhampir recovery is finite. The base profile uses his katana and regular equipment."],
+ ["actionmovies:Connor MacLeod", "Ramírez’s katana", "melee", 1, 0.15, ["melee"], 3, "https://catalog.afi.com/Film/57357-", "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."],
+ ["mcu:Vulcan", "Omega energy reversal", "energy", 4, 0.29, ["energy"], 3, "https://uncannyxmen.net/glossary/characters/vulcan-iv", "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."],
+ ["mcu:Surtur", "Twilight Sword conflagration", "elemental", 5, 0.35, ["elemental"], 4, "https://avengers.toys/encyclopedia/characters/surtur/", "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."],
+ ["dc:Kilowog", "Green Lantern construct barrage", "energy", 3, 0.24, ["energy"], 3, "https://dc.fandom.com/wiki/Kilowog_(New_Earth)", "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."],
+ ["mcu:Gladiator (Marvel)", "Strontian heat vision", "energy", 4, 0.26, ["energy"], 3, "https://uncannyxmen.net/characters/gladiator/biography/page/0/1", "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."],
+ ["mcu:Wonder Man", "Ionic-powered haymaker", "melee", 3, 0.23, ["melee"], 3, "https://mightyavengers.net/comics/issue/avengers-3rd-series-3", "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."],
+ ["mcu:Blade|Switchblade", "Darkhold power harvest", "magic", 3, 0.26, ["magic"], 3, "https://www.keycollectorcomics.com/issue/nightstalkers-1-10,330511/", "Power theft requires defeating a supernatural victim. The arena attack does not grant the opponent’s full power set."],
+ ["mcu:Blade|Varnae-Possessed Blade", "First Vampire’s ritual assault", "magic", 4, 0.26, ["magic"], 4, "https://marvel.fandom.com/wiki/Blood_Hunt", "Bloodline and Miles interrupt the ritual. Darkforce light-blocking depends on separate conduits, and the living Darkhold is an external artifact."],
+ ["mcu:Blade|Blade Knight", "Khonshu’s crescent blade", "melee", 2, 0.22, ["melee"], 3, "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-ending-explained-scarlet-witch-blade-knight-cure/", "The divine mantle is conferred by Khonshu. Its presence does not confer every power shown by a different Moon Knight."],
+ ["actionmovies:Connor MacLeod|Dark Quickening", "Dark Quickening sword frenzy", "melee", 2, 0.16, ["melee"], 3, "https://highlander.fandom.com/wiki/Highlander_(comics)", "The Kurgan’s influence makes Connor dangerous to allies and undermines his self-control. Connor still needs to close to sword range."],
+ ["actionmovies:Connor MacLeod|Winner of the Prize", "Swordsmanship with Prize awareness", "melee", 1, 0.13, ["melee"], 3, "https://www.imdb.com/title/tt0091203/plotsummary/", "The Prize gives awareness and influence. The film establishes neither full battlefield mind control nor a ranged damage effect."],
+ ["actionmovies:Connor MacLeod|Sorcerer’s Quickening", "Nakano’s illusion feint", "magic", 2, 0.15, ["magic"], 3, "https://www.imdb.com/title/tt0110027/faq/", "The inherited power models misdirection. Kane’s illusions and Connor’s victory do not establish repeatable lightning damage."],
+ ["mcu:Vulcan|Kid Vulcan", "Trainee energy burst", "energy", 2, 0.18, ["energy"], 3, "https://www.mightyavengers.net/character-related-topics/death-chart-events", "His early projection lacks adult output and control. Darwin’s protection at Krakoa is an outside intervention."],
+ ["mcu:Surtur|Eternal Flame Surtur", "Ragnarok sword slam", "elemental", 5, 0.41, ["elemental"], 4, "https://avengers.toys/encyclopedia/characters/surtur/", "This is a post-restoration state. The Asgard destruction feat informs area pressure without granting an instant win."],
+ ["dc:Kilowog|Dark Lantern", "Dark Lantern’s revenge", "magic", 3, 0.24, ["magic"], 3, "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame", "The Brotherhood raises and directs him. His feats as a Green Lantern with a charged ring belong to his living Corps portrayal."],
+ ["mcu:Gladiator (Marvel)|Captain Universe Gladiator", "Uni-Power intercept", "cosmic", 4, 0.32, ["cosmic"], 3, "https://uncannyxmen.net/characters/gladiator/biography/page/0/1", "Krosakis captures Kallark and absorbs the Uni-Power. The flight feat is evidence for speed, with arena damage bounded."],
+ ["mcu:Wonder Man|Pure Ionic Wonder Man", "Ionic energy discharge", "energy", 3, 0.27, ["energy"], 3, "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/", "Ionic-energy disruption is a direct threat to this body, and reconstitution does not automatically reverse an arena loss."],
+ ["mcu:Wonder Man|Zombie Wonder Man", "Undead ionic rush", "melee", 3, 0.21, ["melee"], 3, "https://marvel.fandom.com/wiki/Simon_Williams_(Earth-2149)", "Undead hunger overrides restraint. The Doomstadt depiction documents group assault, with no independent energy-projectile feat."],
  // Full-roster baseline powers. No variant gear or future form is silently stacked.
  ['dc:Perpetua','Multiversal creation surge','reality',5,.40,['reality','cosmic'],4,'https://www.dcuniverseinfinite.com/comics/book/justice-league-2018-38/caabff58-ead0-460e-9572-46c7482745f4','Restored creator portrayal; power is bounded by the arena and can be depleted or opposed.'],
  ['games:Mewtwo','Psystrike','psychic',3,.24,['psychic'],3,'https://www.pokemon.com/us/pokedex/0150','Powerful psychic attacks, not unrestricted reality alteration.'],
@@ -197,6 +217,8 @@
  // sourced shielding feat are listed; level 1-3 is editorial gameplay calibration, not a
  // published value. Forms are listed separately and never inherit a base shield.
  const SHIELD_ENTRIES=[
+  ["mcu:Vulcan", "energy", 2, "powers", "Shields himself against exposure to vacuum by controlling surrounding energy.", "https://uncannyxmen.net/characters/vulcan"],
+  ["dc:Kilowog", "energy", 2, "all", "His Green Lantern ring surrounds him with a protective force field.", "https://dcuguide.com/Green_Lantern_Power_Rings"],
   // [id, kind, level, blocks ('all' = any attack, 'powers' = signature powers only), feat, source]
   ['mcu:Jean Grey','telekinetic',2,'all','Uses telekinesis to create protective force fields.','https://www.marvel.com/characters/phoenix-jean-grey'],
   ['mcu:Doctor Strange','magical',3,'all','Shield of the Seraphim and other protective shield spells; absorbed a blast of Dormammu\'s magic.','https://www.cbr.com/doctor-stranges-greatest-powers-and-abilities/'],

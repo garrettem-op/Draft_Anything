@@ -50,7 +50,7 @@
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief",
@@ -81,6 +81,11 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "red:mcu:Vulcan":{"reason": "The adult Shi’ar portrayal uses a prominent red section in the red-and-black Vulcan costume.", "url": "https://uncannyxmen.net/characters/vulcan"},
+   "red:mcu:Surtur":{"reason": "The fire giant’s body and horned silhouette are dominated by red and orange living flame.", "url": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"},
+   "red:mcu:Gladiator (Marvel)":{"reason": "Kallark’s Imperial Guard uniform features an expansive red torso and red cape.", "url": "https://uncannyxmen.net/characters/gladiator"},
+   "red:mcu:Wonder Man":{"reason": "His classic Avengers look has memorable red upper-body details and eyewear, and the red-jacket costume makes red a dominant design color.", "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"},
+
    'kids:games:Link':{reason:'Nintendo documents teenage Link in Ocarina of Time. Owner ruling 2026-12-03 accepts the standard roster Link and his armor-only Ancient Hero form for Young Guns; this is a game classification, not an exact age claim for every incarnation.',url:'https://www.nintendo.com/us/amiibo/detail/link-ocarina-of-time-amiibo-30th-anniversary-series/'},
    'kids:dc:Power Girl':{reason:'The standard Earth-2 Kara Zor-L is depicted as an adult Justice Society veteran, not a teenage incarnation.',url:'https://comicvine.gamespot.com/power-girl/4005-4915/',excluded:true},
    "kids:dc:Supergirl (Kara Zor-El)":{reason:"DC's 2016 main-continuity Supergirl writer identifies Kara Zor-El as sixteen years old in the DC Universe.",url:"https://www.dc.com/blog/2016/08/11/karas-back-steve-orlando-takes-supergirl-to-new-heights"},

@@ -3,6 +3,358 @@
 (function(root){
 'use strict';
 const notes={
+ "actionmovies:Connor MacLeod": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through close-range swordsmanship and immortal recovery, with the quickening transferring after a duel, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "Connor experiences the supernatural Quickening as part of his Immortal physiology and duels with a sword. Active illusion sorcery belongs to his post-Kane form."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ramírez’s katana; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "Electrical-looking arcs accompany power transferring to Connor after an Immortal duel. His repeatable attacks in the Gathering are sword cuts and parries."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Close-range swordsmanship and immortal recovery, with the quickening transferring after a duel is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Dark Quickening": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dark quickening sword frenzy, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on dark quickening sword frenzy. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dark quickening sword frenzy. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dark quickening sword frenzy. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is dark quickening sword frenzy; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dark quickening sword frenzy. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature dark quickening sword frenzy works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is dark quickening sword frenzy. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through dark quickening sword frenzy. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Dark quickening sword frenzy is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "The same Highlander in modern civilian clothing, overtaken by the Kurgan’s influence. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Sorcerer’s Quickening": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through inherited illusion sorcery paired with centuries of sword dueling, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on inherited illusion sorcery paired with centuries of sword dueling. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with inherited illusion sorcery paired with centuries of sword dueling. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is nakano’s illusion feint; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on inherited illusion sorcery paired with centuries of sword dueling. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature nakano’s illusion feint works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is inherited illusion sorcery paired with centuries of sword dueling. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through inherited illusion sorcery paired with centuries of sword dueling. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Inherited illusion sorcery paired with centuries of sword dueling is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Winner of the Prize": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through swordsmanship with prize awareness, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on swordsmanship with prize awareness. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with swordsmanship with prize awareness. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is swordsmanship with prize awareness; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on swordsmanship with prize awareness. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature swordsmanship with prize awareness works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is swordsmanship with prize awareness. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through swordsmanship with prize awareness. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Swordsmanship with prize awareness is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The film finale gives him the Prize and a mortal life. The unnatural wound recovery belongs to Connor’s pre-Prize Immortal body."
+  ],
+  "giants": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "Connor can age after the Gathering but acquires worldwide thought awareness. The No Powers Allowed challenge excludes people with that ability."
+  ]
+ },
+ "dc:Kilowog": {
+  "magic": [
+   "no",
+   "The featured offense is based on will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is green lantern construct barrage; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "His ring projects will-shaped visible light such as constructs and shields. The power source and charge do not turn them into electrical attacks."
+  ],
+  "stealth": [
+   "no",
+   "Kilowog openly uses visible green constructs against Hal. Light refraction in the generic ring manual is an equipment capability without a Kilowog-specific stealth feat."
+  ],
+  "teleport": [
+   "no",
+   "Will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is ring force fields. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Green-and-black Corps uniform over a pinkish Bolovaxian body. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "dc:Kilowog|Dark Lantern": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dark lantern’s revenge, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dark lantern’s revenge. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dark lantern’s revenge. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is dark lantern’s revenge; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dark lantern’s revenge. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature dark lantern’s revenge works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is dark lantern’s revenge. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through dark lantern’s revenge. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Dark lantern’s revenge is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is supernatural revenant form raised by the brotherhood. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Dark spectral Lantern presentation with the living Green Lantern uniform displaced. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "games:Akuma": {
   "flight": [
    "unresolved",
@@ -1699,6 +2051,234 @@ const notes={
    "Bonded to a Spirit of Vengeance Black Panther has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
+ "mcu:Blade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dhampir senses and recovery, close-range blade skill, firearms and the bionic hand, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The Daywalker’s recuperation and senses come from dhampir physiology. Invoking the Darkhold creates the separately rated Switchblade transformation."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is daywalker katana; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature daywalker katana works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "teleport": [
+   "no",
+   "Dhampir senses and recovery, close-range blade skill, firearms and the bionic hand is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A hunter in primarily dark tactical clothing with tinted eyewear. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Blade Knight": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through sword and crescent weapons backed by khonshu’s avatar mantle, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on sword and crescent weapons backed by khonshu’s avatar mantle. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with sword and crescent weapons backed by khonshu’s avatar mantle. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is khonshu’s crescent blade; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on sword and crescent weapons backed by khonshu’s avatar mantle. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature khonshu’s crescent blade works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is sword and crescent weapons backed by khonshu’s avatar mantle. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through sword and crescent weapons backed by khonshu’s avatar mantle. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Sword and crescent weapons backed by khonshu’s avatar mantle is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "White Moon Knight mantle and mask with crescent insignia. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Switchblade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through darkhold-enabled absorption and physical attacks against the supernatural, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on darkhold-enabled absorption and physical attacks against the supernatural. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with darkhold-enabled absorption and physical attacks against the supernatural. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is darkhold power harvest; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on darkhold-enabled absorption and physical attacks against the supernatural. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature darkhold power harvest works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is darkhold-enabled absorption and physical attacks against the supernatural. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through darkhold-enabled absorption and physical attacks against the supernatural. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Darkhold-enabled absorption and physical attacks against the supernatural is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A supernatural hunter transformed by the Darkhold instead of the modern red-jacket or tactical look. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Varnae-Possessed Blade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is first vampire’s ritual assault; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature first vampire’s ritual assault works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "The Darkforce incursions are opened through Blackout, Cloak and other Darkforce users. Varnae uses those conduits and a temple ritual."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A black-clad Daywalker vessel visibly transformed by the First Vampire. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "mcu:Captain Marvel|Damnation Ghost Rider": {
   "magic": [
    "no",
@@ -2107,6 +2687,118 @@ const notes={
   "mortal": [
    "no",
    "A zombie bonded to a Spirit of Vengeance who survives decapitation is the opposite of an ordinary human."
+  ]
+ },
+ "mcu:Gladiator (Marvel)": {
+  "magic": [
+   "no",
+   "The featured offense is based on confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "His hot ocular attack is a focused beam from Strontian vision, with no separately wielded flame in his Powers profile."
+  ],
+  "electric": [
+   "no",
+   "The signature strontian heat vision works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is confidence-sensitive strontian force, flight, focused heat vision and freezing breath. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Confidence-sensitive strontian force, flight, focused heat vision and freezing breath is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is extreme strontian durability. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Gladiator (Marvel)|Captain Universe Gladiator": {
+  "magic": [
+   "no",
+   "The featured offense is based on temporary uni-power augmentation and high-speed interception. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on temporary uni-power augmentation and high-speed interception. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with temporary uni-power augmentation and high-speed interception. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is uni-power intercept; the source identifies the delivery as cosmic rather than wielded flame."
+  ],
+  "electric": [
+   "no",
+   "The signature uni-power intercept works through cosmic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is temporary uni-power augmentation and high-speed interception. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through temporary uni-power augmentation and high-speed interception. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Temporary uni-power augmentation and high-speed interception is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is strontian durability reinforced by the temporary uni-power. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "The brief Uni-Power form is identified by the cosmic Captain Universe treatment. Seeing Red is assigned to the normal red Imperial Guard design."
+  ],
+  "kids": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
   ]
  },
  "mcu:Hargen the Measurer": {
@@ -2537,6 +3229,102 @@ const notes={
    "While the Spirit holds him he has its invulnerable body and hellfire, so the form is not an ordinary human even though base Coulson is."
   ]
  },
+ "mcu:Surtur": {
+  "psychic": [
+   "no",
+   "The featured act relies on living flame, arcane travel, physical might and the forged twilight sword. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with living flame, arcane travel, physical might and the forged twilight sword. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "ice": [
+   "no",
+   "Doctor Strange pits Ymir’s ice against Surtur’s flame, showing the ice half of the Spell of Fire and Ice comes from Ymir."
+  ],
+  "electric": [
+   "no",
+   "The signature twilight sword conflagration works through elemental damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is living flame, arcane travel, physical might and the forged twilight sword. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through living flame, arcane travel, physical might and the forged twilight sword. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "healing": [
+   "no",
+   "Surtur’s living flame is highly resistant to damage, while resurrection in the screen scene depends on Loki placing the crown into an external Eternal Flame."
+  ],
+  "women": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Surtur|Eternal Flame Surtur": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through ragnarok sword slam, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "Loki triggers the magical restoration from outside. The restored Surtur attacks with his flaming sword and gigantic physical reach."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ragnarok sword slam. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ragnarok sword slam. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ragnarok sword slam. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature ragnarok sword slam works through elemental damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is ragnarok sword slam. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ragnarok sword slam. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ragnarok sword slam is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is extreme durability against hela’s giant blades. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "mcu:Tefral the Surveyor": {
   "flight": [
    "unresolved",
@@ -2681,6 +3469,292 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Tiamut is not an ordinary mortal."
+  ]
+ },
+ "mcu:Vulcan": {
+  "magic": [
+   "no",
+   "The featured offense is based on concussive energy, discharges of light, heat and electricity, shielding and absorption. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on concussive energy, discharges of light, heat and electricity, shielding and absorption. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with concussive energy, discharges of light, heat and electricity, shielding and absorption. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "Vulcan can produce intense heat and light as outputs of energy manipulation. The cited attack profile describes a thermal or concussive discharge without assigning a flame technique."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on concussive energy, discharges of light, heat and electricity, shielding and absorption. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is concussive energy, discharges of light, heat and electricity, shielding and absorption. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through concussive energy, discharges of light, heat and electricity, shielding and absorption. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Concussive energy, discharges of light, heat and electricity, shielding and absorption is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is energy absorption and redirection. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Vulcan|Kid Vulcan": {
+  "magic": [
+   "no",
+   "The featured offense is based on trainee energy burst. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on trainee energy burst. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with trainee energy burst. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is trainee energy burst; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on trainee energy burst. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature trainee energy burst works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is trainee energy burst. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through trainee energy burst. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Trainee energy burst is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is energy absorption and redirection. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Early trainee uniform from Xavier’s improvised Krakoa team. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "mortal": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man": {
+  "magic": [
+   "no",
+   "The featured offense is based on ionic augmentation and super-strength with early jet-assisted flight. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ionic augmentation and super-strength with early jet-assisted flight. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ionic augmentation and super-strength with early jet-assisted flight. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ionic-powered haymaker; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ionic augmentation and super-strength with early jet-assisted flight. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The Zemo experiment and later embodiment run on Marvel’s ionic energy. His documented attack is an ionic-powered blow, with no distinct electrical discharge."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ionic augmentation and super-strength with early jet-assisted flight. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ionic augmentation and super-strength with early jet-assisted flight is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man|Pure Ionic Wonder Man": {
+  "magic": [
+   "no",
+   "The featured offense is based on ionic energy discharge. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ionic energy discharge. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ionic energy discharge. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ionic energy discharge; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ionic energy discharge. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature ionic energy discharge works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "Simon manifests and flies through direct control of his ionic energy. His earlier Stark flight harness is unnecessary in this form."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ionic energy discharge. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ionic energy discharge is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A glowing purple ionic-energy silhouette in place of Simon’s red outfit. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man|Zombie Wonder Man": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through undead ionic rush, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on undead ionic rush. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on undead ionic rush. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with undead ionic rush. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is undead ionic rush; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on undead ionic rush. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature undead ionic rush works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is undead ionic rush. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through undead ionic rush. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Undead ionic rush is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is undead body that keeps moving despite trauma. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Decayed, pale-eyed zombie portraying Simon after the outbreak. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
   ]
  },
  "mcu:Ziran the Tester": {

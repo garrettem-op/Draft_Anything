@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1257,
-    "forms": 274,
-    "cells": 24496,
-    "yes": 2293,
-    "no": 3943,
+    "base": 1264,
+    "forms": 286,
+    "cells": 24800,
+    "yes": 2338,
+    "no": 4202,
     "needsReview": 18260,
-    "existingSourceYes": 1145,
+    "existingSourceYes": 1165,
     "existingCarryoverYes": 263,
-    "existingTraitYes": 543,
-    "individualFormYes": 139,
-    "individualFormNo": 116,
+    "existingTraitYes": 547,
+    "individualFormYes": 160,
+    "individualFormNo": 180,
     "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 301,
+    "positiveEvidenceDerivedNo": 303,
     "formHolds": 6,
-    "ledgerYes": 193,
-    "ledgerNo": 630,
+    "ledgerYes": 238,
+    "ledgerNo": 889,
     "ledgerUnresolved": 153,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -52,10 +52,10 @@
         "needsReview": 134
       },
       "mcu": {
-        "characters": 169,
-        "forms": 84,
-        "yes": 395,
-        "no": 554,
+        "characters": 174,
+        "forms": 92,
+        "yes": 429,
+        "no": 728,
         "needsReview": 3099
       },
       "toons": {
@@ -94,10 +94,10 @@
         "needsReview": 1401
       },
       "dc": {
-        "characters": 104,
-        "forms": 40,
-        "yes": 226,
-        "no": 245,
+        "characters": 105,
+        "forms": 41,
+        "yes": 232,
+        "no": 271,
         "needsReview": 1833
       },
       "lotr": {
@@ -113,6 +113,13 @@
         "yes": 225,
         "no": 147,
         "needsReview": 1516
+      },
+      "actionmovies": {
+        "characters": 1,
+        "forms": 3,
+        "yes": 5,
+        "no": 59,
+        "needsReview": 0
       }
     }
   },

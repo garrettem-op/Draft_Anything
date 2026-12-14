@@ -1,0 +1,409 @@
+{
+ "batchId": "chatgpt-actionmovies-20261214-roster",
+ "schemaVersion": 1,
+ "pool": "actionmovies",
+ "researchedBy": "ChatGPT",
+ "method": "Source-linked continuity research, with gameplay implications recorded separately from canonical feats.",
+ "characters": [
+  {
+   "id": "actionmovies:Connor MacLeod",
+   "continuity": "Highlander (1986), Christopher Lambert’s adult Immortal before the Prize; roster anchor is the Highlander (1986) film",
+   "summary": "Christopher Lambert’s Immortal swordsman from Highlander. Survives his wound at the Kurgan’s hands in Scotland and centuries later defeats him with Ramírez’s katana at the Gathering.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Ramírez’s katana",
+     "Close-range swordsmanship and Immortal recovery, with the Quickening transferring after a duel"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Fast self-healing after otherwise lethal wounds",
+     "Master swordsmanship developed across centuries"
+    ]
+   },
+   "weaknesses": [
+    "A skilled duelist can beat him to a decisive strike. Immortal recovery provides no protection against decapitation.",
+    "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."
+   ],
+   "sources": [
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0091203/plotsummary/",
+     "supports": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene: The Kurgan’s death yields the Prize, and Connor describes sensing other people’s thoughts."
+    },
+    {
+     "url": "https://highlander.fandom.com/wiki/Highlander_(comics)",
+     "supports": "Dynamite Highlander #6–9, Dark Quickening: The Kurgan’s Quickening compels Connor to hunt other Immortals and briefly turn on Duncan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0110027/faq/",
+     "supports": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel: Connor defeats Kane, who uses the illusion powers he obtained from Nakano; the victor inherits the sorcery."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander:_Endgame",
+     "supports": "Plot: Sanctuary and Connor’s final duel: Connor leaves the Sanctuary, then deliberately yields his Quickening to Duncan to give him a chance against Kell."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+     "supports": "Plot: assassins, restored youth and the Shield: Killing the assassins makes Connor young and immortal again; the film frames the change through its own origin for the Immortals."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Highlander (1986)",
+     "kind": "source"
+    },
+    {
+     "title": "Highlander II: The Quickening (1991)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: The Final Dimension (1994)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: Endgame (2000)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dynamite Highlander #6–9",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Survives his wound at the Kurgan’s hands in Scotland and centuries later defeats him with Ramírez’s katana at the Gathering.",
+     "citation": "Highlander (1986) film synopsis: training and final duel",
+     "depiction": "Highlander (1986)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "His first fatal battlefield wound closes and he revives, establishing the Immortals’ supernatural recovery.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "actionmovies:Connor MacLeod|Dark Quickening",
+   "continuity": "Dynamite Highlander comics, Connor under the Kurgan’s Dark Quickening (Christopher Lambert’s Highlander (1986) identity); roster anchor is the Highlander (1986) film",
+   "summary": "Dark Quickening sword frenzy. Pursues Immortals under the Kurgan’s influence and nearly turns a sparring match into a fight to the death against Duncan.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Dark Quickening sword frenzy",
+     "Dark Quickening sword frenzy"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Fast self-healing after otherwise lethal wounds",
+     "Master swordsmanship developed across centuries"
+    ]
+   },
+   "weaknesses": [
+    "A skilled duelist can beat him to a decisive strike. Immortal recovery provides no protection against decapitation.",
+    "The Kurgan’s influence makes Connor dangerous to allies and undermines his self-control. Connor still needs to close to sword range."
+   ],
+   "sources": [
+    {
+     "url": "https://highlander.fandom.com/wiki/Highlander_(comics)",
+     "supports": "Dynamite Highlander #6–9, Dark Quickening: The Kurgan’s Quickening compels Connor to hunt other Immortals and briefly turn on Duncan."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0091203/plotsummary/",
+     "supports": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene: The Kurgan’s death yields the Prize, and Connor describes sensing other people’s thoughts."
+    },
+    {
+     "url": "https://highlander.fandom.com/wiki/Highlander_(comics)",
+     "supports": "Dynamite Highlander #6–9, Dark Quickening: The Kurgan’s Quickening compels Connor to hunt other Immortals and briefly turn on Duncan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0110027/faq/",
+     "supports": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel: Connor defeats Kane, who uses the illusion powers he obtained from Nakano; the victor inherits the sorcery."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander:_Endgame",
+     "supports": "Plot: Sanctuary and Connor’s final duel: Connor leaves the Sanctuary, then deliberately yields his Quickening to Duncan to give him a chance against Kell."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+     "supports": "Plot: assassins, restored youth and the Shield: Killing the assassins makes Connor young and immortal again; the film frames the change through its own origin for the Immortals."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Highlander (Dynamite) #6–9: Dark Quickening",
+     "kind": "source"
+    },
+    {
+     "title": "Highlander (1986)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander II: The Quickening (1991)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: The Final Dimension (1994)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: Endgame (2000)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dynamite Highlander #6–9",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Pursues Immortals under the Kurgan’s influence and nearly turns a sparring match into a fight to the death against Duncan.",
+     "citation": "Dynamite Highlander #6–9, Dark Quickening",
+     "depiction": "Highlander (Dynamite) #6–9: Dark Quickening",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "His first fatal battlefield wound closes and he revives, establishing the Immortals’ supernatural recovery.",
+     "source": 2
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Dark Quickening sword frenzy. The Kurgan’s influence makes Connor dangerous to allies and undermines his self-control. Connor still needs to close to sword range."
+  },
+  {
+   "id": "actionmovies:Connor MacLeod|Winner of the Prize",
+   "continuity": "Highlander (1986), closing scene after Connor defeats the Kurgan; roster anchor is the Highlander (1986) film",
+   "summary": "Swordsmanship with Prize awareness. Receives the Prize after defeating the Kurgan and describes hearing the thoughts of people around the world.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Swordsmanship with Prize awareness",
+     "Swordsmanship with Prize awareness"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Centuries of swordsmanship",
+     "Prize-granted thought awareness helps anticipate intentions"
+    ]
+   },
+   "weaknesses": [
+    "A skilled duelist can beat him to a decisive strike. Immortal recovery provides no protection against decapitation.",
+    "The Prize gives awareness and influence. The film establishes neither full battlefield mind control nor a ranged damage effect."
+   ],
+   "sources": [
+    {
+     "url": "https://www.imdb.com/title/tt0091203/plotsummary/",
+     "supports": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene: The Kurgan’s death yields the Prize, and Connor describes sensing other people’s thoughts."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0091203/plotsummary/",
+     "supports": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene: The Kurgan’s death yields the Prize, and Connor describes sensing other people’s thoughts."
+    },
+    {
+     "url": "https://highlander.fandom.com/wiki/Highlander_(comics)",
+     "supports": "Dynamite Highlander #6–9, Dark Quickening: The Kurgan’s Quickening compels Connor to hunt other Immortals and briefly turn on Duncan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0110027/faq/",
+     "supports": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel: Connor defeats Kane, who uses the illusion powers he obtained from Nakano; the victor inherits the sorcery."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander:_Endgame",
+     "supports": "Plot: Sanctuary and Connor’s final duel: Connor leaves the Sanctuary, then deliberately yields his Quickening to Duncan to give him a chance against Kell."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+     "supports": "Plot: assassins, restored youth and the Shield: Killing the assassins makes Connor young and immortal again; the film frames the change through its own origin for the Immortals."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Highlander (1986), the Prize and closing Highlands scene",
+     "kind": "source"
+    },
+    {
+     "title": "Highlander (1986)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander II: The Quickening (1991)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: The Final Dimension (1994)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: Endgame (2000)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dynamite Highlander #6–9",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Receives the Prize after defeating the Kurgan and describes hearing the thoughts of people around the world.",
+     "citation": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene",
+     "depiction": "Highlander (1986), the Prize and closing Highlands scene",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Connor describes awareness of people’s thoughts around the world in the film’s closing scene.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Swordsmanship with Prize awareness. The Prize gives awareness and influence. The film establishes neither full battlefield mind control nor a ranged damage effect."
+  },
+  {
+   "id": "actionmovies:Connor MacLeod|Sorcerer’s Quickening",
+   "continuity": "Highlander: The Final Dimension (1994), Connor after defeating Kane (Christopher Lambert’s Highlander (1986) identity); roster anchor is the Highlander (1986) film",
+   "summary": "Inherited illusion sorcery paired with centuries of sword dueling. Defeats Kane in the refinery and gains the sorcery Kane had taken from Nakano.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Nakano’s illusion feint",
+     "Inherited illusion sorcery paired with centuries of sword dueling"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Fast self-healing after otherwise lethal wounds",
+     "Master swordsmanship developed across centuries"
+    ]
+   },
+   "weaknesses": [
+    "A skilled duelist can beat him to a decisive strike. Immortal recovery provides no protection against decapitation.",
+    "The inherited power models misdirection. Kane’s illusions and Connor’s victory do not establish repeatable lightning damage."
+   ],
+   "sources": [
+    {
+     "url": "https://www.imdb.com/title/tt0110027/faq/",
+     "supports": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel: Connor defeats Kane, who uses the illusion powers he obtained from Nakano; the victor inherits the sorcery."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://catalog.afi.com/Film/57357-",
+     "supports": "Highlander (1986) film synopsis: training and final duel: Identifies Lambert as Connor and recounts his life as an Immortal and victory over the Kurgan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0091203/plotsummary/",
+     "supports": "Highlander (1986): Ramírez training, the Gathering and final Highlands scene: The Kurgan’s death yields the Prize, and Connor describes sensing other people’s thoughts."
+    },
+    {
+     "url": "https://highlander.fandom.com/wiki/Highlander_(comics)",
+     "supports": "Dynamite Highlander #6–9, Dark Quickening: The Kurgan’s Quickening compels Connor to hunt other Immortals and briefly turn on Duncan."
+    },
+    {
+     "url": "https://www.imdb.com/title/tt0110027/faq/",
+     "supports": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel: Connor defeats Kane, who uses the illusion powers he obtained from Nakano; the victor inherits the sorcery."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander:_Endgame",
+     "supports": "Plot: Sanctuary and Connor’s final duel: Connor leaves the Sanctuary, then deliberately yields his Quickening to Duncan to give him a chance against Kell."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening",
+     "supports": "Plot: assassins, restored youth and the Shield: Killing the assassins makes Connor young and immortal again; the film frames the change through its own origin for the Immortals."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Highlander: The Final Dimension, refinery duel and final Quickening",
+     "kind": "source"
+    },
+    {
+     "title": "Highlander (1986)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander II: The Quickening (1991)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: The Final Dimension (1994)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Highlander: Endgame (2000)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dynamite Highlander #6–9",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Defeats Kane in the refinery and gains the sorcery Kane had taken from Nakano.",
+     "citation": "Highlander: The Final Dimension: Kane in Mount Niri and the final duel",
+     "depiction": "Highlander: The Final Dimension, refinery duel and final Quickening",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "His first fatal battlefield wound closes and he revives, establishing the Immortals’ supernatural recovery.",
+     "source": 2
+    },
+    {
+     "tag": "magic",
+     "claim": "Connor inherits Nakano’s sorcery through Kane’s Quickening at the end of The Final Dimension.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Inherited illusion sorcery paired with centuries of sword dueling. The inherited power models misdirection. Kane’s illusions and Connor’s victory do not establish repeatable lightning damage."
+  }
+ ]
+}
