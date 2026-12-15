@@ -303,6 +303,17 @@ test('who holds it matters: a blade wielder uses a lightsaber better than Luigi,
   assert.ok(out.hulkGuard[0]>=80&&out.hulkGuard[0]<100,JSON.stringify(out.hulkGuard));
   assert.ok(out.buckets[0].includes('blade')&&!out.buckets[1].includes('blade')&&out.buckets[2].includes('armoured')&&out.buckets[3].includes('unarmoured'));
 });
+test('"no powers of their own" never covers a hero the power tier filter or speed marks as powered (Makkari)',()=>{
+  const out=JSON.parse(app.run(`(()=>{const U=DA_ITEM_USERS,T=DA_TIER_FILTER;U.reset();
+    const all=getCands('mashup'),c=id=>all.find(x=>x.id===id);
+    return JSON.stringify({wrong:all.filter(x=>U.inBucket(x,'powerless')&&(T.tierOf(x)!=='normal'||U.inBucket(x,'speedster'))).map(x=>x.id),
+      makkari:U.bucketsOf(c('mcu:makkari')),cyclops:U.inBucket(c('mcu:cyclops'),'powerless'),
+      count:all.filter(x=>U.inBucket(x,'powerless')).length});})()`));
+  assert.deepEqual(out.wrong,[]);
+  assert.ok(!out.makkari.includes('powerless')&&out.makkari.includes('speedster'),JSON.stringify(out.makkari));
+  assert.equal(out.cyclops,false);
+  assert.ok(out.count>300,String(out.count));
+});
 test('the same item does a different job by position: the Green Lantern ring shields both tanks on a Tank and strikes on a Damage dealer',()=>{
   const out=app.run(`(()=>{
     const mk=(id,side,tank)=>({id,side,hp:1000,maxHp:1000,name:id,tank:!!tank});

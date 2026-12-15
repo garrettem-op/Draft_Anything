@@ -45,6 +45,8 @@ const listed=(c,k)=>SUPPLEMENT[k].includes(c.id);
 // Weapon and fighting-style words are read only where they mean a fighter's weapon: not for NBA players
 // (a "sharpshooter" there shoots a ball) and not for Pokémon (Water Gun is not a firearm).
 const reads=f=>f.pool!=='nba'&&f.pool!=='pokemon';
+// The power tier filter reads the battle engine's signature attack; "normal" is its "No powers" tier.
+const noSignaturePower=c=>{try{const T=root.DA_TIER_FILTER;return !T||typeof T.tierOf!=='function'||T.tierOf(c)==='normal';}catch{return true;}};
 const BUCKETS={
   blade:{label:'blade wielders',one:'a blade wielder',test:(c,f)=>(reads(f)&&BLADE.test(f.text))||listed(c,'blade')},
   martial:{label:'martial artists',one:'a martial artist',test:(c,f)=>(reads(f)&&MARTIAL.test(f.text))||listed(c,'martial')},
@@ -62,7 +64,10 @@ const BUCKETS={
   robot:{label:'robots and AI',one:'a machine',test:(c,f)=>has(f,'robot-or-ai')},
   armoured:{label:'armoured or invulnerable heroes',one:'already armoured or all but invulnerable',test:(c,f)=>has(f,'powered-armor','robot-or-ai')||f.armor||TOUGH_KINDS.includes(f.kind)||(f.pool!=='nba'&&at(f,'end')>=96&&at(f,'str')>=90)},
   unarmoured:{label:'unarmoured heroes',one:'unarmoured',test:(c,f)=>!BUCKETS.armoured.test(c,f)},
-  powerless:{label:'heroes with no powers of their own',one:'a hero with no powers of their own',test:(c,f)=>!f.tags.length&&!BUCKETS.armoured.test(c,f)&&!MIGHTY_KINDS.includes(f.kind)},
+  // Ability tags cover travel, stealth, gear and the like but have no tag for speed, strength or energy
+  // attacks, so an empty tag list alone does not mean "no powers" (Makkari, Shang-Chi, Cyclops). A hero
+  // only counts here when the power tier filter also finds no signature power and they are not a speedster.
+  powerless:{label:'heroes with no powers of their own',one:'a hero with no powers of their own',test:(c,f)=>!f.tags.length&&noSignaturePower(c)&&!BUCKETS.armoured.test(c,f)&&!BUCKETS.speedster.test(c,f)&&!MIGHTY_KINDS.includes(f.kind)},
   mighty:{label:'superhuman heroes',one:'already superhuman',test:(c,f)=>MIGHTY_KINDS.includes(f.kind)||(f.pool!=='nba'&&at(f,'str')>=93)},
   heavy:{label:'heavy hitters',one:'a heavy hitter',test:(c,f)=>f.pool!=='nba'&&at(f,'str')>=90},
   small:{label:'small heroes',one:'small',test:(c,f)=>at(f,'siz')>0&&at(f,'siz')<=40},
