@@ -916,8 +916,8 @@
     "abilityGranted": 1533,
     "abilityMissing": 14163,
     "traitGranted": 709,
-    "traitRejected": 11,
-    "traitUnreviewed": 4512,
+    "traitRejected": 13,
+    "traitUnreviewed": 4510,
     "formTagsPending": 4784
   },
   "byPool": {
@@ -9862,7 +9862,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "In the Daredevil series, Matt Murdock uses superhuman senses gained after his childhood accident to detect people and track their movements."
           }
         }
       },
@@ -41010,7 +41012,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "At the Black Gate in The Return of the King, the Mordor Troll Chieftain who duels Aragorn has strength and toughness beyond human limits."
           }
         }
       },

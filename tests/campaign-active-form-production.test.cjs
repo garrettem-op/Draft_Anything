@@ -86,6 +86,33 @@ test('Ghost Protocol accepts Aladdin, the Professor and Jason Bourne without an 
   }
 });
 
+test('No Powers Allowed explains the reviewed exclusions for Troll Chieftain and Daredevil',()=>{
+  const rule='mortal';
+  const troll=get('lotr','Troll Chieftain');
+  const daredevil=get('mcu','Daredevil');
+  const batman=get('dc','Batman');
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:troll,p1:daredevil,p2:batman},validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    for(const side of ['player','cpu']){
+      assert.equal(base(troll,rule,v,side).allowed,false);
+      assert.match(base(troll,rule,v,side).reason,/strength and toughness beyond human limits/);
+      assert.equal(base(daredevil,rule,v,side).allowed,false);
+      assert.match(base(daredevil,rule,v,side).reason,/superhuman senses/);
+      assert.equal(base(batman,rule,v,side).allowed,true);
+    }
+    assert.deepEqual([...run('campaignInvalidSlots()')],['p0','p1']);
+    const notice=run('renderCampaignRejected()');
+    assert.match(notice,/2 ineligible · 0 unverified/);
+    assert.match(notice,/Report incorrect classification/);
+    assert.doesNotMatch(notice,/Report missing evidence/);
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
 test('Shock Troopers clears Odin in Destroyer Armor through reviewed form evidence',()=>{
   const odin=get('mcu','Odin');
   const form='Odin in Destroyer Armor';
