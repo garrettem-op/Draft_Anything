@@ -42,6 +42,49 @@
   const combat = () => root && root.DA_BRAWL_COMBAT;
   const variantApi = () => (typeof VARIANT_ABILITIES_API !== 'undefined' ? VARIANT_ABILITIES_API : root && root.VARIANT_ABILITIES_API) || null;
 
+  // Characters the engine has no signature attack for are not automatically powerless (owner report
+  // 2026-12-15: Spider-Man, Groot, Deadpool and Heimdall sat under "No powers"). Without a signature, a
+  // character is still Powered when any of these hold; the engine's own signature always wins when present.
+  //  - a reviewed ability tag that is a real power or a powered device (not travel, stealth, plain gadgets,
+  //    piloting, swimming or being big), listed in POWER_TAGS;
+  //  - an archetype that is powered by definition (metahuman, cyborg, ghost, Vala, dragon);
+  //  - a pool where every member fights with powers (Pokémon moves, Power Rangers' morphers);
+  //  - a named entry in UNSIGNED_POWERS for documented powers no tag covers (super-soldier serum, speed...).
+  const POWER_TAGS = new Set(['self-regeneration', 'teleport', 'self-teleport', 'portals', 'teleports-others', 'psychic',
+    'telepathy', 'telekinesis', 'mind-control', 'size-change', 'magic', 'innate-magic', 'spellcaster', 'fire',
+    'fire-weapon', 'electric', 'electric-control', 'digital-manifestation', 'powered-armor', 'powered-flight',
+    'cyborg', 'invisibility']);
+  const POWER_KINDS = new Set(['metahuman', 'cyborg', 'mystic', 'vala', 'dragon']);
+  const POWER_POOLS = new Set(['pokemon', 'rangers']);
+  // Tags that are on the record but are not a power for this character (Animal's growth gag, Sly's sneaking).
+  const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper']);
+  const UNSIGNED_POWERS = Object.freeze({
+    'anime:shenron': 'super', // wish-granting eternal dragon
+    'mcu:captain-america': 'powered', 'mcu:captain-carter': 'powered', 'mcu:red-guardian': 'powered',
+    'mcu:john-walker': 'powered', // super-soldier serum
+    'mcu:spider-man': 'powered', 'mcu:daredevil': 'powered', 'mcu:jessica-jones': 'powered',
+    'mcu:taskmaster': 'powered', // photographic reflexes
+    'mcu:mister-fantastic': 'powered', 'mcu:the-collector': 'powered', // Elder of the Universe
+    'mcu:gamora': 'powered', 'mcu:drax': 'powered', 'mcu:valkyrie': 'powered', 'mcu:sif': 'powered',
+    'mcu:korg': 'powered', 'mcu:hercules': 'powered', 'mcu:attuma': 'powered', // superhuman physiology
+    'toons:tasmanian-devil': 'powered', 'toons:road-runner': 'powered', 'toons:speedy-gonzales': 'powered',
+    'toons:mr-incredible': 'powered', 'toons:dash': 'powered', 'toons:popeye': 'powered', 'toons:hercules': 'powered',
+    'toons:peter-pan': 'powered', 'toons:olaf': 'powered',
+    'games:tails': 'powered', 'games:knuckles': 'powered', 'games:pac-man': 'powered', 'games:wreck-it-ralph': 'powered',
+    'games:pyramid-head': 'powered', 'games:cortana': 'powered',
+    'dc:killer-croc': 'powered', 'lotr:beorn': 'powered', 'lotr:elwing': 'powered',
+    'actionmovies:t-800-terminator-2': 'powered', 'actionmovies:t-1000': 'powered', 'actionmovies:agent-smith': 'powered'
+  });
+  function unsignedTier(c) {
+    const id = c.id || '';
+    if (UNSIGNED_POWERS[id]) return UNSIGNED_POWERS[id];
+    if (NOT_POWERS.has(id)) return 'normal';
+    if (POWER_POOLS.has(c.pool) || POWER_KINDS.has(c.archetype)) return 'powered';
+    let tags = [];
+    try { tags = (typeof root.characterAbilityTags === 'function' && root.characterAbilityTags(c)) || []; } catch (e) { tags = []; }
+    return Array.isArray(tags) && tags.some(t => POWER_TAGS.has(t)) ? 'powered' : 'normal';
+  }
+
   const tierCache = new Map();
   function tierOf(c) {
     if (!c || !c.pool) return 'normal';
@@ -55,8 +98,11 @@
       const apex = typeof bc.apexRankOf === 'function' ? bc.apexRankOf(c, ability) : 0;
       const t = Number(ability.tier) || 0;
       tier = intrinsic || apex === 2 || t >= 4 ? 'god' : t >= 3 ? 'super' : t >= 1 ? 'powered' : 'normal';
+    } else {
+      tier = unsignedTier(c);
     }
-    if (bc) tierCache.set(key, tier); // never cache before the engine has loaded
+    // never cache before the engine and the ability index have loaded
+    if (bc && typeof root.characterAbilityTags === 'function') tierCache.set(key, tier);
     return tier;
   }
   function allows(c, tiers) {

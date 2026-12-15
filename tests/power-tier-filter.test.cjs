@@ -22,6 +22,14 @@ test('tiers are read from the battle engine: intrinsic cosmic rank and tier 4+ a
   assert.equal(tierOf('nba', 'Michael Jordan'), 'normal');
 });
 
+test('characters with real powers but no engine signature are not filed under No powers (owner report 2026-12-15)', () => {
+  for (const [pool, name] of [['mcu', 'Spider-Man'], ['mcu', 'Groot'], ['mcu', 'Deadpool'], ['mcu', 'Heimdall'], ['mcu', 'Captain America'],
+    ['dc', 'Plastic Man'], ['dc', 'Beast Boy'], ['toons', 'Mr. Incredible'], ['pokemon', 'Magikarp'], ['rangers', 'Red Ranger']])
+    assert.equal(tierOf(pool, name), 'powered', name);
+  for (const [pool, name] of [['dc', 'Batman'], ['mcu', 'Black Widow'], ['mcu', 'Hawkeye'], ['muppets', 'Animal'], ['starwars', 'Han Solo']])
+    assert.equal(tierOf(pool, name), 'normal', name);
+});
+
 test('every built-in character has exactly one tier and every tier is populated', () => {
   const counts = JSON.parse(run(`JSON.stringify((() => { const n = {}; for (const c of getCands('mashup')) { const t = DA_TIER_FILTER.tierOf(c); n[t] = (n[t] || 0) + 1; } return n; })())`));
   assert.deepEqual(Object.keys(counts).sort(), ['god', 'normal', 'powered', 'super']);
