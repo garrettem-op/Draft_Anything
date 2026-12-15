@@ -25,8 +25,8 @@
     "forms": 299,
     "cells": 25712,
     "yes": 2502,
-    "no": 4951,
-    "needsReview": 18259,
+    "no": 4953,
+    "needsReview": 18257,
     "existingSourceYes": 1270,
     "existingCarryoverYes": 263,
     "existingTraitYes": 569,
@@ -55,8 +55,8 @@
         "characters": 180,
         "forms": 93,
         "yes": 458,
-        "no": 811,
-        "needsReview": 3099
+        "no": 812,
+        "needsReview": 3098
       },
       "toons": {
         "characters": 152,
@@ -104,8 +104,8 @@
         "characters": 115,
         "forms": 8,
         "yes": 129,
-        "no": 132,
-        "needsReview": 1707
+        "no": 133,
+        "needsReview": 1706
       },
       "harrypotter": {
         "characters": 106,
