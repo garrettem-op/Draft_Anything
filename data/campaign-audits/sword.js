@@ -1717,6 +1717,10 @@
  "actionmovies:RoboCop": ["no", "Fights without a sword in every appearance."],
  "actionmovies:Neytiri": ["no", "Fights without a sword in every appearance."],
  "actionmovies:Snake Eyes": ["yes", "Duels Storm Shadow sword to sword beneath the polar ice in The Rise of Cobra (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
- "actionmovies:Storm Shadow": ["yes", "Fights Snake Eyes with his katanas in The Rise of Cobra (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"]
+ "actionmovies:Storm Shadow": ["yes", "Fights Snake Eyes with his katanas in The Rise of Cobra (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"],
+ "mcu:Ebony Maw": ["no", "He fights with his mind and never swings a sword."],
+ "mcu:Proxima Midnight": ["no", "Her weapon is a spear; spears do not count as swords."],
+ "mcu:Corvus Glaive": ["no", "His glaive is a polearm with a curved blade on a staff; spears and polearms do not count as swords."],
+ "mcu:Cull Obsidian": ["no", "He fights with a chain hammer that can take a blade shape, not a sword."]
 };
 })(typeof window!=='undefined'?window:globalThis);

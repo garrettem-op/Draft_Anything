@@ -30,7 +30,7 @@
  // Universe-scoped keys prevent characters with the same name inheriting each other's traits.
  const expanded={
  women:{
-   mcu:"Cosmo the Spacedog",
+   mcu:"Cosmo the Spacedog|Proxima Midnight",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",

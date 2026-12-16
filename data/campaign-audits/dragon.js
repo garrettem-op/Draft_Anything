@@ -1717,6 +1717,10 @@
  "actionmovies:RoboCop": ["no", "Not a dragon in any depiction."],
  "actionmovies:Neytiri": ["no", "Not a dragon in any depiction."],
  "actionmovies:Snake Eyes": ["no", "Not a dragon in any depiction."],
- "actionmovies:Storm Shadow": ["no", "Not a dragon in any depiction."]
+ "actionmovies:Storm Shadow": ["no", "Not a dragon in any depiction."],
+ "mcu:Ebony Maw": ["no", "He is a humanoid alien, not a dragon."],
+ "mcu:Proxima Midnight": ["no", "She is a humanoid alien, not a dragon."],
+ "mcu:Corvus Glaive": ["no", "He is a humanoid alien, not a dragon."],
+ "mcu:Cull Obsidian": ["no", "He is a humanoid alien, not a dragon."]
 };
 })(typeof window!=='undefined'?window:globalThis);

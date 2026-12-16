@@ -80,6 +80,10 @@
  "actionmovies:RoboCop": ["no", "Rebuilt as a living cyborg with a human brain, not a ghost or a walking corpse."],
  "actionmovies:Neytiri": ["no", "A living being, never a ghost or walking dead."],
  "actionmovies:Snake Eyes": ["no", "A living being, never a ghost or walking dead."],
- "actionmovies:Storm Shadow": ["no", "Believed dead after being shot by the Baroness in the comics, he was found alive, never a ghost or a walking corpse."]
+ "actionmovies:Storm Shadow": ["no", "Believed dead after being shot by the Baroness in the comics, he was found alive, never a ghost or a walking corpse."],
+ "mcu:Ebony Maw": ["no", "He is a living alien; he dies outright in space in Infinity War."],
+ "mcu:Proxima Midnight": ["no", "The Challenger revived her as a living warrior, not as an undead creature."],
+ "mcu:Corvus Glaive": ["no", "The glaive revives him as a living man, which the standard does not count as undead."],
+ "mcu:Cull Obsidian": ["no", "The Challenger revived him as a living warrior, not as an undead creature."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -47,7 +47,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-14: Marvel top-45 batch added (Venom, Carnage, Red Hulk, Mephisto, Colossus, Miles Morales; CHARACTER_ABILITY_RECORDS_MARVEL45).
 // Moved 2026-12-14: Wario and the Action Movies seven added (CHARACTER_ABILITY_RECORDS_MIXED45).
 // Moved 2026-12-14: added Aladdin's sourced throne-room infiltration.
-const PINNED_INDEX_DIGEST = 'b6e64d28f05c9a782fb5cd88d84f95b8757d1721f3a194297760e054ae15e3ed';
+// Moved 2026-12-16: Thanos's Black Order added (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian; CHARACTER_ABILITY_RECORDS_BLACKORDER).
+const PINNED_INDEX_DIGEST = '333c3fae703ee352d32526b7c315e730d00791741a01373b5167d04d3826c752';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

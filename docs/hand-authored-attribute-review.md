@@ -173,3 +173,79 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `94,97,85,58,96,86,88,86
 | Leadership | 70 | Co-founded the Champions. | https://en.wikipedia.org/wiki/Miles_Morales |
 
 **King in Black** (Venom form, King in Black #5 2021 onward): `ldr +12, iq +5, end +3`. He rules the symbiote hive and pilots avatars through it (Leadership, Game IQ), and returns from death through his bond with the hive (Endurance). Sources: https://en.wikipedia.org/wiki/King_in_Black, https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616).
+
+## New character: Ebony Maw (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `72,74,45,60,82,70,95,90,86,97,86,80`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 72 | Levitates rather than runs; quick to reposition but no sprinter. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Agility | 74 | Not a fighter; slight and nimble but untrained. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Strength | 45 | Physically weak; his force is telekinetic. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Size | 60 | Slight, man-sized alien. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Leap | 82 | Levitation and flight give vertical reach. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Endurance | 70 | No healing factor; died outright when blown into space. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Touch | 95 | Telekinesis reshapes metal and concrete with fine control. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Accuracy | 90 | Pins targets precisely with debris and restraints. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Reflexes | 86 | Reacts well at range, struggles up close. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Game IQ | 97 | Super-genius strategist who speaks 97 languages (Marvel Database). | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Clutch | 86 | Captured Doctor Strange under fire in Infinity War. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Leadership | 80 | The Black Order's voice and planner, not its field commander. | https://en.wikipedia.org/wiki/Ebony_Maw |
+
+## New character: Proxima Midnight (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `86,92,86,66,84,90,88,95,92,80,86,78`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 86 | Superhuman speed (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Agility | 92 | Acrobatic spear fighter; master combatant (MCU Wiki). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Strength | 86 | Superhuman strength (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Size | 66 | Tall woman's build. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Leap | 84 | Superhuman leaps in the Wakanda battle. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Endurance | 90 | Superhuman endurance and durability (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Touch | 88 | Spear handling and parrying. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Accuracy | 95 | Star-forged spear homes in on its target (Wikipedia); recalled from Steve Rogers's grip. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Reflexes | 92 | Held off Black Widow and Okoye at once. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Game IQ | 80 | Trained soldier, follows Thanos's plans. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Clutch | 86 | Kept the upper hand in Wakanda until Wanda intervened. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Leadership | 78 | Leads Outriders in the Wakanda assault. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+
+## New character: Corvus Glaive (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `88,90,88,70,84,94,86,88,92,84,84,86`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 88 | Superhuman speed; keeps up with fast flyers (Marvel.com). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Agility | 90 | Expert hand-to-hand combatant (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Strength | 88 | Overpowered Captain America (Marvel.com). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Size | 70 | Lean, man-sized alien. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Leap | 84 | Superhuman agility and leaps. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Endurance | 94 | Immortality via his glaive; revived after Hyperion (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Touch | 86 | Glaive mastery; blocks energy with it. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Accuracy | 88 | Pinpoint strikes, stabbed Vision twice. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Reflexes | 92 | Superhuman senses (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Game IQ | 84 | Plans ambushes; leads the Order in the comics. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Clutch | 84 | Kept fighting after Black Widow wounded him. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Leadership | 86 | Leader of the Black Order in the comics. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+
+## New character: Cull Obsidian (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,58,97,94,70,97,55,62,66,45,70,50`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 66 | Slower than agile foes; struggled against Iron Man and Spider-Man (Marvel.com). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Agility | 58 | Reckless, heavy brute. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Strength | 97 | Strength matching the Hulk's; tore off a Hulkbuster arm (MCU Wiki). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Size | 94 | Huge frame; 6 ft 6 in and 2,645 lb in the comics (Comic Vine). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Leap | 70 | Ground-bound heavy. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Endurance | 97 | Unbreakable skin and near-unlimited endurance (Marvel.com: Black Dwarf). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Touch | 55 | Crude hammer handling. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Accuracy | 62 | Throws the chain hammer but misses agile targets. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Reflexes | 66 | Slow reactions against fast foes. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Game IQ | 45 | The Order's blunt instrument. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Clutch | 70 | Fights on after losing a hand. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Leadership | 50 | A follower, never a leader. | https://www.marvel.com/characters/cull-obsidian/on-screen |

@@ -149,6 +149,11 @@
  ["mcu:Mephisto", "Hellfire and soul-binding magic", "magic", 4, 0.32, ["magic", "elemental"], 4, "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)", "Cannot control a will without a pact; pure-hearted souls resist him."],
  ["mcu:Colossus", "Organic steel haymaker", "melee", 3, 0.26, ["melee", "physical"], 3, "https://en.wikipedia.org/wiki/Colossus_(character)", "Extreme heat then supercooling can crack his steel."],
  ["mcu:Miles Morales", "Venom strike", "energy", 3, 0.28, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Miles_Morales", "The mega venom blast leaves him dizzy and needing to recharge."],
+// Thanos's Black Order (2026-12-16): sourced from research/option-c/batches/claude-mcu-20261216-black-order.json.
+ ["mcu:Ebony Maw", "Telekinetic debris binding", "psychic", 3, 0.22, ["psychic"], 3, "https://en.wikipedia.org/wiki/Ebony_Maw", "Not a fighter: break his focus or reach him physically and his hold fails."],
+ ["mcu:Proxima Midnight", "Star-forged spear volley", "energy", 2, 0.18, ["energy"], 3, "https://en.wikipedia.org/wiki/Proxima_Midnight", "Telekinetic or stronger foes can throw her aside; Scarlet Witch killed her this way."],
+ ["mcu:Corvus Glaive", "Vibranium-piercing glaive", "melee", 2, 0.19, ["melee"], 3, "https://en.wikipedia.org/wiki/Corvus_Glaive", "Take the glaive and he loses his immortality; Vision killed him with it."],
+ ["mcu:Cull Obsidian", "Chain-hammer smash", "melee", 2, 0.18, ["melee"], 3, "https://www.marvel.com/characters/cull-obsidian/on-screen", "Slow against agile foes; portals and force fields beat him where blows do not."],
 // Toons top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-toons-20261214-top45-*.json.
  ["toons:Twilight Sparkle", "Magic beam and teleport", "magic", 3, 0.26, ["magic"], 3, "https://en.wikipedia.org/wiki/Twilight_Sparkle", "Her strongest spells need preparation or her friends."],
  ["toons:Rainbow Dash", "Sonic Rainboom dive", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Rainbow_Dash", "Overconfident; grounded without her wings."],

@@ -80,6 +80,10 @@
  "actionmovies:RoboCop": ["no", "Holds no royal title or throne."],
  "actionmovies:Neytiri": ["yes", "Daughter of the Omaticaya clan leader Eytukan, raised to inherit the clan's leadership with her mate (Wikipedia: Neytiri).", "https://en.wikipedia.org/wiki/Neytiri"],
  "actionmovies:Snake Eyes": ["no", "Holds no royal title or throne."],
- "actionmovies:Storm Shadow": ["no", "Holds no royal title or throne."]
+ "actionmovies:Storm Shadow": ["no", "Holds no royal title or throne."],
+ "mcu:Ebony Maw": ["no", "He is Thanos's herald and servant, with no royal title."],
+ "mcu:Proxima Midnight": ["no", "Thanos adopted her, but she holds no royal title."],
+ "mcu:Corvus Glaive": ["no", "He leads the Black Order for Thanos but holds no royal title."],
+ "mcu:Cull Obsidian": ["no", "He serves Thanos and holds no royal title."]
 };
 })(typeof window!=='undefined'?window:globalThis);

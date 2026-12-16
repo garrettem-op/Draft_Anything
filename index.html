@@ -1500,6 +1500,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/mcu-knull-profiles.js"></script>
 <script src="data/mcu-ghost-rider-profiles.js"></script>
 <script src="data/mcu-top45-profiles.js"></script>
+<script src="data/mcu-black-order-profiles.js"></script>
 <script src="data/roster-december-profiles.js"></script>
 <script src="data/toons-profiles.js"></script>
 <script src="data/toons-top45-profiles.js"></script>
@@ -2217,6 +2218,10 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ["Mephisto","","Demon lord of Hell who deals in souls",[85,75,90,70,90,99,86,90,85,98,90,92]],
 ["Colossus","","Piotr Rasputin, the X-Man of organic steel",[70,66,98,80,74,98,84,64,78,74,88,70]],
 ["Miles Morales","","Brooklyn teen Spider-Man with venom blasts",[94,97,85,58,96,86,88,86,96,82,84,70]],
+["Ebony Maw","","Thanos's silver-tongued telekinetic herald",[72,74,45,60,82,70,95,90,86,97,86,80]],
+["Proxima Midnight","","Thanos's spear-wielding warrior daughter",[86,92,86,66,84,90,88,95,92,80,86,78]],
+["Corvus Glaive","","Thanos's immortal glaive-wielding general",[88,90,88,70,84,94,86,88,92,84,84,86]],
+["Cull Obsidian","","The Black Order's hulking chain-hammer brute",[66,58,97,94,70,97,55,62,66,45,70,50]],
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
@@ -3052,7 +3057,7 @@ const FIGHT_TAGS = {
     'Sersi': 'M', 'Sprite': 'M', 'Monica Rambeau': 'FR', 'America Chavez': 'C', 'Echo': 'C', 'Kingpin': 'C', 'Daredevil': 'C',
     'Jessica Jones': 'C', 'Luke Cage': 'C', 'Iron Fist': 'CM', 'The Punisher': 'RX', 'Deadpool': 'CRX', 'Wolverine': 'C', 'Professor X': 'M',
     'Cassandra Nova': 'M', 'Elektra': 'C', 'Miek': 'C', 'Sentry': 'FC', 'Bill Foster': 'C', 'Jean Grey': 'MF', 'Doctor Doom': 'TMF',
-    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Blade': 'RX', 'Vulcan': 'FRM', 'Surtur': 'CM', 'Gladiator (Marvel)': 'FC', 'Wonder Man': 'C', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM', 'Venom': 'CM', 'Carnage': 'CM', 'Red Hulk': 'C', 'Mephisto': 'MF', 'Colossus': 'C', 'Miles Morales': 'CTM',
+    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Blade': 'RX', 'Vulcan': 'FRM', 'Surtur': 'CM', 'Gladiator (Marvel)': 'FC', 'Wonder Man': 'C', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM', 'Venom': 'CM', 'Carnage': 'CM', 'Red Hulk': 'C', 'Mephisto': 'MF', 'Colossus': 'C', 'Miles Morales': 'CTM', 'Ebony Maw': 'M', 'Proxima Midnight': 'CR', 'Corvus Glaive': 'C', 'Cull Obsidian': 'C',
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {

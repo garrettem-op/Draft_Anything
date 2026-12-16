@@ -5205,9 +5205,93 @@ const CHARACTER_ABILITY_RECORDS_MIXED45 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_BLACKORDER = {
+  "mcu:Ebony Maw": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "His telekinesis lets him levitate and in effect fly; he hovers through the Greenwich Village fight in Avengers: Infinity War (Marvel.com: Ebony Maw).",
+      "source": "https://www.marvel.com/characters/ebony-maw/on-screen",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "His persuasion takes hold of a person's thoughts; he controlled Doctor Strange into summoning Shuma-Gorath (New Avengers vol. 3 #8; Wikipedia: Ebony Maw).",
+      "source": "https://en.wikipedia.org/wiki/Ebony_Maw",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "The Marvel Database lists fire manipulation among his comics powers, throwing fireballs.",
+      "source": "https://marvel.fandom.com/wiki/Ebony_Maw_(Earth-616)",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "teleports-others"
+      ],
+      "kind": "teleports-others",
+      "feat": "In the comics he teleports the Black Order between locations, across interstellar distances (Marvel.com Black Order; Marvel Database).",
+      "source": "https://www.marvel.com/teams-and-groups/black-order/in-comics",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    }
+  ],
+  "mcu:Corvus Glaive": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He hid near Shuri's lab in Wakanda, took down the guards unseen and ambushed Vision from behind, as he prefers (Marvel.com: Corvus Glaive).",
+      "source": "https://www.marvel.com/characters/corvus-glaive/on-screen",
+      "continuity": "Corvus Glaive of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infi",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His glaive grants him immortality: it revived him after Hyperion obliterated him (New Avengers vol. 3 #15; Wikipedia: Corvus Glaive).",
+      "source": "https://en.wikipedia.org/wiki/Corvus_Glaive",
+      "continuity": "Corvus Glaive of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infi",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -5656,6 +5740,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mephisto": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "self-teleport", "healing", "heals-others", "giants", "size-change"],
     "Colossus": [],
     "Miles Morales": ["electric", "electric-control", "tech", "gadgets", "stealth", "invisibility"],
+    "Ebony Maw": ["flight", "natural-flight", "psychic", "mind-control", "fire", "fire-control", "teleport", "teleports-others"],
+    "Proxima Midnight": [],
+    "Corvus Glaive": ["stealth", "infiltration", "healing", "self-regeneration"],
+    "Cull Obsidian": [],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],

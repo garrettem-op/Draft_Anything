@@ -1760,6 +1760,46 @@
       "comics": "Spider-Man of Earth-1610 and Earth-616 since 2011",
       "suggestedPrimary": "comics",
       "primary": null
+    },
+    {
+      "id": "mcu:ebony-maw",
+      "name": "Ebony Maw",
+      "gap": 1,
+      "direction": "up",
+      "film": "Telekinetic herald who levitates, binds Thor and tortures Doctor Strange (Infinity War, 2018)",
+      "comics": "Mind-controlling persuader who also teleports and throws fire; controlled Doctor Strange (New Avengers, 2013)",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:proxima-midnight",
+      "name": "Proxima Midnight",
+      "gap": 1,
+      "direction": "side",
+      "film": "Spear fighter with energy bursts, killed by Scarlet Witch (Infinity War, 2018)",
+      "comics": "Superhuman warrior with a star-forged homing spear; killed by Hela",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:corvus-glaive",
+      "name": "Corvus Glaive",
+      "gap": 1,
+      "direction": "up",
+      "film": "Glaive ambusher who wounds Vision, killed by him (Infinity War, 2018)",
+      "comics": "Black Order leader made immortal by his glaive; revived after Hyperion obliterated him",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:cull-obsidian",
+      "name": "Cull Obsidian",
+      "gap": 1,
+      "direction": "side",
+      "film": "Chain-hammer brute killed by the Hulkbuster (Infinity War, 2018)",
+      "comics": "Black Dwarf, unbreakable-skinned strongman beaten by Black Panther and killed by Ronan",
+      "suggestedPrimary": "film",
+      "primary": null
     }
   ],
   "ownerDecision": {
