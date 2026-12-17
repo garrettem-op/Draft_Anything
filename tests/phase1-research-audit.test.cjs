@@ -119,9 +119,11 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18262 -> 18260 the same day: verified Apocalypse and the Kuurth form for Giant Problems.
  // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
  // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
- // 18257 -> 18247 on 2026-12-17: Pokémon catch-up part 1 reviewed 10 tags across Mega Blastoise, Galarian Farfetch'd, Mega Gengar,
+ // 18257 -> 18208 on 2026-12-17: catch-up batch 1 reviewed 16 Toons, LOTR and Harry Potter forms (49 decisions).
+ // 18208 -> 18093 on 2026-12-17: catch-up batch 2 reviewed 115 form decisions for 77 grandfathered MCU and DC Variant Surge forms.
+ // 18093 -> 18083 on 2026-12-17: Pokémon catch-up part 1 reviewed 10 tags across Mega Blastoise, Galarian Farfetch'd, Mega Gengar,
  // Mega Gyarados and Mega Kangaskhan (2 each).
- assert.equal(load().summary.needsReview,18247);
+ assert.equal(load().summary.needsReview,18083);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

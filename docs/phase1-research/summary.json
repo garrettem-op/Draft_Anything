@@ -24,14 +24,14 @@
     "base": 1313,
     "forms": 300,
     "cells": 25808,
-    "yes": 2529,
-    "no": 5032,
-    "needsReview": 18247,
+    "yes": 2634,
+    "no": 5091,
+    "needsReview": 18083,
     "existingSourceYes": 1283,
     "existingCarryoverYes": 263,
     "existingTraitYes": 571,
-    "individualFormYes": 209,
-    "individualFormNo": 243,
+    "individualFormYes": 314,
+    "individualFormNo": 302,
     "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
@@ -54,16 +54,16 @@
       "mcu": {
         "characters": 184,
         "forms": 93,
-        "yes": 465,
-        "no": 869,
-        "needsReview": 3098
+        "yes": 518,
+        "no": 884,
+        "needsReview": 3030
       },
       "toons": {
         "characters": 152,
         "forms": 12,
-        "yes": 252,
-        "no": 364,
-        "needsReview": 2008
+        "yes": 255,
+        "no": 381,
+        "needsReview": 1988
       },
       "muppets": {
         "characters": 101,
@@ -96,23 +96,23 @@
       "dc": {
         "characters": 105,
         "forms": 41,
-        "yes": 232,
-        "no": 271,
-        "needsReview": 1833
+        "yes": 268,
+        "no": 282,
+        "needsReview": 1786
       },
       "lotr": {
         "characters": 115,
         "forms": 8,
-        "yes": 129,
-        "no": 133,
-        "needsReview": 1706
+        "yes": 133,
+        "no": 141,
+        "needsReview": 1694
       },
       "harrypotter": {
         "characters": 106,
         "forms": 12,
-        "yes": 225,
-        "no": 147,
-        "needsReview": 1516
+        "yes": 234,
+        "no": 155,
+        "needsReview": 1499
       },
       "anime": {
         "characters": 12,
