@@ -5384,9 +5384,701 @@ const CHARACTER_ABILITY_RECORDS_SPAWN = {
     }
   ]
 };
+/* Founding Action Movies roster (catch-up batch 7, 2026-12-17): sourced Campaign power records. Rulings in data/campaign-dispositions/action-movies-catchup.cjs. */
+const CHARACTER_ABILITY_RECORDS_ACTIONMOVIES = {
+  "actionmovies:The Professor": [
+    {
+      "tag": "stealth",
+      "tags": [],
+      "kind": "field concealment",
+      "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.",
+      "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation",
+      "source": "https://www.filmsite.org/series-bourne.html",
+      "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Jason Bourne": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "covert entry",
+      "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.",
+      "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office",
+      "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80",
+      "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Agent Smith": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "digital-manifestation"
+      ],
+      "kind": "host-transfer",
+      "feat": "In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.",
+      "source": "https://matrix.fandom.com/wiki/Agent",
+      "continuity": "The Matrix (1999), base Agent Smith",
+      "limitation": "Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.",
+      "verification": "owner-ruling",
+      "ruling": "owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force",
+      "audit": "2026-11-26"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Smith is an Agent, an artificial-intelligence program created by the Machines to police the Matrix (Wikipedia: Agent Smith).",
+      "scene": "The Matrix trilogy (1999-2003): The Matrix Reloaded (2003), Bane",
+      "source": "https://en.wikipedia.org/wiki/Agent_Smith",
+      "continuity": "The Matrix (1999 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jungle Hunter Predator": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "active camouflage",
+      "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.",
+      "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987)",
+      "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "The Predator hunts with a cloaking device, shoulder-mounted plasma caster and wrist computer (Wikipedia: Predator (film)).",
+      "scene": "Predator (1987): the jungle hunt",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Dutch Schaefer": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "thermal camouflage",
+      "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.",
+      "scene": "Predator (1987): the mud-camouflage ambush",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987)",
+      "limitation": "Mud only hides his heat signature from thermal vision",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:John Rambo": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "wilderness evasion / ambush",
+      "feat": "In First Blood (1982) he slips the police manhunt into the mountains, uses bushcraft traps to take down the pursuing officers one by one, gets close enough to hold Teasle at knifepoint, and then disappears deeper into the woods.",
+      "scene": "First Blood (1982): the forest manhunt",
+      "source": "https://en.wikipedia.org/wiki/First_Blood",
+      "continuity": "Rambo: First Blood (1982)",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Lee": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "night infiltration",
+      "feat": "In Enter the Dragon (1973) he sneaks out at night to search Han's island, finds the hidden entrance to the underground drug base, and gets away before the guards can identify him.",
+      "scene": "Enter the Dragon (1973): first night infiltration of Han's base",
+      "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon",
+      "continuity": "Enter the Dragon (1973)",
+      "limitation": "On his second infiltration the alarms catch him",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Jen Yu": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "masked theft",
+      "feat": "In Crouching Tiger, Hidden Dragon (2000) she sneaks into Sir Te's estate at night as a masked thief, steals the Green Destiny, and escapes Shu Lien across the rooftops.",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): night theft of the Green Destiny",
+      "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000)",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Jen jumps off Wudang Mountain and floats softly downward into the mist (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the ending at Wudang",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon film series (2000)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jade Fox": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "stealthMode": "undercover",
+      "feat": "In Crouching Tiger, Hidden Dragon (2000), while wanted for murder, she has hidden for years inside Governor Yu's compound by posing as Jen's governess.",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): hiding as the governess",
+      "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000)",
+      "limitation": "Undercover identity, not a scene of moving unseen",
+      "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:T-1000": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "shape-shifting impersonation",
+      "stealthMode": "undercover",
+      "feat": "In Terminator 2 (1991) the liquid-metal T-1000 passes as a police officer, imitates a Pescadero State Hospital guard, and takes on Sarah Connor's appearance and voice to lure John out.",
+      "scene": "Terminator 2: Judgment Day (1991): police disguise, hospital guard, Sarah impersonation",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991)",
+      "limitation": "Mimicry, not invisibility",
+      "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "In a hijacked helicopter, the T-1000 pursues John, Sarah and the T-800 (Filmsite: Terminator 2).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://www.filmsite.org/series-terminator2.html",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "The T-1000 is a virtually indestructible liquid-metal Terminator (Wikipedia: Terminator 2: Judgment Day, Plot).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "After the liquid nitrogen freeze and a .45 shot, the T-1000's pieces thaw and it reconstitutes itself (Filmsite: Terminator 2).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://www.filmsite.org/series-terminator2.html",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Xerxes": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Zack Snyder's 300 deliberately shows Xerxes as a giant god-king who towers over Leonidas and the Spartans (300 (2006), Wikipedia: 300 (film)).",
+      "scene": "300 (2006): the battle of Thermopylae",
+      "source": "https://en.wikipedia.org/wiki/300_(film)",
+      "continuity": "300 (2006 film) and 300: Rise of an Empire (2014 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Neo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Neo flies at great speed inside the Matrix, the power he uses to catch the falling Trinity (Wikipedia: Neo (The Matrix)).",
+      "scene": "The Matrix trilogy (1999-2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "At the end of The Matrix Reloaded Neo senses the Sentinels in the real world and destroys them with his mind (Wikipedia: The Matrix Reloaded, Plot).",
+      "scene": "The Matrix Reloaded (2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "In The Matrix Reloaded Neo removes the bullet from Trinity's chest and restarts her heart, bringing her back (Wikipedia: The Matrix Reloaded, Plot).",
+      "scene": "The Matrix Reloaded (2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Trinity": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Trinity pilots a Bell 212 helicopter to help rescue Morpheus (Wikipedia: Trinity (The Matrix)).",
+      "scene": "The Matrix trilogy (1999-2003): the opening hotel sequence",
+      "source": "https://en.wikipedia.org/wiki/Trinity_(The_Matrix)",
+      "continuity": "The Matrix (1999 film), The Matrix Reloaded (2003 film), and The Matrix Revolutions (2003 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Hans Gruber": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Gruber pretends to be an escaped hostage when McClane finds him, hiding that he is the gang's leader (Wikipedia: Die Hard, Plot).",
+      "scene": "Die Hard (1988): meeting McClane on the roof level",
+      "source": "https://en.wikipedia.org/wiki/Die_Hard",
+      "continuity": "Die Hard (1988 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Evelyn Carnahan": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Evelyn reads from the Book of the Dead, which awakens Imhotep, and later uses the Book of Amun-Ra to make him mortal (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the final battle at Hamunaptra",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy (1999 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Imhotep": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Imhotep conjures a magical sandstorm and unleashes the Plagues of Egypt (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Imhotep commands a mind-controlled mob in Cairo (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Imhotep regains his human form and grows stronger by killing the Americans who opened the Book of the Dead (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Lucy Pevensie": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Lucy carries the cordial Father Christmas gave her, a magical potion that heals Edmund (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): after the Battle of Beruna",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film), Prince Caspian (2008 film), The Voyage of the Dawn Treader (2010 film)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "After the battle Lucy heals Edmund with her cordial (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): after the Battle of Beruna",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film), Prince Caspian (2008 film), The Voyage of the Dawn Treader (2010 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Aslan": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Aslan rises from death at the Stone Table through the Deeper Magic and frees the Witch's petrified prisoners (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): the Stone Table",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "After Jadis kills him at the Stone Table, Aslan is resurrected (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): the Stone Table",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:White Witch (Jadis)": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Jadis turned Tumnus to stone and cursed Narnia to an eternal winter (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): her rule over Narnia",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and associated Walden Media film sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "Jadis cursed Narnia to an eternal winter with no Christmas (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): her rule over Narnia",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and associated Walden Media film sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Ethan Hunt": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "In the Kashmir finale Ethan hijacks a helicopter and flies it into Walker's (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Kashmir helicopter chase",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film) and franchise sequels/prequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Ethan poses as the arms buyer John Lark to meet the broker Alanna Mitsopolis (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Kashmir helicopter chase",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film) and franchise sequels/prequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:August Walker": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Walker hides that he is the terrorist John Lark while posing as the CIA minder on Ethan's team until the team tricks him into admitting it (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Lark reveal",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Ellen Ripley": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Ripley burns the Queen's eggs in the hive with a flamethrower (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent film continuity and comic appearances",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Ripley fights the Alien Queen in an exosuit cargo loader and expels her into space (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent film continuity and comic appearances",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Bishop": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Bishop reaches the colony transmitter and remotely pilots the remaining dropship to the surface (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the colony transmitter",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Bishop is a synthetic android (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the colony transmitter",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Xenomorph Queen": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "The Queen was built as a fourteen-foot puppet and towers over Ripley (Wikipedia: Aliens (film), Production).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and Alien film franchise sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Bryan Mills": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Posing as Jean-Claude, Bryan infiltrates the traffickers' safehouse (Wikipedia: Taken (film), Plot).",
+      "scene": "Taken (2008): the traffickers' safehouse",
+      "source": "https://en.wikipedia.org/wiki/Taken_(film)",
+      "continuity": "Taken (2008 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Conan": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Conan goes into Thulsa Doom's temple disguised as a priest (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the temple of Set",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Subotai": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "With Conan and Valeria, Subotai raids the Tower of the Serpent and helps Conan infiltrate Doom's temple (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Tower of the Serpent",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Valeria": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Valeria raids the Tower of the Serpent with Conan and Subotai and helps Conan infiltrate Doom's temple (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Battle of the Mounds",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Thulsa Doom": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Thulsa Doom is a sorcerer who turns into a serpent and shoots a magical snake arrow (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Mountain of Power",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Doom has a follower leap to her death on his command and tries to entrance Conan at the end (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Mountain of Power",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jack Sparrow": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Jack's compass does not point north but to whatever the holder wants most (Pirates of the Caribbean Wiki: Jack Sparrow's compass).",
+      "scene": "The Curse of the Black Pearl (2003): the cave of Isla de Muerta",
+      "source": "https://pirates.fandom.com/wiki/Jack_Sparrow%27s_compass",
+      "continuity": "Pirates of the Caribbean: The Curse of the Black Pearl (2003 film), its sequels, and related comic depictions",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Li Mu Bai": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Li Mu Bai fights Jen on the tops of a green bamboo forest (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the bamboo forest",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000 film), Crouching Tiger, Hidden Dragon: Sword of Destiny (2016 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Yu Shu Lien": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Shu Lien chases the masked thief Jen up walls, across buildings and over rooftops (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the night chase",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000 film) and Crouching Tiger, Hidden Dragon: Sword of Destiny (2016 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:T-800 (Terminator 2)": [
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "The T-800 is a metal endoskeleton covered in living tissue (Wikipedia: Terminator 2: Judgment Day, Plot).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Han": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Han has a metal prosthetic left hand and swaps in a bladed replacement for the final fight (Wikipedia: Enter the Dragon, Plot).",
+      "scene": "Enter the Dragon (1973): the hall of mirrors",
+      "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon",
+      "continuity": "Enter the Dragon (1973 film)",
+      "audit": "2026-12-catchup"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -6846,6 +7538,106 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
   }),
   actionmovies: Object.freeze({
+    "Achilles": [],
+    "Hector": [],
+    "Paris": [],
+    "Agamemnon": [],
+    "Leonidas": [],
+    "Gorgo": [],
+    "Xerxes": ["giants", "giant-sized"],
+    "Stelios": [],
+    "Conan": ["stealth", "infiltration"],
+    "Thulsa Doom": ["magic", "spellcaster", "psychic", "mind-control"],
+    "Valeria": ["stealth", "infiltration"],
+    "Subotai": ["stealth", "infiltration"],
+    "Aslan": ["magic", "innate-magic", "healing", "self-regeneration"],
+    "White Witch (Jadis)": ["magic", "spellcaster", "ice", "ice-control"],
+    "Peter Pevensie": [],
+    "Lucy Pevensie": ["magic", "magic-item", "healing", "heals-others"],
+    "John Wick": [],
+    "Viggo Tarasov": [],
+    "Iosef Tarasov": [],
+    "Ms. Perkins": [],
+    "John Rambo": ["stealth", "infiltration"],
+    "Sheriff Will Teasle": [],
+    "Colonel Sam Trautman": [],
+    "Deputy Art Galt": [],
+    "Dutch Schaefer": ["stealth", "infiltration"],
+    "Jungle Hunter Predator": ["tech", "gadgets", "stealth", "invisibility"],
+    "Dillon": [],
+    "Billy Sole": [],
+    "Ellen Ripley": ["fire", "fire-weapon", "tech", "powered-armor"],
+    "Dwayne Hicks": [],
+    "Xenomorph Queen": ["giants", "giant-sized"],
+    "Bishop": ["flight", "pilot", "tech", "robot-or-ai"],
+    "Robin of Locksley": [],
+    "Sheriff of Nottingham": [],
+    "Azeem": [],
+    "Guy of Gisborne": [],
+    "Maximus Decimus Meridius": [],
+    "Commodus": [],
+    "Proximo": [],
+    "Lucilla": [],
+    "William Wallace": [],
+    "Robert the Bruce": [],
+    "King Edward I": [],
+    "Murron MacClannough": [],
+    "Nathan Algren": [],
+    "Katsumoto": [],
+    "Ujio": [],
+    "Colonel Bagley": [],
+    "Max Rockatansky": [],
+    "Imperator Furiosa": [],
+    "Immortan Joe": [],
+    "Nux": [],
+    "T-800 (Terminator 2)": ["tech", "cyborg"],
+    "T-1000": ["flight", "pilot", "tech", "robot-or-ai", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Sarah Connor": [],
+    "John Connor (1991)": [],
+    "John McClane": [],
+    "Hans Gruber": ["stealth", "infiltration"],
+    "Karl Vreski": [],
+    "Al Powell": [],
+    "Neo": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "heals-others"],
+    "Trinity": ["flight", "pilot"],
+    "Morpheus": [],
+    "Agent Smith": ["tech", "robot-or-ai", "teleport", "digital-manifestation"],
+    "The Bride (Beatrix Kiddo)": [],
+    "O-Ren Ishii": [],
+    "Gogo Yubari": [],
+    "Vernita Green": [],
+    "Yu Shu Lien": ["flight", "glide"],
+    "Li Mu Bai": ["flight", "glide"],
+    "Jen Yu": ["flight", "glide", "stealth", "infiltration"],
+    "Jade Fox": ["stealth", "infiltration"],
+    "Lee": ["stealth", "infiltration"],
+    "Han": ["tech", "gadgets"],
+    "Roper": [],
+    "Williams": [],
+    "Bryan Mills": ["stealth", "infiltration"],
+    "Kim Mills": [],
+    "Marko Hoxha": [],
+    "Lenore Mills": [],
+    "Jason Bourne": ["stealth", "infiltration"],
+    "Marie Kreutz": [],
+    "Alexander Conklin": [],
+    "The Professor": ["stealth", "infiltration"],
+    "Ethan Hunt": ["flight", "pilot", "stealth", "infiltration"],
+    "August Walker": ["stealth", "infiltration"],
+    "Ilsa Faust": [],
+    "Solomon Lane": [],
+    "Rick O'Connell": [],
+    "Evelyn Carnahan": ["magic", "magic-item"],
+    "Imhotep": ["magic", "spellcaster", "psychic", "mind-control", "healing", "self-regeneration"],
+    "Ardeth Bay": [],
+    "Jack Sparrow": ["magic", "magic-item"],
+    "Hector Barbossa": [],
+    "Will Turner": [],
+    "Elizabeth Swann": [],
+    "Rama": [],
+    "Mad Dog": [],
+    "Andi": [],
+    "Tama Riyadi": [],
     "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
     "Hellboy": ["magic", "magic-item", "healing", "self-regeneration"],
     "Pennywise": ["psychic", "mind-control", "healing", "self-regeneration", "giants", "size-change"],
@@ -6860,16 +7652,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
 // Source-linked records for Action Movies, which is not yet in the legacy generated audit index.
 // This narrow supplemental grant must not imply that the entire pool has been audited.
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
-  'actionmovies:The Professor': Object.freeze([Object.freeze({"tag": "stealth", "tags": [], "kind": "field concealment", "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.", "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation", "source": "https://www.filmsite.org/series-bourne.html", "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative", "audit": "2026-12"})]),
-  'actionmovies:Jason Bourne': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.", "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office", "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80", "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)", "audit": "2026-12"})]),
-  'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
-  'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
-  'actionmovies:Dutch Schaefer': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "thermal camouflage", "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.", "scene": "Predator (1987): the mud-camouflage ambush", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Mud only hides his heat signature from thermal vision", "audit": "2026-12"})]),
-  'actionmovies:John Rambo': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "wilderness evasion / ambush", "feat": "In First Blood (1982) he slips the police manhunt into the mountains, uses bushcraft traps to take down the pursuing officers one by one, gets close enough to hold Teasle at knifepoint, and then disappears deeper into the woods.", "scene": "First Blood (1982): the forest manhunt", "source": "https://en.wikipedia.org/wiki/First_Blood", "continuity": "Rambo: First Blood (1982)", "audit": "2026-12"})]),
-  'actionmovies:Lee': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "night infiltration", "feat": "In Enter the Dragon (1973) he sneaks out at night to search Han's island, finds the hidden entrance to the underground drug base, and gets away before the guards can identify him.", "scene": "Enter the Dragon (1973): first night infiltration of Han's base", "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon", "continuity": "Enter the Dragon (1973)", "limitation": "On his second infiltration the alarms catch him", "audit": "2026-12"})]),
-  'actionmovies:Jen Yu': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "masked theft", "feat": "In Crouching Tiger, Hidden Dragon (2000) she sneaks into Sir Te's estate at night as a masked thief, steals the Green Destiny, and escapes Shu Lien across the rooftops.", "scene": "Crouching Tiger, Hidden Dragon (2000): night theft of the Green Destiny", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "audit": "2026-12"})]),
-  'actionmovies:Jade Fox': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Crouching Tiger, Hidden Dragon (2000), while wanted for murder, she has hidden for years inside Governor Yu's compound by posing as Jen's governess.", "scene": "Crouching Tiger, Hidden Dragon (2000): hiding as the governess", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
-  'actionmovies:T-1000': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "shape-shifting impersonation", "stealthMode": "undercover", "feat": "In Terminator 2 (1991) the liquid-metal T-1000 passes as a police officer, imitates a Pescadero State Hospital guard, and takes on Sarah Connor's appearance and voice to lure John out.", "scene": "Terminator 2: Judgment Day (1991): police disguise, hospital guard, Sarah impersonation", "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day", "continuity": "Terminator 2: Judgment Day (1991)", "limitation": "Mimicry, not invisibility", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
+  // The founding Action Movies records moved to CHARACTER_ABILITY_RECORDS_ACTIONMOVIES (catch-up batch 7, 2026-12-17).
 });
 function characterAbilityEvidence(candidate, tag) {
   if (!candidate || !candidate.pool || !candidate.n) return null;
@@ -6893,7 +7676,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'catalog.afi.com':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
+  'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',

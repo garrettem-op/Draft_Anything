@@ -3,6 +3,1036 @@
 (function(root){
 'use strict';
 const notes={
+ "actionmovies:Achilles": {
+  "flight": [
+   "no",
+   "Achilles fights on the ground in Troy (2004), relying on spear, sword and round shield; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Achilles is the Greek champion of the Trojan War; his edge is spear, sword and round shield, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Achilles reads opponents through experience and nerve, not telepathy or mind control, and wins with spear, sword and round shield."
+  ],
+  "aquatic": [
+   "no",
+   "Achilles is an air-breathing land fighter in Troy (2004), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Achilles's weapons in Troy (2004) are spear, sword and round shield; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Achilles's kit of spear, sword and round shield freezes or chills, and he has no cold or ice ability in Troy (2004)."
+  ],
+  "electric": [
+   "no",
+   "Achilles fights with spear, sword and round shield and never channels lightning or electrical attacks in Troy (2004)."
+  ],
+  "tech": [
+   "no",
+   "Achilles fights with spear, sword and round shield, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Achilles's own feats in Troy (2004) are open confrontations built on spear, sword and round shield; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Achilles moves through Troy (2004) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Achilles heals at an ordinary pace from wounds in Troy (2004) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Achilles is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Achilles is male, the Greek champion of the Trojan War, and is referred to as he throughout Troy (2004)."
+  ],
+  "red": [
+   "no",
+   "Achilles's look in Troy (2004) is bronze armour, leather and a dark cloak; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Achilles is an adult human in Troy (2004), not a child or teenager."
+  ]
+ },
+ "actionmovies:Agamemnon": {
+  "flight": [
+   "no",
+   "Agamemnon fights on the ground in Troy (2004), relying on command of the Greek army and a king's sword; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Agamemnon is the King of Mycenae who leads the Greek coalition; his edge is command of the Greek army and a king's sword, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Agamemnon reads opponents through experience and nerve, not telepathy or mind control, and wins with command of the Greek army and a king's sword."
+  ],
+  "aquatic": [
+   "no",
+   "Agamemnon is an air-breathing land fighter in Troy (2004), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Agamemnon's weapons in Troy (2004) are command of the Greek army and a king's sword; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Agamemnon's kit of command of the Greek army and a king's sword freezes or chills, and he has no cold or ice ability in Troy (2004)."
+  ],
+  "electric": [
+   "no",
+   "Agamemnon fights with command of the Greek army and a king's sword and never channels lightning or electrical attacks in Troy (2004)."
+  ],
+  "tech": [
+   "no",
+   "Agamemnon fights with command of the Greek army and a king's sword, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Agamemnon's own feats in Troy (2004) are open confrontations built on command of the Greek army and a king's sword; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Agamemnon moves through Troy (2004) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Agamemnon heals at an ordinary pace from wounds in Troy (2004) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Agamemnon is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Agamemnon is male, the King of Mycenae who leads the Greek coalition, and is referred to as he throughout Troy (2004)."
+  ],
+  "red": [
+   "no",
+   "Agamemnon's look in Troy (2004) is gilded royal armour and dark robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Agamemnon is an adult human in Troy (2004), not a child or teenager."
+  ]
+ },
+ "actionmovies:Agent Smith": {
+  "flight": [
+   "no",
+   "Agent Smith fights on the ground in The Matrix trilogy (1999-2003), relying on superhuman martial arts, a handgun and possession of other bodies; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Agent Smith is a sentient Agent program of the Matrix; his edge is superhuman martial arts, a handgun and possession of other bodies, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Smith takes over bodies by overwriting them with his own code, which the game already treats as his host-transfer teleport rather than telepathy."
+  ],
+  "aquatic": [
+   "no",
+   "Agent Smith is a program that fights on land in The Matrix trilogy (1999-2003), with no swimming feat, water breathing or water control."
+  ],
+  "fire": [
+   "no",
+   "Agent Smith's weapons in The Matrix trilogy (1999-2003) are superhuman martial arts, a handgun and possession of other bodies; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Agent Smith's kit of superhuman martial arts, a handgun and possession of other bodies freezes or chills, and he has no cold or ice ability in The Matrix trilogy (1999-2003)."
+  ],
+  "electric": [
+   "no",
+   "Agent Smith fights with superhuman martial arts, a handgun and possession of other bodies and never channels lightning or electrical attacks in The Matrix trilogy (1999-2003)."
+  ],
+  "stealth": [
+   "no",
+   "Agent Smith's own feats in The Matrix trilogy (1999-2003) are open confrontations built on superhuman martial arts, a handgun and possession of other bodies; he has no feat of hiding, disguise or infiltration."
+  ],
+  "healing": [
+   "no",
+   "When a host is shot Smith simply leaves it for another; that is host transfer, and he never mends wounds or heals anyone."
+  ],
+  "giants": [
+   "no",
+   "Agent Smith is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Agent Smith is male, a sentient Agent program of the Matrix, and is referred to as he throughout The Matrix trilogy (1999-2003)."
+  ],
+  "red": [
+   "no",
+   "Agent Smith's look in The Matrix trilogy (1999-2003) is a black suit, tie and sunglasses; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Agent Smith is an adult program in The Matrix trilogy (1999-2003), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Smith is a sentient program who leaps between hosts and moves with superhuman speed; he is no ordinary human."
+  ]
+ },
+ "actionmovies:Al Powell": {
+  "flight": [
+   "no",
+   "Al Powell fights on the ground in Die Hard (1988), relying on his service revolver and the radio link to McClane; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Al Powell is an LAPD sergeant; his edge is his service revolver and the radio link to McClane, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Al Powell reads opponents through experience and nerve, not telepathy or mind control, and wins with his service revolver and the radio link to McClane."
+  ],
+  "aquatic": [
+   "no",
+   "Al Powell is an air-breathing land fighter in Die Hard (1988), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Al Powell's weapons in Die Hard (1988) are his service revolver and the radio link to McClane; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Al Powell's kit of his service revolver and the radio link to McClane freezes or chills, and he has no cold or ice ability in Die Hard (1988)."
+  ],
+  "electric": [
+   "no",
+   "Al Powell fights with his service revolver and the radio link to McClane and never channels lightning or electrical attacks in Die Hard (1988)."
+  ],
+  "tech": [
+   "no",
+   "Al Powell fights with his service revolver and the radio link to McClane, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Al Powell's own feats in Die Hard (1988) are open confrontations built on his service revolver and the radio link to McClane; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Al Powell moves through Die Hard (1988) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Al Powell heals at an ordinary pace from wounds in Die Hard (1988) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Al Powell is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Al Powell is male, an LAPD sergeant, and is referred to as he throughout Die Hard (1988)."
+  ],
+  "red": [
+   "no",
+   "Al Powell's look in Die Hard (1988) is an LAPD uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Al Powell is an adult human in Die Hard (1988), not a child or teenager."
+  ]
+ },
+ "actionmovies:Alexander Conklin": {
+  "flight": [
+   "no",
+   "Alexander Conklin fights on the ground in The Bourne Identity (2002), relying on command of assets and surveillance; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Alexander Conklin is the CIA head of Treadstone; his edge is command of assets and surveillance, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Alexander Conklin reads opponents through experience and nerve, not telepathy or mind control, and wins with command of assets and surveillance."
+  ],
+  "aquatic": [
+   "no",
+   "Alexander Conklin is an air-breathing land fighter in The Bourne Identity (2002), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Alexander Conklin's weapons in The Bourne Identity (2002) are command of assets and surveillance; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Alexander Conklin's kit of command of assets and surveillance freezes or chills, and he has no cold or ice ability in The Bourne Identity (2002)."
+  ],
+  "electric": [
+   "no",
+   "Alexander Conklin fights with command of assets and surveillance and never channels lightning or electrical attacks in The Bourne Identity (2002)."
+  ],
+  "tech": [
+   "no",
+   "Alexander Conklin fights with command of assets and surveillance, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Alexander Conklin's own feats in The Bourne Identity (2002) are open confrontations built on command of assets and surveillance; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Alexander Conklin moves through The Bourne Identity (2002) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Alexander Conklin heals at an ordinary pace from wounds in The Bourne Identity (2002) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Alexander Conklin is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Alexander Conklin is male, the CIA head of Treadstone, and is referred to as he throughout The Bourne Identity (2002)."
+  ],
+  "red": [
+   "no",
+   "Alexander Conklin's look in The Bourne Identity (2002) is a grey suit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Alexander Conklin is an adult human in The Bourne Identity (2002), not a child or teenager."
+  ]
+ },
+ "actionmovies:Andi": {
+  "flight": [
+   "no",
+   "Andi fights on the ground in The Raid (2011), relying on pencak silat; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Andi is Tama's consigliere and Rama's estranged brother; his edge is pencak silat, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Andi reads opponents through experience and nerve, not telepathy or mind control, and wins with pencak silat."
+  ],
+  "aquatic": [
+   "no",
+   "Andi is an air-breathing land fighter in The Raid (2011), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Andi's weapons in The Raid (2011) are pencak silat; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Andi's kit of pencak silat freezes or chills, and he has no cold or ice ability in The Raid (2011)."
+  ],
+  "electric": [
+   "no",
+   "Andi fights with pencak silat and never channels lightning or electrical attacks in The Raid (2011)."
+  ],
+  "tech": [
+   "no",
+   "Andi fights with pencak silat, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Andi's own feats in The Raid (2011) are open confrontations built on pencak silat; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Andi moves through The Raid (2011) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Andi heals at an ordinary pace from wounds in The Raid (2011) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Andi is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Andi is male, Tama's consigliere and Rama's estranged brother, and is referred to as he throughout The Raid (2011)."
+  ],
+  "red": [
+   "no",
+   "Andi's look in The Raid (2011) is a pale shirt; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Andi is an adult human in The Raid (2011), not a child or teenager."
+  ]
+ },
+ "actionmovies:Ardeth Bay": {
+  "flight": [
+   "no",
+   "Ardeth Bay fights on the ground in The Mummy (1999), relying on a scimitar and his Medjai warriors; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Ardeth Bay is the leader of the Medjai; his edge is a scimitar and his Medjai warriors, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ardeth Bay reads opponents through experience and nerve, not telepathy or mind control, and wins with a scimitar and his Medjai warriors."
+  ],
+  "aquatic": [
+   "no",
+   "Ardeth Bay is an air-breathing land fighter in The Mummy (1999), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Ardeth Bay's weapons in The Mummy (1999) are a scimitar and his Medjai warriors; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ardeth Bay's kit of a scimitar and his Medjai warriors freezes or chills, and he has no cold or ice ability in The Mummy (1999)."
+  ],
+  "electric": [
+   "no",
+   "Ardeth Bay fights with a scimitar and his Medjai warriors and never channels lightning or electrical attacks in The Mummy (1999)."
+  ],
+  "tech": [
+   "no",
+   "Ardeth Bay fights with a scimitar and his Medjai warriors, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Ardeth Bay's own feats in The Mummy (1999) are open confrontations built on a scimitar and his Medjai warriors; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Ardeth Bay moves through The Mummy (1999) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ardeth Bay heals at an ordinary pace from wounds in The Mummy (1999) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ardeth Bay is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Ardeth Bay is male, the leader of the Medjai, and is referred to as he throughout The Mummy (1999)."
+  ],
+  "red": [
+   "no",
+   "Ardeth Bay's look in The Mummy (1999) is black Medjai robes and facial tattoos; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ardeth Bay is an adult human in The Mummy (1999), not a child or teenager."
+  ]
+ },
+ "actionmovies:Aslan": {
+  "flight": [
+   "no",
+   "Aslan fights on the ground in The Lion, the Witch and the Wardrobe (2005), relying on his strength, his roar and the Deeper Magic; he has no wings, flight power or piloting feat."
+  ],
+  "psychic": [
+   "no",
+   "Aslan reads opponents through experience and nerve, not telepathy or mind control, and wins with his strength, his roar and the Deeper Magic."
+  ],
+  "aquatic": [
+   "no",
+   "Aslan is an air-breathing land fighter in The Lion, the Witch and the Wardrobe (2005), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Aslan's weapons in The Lion, the Witch and the Wardrobe (2005) are his strength, his roar and the Deeper Magic; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Aslan's kit of his strength, his roar and the Deeper Magic freezes or chills, and he has no cold or ice ability in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "electric": [
+   "no",
+   "Aslan fights with his strength, his roar and the Deeper Magic and never channels lightning or electrical attacks in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "tech": [
+   "no",
+   "Aslan fights with his strength, his roar and the Deeper Magic, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Aslan's own feats in The Lion, the Witch and the Wardrobe (2005) are open confrontations built on his strength, his roar and the Deeper Magic; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Aslan moves through The Lion, the Witch and the Wardrobe (2005) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "giants": [
+   "no",
+   "Aslan is a large lion but a lion of natural size, far short of the roughly eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Aslan is male, referred to as he throughout, a great lion who leads the Narnian army."
+  ],
+  "red": [
+   "no",
+   "Aslan's look in The Lion, the Witch and the Wardrobe (2005) is a golden mane; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Aslan is an adult lion in The Lion, the Witch and the Wardrobe (2005), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Aslan is a talking lion who rises from death at the Stone Table; he is neither human nor ordinary."
+  ]
+ },
+ "actionmovies:August Walker": {
+  "flight": [
+   "no",
+   "August Walker fights on the ground in Mission: Impossible – Fallout (2018), relying on hand-to-hand fighting and firearms; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "August Walker is a CIA assassin secretly working as John Lark; his edge is hand-to-hand fighting and firearms, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "August Walker reads opponents through experience and nerve, not telepathy or mind control, and wins with hand-to-hand fighting and firearms."
+  ],
+  "aquatic": [
+   "no",
+   "August Walker is an air-breathing land fighter in Mission: Impossible – Fallout (2018), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "August Walker's weapons in Mission: Impossible – Fallout (2018) are hand-to-hand fighting and firearms; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in August Walker's kit of hand-to-hand fighting and firearms freezes or chills, and he has no cold or ice ability in Mission: Impossible – Fallout (2018)."
+  ],
+  "electric": [
+   "no",
+   "August Walker fights with hand-to-hand fighting and firearms and never channels lightning or electrical attacks in Mission: Impossible – Fallout (2018)."
+  ],
+  "tech": [
+   "no",
+   "August Walker fights with hand-to-hand fighting and firearms, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "August Walker moves through Mission: Impossible – Fallout (2018) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "August Walker heals at an ordinary pace from wounds in Mission: Impossible – Fallout (2018) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "August Walker is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "August Walker is male, a CIA assassin secretly working as John Lark, and is referred to as he throughout Mission: Impossible – Fallout (2018)."
+  ],
+  "red": [
+   "no",
+   "August Walker's look in Mission: Impossible – Fallout (2018) is a dark suit and a moustache; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "August Walker is an adult human in Mission: Impossible – Fallout (2018), not a child or teenager."
+  ]
+ },
+ "actionmovies:Azeem": {
+  "flight": [
+   "no",
+   "Azeem fights on the ground in Robin Hood: Prince of Thieves (1991), relying on a scimitar, a telescope and gunpowder; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Azeem is a Moorish warrior who swore a life debt to Robin; his edge is a scimitar, a telescope and gunpowder, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Azeem reads opponents through experience and nerve, not telepathy or mind control, and wins with a scimitar, a telescope and gunpowder."
+  ],
+  "aquatic": [
+   "no",
+   "Azeem is an air-breathing land fighter in Robin Hood: Prince of Thieves (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Azeem's weapons in Robin Hood: Prince of Thieves (1991) are a scimitar, a telescope and gunpowder; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Azeem's kit of a scimitar, a telescope and gunpowder freezes or chills, and he has no cold or ice ability in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "electric": [
+   "no",
+   "Azeem fights with a scimitar, a telescope and gunpowder and never channels lightning or electrical attacks in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "tech": [
+   "no",
+   "Azeem fights with a scimitar, a telescope and gunpowder, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Azeem's own feats in Robin Hood: Prince of Thieves (1991) are open confrontations built on a scimitar, a telescope and gunpowder; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Azeem moves through Robin Hood: Prince of Thieves (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Azeem heals at an ordinary pace from wounds in Robin Hood: Prince of Thieves (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Azeem is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Azeem is male, a Moorish warrior who swore a life debt to Robin, and is referred to as he throughout Robin Hood: Prince of Thieves (1991)."
+  ],
+  "red": [
+   "no",
+   "Azeem's look in Robin Hood: Prince of Thieves (1991) is dark Moorish robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Azeem is an adult human in Robin Hood: Prince of Thieves (1991), not a child or teenager."
+  ]
+ },
+ "actionmovies:Billy Sole": {
+  "flight": [
+   "no",
+   "Billy Sole fights on the ground in Predator (1987), relying on a rifle and a machete; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Billy Sole is the team's tracker; his edge is a rifle and a machete, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Billy Sole reads opponents through experience and nerve, not telepathy or mind control, and wins with a rifle and a machete."
+  ],
+  "aquatic": [
+   "no",
+   "Billy Sole is an air-breathing land fighter in Predator (1987), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Billy Sole's weapons in Predator (1987) are a rifle and a machete; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Billy Sole's kit of a rifle and a machete freezes or chills, and he has no cold or ice ability in Predator (1987)."
+  ],
+  "electric": [
+   "no",
+   "Billy Sole fights with a rifle and a machete and never channels lightning or electrical attacks in Predator (1987)."
+  ],
+  "tech": [
+   "no",
+   "Billy Sole fights with a rifle and a machete, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Billy Sole's own feats in Predator (1987) are open confrontations built on a rifle and a machete; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Billy Sole moves through Predator (1987) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Billy Sole heals at an ordinary pace from wounds in Predator (1987) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Billy Sole is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Billy Sole is male, the team's tracker, and is referred to as he throughout Predator (1987)."
+  ],
+  "red": [
+   "no",
+   "Billy Sole's look in Predator (1987) is olive fatigues; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Billy Sole is an adult human in Predator (1987), not a child or teenager."
+  ]
+ },
+ "actionmovies:Bishop": {
+  "magic": [
+   "no",
+   "Bishop is an android executive officer; his edge is his precise hands and remote piloting, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Bishop reads opponents through experience and nerve, not telepathy or mind control, and wins with his precise hands and remote piloting."
+  ],
+  "aquatic": [
+   "no",
+   "Bishop is a android that fights on land in Aliens (1986), with no swimming feat, water breathing or water control."
+  ],
+  "fire": [
+   "no",
+   "Bishop's weapons in Aliens (1986) are his precise hands and remote piloting; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Bishop's kit of his precise hands and remote piloting freezes or chills, and he has no cold or ice ability in Aliens (1986)."
+  ],
+  "electric": [
+   "no",
+   "Bishop fights with his precise hands and remote piloting and never channels lightning or electrical attacks in Aliens (1986)."
+  ],
+  "stealth": [
+   "no",
+   "Bishop's own feats in Aliens (1986) are open confrontations built on his precise hands and remote piloting; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Bishop moves through Aliens (1986) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The Queen tears Bishop in half and he keeps functioning as a torso, the endurance of a machine; he does not repair himself or heal others."
+  ],
+  "giants": [
+   "no",
+   "Bishop is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Bishop is male, an android executive officer, and is referred to as he throughout Aliens (1986)."
+  ],
+  "red": [
+   "no",
+   "Bishop's look in Aliens (1986) is a white shirt and slacks; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bishop is an adult android in Aliens (1986), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Bishop is a synthetic android who keeps working after the Queen tears him in half; he is not human."
+  ]
+ },
+ "actionmovies:Bryan Mills": {
+  "flight": [
+   "no",
+   "Bryan Mills fights on the ground in Taken (2008), relying on close combat, firearms and tradecraft; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Bryan Mills is a retired CIA operative; his edge is close combat, firearms and tradecraft, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Bryan Mills reads opponents through experience and nerve, not telepathy or mind control, and wins with close combat, firearms and tradecraft."
+  ],
+  "aquatic": [
+   "no",
+   "Bryan Mills is an air-breathing land fighter in Taken (2008), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Bryan Mills's weapons in Taken (2008) are close combat, firearms and tradecraft; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Bryan Mills's kit of close combat, firearms and tradecraft freezes or chills, and he has no cold or ice ability in Taken (2008)."
+  ],
+  "electric": [
+   "no",
+   "Bryan Mills fights with close combat, firearms and tradecraft and never channels lightning or electrical attacks in Taken (2008)."
+  ],
+  "tech": [
+   "no",
+   "Bryan Mills fights with close combat, firearms and tradecraft, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Bryan Mills moves through Taken (2008) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Bryan Mills heals at an ordinary pace from wounds in Taken (2008) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Bryan Mills is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Bryan Mills is male, a retired CIA operative, and is referred to as he throughout Taken (2008)."
+  ],
+  "red": [
+   "no",
+   "Bryan Mills's look in Taken (2008) is a dark jacket; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bryan Mills is an adult human in Taken (2008), not a child or teenager."
+  ]
+ },
+ "actionmovies:Colonel Bagley": {
+  "flight": [
+   "no",
+   "Colonel Bagley fights on the ground in The Last Samurai (2003), relying on command of the Imperial Army; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Colonel Bagley is Algren's former commander; his edge is command of the Imperial Army, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Colonel Bagley reads opponents through experience and nerve, not telepathy or mind control, and wins with command of the Imperial Army."
+  ],
+  "aquatic": [
+   "no",
+   "Colonel Bagley is an air-breathing land fighter in The Last Samurai (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Colonel Bagley's weapons in The Last Samurai (2003) are command of the Imperial Army; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Colonel Bagley's kit of command of the Imperial Army freezes or chills, and he has no cold or ice ability in The Last Samurai (2003)."
+  ],
+  "electric": [
+   "no",
+   "Colonel Bagley fights with command of the Imperial Army and never channels lightning or electrical attacks in The Last Samurai (2003)."
+  ],
+  "tech": [
+   "no",
+   "Colonel Bagley fights with command of the Imperial Army, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Colonel Bagley's own feats in The Last Samurai (2003) are open confrontations built on command of the Imperial Army; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Colonel Bagley moves through The Last Samurai (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Colonel Bagley heals at an ordinary pace from wounds in The Last Samurai (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Colonel Bagley is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Colonel Bagley is male, Algren's former commander, and is referred to as he throughout The Last Samurai (2003)."
+  ],
+  "red": [
+   "no",
+   "Colonel Bagley's look in The Last Samurai (2003) is a US Army officer's uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Colonel Bagley is an adult human in The Last Samurai (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Colonel Sam Trautman": {
+  "flight": [
+   "no",
+   "Colonel Sam Trautman fights on the ground in First Blood (1982), relying on command and Special Forces training; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Colonel Sam Trautman is Rambo's former commander; his edge is command and Special Forces training, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Colonel Sam Trautman reads opponents through experience and nerve, not telepathy or mind control, and wins with command and Special Forces training."
+  ],
+  "aquatic": [
+   "no",
+   "Colonel Sam Trautman is an air-breathing land fighter in First Blood (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Colonel Sam Trautman's weapons in First Blood (1982) are command and Special Forces training; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Colonel Sam Trautman's kit of command and Special Forces training freezes or chills, and he has no cold or ice ability in First Blood (1982)."
+  ],
+  "electric": [
+   "no",
+   "Colonel Sam Trautman fights with command and Special Forces training and never channels lightning or electrical attacks in First Blood (1982)."
+  ],
+  "tech": [
+   "no",
+   "Colonel Sam Trautman fights with command and Special Forces training, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Colonel Sam Trautman's own feats in First Blood (1982) are open confrontations built on command and Special Forces training; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Colonel Sam Trautman moves through First Blood (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Colonel Sam Trautman heals at an ordinary pace from wounds in First Blood (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Colonel Sam Trautman is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Colonel Sam Trautman is male, Rambo's former commander, and is referred to as he throughout First Blood (1982)."
+  ],
+  "red": [
+   "no",
+   "Colonel Sam Trautman's look in First Blood (1982) is a US Army dress uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Colonel Sam Trautman is an adult human in First Blood (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:Commodus": {
+  "flight": [
+   "no",
+   "Commodus fights on the ground in Gladiator (2000), relying on a sword and a hidden knife; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Commodus is the Emperor of Rome; his edge is a sword and a hidden knife, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Commodus reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword and a hidden knife."
+  ],
+  "aquatic": [
+   "no",
+   "Commodus is an air-breathing land fighter in Gladiator (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Commodus's weapons in Gladiator (2000) are a sword and a hidden knife; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Commodus's kit of a sword and a hidden knife freezes or chills, and he has no cold or ice ability in Gladiator (2000)."
+  ],
+  "electric": [
+   "no",
+   "Commodus fights with a sword and a hidden knife and never channels lightning or electrical attacks in Gladiator (2000)."
+  ],
+  "tech": [
+   "no",
+   "Commodus fights with a sword and a hidden knife, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Commodus's own feats in Gladiator (2000) are open confrontations built on a sword and a hidden knife; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Commodus moves through Gladiator (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Commodus heals at an ordinary pace from wounds in Gladiator (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Commodus is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Commodus is male, the Emperor of Rome, and is referred to as he throughout Gladiator (2000)."
+  ],
+  "red": [
+   "no",
+   "Commodus's look in Gladiator (2000) is white and gold imperial armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Commodus is an adult human in Gladiator (2000), not a child or teenager."
+  ]
+ },
+ "actionmovies:Conan": {
+  "flight": [
+   "no",
+   "Conan fights on the ground in Conan the Barbarian (1982), relying on his father's sword and great strength; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Conan is a Cimmerian barbarian; his edge is his father's sword and great strength, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Conan reads opponents through experience and nerve, not telepathy or mind control, and wins with his father's sword and great strength."
+  ],
+  "aquatic": [
+   "no",
+   "Conan is an air-breathing land fighter in Conan the Barbarian (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Conan's weapons in Conan the Barbarian (1982) are his father's sword and great strength; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Conan's kit of his father's sword and great strength freezes or chills, and he has no cold or ice ability in Conan the Barbarian (1982)."
+  ],
+  "electric": [
+   "no",
+   "Conan fights with his father's sword and great strength and never channels lightning or electrical attacks in Conan the Barbarian (1982)."
+  ],
+  "tech": [
+   "no",
+   "Conan fights with his father's sword and great strength, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Conan moves through Conan the Barbarian (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Conan heals at an ordinary pace from wounds in Conan the Barbarian (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Conan is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Conan is male, a Cimmerian barbarian, and is referred to as he throughout Conan the Barbarian (1982)."
+  ],
+  "red": [
+   "no",
+   "Conan's look in Conan the Barbarian (1982) is furs, leather and bare skin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Conan is an adult human in Conan the Barbarian (1982), not a child or teenager."
+  ]
+ },
  "actionmovies:Connor MacLeod": {
   "flight": [
    "no",
@@ -247,6 +1277,466 @@ const notes={
    "Connor can age after the Gathering but acquires worldwide thought awareness. The No Powers Allowed challenge excludes people with that ability."
   ]
  },
+ "actionmovies:Deputy Art Galt": {
+  "flight": [
+   "no",
+   "Deputy Art Galt fights on the ground in First Blood (1982), relying on a rifle; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Deputy Art Galt is Teasle's brutal deputy; his edge is a rifle, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Deputy Art Galt reads opponents through experience and nerve, not telepathy or mind control, and wins with a rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Deputy Art Galt is an air-breathing land fighter in First Blood (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Deputy Art Galt's weapons in First Blood (1982) are a rifle; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Deputy Art Galt's kit of a rifle freezes or chills, and he has no cold or ice ability in First Blood (1982)."
+  ],
+  "electric": [
+   "no",
+   "Deputy Art Galt fights with a rifle and never channels lightning or electrical attacks in First Blood (1982)."
+  ],
+  "tech": [
+   "no",
+   "Deputy Art Galt fights with a rifle, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Deputy Art Galt's own feats in First Blood (1982) are open confrontations built on a rifle; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Deputy Art Galt moves through First Blood (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Deputy Art Galt heals at an ordinary pace from wounds in First Blood (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Deputy Art Galt is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Deputy Art Galt is male, Teasle's brutal deputy, and is referred to as he throughout First Blood (1982)."
+  ],
+  "red": [
+   "no",
+   "Deputy Art Galt's look in First Blood (1982) is a tan deputy's uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Deputy Art Galt is an adult human in First Blood (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:Dillon": {
+  "flight": [
+   "no",
+   "Dillon fights on the ground in Predator (1987), relying on a rifle and handgun; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Dillon is a CIA agent who joins Dutch's team; his edge is a rifle and handgun, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Dillon reads opponents through experience and nerve, not telepathy or mind control, and wins with a rifle and handgun."
+  ],
+  "aquatic": [
+   "no",
+   "Dillon is an air-breathing land fighter in Predator (1987), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Dillon's weapons in Predator (1987) are a rifle and handgun; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Dillon's kit of a rifle and handgun freezes or chills, and he has no cold or ice ability in Predator (1987)."
+  ],
+  "electric": [
+   "no",
+   "Dillon fights with a rifle and handgun and never channels lightning or electrical attacks in Predator (1987)."
+  ],
+  "tech": [
+   "no",
+   "Dillon fights with a rifle and handgun, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Dillon's own feats in Predator (1987) are open confrontations built on a rifle and handgun; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Dillon moves through Predator (1987) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Dillon heals at an ordinary pace from wounds in Predator (1987) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Dillon is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Dillon is male, a CIA agent who joins Dutch's team, and is referred to as he throughout Predator (1987)."
+  ],
+  "red": [
+   "no",
+   "Dillon's look in Predator (1987) is olive fatigues; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Dillon is an adult human in Predator (1987), not a child or teenager."
+  ]
+ },
+ "actionmovies:Dutch Schaefer": {
+  "flight": [
+   "no",
+   "Dutch Schaefer fights on the ground in Predator (1987), relying on firearms, traps and a bow he made himself; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Dutch Schaefer is a special-forces rescue team leader; his edge is firearms, traps and a bow he made himself, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Dutch Schaefer reads opponents through experience and nerve, not telepathy or mind control, and wins with firearms, traps and a bow he made himself."
+  ],
+  "aquatic": [
+   "no",
+   "Dutch Schaefer is an air-breathing land fighter in Predator (1987), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Dutch Schaefer's weapons in Predator (1987) are firearms, traps and a bow he made himself; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Dutch Schaefer's kit of firearms, traps and a bow he made himself freezes or chills, and he has no cold or ice ability in Predator (1987)."
+  ],
+  "electric": [
+   "no",
+   "Dutch Schaefer fights with firearms, traps and a bow he made himself and never channels lightning or electrical attacks in Predator (1987)."
+  ],
+  "tech": [
+   "no",
+   "Dutch Schaefer fights with firearms, traps and a bow he made himself, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Dutch Schaefer moves through Predator (1987) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Dutch Schaefer heals at an ordinary pace from wounds in Predator (1987) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Dutch Schaefer is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Dutch Schaefer is male, a special-forces rescue team leader, and is referred to as he throughout Predator (1987)."
+  ],
+  "red": [
+   "no",
+   "Dutch Schaefer's look in Predator (1987) is olive fatigues and mud camouflage; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Dutch Schaefer is an adult human in Predator (1987), not a child or teenager."
+  ]
+ },
+ "actionmovies:Dwayne Hicks": {
+  "flight": [
+   "no",
+   "Dwayne Hicks fights on the ground in Aliens (1986), relying on a shotgun and pulse rifle; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Dwayne Hicks is a Colonial Marine corporal; his edge is a shotgun and pulse rifle, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Dwayne Hicks reads opponents through experience and nerve, not telepathy or mind control, and wins with a shotgun and pulse rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Dwayne Hicks is an air-breathing land fighter in Aliens (1986), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Dwayne Hicks's weapons in Aliens (1986) are a shotgun and pulse rifle; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Dwayne Hicks's kit of a shotgun and pulse rifle freezes or chills, and he has no cold or ice ability in Aliens (1986)."
+  ],
+  "electric": [
+   "no",
+   "Dwayne Hicks fights with a shotgun and pulse rifle and never channels lightning or electrical attacks in Aliens (1986)."
+  ],
+  "tech": [
+   "no",
+   "Dwayne Hicks fights with a shotgun and pulse rifle, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Dwayne Hicks's own feats in Aliens (1986) are open confrontations built on a shotgun and pulse rifle; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Dwayne Hicks moves through Aliens (1986) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Dwayne Hicks heals at an ordinary pace from wounds in Aliens (1986) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Dwayne Hicks is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Dwayne Hicks is male, a Colonial Marine corporal, and is referred to as he throughout Aliens (1986)."
+  ],
+  "red": [
+   "no",
+   "Dwayne Hicks's look in Aliens (1986) is Colonial Marine armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Dwayne Hicks is an adult human in Aliens (1986), not a child or teenager."
+  ]
+ },
+ "actionmovies:Elizabeth Swann": {
+  "flight": [
+   "no",
+   "Elizabeth Swann fights on the ground in The Curse of the Black Pearl (2003), relying on a sword, wit and nerve; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Elizabeth Swann is the governor's daughter turned pirate; her edge is a sword, wit and nerve, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Elizabeth Swann reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword, wit and nerve."
+  ],
+  "aquatic": [
+   "no",
+   "Elizabeth Swann is an air-breathing land fighter in The Curse of the Black Pearl (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Elizabeth Swann's weapons in The Curse of the Black Pearl (2003) are a sword, wit and nerve; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Elizabeth Swann's kit of a sword, wit and nerve freezes or chills, and she has no cold or ice ability in The Curse of the Black Pearl (2003)."
+  ],
+  "electric": [
+   "no",
+   "Elizabeth Swann fights with a sword, wit and nerve and never channels lightning or electrical attacks in The Curse of the Black Pearl (2003)."
+  ],
+  "tech": [
+   "no",
+   "Elizabeth Swann fights with a sword, wit and nerve, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Elizabeth Swann's own feats in The Curse of the Black Pearl (2003) are open confrontations built on a sword, wit and nerve; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Elizabeth Swann moves through The Curse of the Black Pearl (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Elizabeth Swann heals at an ordinary pace from wounds in The Curse of the Black Pearl (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Elizabeth Swann is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Elizabeth Swann's look in The Curse of the Black Pearl (2003) is white gowns, later pirate clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Elizabeth Swann is an adult human in The Curse of the Black Pearl (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Ellen Ripley": {
+  "flight": [
+   "no",
+   "Ellen Ripley fights on the ground in Aliens (1986), relying on a pulse rifle with grenade launcher, a flamethrower and a power loader; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Ellen Ripley is the sole survivor of the Nostromo; her edge is a pulse rifle with grenade launcher, a flamethrower and a power loader, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ellen Ripley reads opponents through experience and nerve, not telepathy or mind control, and wins with a pulse rifle with grenade launcher, a flamethrower and a power loader."
+  ],
+  "aquatic": [
+   "no",
+   "Ellen Ripley is an air-breathing land fighter in Aliens (1986), with no water breathing, swimming power or water control."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ellen Ripley's kit of a pulse rifle with grenade launcher, a flamethrower and a power loader freezes or chills, and she has no cold or ice ability in Aliens (1986)."
+  ],
+  "electric": [
+   "no",
+   "Ellen Ripley fights with a pulse rifle with grenade launcher, a flamethrower and a power loader and never channels lightning or electrical attacks in Aliens (1986)."
+  ],
+  "stealth": [
+   "no",
+   "Ellen Ripley's own feats in Aliens (1986) are open confrontations built on a pulse rifle with grenade launcher, a flamethrower and a power loader; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Ellen Ripley moves through Aliens (1986) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ellen Ripley heals at an ordinary pace from wounds in Aliens (1986) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ellen Ripley is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Ellen Ripley's look in Aliens (1986) is grey fatigues; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ellen Ripley is an adult human in Aliens (1986), not a child or teenager."
+  ]
+ },
+ "actionmovies:Ethan Hunt": {
+  "magic": [
+   "no",
+   "Ethan Hunt is the IMF's top field agent; his edge is stunts, chases, firearms and hand-to-hand fighting, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ethan Hunt reads opponents through experience and nerve, not telepathy or mind control, and wins with stunts, chases, firearms and hand-to-hand fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Ethan Hunt is an air-breathing land fighter in Mission: Impossible – Fallout (2018), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Ethan Hunt's weapons in Mission: Impossible – Fallout (2018) are stunts, chases, firearms and hand-to-hand fighting; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ethan Hunt's kit of stunts, chases, firearms and hand-to-hand fighting freezes or chills, and he has no cold or ice ability in Mission: Impossible – Fallout (2018)."
+  ],
+  "electric": [
+   "no",
+   "Ethan Hunt fights with stunts, chases, firearms and hand-to-hand fighting and never channels lightning or electrical attacks in Mission: Impossible – Fallout (2018)."
+  ],
+  "tech": [
+   "no",
+   "In Fallout the masks, hacking and bomb work come from Benji and Luther; Ethan's own contribution is piloting, running and fighting."
+  ],
+  "teleport": [
+   "no",
+   "Ethan Hunt moves through Mission: Impossible – Fallout (2018) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ethan Hunt heals at an ordinary pace from wounds in Mission: Impossible – Fallout (2018) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ethan Hunt is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Ethan Hunt is male, the IMF's top field agent, and is referred to as he throughout Mission: Impossible – Fallout (2018)."
+  ],
+  "red": [
+   "no",
+   "Ethan Hunt's look in Mission: Impossible – Fallout (2018) is dark plain clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ethan Hunt is an adult human in Mission: Impossible – Fallout (2018), not a child or teenager."
+  ]
+ },
+ "actionmovies:Evelyn Carnahan": {
+  "flight": [
+   "no",
+   "Evelyn Carnahan fights on the ground in The Mummy (1999), relying on knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra; she has no wings, flight power or piloting feat."
+  ],
+  "psychic": [
+   "no",
+   "Evelyn Carnahan reads opponents through experience and nerve, not telepathy or mind control, and wins with knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra."
+  ],
+  "aquatic": [
+   "no",
+   "Evelyn Carnahan is an air-breathing land fighter in The Mummy (1999), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Evelyn Carnahan's weapons in The Mummy (1999) are knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Evelyn Carnahan's kit of knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra freezes or chills, and she has no cold or ice ability in The Mummy (1999)."
+  ],
+  "electric": [
+   "no",
+   "Evelyn Carnahan fights with knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra and never channels lightning or electrical attacks in The Mummy (1999)."
+  ],
+  "tech": [
+   "no",
+   "Evelyn Carnahan fights with knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Evelyn Carnahan's own feats in The Mummy (1999) are open confrontations built on knowledge of ancient Egyptian and the Books of the Dead and of Amun-Ra; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Evelyn Carnahan moves through The Mummy (1999) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Evelyn Carnahan heals at an ordinary pace from wounds in The Mummy (1999) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Evelyn Carnahan is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Evelyn Carnahan's look in The Mummy (1999) is a 1920s skirt and blouse; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Evelyn Carnahan is an adult human in The Mummy (1999), not a child or teenager."
+  ]
+ },
  "actionmovies:Frankenstein's Monster": {
   "flight": [
    "no",
@@ -313,6 +1803,424 @@ const notes={
    "A reanimated creature built from corpses with superhuman strength, not an ordinary human."
   ]
  },
+ "actionmovies:Gogo Yubari": {
+  "flight": [
+   "no",
+   "Gogo Yubari fights on the ground in Kill Bill: Volume 1 (2003), relying on a meteor hammer; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Gogo Yubari is O-Ren's seventeen-year-old bodyguard; her edge is a meteor hammer, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Gogo Yubari reads opponents through experience and nerve, not telepathy or mind control, and wins with a meteor hammer."
+  ],
+  "aquatic": [
+   "no",
+   "Gogo Yubari is an air-breathing land fighter in Kill Bill: Volume 1 (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Gogo Yubari's weapons in Kill Bill: Volume 1 (2003) are a meteor hammer; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Gogo Yubari's kit of a meteor hammer freezes or chills, and she has no cold or ice ability in Kill Bill: Volume 1 (2003)."
+  ],
+  "electric": [
+   "no",
+   "Gogo Yubari fights with a meteor hammer and never channels lightning or electrical attacks in Kill Bill: Volume 1 (2003)."
+  ],
+  "tech": [
+   "no",
+   "Gogo Yubari fights with a meteor hammer, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Gogo Yubari's own feats in Kill Bill: Volume 1 (2003) are open confrontations built on a meteor hammer; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Gogo Yubari moves through Kill Bill: Volume 1 (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Gogo Yubari heals at an ordinary pace from wounds in Kill Bill: Volume 1 (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Gogo Yubari is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Gogo Yubari's look in Kill Bill: Volume 1 (2003) is a Japanese school uniform; red is not the dominant color of the design."
+  ]
+ },
+ "actionmovies:Gorgo": {
+  "flight": [
+   "no",
+   "Gorgo fights on the ground in 300 (2006), relying on political cunning and a hidden dagger; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Gorgo is the Queen of Sparta; her edge is political cunning and a hidden dagger, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Gorgo reads opponents through experience and nerve, not telepathy or mind control, and wins with political cunning and a hidden dagger."
+  ],
+  "aquatic": [
+   "no",
+   "Gorgo is an air-breathing land fighter in 300 (2006), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Gorgo's weapons in 300 (2006) are political cunning and a hidden dagger; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Gorgo's kit of political cunning and a hidden dagger freezes or chills, and she has no cold or ice ability in 300 (2006)."
+  ],
+  "electric": [
+   "no",
+   "Gorgo fights with political cunning and a hidden dagger and never channels lightning or electrical attacks in 300 (2006)."
+  ],
+  "tech": [
+   "no",
+   "Gorgo fights with political cunning and a hidden dagger, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Gorgo's own feats in 300 (2006) are open confrontations built on political cunning and a hidden dagger; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Gorgo moves through 300 (2006) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Gorgo heals at an ordinary pace from wounds in 300 (2006) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Gorgo is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Gorgo's look in 300 (2006) is flowing white and gold Spartan robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Gorgo is an adult human in 300 (2006), not a child or teenager."
+  ]
+ },
+ "actionmovies:Guy of Gisborne": {
+  "flight": [
+   "no",
+   "Guy of Gisborne fights on the ground in Robin Hood: Prince of Thieves (1991), relying on sword and the Sheriff's soldiers; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Guy of Gisborne is the Sheriff's cousin and enforcer; his edge is sword and the Sheriff's soldiers, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Guy of Gisborne reads opponents through experience and nerve, not telepathy or mind control, and wins with sword and the Sheriff's soldiers."
+  ],
+  "aquatic": [
+   "no",
+   "Guy of Gisborne is an air-breathing land fighter in Robin Hood: Prince of Thieves (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Guy of Gisborne's weapons in Robin Hood: Prince of Thieves (1991) are sword and the Sheriff's soldiers; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Guy of Gisborne's kit of sword and the Sheriff's soldiers freezes or chills, and he has no cold or ice ability in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "electric": [
+   "no",
+   "Guy of Gisborne fights with sword and the Sheriff's soldiers and never channels lightning or electrical attacks in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "tech": [
+   "no",
+   "Guy of Gisborne fights with sword and the Sheriff's soldiers, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Guy of Gisborne's own feats in Robin Hood: Prince of Thieves (1991) are open confrontations built on sword and the Sheriff's soldiers; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Guy of Gisborne moves through Robin Hood: Prince of Thieves (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Guy of Gisborne heals at an ordinary pace from wounds in Robin Hood: Prince of Thieves (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Guy of Gisborne is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Guy of Gisborne is male, the Sheriff's cousin and enforcer, and is referred to as he throughout Robin Hood: Prince of Thieves (1991)."
+  ],
+  "red": [
+   "no",
+   "Guy of Gisborne's look in Robin Hood: Prince of Thieves (1991) is black leather armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Guy of Gisborne is an adult human in Robin Hood: Prince of Thieves (1991), not a child or teenager."
+  ]
+ },
+ "actionmovies:Han": {
+  "flight": [
+   "no",
+   "Han fights on the ground in Enter the Dragon (1973), relying on martial arts and his metal prosthetic hand; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Han is a renegade Shaolin who runs an island drug empire; his edge is martial arts and his metal prosthetic hand, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Han reads opponents through experience and nerve, not telepathy or mind control, and wins with martial arts and his metal prosthetic hand."
+  ],
+  "aquatic": [
+   "no",
+   "Han is an air-breathing land fighter in Enter the Dragon (1973), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Han's weapons in Enter the Dragon (1973) are martial arts and his metal prosthetic hand; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Han's kit of martial arts and his metal prosthetic hand freezes or chills, and he has no cold or ice ability in Enter the Dragon (1973)."
+  ],
+  "electric": [
+   "no",
+   "Han fights with martial arts and his metal prosthetic hand and never channels lightning or electrical attacks in Enter the Dragon (1973)."
+  ],
+  "stealth": [
+   "no",
+   "Han's own feats in Enter the Dragon (1973) are open confrontations built on martial arts and his metal prosthetic hand; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Han moves through Enter the Dragon (1973) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Han heals at an ordinary pace from wounds in Enter the Dragon (1973) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Han is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Han is male, a renegade Shaolin who runs an island drug empire, and is referred to as he throughout Enter the Dragon (1973)."
+  ],
+  "red": [
+   "no",
+   "Han's look in Enter the Dragon (1973) is white robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Han is an adult human in Enter the Dragon (1973), not a child or teenager."
+  ]
+ },
+ "actionmovies:Hans Gruber": {
+  "flight": [
+   "no",
+   "Hans Gruber fights on the ground in Die Hard (1988), relying on planning, bluff and a pistol; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Hans Gruber is a German criminal mastermind posing as a terrorist; his edge is planning, bluff and a pistol, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Hans Gruber reads opponents through experience and nerve, not telepathy or mind control, and wins with planning, bluff and a pistol."
+  ],
+  "aquatic": [
+   "no",
+   "Hans Gruber is an air-breathing land fighter in Die Hard (1988), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Hans Gruber's weapons in Die Hard (1988) are planning, bluff and a pistol; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Hans Gruber's kit of planning, bluff and a pistol freezes or chills, and he has no cold or ice ability in Die Hard (1988)."
+  ],
+  "electric": [
+   "no",
+   "Hans Gruber fights with planning, bluff and a pistol and never channels lightning or electrical attacks in Die Hard (1988)."
+  ],
+  "tech": [
+   "no",
+   "Hans Gruber fights with planning, bluff and a pistol, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Hans Gruber moves through Die Hard (1988) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Hans Gruber heals at an ordinary pace from wounds in Die Hard (1988) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Hans Gruber is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Hans Gruber is male, a German criminal mastermind posing as a terrorist, and is referred to as he throughout Die Hard (1988)."
+  ],
+  "red": [
+   "no",
+   "Hans Gruber's look in Die Hard (1988) is a dark tailored suit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hans Gruber is an adult human in Die Hard (1988), not a child or teenager."
+  ]
+ },
+ "actionmovies:Hector": {
+  "flight": [
+   "no",
+   "Hector fights on the ground in Troy (2004), relying on sword, spear and shield; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Hector is the crown prince and chief defender of Troy; his edge is sword, spear and shield, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Hector reads opponents through experience and nerve, not telepathy or mind control, and wins with sword, spear and shield."
+  ],
+  "aquatic": [
+   "no",
+   "Hector is an air-breathing land fighter in Troy (2004), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Hector's weapons in Troy (2004) are sword, spear and shield; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Hector's kit of sword, spear and shield freezes or chills, and he has no cold or ice ability in Troy (2004)."
+  ],
+  "electric": [
+   "no",
+   "Hector fights with sword, spear and shield and never channels lightning or electrical attacks in Troy (2004)."
+  ],
+  "tech": [
+   "no",
+   "Hector fights with sword, spear and shield, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Hector's own feats in Troy (2004) are open confrontations built on sword, spear and shield; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Hector moves through Troy (2004) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Hector heals at an ordinary pace from wounds in Troy (2004) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Hector is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Hector is male, the crown prince and chief defender of Troy, and is referred to as he throughout Troy (2004)."
+  ],
+  "red": [
+   "no",
+   "Hector's look in Troy (2004) is bronze Trojan armour and a dark cloak; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hector is an adult human in Troy (2004), not a child or teenager."
+  ]
+ },
+ "actionmovies:Hector Barbossa": {
+  "flight": [
+   "no",
+   "Hector Barbossa fights on the ground in The Curse of the Black Pearl (2003), relying on a cutlass and his undead crew; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Hector Barbossa is the cursed captain of the Black Pearl; his edge is a cutlass and his undead crew, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Hector Barbossa reads opponents through experience and nerve, not telepathy or mind control, and wins with a cutlass and his undead crew."
+  ],
+  "aquatic": [
+   "no",
+   "Hector Barbossa is an air-breathing land fighter in The Curse of the Black Pearl (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Hector Barbossa's weapons in The Curse of the Black Pearl (2003) are a cutlass and his undead crew; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Hector Barbossa's kit of a cutlass and his undead crew freezes or chills, and he has no cold or ice ability in The Curse of the Black Pearl (2003)."
+  ],
+  "electric": [
+   "no",
+   "Hector Barbossa fights with a cutlass and his undead crew and never channels lightning or electrical attacks in The Curse of the Black Pearl (2003)."
+  ],
+  "tech": [
+   "no",
+   "Hector Barbossa fights with a cutlass and his undead crew, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Hector Barbossa's own feats in The Curse of the Black Pearl (2003) are open confrontations built on a cutlass and his undead crew; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Hector Barbossa moves through The Curse of the Black Pearl (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Barbossa's curse stops him from dying, but nothing mends: in moonlight he is a skeleton and Jack's shot kills him once the curse breaks."
+  ],
+  "giants": [
+   "no",
+   "Hector Barbossa is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Hector Barbossa is male, the cursed captain of the Black Pearl, and is referred to as he throughout The Curse of the Black Pearl (2003)."
+  ],
+  "red": [
+   "no",
+   "Hector Barbossa's look in The Curse of the Black Pearl (2003) is a wide feathered hat and brown coat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hector Barbossa is an adult human in The Curse of the Black Pearl (2003), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "While cursed by the Aztec gold Barbossa cannot be killed and shows as a skeleton in moonlight, so he is not an ordinary human."
+  ]
+ },
  "actionmovies:Hellboy": {
   "flight": [
    "no",
@@ -367,6 +2275,2018 @@ const notes={
    "A demon with a healing factor, fire immunity and superhuman strength, not an ordinary human."
   ]
  },
+ "actionmovies:Ilsa Faust": {
+  "flight": [
+   "no",
+   "Ilsa Faust fights on the ground in Mission: Impossible – Fallout (2018), relying on hand-to-hand fighting and firearms; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Ilsa Faust is an MI6 agent; her edge is hand-to-hand fighting and firearms, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ilsa Faust reads opponents through experience and nerve, not telepathy or mind control, and wins with hand-to-hand fighting and firearms."
+  ],
+  "aquatic": [
+   "no",
+   "Ilsa Faust is an air-breathing land fighter in Mission: Impossible – Fallout (2018), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Ilsa Faust's weapons in Mission: Impossible – Fallout (2018) are hand-to-hand fighting and firearms; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ilsa Faust's kit of hand-to-hand fighting and firearms freezes or chills, and she has no cold or ice ability in Mission: Impossible – Fallout (2018)."
+  ],
+  "electric": [
+   "no",
+   "Ilsa Faust fights with hand-to-hand fighting and firearms and never channels lightning or electrical attacks in Mission: Impossible – Fallout (2018)."
+  ],
+  "tech": [
+   "no",
+   "Ilsa Faust fights with hand-to-hand fighting and firearms, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "In Fallout Ilsa works openly as an MI6 agent hunting Lane, fighting in the Paris club and the Kashmir camp rather than in disguise."
+  ],
+  "teleport": [
+   "no",
+   "Ilsa Faust moves through Mission: Impossible – Fallout (2018) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ilsa Faust heals at an ordinary pace from wounds in Mission: Impossible – Fallout (2018) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ilsa Faust is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Ilsa Faust's look in Mission: Impossible – Fallout (2018) is dark tactical clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ilsa Faust is an adult human in Mission: Impossible – Fallout (2018), not a child or teenager."
+  ]
+ },
+ "actionmovies:Imhotep": {
+  "flight": [
+   "no",
+   "Imhotep's sandstorm brings down the plane, but he himself walks and rises from tombs; the film shows him casting the storm, not flying."
+  ],
+  "aquatic": [
+   "no",
+   "Imhotep is an air-breathing land fighter in The Mummy (1999), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Imhotep's weapons in The Mummy (1999) are sorcery, the Plagues of Egypt and his mummified servants; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Imhotep's kit of sorcery, the Plagues of Egypt and his mummified servants freezes or chills, and he has no cold or ice ability in The Mummy (1999)."
+  ],
+  "electric": [
+   "no",
+   "Imhotep fights with sorcery, the Plagues of Egypt and his mummified servants and never channels lightning or electrical attacks in The Mummy (1999)."
+  ],
+  "tech": [
+   "no",
+   "Imhotep fights with sorcery, the Plagues of Egypt and his mummified servants, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Imhotep's own feats in The Mummy (1999) are open confrontations built on sorcery, the Plagues of Egypt and his mummified servants; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Imhotep moves through The Mummy (1999) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "giants": [
+   "no",
+   "Imhotep is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Imhotep is male, a cursed Egyptian high priest raised as a mummy, and is referred to as he throughout The Mummy (1999)."
+  ],
+  "red": [
+   "no",
+   "Imhotep's look in The Mummy (1999) is bandages and rotting flesh, then a shaven-headed priest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Imhotep is an adult undead priest in The Mummy (1999), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Imhotep is a cursed undead priest who regenerates by killing and casts plagues; he is no ordinary human."
+  ]
+ },
+ "actionmovies:Immortan Joe": {
+  "flight": [
+   "no",
+   "Immortan Joe fights on the ground in Mad Max: Fury Road (2015), relying on his War Boys, his water and his armoured breathing mask; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Immortan Joe is the warlord of the Citadel; his edge is his War Boys, his water and his armoured breathing mask, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Immortan Joe reads opponents through experience and nerve, not telepathy or mind control, and wins with his War Boys, his water and his armoured breathing mask."
+  ],
+  "aquatic": [
+   "no",
+   "Immortan Joe is an air-breathing land fighter in Mad Max: Fury Road (2015), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Immortan Joe's weapons in Mad Max: Fury Road (2015) are his War Boys, his water and his armoured breathing mask; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Immortan Joe's kit of his War Boys, his water and his armoured breathing mask freezes or chills, and he has no cold or ice ability in Mad Max: Fury Road (2015)."
+  ],
+  "electric": [
+   "no",
+   "Immortan Joe fights with his War Boys, his water and his armoured breathing mask and never channels lightning or electrical attacks in Mad Max: Fury Road (2015)."
+  ],
+  "tech": [
+   "no",
+   "Immortan Joe fights with his War Boys, his water and his armoured breathing mask, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Immortan Joe's own feats in Mad Max: Fury Road (2015) are open confrontations built on his War Boys, his water and his armoured breathing mask; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Immortan Joe moves through Mad Max: Fury Road (2015) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Immortan Joe heals at an ordinary pace from wounds in Mad Max: Fury Road (2015) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Immortan Joe is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Immortan Joe is male, the warlord of the Citadel, and is referred to as he throughout Mad Max: Fury Road (2015)."
+  ],
+  "red": [
+   "no",
+   "Immortan Joe's look in Mad Max: Fury Road (2015) is clear plastic armour and a skull mask; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Immortan Joe is an adult human in Mad Max: Fury Road (2015), not a child or teenager."
+  ]
+ },
+ "actionmovies:Imperator Furiosa": {
+  "flight": [
+   "no",
+   "Imperator Furiosa fights on the ground in Mad Max: Fury Road (2015), relying on driving the War Rig, rifles and a mechanical arm; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Imperator Furiosa is an Imperator of Immortan Joe; her edge is driving the War Rig, rifles and a mechanical arm, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Imperator Furiosa reads opponents through experience and nerve, not telepathy or mind control, and wins with driving the War Rig, rifles and a mechanical arm."
+  ],
+  "aquatic": [
+   "no",
+   "Imperator Furiosa is an air-breathing land fighter in Mad Max: Fury Road (2015), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Imperator Furiosa's weapons in Mad Max: Fury Road (2015) are driving the War Rig, rifles and a mechanical arm; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Imperator Furiosa's kit of driving the War Rig, rifles and a mechanical arm freezes or chills, and she has no cold or ice ability in Mad Max: Fury Road (2015)."
+  ],
+  "electric": [
+   "no",
+   "Imperator Furiosa fights with driving the War Rig, rifles and a mechanical arm and never channels lightning or electrical attacks in Mad Max: Fury Road (2015)."
+  ],
+  "tech": [
+   "no",
+   "Furiosa's mechanical arm is a prosthesis and the War Rig is a truck she drives; she fights with them rather than with gadgets of her own; a judgement call."
+  ],
+  "stealth": [
+   "no",
+   "Imperator Furiosa's own feats in Mad Max: Fury Road (2015) are open confrontations built on driving the War Rig, rifles and a mechanical arm; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Imperator Furiosa moves through Mad Max: Fury Road (2015) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Imperator Furiosa heals at an ordinary pace from wounds in Mad Max: Fury Road (2015) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Imperator Furiosa is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Imperator Furiosa's look in Mad Max: Fury Road (2015) is a shaved head and black grease; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Imperator Furiosa is an adult human in Mad Max: Fury Road (2015), not a child or teenager."
+  ]
+ },
+ "actionmovies:Iosef Tarasov": {
+  "flight": [
+   "no",
+   "Iosef Tarasov fights on the ground in John Wick (2014), relying on his father's men; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Iosef Tarasov is Viggo's son; his edge is his father's men, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Iosef Tarasov reads opponents through experience and nerve, not telepathy or mind control, and wins with his father's men."
+  ],
+  "aquatic": [
+   "no",
+   "Iosef Tarasov is an air-breathing land fighter in John Wick (2014), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Iosef Tarasov's weapons in John Wick (2014) are his father's men; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Iosef Tarasov's kit of his father's men freezes or chills, and he has no cold or ice ability in John Wick (2014)."
+  ],
+  "electric": [
+   "no",
+   "Iosef Tarasov fights with his father's men and never channels lightning or electrical attacks in John Wick (2014)."
+  ],
+  "tech": [
+   "no",
+   "Iosef Tarasov fights with his father's men, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Iosef Tarasov's own feats in John Wick (2014) are open confrontations built on his father's men; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Iosef Tarasov moves through John Wick (2014) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Iosef Tarasov heals at an ordinary pace from wounds in John Wick (2014) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Iosef Tarasov is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Iosef Tarasov is male, Viggo's son, and is referred to as he throughout John Wick (2014)."
+  ],
+  "red": [
+   "no",
+   "Iosef Tarasov's look in John Wick (2014) is a leather jacket; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Iosef Tarasov is an adult human in John Wick (2014), not a child or teenager."
+  ]
+ },
+ "actionmovies:Jack Sparrow": {
+  "flight": [
+   "no",
+   "Jack Sparrow fights on the ground in The Curse of the Black Pearl (2003), relying on cutlass, pistol, the magic compass and cunning; he has no wings, flight power or piloting feat."
+  ],
+  "psychic": [
+   "no",
+   "Jack Sparrow reads opponents through experience and nerve, not telepathy or mind control, and wins with cutlass, pistol, the magic compass and cunning."
+  ],
+  "aquatic": [
+   "no",
+   "Jack Sparrow is an air-breathing land fighter in The Curse of the Black Pearl (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Jack Sparrow's weapons in The Curse of the Black Pearl (2003) are cutlass, pistol, the magic compass and cunning; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jack Sparrow's kit of cutlass, pistol, the magic compass and cunning freezes or chills, and he has no cold or ice ability in The Curse of the Black Pearl (2003)."
+  ],
+  "electric": [
+   "no",
+   "Jack Sparrow fights with cutlass, pistol, the magic compass and cunning and never channels lightning or electrical attacks in The Curse of the Black Pearl (2003)."
+  ],
+  "tech": [
+   "no",
+   "Jack Sparrow fights with cutlass, pistol, the magic compass and cunning, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Jack Sparrow's own feats in The Curse of the Black Pearl (2003) are open confrontations built on cutlass, pistol, the magic compass and cunning; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Jack Sparrow moves through The Curse of the Black Pearl (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Jack Sparrow heals at an ordinary pace from wounds in The Curse of the Black Pearl (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Jack Sparrow is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Jack Sparrow is male, a pirate captain, and is referred to as he throughout The Curse of the Black Pearl (2003)."
+  ],
+  "red": [
+   "no",
+   "Jack Sparrow's look in The Curse of the Black Pearl (2003) is a red bandana and weathered brown coat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jack Sparrow is an adult human in The Curse of the Black Pearl (2003), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "In The Curse of the Black Pearl Jack takes a cursed Aztec medallion and duels Barbossa as an unkillable skeleton in the moonlight, so the drafted Jack is not ordinary."
+  ]
+ },
+ "actionmovies:Jade Fox": {
+  "flight": [
+   "no",
+   "Jade Fox fights on the ground in Crouching Tiger, Hidden Dragon (2000), relying on martial arts and poison darts; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Jade Fox is an outlaw who stole the Wudang manual; her edge is martial arts and poison darts, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Jade Fox reads opponents through experience and nerve, not telepathy or mind control, and wins with martial arts and poison darts."
+  ],
+  "aquatic": [
+   "no",
+   "Jade Fox is an air-breathing land fighter in Crouching Tiger, Hidden Dragon (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Jade Fox's weapons in Crouching Tiger, Hidden Dragon (2000) are martial arts and poison darts; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jade Fox's kit of martial arts and poison darts freezes or chills, and she has no cold or ice ability in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "electric": [
+   "no",
+   "Jade Fox fights with martial arts and poison darts and never channels lightning or electrical attacks in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "tech": [
+   "no",
+   "Jade Fox fights with martial arts and poison darts, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Jade Fox moves through Crouching Tiger, Hidden Dragon (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Jade Fox heals at an ordinary pace from wounds in Crouching Tiger, Hidden Dragon (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Jade Fox is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Jade Fox's look in Crouching Tiger, Hidden Dragon (2000) is dark robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jade Fox is an adult human in Crouching Tiger, Hidden Dragon (2000), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Jade Fox fights with Wudang skills from a stolen manual, and the film treats her as a wuxia fighter rather than an ordinary woman, which the game already reflects."
+  ]
+ },
+ "actionmovies:Jason Bourne": {
+  "flight": [
+   "no",
+   "Jason Bourne fights on the ground in The Bourne Identity (2002), relying on hand-to-hand combat, firearms and tradecraft; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Jason Bourne is an amnesiac Treadstone assassin; his edge is hand-to-hand combat, firearms and tradecraft, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Jason Bourne reads opponents through experience and nerve, not telepathy or mind control, and wins with hand-to-hand combat, firearms and tradecraft."
+  ],
+  "aquatic": [
+   "no",
+   "Jason Bourne is an air-breathing land fighter in The Bourne Identity (2002), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Jason Bourne's weapons in The Bourne Identity (2002) are hand-to-hand combat, firearms and tradecraft; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jason Bourne's kit of hand-to-hand combat, firearms and tradecraft freezes or chills, and he has no cold or ice ability in The Bourne Identity (2002)."
+  ],
+  "electric": [
+   "no",
+   "Jason Bourne fights with hand-to-hand combat, firearms and tradecraft and never channels lightning or electrical attacks in The Bourne Identity (2002)."
+  ],
+  "tech": [
+   "no",
+   "Jason Bourne fights with hand-to-hand combat, firearms and tradecraft, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Jason Bourne moves through The Bourne Identity (2002) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Jason Bourne heals at an ordinary pace from wounds in The Bourne Identity (2002) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Jason Bourne is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Jason Bourne is male, an amnesiac Treadstone assassin, and is referred to as he throughout The Bourne Identity (2002)."
+  ],
+  "red": [
+   "no",
+   "Jason Bourne's look in The Bourne Identity (2002) is a dark jacket and plain clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jason Bourne is an adult human in The Bourne Identity (2002), not a child or teenager."
+  ]
+ },
+ "actionmovies:Jen Yu": {
+  "magic": [
+   "no",
+   "Jen Yu is a governor's daughter secretly trained by Jade Fox; her edge is the Green Destiny and martial arts, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Jen Yu reads opponents through experience and nerve, not telepathy or mind control, and wins with the Green Destiny and martial arts."
+  ],
+  "aquatic": [
+   "no",
+   "Jen Yu is an air-breathing land fighter in Crouching Tiger, Hidden Dragon (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Jen Yu's weapons in Crouching Tiger, Hidden Dragon (2000) are the Green Destiny and martial arts; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jen Yu's kit of the Green Destiny and martial arts freezes or chills, and she has no cold or ice ability in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "electric": [
+   "no",
+   "Jen Yu fights with the Green Destiny and martial arts and never channels lightning or electrical attacks in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "tech": [
+   "no",
+   "Jen Yu fights with the Green Destiny and martial arts, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Jen Yu moves through Crouching Tiger, Hidden Dragon (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Jen Yu heals at an ordinary pace from wounds in Crouching Tiger, Hidden Dragon (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Jen Yu is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Jen Yu's look in Crouching Tiger, Hidden Dragon (2000) is pale silk robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jen Yu is an adult human in Crouching Tiger, Hidden Dragon (2000), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Jen leaps over rooftops and floats down from Wudang Mountain with wuxia lightness skill beyond any ordinary human."
+  ]
+ },
+ "actionmovies:John Connor (1991)": {
+  "flight": [
+   "no",
+   "John Connor (1991) fights on the ground in Terminator 2: Judgment Day (1991), relying on his wits and a reprogrammed Terminator; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "John Connor (1991) is the ten-year-old future resistance leader; his edge is his wits and a reprogrammed Terminator, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "John Connor (1991) reads opponents through experience and nerve, not telepathy or mind control, and wins with his wits and a reprogrammed Terminator."
+  ],
+  "aquatic": [
+   "no",
+   "John Connor (1991) is an air-breathing land fighter in Terminator 2: Judgment Day (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "John Connor (1991)'s weapons in Terminator 2: Judgment Day (1991) are his wits and a reprogrammed Terminator; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in John Connor (1991)'s kit of his wits and a reprogrammed Terminator freezes or chills, and he has no cold or ice ability in Terminator 2: Judgment Day (1991)."
+  ],
+  "electric": [
+   "no",
+   "John Connor (1991) fights with his wits and a reprogrammed Terminator and never channels lightning or electrical attacks in Terminator 2: Judgment Day (1991)."
+  ],
+  "tech": [
+   "no",
+   "John relies on the reprogrammed T-800 he commands and on his street smarts; the Terminator is his protector, not armor or a robot he built or wears; a judgement call."
+  ],
+  "stealth": [
+   "no",
+   "John Connor (1991)'s own feats in Terminator 2: Judgment Day (1991) are open confrontations built on his wits and a reprogrammed Terminator; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "John Connor (1991) moves through Terminator 2: Judgment Day (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "John Connor (1991) heals at an ordinary pace from wounds in Terminator 2: Judgment Day (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "John Connor (1991) is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "John Connor (1991) is male, the ten-year-old future resistance leader, and is referred to as he throughout Terminator 2: Judgment Day (1991)."
+  ],
+  "red": [
+   "no",
+   "John Connor (1991)'s look in Terminator 2: Judgment Day (1991) is a Public Enemy T-shirt; red is not the dominant color of the design."
+  ]
+ },
+ "actionmovies:John McClane": {
+  "flight": [
+   "no",
+   "John McClane fights on the ground in Die Hard (1988), relying on a Beretta, a captured submachine gun and improvised traps; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "John McClane is an off-duty New York cop; his edge is a Beretta, a captured submachine gun and improvised traps, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "John McClane reads opponents through experience and nerve, not telepathy or mind control, and wins with a Beretta, a captured submachine gun and improvised traps."
+  ],
+  "aquatic": [
+   "no",
+   "John McClane is an air-breathing land fighter in Die Hard (1988), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "John McClane's weapons in Die Hard (1988) are a Beretta, a captured submachine gun and improvised traps; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in John McClane's kit of a Beretta, a captured submachine gun and improvised traps freezes or chills, and he has no cold or ice ability in Die Hard (1988)."
+  ],
+  "electric": [
+   "no",
+   "John McClane fights with a Beretta, a captured submachine gun and improvised traps and never channels lightning or electrical attacks in Die Hard (1988)."
+  ],
+  "tech": [
+   "no",
+   "John McClane fights with a Beretta, a captured submachine gun and improvised traps, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "John McClane's own feats in Die Hard (1988) are open confrontations built on a Beretta, a captured submachine gun and improvised traps; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "John McClane moves through Die Hard (1988) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "John McClane heals at an ordinary pace from wounds in Die Hard (1988) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "John McClane is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "John McClane is male, an off-duty New York cop, and is referred to as he throughout Die Hard (1988)."
+  ],
+  "red": [
+   "no",
+   "John McClane's look in Die Hard (1988) is a white vest and grey slacks; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "John McClane is an adult human in Die Hard (1988), not a child or teenager."
+  ]
+ },
+ "actionmovies:John Rambo": {
+  "flight": [
+   "no",
+   "John Rambo fights on the ground in First Blood (1982), relying on a survival knife, traps and an M60; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "John Rambo is a Green Beret veteran; his edge is a survival knife, traps and an M60, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "John Rambo reads opponents through experience and nerve, not telepathy or mind control, and wins with a survival knife, traps and an M60."
+  ],
+  "aquatic": [
+   "no",
+   "John Rambo is an air-breathing land fighter in First Blood (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "John Rambo's weapons in First Blood (1982) are a survival knife, traps and an M60; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in John Rambo's kit of a survival knife, traps and an M60 freezes or chills, and he has no cold or ice ability in First Blood (1982)."
+  ],
+  "electric": [
+   "no",
+   "John Rambo fights with a survival knife, traps and an M60 and never channels lightning or electrical attacks in First Blood (1982)."
+  ],
+  "tech": [
+   "no",
+   "John Rambo fights with a survival knife, traps and an M60, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "John Rambo moves through First Blood (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "John Rambo heals at an ordinary pace from wounds in First Blood (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "John Rambo is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "John Rambo is male, a Green Beret veteran, and is referred to as he throughout First Blood (1982)."
+  ],
+  "red": [
+   "no",
+   "John Rambo's look in First Blood (1982) is an olive jacket and headband; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "John Rambo is an adult human in First Blood (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:John Wick": {
+  "flight": [
+   "no",
+   "John Wick fights on the ground in John Wick (2014), relying on pistols and judo-style close combat; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "John Wick is a retired hitman; his edge is pistols and judo-style close combat, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "John Wick reads opponents through experience and nerve, not telepathy or mind control, and wins with pistols and judo-style close combat."
+  ],
+  "aquatic": [
+   "no",
+   "John Wick is an air-breathing land fighter in John Wick (2014), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "John Wick's weapons in John Wick (2014) are pistols and judo-style close combat; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in John Wick's kit of pistols and judo-style close combat freezes or chills, and he has no cold or ice ability in John Wick (2014)."
+  ],
+  "electric": [
+   "no",
+   "John Wick fights with pistols and judo-style close combat and never channels lightning or electrical attacks in John Wick (2014)."
+  ],
+  "tech": [
+   "no",
+   "John Wick fights with pistols and judo-style close combat, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "John Wick's own feats in John Wick (2014) are open confrontations built on pistols and judo-style close combat; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "John Wick moves through John Wick (2014) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "John Wick heals at an ordinary pace from wounds in John Wick (2014) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "John Wick is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "John Wick is male, a retired hitman, and is referred to as he throughout John Wick (2014)."
+  ],
+  "red": [
+   "no",
+   "John Wick's look in John Wick (2014) is a black suit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "John Wick is an adult human in John Wick (2014), not a child or teenager."
+  ]
+ },
+ "actionmovies:Jungle Hunter Predator": {
+  "flight": [
+   "no",
+   "Jungle Hunter Predator fights on the ground in Predator (1987), relying on wrist blades, a shoulder plasma caster and a cloaking device; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Jungle Hunter Predator is an alien trophy hunter; his edge is wrist blades, a shoulder plasma caster and a cloaking device, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Jungle Hunter Predator reads opponents through experience and nerve, not telepathy or mind control, and wins with wrist blades, a shoulder plasma caster and a cloaking device."
+  ],
+  "aquatic": [
+   "no",
+   "Jungle Hunter Predator is an air-breathing land fighter in Predator (1987), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Jungle Hunter Predator's weapons in Predator (1987) are wrist blades, a shoulder plasma caster and a cloaking device; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jungle Hunter Predator's kit of wrist blades, a shoulder plasma caster and a cloaking device freezes or chills, and he has no cold or ice ability in Predator (1987)."
+  ],
+  "electric": [
+   "no",
+   "Jungle Hunter Predator fights with wrist blades, a shoulder plasma caster and a cloaking device and never channels lightning or electrical attacks in Predator (1987)."
+  ],
+  "teleport": [
+   "no",
+   "Jungle Hunter Predator moves through Predator (1987) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The Predator treats its own wound with a medical kit in the field, which is first aid rather than regeneration or a power to heal; a judgement call."
+  ],
+  "giants": [
+   "no",
+   "Jungle Hunter Predator is an alien a little over seven feet tall, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Jungle Hunter Predator is male, an alien trophy hunter, and is referred to as he throughout Predator (1987)."
+  ],
+  "red": [
+   "no",
+   "Jungle Hunter Predator's look in Predator (1987) is mottled tan skin, mesh and a silver mask; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jungle Hunter Predator is an adult alien in Predator (1987), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The Predator is an alien hunter with a cloaking device and plasma weapons, far stronger than a man, so it is not ordinary."
+  ]
+ },
+ "actionmovies:Karl Vreski": {
+  "flight": [
+   "no",
+   "Karl Vreski fights on the ground in Die Hard (1988), relying on a submachine gun and brute force; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Karl Vreski is Hans Gruber's chief enforcer; his edge is a submachine gun and brute force, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Karl Vreski reads opponents through experience and nerve, not telepathy or mind control, and wins with a submachine gun and brute force."
+  ],
+  "aquatic": [
+   "no",
+   "Karl Vreski is an air-breathing land fighter in Die Hard (1988), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Karl Vreski's weapons in Die Hard (1988) are a submachine gun and brute force; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Karl Vreski's kit of a submachine gun and brute force freezes or chills, and he has no cold or ice ability in Die Hard (1988)."
+  ],
+  "electric": [
+   "no",
+   "Karl Vreski fights with a submachine gun and brute force and never channels lightning or electrical attacks in Die Hard (1988)."
+  ],
+  "tech": [
+   "no",
+   "Karl Vreski fights with a submachine gun and brute force, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Karl Vreski's own feats in Die Hard (1988) are open confrontations built on a submachine gun and brute force; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Karl Vreski moves through Die Hard (1988) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Karl Vreski heals at an ordinary pace from wounds in Die Hard (1988) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Karl Vreski is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Karl Vreski is male, Hans Gruber's chief enforcer, and is referred to as he throughout Die Hard (1988)."
+  ],
+  "red": [
+   "no",
+   "Karl Vreski's look in Die Hard (1988) is blond hair and dark tactical clothing; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Karl Vreski is an adult human in Die Hard (1988), not a child or teenager."
+  ]
+ },
+ "actionmovies:Katsumoto": {
+  "flight": [
+   "no",
+   "Katsumoto fights on the ground in The Last Samurai (2003), relying on the katana and his samurai; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Katsumoto is the samurai lord who leads the rebellion; his edge is the katana and his samurai, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Katsumoto reads opponents through experience and nerve, not telepathy or mind control, and wins with the katana and his samurai."
+  ],
+  "aquatic": [
+   "no",
+   "Katsumoto is an air-breathing land fighter in The Last Samurai (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Katsumoto's weapons in The Last Samurai (2003) are the katana and his samurai; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Katsumoto's kit of the katana and his samurai freezes or chills, and he has no cold or ice ability in The Last Samurai (2003)."
+  ],
+  "electric": [
+   "no",
+   "Katsumoto fights with the katana and his samurai and never channels lightning or electrical attacks in The Last Samurai (2003)."
+  ],
+  "tech": [
+   "no",
+   "Katsumoto fights with the katana and his samurai, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Katsumoto's own feats in The Last Samurai (2003) are open confrontations built on the katana and his samurai; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Katsumoto moves through The Last Samurai (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Katsumoto heals at an ordinary pace from wounds in The Last Samurai (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Katsumoto is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Katsumoto is male, the samurai lord who leads the rebellion, and is referred to as he throughout The Last Samurai (2003)."
+  ],
+  "red": [
+   "no",
+   "Katsumoto's look in The Last Samurai (2003) is dark samurai armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Katsumoto is an adult human in The Last Samurai (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Kim Mills": {
+  "flight": [
+   "no",
+   "Kim Mills fights on the ground in Taken (2008), relying on her wits and her father's protection; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Kim Mills is Bryan's seventeen-year-old daughter; her edge is her wits and her father's protection, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Kim Mills reads opponents through experience and nerve, not telepathy or mind control, and wins with her wits and her father's protection."
+  ],
+  "aquatic": [
+   "no",
+   "Kim Mills is an air-breathing land fighter in Taken (2008), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Kim Mills's weapons in Taken (2008) are her wits and her father's protection; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Kim Mills's kit of her wits and her father's protection freezes or chills, and she has no cold or ice ability in Taken (2008)."
+  ],
+  "electric": [
+   "no",
+   "Kim Mills fights with her wits and her father's protection and never channels lightning or electrical attacks in Taken (2008)."
+  ],
+  "tech": [
+   "no",
+   "Kim Mills fights with her wits and her father's protection, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Kim Mills's own feats in Taken (2008) are open confrontations built on her wits and her father's protection; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Kim Mills moves through Taken (2008) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Kim Mills heals at an ordinary pace from wounds in Taken (2008) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Kim Mills is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Kim Mills's look in Taken (2008) is casual teenage clothes; red is not the dominant color of the design."
+  ]
+ },
+ "actionmovies:King Edward I": {
+  "flight": [
+   "no",
+   "King Edward I fights on the ground in Braveheart (1995), relying on command of the English army; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "King Edward I is the King of England, called Longshanks; his edge is command of the English army, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "King Edward I reads opponents through experience and nerve, not telepathy or mind control, and wins with command of the English army."
+  ],
+  "aquatic": [
+   "no",
+   "King Edward I is an air-breathing land fighter in Braveheart (1995), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "King Edward I's weapons in Braveheart (1995) are command of the English army; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in King Edward I's kit of command of the English army freezes or chills, and he has no cold or ice ability in Braveheart (1995)."
+  ],
+  "electric": [
+   "no",
+   "King Edward I fights with command of the English army and never channels lightning or electrical attacks in Braveheart (1995)."
+  ],
+  "tech": [
+   "no",
+   "King Edward I fights with command of the English army, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "King Edward I's own feats in Braveheart (1995) are open confrontations built on command of the English army; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "King Edward I moves through Braveheart (1995) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "King Edward I heals at an ordinary pace from wounds in Braveheart (1995) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "King Edward I is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "King Edward I is male, the King of England, called Longshanks, and is referred to as he throughout Braveheart (1995)."
+  ],
+  "red": [
+   "no",
+   "King Edward I's look in Braveheart (1995) is rich royal robes and a crown; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "King Edward I is an adult human in Braveheart (1995), not a child or teenager."
+  ]
+ },
+ "actionmovies:Lee": {
+  "flight": [
+   "no",
+   "Lee fights on the ground in Enter the Dragon (1973), relying on Shaolin kung fu; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Lee is a Shaolin martial artist; his edge is Shaolin kung fu, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Lee reads opponents through experience and nerve, not telepathy or mind control, and wins with Shaolin kung fu."
+  ],
+  "aquatic": [
+   "no",
+   "Lee is an air-breathing land fighter in Enter the Dragon (1973), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Lee's weapons in Enter the Dragon (1973) are Shaolin kung fu; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Lee's kit of Shaolin kung fu freezes or chills, and he has no cold or ice ability in Enter the Dragon (1973)."
+  ],
+  "electric": [
+   "no",
+   "Lee fights with Shaolin kung fu and never channels lightning or electrical attacks in Enter the Dragon (1973)."
+  ],
+  "tech": [
+   "no",
+   "Lee fights with Shaolin kung fu, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Lee moves through Enter the Dragon (1973) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Lee heals at an ordinary pace from wounds in Enter the Dragon (1973) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Lee is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Lee is male, a Shaolin martial artist, and is referred to as he throughout Enter the Dragon (1973)."
+  ],
+  "red": [
+   "no",
+   "Lee's look in Enter the Dragon (1973) is black trousers and bare chest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Lee is an adult human in Enter the Dragon (1973), not a child or teenager."
+  ]
+ },
+ "actionmovies:Lenore Mills": {
+  "flight": [
+   "no",
+   "Lenore Mills fights on the ground in Taken (2008), relying on her family ties and her influence on Bryan; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Lenore Mills is Kim's mother and Bryan's ex-wife; her edge is her family ties and her influence on Bryan, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Lenore Mills reads opponents through experience and nerve, not telepathy or mind control, and wins with her family ties and her influence on Bryan."
+  ],
+  "aquatic": [
+   "no",
+   "Lenore Mills is an air-breathing land fighter in Taken (2008), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Lenore Mills's weapons in Taken (2008) are her family ties and her influence on Bryan; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Lenore Mills's kit of her family ties and her influence on Bryan freezes or chills, and she has no cold or ice ability in Taken (2008)."
+  ],
+  "electric": [
+   "no",
+   "Lenore Mills fights with her family ties and her influence on Bryan and never channels lightning or electrical attacks in Taken (2008)."
+  ],
+  "tech": [
+   "no",
+   "Lenore Mills fights with her family ties and her influence on Bryan, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Lenore Mills's own feats in Taken (2008) are open confrontations built on her family ties and her influence on Bryan; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Lenore Mills moves through Taken (2008) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Lenore Mills heals at an ordinary pace from wounds in Taken (2008) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Lenore Mills is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Lenore Mills's look in Taken (2008) is smart casual clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Lenore Mills is an adult human in Taken (2008), not a child or teenager."
+  ]
+ },
+ "actionmovies:Leonidas": {
+  "flight": [
+   "no",
+   "Leonidas fights on the ground in 300 (2006), relying on spear, short sword and bronze shield; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Leonidas is the King of Sparta; his edge is spear, short sword and bronze shield, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Leonidas reads opponents through experience and nerve, not telepathy or mind control, and wins with spear, short sword and bronze shield."
+  ],
+  "aquatic": [
+   "no",
+   "Leonidas is an air-breathing land fighter in 300 (2006), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Leonidas's weapons in 300 (2006) are spear, short sword and bronze shield; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Leonidas's kit of spear, short sword and bronze shield freezes or chills, and he has no cold or ice ability in 300 (2006)."
+  ],
+  "electric": [
+   "no",
+   "Leonidas fights with spear, short sword and bronze shield and never channels lightning or electrical attacks in 300 (2006)."
+  ],
+  "tech": [
+   "no",
+   "Leonidas fights with spear, short sword and bronze shield, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Leonidas's own feats in 300 (2006) are open confrontations built on spear, short sword and bronze shield; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Leonidas moves through 300 (2006) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Leonidas heals at an ordinary pace from wounds in 300 (2006) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Leonidas is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Leonidas is male, the King of Sparta, and is referred to as he throughout 300 (2006)."
+  ],
+  "red": [
+   "no",
+   "Leonidas's look in 300 (2006) is a bronze helmet, bare chest and a red cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Leonidas is an adult human in 300 (2006), not a child or teenager."
+  ]
+ },
+ "actionmovies:Li Mu Bai": {
+  "magic": [
+   "no",
+   "Li Mu Bai is a Wudang swordsman; his edge is Wudang martial arts and the Green Destiny sword, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Li Mu Bai reads opponents through experience and nerve, not telepathy or mind control, and wins with Wudang martial arts and the Green Destiny sword."
+  ],
+  "aquatic": [
+   "no",
+   "Li Mu Bai is an air-breathing land fighter in Crouching Tiger, Hidden Dragon (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Li Mu Bai's weapons in Crouching Tiger, Hidden Dragon (2000) are Wudang martial arts and the Green Destiny sword; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Li Mu Bai's kit of Wudang martial arts and the Green Destiny sword freezes or chills, and he has no cold or ice ability in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "electric": [
+   "no",
+   "Li Mu Bai fights with Wudang martial arts and the Green Destiny sword and never channels lightning or electrical attacks in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "tech": [
+   "no",
+   "Li Mu Bai fights with Wudang martial arts and the Green Destiny sword, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Li Mu Bai's own feats in Crouching Tiger, Hidden Dragon (2000) are open confrontations built on Wudang martial arts and the Green Destiny sword; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Li Mu Bai moves through Crouching Tiger, Hidden Dragon (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Li Mu Bai heals at an ordinary pace from wounds in Crouching Tiger, Hidden Dragon (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Li Mu Bai is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Li Mu Bai is male, a Wudang swordsman, and is referred to as he throughout Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "red": [
+   "no",
+   "Li Mu Bai's look in Crouching Tiger, Hidden Dragon (2000) is pale grey robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Li Mu Bai is an adult human in Crouching Tiger, Hidden Dragon (2000), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Li Mu Bai runs over rooftops and fights atop bamboo with wuxia lightness skill beyond any ordinary human."
+  ]
+ },
+ "actionmovies:Lucilla": {
+  "flight": [
+   "no",
+   "Lucilla fights on the ground in Gladiator (2000), relying on political intrigue; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Lucilla is Commodus's sister and Marcus Aurelius's daughter; her edge is political intrigue, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Lucilla reads opponents through experience and nerve, not telepathy or mind control, and wins with political intrigue."
+  ],
+  "aquatic": [
+   "no",
+   "Lucilla is an air-breathing land fighter in Gladiator (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Lucilla's weapons in Gladiator (2000) are political intrigue; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Lucilla's kit of political intrigue freezes or chills, and she has no cold or ice ability in Gladiator (2000)."
+  ],
+  "electric": [
+   "no",
+   "Lucilla fights with political intrigue and never channels lightning or electrical attacks in Gladiator (2000)."
+  ],
+  "tech": [
+   "no",
+   "Lucilla fights with political intrigue, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Lucilla's own feats in Gladiator (2000) are open confrontations built on political intrigue; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Lucilla moves through Gladiator (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Lucilla heals at an ordinary pace from wounds in Gladiator (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Lucilla is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Lucilla's look in Gladiator (2000) is rich Roman gowns; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Lucilla is an adult human in Gladiator (2000), not a child or teenager."
+  ]
+ },
+ "actionmovies:Lucy Pevensie": {
+  "flight": [
+   "no",
+   "Lucy Pevensie fights on the ground in The Lion, the Witch and the Wardrobe (2005), relying on a dagger and a healing cordial from Father Christmas; she has no wings, flight power or piloting feat."
+  ],
+  "psychic": [
+   "no",
+   "Lucy Pevensie reads opponents through experience and nerve, not telepathy or mind control, and wins with a dagger and a healing cordial from Father Christmas."
+  ],
+  "aquatic": [
+   "no",
+   "Lucy Pevensie is an air-breathing land fighter in The Lion, the Witch and the Wardrobe (2005), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Lucy Pevensie's weapons in The Lion, the Witch and the Wardrobe (2005) are a dagger and a healing cordial from Father Christmas; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Lucy Pevensie's kit of a dagger and a healing cordial from Father Christmas freezes or chills, and she has no cold or ice ability in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "electric": [
+   "no",
+   "Lucy Pevensie fights with a dagger and a healing cordial from Father Christmas and never channels lightning or electrical attacks in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "tech": [
+   "no",
+   "Lucy Pevensie fights with a dagger and a healing cordial from Father Christmas, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Lucy Pevensie's own feats in The Lion, the Witch and the Wardrobe (2005) are open confrontations built on a dagger and a healing cordial from Father Christmas; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Lucy Pevensie moves through The Lion, the Witch and the Wardrobe (2005) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "giants": [
+   "no",
+   "Lucy Pevensie is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Lucy Pevensie's look in The Lion, the Witch and the Wardrobe (2005) is a simple dress; red is not the dominant color of the design."
+  ]
+ },
+ "actionmovies:Mad Dog": {
+  "flight": [
+   "no",
+   "Mad Dog fights on the ground in The Raid (2011), relying on unarmed pencak silat; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Mad Dog is Tama's feared enforcer; his edge is unarmed pencak silat, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Mad Dog reads opponents through experience and nerve, not telepathy or mind control, and wins with unarmed pencak silat."
+  ],
+  "aquatic": [
+   "no",
+   "Mad Dog is an air-breathing land fighter in The Raid (2011), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Mad Dog's weapons in The Raid (2011) are unarmed pencak silat; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Mad Dog's kit of unarmed pencak silat freezes or chills, and he has no cold or ice ability in The Raid (2011)."
+  ],
+  "electric": [
+   "no",
+   "Mad Dog fights with unarmed pencak silat and never channels lightning or electrical attacks in The Raid (2011)."
+  ],
+  "tech": [
+   "no",
+   "Mad Dog fights with unarmed pencak silat, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Mad Dog's own feats in The Raid (2011) are open confrontations built on unarmed pencak silat; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Mad Dog moves through The Raid (2011) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Mad Dog heals at an ordinary pace from wounds in The Raid (2011) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Mad Dog is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Mad Dog is male, Tama's feared enforcer, and is referred to as he throughout The Raid (2011)."
+  ],
+  "red": [
+   "no",
+   "Mad Dog's look in The Raid (2011) is a sleeveless top and long hair; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Mad Dog is an adult human in The Raid (2011), not a child or teenager."
+  ]
+ },
+ "actionmovies:Marie Kreutz": {
+  "flight": [
+   "no",
+   "Marie Kreutz fights on the ground in The Bourne Identity (2002), relying on her car and her courage; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Marie Kreutz is a German drifter who helps Bourne; her edge is her car and her courage, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Marie Kreutz reads opponents through experience and nerve, not telepathy or mind control, and wins with her car and her courage."
+  ],
+  "aquatic": [
+   "no",
+   "Marie Kreutz is an air-breathing land fighter in The Bourne Identity (2002), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Marie Kreutz's weapons in The Bourne Identity (2002) are her car and her courage; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Marie Kreutz's kit of her car and her courage freezes or chills, and she has no cold or ice ability in The Bourne Identity (2002)."
+  ],
+  "electric": [
+   "no",
+   "Marie Kreutz fights with her car and her courage and never channels lightning or electrical attacks in The Bourne Identity (2002)."
+  ],
+  "tech": [
+   "no",
+   "Marie Kreutz fights with her car and her courage, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Marie Kreutz's own feats in The Bourne Identity (2002) are open confrontations built on her car and her courage; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Marie Kreutz moves through The Bourne Identity (2002) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Marie Kreutz heals at an ordinary pace from wounds in The Bourne Identity (2002) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Marie Kreutz is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Marie Kreutz's look in The Bourne Identity (2002) is a casual sweater and jeans; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Marie Kreutz is an adult human in The Bourne Identity (2002), not a child or teenager."
+  ]
+ },
+ "actionmovies:Marko Hoxha": {
+  "flight": [
+   "no",
+   "Marko Hoxha fights on the ground in Taken (2008), relying on his gang of traffickers; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Marko Hoxha is the Albanian trafficker who took Kim; his edge is his gang of traffickers, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Marko Hoxha reads opponents through experience and nerve, not telepathy or mind control, and wins with his gang of traffickers."
+  ],
+  "aquatic": [
+   "no",
+   "Marko Hoxha is an air-breathing land fighter in Taken (2008), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Marko Hoxha's weapons in Taken (2008) are his gang of traffickers; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Marko Hoxha's kit of his gang of traffickers freezes or chills, and he has no cold or ice ability in Taken (2008)."
+  ],
+  "electric": [
+   "no",
+   "Marko Hoxha fights with his gang of traffickers and never channels lightning or electrical attacks in Taken (2008)."
+  ],
+  "tech": [
+   "no",
+   "Marko Hoxha fights with his gang of traffickers, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Marko Hoxha's own feats in Taken (2008) are open confrontations built on his gang of traffickers; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Marko Hoxha moves through Taken (2008) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Marko Hoxha heals at an ordinary pace from wounds in Taken (2008) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Marko Hoxha is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Marko Hoxha is male, the Albanian trafficker who took Kim, and is referred to as he throughout Taken (2008)."
+  ],
+  "red": [
+   "no",
+   "Marko Hoxha's look in Taken (2008) is a leather jacket; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Marko Hoxha is an adult human in Taken (2008), not a child or teenager."
+  ]
+ },
+ "actionmovies:Max Rockatansky": {
+  "flight": [
+   "no",
+   "Max Rockatansky fights on the ground in Mad Max: Fury Road (2015), relying on a shotgun, driving and survival; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Max Rockatansky is a road warrior; his edge is a shotgun, driving and survival, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Max Rockatansky reads opponents through experience and nerve, not telepathy or mind control, and wins with a shotgun, driving and survival."
+  ],
+  "aquatic": [
+   "no",
+   "Max Rockatansky is an air-breathing land fighter in Mad Max: Fury Road (2015), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Max Rockatansky's weapons in Mad Max: Fury Road (2015) are a shotgun, driving and survival; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Max Rockatansky's kit of a shotgun, driving and survival freezes or chills, and he has no cold or ice ability in Mad Max: Fury Road (2015)."
+  ],
+  "electric": [
+   "no",
+   "Max Rockatansky fights with a shotgun, driving and survival and never channels lightning or electrical attacks in Mad Max: Fury Road (2015)."
+  ],
+  "tech": [
+   "no",
+   "Max Rockatansky fights with a shotgun, driving and survival, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Max Rockatansky's own feats in Mad Max: Fury Road (2015) are open confrontations built on a shotgun, driving and survival; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Max Rockatansky moves through Mad Max: Fury Road (2015) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Max Rockatansky heals at an ordinary pace from wounds in Mad Max: Fury Road (2015) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Max Rockatansky is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Max Rockatansky is male, a road warrior, and is referred to as he throughout Mad Max: Fury Road (2015)."
+  ],
+  "red": [
+   "no",
+   "Max Rockatansky's look in Mad Max: Fury Road (2015) is a black leather jacket; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Max Rockatansky is an adult human in Mad Max: Fury Road (2015), not a child or teenager."
+  ]
+ },
+ "actionmovies:Maximus Decimus Meridius": {
+  "flight": [
+   "no",
+   "Maximus Decimus Meridius fights on the ground in Gladiator (2000), relying on sword, shield and command; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Maximus Decimus Meridius is a Roman general turned gladiator; his edge is sword, shield and command, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Maximus Decimus Meridius reads opponents through experience and nerve, not telepathy or mind control, and wins with sword, shield and command."
+  ],
+  "aquatic": [
+   "no",
+   "Maximus Decimus Meridius is an air-breathing land fighter in Gladiator (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Maximus Decimus Meridius's weapons in Gladiator (2000) are sword, shield and command; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Maximus Decimus Meridius's kit of sword, shield and command freezes or chills, and he has no cold or ice ability in Gladiator (2000)."
+  ],
+  "electric": [
+   "no",
+   "Maximus Decimus Meridius fights with sword, shield and command and never channels lightning or electrical attacks in Gladiator (2000)."
+  ],
+  "tech": [
+   "no",
+   "Maximus Decimus Meridius fights with sword, shield and command, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Maximus Decimus Meridius's own feats in Gladiator (2000) are open confrontations built on sword, shield and command; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Maximus Decimus Meridius moves through Gladiator (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Maximus Decimus Meridius heals at an ordinary pace from wounds in Gladiator (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Maximus Decimus Meridius is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Maximus Decimus Meridius is male, a Roman general turned gladiator, and is referred to as he throughout Gladiator (2000)."
+  ],
+  "red": [
+   "no",
+   "Maximus Decimus Meridius's look in Gladiator (2000) is leather gladiator armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Maximus Decimus Meridius is an adult human in Gladiator (2000), not a child or teenager."
+  ]
+ },
+ "actionmovies:Morpheus": {
+  "flight": [
+   "no",
+   "Morpheus fights on the ground in The Matrix (1999), relying on martial arts and leadership; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Morpheus is the captain of the hovercraft Nebuchadnezzar; his edge is martial arts and leadership, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Morpheus reads opponents through experience and nerve, not telepathy or mind control, and wins with martial arts and leadership."
+  ],
+  "aquatic": [
+   "no",
+   "Morpheus is an air-breathing land fighter in The Matrix (1999), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Morpheus's weapons in The Matrix (1999) are martial arts and leadership; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Morpheus's kit of martial arts and leadership freezes or chills, and he has no cold or ice ability in The Matrix (1999)."
+  ],
+  "electric": [
+   "no",
+   "Morpheus fights with martial arts and leadership and never channels lightning or electrical attacks in The Matrix (1999)."
+  ],
+  "tech": [
+   "no",
+   "Morpheus fights with martial arts and leadership, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Morpheus's own feats in The Matrix (1999) are open confrontations built on martial arts and leadership; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Morpheus moves through The Matrix (1999) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Morpheus heals at an ordinary pace from wounds in The Matrix (1999) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Morpheus is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Morpheus is male, the captain of the hovercraft Nebuchadnezzar, and is referred to as he throughout The Matrix (1999)."
+  ],
+  "red": [
+   "no",
+   "Morpheus's look in The Matrix (1999) is a dark long coat and pince-nez sunglasses; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Morpheus is an adult human in The Matrix (1999), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Inside the Matrix Morpheus bends its rules with superhuman speed and strength, so he is not ordinary under the No Powers rule."
+  ]
+ },
+ "actionmovies:Ms. Perkins": {
+  "flight": [
+   "no",
+   "Ms. Perkins fights on the ground in John Wick (2014), relying on pistols and hand-to-hand fighting; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Ms. Perkins is a contract killer; her edge is pistols and hand-to-hand fighting, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ms. Perkins reads opponents through experience and nerve, not telepathy or mind control, and wins with pistols and hand-to-hand fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Ms. Perkins is an air-breathing land fighter in John Wick (2014), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Ms. Perkins's weapons in John Wick (2014) are pistols and hand-to-hand fighting; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ms. Perkins's kit of pistols and hand-to-hand fighting freezes or chills, and she has no cold or ice ability in John Wick (2014)."
+  ],
+  "electric": [
+   "no",
+   "Ms. Perkins fights with pistols and hand-to-hand fighting and never channels lightning or electrical attacks in John Wick (2014)."
+  ],
+  "tech": [
+   "no",
+   "Ms. Perkins fights with pistols and hand-to-hand fighting, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Ms. Perkins's own feats in John Wick (2014) are open confrontations built on pistols and hand-to-hand fighting; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Ms. Perkins moves through John Wick (2014) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ms. Perkins heals at an ordinary pace from wounds in John Wick (2014) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ms. Perkins is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Ms. Perkins's look in John Wick (2014) is a black outfit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ms. Perkins is an adult human in John Wick (2014), not a child or teenager."
+  ]
+ },
+ "actionmovies:Murron MacClannough": {
+  "flight": [
+   "no",
+   "Murron MacClannough fights on the ground in Braveheart (1995), relying on her courage and a struggle against her attacker; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Murron MacClannough is Wallace's childhood love and secret wife; her edge is her courage and a struggle against her attacker, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Murron MacClannough reads opponents through experience and nerve, not telepathy or mind control, and wins with her courage and a struggle against her attacker."
+  ],
+  "aquatic": [
+   "no",
+   "Murron MacClannough is an air-breathing land fighter in Braveheart (1995), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Murron MacClannough's weapons in Braveheart (1995) are her courage and a struggle against her attacker; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Murron MacClannough's kit of her courage and a struggle against her attacker freezes or chills, and she has no cold or ice ability in Braveheart (1995)."
+  ],
+  "electric": [
+   "no",
+   "Murron MacClannough fights with her courage and a struggle against her attacker and never channels lightning or electrical attacks in Braveheart (1995)."
+  ],
+  "tech": [
+   "no",
+   "Murron MacClannough fights with her courage and a struggle against her attacker, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Murron MacClannough's own feats in Braveheart (1995) are open confrontations built on her courage and a struggle against her attacker; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Murron MacClannough moves through Braveheart (1995) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Murron MacClannough heals at an ordinary pace from wounds in Braveheart (1995) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Murron MacClannough is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Murron MacClannough's look in Braveheart (1995) is a plain dress; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Murron MacClannough is an adult human in Braveheart (1995), not a child or teenager."
+  ]
+ },
+ "actionmovies:Nathan Algren": {
+  "flight": [
+   "no",
+   "Nathan Algren fights on the ground in The Last Samurai (2003), relying on a rifle, then the katana he learns from the samurai; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Nathan Algren is a US Army captain who joins the samurai; his edge is a rifle, then the katana he learns from the samurai, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Nathan Algren reads opponents through experience and nerve, not telepathy or mind control, and wins with a rifle, then the katana he learns from the samurai."
+  ],
+  "aquatic": [
+   "no",
+   "Nathan Algren is an air-breathing land fighter in The Last Samurai (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Nathan Algren's weapons in The Last Samurai (2003) are a rifle, then the katana he learns from the samurai; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Nathan Algren's kit of a rifle, then the katana he learns from the samurai freezes or chills, and he has no cold or ice ability in The Last Samurai (2003)."
+  ],
+  "electric": [
+   "no",
+   "Nathan Algren fights with a rifle, then the katana he learns from the samurai and never channels lightning or electrical attacks in The Last Samurai (2003)."
+  ],
+  "tech": [
+   "no",
+   "Nathan Algren fights with a rifle, then the katana he learns from the samurai, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Nathan Algren's own feats in The Last Samurai (2003) are open confrontations built on a rifle, then the katana he learns from the samurai; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Nathan Algren moves through The Last Samurai (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Nathan Algren heals at an ordinary pace from wounds in The Last Samurai (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Nathan Algren is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Nathan Algren is male, a US Army captain who joins the samurai, and is referred to as he throughout The Last Samurai (2003)."
+  ],
+  "red": [
+   "no",
+   "Nathan Algren's look in The Last Samurai (2003) is a US Army uniform, later samurai armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Nathan Algren is an adult human in The Last Samurai (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Neo": {
+  "magic": [
+   "no",
+   "Neo is the One, a hacker freed from the Matrix; his edge is kung fu, gunfire and control over the Matrix code, not spells, sorcery or enchanted items."
+  ],
+  "aquatic": [
+   "no",
+   "Neo is an air-breathing land fighter in The Matrix trilogy (1999-2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Neo's weapons in The Matrix trilogy (1999-2003) are kung fu, gunfire and control over the Matrix code; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Neo's kit of kung fu, gunfire and control over the Matrix code freezes or chills, and he has no cold or ice ability in The Matrix trilogy (1999-2003)."
+  ],
+  "electric": [
+   "no",
+   "Neo fights with kung fu, gunfire and control over the Matrix code and never channels lightning or electrical attacks in The Matrix trilogy (1999-2003)."
+  ],
+  "tech": [
+   "no",
+   "Neo is a human hacker freed from the pods; he fights with kung fu and bullets inside the simulation rather than armor, robots or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Neo's own feats in The Matrix trilogy (1999-2003) are open confrontations built on kung fu, gunfire and control over the Matrix code; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Neo moves through The Matrix trilogy (1999-2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "giants": [
+   "no",
+   "Neo is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Neo is male, the One, a hacker freed from the Matrix, and is referred to as he throughout The Matrix trilogy (1999-2003)."
+  ],
+  "red": [
+   "no",
+   "Neo's look in The Matrix trilogy (1999-2003) is a long black coat and dark sunglasses; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Neo is an adult human in The Matrix trilogy (1999-2003), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Inside the Matrix Neo flies, stops bullets and rewrites code, and in the real world he destroys Sentinels with his mind; he is not ordinary."
+  ]
+ },
  "actionmovies:Neytiri": {
   "magic": [
    "no",
@@ -415,6 +4335,188 @@ const notes={
   "mortal": [
    "no",
    "A three-meter Na'vi with strength and agility beyond human physiology."
+  ]
+ },
+ "actionmovies:Nux": {
+  "flight": [
+   "no",
+   "Nux fights on the ground in Mad Max: Fury Road (2015), relying on driving, spears and his car; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Nux is a War Boy; his edge is driving, spears and his car, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Nux reads opponents through experience and nerve, not telepathy or mind control, and wins with driving, spears and his car."
+  ],
+  "aquatic": [
+   "no",
+   "Nux is an air-breathing land fighter in Mad Max: Fury Road (2015), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Nux's weapons in Mad Max: Fury Road (2015) are driving, spears and his car; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Nux's kit of driving, spears and his car freezes or chills, and he has no cold or ice ability in Mad Max: Fury Road (2015)."
+  ],
+  "electric": [
+   "no",
+   "Nux fights with driving, spears and his car and never channels lightning or electrical attacks in Mad Max: Fury Road (2015)."
+  ],
+  "tech": [
+   "no",
+   "Nux fights with driving, spears and his car, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Nux's own feats in Mad Max: Fury Road (2015) are open confrontations built on driving, spears and his car; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Nux moves through Mad Max: Fury Road (2015) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Nux heals at an ordinary pace from wounds in Mad Max: Fury Road (2015) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Nux is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Nux is male, a War Boy, and is referred to as he throughout Mad Max: Fury Road (2015)."
+  ],
+  "red": [
+   "no",
+   "Nux's look in Mad Max: Fury Road (2015) is white body paint; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Nux is an adult human in Mad Max: Fury Road (2015), not a child or teenager."
+  ]
+ },
+ "actionmovies:O-Ren Ishii": {
+  "flight": [
+   "no",
+   "O-Ren Ishii fights on the ground in Kill Bill: Volume 1 (2003), relying on a katana; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "O-Ren Ishii is the head of the Tokyo yakuza and a former Deadly Viper; her edge is a katana, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "O-Ren Ishii reads opponents through experience and nerve, not telepathy or mind control, and wins with a katana."
+  ],
+  "aquatic": [
+   "no",
+   "O-Ren Ishii is an air-breathing land fighter in Kill Bill: Volume 1 (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "O-Ren Ishii's weapons in Kill Bill: Volume 1 (2003) are a katana; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in O-Ren Ishii's kit of a katana freezes or chills, and she has no cold or ice ability in Kill Bill: Volume 1 (2003)."
+  ],
+  "electric": [
+   "no",
+   "O-Ren Ishii fights with a katana and never channels lightning or electrical attacks in Kill Bill: Volume 1 (2003)."
+  ],
+  "tech": [
+   "no",
+   "O-Ren Ishii fights with a katana, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "O-Ren Ishii's own feats in Kill Bill: Volume 1 (2003) are open confrontations built on a katana; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "O-Ren Ishii moves through Kill Bill: Volume 1 (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "O-Ren Ishii heals at an ordinary pace from wounds in Kill Bill: Volume 1 (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "O-Ren Ishii is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "O-Ren Ishii's look in Kill Bill: Volume 1 (2003) is a white kimono; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "O-Ren Ishii is an adult human in Kill Bill: Volume 1 (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Paris": {
+  "flight": [
+   "no",
+   "Paris fights on the ground in Troy (2004), relying on bow and arrows, with a sword he barely masters; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Paris is a prince of Troy and Helen's lover; his edge is bow and arrows, with a sword he barely masters, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Paris reads opponents through experience and nerve, not telepathy or mind control, and wins with bow and arrows, with a sword he barely masters."
+  ],
+  "aquatic": [
+   "no",
+   "Paris is an air-breathing land fighter in Troy (2004), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Paris's weapons in Troy (2004) are bow and arrows, with a sword he barely masters; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Paris's kit of bow and arrows, with a sword he barely masters freezes or chills, and he has no cold or ice ability in Troy (2004)."
+  ],
+  "electric": [
+   "no",
+   "Paris fights with bow and arrows, with a sword he barely masters and never channels lightning or electrical attacks in Troy (2004)."
+  ],
+  "tech": [
+   "no",
+   "Paris fights with bow and arrows, with a sword he barely masters, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Paris's own feats in Troy (2004) are open confrontations built on bow and arrows, with a sword he barely masters; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Paris moves through Troy (2004) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Paris heals at an ordinary pace from wounds in Troy (2004) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Paris is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Paris is male, a prince of Troy and Helen's lover, and is referred to as he throughout Troy (2004)."
+  ],
+  "red": [
+   "no",
+   "Paris's look in Troy (2004) is light Trojan armour and pale robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Paris is an adult human in Troy (2004), not a child or teenager."
   ]
  },
  "actionmovies:Pennywise": {
@@ -469,6 +4571,374 @@ const notes={
   "mortal": [
    "no",
    "An ancient shapeshifting entity, nothing like an ordinary human."
+  ]
+ },
+ "actionmovies:Peter Pevensie": {
+  "flight": [
+   "no",
+   "Peter Pevensie fights on the ground in The Lion, the Witch and the Wardrobe (2005), relying on a sword and shield given by Father Christmas; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Peter's sword and shield from Father Christmas are fine arms he fights with; he works no spells himself, and the game treats Rhindon as a weapon; a judgement call."
+  ],
+  "psychic": [
+   "no",
+   "Peter Pevensie reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword and shield given by Father Christmas."
+  ],
+  "aquatic": [
+   "no",
+   "Peter Pevensie is an air-breathing land fighter in The Lion, the Witch and the Wardrobe (2005), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Peter Pevensie's weapons in The Lion, the Witch and the Wardrobe (2005) are a sword and shield given by Father Christmas; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Peter Pevensie's kit of a sword and shield given by Father Christmas freezes or chills, and he has no cold or ice ability in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "electric": [
+   "no",
+   "Peter Pevensie fights with a sword and shield given by Father Christmas and never channels lightning or electrical attacks in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "tech": [
+   "no",
+   "Peter Pevensie fights with a sword and shield given by Father Christmas, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Peter Pevensie's own feats in The Lion, the Witch and the Wardrobe (2005) are open confrontations built on a sword and shield given by Father Christmas; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Peter Pevensie moves through The Lion, the Witch and the Wardrobe (2005) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Peter Pevensie heals at an ordinary pace from wounds in The Lion, the Witch and the Wardrobe (2005) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Peter Pevensie is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Peter Pevensie is male, the eldest Pevensie child and Narnia's High King, and is referred to as he throughout The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "red": [
+   "no",
+   "Peter Pevensie's look in The Lion, the Witch and the Wardrobe (2005) is silver armour; red is not the dominant color of the design."
+  ]
+ },
+ "actionmovies:Proximo": {
+  "flight": [
+   "no",
+   "Proximo fights on the ground in Gladiator (2000), relying on his school of gladiators; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Proximo is a former gladiator who trains fighters; his edge is his school of gladiators, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Proximo reads opponents through experience and nerve, not telepathy or mind control, and wins with his school of gladiators."
+  ],
+  "aquatic": [
+   "no",
+   "Proximo is an air-breathing land fighter in Gladiator (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Proximo's weapons in Gladiator (2000) are his school of gladiators; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Proximo's kit of his school of gladiators freezes or chills, and he has no cold or ice ability in Gladiator (2000)."
+  ],
+  "electric": [
+   "no",
+   "Proximo fights with his school of gladiators and never channels lightning or electrical attacks in Gladiator (2000)."
+  ],
+  "tech": [
+   "no",
+   "Proximo fights with his school of gladiators, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Proximo's own feats in Gladiator (2000) are open confrontations built on his school of gladiators; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Proximo moves through Gladiator (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Proximo heals at an ordinary pace from wounds in Gladiator (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Proximo is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Proximo is male, a former gladiator who trains fighters, and is referred to as he throughout Gladiator (2000)."
+  ],
+  "red": [
+   "no",
+   "Proximo's look in Gladiator (2000) is rich robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Proximo is an adult human in Gladiator (2000), not a child or teenager."
+  ]
+ },
+ "actionmovies:Rama": {
+  "flight": [
+   "no",
+   "Rama fights on the ground in The Raid (2011), relying on pencak silat, a tonfa, knife and firearms; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Rama is a rookie SWAT officer; his edge is pencak silat, a tonfa, knife and firearms, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Rama reads opponents through experience and nerve, not telepathy or mind control, and wins with pencak silat, a tonfa, knife and firearms."
+  ],
+  "aquatic": [
+   "no",
+   "Rama is an air-breathing land fighter in The Raid (2011), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Rama's weapons in The Raid (2011) are pencak silat, a tonfa, knife and firearms; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rama's kit of pencak silat, a tonfa, knife and firearms freezes or chills, and he has no cold or ice ability in The Raid (2011)."
+  ],
+  "electric": [
+   "no",
+   "Rama fights with pencak silat, a tonfa, knife and firearms and never channels lightning or electrical attacks in The Raid (2011)."
+  ],
+  "tech": [
+   "no",
+   "Rama fights with pencak silat, a tonfa, knife and firearms, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Rama's own feats in The Raid (2011) are open confrontations built on pencak silat, a tonfa, knife and firearms; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Rama moves through The Raid (2011) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Rama heals at an ordinary pace from wounds in The Raid (2011) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Rama is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Rama is male, a rookie SWAT officer, and is referred to as he throughout The Raid (2011)."
+  ],
+  "red": [
+   "no",
+   "Rama's look in The Raid (2011) is black SWAT gear; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Rama is an adult human in The Raid (2011), not a child or teenager."
+  ]
+ },
+ "actionmovies:Rick O'Connell": {
+  "flight": [
+   "no",
+   "Rick O'Connell fights on the ground in The Mummy (1999), relying on pistols, a shotgun and a sword; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Rick O'Connell is an American adventurer and former Legionnaire; his edge is pistols, a shotgun and a sword, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Rick O'Connell reads opponents through experience and nerve, not telepathy or mind control, and wins with pistols, a shotgun and a sword."
+  ],
+  "aquatic": [
+   "no",
+   "Rick O'Connell is an air-breathing land fighter in The Mummy (1999), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Rick O'Connell's weapons in The Mummy (1999) are pistols, a shotgun and a sword; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rick O'Connell's kit of pistols, a shotgun and a sword freezes or chills, and he has no cold or ice ability in The Mummy (1999)."
+  ],
+  "electric": [
+   "no",
+   "Rick O'Connell fights with pistols, a shotgun and a sword and never channels lightning or electrical attacks in The Mummy (1999)."
+  ],
+  "tech": [
+   "no",
+   "Rick O'Connell fights with pistols, a shotgun and a sword, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Rick O'Connell's own feats in The Mummy (1999) are open confrontations built on pistols, a shotgun and a sword; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Rick O'Connell moves through The Mummy (1999) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Rick O'Connell heals at an ordinary pace from wounds in The Mummy (1999) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Rick O'Connell is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Rick O'Connell is male, an American adventurer and former Legionnaire, and is referred to as he throughout The Mummy (1999)."
+  ],
+  "red": [
+   "no",
+   "Rick O'Connell's look in The Mummy (1999) is a white shirt and leather gun holsters; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Rick O'Connell is an adult human in The Mummy (1999), not a child or teenager."
+  ]
+ },
+ "actionmovies:Robert the Bruce": {
+  "flight": [
+   "no",
+   "Robert the Bruce fights on the ground in Braveheart (1995), relying on a sword and the Scottish nobles; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Robert the Bruce is a Scottish noble who becomes king; his edge is a sword and the Scottish nobles, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Robert the Bruce reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword and the Scottish nobles."
+  ],
+  "aquatic": [
+   "no",
+   "Robert the Bruce is an air-breathing land fighter in Braveheart (1995), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Robert the Bruce's weapons in Braveheart (1995) are a sword and the Scottish nobles; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Robert the Bruce's kit of a sword and the Scottish nobles freezes or chills, and he has no cold or ice ability in Braveheart (1995)."
+  ],
+  "electric": [
+   "no",
+   "Robert the Bruce fights with a sword and the Scottish nobles and never channels lightning or electrical attacks in Braveheart (1995)."
+  ],
+  "tech": [
+   "no",
+   "Robert the Bruce fights with a sword and the Scottish nobles, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Robert the Bruce's own feats in Braveheart (1995) are open confrontations built on a sword and the Scottish nobles; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Robert the Bruce moves through Braveheart (1995) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Robert the Bruce heals at an ordinary pace from wounds in Braveheart (1995) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Robert the Bruce is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Robert the Bruce is male, a Scottish noble who becomes king, and is referred to as he throughout Braveheart (1995)."
+  ],
+  "red": [
+   "no",
+   "Robert the Bruce's look in Braveheart (1995) is mail and a dark cloak; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Robert the Bruce is an adult human in Braveheart (1995), not a child or teenager."
+  ]
+ },
+ "actionmovies:Robin of Locksley": {
+  "flight": [
+   "no",
+   "Robin of Locksley fights on the ground in Robin Hood: Prince of Thieves (1991), relying on longbow and sword; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Robin of Locksley is an English nobleman turned outlaw; his edge is longbow and sword, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Robin of Locksley reads opponents through experience and nerve, not telepathy or mind control, and wins with longbow and sword."
+  ],
+  "aquatic": [
+   "no",
+   "Robin of Locksley is an air-breathing land fighter in Robin Hood: Prince of Thieves (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Robin of Locksley's weapons in Robin Hood: Prince of Thieves (1991) are longbow and sword; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Robin of Locksley's kit of longbow and sword freezes or chills, and he has no cold or ice ability in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "electric": [
+   "no",
+   "Robin of Locksley fights with longbow and sword and never channels lightning or electrical attacks in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "tech": [
+   "no",
+   "Robin of Locksley fights with longbow and sword, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Robin of Locksley's own feats in Robin Hood: Prince of Thieves (1991) are open confrontations built on longbow and sword; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Robin of Locksley moves through Robin Hood: Prince of Thieves (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Robin of Locksley heals at an ordinary pace from wounds in Robin Hood: Prince of Thieves (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Robin of Locksley is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Robin of Locksley is male, an English nobleman turned outlaw, and is referred to as he throughout Robin Hood: Prince of Thieves (1991)."
+  ],
+  "red": [
+   "no",
+   "Robin of Locksley's look in Robin Hood: Prince of Thieves (1991) is green and brown woodland clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Robin of Locksley is an adult human in Robin Hood: Prince of Thieves (1991), not a child or teenager."
   ]
  },
  "actionmovies:RoboCop": {
@@ -529,6 +4999,250 @@ const notes={
    "A cyborg with armor and computer targeting, beyond an ordinary human body."
   ]
  },
+ "actionmovies:Roper": {
+  "flight": [
+   "no",
+   "Roper fights on the ground in Enter the Dragon (1973), relying on karate and street fighting; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Roper is a gambler and tournament fighter; his edge is karate and street fighting, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Roper reads opponents through experience and nerve, not telepathy or mind control, and wins with karate and street fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Roper is an air-breathing land fighter in Enter the Dragon (1973), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Roper's weapons in Enter the Dragon (1973) are karate and street fighting; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Roper's kit of karate and street fighting freezes or chills, and he has no cold or ice ability in Enter the Dragon (1973)."
+  ],
+  "electric": [
+   "no",
+   "Roper fights with karate and street fighting and never channels lightning or electrical attacks in Enter the Dragon (1973)."
+  ],
+  "tech": [
+   "no",
+   "Roper fights with karate and street fighting, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Roper's own feats in Enter the Dragon (1973) are open confrontations built on karate and street fighting; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Roper moves through Enter the Dragon (1973) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Roper heals at an ordinary pace from wounds in Enter the Dragon (1973) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Roper is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Roper is male, a gambler and tournament fighter, and is referred to as he throughout Enter the Dragon (1973)."
+  ],
+  "red": [
+   "no",
+   "Roper's look in Enter the Dragon (1973) is a wide-collared shirt; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Roper is an adult human in Enter the Dragon (1973), not a child or teenager."
+  ]
+ },
+ "actionmovies:Sarah Connor": {
+  "flight": [
+   "no",
+   "Sarah Connor fights on the ground in Terminator 2: Judgment Day (1991), relying on firearms and survival training; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Sarah Connor is the mother of the future resistance leader; her edge is firearms and survival training, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Sarah Connor reads opponents through experience and nerve, not telepathy or mind control, and wins with firearms and survival training."
+  ],
+  "aquatic": [
+   "no",
+   "Sarah Connor is an air-breathing land fighter in Terminator 2: Judgment Day (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Sarah Connor's weapons in Terminator 2: Judgment Day (1991) are firearms and survival training; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Sarah Connor's kit of firearms and survival training freezes or chills, and she has no cold or ice ability in Terminator 2: Judgment Day (1991)."
+  ],
+  "electric": [
+   "no",
+   "Sarah Connor fights with firearms and survival training and never channels lightning or electrical attacks in Terminator 2: Judgment Day (1991)."
+  ],
+  "tech": [
+   "no",
+   "Sarah Connor fights with firearms and survival training, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Sarah Connor's own feats in Terminator 2: Judgment Day (1991) are open confrontations built on firearms and survival training; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Sarah Connor moves through Terminator 2: Judgment Day (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Sarah Connor heals at an ordinary pace from wounds in Terminator 2: Judgment Day (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Sarah Connor is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Sarah Connor's look in Terminator 2: Judgment Day (1991) is a black tank top and fatigues; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sarah Connor is an adult human in Terminator 2: Judgment Day (1991), not a child or teenager."
+  ]
+ },
+ "actionmovies:Sheriff Will Teasle": {
+  "flight": [
+   "no",
+   "Sheriff Will Teasle fights on the ground in First Blood (1982), relying on a handgun and his deputies; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Sheriff Will Teasle is the sheriff of Hope, Washington; his edge is a handgun and his deputies, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Sheriff Will Teasle reads opponents through experience and nerve, not telepathy or mind control, and wins with a handgun and his deputies."
+  ],
+  "aquatic": [
+   "no",
+   "Sheriff Will Teasle is an air-breathing land fighter in First Blood (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Sheriff Will Teasle's weapons in First Blood (1982) are a handgun and his deputies; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Sheriff Will Teasle's kit of a handgun and his deputies freezes or chills, and he has no cold or ice ability in First Blood (1982)."
+  ],
+  "electric": [
+   "no",
+   "Sheriff Will Teasle fights with a handgun and his deputies and never channels lightning or electrical attacks in First Blood (1982)."
+  ],
+  "tech": [
+   "no",
+   "Sheriff Will Teasle fights with a handgun and his deputies, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Sheriff Will Teasle's own feats in First Blood (1982) are open confrontations built on a handgun and his deputies; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Sheriff Will Teasle moves through First Blood (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Sheriff Will Teasle heals at an ordinary pace from wounds in First Blood (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Sheriff Will Teasle is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Sheriff Will Teasle is male, the sheriff of Hope, Washington, and is referred to as he throughout First Blood (1982)."
+  ],
+  "red": [
+   "no",
+   "Sheriff Will Teasle's look in First Blood (1982) is a tan sheriff's uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sheriff Will Teasle is an adult human in First Blood (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:Sheriff of Nottingham": {
+  "flight": [
+   "no",
+   "Sheriff of Nottingham fights on the ground in Robin Hood: Prince of Thieves (1991), relying on a sword and the castle garrison; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Sheriff of Nottingham is the tyrannical Sheriff of Nottingham; his edge is a sword and the castle garrison, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Sheriff of Nottingham reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword and the castle garrison."
+  ],
+  "aquatic": [
+   "no",
+   "Sheriff of Nottingham is an air-breathing land fighter in Robin Hood: Prince of Thieves (1991), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Sheriff of Nottingham's weapons in Robin Hood: Prince of Thieves (1991) are a sword and the castle garrison; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Sheriff of Nottingham's kit of a sword and the castle garrison freezes or chills, and he has no cold or ice ability in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "electric": [
+   "no",
+   "Sheriff of Nottingham fights with a sword and the castle garrison and never channels lightning or electrical attacks in Robin Hood: Prince of Thieves (1991)."
+  ],
+  "tech": [
+   "no",
+   "Sheriff of Nottingham fights with a sword and the castle garrison, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Sheriff of Nottingham's own feats in Robin Hood: Prince of Thieves (1991) are open confrontations built on a sword and the castle garrison; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Sheriff of Nottingham moves through Robin Hood: Prince of Thieves (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Sheriff of Nottingham heals at an ordinary pace from wounds in Robin Hood: Prince of Thieves (1991) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Sheriff of Nottingham is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Sheriff of Nottingham is male, the tyrannical Sheriff of Nottingham, and is referred to as he throughout Robin Hood: Prince of Thieves (1991)."
+  ],
+  "red": [
+   "no",
+   "Sheriff of Nottingham's look in Robin Hood: Prince of Thieves (1991) is black robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sheriff of Nottingham is an adult human in Robin Hood: Prince of Thieves (1991), not a child or teenager."
+  ]
+ },
  "actionmovies:Snake Eyes": {
   "flight": [
    "no",
@@ -587,6 +5301,130 @@ const notes={
    "An adult soldier; his childhood training is a flashback only."
   ]
  },
+ "actionmovies:Solomon Lane": {
+  "flight": [
+   "no",
+   "Solomon Lane fights on the ground in Mission: Impossible – Fallout (2018), relying on planning, manipulation and his followers; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Solomon Lane is the former MI6 agent who leads the Syndicate and the Apostles; his edge is planning, manipulation and his followers, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Solomon Lane reads opponents through experience and nerve, not telepathy or mind control, and wins with planning, manipulation and his followers."
+  ],
+  "aquatic": [
+   "no",
+   "Solomon Lane is an air-breathing land fighter in Mission: Impossible – Fallout (2018), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Solomon Lane's weapons in Mission: Impossible – Fallout (2018) are planning, manipulation and his followers; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Solomon Lane's kit of planning, manipulation and his followers freezes or chills, and he has no cold or ice ability in Mission: Impossible – Fallout (2018)."
+  ],
+  "electric": [
+   "no",
+   "Solomon Lane fights with planning, manipulation and his followers and never channels lightning or electrical attacks in Mission: Impossible – Fallout (2018)."
+  ],
+  "tech": [
+   "no",
+   "Solomon Lane fights with planning, manipulation and his followers, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Solomon Lane's own feats in Mission: Impossible – Fallout (2018) are open confrontations built on planning, manipulation and his followers; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Solomon Lane moves through Mission: Impossible – Fallout (2018) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Solomon Lane heals at an ordinary pace from wounds in Mission: Impossible – Fallout (2018) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Solomon Lane is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Solomon Lane is male, the former MI6 agent who leads the Syndicate and the Apostles, and is referred to as he throughout Mission: Impossible – Fallout (2018)."
+  ],
+  "red": [
+   "no",
+   "Solomon Lane's look in Mission: Impossible – Fallout (2018) is grey clothes and glasses; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Solomon Lane is an adult human in Mission: Impossible – Fallout (2018), not a child or teenager."
+  ]
+ },
+ "actionmovies:Stelios": {
+  "flight": [
+   "no",
+   "Stelios fights on the ground in 300 (2006), relying on spear, short sword and shield; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Stelios is a young Spartan warrior of the 300; his edge is spear, short sword and shield, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Stelios reads opponents through experience and nerve, not telepathy or mind control, and wins with spear, short sword and shield."
+  ],
+  "aquatic": [
+   "no",
+   "Stelios is an air-breathing land fighter in 300 (2006), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Stelios's weapons in 300 (2006) are spear, short sword and shield; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Stelios's kit of spear, short sword and shield freezes or chills, and he has no cold or ice ability in 300 (2006)."
+  ],
+  "electric": [
+   "no",
+   "Stelios fights with spear, short sword and shield and never channels lightning or electrical attacks in 300 (2006)."
+  ],
+  "tech": [
+   "no",
+   "Stelios fights with spear, short sword and shield, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Stelios's own feats in 300 (2006) are open confrontations built on spear, short sword and shield; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Stelios moves through 300 (2006) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Stelios heals at an ordinary pace from wounds in 300 (2006) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Stelios is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Stelios is male, a young Spartan warrior of the 300, and is referred to as he throughout 300 (2006)."
+  ],
+  "red": [
+   "no",
+   "Stelios's look in 300 (2006) is a bronze helmet, bare chest and a red cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Stelios is an adult human in 300 (2006), not a child or teenager."
+  ]
+ },
  "actionmovies:Storm Shadow": {
   "flight": [
    "no",
@@ -643,6 +5481,1124 @@ const notes={
   "kids": [
    "no",
    "An adult ninja; his childhood rivalry is a flashback only (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ]
+ },
+ "actionmovies:Subotai": {
+  "flight": [
+   "no",
+   "Subotai fights on the ground in Conan the Barbarian (1982), relying on bow and blade; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Subotai is a Hyrkanian thief and archer; his edge is bow and blade, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Subotai reads opponents through experience and nerve, not telepathy or mind control, and wins with bow and blade."
+  ],
+  "aquatic": [
+   "no",
+   "Subotai is an air-breathing land fighter in Conan the Barbarian (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Subotai's weapons in Conan the Barbarian (1982) are bow and blade; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Subotai's kit of bow and blade freezes or chills, and he has no cold or ice ability in Conan the Barbarian (1982)."
+  ],
+  "electric": [
+   "no",
+   "Subotai fights with bow and blade and never channels lightning or electrical attacks in Conan the Barbarian (1982)."
+  ],
+  "tech": [
+   "no",
+   "Subotai fights with bow and blade, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Subotai moves through Conan the Barbarian (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Subotai heals at an ordinary pace from wounds in Conan the Barbarian (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Subotai is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Subotai is male, a Hyrkanian thief and archer, and is referred to as he throughout Conan the Barbarian (1982)."
+  ],
+  "red": [
+   "no",
+   "Subotai's look in Conan the Barbarian (1982) is dark leather; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Subotai is an adult human in Conan the Barbarian (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:T-1000": {
+  "magic": [
+   "no",
+   "T-1000 is a liquid-metal Terminator; his edge is blades formed from his arms, a handgun and mimicry, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "T-1000 reads opponents through experience and nerve, not telepathy or mind control, and wins with blades formed from his arms, a handgun and mimicry."
+  ],
+  "aquatic": [
+   "no",
+   "T-1000 is a machine that fights on land in Terminator 2: Judgment Day (1991), with no swimming feat, water breathing or water control."
+  ],
+  "fire": [
+   "no",
+   "T-1000's weapons in Terminator 2: Judgment Day (1991) are blades formed from his arms, a handgun and mimicry; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in T-1000's kit of blades formed from his arms, a handgun and mimicry freezes or chills, and he has no cold or ice ability in Terminator 2: Judgment Day (1991)."
+  ],
+  "electric": [
+   "no",
+   "T-1000 fights with blades formed from his arms, a handgun and mimicry and never channels lightning or electrical attacks in Terminator 2: Judgment Day (1991)."
+  ],
+  "teleport": [
+   "no",
+   "T-1000 moves through Terminator 2: Judgment Day (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "giants": [
+   "no",
+   "T-1000 is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "T-1000 is male, a liquid-metal Terminator, and is referred to as he throughout Terminator 2: Judgment Day (1991)."
+  ],
+  "red": [
+   "no",
+   "T-1000's look in Terminator 2: Judgment Day (1991) is an LAPD officer's uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "T-1000 is an adult machine in Terminator 2: Judgment Day (1991), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The T-1000 is a liquid-metal machine that reforms after being frozen and shattered, not a human."
+  ]
+ },
+ "actionmovies:T-800 (Terminator 2)": {
+  "flight": [
+   "no",
+   "T-800 (Terminator 2) fights on the ground in Terminator 2: Judgment Day (1991), relying on a shotgun, a handgun, a grenade launcher and machine strength; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "T-800 (Terminator 2) is a reprogrammed Terminator; his edge is a shotgun, a handgun, a grenade launcher and machine strength, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "T-800 (Terminator 2) reads opponents through experience and nerve, not telepathy or mind control, and wins with a shotgun, a handgun, a grenade launcher and machine strength."
+  ],
+  "aquatic": [
+   "no",
+   "T-800 (Terminator 2) is a cyborg that fights on land in Terminator 2: Judgment Day (1991), with no swimming feat, water breathing or water control."
+  ],
+  "fire": [
+   "no",
+   "T-800 (Terminator 2)'s weapons in Terminator 2: Judgment Day (1991) are a shotgun, a handgun, a grenade launcher and machine strength; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in T-800 (Terminator 2)'s kit of a shotgun, a handgun, a grenade launcher and machine strength freezes or chills, and he has no cold or ice ability in Terminator 2: Judgment Day (1991)."
+  ],
+  "electric": [
+   "no",
+   "T-800 (Terminator 2) fights with a shotgun, a handgun, a grenade launcher and machine strength and never channels lightning or electrical attacks in Terminator 2: Judgment Day (1991)."
+  ],
+  "stealth": [
+   "no",
+   "T-800 (Terminator 2)'s own feats in Terminator 2: Judgment Day (1991) are open confrontations built on a shotgun, a handgun, a grenade launcher and machine strength; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "T-800 (Terminator 2) moves through Terminator 2: Judgment Day (1991) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The T-800's living tissue is torn away in the fights and it repairs nothing; it keeps going on damage until the steel mill."
+  ],
+  "giants": [
+   "no",
+   "T-800 (Terminator 2) is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "T-800 (Terminator 2) is male, a reprogrammed Terminator, and is referred to as he throughout Terminator 2: Judgment Day (1991)."
+  ],
+  "red": [
+   "no",
+   "T-800 (Terminator 2)'s look in Terminator 2: Judgment Day (1991) is a black leather jacket and sunglasses; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "T-800 (Terminator 2) is an adult cyborg in Terminator 2: Judgment Day (1991), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The T-800 is a machine with a metal endoskeleton under living tissue, not a human."
+  ]
+ },
+ "actionmovies:Tama Riyadi": {
+  "flight": [
+   "no",
+   "Tama Riyadi fights on the ground in The Raid (2011), relying on his gangs, surveillance cameras and the PA system; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Tama Riyadi is the crime lord who owns the tower block; his edge is his gangs, surveillance cameras and the PA system, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Tama Riyadi reads opponents through experience and nerve, not telepathy or mind control, and wins with his gangs, surveillance cameras and the PA system."
+  ],
+  "aquatic": [
+   "no",
+   "Tama Riyadi is an air-breathing land fighter in The Raid (2011), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Tama Riyadi's weapons in The Raid (2011) are his gangs, surveillance cameras and the PA system; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Tama Riyadi's kit of his gangs, surveillance cameras and the PA system freezes or chills, and he has no cold or ice ability in The Raid (2011)."
+  ],
+  "electric": [
+   "no",
+   "Tama Riyadi fights with his gangs, surveillance cameras and the PA system and never channels lightning or electrical attacks in The Raid (2011)."
+  ],
+  "tech": [
+   "no",
+   "Tama Riyadi fights with his gangs, surveillance cameras and the PA system, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Tama Riyadi's own feats in The Raid (2011) are open confrontations built on his gangs, surveillance cameras and the PA system; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Tama Riyadi moves through The Raid (2011) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Tama Riyadi heals at an ordinary pace from wounds in The Raid (2011) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tama Riyadi is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Tama Riyadi is male, the crime lord who owns the tower block, and is referred to as he throughout The Raid (2011)."
+  ],
+  "red": [
+   "no",
+   "Tama Riyadi's look in The Raid (2011) is a dark shirt and slacks; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Tama Riyadi is an adult human in The Raid (2011), not a child or teenager."
+  ]
+ },
+ "actionmovies:The Bride (Beatrix Kiddo)": {
+  "flight": [
+   "no",
+   "The Bride (Beatrix Kiddo) fights on the ground in Kill Bill: Volume 1 (2003), relying on a Hattori Hanzo katana and martial arts; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "The Bride (Beatrix Kiddo) is a former Deadly Viper assassin; her edge is a Hattori Hanzo katana and martial arts, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "The Bride (Beatrix Kiddo) reads opponents through experience and nerve, not telepathy or mind control, and wins with a Hattori Hanzo katana and martial arts."
+  ],
+  "aquatic": [
+   "no",
+   "The Bride (Beatrix Kiddo) is an air-breathing land fighter in Kill Bill: Volume 1 (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "The Bride (Beatrix Kiddo)'s weapons in Kill Bill: Volume 1 (2003) are a Hattori Hanzo katana and martial arts; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in The Bride (Beatrix Kiddo)'s kit of a Hattori Hanzo katana and martial arts freezes or chills, and she has no cold or ice ability in Kill Bill: Volume 1 (2003)."
+  ],
+  "electric": [
+   "no",
+   "The Bride (Beatrix Kiddo) fights with a Hattori Hanzo katana and martial arts and never channels lightning or electrical attacks in Kill Bill: Volume 1 (2003)."
+  ],
+  "tech": [
+   "no",
+   "The Bride (Beatrix Kiddo) fights with a Hattori Hanzo katana and martial arts, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "The Bride (Beatrix Kiddo)'s own feats in Kill Bill: Volume 1 (2003) are open confrontations built on a Hattori Hanzo katana and martial arts; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "The Bride (Beatrix Kiddo) moves through Kill Bill: Volume 1 (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The Bride (Beatrix Kiddo) heals at an ordinary pace from wounds in Kill Bill: Volume 1 (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "The Bride (Beatrix Kiddo) is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "The Bride (Beatrix Kiddo)'s look in Kill Bill: Volume 1 (2003) is a yellow tracksuit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Bride (Beatrix Kiddo) is an adult human in Kill Bill: Volume 1 (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:The Professor": {
+  "flight": [
+   "no",
+   "The Professor fights on the ground in The Bourne Identity (2002), relying on a scoped rifle; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "The Professor is a Treadstone sniper sent to kill Bourne; his edge is a scoped rifle, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "The Professor reads opponents through experience and nerve, not telepathy or mind control, and wins with a scoped rifle."
+  ],
+  "aquatic": [
+   "no",
+   "The Professor is an air-breathing land fighter in The Bourne Identity (2002), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "The Professor's weapons in The Bourne Identity (2002) are a scoped rifle; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in The Professor's kit of a scoped rifle freezes or chills, and he has no cold or ice ability in The Bourne Identity (2002)."
+  ],
+  "electric": [
+   "no",
+   "The Professor fights with a scoped rifle and never channels lightning or electrical attacks in The Bourne Identity (2002)."
+  ],
+  "tech": [
+   "no",
+   "The Professor fights with a scoped rifle, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "The Professor moves through The Bourne Identity (2002) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The Professor heals at an ordinary pace from wounds in The Bourne Identity (2002) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "The Professor is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "The Professor is male, a Treadstone sniper sent to kill Bourne, and is referred to as he throughout The Bourne Identity (2002)."
+  ],
+  "red": [
+   "no",
+   "The Professor's look in The Bourne Identity (2002) is a long dark coat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Professor is an adult human in The Bourne Identity (2002), not a child or teenager."
+  ]
+ },
+ "actionmovies:Thulsa Doom": {
+  "flight": [
+   "no",
+   "Thulsa Doom fights on the ground in Conan the Barbarian (1982), relying on sorcery, hypnotic command and a serpent arrow; he has no wings, flight power or piloting feat."
+  ],
+  "aquatic": [
+   "no",
+   "Thulsa Doom is an air-breathing land fighter in Conan the Barbarian (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Thulsa Doom's weapons in Conan the Barbarian (1982) are sorcery, hypnotic command and a serpent arrow; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Thulsa Doom's kit of sorcery, hypnotic command and a serpent arrow freezes or chills, and he has no cold or ice ability in Conan the Barbarian (1982)."
+  ],
+  "electric": [
+   "no",
+   "Thulsa Doom fights with sorcery, hypnotic command and a serpent arrow and never channels lightning or electrical attacks in Conan the Barbarian (1982)."
+  ],
+  "tech": [
+   "no",
+   "Thulsa Doom fights with sorcery, hypnotic command and a serpent arrow, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Thulsa Doom's own feats in Conan the Barbarian (1982) are open confrontations built on sorcery, hypnotic command and a serpent arrow; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Thulsa Doom moves through Conan the Barbarian (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Thulsa Doom heals at an ordinary pace from wounds in Conan the Barbarian (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Thulsa Doom is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Thulsa Doom is male, the snake cult leader and sorcerer, and is referred to as he throughout Conan the Barbarian (1982)."
+  ],
+  "red": [
+   "no",
+   "Thulsa Doom's look in Conan the Barbarian (1982) is black robes and a dark wig; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Thulsa Doom is an adult human in Conan the Barbarian (1982), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Thulsa Doom is a sorcerer who turns into a serpent and commands minds; he is no ordinary human."
+  ]
+ },
+ "actionmovies:Trinity": {
+  "magic": [
+   "no",
+   "Trinity is a freed human hacker and Morpheus's first officer; her edge is martial arts, pistols and piloting, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Trinity reads opponents through experience and nerve, not telepathy or mind control, and wins with martial arts, pistols and piloting."
+  ],
+  "aquatic": [
+   "no",
+   "Trinity is an air-breathing land fighter in The Matrix trilogy (1999-2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Trinity's weapons in The Matrix trilogy (1999-2003) are martial arts, pistols and piloting; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Trinity's kit of martial arts, pistols and piloting freezes or chills, and she has no cold or ice ability in The Matrix trilogy (1999-2003)."
+  ],
+  "electric": [
+   "no",
+   "Trinity fights with martial arts, pistols and piloting and never channels lightning or electrical attacks in The Matrix trilogy (1999-2003)."
+  ],
+  "tech": [
+   "no",
+   "Trinity fights with martial arts, pistols and piloting, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Trinity's own feats in The Matrix trilogy (1999-2003) are open confrontations built on martial arts, pistols and piloting; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Trinity moves through The Matrix trilogy (1999-2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Trinity heals at an ordinary pace from wounds in The Matrix trilogy (1999-2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Trinity is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Trinity's look in The Matrix trilogy (1999-2003) is black vinyl and leather; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Trinity is an adult human in The Matrix trilogy (1999-2003), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Inside the Matrix Trinity runs along walls and leaps between buildings beyond human limits, so she is not an ordinary human."
+  ]
+ },
+ "actionmovies:Ujio": {
+  "flight": [
+   "no",
+   "Ujio fights on the ground in The Last Samurai (2003), relying on the katana; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Ujio is Katsumoto's fiercest swordsman; his edge is the katana, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Ujio reads opponents through experience and nerve, not telepathy or mind control, and wins with the katana."
+  ],
+  "aquatic": [
+   "no",
+   "Ujio is an air-breathing land fighter in The Last Samurai (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Ujio's weapons in The Last Samurai (2003) are the katana; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ujio's kit of the katana freezes or chills, and he has no cold or ice ability in The Last Samurai (2003)."
+  ],
+  "electric": [
+   "no",
+   "Ujio fights with the katana and never channels lightning or electrical attacks in The Last Samurai (2003)."
+  ],
+  "tech": [
+   "no",
+   "Ujio fights with the katana, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Ujio's own feats in The Last Samurai (2003) are open confrontations built on the katana; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Ujio moves through The Last Samurai (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Ujio heals at an ordinary pace from wounds in The Last Samurai (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Ujio is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Ujio is male, Katsumoto's fiercest swordsman, and is referred to as he throughout The Last Samurai (2003)."
+  ],
+  "red": [
+   "no",
+   "Ujio's look in The Last Samurai (2003) is samurai armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ujio is an adult human in The Last Samurai (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Valeria": {
+  "flight": [
+   "no",
+   "Valeria fights on the ground in Conan the Barbarian (1982), relying on a sword; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Valeria is a thief and warrior; her edge is a sword, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Valeria reads opponents through experience and nerve, not telepathy or mind control, and wins with a sword."
+  ],
+  "aquatic": [
+   "no",
+   "Valeria is an air-breathing land fighter in Conan the Barbarian (1982), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Valeria's weapons in Conan the Barbarian (1982) are a sword; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Valeria's kit of a sword freezes or chills, and she has no cold or ice ability in Conan the Barbarian (1982)."
+  ],
+  "electric": [
+   "no",
+   "Valeria fights with a sword and never channels lightning or electrical attacks in Conan the Barbarian (1982)."
+  ],
+  "tech": [
+   "no",
+   "Valeria fights with a sword, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Valeria moves through Conan the Barbarian (1982) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Valeria heals at an ordinary pace from wounds in Conan the Barbarian (1982) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Valeria is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Valeria's look in Conan the Barbarian (1982) is leather armour; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Valeria is an adult human in Conan the Barbarian (1982), not a child or teenager."
+  ]
+ },
+ "actionmovies:Vernita Green": {
+  "flight": [
+   "no",
+   "Vernita Green fights on the ground in Kill Bill: Volume 1 (2003), relying on a kitchen knife, martial arts and a hidden pistol; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Vernita Green is a former Deadly Viper living as a suburban mother; her edge is a kitchen knife, martial arts and a hidden pistol, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Vernita Green reads opponents through experience and nerve, not telepathy or mind control, and wins with a kitchen knife, martial arts and a hidden pistol."
+  ],
+  "aquatic": [
+   "no",
+   "Vernita Green is an air-breathing land fighter in Kill Bill: Volume 1 (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Vernita Green's weapons in Kill Bill: Volume 1 (2003) are a kitchen knife, martial arts and a hidden pistol; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Vernita Green's kit of a kitchen knife, martial arts and a hidden pistol freezes or chills, and she has no cold or ice ability in Kill Bill: Volume 1 (2003)."
+  ],
+  "electric": [
+   "no",
+   "Vernita Green fights with a kitchen knife, martial arts and a hidden pistol and never channels lightning or electrical attacks in Kill Bill: Volume 1 (2003)."
+  ],
+  "tech": [
+   "no",
+   "Vernita Green fights with a kitchen knife, martial arts and a hidden pistol, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Vernita Green's own feats in Kill Bill: Volume 1 (2003) are open confrontations built on a kitchen knife, martial arts and a hidden pistol; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Vernita Green moves through Kill Bill: Volume 1 (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Vernita Green heals at an ordinary pace from wounds in Kill Bill: Volume 1 (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Vernita Green is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Vernita Green's look in Kill Bill: Volume 1 (2003) is casual clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Vernita Green is an adult human in Kill Bill: Volume 1 (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:Viggo Tarasov": {
+  "flight": [
+   "no",
+   "Viggo Tarasov fights on the ground in John Wick (2014), relying on his gang and fortune; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Viggo Tarasov is the head of the Russian mob in New York; his edge is his gang and fortune, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Viggo Tarasov reads opponents through experience and nerve, not telepathy or mind control, and wins with his gang and fortune."
+  ],
+  "aquatic": [
+   "no",
+   "Viggo Tarasov is an air-breathing land fighter in John Wick (2014), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Viggo Tarasov's weapons in John Wick (2014) are his gang and fortune; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Viggo Tarasov's kit of his gang and fortune freezes or chills, and he has no cold or ice ability in John Wick (2014)."
+  ],
+  "electric": [
+   "no",
+   "Viggo Tarasov fights with his gang and fortune and never channels lightning or electrical attacks in John Wick (2014)."
+  ],
+  "tech": [
+   "no",
+   "Viggo Tarasov fights with his gang and fortune, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Viggo Tarasov's own feats in John Wick (2014) are open confrontations built on his gang and fortune; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Viggo Tarasov moves through John Wick (2014) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Viggo Tarasov heals at an ordinary pace from wounds in John Wick (2014) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Viggo Tarasov is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Viggo Tarasov is male, the head of the Russian mob in New York, and is referred to as he throughout John Wick (2014)."
+  ],
+  "red": [
+   "no",
+   "Viggo Tarasov's look in John Wick (2014) is a dark overcoat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Viggo Tarasov is an adult human in John Wick (2014), not a child or teenager."
+  ]
+ },
+ "actionmovies:White Witch (Jadis)": {
+  "flight": [
+   "no",
+   "White Witch (Jadis) fights on the ground in The Lion, the Witch and the Wardrobe (2005), relying on a wand that turns enemies to stone, sorcery and two swords; she has no wings, flight power or piloting feat."
+  ],
+  "psychic": [
+   "no",
+   "White Witch (Jadis) reads opponents through experience and nerve, not telepathy or mind control, and wins with a wand that turns enemies to stone, sorcery and two swords."
+  ],
+  "aquatic": [
+   "no",
+   "White Witch (Jadis) is an air-breathing land fighter in The Lion, the Witch and the Wardrobe (2005), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "White Witch (Jadis)'s weapons in The Lion, the Witch and the Wardrobe (2005) are a wand that turns enemies to stone, sorcery and two swords; she wields no flame weapon or fire power."
+  ],
+  "electric": [
+   "no",
+   "White Witch (Jadis) fights with a wand that turns enemies to stone, sorcery and two swords and never channels lightning or electrical attacks in The Lion, the Witch and the Wardrobe (2005)."
+  ],
+  "tech": [
+   "no",
+   "White Witch (Jadis) fights with a wand that turns enemies to stone, sorcery and two swords, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "White Witch (Jadis)'s own feats in The Lion, the Witch and the Wardrobe (2005) are open confrontations built on a wand that turns enemies to stone, sorcery and two swords; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "White Witch (Jadis) moves through The Lion, the Witch and the Wardrobe (2005) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "White Witch (Jadis) heals at an ordinary pace from wounds in The Lion, the Witch and the Wardrobe (2005) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "White Witch (Jadis) is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "White Witch (Jadis)'s look in The Lion, the Witch and the Wardrobe (2005) is white and silver gowns with an ice crown; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "White Witch (Jadis) is an adult human in The Lion, the Witch and the Wardrobe (2005), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Jadis is a sorceress who freezes a whole country and turns living creatures to stone; she is no ordinary human."
+  ]
+ },
+ "actionmovies:Will Turner": {
+  "flight": [
+   "no",
+   "Will Turner fights on the ground in The Curse of the Black Pearl (2003), relying on swordsmanship; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Will Turner is a blacksmith's apprentice; his edge is swordsmanship, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Will Turner reads opponents through experience and nerve, not telepathy or mind control, and wins with swordsmanship."
+  ],
+  "aquatic": [
+   "no",
+   "Will Turner is an air-breathing land fighter in The Curse of the Black Pearl (2003), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Will Turner's weapons in The Curse of the Black Pearl (2003) are swordsmanship; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Will Turner's kit of swordsmanship freezes or chills, and he has no cold or ice ability in The Curse of the Black Pearl (2003)."
+  ],
+  "electric": [
+   "no",
+   "Will Turner fights with swordsmanship and never channels lightning or electrical attacks in The Curse of the Black Pearl (2003)."
+  ],
+  "tech": [
+   "no",
+   "Will Turner fights with swordsmanship, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Will Turner's own feats in The Curse of the Black Pearl (2003) are open confrontations built on swordsmanship; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Will Turner moves through The Curse of the Black Pearl (2003) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Will Turner heals at an ordinary pace from wounds in The Curse of the Black Pearl (2003) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Will Turner is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Will Turner is male, a blacksmith's apprentice, and is referred to as he throughout The Curse of the Black Pearl (2003)."
+  ],
+  "red": [
+   "no",
+   "Will Turner's look in The Curse of the Black Pearl (2003) is a plain shirt and waistcoat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Will Turner is an adult human in The Curse of the Black Pearl (2003), not a child or teenager."
+  ]
+ },
+ "actionmovies:William Wallace": {
+  "flight": [
+   "no",
+   "William Wallace fights on the ground in Braveheart (1995), relying on a claymore and his army; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "William Wallace is the Scottish rebel leader; his edge is a claymore and his army, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "William Wallace reads opponents through experience and nerve, not telepathy or mind control, and wins with a claymore and his army."
+  ],
+  "aquatic": [
+   "no",
+   "William Wallace is an air-breathing land fighter in Braveheart (1995), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "William Wallace's weapons in Braveheart (1995) are a claymore and his army; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in William Wallace's kit of a claymore and his army freezes or chills, and he has no cold or ice ability in Braveheart (1995)."
+  ],
+  "electric": [
+   "no",
+   "William Wallace fights with a claymore and his army and never channels lightning or electrical attacks in Braveheart (1995)."
+  ],
+  "tech": [
+   "no",
+   "William Wallace fights with a claymore and his army, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "William Wallace's own feats in Braveheart (1995) are open confrontations built on a claymore and his army; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "William Wallace moves through Braveheart (1995) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "William Wallace heals at an ordinary pace from wounds in Braveheart (1995) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "William Wallace is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "William Wallace is male, the Scottish rebel leader, and is referred to as he throughout Braveheart (1995)."
+  ],
+  "red": [
+   "no",
+   "William Wallace's look in Braveheart (1995) is a blue-painted face and kilt; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "William Wallace is an adult human in Braveheart (1995), not a child or teenager."
+  ]
+ },
+ "actionmovies:Williams": {
+  "flight": [
+   "no",
+   "Williams fights on the ground in Enter the Dragon (1973), relying on karate; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Williams is an activist and tournament fighter; his edge is karate, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Williams reads opponents through experience and nerve, not telepathy or mind control, and wins with karate."
+  ],
+  "aquatic": [
+   "no",
+   "Williams is an air-breathing land fighter in Enter the Dragon (1973), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Williams's weapons in Enter the Dragon (1973) are karate; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Williams's kit of karate freezes or chills, and he has no cold or ice ability in Enter the Dragon (1973)."
+  ],
+  "electric": [
+   "no",
+   "Williams fights with karate and never channels lightning or electrical attacks in Enter the Dragon (1973)."
+  ],
+  "tech": [
+   "no",
+   "Williams fights with karate, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Williams's own feats in Enter the Dragon (1973) are open confrontations built on karate; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Williams moves through Enter the Dragon (1973) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Williams heals at an ordinary pace from wounds in Enter the Dragon (1973) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Williams is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "women": [
+   "no",
+   "Williams is male, an activist and tournament fighter, and is referred to as he throughout Enter the Dragon (1973)."
+  ],
+  "red": [
+   "no",
+   "Williams's look in Enter the Dragon (1973) is a white gi; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Williams is an adult human in Enter the Dragon (1973), not a child or teenager."
+  ]
+ },
+ "actionmovies:Xenomorph Queen": {
+  "flight": [
+   "no",
+   "Xenomorph Queen fights on the ground in Aliens (1986), relying on claws, a second jaw and a bladed tail; she has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Xenomorph Queen is the egg-laying Alien Queen; her edge is claws, a second jaw and a bladed tail, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Xenomorph Queen reads opponents through experience and nerve, not telepathy or mind control, and wins with claws, a second jaw and a bladed tail."
+  ],
+  "aquatic": [
+   "no",
+   "Xenomorph Queen is an air-breathing land fighter in Aliens (1986), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Xenomorph Queen's weapons in Aliens (1986) are claws, a second jaw and a bladed tail; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Xenomorph Queen's kit of claws, a second jaw and a bladed tail freezes or chills, and she has no cold or ice ability in Aliens (1986)."
+  ],
+  "electric": [
+   "no",
+   "Xenomorph Queen fights with claws, a second jaw and a bladed tail and never channels lightning or electrical attacks in Aliens (1986)."
+  ],
+  "tech": [
+   "no",
+   "Xenomorph Queen fights with claws, a second jaw and a bladed tail, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Xenomorph Queen's own feats in Aliens (1986) are open confrontations built on claws, a second jaw and a bladed tail; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Xenomorph Queen moves through Aliens (1986) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "The Queen tears free of her egg sac to chase Ripley and fights on with that damage until she is blown out of the airlock."
+  ],
+  "red": [
+   "no",
+   "Xenomorph Queen's look in Aliens (1986) is black chitin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Queen is the adult mother of the hive who lays every egg."
+  ],
+  "mortal": [
+   "no",
+   "The Queen is a fourteen-foot alien creature with acid blood, not a human."
+  ]
+ },
+ "actionmovies:Xerxes": {
+  "flight": [
+   "no",
+   "Xerxes fights on the ground in 300 (2006), relying on command of the Persian Immortals and his vast army; he has no wings, flight power or piloting feat."
+  ],
+  "magic": [
+   "no",
+   "Xerxes is the Persian god-king; his edge is command of the Persian Immortals and his vast army, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Xerxes reads opponents through experience and nerve, not telepathy or mind control, and wins with command of the Persian Immortals and his vast army."
+  ],
+  "aquatic": [
+   "no",
+   "Xerxes is an air-breathing land fighter in 300 (2006), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Xerxes's weapons in 300 (2006) are command of the Persian Immortals and his vast army; he wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Xerxes's kit of command of the Persian Immortals and his vast army freezes or chills, and he has no cold or ice ability in 300 (2006)."
+  ],
+  "electric": [
+   "no",
+   "Xerxes fights with command of the Persian Immortals and his vast army and never channels lightning or electrical attacks in 300 (2006)."
+  ],
+  "tech": [
+   "no",
+   "Xerxes fights with command of the Persian Immortals and his vast army, rather than powered armor, robotics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Xerxes's own feats in 300 (2006) are open confrontations built on command of the Persian Immortals and his vast army; he has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Xerxes moves through 300 (2006) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Xerxes heals at an ordinary pace from wounds in 300 (2006) and has no regeneration or power to heal others."
+  ],
+  "women": [
+   "no",
+   "Xerxes is male, the Persian god-king, and is referred to as he throughout 300 (2006)."
+  ],
+  "red": [
+   "no",
+   "Xerxes's look in 300 (2006) is gold chains, piercings and bronze skin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Xerxes is an adult human in 300 (2006), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Xerxes is shown as a towering god-king far beyond normal human size, so he is not an ordinary human under the No Powers rule."
+  ]
+ },
+ "actionmovies:Yu Shu Lien": {
+  "magic": [
+   "no",
+   "Yu Shu Lien is a warrior and security escort; her edge is martial arts and a range of weapons, not spells, sorcery or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Yu Shu Lien reads opponents through experience and nerve, not telepathy or mind control, and wins with martial arts and a range of weapons."
+  ],
+  "aquatic": [
+   "no",
+   "Yu Shu Lien is an air-breathing land fighter in Crouching Tiger, Hidden Dragon (2000), with no water breathing, swimming power or water control."
+  ],
+  "fire": [
+   "no",
+   "Yu Shu Lien's weapons in Crouching Tiger, Hidden Dragon (2000) are martial arts and a range of weapons; she wields no flame weapon or fire power."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Yu Shu Lien's kit of martial arts and a range of weapons freezes or chills, and she has no cold or ice ability in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "electric": [
+   "no",
+   "Yu Shu Lien fights with martial arts and a range of weapons and never channels lightning or electrical attacks in Crouching Tiger, Hidden Dragon (2000)."
+  ],
+  "tech": [
+   "no",
+   "Yu Shu Lien fights with martial arts and a range of weapons, rather than powered armor, robotics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Yu Shu Lien's own feats in Crouching Tiger, Hidden Dragon (2000) are open confrontations built on martial arts and a range of weapons; she has no feat of hiding, disguise or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Yu Shu Lien moves through Crouching Tiger, Hidden Dragon (2000) on foot or by mount or vehicle and never teleports or opens portals."
+  ],
+  "healing": [
+   "no",
+   "Yu Shu Lien heals at an ordinary pace from wounds in Crouching Tiger, Hidden Dragon (2000) and has no regeneration or power to heal others."
+  ],
+  "giants": [
+   "no",
+   "Yu Shu Lien is human-sized, well short of the roughly eight-foot line for Giant Problems."
+  ],
+  "red": [
+   "no",
+   "Yu Shu Lien's look in Crouching Tiger, Hidden Dragon (2000) is earthy brown robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Yu Shu Lien is an adult human in Crouching Tiger, Hidden Dragon (2000), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Shu Lien runs up walls and over rooftops with wuxia lightness skill beyond any ordinary human."
   ]
  },
  "anime:Doraemon": {
