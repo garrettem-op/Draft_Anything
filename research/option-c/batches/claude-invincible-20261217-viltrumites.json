@@ -1,0 +1,1046 @@
+{
+ "batchId": "Claude manual-research batch invincible-20261217-viltrumites (Invincible pool)",
+ "schemaVersion": 1,
+ "pool": "invincible",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "The Image Comics Database (imagecomics.fandom.com) character pages, which cite each event by Invincible issue and cite The Official Handbook of the Invincible Universe for power levels, read in full on 2026-12-17, plus Wikipedia. The comic (#1-144) is the source; the Invincible Universe titles and the Prime Video series count as depictions. Each feat names its issue.",
+ "characters": [
+  {
+   "id": "invincible:Invincible",
+   "continuity": "Mark Grayson (Invincible) of Robert Kirkman's Invincible: the comic #1-144 with its Invincible Universe titles and the Prime Video series; the roster Mark is the hero of #1-75, from his first flight to the end of the Viltrumite War",
+   "summary": "Mark Grayson is the son of Omni-Man and a human mother. His Viltrumite powers appear in high school, and he learns that his father came to Earth to conquer it when Nolan beats him nearly to death (#11-12). He protects Earth alongside the Teen Team and the Guardians, beats Angstrom Levy across dimensions (#33), survives the Invincible War against his evil alternates (#60), kills Conquest (#72) and fights in the Viltrumite War (#73-75).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength",
+     "Flight from street level to deep space",
+     "Super speed and reflexes",
+     "Brawling learned in the field"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability: stopped a nuclear missile in space unharmed (#52)",
+     "Survives in space for long stretches"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency drops him (#50)",
+    "Pulls punches and hesitates to kill, which Viltrumites exploit"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Weaker than an adult full-blooded Viltrumite in the early run; Anissa overpowers him easily (#44-45)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)",
+     "supports": "Image Comics Database: Mark Grayson, 6'1\", half-Viltrumite, first appearance #1; history by issue: Nolan beats him (#11-12), coma (#13), Battle Beast defeats him (#19), beats Angstrom Levy (#33), Anissa overpowers him (#44-45), lifts a 400-ton weight (#46), Cecil's ear-frequency weapon (#50), stops a nuclear missile (#52), Invincible War (#60), Conquest (#61-64, #72), costume history."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Invincible_(comics)",
+     "supports": "Wikipedia: Invincible (comics), Robert Kirkman, Cory Walker and Ryan Ottley's 2003-2018 Image series about Mark Grayson, son of the Viltrumite Omni-Man."
+    },
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Nolan_Grayson",
+     "supports": "Image Comics Database: Omni-Man's attack on his son and the Viltrumite plan for Earth (#11-12)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Lifted a 400-ton weight in a strength test.",
+     "citation": "Invincible #46 (Image Comics Database: Mark Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Stopped a nuclear missile in space and survived its blast unharmed.",
+     "citation": "Invincible #52 (Image Comics Database: Mark Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Beat Angstrom Levy across a series of dimensions.",
+     "citation": "Invincible #33 (Image Comics Database: Mark Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Killed the Viltrumite veteran Conquest after their second fight.",
+     "citation": "Invincible #72 (Image Comics Database: Mark Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Beaten nearly to death and spared, Invincible #11-12",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 2
+    },
+    {
+     "opponent": "Battle Beast",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Defeated while Battle Beast mauls the Guardians, #19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Angstrom Levy",
+     "result": "win",
+     "citation": "See source",
+     "note": "#33",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Powerplex",
+     "result": "win",
+     "citation": "See source",
+     "note": "Bear-hugged until his stored energy ran out, #59",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Conquest",
+     "result": "win",
+     "citation": "See source",
+     "note": "Killed him in #72 after losing their first fight (#61-64)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Anissa",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Easily overpowered, #44-45",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Dinosaurus",
+     "result": "win",
+     "citation": "See source",
+     "note": "Killed him at his own request, #100 (Image Comics Database: David Anders)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "His powers arrive in #1 with Viltrumite flight; he flies to space, to Thraxa (#25) and through the Viltrumite War (#60-75).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Prime Video series reorders events; feats here cite the comic issue."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Invincible|Emperor Mark",
+   "continuity": "Mark Grayson (Invincible) of Robert Kirkman's Invincible; form: Emperor Mark (Invincible #141-144 (2018): Mark kills Thragg and becomes Emperor of the Viltrum Empire)",
+   "summary": "The adult Mark of the comic's last arc. He finally beats Grand Regent Thragg, dragging him into the sun and killing him, then takes the throne of the Viltrum Empire and rules it as emperor (#144).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Peak Viltrumite strength",
+     "Flight through a star's corona",
+     "Command of the Viltrum Empire"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survived the sun's corona while killing Thragg"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency still drops him"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Weaker than an adult full-blooded Viltrumite in the early run; Anissa overpowers him easily (#44-45)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)",
+     "supports": "Image Comics Database: Mark drags Thragg into the sun and bites his throat out in the final battle, then becomes Emperor of the Viltrum Empire (#144); occupation listed as Emperor."
+    },
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Thragg",
+     "supports": "Image Comics Database: Thragg's death in the final battle, dragged into the sun by Mark."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Dragged Thragg into the sun and killed him.",
+     "citation": "Invincible final arc (#143-144) (Image Comics Database: Thragg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 1
+    },
+    {
+     "claim": "Took the throne of the Viltrum Empire.",
+     "citation": "Invincible #144 (Image Comics Database: Mark Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The Prime Video series reorders events; feats here cite the comic issue."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs.",
+   "formDifferences": "An adult at the peak of his strength, the killer of Thragg and the reigning Viltrumite emperor; he is no longer a teenager and he commands the empire's armies."
+  },
+  {
+   "id": "invincible:Omni-Man",
+   "continuity": "Nolan Grayson (Omni-Man) of Kirkman's Invincible: the comic #1-144 and its Invincible Universe titles, plus the Prime Video series",
+   "summary": "Nolan Grayson is a Viltrumite sent to soften Earth for conquest who spent decades as its greatest hero. He murders the original Guardians of the Globe (#7), beats his son Mark nearly to death when Mark refuses to join him (#11-12), then leaves to start a family on Thraxa. Imprisoned on Viltrum, he escapes with Allen and Battle Beast (#55), fights in the Viltrumite War, becomes emperor after Thragg is deposed (#102) and is killed by Thragg in the final battle.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength (lifts over 100 tons)",
+     "Flight across space",
+     "Super speed",
+     "Centuries of Viltrumite combat experience"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability",
+     "Survives in space"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency drops him",
+    "His love for his family makes him hold back"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Thragg outclasses him: impaled and beaten (#76) and finally killed in the last battle"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Nolan_Grayson",
+     "supports": "Image Comics Database: Nolan Grayson, son of Argall; lifts over 100 tons; kills the Guardians (#7); beats Mark (#11-12); Thraxa and Lucan (#25-29); prison break with Allen and Battle Beast (#55); emperor after #102; killed by Thragg in the final battle."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Omni-Man",
+     "supports": "Wikipedia: Omni-Man, the Viltrumite father of Invincible, his murder of the Guardians of the Globe and his look as a white-suited, caped hero."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed the original Guardians of the Globe single-handed.",
+     "citation": "Invincible #7 (Image Comics Database: Nolan Grayson; Wikipedia: Omni-Man)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Beat his son nearly to death in a fight across a city and into orbit.",
+     "citation": "Invincible #11-12 (Image Comics Database: Nolan Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Broke out of a Viltrumite prison with Allen and Battle Beast and killed a guard together.",
+     "citation": "Invincible #55 (Image Comics Database: Allen the Alien)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Guardians of the Globe",
+     "result": "win",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Invincible",
+     "result": "win",
+     "citation": "See source",
+     "note": "#11-12",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thragg",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Impaled and beaten in #76; killed by Thragg in the final battle",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Allen the Alien",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Allen beats him in #86 (Image Comics Database: Allen the Alien)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at great speed and across space: he leaves Earth after fighting Mark (#12) and later flies home to Earth from Thraxa.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The show adds scenes not in the comic; feats cite comic issues."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Thragg",
+   "continuity": "Thragg, Grand Regent of the Viltrum Empire, in Kirkman's Invincible comic #11-144 and the Prime Video series (seasons 3-4)",
+   "summary": "Thragg was bred and trained to be the strongest Viltrumite, and he leads the empire as Grand Regent. In the Viltrumite War he shrugs off Mark's blows, beheads Thaedus (#75) and beats Mark and Nolan together before calling a truce (#76). Exiled after his own people turn on him (#102-105), he kills Battle Beast after a days-long duel on Thraxa (#115-120) and raises an army of half-Viltrumite children. In the final battle he kills Nolan before Mark drags him into the sun.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "The strongest Viltrumite strength",
+     "Flight across space",
+     "Training in every form of combat",
+     "Command of the Viltrum Empire"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability: Dinosaurus's claws and teeth break on him (#90-91)",
+     "Survives in space"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency",
+    "Arrogance: lets defeated foes live, as with Mark and Nolan (#76)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Lost an eye to Battle Beast (#115-120)",
+    "Dragged into the sun and killed by an adult Mark at the very end"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Thragg",
+     "supports": "Image Comics Database: Thragg, 6'6\", first #11; bred for strength and trained in all combat (#76); beheads Thaedus (#75); beats Mark and Nolan (#76); Dinosaurus breaks claws and teeth on him (#90-91); beats Nolan, stopped by Kregg, Anissa, Lucan and Thula (#102); kills Battle Beast (#115-120); kills Oliver and Nolan; dies in the sun in the final battle."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Thragg as Grand Regent of the Viltrum Empire and its strongest warrior."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beheaded the Coalition founder Thaedus.",
+     "citation": "Invincible #75 (Image Comics Database: Thragg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Beat Mark and Nolan together, impaling Nolan, then spared them for a truce.",
+     "citation": "Invincible #76 (Image Comics Database: Thragg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Killed Battle Beast after a duel that lasted days.",
+     "citation": "Invincible #115-120 (Image Comics Database: Thragg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Broke Dinosaurus's claws, teeth and jaw on his body.",
+     "citation": "Invincible #90-91 (Image Comics Database: Thragg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Thaedus",
+     "result": "win",
+     "citation": "See source",
+     "note": "#75",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Invincible",
+     "result": "win",
+     "citation": "See source",
+     "note": "#76 (with Nolan)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Omni-Man",
+     "result": "win",
+     "citation": "See source",
+     "note": "#76, #102, final battle",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Battle Beast",
+     "result": "win",
+     "citation": "See source",
+     "note": "#115-120",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Final battle, as the adult Mark (Emperor Mark form)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies between worlds and fights in space and at speed throughout the Viltrumite War and his final war against Earth (#75-76, #115-120).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The issue of his death is listed as #140 in the infobox while the history places it in the final arc; both are the last battle."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Conquest",
+   "continuity": "Conquest of Kirkman's Invincible: the comic #61-72 and the Prime Video series (season 3)",
+   "summary": "Conquest is a centuries-old Viltrumite warrior with a cybernetic arm who comes to Earth to make Mark submit. Their fight (#61-64) is one of the most brutal in the comic: he breaks Oliver's arm and Mark's bones and runs Atom Eve through before Mark headbutts him down. He survives, and Mark kills him in their rematch during the Viltrumite War (#72).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength",
+     "Flight",
+     "Centuries of war experience",
+     "Cybernetic right arm"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability",
+     "Revels in pain and keeps fighting through it"
+    ]
+   },
+   "weaknesses": [
+    "Overconfidence and love of the fight",
+    "A Viltrumite-ear frequency"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Lost both fights to Mark in the end (#64, #72)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Conquest",
+     "supports": "Image Comics Database: Conquest, a veteran Viltrumite with a cybernetic arm; nearly kills Mark and impales Atom Eve (#61-63); apparently killed (#64); killed by Mark in the Viltrumite War (#72)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Conquest as the Viltrumite who tests Mark's loyalty."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Nearly killed Mark and ran Atom Eve through in their first fight.",
+     "citation": "Invincible #61-63 (Image Comics Database: Conquest)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Broke Oliver's arm when the boy joined the fight.",
+     "citation": "Invincible #63 (Image Comics Database: Oliver Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#64 (beaten down), #72 (killed)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Atom Eve",
+     "result": "win",
+     "citation": "See source",
+     "note": "#63; she later regenerates and blasts him (#64)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies to Earth from space and fights Mark through the sky and across the surface in #61-64.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His exact age and height are given only loosely; height here is a judgement from the art."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Anissa",
+   "continuity": "Anissa of Kirkman's Invincible: the comic #44-139 and the Prime Video series (seasons 2-3)",
+   "summary": "Anissa is a Viltrumite thousands of years old who comes to Earth to remind Mark of his duty and easily overpowers him (#44-45). She hauls a captive Allen to prison, fights the Coalition on Talescria (#74) and survives Viltrum's destruction (#75). Later she turns on Thragg with Kregg and others (#102), helps against Doc Seismic (#107), and dies fighting Thragg's children to save Atom Eve (#139).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength",
+     "Flight",
+     "Ancient Viltrumite combat experience"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability",
+     "Survives in space"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency",
+    "Outnumbered by Thragg's children in her last fight (#139)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Allen drew blood from her (#45)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Anissa",
+     "supports": "Image Comics Database: Anissa, 5'11\", first #44, died #139; kills a sea monster and moves a cruise ship (#44); overpowers Mark (#44-45); fights Allen (#45); Talescria (#74); turns on Thragg (#102); flies through a Magmanite monster (#107); saves Monster Girl in space (#113); dies saving Eve (#139)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Anissa as the Viltrumite envoy sent to Mark."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed a sea monster by ramming its head and moved a cruise ship to shore.",
+     "citation": "Invincible #44 (Image Comics Database: Anissa)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Overpowered Mark with ease.",
+     "citation": "Invincible #44-45 (Image Comics Database: Anissa)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Flew straight through a giant Magmanite monster.",
+     "citation": "Invincible #107 (Image Comics Database: Anissa)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "win",
+     "citation": "See source",
+     "note": "#44-45",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Allen the Alien",
+     "result": "win",
+     "citation": "See source",
+     "note": "#45 (Allen threw the fight to be captured)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies between worlds and in space, crashing through the Coalition headquarters on Talescria (#74) and saving Monster Girl in space (#113).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Details of her later life on Earth are summarized at the arc level."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Thaedus",
+   "continuity": "Thaedus of Kirkman's Invincible: the comic #23-75 and the Prime Video series",
+   "summary": "Thaedus is one of the oldest Viltrumites. He killed Emperor Argall and founded the Coalition of Planets, which he led against the empire for thousands of years. He made the Scourge Virus from his own DNA (#67), fought General Kregg on Talescria (#74) and, with Mark and Nolan, flew through Viltrum to destroy it, before Thragg beheaded him (#75).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength",
+     "Flight",
+     "Ages of war leadership",
+     "Bioweapon science (the Scourge Virus)"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency",
+    "Age: no match for Thragg (#75)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Beheaded by Thragg in his first fight with him (#75)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Thaedus",
+     "supports": "Image Comics Database: Thaedus, 6'3\", white hair, first #23, died #75; killed Emperor Argall (#76 flashback); led the Coalition (#38); created the Scourge Virus from his own DNA (#67); fights Kregg on Talescria (#74); destroys Viltrum with Mark and Nolan and is beheaded by Thragg (#75)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Thaedus as leader of the Coalition of Planets."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed the Viltrumite Emperor Argall.",
+     "citation": "Invincible #76 flashback (Image Comics Database: Thaedus)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Created the Scourge Virus that killed most of the Viltrumite race.",
+     "citation": "Invincible #67 (Image Comics Database: Thaedus)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Flew through the planet Viltrum with Mark and Nolan to destroy it.",
+     "citation": "Invincible #75 (Image Comics Database: Thaedus)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Argall",
+     "result": "win",
+     "citation": "See source",
+     "note": "Flashback, #76",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thragg",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Beheaded, #75",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Kregg",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Talescria, #74",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in battle on Talescria (#74) and with Mark and Nolan through the planet Viltrum to destroy it (#75).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How he killed Argall is told only in flashback."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Kregg",
+   "continuity": "General Kregg of Kirkman's Invincible: the comic #29-144",
+   "summary": "Kregg is a general of the Viltrum Empire, thousands of years old, who lost an eye to the Scourge Virus and wears a cybernetic one. He orders Mark to prepare Earth for the empire (#29), lays waste to Talescria with Anissa (#74), fights Allen through the explosion of Viltrum (#75) and helps break Allen's arm (#76). After the truce he lives on Earth, and he turns on Thragg to save Nolan (#102).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Viltrumite super strength",
+     "Flight",
+     "Military command"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Viltrumite near-invulnerability: unaffected by Viltrum's explosion (#75)"
+    ]
+   },
+   "weaknesses": [
+    "A Viltrumite-ear frequency"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including interplanetary travel"
+   ],
+   "limitations": [
+    "Lost an eye to the Scourge Virus (#66)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Kregg",
+     "supports": "Image Comics Database: Kregg, 6'4\", cybernetic eye (#66), first #29; orders Mark (#29); roughs up Nolan in prison (#46); lays waste to Talescria with Anissa (#74); fights Allen through Viltrum's explosion unharmed (#75); breaks Allen's arm with Anissa (#76); hides on Earth (#77); saves people in London (#94); stops Thragg killing Nolan (#102)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, General Kregg of the Viltrum Empire."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Allen through the explosion of the planet Viltrum and came out unaffected.",
+     "citation": "Invincible #75 (Image Comics Database: Kregg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Broke Allen's arm together with Anissa.",
+     "citation": "Invincible #76 (Image Comics Database: Kregg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Pummeled Thragg alongside Anissa, Lucan and Thula to save Nolan.",
+     "citation": "Invincible #102 (Image Comics Database: Kregg)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Allen the Alien",
+     "result": "win",
+     "citation": "See source",
+     "note": "#76 (with Anissa)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thaedus",
+     "result": "draw",
+     "citation": "See source",
+     "note": "#74",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in the battles of Talescria (#74) and Viltrum (#75) and across Earth during the Flaxan invasion of London (#94).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "He has no Prime Video appearance as of season 4."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Kid Omni-Man",
+   "continuity": "Oliver Grayson as Kid Omni-Man in Kirkman's Invincible: the comic #51-67 (the child era; he becomes Young Omni-Man in #68) and the Prime Video series",
+   "summary": "Oliver Grayson is the son of Nolan and the Thraxan Andressa. Thraxans age fast, so Oliver is a toddler months after birth and a child hero, Kid Omni-Man, by #51. He kills both Mauler Twins with a punch each (#52), survives an evil alternate Mark in the Invincible War (#60), and draws blood from Conquest with a kick before Conquest breaks his arm (#63).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Half-Viltrumite strength",
+     "Flight",
+     "Super speed",
+     "A Thraxan mind that masters a language in an hour"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Half-Viltrumite toughness: the Mauler Twins could not harm him (#51-52)"
+    ]
+   },
+   "weaknesses": [
+    "A child's temper and recklessness",
+    "Far weaker than an adult Viltrumite (#63)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Conquest broke his arm and nearly tore him in two (#63)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Oliver_Grayson_II",
+     "supports": "Image Comics Database: Oliver Grayson, purple skin, first #26; Kid Omni-Man from #51; Kursk's blast and the Mauler Twins cannot harm him (#51); kills both Mauler Twins (#52); almost as strong and fast as Mark (#58); survives the Invincible War (#60); Conquest breaks his arm (#63); Young Omni-Man from #68; Thraxan learning."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Oliver Grayson, Mark's half-brother, who becomes Kid Omni-Man."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed both Mauler Twins with one punch each.",
+     "citation": "Invincible #52 (Image Comics Database: Oliver Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Drew blood from Conquest with a kick.",
+     "citation": "Invincible #63 (Image Comics Database: Oliver Grayson)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mauler Twins",
+     "result": "win",
+     "citation": "See source",
+     "note": "#52",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Conquest",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#63",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies as Kid Omni-Man from his debut (#51) and fights in space against Lucan (#71).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His age at each issue is approximate because Thraxans age fast."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  }
+ ]
+}

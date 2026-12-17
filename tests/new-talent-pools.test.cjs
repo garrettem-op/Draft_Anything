@@ -10,9 +10,9 @@ const newly=['dc','lotr','harrypotter'];
 const old=['nba','mcu','toons','muppets','games','pokemon','starwars'];
 const modules=[
   'data/new-pool-core.js',
-  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js',
+  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js','data/pools-invincible.js',
   'data/new-pool-traits.js','data/new-pool-powers.js',
-  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js'
+  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js','data/pool-lore-invincible.js'
 ];
 
 function harness(){
@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1409); // includes all seven new fighters, no name collisions
+  assert.equal(mashup.length,1452); // includes all seven new fighters, no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -242,11 +242,11 @@ test('every roster member is evaluated by all 44 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1409);
+  assert.equal(report.count,1452);
   assert.equal(report.ruleCount,44);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1409,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1452,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });
 

@@ -10,10 +10,10 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1313);
- assert.equal(r.summary.forms,300);
- assert.equal(r.summary.cells,(1313+300)*16);
- assert.equal(Object.keys(r.pools).length,12);
+ assert.equal(r.summary.base,1456);
+ assert.equal(r.summary.forms,316);
+ assert.equal(r.summary.cells,(1456+316)*16);
+ assert.equal(Object.keys(r.pools).length,13);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))
      assert.deepEqual(Object.keys(c.decisions).sort(),r.rules.slice().sort(),pool+':'+name);
@@ -132,9 +132,11 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // Mega Gyarados and Mega Kangaskhan (2 each).
  // 18071 -> 18055 on 2026-12-17: Star Wars catch-up batch 5 reviewed the eight Star Wars forms (14 yes, 2 no).
  // 18055 -> 18019 on 2026-12-17: catch-up batch 4 (Games part 2) reviewed 36 form tags (19 yes, 17 no) for 29 forms that had none.
- // 18019 -> 16676 on 2026-12-17: the Star Wars 16-tag catch-up gave all 98 grandfathered Star Wars characters and their
+ // 18019 -> 16989 on 2026-12-17: catch-up batch 3 (Games part 1) gave all 16 tags of 59 grandfathered Games characters and
+ // 17 forms a reviewed disposition, replacing their needs-review placeholders.
+ // 16989 -> 15646 on 2026-12-17: the Star Wars 16-tag catch-up gave all 98 grandfathered Star Wars characters and their
  // 8 forms a reviewed disposition, replacing their needs-review placeholders.
- assert.equal(load().summary.needsReview,16676);
+ assert.equal(load().summary.needsReview,15646);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

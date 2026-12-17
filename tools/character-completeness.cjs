@@ -29,7 +29,7 @@ const TIERS = require('../research/option-c/power-tiers.json');
 const PROFILED = new Set([...Object.keys(ATTACK.CORE), ...MOVES.rows.map(r => r[0]), ...MOVES.recorded,
   ...MOVES.combat.map(r => r[0]), ...Object.keys(TIERS.noMove || {})]);
 /* Every non-NBA pool needs a Character Guide (lore, works, powers, feats, limits, sources) for each character (owner ruling 2026-12-08). */
-const GUIDED_POOLS = new Set(['mcu', 'toons', 'dc', 'lotr', 'harrypotter', 'games', 'starwars', 'pokemon', 'actionmovies', 'muppets', 'anime']);
+const GUIDED_POOLS = new Set(['mcu', 'toons', 'dc', 'lotr', 'harrypotter', 'games', 'starwars', 'pokemon', 'actionmovies', 'muppets', 'anime', 'invincible']);
 const hasAttackProfile = id => id.startsWith('nba:') || PROFILED.has(id);
 
 const ROOT = path.resolve(__dirname, '..');

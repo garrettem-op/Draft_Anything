@@ -12,10 +12,10 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 300 |
-| Forms with at least one reviewed decision | 288 |
-| Reviewed form decisions | 682 |
-| Forms with no reviewed decision (follow-up) | 12 |
+| Catalog forms | 316 |
+| Forms with at least one reviewed decision | 316 |
+| Reviewed form decisions | 863 |
+| Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -26,7 +26,6 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | Form | Challenge | Why it is held |
 | --- | --- | --- |
 | dc:Batman → Devastator Batman | giants | Doomsday-virus hybrid; sources give 6’8”, below the eight-foot bar. Needs a scale feat. |
-| games:Bowser → Dreamy Bowser | magic | Dream Stone empowerment; not shown as spellcasting. Needs a ruling on artifact power. |
 | mcu:Wolverine → Hellverine (Logan) | magic | Demonic possession and hellfire; fire is granted, spellcasting is not shown. |
 | mcu:Wolverine → Phoenix Wolverine | flight | Far-future Phoenix host; no specific flight scene cited yet. |
 
@@ -37,8 +36,15 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| anime:Broly → Legendary Super Saiyan (Full Power) | flight | red, kids, mortal |
+| anime:Cell → Super Perfect Cell | flight, teleport, healing | red, kids, mortal |
 | anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
 | anime:Frieza → Golden Frieza | flight, psychic | red, kids, mortal |
+| anime:Future Trunks → Super Saiyan Rage | flight, tech | red, kids, mortal |
+| anime:Gohan → Beast Gohan | flight | red, kids, mortal |
+| anime:Gohan → Super Saiyan 2 | flight, kids | red, mortal |
+| anime:Gohan → Ultimate Gohan | flight | red, kids, mortal |
+| anime:Goku Black → Super Saiyan Rosé | flight | red, kids, mortal |
 | anime:Goku → Great Ape | giants, kids | flight, psychic, teleport, red, mortal |
 | anime:Goku → Super Saiyan | flight, psychic, teleport | red, kids, mortal |
 | anime:Goku → Super Saiyan 4 | flight, psychic, teleport, red | kids, mortal |
@@ -47,8 +53,16 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
+| anime:Jiren → Full Power | flight, red | kids, mortal |
+| anime:Majin Buu → Kid Buu | flight, magic, teleport, healing | red, kids, mortal |
+| anime:Majin Buu → Super Buu | flight, magic, healing | red, kids, mortal |
+| anime:Master Roshi → MAX Power | — | red, kids, mortal |
 | anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
 | anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
+| anime:Vegeta → Super Saiyan | flight, stealth | red, kids, mortal |
+| anime:Vegeta → Super Saiyan 3 | flight | stealth, red, kids, mortal |
+| anime:Vegeta → Super Saiyan Blue (Evolved) | flight, stealth | red, kids, mortal |
+| anime:Vegeta → Ultra Ego | flight | stealth, red, kids, mortal |
 | dc:Aquaman → Water-Hand Aquaman | aquatic, healing | — |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |
@@ -92,13 +106,25 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Wonder Woman → Witching Hour Wonder Woman | magic, flight | — |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
-| games:Bowser → Fury Bowser | fire, giants | — |
-| games:Bowser → Giga Bowser | giants | — |
+| games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |
+| games:Arthas Menethil → The Lich King | magic, ice, healing | red, kids, mortal |
+| games:Bayonetta → Demon Masquerade Bayonetta | flight, magic | red, kids, mortal |
+| games:Bowser → Dreamy Bowser | flight, magic, fire, electric, teleport, giants | red, kids, mortal |
+| games:Bowser → Dry Bowser | fire | flight, magic, electric, teleport, giants, red, kids, mortal |
+| games:Bowser → Fury Bowser | fire, giants | flight, magic, electric, teleport, red, kids, mortal |
+| games:Bowser → Giga Bowser | giants, flight, magic, fire, electric, teleport | red, kids, mortal |
 | games:Cammy → Killer Bee | — | flight |
-| games:Charizard → Gigantamax Charizard | giants | — |
-| games:Charizard → Mega Charizard X | fire, flight | — |
-| games:Charizard → Mega Charizard Y | fire, flight | — |
+| games:Charizard → Gigantamax Charizard | giants, flight, fire | red, kids, mortal |
+| games:Charizard → Mega Charizard X | fire, flight | red, kids, mortal |
+| games:Charizard → Mega Charizard Y | fire, flight | red, kids, mortal |
+| games:Dante → Devil Trigger Dante | flight, fire, electric, teleport, healing, red | kids, mortal |
+| games:Dante → Sin Devil Trigger Dante | flight, fire, electric, teleport, healing, red | kids, mortal |
+| games:Ganondorf → Demon Dragon Ganondorf | flight, magic, electric, teleport, giants | red, kids, mortal |
+| games:Ganondorf → Demon King Ganondorf | flight, magic, electric, teleport | red, kids, mortal |
+| games:Illidan Stormrage → Metamorphosis Illidan | flight, magic, fire | red, kids, mortal |
 | games:Jax → Revenant Jax | tech | — |
+| games:Jin Kazama → Angel Jin | flight | red, kids, mortal |
+| games:Jin Kazama → Devil Jin | flight | red, kids, mortal |
 | games:Ken Masters → Violent Ken | teleport | — |
 | games:Kirby → Hypernova Kirby | flight | — |
 | games:Kirby → Star Rod Kirby | — | tech |
@@ -161,6 +187,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
 | harrypotter:Severus Snape → Snape as Half-Blood Prince | magic | giants |
 | harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | — |
+| invincible:Invincible → Emperor Mark | flight | red, kids, mortal |
 | lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
@@ -323,17 +350,10 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
 | toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (12)
+## Forms with no reviewed decision (0)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
 
 | Base character | Forms |
 | --- | --- |
-| games:Arthas Menethil | Death Knight Arthas; The Lich King |
-| games:Bayonetta | Demon Masquerade Bayonetta |
-| games:Bowser | Dreamy Bowser; Dry Bowser |
-| games:Dante | Devil Trigger Dante; Sin Devil Trigger Dante |
-| games:Ganondorf | Demon Dragon Ganondorf; Demon King Ganondorf |
-| games:Illidan Stormrage | Metamorphosis Illidan |
-| games:Jin Kazama | Angel Jin; Devil Jin |

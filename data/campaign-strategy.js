@@ -74,11 +74,11 @@ const BASE_CAMPAIGN_VARIANTS=Object.freeze({
     {name:'Fierce Deity Link',changes:{str:12,tch:12,ref:11,clu:9},origin:"The Legend of Zelda · Majora's Mask",continuity:"Nintendo; Majora's Mask (2000), the Fierce Deity's Mask"}
   ],
   'games:Bowser':[
-    {name:'Fury Bowser',changes:{str:12,siz:13,end:10,clu:-6},origin:"Super Mario 3D World + Bowser's Fury"}
+    {name:'Fury Bowser',changes:{str:12,siz:13,end:10,clu:-6},origin:"Super Mario 3D World + Bowser's Fury",continuity:"Super Mario 3D World + Bowser's Fury (2021)"}
   ],
   'games:Charizard':[
-    {name:'Mega Charizard X',changes:{str:13,tch:8,end:8},origin:'Pokémon · Mega Evolution'},
-    {name:'Mega Charizard Y',changes:{acc:13,tch:11,spd:6,agi:8},origin:'Pokémon · Mega Evolution'}
+    {name:'Mega Charizard X',changes:{str:13,tch:8,end:8},origin:'Pokémon · Mega Evolution',continuity:"Pokémon X and Y (2013) onward, Mega Evolution"},
+    {name:'Mega Charizard Y',changes:{acc:13,tch:11,spd:6,agi:8},origin:'Pokémon · Mega Evolution',continuity:"Pokémon X and Y (2013) onward, Mega Evolution"}
   ],
   'games:Mewtwo':[
     {name:'Mega Mewtwo X',changes:{str:13,tch:11,end:7,siz:8},origin:'Pokémon · Mega Evolution',continuity:'Pokémon X and Y (2013), Mewtwonite X'},

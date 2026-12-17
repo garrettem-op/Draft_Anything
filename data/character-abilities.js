@@ -2241,22 +2241,15 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
   Object.freeze({"id": "toons:Rick Sanchez", "tag": "teleport", "tags": ["portals", "teleports-others"], "origin": "research-guide", "basis": "Portal gun", "source": "https://www.adultswim.com/videos/rick-and-morty/rick-and-morty-prop-process"}),
   Object.freeze({"id": "muppets:Thog", "tag": "giants", "tags": ["giant-sized"], "origin": "roster-description", "basis": "Huge blue monster"}),
   Object.freeze({"id": "muppets:Junior Gorg", "tag": "giants", "tags": ["giant-sized"], "origin": "roster-description", "basis": "Giant who chases Fraggles"}),
-  Object.freeze({"id": "games:Bowser", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Breathes fire at Mario across the Super Mario series"}),
-  Object.freeze({"id": "games:Bowser", "tag": "giants", "tags": ["giant-sized"], "origin": "name-list", "basis": "Towers over Mario; grows giant in many games"}),
-  Object.freeze({"id": "games:Diddy Kong", "tag": "flight", "tags": ["powered-flight"], "origin": "roster-description", "basis": "Agile jetpack sidekick"}),
   Object.freeze({"id": "games:Zelda", "tag": "magic", "tags": ["spellcaster"], "origin": "name-list", "basis": "Uses magic such as Din's Fire and Nayru's Love (Super Smash Bros.)"}),
   Object.freeze({"id": "games:Samus Aran", "tag": "tech", "tags": ["powered-armor"], "origin": "name-list", "basis": "Fights in the Chozo Power Suit"}),
   Object.freeze({"id": "games:Pikachu", "tag": "electric", "tags": ["electric-control"], "origin": "name-list", "basis": "Electric-type Pokémon using Thunderbolt"}),
-  Object.freeze({"id": "games:Charizard", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Winged Fire/Flying Pokémon"}),
-  Object.freeze({"id": "games:Charizard", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Breathes fire (Flamethrower)"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Levitates and flies by psychic power"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "psychic", "tags": ["telekinesis", "telepathy"], "origin": "name-list", "basis": "Psychic-type that speaks telepathically and moves objects with its mind"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "teleport", "tags": ["self-teleport"], "origin": "name-list", "basis": "Uses Teleport (Super Smash Bros.)"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "healing", "tags": ["self-regeneration"], "origin": "name-list", "basis": "Learns Recover in Generation I"}),
-  Object.freeze({"id": "games:Falco Lombardi", "tag": "flight", "tags": ["pilot"], "origin": "roster-description", "basis": "Cocky ace pilot"}),
   Object.freeze({"id": "games:Ness", "tag": "psychic", "tags": ["telekinesis", "telepathy"], "origin": "roster-description", "basis": "Psychic kid from EarthBound"}),
   Object.freeze({"id": "games:Master Chief", "tag": "tech", "tags": ["powered-armor"], "origin": "name-list", "basis": "Spartan-II in MJOLNIR powered armor (Halo)"}),
-  Object.freeze({"id": "games:Clank", "tag": "tech", "tags": ["robot-or-ai"], "origin": "roster-description", "basis": "Tiny robot partner"}),
   Object.freeze({"id": "games:Spyro", "tag": "fire", "tags": ["fire-control"], "origin": "roster-description", "basis": "Purple fire-breathing dragon"}),
   Object.freeze({"id": "games:Solid Snake", "tag": "stealth", "tags": ["infiltration"], "origin": "name-list", "basis": "Infiltrates Shadow Moses alone and undetected (Metal Gear Solid, 1998)"}),
   Object.freeze({"id": "games:Raiden", "tag": "tech", "tags": ["cyborg"], "origin": "roster-description", "basis": "Cyborg ninja swordsman"}),
@@ -2265,7 +2258,6 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
   Object.freeze({"id": "games:Mega Man", "tag": "tech", "tags": ["robot-or-ai"], "origin": "name-list", "basis": "Robot built by Dr. Light"}),
   Object.freeze({"id": "games:Sub-Zero", "tag": "ice", "tags": ["ice-control"], "origin": "name-list", "basis": "Lin Kuei cryomancer who freezes opponents (Mortal Kombat)"}),
   Object.freeze({"id": "games:Raiden (MK)", "tag": "electric", "tags": ["electric-control"], "origin": "roster-description", "basis": "Thunder god, Earthrealm protector"}),
-  Object.freeze({"id": "games:Bayonetta", "tag": "magic", "tags": ["spellcaster"], "origin": "roster-description", "basis": "Umbra Witch"}),
   Object.freeze({"id": "pokemon:Charmander", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Fire-type; learns Ember in Generation I"}),
   Object.freeze({"id": "pokemon:Charmeleon", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Fire-type; learns Ember and Flamethrower in Generation I"}),
   Object.freeze({"id": "pokemon:Charizard", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Winged Fire/Flying-type that learns Fly"}),
@@ -5384,6 +5376,2195 @@ const CHARACTER_ABILITY_RECORDS_SPAWN = {
     }
   ]
 };
+/* Catch-up batch 3 (Games part 1, 2026-12-17): grants the 16-tag review found sourced but missing. */
+const CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1 = {
+  "games:Alduin": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "He raises dead dragons from their burial mounds with a shout (A Blade in the Dark) and calls a meteor storm over Helgen (Unbound), using the Thu'um's power.",
+      "source": "https://elderscrolls.fandom.com/wiki/Alduin",
+      "continuity": "The Elder Scrolls V: Skyrim and official lore materials",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a colossal dragon, larger than the other dragons of Skyrim, many times the height of a man when he lands at the Throat of the World.",
+      "source": "https://elderscrolls.fandom.com/wiki/Alduin_(Skyrim)",
+      "continuity": "The Elder Scrolls V: Skyrim and official lore materials",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Aloy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "She fires fire arrows that set machines and humans ablaze from her bows (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "She fires freeze arrows that make machines brittle (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "She fires shock arrows that stun machines with electricity (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Arbiter": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His ceremonial combat harness carries personal energy shields and rechargeable active camouflage, and he fights with energy swords and plasma weapons (Halo 2).",
+      "source": "https://en.wikipedia.org/wiki/Arbiter_(Halo)",
+      "continuity": "Halo series (Halo 2, Halo 3, Halo 5: Guardians, and Halo Escalation comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Bayonetta": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "An Umbra Witch who summons demons with Wicked Weaves and Enochian chants and slows time with Witch Time (Bayonetta, 2009).",
+      "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)",
+      "continuity": "Bayonetta series (Bayonetta, Bayonetta 2, Bayonetta 3) and associated tie-in media and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "With Beast Within she turns into a crow and flies (Crow Within, Bayonetta), and Madama Butterfly's wings carry her in flight.",
+      "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)",
+      "continuity": "Bayonetta series (Bayonetta, Bayonetta 2, Bayonetta 3) and associated tie-in media and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Bowser": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Breathes continuous flame streams, fireball flurries and blue homing flames at Mario throughout the Super Mario series.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "He grows into Giant Bowser after inhaling the Vacuum Mushroom energy in Mario & Luigi: Bowser's Inside Story and towers over castles.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He used dark magic to turn the people of the Mushroom Kingdom into blocks and other objects (Super Mario Bros. manual).",
+      "source": "https://en.wikipedia.org/wiki/Bowser_(character)",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He calls down lightning in Hotel Mario and in the Super Mario Galaxy opening.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Calamity Ganon": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "In the Hyrule Castle battle he fires a fireball that sets the arena ablaze and swings a flaming sword (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He creates ice blocks like Waterblight Ganon during the Hyrule Castle battle (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He summons fields of thunder spikes like Thunderblight Ganon during the Hyrule Castle battle (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "His body is built from stolen Guardian parts and he fires Guardian lasers; his Malice corrupted the whole Guardian army (Breath of the Wild).",
+      "source": "https://zeldawiki.wiki/wiki/Calamity_Ganon",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Charizard": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Charizard flies with its wings and can learn Fly; the Pokédex says it soars into the sky (Pokémon Red and Blue onward).",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)",
+      "continuity": "Pokémon core video game series and animated adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Spits fire hot enough to melt boulders (Red and Blue Pokédex) and can melt 10,000-ton glaciers (Pokémon Stadium).",
+      "source": "https://pokemondb.net/pokedex/charizard",
+      "continuity": "Pokémon core video game series and animated adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Chrono": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Crono learns the Life tech, which revives a fallen ally, alongside his Lightning magic (Chrono Trigger).",
+      "source": "https://squareenix.fandom.com/wiki/Crono",
+      "continuity": "Chrono Series (Chrono Trigger, Chrono Cross, and related comic/manga tie-ins)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Clank": [
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Clank is a robot, a defective warbot from Drek's factory on Quartu (Ratchet & Clank, 2002).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Warbot_(Drek_Industries)",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "The Gadgetron Heli-Pack gives Clank propellers so he glides on his own and lets Ratchet glide and hover (Ratchet & Clank).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Heli-Pack",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "He grows into Giant Clank and fights Drek's giant mech (Ratchet & Clank, 2002).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Alonzo_Drek",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Commander Shepard": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Engineer and Infiltrator Shepard casts the Incinerate tech power, a burst of fire that burns armor (Mass Effect 2 and 3).",
+      "source": "https://masseffect3.wiki.fextralife.com/Classes",
+      "continuity": "Mass Effect trilogy (Mass Effect, Mass Effect 2, Mass Effect 3) and associated comic book series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Infiltrator Shepard uses the Tactical Cloak to turn invisible before striking (Mass Effect 2 and 3).",
+      "source": "https://masseffect3.wiki.fextralife.com/Classes",
+      "continuity": "Mass Effect trilogy (Mass Effect, Mass Effect 2, Mass Effect 3) and associated comic book series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Crash Bandicoot": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies a biplane in the dogfight levels of Crash Bandicoot: Warped (Mad Bombers, Hang'em High).",
+      "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
+      "continuity": "Crash Bandicoot series (starting from Crash Bandicoot: Warped) and comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Diddy Kong": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "His Rocketbarrel Boost (Barrel Jet) lets him fly in Donkey Kong 64, Super Smash Bros. and Tropical Freeze.",
+      "source": "https://mariowiki.com/Rocketbarrel_Boost",
+      "continuity": "Donkey Kong Country series, Donkey Kong 64, Super Smash Bros. series, and related comic media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Doomguy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Doom Eternal gives him the Flame Belch, a shoulder flamethrower that sets demons on fire so they drop armor.",
+      "source": "https://doomwiki.org/wiki/Flame_Belch",
+      "continuity": "Doom series (1993 original through Doom Eternal) and official Doom comic miniseries",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Dovahkiin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "With the Bend Will shout he rides and steers dragons through the skies of Solstheim (Skyrim: Dragonborn).",
+      "source": "https://elderscrolls.fandom.com/wiki/Dragonborn_(Skyrim)",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The Dragonborn can sneak with the Sneak skill and Invisibility spells through the Thieves Guild and Dark Brotherhood questlines (Skyrim).",
+      "source": "https://en.uesp.net/wiki/Skyrim:Sneak",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "The Dragonborn can learn Restoration spells such as Healing and Healing Hands to heal self and allies (Skyrim).",
+      "source": "https://en.uesp.net/wiki/Skyrim:Restoration",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Duke Nukem": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "His Freezethrower freezes aliens solid so he can shatter them (Duke Nukem 3D).",
+      "source": "https://giantbomb.com/wiki/Games/Duke_Nukem_3D",
+      "continuity": "Duke Nukem video game series (Duke Nukem 3D, Duke Nukem Forever, and tie-in comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Ellie": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She relies on stealth, hiding prone in tall grass to ambush enemies and slipping past patrols (The Last of Us Part II).",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLastOfUs2",
+      "continuity": "The Last of Us video game series and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Ezio Auditore": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies Leonardo da Vinci's flying machine over Venice to reach the Palazzo Ducale (Assassin's Creed II).",
+      "source": "https://assassinscreedwiki.accesstheanimus.com/wiki/Ezio",
+      "continuity": "Assassin's Creed franchise (Assassin's Creed II, Brotherhood, Revelations, and tie-in comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Falco Lombardi": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "An ace pilot who flies his Arwing for air support and dogfights in Star Fox 64 and Star Fox: Assault.",
+      "source": "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "continuity": "Star Fox video game series and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His Arwing has a force field and shields and he deflects fire with barrel rolls and the Reflector (Star Fox 64; Super Smash Bros.).",
+      "source": "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "continuity": "Star Fox video game series and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Garrus Vakarian": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His tech powers Overload and Concussive Shot fire electromagnetic pulses and concussive rounds from his omni-tool and gear (Mass Effect 2).",
+      "source": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian",
+      "continuity": "Mass Effect trilogy and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Illidan Stormrage": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "As a demon hunter hero in Warcraft III he burns nearby enemies with Immolation, a fel fire aura, and demon hunters wield fel fire.",
+      "source": "https://warcraft.wiki.gg/wiki/Demon_Hunter",
+      "continuity": "Warcraft video game series (Warcraft III: Reign of Chaos, Warcraft III: The Frozen Throne, World of Warcraft: The Burning Crusade, World of Warcraft: Legion) an",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Joel Miller": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The Last of Us is built around stealth: Joel sneaks past and strangles enemies and listens through walls with Listen Mode.",
+      "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+      "continuity": "The Last of Us (video game series, 2013-2020) and television adaptation (HBO, 2023)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ]
+};
+/* Founding Action Movies roster (catch-up batch 7, 2026-12-17): sourced Campaign power records. Rulings in data/campaign-dispositions/action-movies-catchup.cjs. */
+const CHARACTER_ABILITY_RECORDS_ACTIONMOVIES = {
+  "actionmovies:The Professor": [
+    {
+      "tag": "stealth",
+      "tags": [],
+      "kind": "field concealment",
+      "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.",
+      "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation",
+      "source": "https://www.filmsite.org/series-bourne.html",
+      "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Jason Bourne": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "covert entry",
+      "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.",
+      "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office",
+      "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80",
+      "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Agent Smith": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "digital-manifestation"
+      ],
+      "kind": "host-transfer",
+      "feat": "In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.",
+      "source": "https://matrix.fandom.com/wiki/Agent",
+      "continuity": "The Matrix (1999), base Agent Smith",
+      "limitation": "Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.",
+      "verification": "owner-ruling",
+      "ruling": "owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force",
+      "audit": "2026-11-26"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Smith is an Agent, an artificial-intelligence program created by the Machines to police the Matrix (Wikipedia: Agent Smith).",
+      "scene": "The Matrix trilogy (1999-2003): The Matrix Reloaded (2003), Bane",
+      "source": "https://en.wikipedia.org/wiki/Agent_Smith",
+      "continuity": "The Matrix (1999 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jungle Hunter Predator": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "active camouflage",
+      "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.",
+      "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987)",
+      "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "The Predator hunts with a cloaking device, shoulder-mounted plasma caster and wrist computer (Wikipedia: Predator (film)).",
+      "scene": "Predator (1987): the jungle hunt",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Dutch Schaefer": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "thermal camouflage",
+      "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.",
+      "scene": "Predator (1987): the mud-camouflage ambush",
+      "source": "https://en.wikipedia.org/wiki/Predator_(film)",
+      "continuity": "Predator (1987)",
+      "limitation": "Mud only hides his heat signature from thermal vision",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:John Rambo": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "wilderness evasion / ambush",
+      "feat": "In First Blood (1982) he slips the police manhunt into the mountains, uses bushcraft traps to take down the pursuing officers one by one, gets close enough to hold Teasle at knifepoint, and then disappears deeper into the woods.",
+      "scene": "First Blood (1982): the forest manhunt",
+      "source": "https://en.wikipedia.org/wiki/First_Blood",
+      "continuity": "Rambo: First Blood (1982)",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Lee": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "night infiltration",
+      "feat": "In Enter the Dragon (1973) he sneaks out at night to search Han's island, finds the hidden entrance to the underground drug base, and gets away before the guards can identify him.",
+      "scene": "Enter the Dragon (1973): first night infiltration of Han's base",
+      "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon",
+      "continuity": "Enter the Dragon (1973)",
+      "limitation": "On his second infiltration the alarms catch him",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:Jen Yu": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "masked theft",
+      "feat": "In Crouching Tiger, Hidden Dragon (2000) she sneaks into Sir Te's estate at night as a masked thief, steals the Green Destiny, and escapes Shu Lien across the rooftops.",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): night theft of the Green Destiny",
+      "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000)",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Jen jumps off Wudang Mountain and floats softly downward into the mist (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the ending at Wudang",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon film series (2000)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jade Fox": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "stealthMode": "undercover",
+      "feat": "In Crouching Tiger, Hidden Dragon (2000), while wanted for murder, she has hidden for years inside Governor Yu's compound by posing as Jen's governess.",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): hiding as the governess",
+      "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000)",
+      "limitation": "Undercover identity, not a scene of moving unseen",
+      "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol",
+      "audit": "2026-12"
+    }
+  ],
+  "actionmovies:T-1000": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "shape-shifting impersonation",
+      "stealthMode": "undercover",
+      "feat": "In Terminator 2 (1991) the liquid-metal T-1000 passes as a police officer, imitates a Pescadero State Hospital guard, and takes on Sarah Connor's appearance and voice to lure John out.",
+      "scene": "Terminator 2: Judgment Day (1991): police disguise, hospital guard, Sarah impersonation",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991)",
+      "limitation": "Mimicry, not invisibility",
+      "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol",
+      "audit": "2026-12"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "In a hijacked helicopter, the T-1000 pursues John, Sarah and the T-800 (Filmsite: Terminator 2).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://www.filmsite.org/series-terminator2.html",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "The T-1000 is a virtually indestructible liquid-metal Terminator (Wikipedia: Terminator 2: Judgment Day, Plot).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "After the liquid nitrogen freeze and a .45 shot, the T-1000's pieces thaw and it reconstitutes itself (Filmsite: Terminator 2).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://www.filmsite.org/series-terminator2.html",
+      "continuity": "Terminator 2: Judgment Day (1991 film) and Terminator 2 comics",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Xerxes": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Zack Snyder's 300 deliberately shows Xerxes as a giant god-king who towers over Leonidas and the Spartans (300 (2006), Wikipedia: 300 (film)).",
+      "scene": "300 (2006): the battle of Thermopylae",
+      "source": "https://en.wikipedia.org/wiki/300_(film)",
+      "continuity": "300 (2006 film) and 300: Rise of an Empire (2014 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Neo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Neo flies at great speed inside the Matrix, the power he uses to catch the falling Trinity (Wikipedia: Neo (The Matrix)).",
+      "scene": "The Matrix trilogy (1999-2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "At the end of The Matrix Reloaded Neo senses the Sentinels in the real world and destroys them with his mind (Wikipedia: The Matrix Reloaded, Plot).",
+      "scene": "The Matrix Reloaded (2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "In The Matrix Reloaded Neo removes the bullet from Trinity's chest and restarts her heart, bringing her back (Wikipedia: The Matrix Reloaded, Plot).",
+      "scene": "The Matrix Reloaded (2003): The Matrix Reloaded (2003), Trinity's fall",
+      "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
+      "continuity": "The Matrix (1999 film) and its sequels, plus The Matrix comic series",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Trinity": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Trinity pilots a Bell 212 helicopter to help rescue Morpheus (Wikipedia: Trinity (The Matrix)).",
+      "scene": "The Matrix trilogy (1999-2003): the opening hotel sequence",
+      "source": "https://en.wikipedia.org/wiki/Trinity_(The_Matrix)",
+      "continuity": "The Matrix (1999 film), The Matrix Reloaded (2003 film), and The Matrix Revolutions (2003 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Hans Gruber": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Gruber pretends to be an escaped hostage when McClane finds him, hiding that he is the gang's leader (Wikipedia: Die Hard, Plot).",
+      "scene": "Die Hard (1988): meeting McClane on the roof level",
+      "source": "https://en.wikipedia.org/wiki/Die_Hard",
+      "continuity": "Die Hard (1988 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Evelyn Carnahan": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Evelyn reads from the Book of the Dead, which awakens Imhotep, and later uses the Book of Amun-Ra to make him mortal (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the final battle at Hamunaptra",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy (1999 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Imhotep": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Imhotep conjures a magical sandstorm and unleashes the Plagues of Egypt (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Imhotep commands a mind-controlled mob in Cairo (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Imhotep regains his human form and grows stronger by killing the Americans who opened the Book of the Dead (Wikipedia: The Mummy (1999 film), Plot).",
+      "scene": "The Mummy (1999): the plane crash",
+      "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",
+      "continuity": "The Mummy film series (1999-2001)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Lucy Pevensie": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Lucy carries the cordial Father Christmas gave her, a magical potion that heals Edmund (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): after the Battle of Beruna",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film), Prince Caspian (2008 film), The Voyage of the Dawn Treader (2010 film)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "After the battle Lucy heals Edmund with her cordial (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): after the Battle of Beruna",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film), Prince Caspian (2008 film), The Voyage of the Dawn Treader (2010 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Aslan": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Aslan rises from death at the Stone Table through the Deeper Magic and frees the Witch's petrified prisoners (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): the Stone Table",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "After Jadis kills him at the Stone Table, Aslan is resurrected (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): the Stone Table",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:White Witch (Jadis)": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Jadis turned Tumnus to stone and cursed Narnia to an eternal winter (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): her rule over Narnia",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and associated Walden Media film sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "Jadis cursed Narnia to an eternal winter with no Christmas (Wikipedia: The Lion, the Witch and the Wardrobe (2005), Plot).",
+      "scene": "The Lion, the Witch and the Wardrobe (2005): her rule over Narnia",
+      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
+      "continuity": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film) and associated Walden Media film sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Ethan Hunt": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "In the Kashmir finale Ethan hijacks a helicopter and flies it into Walker's (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Kashmir helicopter chase",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film) and franchise sequels/prequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Ethan poses as the arms buyer John Lark to meet the broker Alanna Mitsopolis (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Kashmir helicopter chase",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film) and franchise sequels/prequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:August Walker": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Walker hides that he is the terrorist John Lark while posing as the CIA minder on Ethan's team until the team tricks him into admitting it (Wikipedia: Mission: Impossible – Fallout, Plot).",
+      "scene": "Mission: Impossible – Fallout (2018): the Lark reveal",
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
+      "continuity": "Mission: Impossible – Fallout (2018 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Ellen Ripley": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Ripley burns the Queen's eggs in the hive with a flamethrower (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent film continuity and comic appearances",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Ripley fights the Alien Queen in an exosuit cargo loader and expels her into space (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent film continuity and comic appearances",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Bishop": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Bishop reaches the colony transmitter and remotely pilots the remaining dropship to the surface (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the colony transmitter",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent sequels",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Bishop is a synthetic android (Wikipedia: Aliens (film), Plot).",
+      "scene": "Aliens (1986): the colony transmitter",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and subsequent sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Xenomorph Queen": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "The Queen was built as a fourteen-foot puppet and towers over Ripley (Wikipedia: Aliens (film), Production).",
+      "scene": "Aliens (1986): the hangar fight",
+      "source": "https://en.wikipedia.org/wiki/Aliens_(film)",
+      "continuity": "Aliens (1986 film) and Alien film franchise sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Bryan Mills": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Posing as Jean-Claude, Bryan infiltrates the traffickers' safehouse (Wikipedia: Taken (film), Plot).",
+      "scene": "Taken (2008): the traffickers' safehouse",
+      "source": "https://en.wikipedia.org/wiki/Taken_(film)",
+      "continuity": "Taken (2008 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Conan": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Conan goes into Thulsa Doom's temple disguised as a priest (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the temple of Set",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film) and sequels",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Subotai": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "With Conan and Valeria, Subotai raids the Tower of the Serpent and helps Conan infiltrate Doom's temple (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Tower of the Serpent",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Valeria": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Valeria raids the Tower of the Serpent with Conan and Subotai and helps Conan infiltrate Doom's temple (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Battle of the Mounds",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Thulsa Doom": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Thulsa Doom is a sorcerer who turns into a serpent and shoots a magical snake arrow (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Mountain of Power",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Doom has a follower leap to her death on his command and tries to entrance Conan at the end (Wikipedia: Conan the Barbarian (1982 film), Plot).",
+      "scene": "Conan the Barbarian (1982): the Mountain of Power",
+      "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+      "continuity": "Conan the Barbarian (1982 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Jack Sparrow": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Jack's compass does not point north but to whatever the holder wants most (Pirates of the Caribbean Wiki: Jack Sparrow's compass).",
+      "scene": "The Curse of the Black Pearl (2003): the cave of Isla de Muerta",
+      "source": "https://pirates.fandom.com/wiki/Jack_Sparrow%27s_compass",
+      "continuity": "Pirates of the Caribbean: The Curse of the Black Pearl (2003 film), its sequels, and related comic depictions",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Li Mu Bai": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Li Mu Bai fights Jen on the tops of a green bamboo forest (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the bamboo forest",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000 film), Crouching Tiger, Hidden Dragon: Sword of Destiny (2016 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Yu Shu Lien": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Shu Lien chases the masked thief Jen up walls, across buildings and over rooftops (Filmsite: Crouching Tiger, Hidden Dragon).",
+      "scene": "Crouching Tiger, Hidden Dragon (2000): the night chase",
+      "source": "https://filmsite.org/crouchingtiger.html",
+      "continuity": "Crouching Tiger, Hidden Dragon (2000 film) and Crouching Tiger, Hidden Dragon: Sword of Destiny (2016 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:T-800 (Terminator 2)": [
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "The T-800 is a metal endoskeleton covered in living tissue (Wikipedia: Terminator 2: Judgment Day, Plot).",
+      "scene": "Terminator 2: Judgment Day (1991): the steel mill",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "continuity": "Terminator 2: Judgment Day (1991 film)",
+      "audit": "2026-12-catchup"
+    }
+  ],
+  "actionmovies:Han": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Han has a metal prosthetic left hand and swaps in a bladed replacement for the final fight (Wikipedia: Enter the Dragon, Plot).",
+      "scene": "Enter the Dragon (1973): the hall of mirrors",
+      "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon",
+      "continuity": "Enter the Dragon (1973 film)",
+      "audit": "2026-12-catchup"
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_INVINCIBLE = {
+  "invincible:Invincible": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "His powers arrive in #1 with Viltrumite flight; he flies to space, to Thraxa (#25) and through the Viltrumite War (#60-75).",
+      "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)",
+      "continuity": "Mark Grayson (Invincible) of Robert Kirkman's Invincible: the comic #1-144 with its Invincible Universe titles and the Prime Video series; the roster Mark is th",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency drops him (#50)"
+    }
+  ],
+  "invincible:Omni-Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at great speed and across space: he leaves Earth after fighting Mark (#12) and later flies home to Earth from Thraxa.",
+      "source": "https://imagecomics.fandom.com/wiki/Nolan_Grayson",
+      "continuity": "Nolan Grayson (Omni-Man) of Kirkman's Invincible: the comic #1-144 and its Invincible Universe titles, plus the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency drops him"
+    }
+  ],
+  "invincible:Thragg": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies between worlds and fights in space and at speed throughout the Viltrumite War and his final war against Earth (#75-76, #115-120).",
+      "source": "https://imagecomics.fandom.com/wiki/Thragg",
+      "continuity": "Thragg, Grand Regent of the Viltrum Empire, in Kirkman's Invincible comic #11-144 and the Prime Video series (seasons 3-4)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Conquest": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies to Earth from space and fights Mark through the sky and across the surface in #61-64.",
+      "source": "https://imagecomics.fandom.com/wiki/Conquest",
+      "continuity": "Conquest of Kirkman's Invincible: the comic #61-72 and the Prime Video series (season 3)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Overconfidence and love of the fight"
+    }
+  ],
+  "invincible:Anissa": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies between worlds and in space, crashing through the Coalition headquarters on Talescria (#74) and saving Monster Girl in space (#113).",
+      "source": "https://imagecomics.fandom.com/wiki/Anissa",
+      "continuity": "Anissa of Kirkman's Invincible: the comic #44-139 and the Prime Video series (seasons 2-3)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Thaedus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in battle on Talescria (#74) and with Mark and Nolan through the planet Viltrum to destroy it (#75).",
+      "source": "https://imagecomics.fandom.com/wiki/Thaedus",
+      "continuity": "Thaedus of Kirkman's Invincible: the comic #23-75 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Kregg": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in the battles of Talescria (#74) and Viltrum (#75) and across Earth during the Flaxan invasion of London (#94).",
+      "source": "https://imagecomics.fandom.com/wiki/Kregg",
+      "continuity": "General Kregg of Kirkman's Invincible: the comic #29-144",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Kid Omni-Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies as Kid Omni-Man from his debut (#51) and fights in space against Lucan (#71).",
+      "source": "https://imagecomics.fandom.com/wiki/Oliver_Grayson_II",
+      "continuity": "Oliver Grayson as Kid Omni-Man in Kirkman's Invincible: the comic #51-67 (the child era; he becomes Young Omni-Man in #68) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A child's temper and recklessness"
+    }
+  ],
+  "invincible:Atom Eve": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at about 130 mph on her own energy constructs (OHIU #1) and holds a force bubble in space during the Sequid war on Mars (#39-40).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "Moves objects by thought: telekinesis is listed among her powers with an issue cite (#113, Image Comics Database: Samantha Eve Wilkins).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from fatal wounds when trauma breaks her mental blocks: Conquest runs her through and she rebuilds her body (#63-64).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    }
+  ],
+  "invincible:Allen the Alien": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies through space at close to light speed and at Mach 10 in an atmosphere (OHIU #1), and carried Mark out of the sun's corona (#140).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks mind to mind and reads thoughts: telepathy is among his listed powers from his first fight with Mark (#5; OHIU #1).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrew lost limbs and organs within days after an Elia bomb nearly killed him (#128-129).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    }
+  ],
+  "invincible:Battle Beast": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals at an accelerated rate (Battle Beast #7, cited by OHIU) and does not age (#67).",
+      "source": "https://imagecomics.fandom.com/wiki/Thokk",
+      "continuity": "Thokk (Battle Beast) of Kirkman's Invincible: the comic #19-120, his Invincible Universe mini-series and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Endless battle rage (a curse, #67)"
+    }
+  ],
+  "invincible:The Immortal": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at escape velocity within seconds and crosses from Switzerland to New Zealand in under four minutes (OHIU #1-2).",
+      "source": "https://imagecomics.fandom.com/wiki/The_Immortal",
+      "continuity": "The Immortal of Kirkman's Invincible: the comic #7-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Dismemberment leaves him catatonic until reassembled (#121)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrows organs and limbs in days and revives when his severed head is reattached (#9, #13; OHIU #1-2).",
+      "source": "https://imagecomics.fandom.com/wiki/The_Immortal",
+      "continuity": "The Immortal of Kirkman's Invincible: the comic #7-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Dismemberment leaves him catatonic until reassembled (#121)"
+    }
+  ],
+  "invincible:Robot": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "Fights through drones and robot bodies he builds and runs remotely, and built the device that broke the Sequid link (#37, #41).",
+      "source": "https://imagecomics.fandom.com/wiki/Rudolph_Conners",
+      "continuity": "Rudolph \"Rudy\" Conners (Robot) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A frail human body behind the machines"
+    }
+  ],
+  "invincible:Rex Splode": [
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "His power came from chemical and cybernetic enhancement as a child spy, and he fights with a cybernetic left hand after #43 (Image Comics Database: Rex Sloan).",
+      "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan",
+      "continuity": "Rex Sloan (Rex Splode) of Kirkman's Invincible: the comic #2-60, Invincible Presents: Atom Eve & Rex Splode and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Can only charge inorganic matter"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Raised and trained as a covert operative and assassin for Director Radcliffe (Invincible Presents: Atom Eve & Rex Splode #1-3; OHIU #2).",
+      "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan",
+      "continuity": "Rex Sloan (Rex Splode) of Kirkman's Invincible: the comic #2-60, Invincible Presents: Atom Eve & Rex Splode and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Can only charge inorganic matter"
+    }
+  ],
+  "invincible:Dupli-Kate": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her power comes from an ancient emperor's curse on the Cha family line (#25). Judgement call: a magical origin, though she casts no spells.",
+      "source": "https://imagecomics.fandom.com/wiki/Kate_Cha",
+      "continuity": "Katherine Cha (Dupli-Kate) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each duplicate is only as tough as an ordinary woman"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Her duplicates are telepathically linked, sharing what each one sees and knows (OHIU #1, cited by the Image Comics Database: Kate Cha).",
+      "source": "https://imagecomics.fandom.com/wiki/Kate_Cha",
+      "continuity": "Katherine Cha (Dupli-Kate) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each duplicate is only as tough as an ordinary woman"
+    }
+  ],
+  "invincible:Monster Girl": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her monster form is the result of a curse laid on her by a practitioner's grandmother (#25). Judgement call: a magical origin, though she casts no spells.",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals when she reverts from monster form (Invincible Universe #6) and regenerates (#116).",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Her monster form stands 12 feet tall and weighs 2,800 lb (OHIU #2, cited by the Image Comics Database: Amanda).",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    }
+  ],
+  "invincible:Shrinking Ray": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Sheds mass to drift and fall slowly (OHIU #2). Judgement call: a slow glide counts for flight, as with other gliders.",
+      "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray",
+      "continuity": "Raymond (Shrinking Ray) of Kirkman's Invincible: the comic #9-40. The Prime Video series has a woman, Shrinking Rae, in this role; the drafted hero is the comic",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Ordinary human toughness"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Crept up on Mastermind unseen at six inches tall (#31) and beat Magmaniac by crawling inside his head (#19).",
+      "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray",
+      "continuity": "Raymond (Shrinking Ray) of Kirkman's Invincible: the comic #9-40. The Prime Video series has a woman, Shrinking Rae, in this role; the drafted hero is the comic",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Ordinary human toughness"
+    }
+  ],
+  "invincible:Black Samson": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Has an accelerated healing factor (OHIU #1, cited by the Image Comics Database: Markus Grimshaw).",
+      "source": "https://imagecomics.fandom.com/wiki/Markus_Grimshaw",
+      "continuity": "Markus Grimshaw (Black Samson) of Kirkman's Invincible: the comic #6-112 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "No flight"
+    }
+  ],
+  "invincible:Bulletproof": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at about 750 mph and into space, though he still needs air (OHIU #1; #88).",
+      "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph",
+      "continuity": "Zandale Randolph (Bulletproof) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drained after full exertion"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Recovered within about two weeks from Battle Beast's beating (#21), an accelerated recovery for the injuries shown.",
+      "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph",
+      "continuity": "Zandale Randolph (Bulletproof) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drained after full exertion"
+    }
+  ],
+  "invincible:Darkwing": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A genius scientist who fights with gadgets and equipment he builds himself (OHIU #1, cited by the Image Comics Database: Darkwing).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing",
+      "continuity": "Darkwing of Kirkman's Invincible: the comic #7 (with flashbacks, #11) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A night vigilante and master of disguise in a city of endless night (OHIU #1, cited by the Image Comics Database: Darkwing).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing",
+      "continuity": "Darkwing of Kirkman's Invincible: the comic #7 (with flashbacks, #11) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    }
+  ],
+  "invincible:War Woman": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: War Woman).",
+      "source": "https://imagecomics.fandom.com/wiki/War_Woman",
+      "continuity": "Holly Haven (War Woman) of Kirkman's Invincible: the comic #7 (and the later relaunch issues) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "No match for a Viltrumite (#7)"
+    }
+  ],
+  "invincible:Cecil Stedman": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Runs the GDA's arsenal: teleporters, Reanimen, and the Viltrumite-ear frequency weapon he turned on Mark (#50).",
+      "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman",
+      "continuity": "Cecil Stedman of Kirkman's Invincible: Brit: Cold Death #1, the comic to #111 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body that needs chemical baths for its artificial skin"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Moves about by the GDA's teleportation device, his preferred way to travel (Image Comics Database: Cecil Stedman). Judgement call: device teleport counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman",
+      "continuity": "Cecil Stedman of Kirkman's Invincible: Brit: Cold Death #1, the comic to #111 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body that needs chemical baths for its artificial skin"
+    }
+  ],
+  "invincible:Angstrom Levy": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "Opens portals to other realities and through them crosses from place to place, sending Mark through a chain of dimensions (#17, #33). Judgement call: portal travel counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Angstrom_Levy",
+      "continuity": "Angstrom Levy of Kirkman's Invincible: the comic #16-108 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Blind hatred of Mark"
+    }
+  ],
+  "invincible:Dinosaurus": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A genius in dinosaur form who builds bombs and devices, such as the Greenland bomb that floods the world's cities (#99).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Teleports to Los Angeles by technology during his last plan (#99). Judgement call: device teleport counts.",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates his wounds when he reverts from the dinosaur to his human form (#91).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "His dinosaur form is a tyrannosaur-sized creature far above the eight-foot line (judgement call from the art; the wiki gives no height).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    }
+  ],
+  "invincible:Powerplex": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by propelling himself on his own energy bolts (#59). Judgement call: propulsion flight counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Releases the energy he absorbs as electric blasts through the bio-therm discs on his suit (#59; Image Comics Database: Scott Duvall).",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "His blasts run through the bio-therm discs of a suit he built as a GDA scientist (#59).",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    }
+  ],
+  "invincible:Aquarus": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Amphibious without limit; swims at 63 mph, or 500 mph by supercavitation, and withstands ocean depths (OHIU #1).",
+      "source": "https://imagecomics.fandom.com/wiki/Aquarus",
+      "continuity": "Aquarus of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Weakens out of water: about 4 tons after an hour dry"
+    }
+  ],
+  "invincible:Martian Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks telepathically with anyone in his line of sight (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Can copy people well enough to fool retina and fingerprint scans (OHIU #2), a power for infiltration.",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from injuries (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    }
+  ],
+  "invincible:Green Ghost": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at high speed in his near-massless state and survives in space (OHIU #1, cited by the Image Comics Database: Green Ghost II).",
+      "source": "https://imagecomics.fandom.com/wiki/Green_Ghost_II",
+      "continuity": "Green Ghost of Kirkman's Invincible: the comic #7. In the comic he is the second Green Ghost, a man; the Prime Video series has a woman in the role. The drafted",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Only a month of experience"
+    }
+  ],
+  "invincible:Darkwing II": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights with gadgets: explosives, nerve toxins, smoke bombs, bolarangs, a grapple gun and a thin strength exoskeleton (OHIU #1; #21).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Strikes from shadows and smoke and slips away through the Shadowverse (#21, #49).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "Steps into the Shadowverse through shadows, where a short trip crosses a long distance on Earth (OHIU #1, cited by the Image Comics Database: Darkwing II).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    }
+  ],
+  "invincible:Mauler Twins": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "Genius scientists who build cloning machines, robot armies and the memory machine that changed Angstrom Levy (#2, #24).",
+      "source": "https://imagecomics.fandom.com/wiki/Mauler",
+      "continuity": "The Mauler Twins of Kirkman's Invincible: the comic #2-52 and later issues, Guarding the Globe and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each claims to be the original and they bicker"
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_ANIME_2A = {
+  "anime:Vegeta": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Gohan": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Gohan",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Cell": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki at the Cell Games and in every fight of the Cell saga (Dragon Ball Wiki: Cell).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates lost limbs and half his body thanks to Piccolo's Namekian cells (Dragon Ball Wiki: Cell, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Majin Buu": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Regenerates from almost any damage and healed Mr. Satan and Bee after they were shot (Buu saga; Wikipedia: Majin Buu).",
+      "source": "https://en.wikipedia.org/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Beerus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers in his battles with Goku and Champa (Dragon Ball Wiki: Beerus, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Beerus",
+      "continuity": "Toyotarou and Akira Toriyama canon: Dragon Ball Super (manga and anime) from Battle of Gods on, and the Super films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Broly": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in his battle with Vegeta, Goku and Gogeta across the Arctic (Dragon Ball Super: Broly, 2018).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly",
+      "continuity": "Dragon Ball Super: Broly (2018) and its Super manga adaptation, plus Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Jiren": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).",
+      "source": "https://dragonball.fandom.com/wiki/Jiren",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Future Trunks": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).",
+      "source": "https://dragonball.fandom.com/wiki/Future_Trunks",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).",
+      "source": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Goku Black": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight with Trunks, Goku and Vegeta (Dragon Ball Wiki: Goku Black).",
+      "source": "https://dragonball.fandom.com/wiki/Goku_Black",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Android 18": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight from the Android saga to the Tournament of Power (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "A human-based cyborg built by Dr. Gero with an infinite energy reactor inside her body (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Krillin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Saiyan saga on, across Namek and in the Tournament of Power (Dragon Ball Wiki: Krillin).",
+      "source": "https://dragonball.fandom.com/wiki/Krillin",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ]
+};
 /* Star Wars 16-tag catch-up (2026-12-17): grants the review found sourced but missing. */
 const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
   "starwars:Ahsoka Tano": [
@@ -5705,7 +7886,7 @@ const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
 };
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -6420,7 +8601,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mario": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
     "Luigi": ["fire", "fire-control", "tech", "gadgets"],
     "Princess Peach": ["flight", "natural-flight", "healing", "heals-others"],
-    "Bowser": ["flight", "natural-flight", "fire", "fire-control", "teleport", "self-teleport", "giants", "giant-sized"],
+    "Bowser": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "giants", "size-change"],
     "Yoshi": ["flight", "natural-flight", "fire", "fire-control"],
     "Toad": ["fire", "fire-control"],
     "Donkey Kong": [],
@@ -6439,7 +8620,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Professor Oak": [],
     "Jigglypuff": [],
     "Fox McCloud": ["flight", "pilot", "tech", "gadgets"],
-    "Falco Lombardi": ["flight", "pilot"],
+    "Falco Lombardi": ["flight", "pilot", "tech", "gadgets"],
     "Captain Falcon": [],
     "Ness": ["psychic", "telepathy", "telekinesis", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
     "Marth": [],
@@ -6451,19 +8632,19 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Amy Rose": [],
     "Master Chief": ["flight", "pilot", "tech", "powered-armor"],
     "Cortana": ["tech", "robot-or-ai"],
-    "Arbiter": ["stealth", "invisibility"],
+    "Arbiter": ["tech", "gadgets", "stealth", "invisibility"],
     "Marcus Fenix": [],
     "Kratos": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Atreus": ["magic", "spellcaster", "electric", "electric-control"],
     "Nathan Drake": [],
     "Sully": [],
-    "Joel Miller": [],
-    "Ellie": [],
-    "Aloy": ["flight", "mount", "tech", "gadgets", "stealth", "infiltration"],
+    "Joel Miller": ["stealth", "infiltration"],
+    "Ellie": ["stealth", "infiltration"],
+    "Aloy": ["flight", "mount", "fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Ratchet": ["flight", "pilot", "tech", "gadgets", "inventor"],
-    "Clank": ["tech", "robot-or-ai"],
+    "Clank": ["flight", "glide", "tech", "robot-or-ai", "giants", "size-change"],
     "Sly Cooper": ["stealth", "invisibility", "infiltration"],
-    "Crash Bandicoot": [],
+    "Crash Bandicoot": ["flight", "pilot"],
     "Dr. Neo Cortex": ["flight", "powered-flight", "tech", "gadgets", "inventor"],
     "Spyro": ["flight", "glide", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Lara Croft": ["stealth", "infiltration"],
@@ -6471,22 +8652,22 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Big Boss": ["stealth", "infiltration"],
     "Raiden": ["tech", "cyborg", "stealth", "infiltration"],
     "Sam Fisher": ["stealth", "infiltration"],
-    "Ezio Auditore": ["stealth", "infiltration"],
+    "Ezio Auditore": ["flight", "pilot", "stealth", "infiltration"],
     "Altaïr": ["stealth", "infiltration"],
     "Geralt of Rivia": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control"],
     "Yennefer": ["magic", "spellcaster", "teleport", "portals"],
     "Ciri": ["magic", "spellcaster", "teleport", "self-teleport"],
-    "Dovahkiin": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Alduin": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control"],
-    "Commander Shepard": ["psychic", "telekinesis", "tech", "cyborg"],
-    "Garrus Vakarian": [],
+    "Dovahkiin": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "stealth", "infiltration", "healing", "heals-others"],
+    "Alduin": ["flight", "natural-flight", "magic", "innate-magic", "fire", "fire-control", "ice", "ice-control", "giants", "giant-sized"],
+    "Commander Shepard": ["psychic", "telekinesis", "fire", "fire-weapon", "tech", "cyborg", "stealth", "invisibility"],
+    "Garrus Vakarian": ["tech", "gadgets"],
     "Mordin Solus": [],
     "GLaDOS": ["tech", "robot-or-ai"],
     "Chell": ["tech", "gadgets", "teleport", "portals"],
     "Gordon Freeman": ["tech", "powered-armor", "gadgets"],
     "Alyx Vance": ["tech", "gadgets"],
-    "Doomguy": ["tech", "powered-armor"],
-    "Duke Nukem": ["flight", "powered-flight"],
+    "Doomguy": ["fire", "fire-weapon", "tech", "powered-armor"],
+    "Duke Nukem": ["flight", "powered-flight", "ice", "ice-weapon"],
     "Pac-Man": [],
     "Blinky": [],
     "Ms. Pac-Man": [],
@@ -6510,7 +8691,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tifa Lockhart": [],
     "Aerith Gainsborough": ["magic", "spellcaster", "healing", "heals-others"],
     "Sora": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "magical-teleport", "healing", "self-regeneration", "heals-others"],
-    "Chrono": ["magic", "spellcaster", "electric", "electric-control"],
+    "Chrono": ["magic", "spellcaster", "electric", "electric-control", "healing", "heals-others"],
     "Dante": ["flight", "natural-flight", "fire", "fire-weapon", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Leon S. Kennedy": [],
     "Jill Valentine": [],
@@ -6518,7 +8699,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pyramid Head": [],
     "Steve": ["flight", "glide"],
     "Creeper": ["stealth", "infiltration"],
-    "Calamity Ganon": ["magic", "spellcaster", "giants", "giant-sized"],
+    "Calamity Ganon": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "tech", "robot-or-ai", "giants", "giant-sized"],
     "Isabelle": [],
     "Tom Nook": [],
     "Rayman": ["flight", "glide"],
@@ -6527,14 +8708,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tracer": ["tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Winston": ["electric", "electric-weapon", "tech", "inventor"],
     "Reinhardt": ["fire", "fire-control", "tech", "powered-armor"],
-    "Illidan Stormrage": ["flight", "natural-flight", "magic", "spellcaster"],
+    "Illidan Stormrage": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control"],
     "Arthas Menethil": ["magic", "spellcaster", "ice", "ice-control", "healing", "heals-others"],
     "Thrall": ["magic", "spellcaster", "electric", "electric-control", "healing", "self-regeneration"],
     "Jim Raynor": ["tech", "powered-armor"],
     "Sarah Kerrigan": ["psychic", "telepathy", "telekinesis", "stealth", "invisibility", "healing", "self-regeneration"],
     "Widowmaker": [],
     "Agent 47": ["stealth", "infiltration"],
-    "Bayonetta": ["magic", "spellcaster"],
+    "Bayonetta": ["flight", "natural-flight", "magic", "spellcaster"],
     "Ken Masters": ["fire", "fire-control"],
     "Akuma": ["aquatic", "swimmer", "fire", "fire-control", "teleport", "self-teleport"],
     "Cammy": ["tech", "gadgets", "stealth", "infiltration"],
@@ -7163,8 +9344,153 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
     "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
+    "Vegeta": ["flight", "natural-flight", "stealth", "infiltration"],
+    "Gohan": ["flight", "natural-flight"],
+    "Cell": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Majin Buu": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others"],
+    "Beerus": ["flight", "natural-flight"],
+    "Broly": ["flight", "natural-flight"],
+    "Jiren": ["flight", "natural-flight"],
+    "Future Trunks": ["flight", "natural-flight", "tech", "gadgets"],
+    "Goku Black": ["flight", "natural-flight"],
+    "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
+    "Krillin": ["flight", "natural-flight"],
+    "Master Roshi": [],
+  }),
+  invincible: Object.freeze({
+    "Invincible": ["flight", "natural-flight"],
+    "Omni-Man": ["flight", "natural-flight"],
+    "Thragg": ["flight", "natural-flight"],
+    "Conquest": ["flight", "natural-flight"],
+    "Anissa": ["flight", "natural-flight"],
+    "Thaedus": ["flight", "natural-flight"],
+    "Kregg": ["flight", "natural-flight"],
+    "Kid Omni-Man": ["flight", "natural-flight"],
+    "Atom Eve": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "self-regeneration"],
+    "Allen the Alien": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration"],
+    "Battle Beast": ["healing", "self-regeneration"],
+    "The Immortal": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Robot": ["tech", "inventor"],
+    "Rex Splode": ["tech", "cyborg", "stealth", "infiltration"],
+    "Dupli-Kate": ["magic", "innate-magic", "psychic", "telepathy"],
+    "Monster Girl": ["magic", "innate-magic", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Shrinking Ray": ["flight", "glide", "stealth", "infiltration"],
+    "Black Samson": ["healing", "self-regeneration"],
+    "Bulletproof": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Darkwing": ["tech", "inventor", "stealth", "infiltration"],
+    "War Woman": ["flight", "natural-flight"],
+    "Cecil Stedman": ["tech", "gadgets", "teleport", "self-teleport"],
+    "Angstrom Levy": ["teleport", "portals"],
+    "Dinosaurus": ["tech", "inventor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Powerplex": ["flight", "natural-flight", "electric", "electric-control", "tech", "powered-armor"],
+    "Red Rush": [],
+    "Aquarus": ["aquatic", "water-breathing"],
+    "Martian Man": ["flight", "natural-flight", "psychic", "telepathy", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Green Ghost": ["flight", "natural-flight"],
+    "Darkwing II": ["tech", "gadgets", "stealth", "infiltration", "teleport", "dimensional-transport"],
+    "Mauler Twins": ["tech", "inventor"],
   }),
   actionmovies: Object.freeze({
+    "Achilles": [],
+    "Hector": [],
+    "Paris": [],
+    "Agamemnon": [],
+    "Leonidas": [],
+    "Gorgo": [],
+    "Xerxes": ["giants", "giant-sized"],
+    "Stelios": [],
+    "Conan": ["stealth", "infiltration"],
+    "Thulsa Doom": ["magic", "spellcaster", "psychic", "mind-control"],
+    "Valeria": ["stealth", "infiltration"],
+    "Subotai": ["stealth", "infiltration"],
+    "Aslan": ["magic", "innate-magic", "healing", "self-regeneration"],
+    "White Witch (Jadis)": ["magic", "spellcaster", "ice", "ice-control"],
+    "Peter Pevensie": [],
+    "Lucy Pevensie": ["magic", "magic-item", "healing", "heals-others"],
+    "John Wick": [],
+    "Viggo Tarasov": [],
+    "Iosef Tarasov": [],
+    "Ms. Perkins": [],
+    "John Rambo": ["stealth", "infiltration"],
+    "Sheriff Will Teasle": [],
+    "Colonel Sam Trautman": [],
+    "Deputy Art Galt": [],
+    "Dutch Schaefer": ["stealth", "infiltration"],
+    "Jungle Hunter Predator": ["tech", "gadgets", "stealth", "invisibility"],
+    "Dillon": [],
+    "Billy Sole": [],
+    "Ellen Ripley": ["fire", "fire-weapon", "tech", "powered-armor"],
+    "Dwayne Hicks": [],
+    "Xenomorph Queen": ["giants", "giant-sized"],
+    "Bishop": ["flight", "pilot", "tech", "robot-or-ai"],
+    "Robin of Locksley": [],
+    "Sheriff of Nottingham": [],
+    "Azeem": [],
+    "Guy of Gisborne": [],
+    "Maximus Decimus Meridius": [],
+    "Commodus": [],
+    "Proximo": [],
+    "Lucilla": [],
+    "William Wallace": [],
+    "Robert the Bruce": [],
+    "King Edward I": [],
+    "Murron MacClannough": [],
+    "Nathan Algren": [],
+    "Katsumoto": [],
+    "Ujio": [],
+    "Colonel Bagley": [],
+    "Max Rockatansky": [],
+    "Imperator Furiosa": [],
+    "Immortan Joe": [],
+    "Nux": [],
+    "T-800 (Terminator 2)": ["tech", "cyborg"],
+    "T-1000": ["flight", "pilot", "tech", "robot-or-ai", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Sarah Connor": [],
+    "John Connor (1991)": [],
+    "John McClane": [],
+    "Hans Gruber": ["stealth", "infiltration"],
+    "Karl Vreski": [],
+    "Al Powell": [],
+    "Neo": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "heals-others"],
+    "Trinity": ["flight", "pilot"],
+    "Morpheus": [],
+    "Agent Smith": ["tech", "robot-or-ai", "teleport", "digital-manifestation"],
+    "The Bride (Beatrix Kiddo)": [],
+    "O-Ren Ishii": [],
+    "Gogo Yubari": [],
+    "Vernita Green": [],
+    "Yu Shu Lien": ["flight", "glide"],
+    "Li Mu Bai": ["flight", "glide"],
+    "Jen Yu": ["flight", "glide", "stealth", "infiltration"],
+    "Jade Fox": ["stealth", "infiltration"],
+    "Lee": ["stealth", "infiltration"],
+    "Han": ["tech", "gadgets"],
+    "Roper": [],
+    "Williams": [],
+    "Bryan Mills": ["stealth", "infiltration"],
+    "Kim Mills": [],
+    "Marko Hoxha": [],
+    "Lenore Mills": [],
+    "Jason Bourne": ["stealth", "infiltration"],
+    "Marie Kreutz": [],
+    "Alexander Conklin": [],
+    "The Professor": ["stealth", "infiltration"],
+    "Ethan Hunt": ["flight", "pilot", "stealth", "infiltration"],
+    "August Walker": ["stealth", "infiltration"],
+    "Ilsa Faust": [],
+    "Solomon Lane": [],
+    "Rick O'Connell": [],
+    "Evelyn Carnahan": ["magic", "magic-item"],
+    "Imhotep": ["magic", "spellcaster", "psychic", "mind-control", "healing", "self-regeneration"],
+    "Ardeth Bay": [],
+    "Jack Sparrow": ["magic", "magic-item"],
+    "Hector Barbossa": [],
+    "Will Turner": [],
+    "Elizabeth Swann": [],
+    "Rama": [],
+    "Mad Dog": [],
+    "Andi": [],
+    "Tama Riyadi": [],
     "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
     "Hellboy": ["magic", "magic-item", "healing", "self-regeneration"],
     "Pennywise": ["psychic", "mind-control", "healing", "self-regeneration", "giants", "size-change"],
@@ -7179,16 +9505,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
 // Source-linked records for Action Movies, which is not yet in the legacy generated audit index.
 // This narrow supplemental grant must not imply that the entire pool has been audited.
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
-  'actionmovies:The Professor': Object.freeze([Object.freeze({"tag": "stealth", "tags": [], "kind": "field concealment", "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.", "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation", "source": "https://www.filmsite.org/series-bourne.html", "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative", "audit": "2026-12"})]),
-  'actionmovies:Jason Bourne': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.", "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office", "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80", "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)", "audit": "2026-12"})]),
-  'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
-  'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
-  'actionmovies:Dutch Schaefer': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "thermal camouflage", "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.", "scene": "Predator (1987): the mud-camouflage ambush", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Mud only hides his heat signature from thermal vision", "audit": "2026-12"})]),
-  'actionmovies:John Rambo': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "wilderness evasion / ambush", "feat": "In First Blood (1982) he slips the police manhunt into the mountains, uses bushcraft traps to take down the pursuing officers one by one, gets close enough to hold Teasle at knifepoint, and then disappears deeper into the woods.", "scene": "First Blood (1982): the forest manhunt", "source": "https://en.wikipedia.org/wiki/First_Blood", "continuity": "Rambo: First Blood (1982)", "audit": "2026-12"})]),
-  'actionmovies:Lee': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "night infiltration", "feat": "In Enter the Dragon (1973) he sneaks out at night to search Han's island, finds the hidden entrance to the underground drug base, and gets away before the guards can identify him.", "scene": "Enter the Dragon (1973): first night infiltration of Han's base", "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon", "continuity": "Enter the Dragon (1973)", "limitation": "On his second infiltration the alarms catch him", "audit": "2026-12"})]),
-  'actionmovies:Jen Yu': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "masked theft", "feat": "In Crouching Tiger, Hidden Dragon (2000) she sneaks into Sir Te's estate at night as a masked thief, steals the Green Destiny, and escapes Shu Lien across the rooftops.", "scene": "Crouching Tiger, Hidden Dragon (2000): night theft of the Green Destiny", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "audit": "2026-12"})]),
-  'actionmovies:Jade Fox': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "infiltration", "stealthMode": "undercover", "feat": "In Crouching Tiger, Hidden Dragon (2000), while wanted for murder, she has hidden for years inside Governor Yu's compound by posing as Jen's governess.", "scene": "Crouching Tiger, Hidden Dragon (2000): hiding as the governess", "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon", "continuity": "Crouching Tiger, Hidden Dragon (2000)", "limitation": "Undercover identity, not a scene of moving unseen", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
-  'actionmovies:T-1000': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "shape-shifting impersonation", "stealthMode": "undercover", "feat": "In Terminator 2 (1991) the liquid-metal T-1000 passes as a police officer, imitates a Pescadero State Hospital guard, and takes on Sarah Connor's appearance and voice to lure John out.", "scene": "Terminator 2: Judgment Day (1991): police disguise, hospital guard, Sarah impersonation", "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day", "continuity": "Terminator 2: Judgment Day (1991)", "limitation": "Mimicry, not invisibility", "ruling": "owner-ruled 2026-11-11 (Garrett): undercover-identity feats count for Ghost Protocol", "audit": "2026-12"})]),
+  // The founding Action Movies records moved to CHARACTER_ABILITY_RECORDS_ACTIONMOVIES (catch-up batch 7, 2026-12-17).
 });
 function characterAbilityEvidence(candidate, tag) {
   if (!candidate || !candidate.pool || !candidate.n) return null;
@@ -7212,14 +9529,14 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'catalog.afi.com':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
+  'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',
   'ssbwiki.com':'community', 'halopedia.org':'community', 'theportalwiki.com':'community',
   'wiki.leagueoflegends.com':'community', 'en.uesp.net':'community', 'warcraft.wiki.gg':'community',
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
-  'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
+  'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
