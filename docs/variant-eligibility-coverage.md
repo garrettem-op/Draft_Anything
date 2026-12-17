@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 142 |
-| Reviewed form decisions | 410 |
-| Forms with no reviewed decision (follow-up) | 158 |
+| Forms with at least one reviewed decision | 150 |
+| Reviewed form decisions | 426 |
+| Forms with no reviewed decision (follow-up) | 150 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -172,12 +172,20 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Snorlax → Gigantamax Snorlax | giants | — |
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
+| starwars:Ahsoka Tano → Ahsoka the White | psychic, flight | — |
+| starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic | — |
+| starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | — |
+| starwars:Emperor Palpatine → Sith Eternal Palpatine | electric, psychic, healing | — |
+| starwars:Luke Skywalker → Dark Empire Luke | psychic | — |
+| starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight | — |
+| starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech |
+| starwars:Rey → Rey with Dyad Empowerment | psychic, healing | — |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (158)
+## Forms with no reviewed decision (150)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -271,12 +279,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | pokemon:Muk | Alolan Muk |
 | pokemon:Pikachu | Partner Pikachu |
 | pokemon:Venusaur | Mega Venusaur |
-| starwars:Ahsoka Tano | Ahsoka the White |
-| starwars:Darth Vader | Vader of Mustafar (Fully Restored) |
-| starwars:Emperor Palpatine | Clone Emperor Palpatine; Sith Eternal Palpatine |
-| starwars:Luke Skywalker | Dark Empire Luke; Grand Master Luke Skywalker |
-| starwars:Obi-Wan Kenobi | Force Spirit Obi-Wan |
-| starwars:Rey | Rey with Dyad Empowerment |
 | toons:Bugs Bunny | Big Chungus (Bugs Bunny) |
 | toons:Megatron | Galvatron (Megatron Reborn) |
 | toons:Optimus Prime | Jetfire-Powered Optimus Prime |
