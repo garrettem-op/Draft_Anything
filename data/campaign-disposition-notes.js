@@ -6601,6 +6601,358 @@ const notes={
    "Shu Lien runs up walls and over rooftops with wuxia lightness skill beyond any ordinary human."
   ]
  },
+ "anime:Android 18": {
+  "magic": [
+   "no",
+   "A cyborg whose power comes from Dr. Gero's engineering and ki-like energy blasts, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of it lets Android 18 breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of her attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "Androids give off no ki to sense, but she fights her battles openly, from the Android saga to the Tournament of Power."
+  ],
+  "teleport": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 has no power to heal her own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Android 18 is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "red": [
+   "no",
+   "Blonde bob, blue denim and a black and white striped shirt in her first outfit; blue leads her look."
+  ],
+  "kids": [
+   "no",
+   "An adult woman, Krillin's wife and mother of Marron in the Buu saga and Super."
+  ],
+  "mortal": [
+   "no",
+   "A cyborg with infinite energy, flight and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Beerus": {
+  "magic": [
+   "no",
+   "Hakai and his destruction spheres are divine ki, the power of a God of Destruction, rather than spellcasting or wizardry."
+  ],
+  "psychic": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of it lets Beerus breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A god who announces himself and destroys openly; even his visits to Earth are loud demands for food."
+  ],
+  "teleport": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Beerus is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Beerus is a man in every depiction: Universe 7's God of Destruction."
+  ],
+  "red": [
+   "no",
+   "Purple, hairless cat-like skin with gold Egyptian jewellery and a black and red sash; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "An ancient god who has served as Universe 7's God of Destruction for ages."
+  ],
+  "mortal": [
+   "no",
+   "A god whose Hakai erases things from existence, as far from an ordinary human as anyone in the roster."
+  ]
+ },
+ "anime:Broly": {
+  "magic": [
+   "no",
+   "His power is raw Saiyan ki, which the series treats as martial power rather than spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of it lets Broly breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wears a shock collar Paragus used to restrain him and a Frieza Force scouter is used on him; he fights with his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "A raging brawler who fights in the open across a whole glacier; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "A tall, heavily muscled Saiyan but still drawn at human scale beside Goku and Vegeta."
+  ],
+  "women": [
+   "no",
+   "Broly is a man in every depiction: a gentle Saiyan raised in exile on Vampa."
+  ],
+  "red": [
+   "no",
+   "Black hair, green-trimmed Saiyan gear and a fur cloak, then a green aura; green and black lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Broly is the grown man of the 2018 film, not the baby exiled from Planet Vegeta."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan with near-limitless ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Broly|Legendary Super Saiyan (Full Power)": {
+  "magic": [
+   "no",
+   "His power is raw Saiyan ki, which the series treats as martial power rather than spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of it lets Broly breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wears a shock collar Paragus used to restrain him and a Frieza Force scouter is used on him; he fights with his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "A raging brawler who fights in the open across a whole glacier; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "A tall, heavily muscled Saiyan but still drawn at human scale beside Goku and Vegeta."
+  ],
+  "women": [
+   "no",
+   "Broly is a man in every depiction: a gentle Saiyan raised in exile on Vampa."
+  ],
+  "red": [
+   "no",
+   "Green-gold hair and a green aura on a hulking body; green leads the look."
+  ],
+  "kids": [
+   "no",
+   "The roster Broly is the grown man of the 2018 film, not the baby exiled from Planet Vegeta."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan with near-limitless ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Cell": {
+  "magic": [
+   "no",
+   "His powers are ki techniques and biology inherited from the fighters whose cells built him, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of it lets Cell breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "An organic bio-android grown from cells rather than a machine; he carries no devices into a fight."
+  ],
+  "stealth": [
+   "no",
+   "As Perfect Cell he announces the Cell Games on television and fights openly; his early hiding as a larva predates the perfect form."
+  ],
+  "teleport": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Cell is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Cell is a man in every depiction: Dr. Gero's ultimate bio-android."
+  ],
+  "red": [
+   "no",
+   "Green armoured body with black spots and a pale face; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "A fully grown bio-android whose perfect form looks like an adult man."
+  ],
+  "mortal": [
+   "no",
+   "A bio-android with every great fighter's power and regeneration, far beyond an ordinary human."
+  ]
+ },
+ "anime:Cell|Super Perfect Cell": {
+  "magic": [
+   "no",
+   "His powers are ki techniques and biology inherited from the fighters whose cells built him, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of it lets Cell breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "An organic bio-android grown from cells rather than a machine; he carries no devices into a fight."
+  ],
+  "stealth": [
+   "no",
+   "As Perfect Cell he announces the Cell Games on television and fights openly; his early hiding as a larva predates the perfect form."
+  ],
+  "giants": [
+   "no",
+   "Cell is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Cell is a man in every depiction: Dr. Gero's ultimate bio-android."
+  ],
+  "red": [
+   "no",
+   "Green armoured body with black spots and a pale face; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "A fully grown bio-android whose perfect form looks like an adult man."
+  ],
+  "mortal": [
+   "no",
+   "A bio-android with every great fighter's power and regeneration, far beyond an ordinary human."
+  ]
+ },
  "anime:Doraemon": {
   "magic": [
    "no",
@@ -6829,6 +7181,366 @@ const notes={
    "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
   ]
  },
+ "anime:Future Trunks": {
+  "magic": [
+   "no",
+   "His power is ki and swordsmanship; the Sword of Hope is Earth's people's energy channelled through his blade, not a spell."
+  ],
+  "psychic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of it lets Trunks breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself to Goku and faces Frieza, Cell and Goku Black openly."
+  ],
+  "teleport": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Trunks is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Trunks is a man in every depiction: Vegeta and Bulma's son from a ruined future, a resistance fighter."
+  ],
+  "red": [
+   "no",
+   "Lavender hair, a blue Capsule Corp jacket and dark clothes; lavender and blue lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Future Trunks is the grown resistance leader of the Cell saga and Super, not his present-day child self."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Future Trunks|Super Saiyan Rage": {
+  "magic": [
+   "no",
+   "His power is ki and swordsmanship; the Sword of Hope is Earth's people's energy channelled through his blade, not a spell."
+  ],
+  "psychic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of it lets Trunks breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself to Goku and faces Frieza, Cell and Goku Black openly."
+  ],
+  "teleport": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Trunks is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Trunks is a man in every depiction: Vegeta and Bulma's son from a ruined future, a resistance fighter."
+  ],
+  "red": [
+   "no",
+   "Lavender hair, a blue Capsule Corp jacket and dark clothes; lavender and blue lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Future Trunks is the grown resistance leader of the Cell saga and Super, not his present-day child self."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "In Super he wears Piccolo's purple gi with a red sash and white cloak; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Beast Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "Silver-white hair over a purple gi; his red eyes are a detail on a white-and-purple look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Super Saiyan 2": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "Golden hair over a purple Piccolo-style gi; gold leads the look."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Ultimate Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "In Super he wears Piccolo's purple gi with a red sash and white cloak; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
  "anime:Goku": {
   "magic": [
    "no",
@@ -6881,6 +7593,130 @@ const notes={
   "mortal": [
    "no",
    "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku Black": {
+  "magic": [
+   "no",
+   "His power is ki in a stolen Saiyan body; the body swap came from the Super Dragon Balls, not his own spell."
+  ],
+  "psychic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of it lets Goku Black breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He hunts the last humans openly and taunts Trunks; nothing in his fights is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Goku Black is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Goku Black is a man in every depiction: the Supreme Kai apprentice Zamasu living in Goku's stolen body."
+  ],
+  "red": [
+   "no",
+   "A black gi with a gray undershirt and a green Potara earring; black and gray lead his look."
+  ],
+  "kids": [
+   "no",
+   "A grown Kai apprentice, Zamasu, living inside the adult Goku's stolen body."
+  ],
+  "mortal": [
+   "no",
+   "A Kai with a Saiyan body, ki and flight, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku Black|Super Saiyan Rosé": {
+  "magic": [
+   "no",
+   "His power is ki in a stolen Saiyan body; the body swap came from the Super Dragon Balls, not his own spell."
+  ],
+  "psychic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of it lets Goku Black breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He hunts the last humans openly and taunts Trunks; nothing in his fights is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Goku Black is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Goku Black is a man in every depiction: the Supreme Kai apprentice Zamasu living in Goku's stolen body."
+  ],
+  "red": [
+   "no",
+   "A black gi with a gray undershirt and a green Potara earring; black and gray lead his look."
+  ],
+  "kids": [
+   "no",
+   "A grown Kai apprentice, Zamasu, living inside the adult Goku's stolen body."
+  ],
+  "mortal": [
+   "no",
+   "A Kai with a Saiyan body, ki and flight, far beyond an ordinary human."
   ]
  },
  "anime:Goku|Great Ape": {
@@ -7497,6 +8333,122 @@ const notes={
    "A Fish-Man with superhuman strength and Haki, not an ordinary human."
   ]
  },
+ "anime:Jiren": {
+  "magic": [
+   "no",
+   "His power is ki built by training and meditation, which the series treats as martial power rather than spells."
+  ],
+  "psychic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of it lets Jiren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A stoic warrior who stands in the open meditating and lets foes come to him; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tall and broad but drawn at human scale beside Goku and Toppo."
+  ],
+  "women": [
+   "no",
+   "Jiren is a man in every depiction: Universe 11's strongest Pride Trooper."
+  ],
+  "kids": [
+   "no",
+   "A grown warrior and Pride Trooper who has trained for many years."
+  ],
+  "mortal": [
+   "no",
+   "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
+  ]
+ },
+ "anime:Jiren|Full Power": {
+  "magic": [
+   "no",
+   "His power is ki built by training and meditation, which the series treats as martial power rather than spells."
+  ],
+  "psychic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of it lets Jiren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A stoic warrior who stands in the open meditating and lets foes come to him; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tall and broad but drawn at human scale beside Goku and Toppo."
+  ],
+  "women": [
+   "no",
+   "Jiren is a man in every depiction: Universe 11's strongest Pride Trooper."
+  ],
+  "kids": [
+   "no",
+   "A grown warrior and Pride Trooper who has trained for many years."
+  ],
+  "mortal": [
+   "no",
+   "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
+  ]
+ },
  "anime:Koro-sensei": {
   "magic": [
    "no",
@@ -7553,6 +8505,358 @@ const notes={
   "mortal": [
    "no",
    "A Mach 20 tentacled being who regenerates instantly, not an ordinary human."
+  ]
+ },
+ "anime:Krillin": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of it lets Krillin breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loyal fighter who stands in the open beside Goku; he blinds foes with Solar Flare but never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Krillin is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Krillin is a man in every depiction: Goku's best friend, a Turtle School monk turned police officer."
+  ],
+  "red": [
+   "no",
+   "Bald with six incense dots and an orange Turtle School gi; orange leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Krillin is the adult of Z and Super, Android 18's husband and Marron's father."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one with ki blasts, flight and strength far beyond an ordinary person."
+  ]
+ },
+ "anime:Majin Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "He behaves like a child but is a millions-of-years-old magical being, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Majin Buu|Kid Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "Kid Buu is the primordial Buu, a millions-of-years-old magical being, small but not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Majin Buu|Super Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "He behaves like a child but is a millions-of-years-old magical being, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Master Roshi": {
+  "flight": [
+   "no",
+   "Flight is not among his cited fighting techniques: he travels on Turtle's back and fights on the ground at the tournaments and the Tournament of Power."
+  ],
+  "magic": [
+   "no",
+   "The Evil Containment Wave is a sealing technique of the martial arts masters, built on ki, and he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of it lets Roshi breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought Goku in disguise as Jackie Chun, but on the tournament stage in full view; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Roshi is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Roshi is a man in every depiction: the Turtle Hermit, Goku and Krillin's first martial arts teacher."
+  ],
+  "red": [
+   "no",
+   "A Hawaiian shirt in orange and other colours, a turtle shell and sunglasses; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "A centuries-old martial arts master with a long white beard."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one whose Kamehameha destroyed the moon, far beyond an ordinary person."
+  ]
+ },
+ "anime:Master Roshi|MAX Power": {
+  "flight": [
+   "no",
+   "Flight is not among his cited fighting techniques: he travels on Turtle's back and fights on the ground at the tournaments and the Tournament of Power."
+  ],
+  "magic": [
+   "no",
+   "The Evil Containment Wave is a sealing technique of the martial arts masters, built on ki, and he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of it lets Roshi breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought Goku in disguise as Jackie Chun, but on the tournament stage in full view; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Roshi is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Roshi is a man in every depiction: the Turtle Hermit, Goku and Krillin's first martial arts teacher."
+  ],
+  "red": [
+   "no",
+   "A Hawaiian shirt in orange and other colours, a turtle shell and sunglasses; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "A centuries-old martial arts master with a long white beard."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one whose Kamehameha destroyed the moon, far beyond an ordinary person."
   ]
  },
  "anime:Piccolo": {
@@ -7923,6 +9227,304 @@ const notes={
   "mortal": [
    "no",
    "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
+ "anime:Vegeta": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Vegeta is the adult of Z and Super, Bulma's husband and father of Trunks and Bulla."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan 3": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "In Daima he fights the Tamagami guardians head-on to earn the Dragon Balls, with no hiding in this form."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan Blue (Evolved)": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Ultra Ego": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "Ultra Ego is a berserker's god state that wants to be hit; he fights it in the open and never hides his power in this form."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Purple hair and a purple destroyer aura over the blue bodysuit; purple leads the look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
   ]
  },
  "dc:Kilowog": {
@@ -13927,6 +15529,1834 @@ const notes={
    "He is a full-grown adult wrestler in every depiction on the page."
   ]
  },
+ "invincible:Allen the Alien": {
+  "magic": [
+   "no",
+   "Allen the Alien's abilities come from his bred Unopan physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Allen the Alien has no water-breathing or swimming power; water is only terrain for his Unopan strength, toughness and combat training."
+  ],
+  "fire": [
+   "no",
+   "Allen the Alien never projects or commands flame; his attacks are Unopan strength, toughness and combat training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Allen the Alien's arsenal of Unopan strength, toughness and combat training."
+  ],
+  "electric": [
+   "no",
+   "Allen the Alien does not generate or channel electricity; his power set is Unopan strength, toughness and combat training."
+  ],
+  "tech": [
+   "no",
+   "Allen the Alien's power comes from his bred Unopan physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Allen the Alien fights in the open with Unopan strength, toughness and combat training; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Allen the Alien travels by space flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", Allen the Alien stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Allen the Alien is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Allen the Alien is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Allen the Alien is an adult (Champion Evaluation Officer and later leader of the Coalition of Planets) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Allen the Alien has superhuman powers (Unopan strength, toughness and combat training), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Angstrom Levy": {
+  "flight": [
+   "no",
+   "Angstrom Levy gets around by portals and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Angstrom Levy's abilities come from a mind holding the memories of countless versions of himself; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Angstrom Levy reads no minds and moves nothing by thought; he fights with portals to other realities and energy orbs."
+  ],
+  "aquatic": [
+   "no",
+   "Angstrom Levy has no water-breathing or swimming power; water is only terrain for his portals to other realities and energy orbs."
+  ],
+  "fire": [
+   "no",
+   "Angstrom Levy never projects or commands flame; his attacks are portals to other realities and energy orbs."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Angstrom Levy's arsenal of portals to other realities and energy orbs."
+  ],
+  "electric": [
+   "no",
+   "Angstrom Levy does not generate or channel electricity; his power set is portals to other realities and energy orbs."
+  ],
+  "tech": [
+   "no",
+   "The memory machine that changed him was the Mauler Twins' (#24); his portals are his own power, not a device."
+  ],
+  "stealth": [
+   "no",
+   "Angstrom Levy fights in the open with portals to other realities and energy orbs; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "healing": [
+   "no",
+   "Angstrom Levy neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'10\", Angstrom Levy stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Angstrom Levy is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Angstrom Levy is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Angstrom Levy is an adult (a scientist turned Mark's nemesis) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Angstrom Levy has superhuman powers (portals to other realities and energy orbs), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Anissa": {
+  "magic": [
+   "no",
+   "Anissa's abilities come from her Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Anissa reads no minds and moves nothing by thought; she fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Anissa has no water-breathing or swimming power; water is only terrain for her Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Anissa never projects or commands flame; her attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Anissa's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Anissa does not generate or channel electricity; her power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Anissa's power comes from her Viltrumite physiology, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Anissa fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Anissa travels by Viltrumite flight; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Anissa neither regenerates nor heals others; wounds keep her out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Anissa stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "She wears the Viltrumite uniform with black hair; red is not part of her look."
+  ],
+  "kids": [
+   "no",
+   "Anissa is an adult (a Viltrumite soldier thousands of years old) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Anissa has superhuman powers (Viltrumite strength, speed, flight and toughness), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Aquarus": {
+  "flight": [
+   "no",
+   "Aquarus gets around by swimming at up to 500 mph and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Aquarus's abilities come from his Atlantean physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Aquarus reads no minds and moves nothing by thought; he fights with hydrokinesis and Atlantean strength."
+  ],
+  "fire": [
+   "no",
+   "Aquarus never projects or commands flame; his attacks are hydrokinesis and Atlantean strength."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Aquarus's arsenal of hydrokinesis and Atlantean strength."
+  ],
+  "electric": [
+   "no",
+   "Aquarus does not generate or channel electricity; his power set is hydrokinesis and Atlantean strength."
+  ],
+  "tech": [
+   "no",
+   "Aquarus's power comes from his Atlantean physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Aquarus fights in the open with hydrokinesis and Atlantean strength; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Aquarus travels by swimming at up to 500 mph; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Aquarus neither regenerates nor heals others; wounds keep him out of action like any Atlantean."
+  ],
+  "giants": [
+   "no",
+   "At 6'3\", Aquarus stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Aquarus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Aquarus is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Aquarus is an adult (King of Atlantis and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Aquarus has superhuman powers (hydrokinesis and Atlantean strength), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Atom Eve": {
+  "magic": [
+   "no",
+   "Atom Eve's abilities come from powers built into her by a government program; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Atom Eve has no water-breathing or swimming power; water is only terrain for her matter-reshaping energy, force fields and constructs."
+  ],
+  "fire": [
+   "no",
+   "She reshapes matter and throws pink energy blasts; she is never shown fighting with flame as her weapon."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Atom Eve's arsenal of matter-reshaping energy, force fields and constructs."
+  ],
+  "electric": [
+   "no",
+   "Atom Eve does not generate or channel electricity; her power set is matter-reshaping energy, force fields and constructs."
+  ],
+  "tech": [
+   "no",
+   "Her power is subatomic matter manipulation built into her body, not a suit or gadget she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Atom Eve fights in the open with matter-reshaping energy, force fields and constructs; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Atom Eve travels by flight on light constructs; she never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 5'8\", Atom Eve stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Red hair, but her costume and energy are pink and white (judgement call: hair colour alone is not a red design)."
+  ],
+  "mortal": [
+   "no",
+   "Atom Eve has superhuman powers (matter-reshaping energy, force fields and constructs), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Battle Beast": {
+  "flight": [
+   "no",
+   "Battle Beast gets around by leaping and space travel by ship or portal and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Battle Beast's abilities come from his Dornian physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Battle Beast reads no minds and moves nothing by thought; he fights with a mace, fangs, claws and endless battle rage."
+  ],
+  "aquatic": [
+   "no",
+   "Battle Beast has no water-breathing or swimming power; water is only terrain for his a mace, fangs, claws and endless battle rage."
+  ],
+  "fire": [
+   "no",
+   "Battle Beast never projects or commands flame; his attacks are a mace, fangs, claws and endless battle rage."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Battle Beast's arsenal of a mace, fangs, claws and endless battle rage."
+  ],
+  "electric": [
+   "no",
+   "Battle Beast does not generate or channel electricity; his power set is a mace, fangs, claws and endless battle rage."
+  ],
+  "tech": [
+   "no",
+   "Battle Beast's power comes from his Dornian physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Battle Beast fights in the open with a mace, fangs, claws and endless battle rage; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Battle Beast travels by leaping and space travel by ship or portal; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 7'2\", Battle Beast stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Battle Beast is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "White lion-like mane and dark armour; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Battle Beast is an adult (a wandering Dornian warrior who lives for a worthy fight) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Battle Beast has superhuman powers (a mace, fangs, claws and endless battle rage), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Black Samson": {
+  "flight": [
+   "no",
+   "Black Samson gets around by leaps of up to 300 feet and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Black Samson's abilities come from his own superhuman body; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Black Samson reads no minds and moves nothing by thought; he fights with super strength and great leaps."
+  ],
+  "aquatic": [
+   "no",
+   "Black Samson has no water-breathing or swimming power; water is only terrain for his super strength and great leaps."
+  ],
+  "fire": [
+   "no",
+   "Black Samson never projects or commands flame; his attacks are super strength and great leaps."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Black Samson's arsenal of super strength and great leaps."
+  ],
+  "electric": [
+   "no",
+   "Black Samson does not generate or channel electricity; his power set is super strength and great leaps."
+  ],
+  "tech": [
+   "no",
+   "He wore a power suit only while his powers were gone (#6-8); his returning strength is his own body."
+  ],
+  "stealth": [
+   "no",
+   "Black Samson fights in the open with super strength and great leaps; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Black Samson travels by leaps of up to 300 feet; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Black Samson stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Black Samson is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Black Samson is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Black Samson is an adult (an original Guardian of the Globe) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Black Samson has superhuman powers (super strength and great leaps), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Bulletproof": {
+  "magic": [
+   "no",
+   "Bulletproof's abilities come from an experiment by his brother; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Bulletproof reads no minds and moves nothing by thought; he fights with near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "aquatic": [
+   "no",
+   "Bulletproof has no water-breathing or swimming power; water is only terrain for his near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "fire": [
+   "no",
+   "Bulletproof never projects or commands flame; his attacks are near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Bulletproof's arsenal of near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "electric": [
+   "no",
+   "Bulletproof does not generate or channel electricity; his power set is near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "tech": [
+   "no",
+   "Bulletproof's power comes from an experiment by his brother, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Bulletproof fights in the open with near-invulnerability, flight and strength fed by absorbed energy; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Bulletproof travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", Bulletproof stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Bulletproof is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Bulletproof is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Bulletproof is an adult (a Guardians of the Globe hero) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Bulletproof has superhuman powers (near-invulnerability, flight and strength fed by absorbed energy), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Cecil Stedman": {
+  "flight": [
+   "no",
+   "Cecil Stedman gets around by GDA teleportation and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Cecil Stedman's abilities come from training and the Global Defense Agency; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Cecil Stedman reads no minds and moves nothing by thought; he fights with firearms, agents and a teleporter."
+  ],
+  "aquatic": [
+   "no",
+   "Cecil Stedman has no water-breathing or swimming power; water is only terrain for his firearms, agents and a teleporter."
+  ],
+  "fire": [
+   "no",
+   "Cecil Stedman never projects or commands flame; his attacks are firearms, agents and a teleporter."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Cecil Stedman's arsenal of firearms, agents and a teleporter."
+  ],
+  "electric": [
+   "no",
+   "Cecil Stedman does not generate or channel electricity; his power set is firearms, agents and a teleporter."
+  ],
+  "stealth": [
+   "no",
+   "Cecil Stedman fights in the open with firearms, agents and a teleporter; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "healing": [
+   "no",
+   "Cecil Stedman neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Cecil Stedman stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Cecil Stedman is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Cecil Stedman is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Cecil Stedman is an adult (director of the Global Defense Agency) in every era of the story."
+  ]
+ },
+ "invincible:Conquest": {
+  "magic": [
+   "no",
+   "Conquest's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Conquest reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "aquatic": [
+   "no",
+   "Conquest has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "fire": [
+   "no",
+   "Conquest never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Conquest's arsenal of Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "electric": [
+   "no",
+   "Conquest does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "tech": [
+   "no",
+   "His cybernetic right arm is a prosthetic limb; his power is his Viltrumite body, not the machine."
+  ],
+  "stealth": [
+   "no",
+   "Conquest fights in the open with Viltrumite strength, speed, flight and toughness and a cybernetic arm; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Conquest travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Conquest neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At about 6'4\", Conquest stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Conquest is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "An old, scarred Viltrumite in the empire's dark uniform with a metal arm; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Conquest is an adult (a veteran Viltrumite soldier sent to bring Earth into the empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Conquest has superhuman powers (Viltrumite strength, speed, flight and toughness and a cybernetic arm), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Darkwing": {
+  "flight": [
+   "no",
+   "Darkwing gets around by vehicles and grapples and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Darkwing's abilities come from training and wealth; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Darkwing reads no minds and moves nothing by thought; he fights with gadgets, detective skill and hand-to-hand training."
+  ],
+  "aquatic": [
+   "no",
+   "Darkwing has no water-breathing or swimming power; water is only terrain for his gadgets, detective skill and hand-to-hand training."
+  ],
+  "fire": [
+   "no",
+   "Darkwing never projects or commands flame; his attacks are gadgets, detective skill and hand-to-hand training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Darkwing's arsenal of gadgets, detective skill and hand-to-hand training."
+  ],
+  "electric": [
+   "no",
+   "Darkwing does not generate or channel electricity; his power set is gadgets, detective skill and hand-to-hand training."
+  ],
+  "teleport": [
+   "no",
+   "Darkwing travels by vehicles and grapples; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Darkwing neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Darkwing stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Darkwing is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Darkwing is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Darkwing is an adult (the vigilante of Midnight City and an original Guardian) in every era of the story."
+  ]
+ },
+ "invincible:Darkwing II": {
+  "flight": [
+   "no",
+   "Darkwing II gets around by travel through the Shadowverse and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Darkwing II's abilities come from training and the Shadowverse; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Darkwing II reads no minds and moves nothing by thought; he fights with shadow-world travel, gadgets and martial arts."
+  ],
+  "aquatic": [
+   "no",
+   "Darkwing II has no water-breathing or swimming power; water is only terrain for his shadow-world travel, gadgets and martial arts."
+  ],
+  "fire": [
+   "no",
+   "Darkwing II never projects or commands flame; his attacks are shadow-world travel, gadgets and martial arts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Darkwing II's arsenal of shadow-world travel, gadgets and martial arts."
+  ],
+  "electric": [
+   "no",
+   "Darkwing II does not generate or channel electricity; his power set is shadow-world travel, gadgets and martial arts."
+  ],
+  "healing": [
+   "no",
+   "Darkwing II neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Darkwing II stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Darkwing II is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Darkwing II is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Darkwing II is an adult (Darkwing's former sidekick Night Boy, later a Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "His passage through the Shadowverse is beyond any ordinary human, so he is not counted as a plain mortal (judgement call)."
+  ]
+ },
+ "invincible:Dinosaurus": {
+  "flight": [
+   "no",
+   "Dinosaurus gets around by running, and GDA-style teleport tech and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Dinosaurus's abilities come from his transformation; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Dinosaurus reads no minds and moves nothing by thought; he fights with a giant dinosaur form with fangs and claws."
+  ],
+  "aquatic": [
+   "no",
+   "Dinosaurus has no water-breathing or swimming power; water is only terrain for his a giant dinosaur form with fangs and claws."
+  ],
+  "fire": [
+   "no",
+   "Dinosaurus never projects or commands flame; his attacks are a giant dinosaur form with fangs and claws."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Dinosaurus's arsenal of a giant dinosaur form with fangs and claws."
+  ],
+  "electric": [
+   "no",
+   "Dinosaurus does not generate or channel electricity; his power set is a giant dinosaur form with fangs and claws."
+  ],
+  "stealth": [
+   "no",
+   "Dinosaurus fights in the open with a giant dinosaur form with fangs and claws; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "women": [
+   "no",
+   "Dinosaurus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Dinosaurus is an adult (an eco-terrorist who works with Mark for a time) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Dinosaurus has superhuman powers (a giant dinosaur form with fangs and claws), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Dupli-Kate": {
+  "flight": [
+   "no",
+   "Dupli-Kate gets around by running and cannot fly under her own power."
+  ],
+  "aquatic": [
+   "no",
+   "Dupli-Kate has no water-breathing or swimming power; water is only terrain for her duplicates of herself and mixed martial arts."
+  ],
+  "fire": [
+   "no",
+   "Dupli-Kate never projects or commands flame; her attacks are duplicates of herself and mixed martial arts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Dupli-Kate's arsenal of duplicates of herself and mixed martial arts."
+  ],
+  "electric": [
+   "no",
+   "Dupli-Kate does not generate or channel electricity; her power set is duplicates of herself and mixed martial arts."
+  ],
+  "tech": [
+   "no",
+   "Dupli-Kate's power comes from a family curse, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Dupli-Kate fights in the open with duplicates of herself and mixed martial arts; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Dupli-Kate travels by running; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Dupli-Kate neither regenerates nor heals others; wounds keep her out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'6\", Dupli-Kate stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Dupli-Kate is not drawn with a signature red design; red plays no part in how readers picture her."
+  ],
+  "kids": [
+   "no",
+   "An adult hero who marries during the run (#38); she is not written as a teenager (judgement call)."
+  ],
+  "mortal": [
+   "no",
+   "Dupli-Kate has superhuman powers (duplicates of herself and mixed martial arts), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Green Ghost": {
+  "magic": [
+   "no",
+   "Green Ghost's abilities come from reducing his own atomic mass; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Green Ghost reads no minds and moves nothing by thought; he fights with intangibility, flight and green cloud constructs."
+  ],
+  "aquatic": [
+   "no",
+   "Green Ghost has no water-breathing or swimming power; water is only terrain for his intangibility, flight and green cloud constructs."
+  ],
+  "fire": [
+   "no",
+   "Green Ghost never projects or commands flame; his attacks are intangibility, flight and green cloud constructs."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Green Ghost's arsenal of intangibility, flight and green cloud constructs."
+  ],
+  "electric": [
+   "no",
+   "Green Ghost does not generate or channel electricity; his power set is intangibility, flight and green cloud constructs."
+  ],
+  "tech": [
+   "no",
+   "Green Ghost's power comes from reducing his own atomic mass, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Green Ghost fights in the open with intangibility, flight and green cloud constructs; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Green Ghost travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Green Ghost neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", Green Ghost stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Green Ghost is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Green Ghost is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Green Ghost is an adult (a new member of the original Guardians) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Green Ghost has superhuman powers (intangibility, flight and green cloud constructs), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Invincible": {
+  "magic": [
+   "no",
+   "Invincible's abilities come from his half-Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Invincible reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Invincible has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Invincible never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Invincible's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Invincible does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Invincible's power comes from his half-Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Invincible fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Invincible travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "After Omni-Man's beating he lies in a coma for about two weeks (#13); Viltrumite bodies take damage and mend slowly rather than regenerate."
+  ],
+  "giants": [
+   "no",
+   "At 6'1\", Invincible stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Invincible is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "His costume is blue, yellow and black (Art Rosenbaum's design, #1; boots added #24), with no red in it."
+  ],
+  "mortal": [
+   "no",
+   "Invincible has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Invincible|Emperor Mark": {
+  "magic": [
+   "no",
+   "Invincible's abilities come from his half-Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Invincible reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Invincible has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Invincible never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Invincible's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Invincible does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Invincible's power comes from his half-Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Invincible fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Invincible travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Even as emperor he wins by strength and endurance; he does not regenerate or heal others."
+  ],
+  "giants": [
+   "no",
+   "At 6'1\", Invincible stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Invincible is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "His costume is blue, yellow and black (Art Rosenbaum's design, #1; boots added #24), with no red in it."
+  ],
+  "kids": [
+   "no",
+   "As emperor in #144 Mark is an adult who has ruled for years, not a teenager."
+  ],
+  "mortal": [
+   "no",
+   "Invincible has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Kid Omni-Man": {
+  "magic": [
+   "no",
+   "Kid Omni-Man's abilities come from his Thraxan and Viltrumite blood; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kid Omni-Man reads no minds and moves nothing by thought; he fights with half-Viltrumite strength, speed and flight."
+  ],
+  "aquatic": [
+   "no",
+   "Kid Omni-Man has no water-breathing or swimming power; water is only terrain for his half-Viltrumite strength, speed and flight."
+  ],
+  "fire": [
+   "no",
+   "Kid Omni-Man never projects or commands flame; his attacks are half-Viltrumite strength, speed and flight."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Kid Omni-Man's arsenal of half-Viltrumite strength, speed and flight."
+  ],
+  "electric": [
+   "no",
+   "Kid Omni-Man does not generate or channel electricity; his power set is half-Viltrumite strength, speed and flight."
+  ],
+  "tech": [
+   "no",
+   "Kid Omni-Man's power comes from his Thraxan and Viltrumite blood, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Kid Omni-Man fights in the open with half-Viltrumite strength, speed and flight; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Kid Omni-Man travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Conquest breaks his arm (#63) and the break keeps him out of the fight; he does not regenerate."
+  ],
+  "giants": [
+   "no",
+   "At child-sized, Kid Omni-Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Kid Omni-Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "mortal": [
+   "no",
+   "Kid Omni-Man has superhuman powers (half-Viltrumite strength, speed and flight), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Kregg": {
+  "magic": [
+   "no",
+   "Kregg's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kregg reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Kregg has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Kregg never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Kregg's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Kregg does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "His cybernetic eye replaces the one the Scourge Virus took (#66); his power is his Viltrumite body."
+  ],
+  "stealth": [
+   "no",
+   "He hides on Earth as an eyepatched biker after the truce (#77), which is lying low, not a combat feat of stealth."
+  ],
+  "teleport": [
+   "no",
+   "Kregg travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Kregg neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", Kregg stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Kregg is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "He wears the Viltrumite uniform with a metal eye; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "Kregg is an adult (a general of the Viltrum Empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Kregg has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Martian Man": {
+  "magic": [
+   "no",
+   "Martian Man's abilities come from his Martian physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Martian Man has no water-breathing or swimming power; water is only terrain for his shape-shifting, telepathy and graviton flight."
+  ],
+  "fire": [
+   "no",
+   "Martian Man never projects or commands flame; his attacks are shape-shifting, telepathy and graviton flight."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Martian Man's arsenal of shape-shifting, telepathy and graviton flight."
+  ],
+  "electric": [
+   "no",
+   "Martian Man does not generate or channel electricity; his power set is shape-shifting, telepathy and graviton flight."
+  ],
+  "tech": [
+   "no",
+   "Martian Man's power comes from his Martian physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "teleport": [
+   "no",
+   "Martian Man travels by graviton flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'6\", Martian Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Martian Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Martian Man is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Martian Man is an adult (an original Guardian from Mars) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Martian Man has superhuman powers (shape-shifting, telepathy and graviton flight), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Mauler Twins": {
+  "flight": [
+   "no",
+   "Mauler Twins gets around by walking and their own vehicles and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Mauler Twins's abilities come from their cloned, enlarged bodies; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Mauler Twins reads no minds and moves nothing by thought; he fights with great strength, energy weapons and their scientific genius."
+  ],
+  "aquatic": [
+   "no",
+   "Mauler Twins has no water-breathing or swimming power; water is only terrain for his great strength, energy weapons and their scientific genius."
+  ],
+  "fire": [
+   "no",
+   "Mauler Twins never projects or commands flame; his attacks are great strength, energy weapons and their scientific genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Mauler Twins's arsenal of great strength, energy weapons and their scientific genius."
+  ],
+  "electric": [
+   "no",
+   "Mauler Twins does not generate or channel electricity; his power set is great strength, energy weapons and their scientific genius."
+  ],
+  "stealth": [
+   "no",
+   "Mauler Twins fights in the open with great strength, energy weapons and their scientific genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Mauler Twins travels by walking and their own vehicles; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Mauler Twins neither regenerates nor heals others; wounds keep him out of action like any cloned human."
+  ],
+  "giants": [
+   "no",
+   "At 7'6\", Mauler Twins stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Mauler Twins is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Mauler Twins is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Mauler Twins is an adult (twin genius villains, each claiming to be the original) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Mauler Twins has superhuman powers (great strength, energy weapons and their scientific genius), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Monster Girl": {
+  "flight": [
+   "no",
+   "Monster Girl gets around by running and leaping and cannot fly under her own power."
+  ],
+  "psychic": [
+   "no",
+   "Monster Girl reads no minds and moves nothing by thought; she fights with a giant monster form."
+  ],
+  "aquatic": [
+   "no",
+   "Monster Girl has no water-breathing or swimming power; water is only terrain for her a giant monster form."
+  ],
+  "fire": [
+   "no",
+   "Monster Girl never projects or commands flame; her attacks are a giant monster form."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Monster Girl's arsenal of a giant monster form."
+  ],
+  "electric": [
+   "no",
+   "Monster Girl does not generate or channel electricity; her power set is a giant monster form."
+  ],
+  "tech": [
+   "no",
+   "Monster Girl's power comes from a curse, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Monster Girl fights in the open with a giant monster form; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Monster Girl travels by running and leaping; she never vanishes from one place and appears in another."
+  ],
+  "red": [
+   "no",
+   "Monster Girl is not drawn with a signature red design; red plays no part in how readers picture her."
+  ],
+  "kids": [
+   "no",
+   "She is 29 though she looks like a child, because each change reverses her aging (#25); the drafted hero is an adult (judgement call)."
+  ],
+  "mortal": [
+   "no",
+   "Monster Girl has superhuman powers (a giant monster form), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Omni-Man": {
+  "magic": [
+   "no",
+   "Omni-Man's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Omni-Man reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Omni-Man has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Omni-Man never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Omni-Man's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Omni-Man does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Omni-Man's power comes from his Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Omni-Man fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Omni-Man travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Viltrumite toughness, not regeneration: he needs Thraxan care after Lucan breaks his back (#25-29)."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Omni-Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Omni-Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Omni-Man is an adult (a Viltrumite soldier and conqueror) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Omni-Man has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Powerplex": {
+  "magic": [
+   "no",
+   "Powerplex's abilities come from energy absorption and his bio-therm suit; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Powerplex reads no minds and moves nothing by thought; he fights with absorbed energy released as electric blasts."
+  ],
+  "aquatic": [
+   "no",
+   "Powerplex has no water-breathing or swimming power; water is only terrain for his absorbed energy released as electric blasts."
+  ],
+  "fire": [
+   "no",
+   "Powerplex never projects or commands flame; his attacks are absorbed energy released as electric blasts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Powerplex's arsenal of absorbed energy released as electric blasts."
+  ],
+  "stealth": [
+   "no",
+   "Powerplex fights in the open with absorbed energy released as electric blasts; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Powerplex travels by flight on propelling bolts; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Powerplex neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At about 6 feet, Powerplex stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Powerplex is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Powerplex is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Powerplex is an adult (a former GDA scientist bent on revenge against Mark) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Powerplex has superhuman powers (absorbed energy released as electric blasts), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Red Rush": {
+  "flight": [
+   "no",
+   "Red Rush gets around by running at over 400 mph and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Red Rush's abilities come from his speed power; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Red Rush reads no minds and moves nothing by thought; he fights with super speed."
+  ],
+  "aquatic": [
+   "no",
+   "Red Rush has no water-breathing or swimming power; water is only terrain for his super speed."
+  ],
+  "fire": [
+   "no",
+   "Red Rush never projects or commands flame; his attacks are super speed."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Red Rush's arsenal of super speed."
+  ],
+  "electric": [
+   "no",
+   "Red Rush does not generate or channel electricity; his power set is super speed."
+  ],
+  "tech": [
+   "no",
+   "Red Rush's power comes from his speed power, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Red Rush fights in the open with super speed; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Red Rush travels by running at over 400 mph; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Red Rush neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Red Rush stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Red Rush is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Red Rush is an adult (Russia's top hero and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Red Rush has superhuman powers (super speed), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Rex Splode": {
+  "flight": [
+   "no",
+   "Rex Splode gets around by running and leaping and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Rex Splode's abilities come from childhood chemical and cybernetic enhancement; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Rex Splode reads no minds and moves nothing by thought; he fights with explosive charges he puts into objects."
+  ],
+  "aquatic": [
+   "no",
+   "Rex Splode has no water-breathing or swimming power; water is only terrain for his explosive charges he puts into objects."
+  ],
+  "fire": [
+   "no",
+   "He charges objects until they explode; the blasts are kinetic explosions, not flame he projects or controls."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Rex Splode's arsenal of explosive charges he puts into objects."
+  ],
+  "electric": [
+   "no",
+   "Rex Splode does not generate or channel electricity; his power set is explosive charges he puts into objects."
+  ],
+  "teleport": [
+   "no",
+   "Rex Splode travels by running and leaping; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Rex Splode neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Rex Splode stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Rex Splode is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Rex Splode is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "mortal": [
+   "no",
+   "Rex Splode has superhuman powers (explosive charges he puts into objects), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Robot": {
+  "flight": [
+   "no",
+   "His drone bodies fly, but Rudy himself has no flight; the flying is done by a machine he steers."
+  ],
+  "magic": [
+   "no",
+   "Robot's abilities come from his genius and the machines he builds; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Robot reads no minds and moves nothing by thought; he fights with combat drones, cloned bodies and his engineering genius."
+  ],
+  "aquatic": [
+   "no",
+   "Robot has no water-breathing or swimming power; water is only terrain for his combat drones, cloned bodies and his engineering genius."
+  ],
+  "fire": [
+   "no",
+   "Robot never projects or commands flame; his attacks are combat drones, cloned bodies and his engineering genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Robot's arsenal of combat drones, cloned bodies and his engineering genius."
+  ],
+  "electric": [
+   "no",
+   "Robot does not generate or channel electricity; his power set is combat drones, cloned bodies and his engineering genius."
+  ],
+  "stealth": [
+   "no",
+   "Robot fights in the open with combat drones, cloned bodies and his engineering genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Robot travels by remote drones and aircraft; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Robot neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'1\" (clone body), Robot stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Robot is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Robot is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Robot is an adult (Teen Team and Guardians leader, later ruler of the Flaxans and of Earth) in every era of the story."
+  ]
+ },
+ "invincible:Shrinking Ray": {
+  "magic": [
+   "no",
+   "Shrinking Ray's abilities come from his shrinking power; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Shrinking Ray reads no minds and moves nothing by thought; he fights with shrinking to six inches while keeping his punch."
+  ],
+  "aquatic": [
+   "no",
+   "Shrinking Ray has no water-breathing or swimming power; water is only terrain for his shrinking to six inches while keeping his punch."
+  ],
+  "fire": [
+   "no",
+   "Shrinking Ray never projects or commands flame; his attacks are shrinking to six inches while keeping his punch."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Shrinking Ray's arsenal of shrinking to six inches while keeping his punch."
+  ],
+  "electric": [
+   "no",
+   "Shrinking Ray does not generate or channel electricity; his power set is shrinking to six inches while keeping his punch."
+  ],
+  "tech": [
+   "no",
+   "Shrinking Ray's power comes from his shrinking power, not from a suit, gadget or machine he depends on."
+  ],
+  "teleport": [
+   "no",
+   "Shrinking Ray travels by running, and drifting slowly when he sheds mass; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Shrinking Ray neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\" (six inches when shrunk), Shrinking Ray stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Shrinking Ray is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Shrinking Ray is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Shrinking Ray is an adult (a Guardians of the Globe hero) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Shrinking Ray has superhuman powers (shrinking to six inches while keeping his punch), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Thaedus": {
+  "magic": [
+   "no",
+   "Thaedus's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Thaedus reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "aquatic": [
+   "no",
+   "Thaedus has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "fire": [
+   "no",
+   "Thaedus never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Thaedus's arsenal of Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "electric": [
+   "no",
+   "Thaedus does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "tech": [
+   "no",
+   "His Scourge Virus is a weapon he engineered from his own DNA (#67), but he fights with his Viltrumite body, not a device."
+  ],
+  "stealth": [
+   "no",
+   "Thaedus fights in the open with Viltrumite strength, speed, flight and toughness and a scientist's genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Thaedus travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Thaedus neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 6'3\", Thaedus stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Thaedus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "An old Viltrumite with white hair and a long beard; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Thaedus is an adult (the founder and leader of the Coalition of Planets) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Thaedus has superhuman powers (Viltrumite strength, speed, flight and toughness and a scientist's genius), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:The Immortal": {
+  "magic": [
+   "no",
+   "The Immortal's abilities come from a body that cannot die; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "The Immortal reads no minds and moves nothing by thought; he fights with strength, flight and an unkillable body."
+  ],
+  "aquatic": [
+   "no",
+   "The Immortal has no water-breathing or swimming power; water is only terrain for his strength, flight and an unkillable body."
+  ],
+  "fire": [
+   "no",
+   "The Immortal never projects or commands flame; his attacks are strength, flight and an unkillable body."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in The Immortal's arsenal of strength, flight and an unkillable body."
+  ],
+  "electric": [
+   "no",
+   "The Immortal does not generate or channel electricity; his power set is strength, flight and an unkillable body."
+  ],
+  "tech": [
+   "no",
+   "The Immortal's power comes from a body that cannot die, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "The Immortal fights in the open with strength, flight and an unkillable body; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "The Immortal travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", The Immortal stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "The Immortal is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "The Immortal is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "The Immortal is an adult (founder and leader of the Guardians of the Globe) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "The Immortal has superhuman powers (strength, flight and an unkillable body), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Thragg": {
+  "magic": [
+   "no",
+   "Thragg's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Thragg reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "aquatic": [
+   "no",
+   "Thragg has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "fire": [
+   "no",
+   "Thragg never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Thragg's arsenal of Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "electric": [
+   "no",
+   "Thragg does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "tech": [
+   "no",
+   "Thragg's power comes from his Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Thragg fights in the open with Viltrumite strength, speed, flight and toughness and a lifetime of combat training; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Thragg travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Battle Beast takes his left eye in their days-long fight (#115-120) and the eye never grows back; he endures wounds rather than regenerate them."
+  ],
+  "giants": [
+   "no",
+   "At 6'6\", Thragg stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Thragg is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "He wears the Viltrum Empire's dark uniform, with Battle Beast's hide as a cape after #120; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "Thragg is an adult (Grand Regent and supreme commander of the Viltrum Empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Thragg has superhuman powers (Viltrumite strength, speed, flight and toughness and a lifetime of combat training), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:War Woman": {
+  "magic": [
+   "no",
+   "War Woman's abilities come from her birth in the Other Realms; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "War Woman reads no minds and moves nothing by thought; she fights with super strength, gravity-powered flight and a mace."
+  ],
+  "aquatic": [
+   "no",
+   "War Woman has no water-breathing or swimming power; water is only terrain for her super strength, gravity-powered flight and a mace."
+  ],
+  "fire": [
+   "no",
+   "War Woman never projects or commands flame; her attacks are super strength, gravity-powered flight and a mace."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in War Woman's arsenal of super strength, gravity-powered flight and a mace."
+  ],
+  "electric": [
+   "no",
+   "War Woman does not generate or channel electricity; her power set is super strength, gravity-powered flight and a mace."
+  ],
+  "tech": [
+   "no",
+   "War Woman's power comes from her birth in the Other Realms, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "War Woman fights in the open with super strength, gravity-powered flight and a mace; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "War Woman travels by flight; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "War Woman neither regenerates nor heals others; wounds keep her out of action like any woman of the Other Realms."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", War Woman stands well under the eight-foot line used for the giants challenge."
+  ],
+  "kids": [
+   "no",
+   "War Woman is an adult (a princess of the Other Realms and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "War Woman has superhuman powers (super strength, gravity-powered flight and a mace), so she is no ordinary mortal."
+  ]
+ },
  "mcu:Arishem the Judge": {
   "flight": [
    "unresolved",
@@ -16369,6 +19799,64 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Ziran is not an ordinary mortal."
   ]
  },
+ "starwars:Aayla Secura": {
+  "flight": [
+   "no",
+   "Aayla Secura fights on the ground with lightsaber acrobatics and the Force; she has no wings, jetpack or flying power and no piloting feat of her own in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Aayla Secura draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Aayla Secura breathes air and has no water breathing, swimming power or water control; she fights on land with lightsaber acrobatics and the Force."
+  ],
+  "fire": [
+   "no",
+   "Aayla Secura's weapons in Attack of the Clones, Revenge of the Sith and The Clone Wars are lightsaber acrobatics and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Aayla Secura's kit of lightsaber acrobatics and the Force freezes or chills, and she has no cold or ice power in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Aayla Secura uses no Force lightning and carries no electrical weapon; her attacks in Attack of the Clones, Revenge of the Sith and The Clone Wars are lightsaber acrobatics and the Force."
+  ],
+  "tech": [
+   "no",
+   "Aayla Secura relies on lightsaber acrobatics and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Aayla Secura fights openly with lightsaber acrobatics and the Force; she has no camouflage, disguise or infiltration feat of her own in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Aayla Secura travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Aayla Secura has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Aayla Secura is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Aayla Secura's signature look is blue Twi'lek skin with tan leather Jedi garb; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Aayla Secura is an adult in Attack of the Clones, Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Aayla Secura is a Force user (psychic in this game), with powers beyond any ordinary person in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ]
+ },
  "starwars:Abeloth": {
   "flight": [
    "unresolved",
@@ -16417,6 +19905,1606 @@ const notes={
   "mortal": [
    "no",
    "She was a mortal woman who became an immortal Force entity that shares her essence across bodies."
+  ]
+ },
+ "starwars:Admiral Ackbar": {
+  "flight": [
+   "no",
+   "Admiral Ackbar fights on the ground with fleet command; he has no wings, jetpack or flying power and no piloting feat of his own in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "magic": [
+   "no",
+   "Admiral Ackbar fights with fleet command; he casts no spells and wields no sorcery or enchanted items in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "psychic": [
+   "no",
+   "Admiral Ackbar has no telepathy, telekinesis or mind control; his fighting in Return of the Jedi, The Clone Wars and the sequel trilogy is fleet command."
+  ],
+  "fire": [
+   "no",
+   "Admiral Ackbar's weapons in Return of the Jedi, The Clone Wars and the sequel trilogy are fleet command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Admiral Ackbar's kit of fleet command freezes or chills, and he has no cold or ice power in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "electric": [
+   "no",
+   "Admiral Ackbar fights with fleet command and wields no lightning, shock prod or electrical weapon in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "tech": [
+   "no",
+   "Admiral Ackbar relies on fleet command rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Admiral Ackbar fights openly with fleet command; he has no camouflage, disguise or infiltration feat of his own in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "teleport": [
+   "no",
+   "Admiral Ackbar travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "healing": [
+   "no",
+   "Admiral Ackbar has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Return of the Jedi, The Clone Wars and the sequel trilogy."
+  ],
+  "giants": [
+   "no",
+   "Admiral Ackbar is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Admiral Ackbar is male and is referred to as he throughout Return of the Jedi, The Clone Wars and the sequel trilogy, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Admiral Ackbar's signature look is orange-brown Mon Calamari skin and a white uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Admiral Ackbar is an adult in Return of the Jedi, The Clone Wars and the sequel trilogy, not a child or teenager."
+  ]
+ },
+ "starwars:Admiral Holdo": {
+  "magic": [
+   "no",
+   "Admiral Holdo fights with fleet command; she casts no spells and wields no sorcery or enchanted items in The Last Jedi (2017)."
+  ],
+  "psychic": [
+   "no",
+   "Admiral Holdo has no telepathy, telekinesis or mind control; her fighting in The Last Jedi (2017) is fleet command."
+  ],
+  "aquatic": [
+   "no",
+   "Admiral Holdo breathes air and has no water breathing, swimming power or water control; she fights on land with fleet command."
+  ],
+  "fire": [
+   "no",
+   "Admiral Holdo's weapons in The Last Jedi (2017) are fleet command; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Admiral Holdo's kit of fleet command freezes or chills, and she has no cold or ice power in The Last Jedi (2017)."
+  ],
+  "electric": [
+   "no",
+   "Admiral Holdo fights with fleet command and wields no lightning, shock prod or electrical weapon in The Last Jedi (2017)."
+  ],
+  "tech": [
+   "no",
+   "Admiral Holdo relies on fleet command rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Admiral Holdo fights openly with fleet command; she has no camouflage, disguise or infiltration feat of her own in The Last Jedi (2017)."
+  ],
+  "teleport": [
+   "no",
+   "Admiral Holdo travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Last Jedi (2017)."
+  ],
+  "healing": [
+   "no",
+   "Admiral Holdo has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Last Jedi (2017)."
+  ],
+  "giants": [
+   "no",
+   "Admiral Holdo is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Admiral Holdo's signature look is lavender hair and a purple gown; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Admiral Holdo is an adult in The Last Jedi (2017), not a child or teenager."
+  ]
+ },
+ "starwars:Ahsoka Tano": {
+  "magic": [
+   "no",
+   "Ahsoka Tano draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Ahsoka Tano breathes air and has no water breathing, swimming power or water control; she fights on land with twin lightsabers and the Force."
+  ],
+  "fire": [
+   "no",
+   "Ahsoka Tano's weapons in The Clone Wars, Rebels, The Mandalorian and Ahsoka are twin lightsabers and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ahsoka Tano's kit of twin lightsabers and the Force freezes or chills, and she has no cold or ice power in The Clone Wars, Rebels, The Mandalorian and Ahsoka."
+  ],
+  "electric": [
+   "no",
+   "Ahsoka Tano uses no Force lightning and carries no electrical weapon; her attacks in The Clone Wars, Rebels, The Mandalorian and Ahsoka are twin lightsabers and the Force."
+  ],
+  "tech": [
+   "no",
+   "Ahsoka Tano relies on twin lightsabers and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Ahsoka Tano travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Clone Wars, Rebels, The Mandalorian and Ahsoka."
+  ],
+  "healing": [
+   "no",
+   "Ahsoka Tano has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in The Clone Wars, Rebels, The Mandalorian and Ahsoka."
+  ],
+  "giants": [
+   "no",
+   "Ahsoka Tano is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Ahsoka Tano's signature look is orange Togruta skin with white facial markings and blue-white montrals; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ahsoka Tano is a teenage Padawan in The Clone Wars who is an adult Fulcrum agent and Jedi wanderer by Rebels, The Mandalorian and Ahsoka, the depictions the roster entry and its feats use in The Clone Wars, Rebels, The Mandalorian and Ahsoka, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Ahsoka Tano is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in The Clone Wars, Rebels, The Mandalorian and Ahsoka."
+  ]
+ },
+ "starwars:Ahsoka Tano|Ahsoka the White": {
+  "magic": [
+   "no",
+   "Ahsoka Tano draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item; the same holds for Ahsoka the White."
+  ],
+  "aquatic": [
+   "no",
+   "Ahsoka Tano breathes air and has no water breathing, swimming power or water control; she fights on land with twin lightsabers and the Force; the same holds for Ahsoka the White."
+  ],
+  "fire": [
+   "no",
+   "Ahsoka Tano's weapons in The Clone Wars, Rebels, The Mandalorian and Ahsoka are twin lightsabers and the Force; she carries no flamethrower and commands no fire; the same holds for Ahsoka the White."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ahsoka Tano's kit of twin lightsabers and the Force freezes or chills, and she has no cold or ice power in The Clone Wars, Rebels, The Mandalorian and Ahsoka; the same holds for Ahsoka the White."
+  ],
+  "electric": [
+   "no",
+   "Ahsoka Tano uses no Force lightning and carries no electrical weapon; her attacks in The Clone Wars, Rebels, The Mandalorian and Ahsoka are twin lightsabers and the Force; the same holds for Ahsoka the White."
+  ],
+  "tech": [
+   "no",
+   "Ahsoka Tano relies on twin lightsabers and the Force rather than powered armor, robotics, cybernetics or gadgets of her own; the same holds for Ahsoka the White."
+  ],
+  "teleport": [
+   "no",
+   "Ahsoka Tano travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Clone Wars, Rebels, The Mandalorian and Ahsoka; the same holds for Ahsoka the White."
+  ],
+  "healing": [
+   "no",
+   "Ahsoka Tano has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in The Clone Wars, Rebels, The Mandalorian and Ahsoka; the same holds for Ahsoka the White."
+  ],
+  "giants": [
+   "no",
+   "Ahsoka Tano is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Ahsoka the White."
+  ],
+  "red": [
+   "no",
+   "Ahsoka the White's look is white robes and cloak over orange Togruta skin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Ahsoka Tano is a teenage Padawan in The Clone Wars who is an adult Fulcrum agent and Jedi wanderer by Rebels, The Mandalorian and Ahsoka, the depictions the roster entry and its feats use in The Clone Wars, Rebels, The Mandalorian and Ahsoka, not a child or teenager; the same holds for Ahsoka the White."
+  ],
+  "mortal": [
+   "no",
+   "Ahsoka Tano is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in The Clone Wars, Rebels, The Mandalorian and Ahsoka; the same holds for Ahsoka the White."
+  ]
+ },
+ "starwars:Anakin Skywalker": {
+  "magic": [
+   "no",
+   "Anakin Skywalker draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Anakin Skywalker goes under the sea on Mon Cala only with a breather mask (The Clone Wars season 4); he cannot breathe water and has no water power."
+  ],
+  "fire": [
+   "no",
+   "Anakin Skywalker's weapons in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars are a Form V lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Anakin Skywalker's kit of a Form V lightsaber and the Force freezes or chills, and he has no cold or ice power in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Anakin Skywalker uses no Force lightning and carries no electrical weapon; his attacks in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars are a Form V lightsaber and the Force."
+  ],
+  "stealth": [
+   "no",
+   "Anakin Skywalker fights openly with a Form V lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Anakin Skywalker travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Anakin Skywalker has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Anakin Skywalker is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Anakin Skywalker is male and is referred to as he throughout The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Anakin Skywalker's signature look is dark Jedi tunic and a black cybernetic glove; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Anakin Skywalker is an adult Jedi Knight and Clone Wars general in the depictions the roster entry uses in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Anakin Skywalker is a Force user (flight, psychic, tech in this game), with powers beyond any ordinary person in The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ]
+ },
+ "starwars:Asajj Ventress": {
+  "magic": [
+   "no",
+   "Ventress received Nightsister magick, Talzin's healing ritual and invisibility ichor, but the spells were cast by Talzin; her own powers are dark side Force abilities."
+  ],
+  "aquatic": [
+   "no",
+   "Asajj Ventress breathes air and has no water breathing, swimming power or water control; she fights on land with twin curved lightsabers and the Force."
+  ],
+  "fire": [
+   "no",
+   "Asajj Ventress's weapons in The Clone Wars and Dark Disciple are twin curved lightsabers and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Asajj Ventress's kit of twin curved lightsabers and the Force freezes or chills, and she has no cold or ice power in The Clone Wars and Dark Disciple."
+  ],
+  "electric": [
+   "no",
+   "Asajj Ventress uses no Force lightning and carries no electrical weapon; her attacks in The Clone Wars and Dark Disciple are twin curved lightsabers and the Force."
+  ],
+  "tech": [
+   "no",
+   "Asajj Ventress relies on twin curved lightsabers and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Asajj Ventress travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Clone Wars and Dark Disciple."
+  ],
+  "healing": [
+   "no",
+   "Asajj Ventress has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in The Clone Wars and Dark Disciple."
+  ],
+  "giants": [
+   "no",
+   "Asajj Ventress is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Asajj Ventress's signature look is pale bald Dathomirian with dark gray and black robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Asajj Ventress is an adult in The Clone Wars and Dark Disciple, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Asajj Ventress is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in The Clone Wars and Dark Disciple."
+  ]
+ },
+ "starwars:Aurra Sing": {
+  "flight": [
+   "no",
+   "Aurra Sing fights on the ground with a long-range sniper rifle; she has no wings, jetpack or flying power and no piloting feat of her own in The Phantom Menace and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Aurra Sing fights with a long-range sniper rifle; she casts no spells and wields no sorcery or enchanted items in The Phantom Menace and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Aurra Sing has no telepathy, telekinesis or mind control; her fighting in The Phantom Menace and The Clone Wars is a long-range sniper rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Aurra Sing breathes air and has no water breathing, swimming power or water control; she fights on land with a long-range sniper rifle."
+  ],
+  "fire": [
+   "no",
+   "Aurra Sing's weapons in The Phantom Menace and The Clone Wars are a long-range sniper rifle; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Aurra Sing's kit of a long-range sniper rifle freezes or chills, and she has no cold or ice power in The Phantom Menace and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Aurra Sing fights with a long-range sniper rifle and wields no lightning, shock prod or electrical weapon in The Phantom Menace and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Aurra Sing relies on a long-range sniper rifle rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Aurra Sing fights openly with a long-range sniper rifle; she has no camouflage, disguise or infiltration feat of her own in The Phantom Menace and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Aurra Sing travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Phantom Menace and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Aurra Sing has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Phantom Menace and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Aurra Sing is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Aurra Sing's chalk-white skin dominates her look; the bodysuit is a dull red-brown, so the design does not read as red."
+  ],
+  "kids": [
+   "no",
+   "Aurra Sing is an adult in The Phantom Menace and The Clone Wars, not a child or teenager."
+  ]
+ },
+ "starwars:BB-8": {
+  "flight": [
+   "no",
+   "BB-8 fights on the ground with an arc welder and tool arms; it has no wings, jetpack or flying power and no piloting feat of its own in the sequel trilogy (2015-2019)."
+  ],
+  "magic": [
+   "no",
+   "BB-8 fights with an arc welder and tool arms; it casts no spells and wields no sorcery or enchanted items in the sequel trilogy (2015-2019)."
+  ],
+  "psychic": [
+   "no",
+   "BB-8 has no telepathy, telekinesis or mind control; its fighting in the sequel trilogy (2015-2019) is an arc welder and tool arms."
+  ],
+  "aquatic": [
+   "no",
+   "BB-8 is an astromech droid built for land, decks and corridors, with no swimming system, water breathing or water control in the sequel trilogy (2015-2019)."
+  ],
+  "fire": [
+   "no",
+   "BB-8's weapons in the sequel trilogy (2015-2019) are an arc welder and tool arms; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in BB-8's kit of an arc welder and tool arms freezes or chills, and it has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "BB-8 fights with an arc welder and tool arms and wields no lightning, shock prod or electrical weapon in the sequel trilogy (2015-2019)."
+  ],
+  "stealth": [
+   "no",
+   "BB-8 fights openly with an arc welder and tool arms; it has no camouflage, disguise or infiltration feat of its own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "BB-8 travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "healing": [
+   "no",
+   "BB-8 is an astromech droid that others repair; it has no self-repair, regeneration or medical function for healing allies in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "BB-8 is about 67 centimeters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "BB-8 is an astromech droid, a machine referred to as it in the sequel trilogy (2015-2019), not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "BB-8's signature look is an orange and white spherical body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "BB-8 is an astromech droid, a machine rather than a child or teenage character in the sequel trilogy (2015-2019)."
+  ],
+  "mortal": [
+   "no",
+   "BB-8 is an astromech droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Bail Organa": {
+  "flight": [
+   "no",
+   "Bail Organa fights on the ground with politics and command; he has no wings, jetpack or flying power and no piloting feat of his own in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "magic": [
+   "no",
+   "Bail Organa fights with politics and command; he casts no spells and wields no sorcery or enchanted items in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "psychic": [
+   "no",
+   "Bail Organa has no telepathy, telekinesis or mind control; his fighting in the prequel trilogy, The Clone Wars, Rebels and Rogue One is politics and command."
+  ],
+  "aquatic": [
+   "no",
+   "Bail Organa breathes air and has no water breathing, swimming power or water control; he fights on land with politics and command."
+  ],
+  "fire": [
+   "no",
+   "Bail Organa's weapons in the prequel trilogy, The Clone Wars, Rebels and Rogue One are politics and command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Bail Organa's kit of politics and command freezes or chills, and he has no cold or ice power in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "electric": [
+   "no",
+   "Bail Organa fights with politics and command and wields no lightning, shock prod or electrical weapon in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "tech": [
+   "no",
+   "Bail Organa relies on politics and command rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Bail Organa fights openly with politics and command; he has no camouflage, disguise or infiltration feat of his own in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "teleport": [
+   "no",
+   "Bail Organa travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "healing": [
+   "no",
+   "Bail Organa has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the prequel trilogy, The Clone Wars, Rebels and Rogue One."
+  ],
+  "giants": [
+   "no",
+   "Bail Organa is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Bail Organa is male and is referred to as he throughout the prequel trilogy, The Clone Wars, Rebels and Rogue One, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bail Organa's signature look is dark senator's robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bail Organa is an adult in the prequel trilogy, The Clone Wars, Rebels and Rogue One, not a child or teenager."
+  ]
+ },
+ "starwars:Battle Droid": {
+  "flight": [
+   "no",
+   "Battle Droid fights on the ground with an E-5 blaster rifle; it has no wings, jetpack or flying power and no piloting feat of its own in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Battle Droid fights with an E-5 blaster rifle; it casts no spells and wields no sorcery or enchanted items in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Battle Droid has no telepathy, telekinesis or mind control; its fighting in The Phantom Menace, Attack of the Clones and The Clone Wars is an E-5 blaster rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Battle Droid is a B1 battle droid built for land, decks and corridors, with no swimming system, water breathing or water control in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "fire": [
+   "no",
+   "Battle Droid's weapons in The Phantom Menace, Attack of the Clones and The Clone Wars are an E-5 blaster rifle; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Battle Droid's kit of an E-5 blaster rifle freezes or chills, and it has no cold or ice power in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Battle Droid fights with an E-5 blaster rifle and wields no lightning, shock prod or electrical weapon in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "stealth": [
+   "no",
+   "Battle Droid fights openly with an E-5 blaster rifle; it has no camouflage, disguise or infiltration feat of its own in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Battle Droid travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Battle Droid is a B1 battle droid that others repair; it has no self-repair, regeneration or medical function for healing allies in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Battle Droid is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Battle Droid is a B1 battle droid, a machine referred to as it in The Phantom Menace, Attack of the Clones and The Clone Wars, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "Battle Droid's signature look is tan skeletal droid bodies; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Battle Droid is a B1 battle droid, a machine rather than a child or teenage character in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "mortal": [
+   "no",
+   "Battle Droid is a B1 battle droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Baze Malbus": {
+  "flight": [
+   "no",
+   "Baze Malbus fights on the ground with a heavy repeating cannon; he has no wings, jetpack or flying power and no piloting feat of his own in Rogue One (2016)."
+  ],
+  "magic": [
+   "no",
+   "Baze Malbus fights with a heavy repeating cannon; he casts no spells and wields no sorcery or enchanted items in Rogue One (2016)."
+  ],
+  "psychic": [
+   "no",
+   "Baze Malbus has no telepathy, telekinesis or mind control; his fighting in Rogue One (2016) is a heavy repeating cannon."
+  ],
+  "aquatic": [
+   "no",
+   "Baze Malbus breathes air and has no water breathing, swimming power or water control; he fights on land with a heavy repeating cannon."
+  ],
+  "fire": [
+   "no",
+   "Baze Malbus's weapons in Rogue One (2016) are a heavy repeating cannon; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Baze Malbus's kit of a heavy repeating cannon freezes or chills, and he has no cold or ice power in Rogue One (2016)."
+  ],
+  "electric": [
+   "no",
+   "Baze Malbus fights with a heavy repeating cannon and wields no lightning, shock prod or electrical weapon in Rogue One (2016)."
+  ],
+  "tech": [
+   "no",
+   "Baze Malbus relies on a heavy repeating cannon rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Baze Malbus fights openly with a heavy repeating cannon; he has no camouflage, disguise or infiltration feat of his own in Rogue One (2016)."
+  ],
+  "teleport": [
+   "no",
+   "Baze Malbus travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Rogue One (2016)."
+  ],
+  "healing": [
+   "no",
+   "Baze Malbus has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Rogue One (2016)."
+  ],
+  "giants": [
+   "no",
+   "Baze Malbus is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Baze Malbus is male and is referred to as he throughout Rogue One (2016), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Baze wears maroon-brown armor and a dark robe; the color reads as dark red-brown battle gear rather than a red costume, a call the owner may want to overturn."
+  ],
+  "kids": [
+   "no",
+   "Baze Malbus is an adult in Rogue One (2016), not a child or teenager."
+  ]
+ },
+ "starwars:Bo-Katan Kryze": {
+  "magic": [
+   "no",
+   "Bo-Katan Kryze fights with WESTAR pistols, Mandalorian armor and a jetpack; she casts no spells and wields no sorcery or enchanted items in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "psychic": [
+   "no",
+   "Bo-Katan Kryze has no telepathy, telekinesis or mind control; her fighting in The Clone Wars, Rebels and The Mandalorian is WESTAR pistols, Mandalorian armor and a jetpack."
+  ],
+  "aquatic": [
+   "no",
+   "Bo-Katan Kryze breathes air and has no water breathing, swimming power or water control; she fights on land with WESTAR pistols, Mandalorian armor and a jetpack."
+  ],
+  "fire": [
+   "no",
+   "Bo-Katan's arsenal is WESTAR-35 pistols, dart launchers, gauntlet blades and a grappling line; her armor carries no flamethrower and she commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Bo-Katan Kryze's kit of WESTAR pistols, Mandalorian armor and a jetpack freezes or chills, and she has no cold or ice power in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "electric": [
+   "no",
+   "Bo-Katan Kryze fights with WESTAR pistols, Mandalorian armor and a jetpack and wields no lightning, shock prod or electrical weapon in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "stealth": [
+   "no",
+   "Bo-Katan Kryze fights openly with WESTAR pistols, Mandalorian armor and a jetpack; she has no camouflage, disguise or infiltration feat of her own in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "teleport": [
+   "no",
+   "Bo-Katan Kryze travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "healing": [
+   "no",
+   "Bo-Katan Kryze has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Clone Wars, Rebels and The Mandalorian."
+  ],
+  "giants": [
+   "no",
+   "Bo-Katan Kryze is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Bo-Katan Kryze's signature look is blue and gray Nite Owl armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bo-Katan Kryze is an adult in The Clone Wars, Rebels and The Mandalorian, not a child or teenager."
+  ]
+ },
+ "starwars:Boba Fett": {
+  "magic": [
+   "no",
+   "Boba Fett fights with an EE-3 carbine, Mandalorian armor and a jetpack; he casts no spells and wields no sorcery or enchanted items in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "Boba Fett has no telepathy, telekinesis or mind control; his fighting in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett is an EE-3 carbine, Mandalorian armor and a jetpack."
+  ],
+  "aquatic": [
+   "no",
+   "Boba Fett breathes air and has no water breathing, swimming power or water control; he fights on land with an EE-3 carbine, Mandalorian armor and a jetpack."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Boba Fett's kit of an EE-3 carbine, Mandalorian armor and a jetpack freezes or chills, and he has no cold or ice power in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Boba Fett fights with an EE-3 carbine, Mandalorian armor and a jetpack and wields no lightning, shock prod or electrical weapon in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "Boba Fett travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "Boba Fett has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett."
+  ],
+  "giants": [
+   "no",
+   "Boba Fett is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Boba Fett is male and is referred to as he throughout The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Boba Fett's signature look is green-gray Mandalorian armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Boba Fett is an adult in The Empire Strikes Back, Return of the Jedi, The Clone Wars and The Book of Boba Fett, not a child or teenager."
+  ]
+ },
+ "starwars:Bossk": {
+  "magic": [
+   "no",
+   "Bossk fights with a Relby-v10 mortar gun and claws; he casts no spells and wields no sorcery or enchanted items in The Empire Strikes Back and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Bossk has no telepathy, telekinesis or mind control; his fighting in The Empire Strikes Back and The Clone Wars is a Relby-v10 mortar gun and claws."
+  ],
+  "aquatic": [
+   "no",
+   "Bossk breathes air and has no water breathing, swimming power or water control; he fights on land with a Relby-v10 mortar gun and claws."
+  ],
+  "fire": [
+   "no",
+   "Bossk's weapons in The Empire Strikes Back and The Clone Wars are a Relby-v10 mortar gun and claws; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Bossk's kit of a Relby-v10 mortar gun and claws freezes or chills, and he has no cold or ice power in The Empire Strikes Back and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Bossk fights with a Relby-v10 mortar gun and claws and wields no lightning, shock prod or electrical weapon in The Empire Strikes Back and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Bossk relies on a Relby-v10 mortar gun and claws rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Bossk fights openly with a Relby-v10 mortar gun and claws; he has no camouflage, disguise or infiltration feat of his own in The Empire Strikes Back and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Bossk travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Empire Strikes Back and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Bossk is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Bossk is male and is referred to as he throughout The Empire Strikes Back and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bossk's signature look is green scales and a yellow flight suit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bossk is an adult in The Empire Strikes Back and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Bossk is a Trandoshan who regrew a torn-off arm, as the Trandoshan article records, so his body is not ordinary physiology and he is not a No Powers pick."
+  ]
+ },
+ "starwars:C-3PO": {
+  "flight": [
+   "no",
+   "C-3PO fights on the ground with translation and etiquette; it has no wings, jetpack or flying power and no piloting feat of its own in all nine saga films."
+  ],
+  "magic": [
+   "no",
+   "C-3PO fights with translation and etiquette; it casts no spells and wields no sorcery or enchanted items in all nine saga films."
+  ],
+  "psychic": [
+   "no",
+   "C-3PO has no telepathy, telekinesis or mind control; its fighting in all nine saga films is translation and etiquette."
+  ],
+  "aquatic": [
+   "no",
+   "C-3PO is a protocol droid built for land, decks and corridors, with no swimming system, water breathing or water control in all nine saga films."
+  ],
+  "fire": [
+   "no",
+   "C-3PO's weapons in all nine saga films are translation and etiquette; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in C-3PO's kit of translation and etiquette freezes or chills, and it has no cold or ice power in all nine saga films."
+  ],
+  "electric": [
+   "no",
+   "C-3PO fights with translation and etiquette and wields no lightning, shock prod or electrical weapon in all nine saga films."
+  ],
+  "stealth": [
+   "no",
+   "C-3PO fights openly with translation and etiquette; it has no camouflage, disguise or infiltration feat of its own in all nine saga films."
+  ],
+  "teleport": [
+   "no",
+   "C-3PO travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in all nine saga films."
+  ],
+  "healing": [
+   "no",
+   "C-3PO is a protocol droid that others repair; it has no self-repair, regeneration or medical function for healing allies in all nine saga films."
+  ],
+  "giants": [
+   "no",
+   "C-3PO is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "C-3PO is a protocol droid, a machine referred to as it in all nine saga films, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "C-3PO's signature look is gold plating; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "C-3PO is a protocol droid, a machine rather than a child or teenage character in all nine saga films."
+  ],
+  "mortal": [
+   "no",
+   "C-3PO is a protocol droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Cad Bane": {
+  "magic": [
+   "no",
+   "Cad Bane fights with twin LL-30 blasters, rocket boots and gauntlet gadgets; he casts no spells and wields no sorcery or enchanted items in The Clone Wars, The Bad Batch and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "Cad Bane has no telepathy, telekinesis or mind control; his fighting in The Clone Wars, The Bad Batch and The Book of Boba Fett is twin LL-30 blasters, rocket boots and gauntlet gadgets."
+  ],
+  "aquatic": [
+   "no",
+   "Cad Bane breathes air and has no water breathing, swimming power or water control; he fights on land with twin LL-30 blasters, rocket boots and gauntlet gadgets."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Cad Bane's kit of twin LL-30 blasters, rocket boots and gauntlet gadgets freezes or chills, and he has no cold or ice power in The Clone Wars, The Bad Batch and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Cad Bane fights with twin LL-30 blasters, rocket boots and gauntlet gadgets and wields no lightning, shock prod or electrical weapon in The Clone Wars, The Bad Batch and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "Cad Bane travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars, The Bad Batch and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "Cad Bane has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars, The Bad Batch and The Book of Boba Fett."
+  ],
+  "giants": [
+   "no",
+   "Cad Bane is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Cad Bane is male and is referred to as he throughout The Clone Wars, The Bad Batch and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cad Bane's signature look is blue Duros skin, a wide-brimmed brown hat and coat; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cad Bane is an adult in The Clone Wars, The Bad Batch and The Book of Boba Fett, not a child or teenager."
+  ]
+ },
+ "starwars:Cal Kestis": {
+  "flight": [
+   "no",
+   "Cal Kestis fights on the ground with lightsaber stances and the Force; he has no wings, jetpack or flying power and no piloting feat of his own in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ],
+  "magic": [
+   "no",
+   "Cal Kestis draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Cal Kestis breathes air and has no water breathing, swimming power or water control; he fights on land with lightsaber stances and the Force."
+  ],
+  "fire": [
+   "no",
+   "Cal Kestis's weapons in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023) are lightsaber stances and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Cal Kestis's kit of lightsaber stances and the Force freezes or chills, and he has no cold or ice power in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ],
+  "electric": [
+   "no",
+   "Cal Kestis uses no Force lightning and carries no electrical weapon; his attacks in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023) are lightsaber stances and the Force."
+  ],
+  "tech": [
+   "no",
+   "Cal Kestis relies on lightsaber stances and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Cal Kestis fights openly with lightsaber stances and the Force; he has no camouflage, disguise or infiltration feat of his own in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ],
+  "teleport": [
+   "no",
+   "Cal Kestis travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ],
+  "healing": [
+   "no",
+   "Cal Kestis has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ],
+  "giants": [
+   "no",
+   "Cal Kestis is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Cal Kestis is male and is referred to as he throughout Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cal's hair is red-orange, but the design reads as a brown poncho and gray-green flight jacket; red is not the dominant color of the look."
+  ],
+  "kids": [
+   "no",
+   "Cal Kestis is an adult in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Cal Kestis is a Force user (psychic in this game), with powers beyond any ordinary person in Star Wars Jedi: Fallen Order (2019) and Jedi: Survivor (2023)."
+  ]
+ },
+ "starwars:Captain Phasma": {
+  "flight": [
+   "no",
+   "Captain Phasma fights on the ground with an F-11D blaster rifle and a quicksilver baton; she has no wings, jetpack or flying power and no piloting feat of her own in The Force Awakens and The Last Jedi."
+  ],
+  "magic": [
+   "no",
+   "Captain Phasma fights with an F-11D blaster rifle and a quicksilver baton; she casts no spells and wields no sorcery or enchanted items in The Force Awakens and The Last Jedi."
+  ],
+  "psychic": [
+   "no",
+   "Captain Phasma has no telepathy, telekinesis or mind control; her fighting in The Force Awakens and The Last Jedi is an F-11D blaster rifle and a quicksilver baton."
+  ],
+  "aquatic": [
+   "no",
+   "Captain Phasma breathes air and has no water breathing, swimming power or water control; she fights on land with an F-11D blaster rifle and a quicksilver baton."
+  ],
+  "fire": [
+   "no",
+   "Captain Phasma's weapons in The Force Awakens and The Last Jedi are an F-11D blaster rifle and a quicksilver baton; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Captain Phasma's kit of an F-11D blaster rifle and a quicksilver baton freezes or chills, and she has no cold or ice power in The Force Awakens and The Last Jedi."
+  ],
+  "electric": [
+   "no",
+   "Captain Phasma fights with an F-11D blaster rifle and a quicksilver baton and wields no lightning, shock prod or electrical weapon in The Force Awakens and The Last Jedi."
+  ],
+  "tech": [
+   "no",
+   "Phasma's armor is stormtrooper-style plate forged from salvaged chromium that served mainly as a symbol, with no sensors or powered systems behind it."
+  ],
+  "stealth": [
+   "no",
+   "Captain Phasma fights openly with an F-11D blaster rifle and a quicksilver baton; she has no camouflage, disguise or infiltration feat of her own in The Force Awakens and The Last Jedi."
+  ],
+  "teleport": [
+   "no",
+   "Captain Phasma travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Force Awakens and The Last Jedi."
+  ],
+  "healing": [
+   "no",
+   "Captain Phasma has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Force Awakens and The Last Jedi."
+  ],
+  "giants": [
+   "no",
+   "Captain Phasma is about 2 meters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Captain Phasma's signature look is chrome armor and a black cape with red trim; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Captain Phasma is an adult in The Force Awakens and The Last Jedi, not a child or teenager."
+  ]
+ },
+ "starwars:Captain Rex": {
+  "flight": [
+   "no",
+   "Rex fights as a clone captain on foot with twin DC-17s; the 501st rides into battle aboard gunships and cruisers flown by clone pilots, and Ahsoka takes the controls on their escapes."
+  ],
+  "magic": [
+   "no",
+   "Captain Rex fights with twin DC-17 pistols; he casts no spells and wields no sorcery or enchanted items in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Captain Rex has no telepathy, telekinesis or mind control; his fighting in The Clone Wars, Rebels and The Bad Batch is twin DC-17 pistols."
+  ],
+  "aquatic": [
+   "no",
+   "Captain Rex breathes air and has no water breathing, swimming power or water control; he fights on land with twin DC-17 pistols."
+  ],
+  "fire": [
+   "no",
+   "Captain Rex's weapons in The Clone Wars, Rebels and The Bad Batch are twin DC-17 pistols; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Captain Rex's kit of twin DC-17 pistols freezes or chills, and he has no cold or ice power in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Captain Rex fights with twin DC-17 pistols and wields no lightning, shock prod or electrical weapon in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "stealth": [
+   "no",
+   "Captain Rex fights openly with twin DC-17 pistols; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "teleport": [
+   "no",
+   "Captain Rex travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Captain Rex has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars, Rebels and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Captain Rex is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Captain Rex is male and is referred to as he throughout The Clone Wars, Rebels and The Bad Batch, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Captain Rex's signature look is white Phase II armor with blue 501st markings; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Captain Rex is an adult in The Clone Wars, Rebels and The Bad Batch, not a child or teenager."
+  ]
+ },
+ "starwars:Cara Dune": {
+  "flight": [
+   "no",
+   "Cara Dune fights on the ground with a heavy blaster rifle and hand-to-hand fighting; she has no wings, jetpack or flying power and no piloting feat of her own in The Mandalorian seasons 1-2."
+  ],
+  "magic": [
+   "no",
+   "Cara Dune fights with a heavy blaster rifle and hand-to-hand fighting; she casts no spells and wields no sorcery or enchanted items in The Mandalorian seasons 1-2."
+  ],
+  "psychic": [
+   "no",
+   "Cara Dune has no telepathy, telekinesis or mind control; her fighting in The Mandalorian seasons 1-2 is a heavy blaster rifle and hand-to-hand fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Cara Dune breathes air and has no water breathing, swimming power or water control; she fights on land with a heavy blaster rifle and hand-to-hand fighting."
+  ],
+  "fire": [
+   "no",
+   "Cara Dune's weapons in The Mandalorian seasons 1-2 are a heavy blaster rifle and hand-to-hand fighting; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Cara Dune's kit of a heavy blaster rifle and hand-to-hand fighting freezes or chills, and she has no cold or ice power in The Mandalorian seasons 1-2."
+  ],
+  "electric": [
+   "no",
+   "Cara Dune fights with a heavy blaster rifle and hand-to-hand fighting and wields no lightning, shock prod or electrical weapon in The Mandalorian seasons 1-2."
+  ],
+  "tech": [
+   "no",
+   "Cara Dune relies on a heavy blaster rifle and hand-to-hand fighting rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Cara Dune fights openly with a heavy blaster rifle and hand-to-hand fighting; she has no camouflage, disguise or infiltration feat of her own in The Mandalorian seasons 1-2."
+  ],
+  "teleport": [
+   "no",
+   "Cara Dune travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Mandalorian seasons 1-2."
+  ],
+  "healing": [
+   "no",
+   "Cara Dune has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Mandalorian seasons 1-2."
+  ],
+  "giants": [
+   "no",
+   "Cara Dune is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Cara Dune's signature look is tan and gray armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cara Dune is an adult in The Mandalorian seasons 1-2, not a child or teenager."
+  ]
+ },
+ "starwars:Cassian Andor": {
+  "magic": [
+   "no",
+   "Cassian Andor fights with a blaster, sniper rifle and espionage; he casts no spells and wields no sorcery or enchanted items in Rogue One and Andor."
+  ],
+  "psychic": [
+   "no",
+   "Cassian Andor has no telepathy, telekinesis or mind control; his fighting in Rogue One and Andor is a blaster, sniper rifle and espionage."
+  ],
+  "aquatic": [
+   "no",
+   "Cassian Andor breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster, sniper rifle and espionage."
+  ],
+  "fire": [
+   "no",
+   "Cassian Andor's weapons in Rogue One and Andor are a blaster, sniper rifle and espionage; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Cassian Andor's kit of a blaster, sniper rifle and espionage freezes or chills, and he has no cold or ice power in Rogue One and Andor."
+  ],
+  "electric": [
+   "no",
+   "Cassian Andor fights with a blaster, sniper rifle and espionage and wields no lightning, shock prod or electrical weapon in Rogue One and Andor."
+  ],
+  "tech": [
+   "no",
+   "Cassian Andor relies on a blaster, sniper rifle and espionage rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Cassian Andor travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Rogue One and Andor."
+  ],
+  "healing": [
+   "no",
+   "Cassian Andor has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Rogue One and Andor."
+  ],
+  "giants": [
+   "no",
+   "Cassian Andor is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Cassian Andor is male and is referred to as he throughout Rogue One and Andor, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cassian Andor's signature look is a dark blue-brown parka; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cassian Andor is an adult in Rogue One and Andor, not a child or teenager."
+  ]
+ },
+ "starwars:Chewbacca": {
+  "magic": [
+   "no",
+   "Chewbacca fights with a bowcaster and Wookiee strength; he casts no spells and wields no sorcery or enchanted items in the original, prequel and sequel trilogies and Solo."
+  ],
+  "psychic": [
+   "no",
+   "Chewbacca has no telepathy, telekinesis or mind control; his fighting in the original, prequel and sequel trilogies and Solo is a bowcaster and Wookiee strength."
+  ],
+  "aquatic": [
+   "no",
+   "Chewbacca breathes air and has no water breathing, swimming power or water control; he fights on land with a bowcaster and Wookiee strength."
+  ],
+  "fire": [
+   "no",
+   "Chewbacca's weapons in the original, prequel and sequel trilogies and Solo are a bowcaster and Wookiee strength; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Chewbacca's kit of a bowcaster and Wookiee strength freezes or chills, and he has no cold or ice power in the original, prequel and sequel trilogies and Solo."
+  ],
+  "electric": [
+   "no",
+   "Chewbacca fights with a bowcaster and Wookiee strength and wields no lightning, shock prod or electrical weapon in the original, prequel and sequel trilogies and Solo."
+  ],
+  "tech": [
+   "no",
+   "Chewbacca relies on a bowcaster and Wookiee strength rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Chewbacca fights openly with a bowcaster and Wookiee strength; he has no camouflage, disguise or infiltration feat of his own in the original, prequel and sequel trilogies and Solo."
+  ],
+  "teleport": [
+   "no",
+   "Chewbacca travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original, prequel and sequel trilogies and Solo."
+  ],
+  "healing": [
+   "no",
+   "Chewbacca has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the original, prequel and sequel trilogies and Solo."
+  ],
+  "giants": [
+   "no",
+   "Chewbacca is about 2.28 meters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Chewbacca is male and is referred to as he throughout the original, prequel and sequel trilogies and Solo, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Chewbacca's signature look is brown fur and a bandolier; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Chewbacca is an adult in the original, prequel and sequel trilogies and Solo, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Chewbacca is a Wookiee whose strength tears droids' arms off and whose lifespan runs past two hundred years, so he is not ordinary human physiology."
+  ]
+ },
+ "starwars:Chirrut Îmwe": {
+  "flight": [
+   "no",
+   "Chirrut Îmwe fights on the ground with a staff and lightbow; he has no wings, jetpack or flying power and no piloting feat of his own in Rogue One (2016)."
+  ],
+  "magic": [
+   "no",
+   "Chirrut Îmwe fights with a staff and lightbow; he casts no spells and wields no sorcery or enchanted items in Rogue One (2016)."
+  ],
+  "psychic": [
+   "no",
+   "Chirrut senses the Force but casts no telekinesis, telepathy or mind trick; Wookieepedia's article describes his staff fighting and faith, not Force powers."
+  ],
+  "aquatic": [
+   "no",
+   "Chirrut Îmwe breathes air and has no water breathing, swimming power or water control; he fights on land with a staff and lightbow."
+  ],
+  "fire": [
+   "no",
+   "Chirrut Îmwe's weapons in Rogue One (2016) are a staff and lightbow; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Chirrut Îmwe's kit of a staff and lightbow freezes or chills, and he has no cold or ice power in Rogue One (2016)."
+  ],
+  "electric": [
+   "no",
+   "Chirrut Îmwe fights with a staff and lightbow and wields no lightning, shock prod or electrical weapon in Rogue One (2016)."
+  ],
+  "tech": [
+   "no",
+   "Chirrut Îmwe relies on a staff and lightbow rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Chirrut Îmwe fights openly with a staff and lightbow; he has no camouflage, disguise or infiltration feat of his own in Rogue One (2016)."
+  ],
+  "teleport": [
+   "no",
+   "Chirrut Îmwe travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Rogue One (2016)."
+  ],
+  "healing": [
+   "no",
+   "Chirrut Îmwe has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Rogue One (2016)."
+  ],
+  "giants": [
+   "no",
+   "Chirrut Îmwe is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Chirrut Îmwe is male and is referred to as he throughout Rogue One (2016), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Chirrut's Guardian of the Whills robes are dark maroon and black; the design reads as dark robes rather than a red costume."
+  ],
+  "kids": [
+   "no",
+   "Chirrut Îmwe is an adult in Rogue One (2016), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Chirrut is blind yet fights by feel through the Force, walking through blaster fire in Rogue One; his attunement goes beyond ordinary human skill, so he is not a No Powers pick."
+  ]
+ },
+ "starwars:Chopper": {
+  "flight": [
+   "no",
+   "Chopper mans the Ghost's guns and keeps it running while Hera flies it; gunners do not count for Skyborne (owner ruling 2026-11-09), and he has no thrusters."
+  ],
+  "magic": [
+   "no",
+   "Chopper fights with arc welder and grappling arms; it casts no spells and wields no sorcery or enchanted items in Star Wars Rebels and Ahsoka."
+  ],
+  "psychic": [
+   "no",
+   "Chopper has no telepathy, telekinesis or mind control; its fighting in Star Wars Rebels and Ahsoka is arc welder and grappling arms."
+  ],
+  "aquatic": [
+   "no",
+   "Chopper is an astromech droid built for land, decks and corridors, with no swimming system, water breathing or water control in Star Wars Rebels and Ahsoka."
+  ],
+  "fire": [
+   "no",
+   "Chopper's weapons in Star Wars Rebels and Ahsoka are arc welder and grappling arms; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Chopper's kit of arc welder and grappling arms freezes or chills, and it has no cold or ice power in Star Wars Rebels and Ahsoka."
+  ],
+  "electric": [
+   "no",
+   "Chopper fights with arc welder and grappling arms and wields no lightning, shock prod or electrical weapon in Star Wars Rebels and Ahsoka."
+  ],
+  "stealth": [
+   "no",
+   "Chopper fights openly with arc welder and grappling arms; it has no camouflage, disguise or infiltration feat of its own in Star Wars Rebels and Ahsoka."
+  ],
+  "teleport": [
+   "no",
+   "Chopper travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in Star Wars Rebels and Ahsoka."
+  ],
+  "healing": [
+   "no",
+   "Chopper is an astromech droid that others repair; it has no self-repair, regeneration or medical function for healing allies in Star Wars Rebels and Ahsoka."
+  ],
+  "giants": [
+   "no",
+   "Chopper is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Chopper is an astromech droid, a machine referred to as it in Star Wars Rebels and Ahsoka, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "Chopper's signature look is an orange and white droid dome and body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Chopper is an astromech droid, a machine rather than a child or teenage character in Star Wars Rebels and Ahsoka."
+  ],
+  "mortal": [
+   "no",
+   "Chopper is an astromech droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Cobb Vanth": {
+  "magic": [
+   "no",
+   "Cobb Vanth fights with a quick-draw blaster and Boba Fett's old Mandalorian armor; he casts no spells and wields no sorcery or enchanted items in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "Cobb Vanth has no telepathy, telekinesis or mind control; his fighting in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett is a quick-draw blaster and Boba Fett's old Mandalorian armor."
+  ],
+  "aquatic": [
+   "no",
+   "Cobb Vanth breathes air and has no water breathing, swimming power or water control; he fights on land with a quick-draw blaster and Boba Fett's old Mandalorian armor."
+  ],
+  "fire": [
+   "no",
+   "Cobb Vanth's weapons in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett are a quick-draw blaster and Boba Fett's old Mandalorian armor; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Cobb Vanth's kit of a quick-draw blaster and Boba Fett's old Mandalorian armor freezes or chills, and he has no cold or ice power in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Cobb Vanth fights with a quick-draw blaster and Boba Fett's old Mandalorian armor and wields no lightning, shock prod or electrical weapon in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "stealth": [
+   "no",
+   "Cobb Vanth fights openly with a quick-draw blaster and Boba Fett's old Mandalorian armor; he has no camouflage, disguise or infiltration feat of his own in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "Cobb Vanth travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "Cobb Vanth has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett."
+  ],
+  "giants": [
+   "no",
+   "Cobb Vanth is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Cobb Vanth is male and is referred to as he throughout The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cobb Vanth's signature look is green-gray Mandalorian armor over a sand-colored duster; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cobb Vanth is an adult in The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett, not a child or teenager."
+  ]
+ },
+ "starwars:Commander Cody": {
+  "flight": [
+   "no",
+   "Commander Cody fights on the ground with a DC-15 blaster; he has no wings, jetpack or flying power and no piloting feat of his own in Revenge of the Sith and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Commander Cody fights with a DC-15 blaster; he casts no spells and wields no sorcery or enchanted items in Revenge of the Sith and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Commander Cody has no telepathy, telekinesis or mind control; his fighting in Revenge of the Sith and The Clone Wars is a DC-15 blaster."
+  ],
+  "aquatic": [
+   "no",
+   "Commander Cody breathes air and has no water breathing, swimming power or water control; he fights on land with a DC-15 blaster."
+  ],
+  "fire": [
+   "no",
+   "Commander Cody's weapons in Revenge of the Sith and The Clone Wars are a DC-15 blaster; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Commander Cody's kit of a DC-15 blaster freezes or chills, and he has no cold or ice power in Revenge of the Sith and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Commander Cody fights with a DC-15 blaster and wields no lightning, shock prod or electrical weapon in Revenge of the Sith and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Commander Cody relies on a DC-15 blaster rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Commander Cody fights openly with a DC-15 blaster; he has no camouflage, disguise or infiltration feat of his own in Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Commander Cody travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Commander Cody has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Commander Cody is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Commander Cody is male and is referred to as he throughout Revenge of the Sith and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Commander Cody's signature look is white armor with orange 212th markings; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Commander Cody is an adult in Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ]
+ },
+ "starwars:Count Dooku": {
+  "magic": [
+   "no",
+   "Count Dooku draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Count Dooku breathes air and has no water breathing, swimming power or water control; he fights on land with Form II lightsaber dueling and the Force."
+  ],
+  "fire": [
+   "no",
+   "Count Dooku's weapons in Attack of the Clones, Revenge of the Sith and The Clone Wars are Form II lightsaber dueling and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Count Dooku's kit of Form II lightsaber dueling and the Force freezes or chills, and he has no cold or ice power in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Count Dooku relies on Form II lightsaber dueling and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Count Dooku fights openly with Form II lightsaber dueling and the Force; he has no camouflage, disguise or infiltration feat of his own in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Count Dooku travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Count Dooku has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Count Dooku is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Count Dooku is male and is referred to as he throughout Attack of the Clones, Revenge of the Sith and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Count Dooku's signature look is a dark brown and black cape over a black suit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Count Dooku is an adult in Attack of the Clones, Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Count Dooku is a Force user (flight, psychic, electric in this game), with powers beyond any ordinary person in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ]
+ },
+ "starwars:Crosshair": {
+  "flight": [
+   "no",
+   "Crosshair fights on the ground with a precision sniper rifle; he has no wings, jetpack or flying power and no piloting feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "magic": [
+   "no",
+   "Crosshair fights with a precision sniper rifle; he casts no spells and wields no sorcery or enchanted items in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Crosshair has no telepathy, telekinesis or mind control; his fighting in The Clone Wars season 7 and The Bad Batch is a precision sniper rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Crosshair breathes air and has no water breathing, swimming power or water control; he fights on land with a precision sniper rifle."
+  ],
+  "fire": [
+   "no",
+   "Crosshair's weapons in The Clone Wars season 7 and The Bad Batch are a precision sniper rifle; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Crosshair's kit of a precision sniper rifle freezes or chills, and he has no cold or ice power in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Crosshair fights with a precision sniper rifle and wields no lightning, shock prod or electrical weapon in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "tech": [
+   "no",
+   "Crosshair relies on a precision sniper rifle rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Crosshair fights openly with a precision sniper rifle; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "teleport": [
+   "no",
+   "Crosshair travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Crosshair has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Crosshair is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Crosshair is male and is referred to as he throughout The Clone Wars season 7 and The Bad Batch, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Crosshair's signature look is white and black armor with a tattoo over his eye; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Crosshair is an adult in The Clone Wars season 7 and The Bad Batch, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Crosshair is a Clone Force 99 clone whose deliberate mutation gives him extraordinary eyesight and aim, so he is not ordinary human physiology."
   ]
  },
  "starwars:Darth Bane": {
@@ -16471,6 +21559,56 @@ const notes={
   "mortal": [
    "no",
    "He is a Force-using Sith Lord with lightning, waves and orbalisk armor."
+  ]
+ },
+ "starwars:Darth Maul": {
+  "magic": [
+   "no",
+   "Darth Maul draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Darth Maul breathes air and has no water breathing, swimming power or water control; he fights on land with a double-bladed lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Darth Maul's weapons in The Phantom Menace, The Clone Wars, Rebels and Solo are a double-bladed lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Darth Maul's kit of a double-bladed lightsaber and the Force freezes or chills, and he has no cold or ice power in The Phantom Menace, The Clone Wars, Rebels and Solo."
+  ],
+  "electric": [
+   "no",
+   "Darth Maul uses no Force lightning and carries no electrical weapon; his attacks in The Phantom Menace, The Clone Wars, Rebels and Solo are a double-bladed lightsaber and the Force."
+  ],
+  "stealth": [
+   "no",
+   "Darth Maul fights openly with a double-bladed lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in The Phantom Menace, The Clone Wars, Rebels and Solo."
+  ],
+  "teleport": [
+   "no",
+   "Darth Maul travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Phantom Menace, The Clone Wars, Rebels and Solo."
+  ],
+  "healing": [
+   "no",
+   "Darth Maul has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in The Phantom Menace, The Clone Wars, Rebels and Solo."
+  ],
+  "giants": [
+   "no",
+   "Darth Maul is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Darth Maul is male and is referred to as he throughout The Phantom Menace, The Clone Wars, Rebels and Solo, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Darth Maul is an adult in The Phantom Menace, The Clone Wars, Rebels and Solo, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Darth Maul is a Force user (flight, psychic, tech in this game), with powers beyond any ordinary person in The Phantom Menace, The Clone Wars, Rebels and Solo."
   ]
  },
  "starwars:Darth Nihilus": {
@@ -16635,6 +21773,578 @@ const notes={
    "He is one of the most powerful Force users, with healing, drain and lightning."
   ]
  },
+ "starwars:Darth Vader": {
+  "magic": [
+   "no",
+   "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force."
+  ],
+  "fire": [
+   "no",
+   "Darth Vader's weapons in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Darth Vader's kit of a lightsaber and the dark side of the Force freezes or chills, and he has no cold or ice power in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi."
+  ],
+  "electric": [
+   "no",
+   "Darth Vader uses no Force lightning and carries no electrical weapon; his attacks in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force."
+  ],
+  "stealth": [
+   "no",
+   "Darth Vader fights openly with a lightsaber and the dark side of the Force; he has no camouflage, disguise or infiltration feat of his own in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi."
+  ],
+  "teleport": [
+   "no",
+   "Darth Vader travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi."
+  ],
+  "healing": [
+   "no",
+   "Darth Vader has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi."
+  ],
+  "giants": [
+   "no",
+   "Darth Vader is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Darth Vader is male and is referred to as he throughout the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Darth Vader's signature look is black armor, helmet and cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Darth Vader is an adult in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Darth Vader is a Force user (flight, psychic, tech in this game), with powers beyond any ordinary person in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi."
+  ]
+ },
+ "starwars:Darth Vader|Vader of Mustafar (Fully Restored)": {
+  "magic": [
+   "no",
+   "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "aquatic": [
+   "no",
+   "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "fire": [
+   "no",
+   "Darth Vader's weapons in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force; he carries no flamethrower and commands no fire; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Darth Vader's kit of a lightsaber and the dark side of the Force freezes or chills, and he has no cold or ice power in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "electric": [
+   "no",
+   "Darth Vader uses no Force lightning and carries no electrical weapon; his attacks in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "stealth": [
+   "no",
+   "Darth Vader fights openly with a lightsaber and the dark side of the Force; he has no camouflage, disguise or infiltration feat of his own in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "teleport": [
+   "no",
+   "Darth Vader travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "healing": [
+   "no",
+   "Darth Vader has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "giants": [
+   "no",
+   "Darth Vader is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "women": [
+   "no",
+   "Darth Vader is male and is referred to as he throughout the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi, so the women challenge does not apply; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "red": [
+   "no",
+   "Vader of Mustafar (Fully Restored)'s look is black armor, helmet and cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Darth Vader is an adult in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi, not a child or teenager; the same holds for Vader of Mustafar (Fully Restored)."
+  ],
+  "mortal": [
+   "no",
+   "Darth Vader is a Force user (flight, psychic, tech in this game), with powers beyond any ordinary person in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
+  ]
+ },
+ "starwars:Death Trooper": {
+  "flight": [
+   "no",
+   "Death Trooper fights on the ground with an E-11D blaster and heavy weapons; he has no wings, jetpack or flying power and no piloting feat of his own in Rogue One and Rebels."
+  ],
+  "magic": [
+   "no",
+   "Death Trooper fights with an E-11D blaster and heavy weapons; he casts no spells and wields no sorcery or enchanted items in Rogue One and Rebels."
+  ],
+  "psychic": [
+   "no",
+   "Death Trooper has no telepathy, telekinesis or mind control; his fighting in Rogue One and Rebels is an E-11D blaster and heavy weapons."
+  ],
+  "aquatic": [
+   "no",
+   "Death Trooper breathes air and has no water breathing, swimming power or water control; he fights on land with an E-11D blaster and heavy weapons."
+  ],
+  "fire": [
+   "no",
+   "Death Trooper's weapons in Rogue One and Rebels are an E-11D blaster and heavy weapons; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Death Trooper's kit of an E-11D blaster and heavy weapons freezes or chills, and he has no cold or ice power in Rogue One and Rebels."
+  ],
+  "electric": [
+   "no",
+   "Death Trooper fights with an E-11D blaster and heavy weapons and wields no lightning, shock prod or electrical weapon in Rogue One and Rebels."
+  ],
+  "stealth": [
+   "no",
+   "Death Trooper fights openly with an E-11D blaster and heavy weapons; he has no camouflage, disguise or infiltration feat of his own in Rogue One and Rebels."
+  ],
+  "teleport": [
+   "no",
+   "Death Trooper travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Rogue One and Rebels."
+  ],
+  "healing": [
+   "no",
+   "Death Trooper has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Rogue One and Rebels."
+  ],
+  "giants": [
+   "no",
+   "Death Trooper is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "The Death Trooper entry is the black-armored Imperial special forces soldier of Rogue One, a generic squad of male troopers rather than a woman."
+  ],
+  "red": [
+   "no",
+   "Death Trooper's signature look is black armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Death Trooper is an adult in Rogue One and Rebels, not a child or teenager."
+  ]
+ },
+ "starwars:Director Krennic": {
+  "flight": [
+   "no",
+   "Director Krennic fights on the ground with a blaster pistol and a death trooper escort; he has no wings, jetpack or flying power and no piloting feat of his own in Rogue One (2016)."
+  ],
+  "magic": [
+   "no",
+   "Director Krennic fights with a blaster pistol and a death trooper escort; he casts no spells and wields no sorcery or enchanted items in Rogue One (2016)."
+  ],
+  "psychic": [
+   "no",
+   "Director Krennic has no telepathy, telekinesis or mind control; his fighting in Rogue One (2016) is a blaster pistol and a death trooper escort."
+  ],
+  "aquatic": [
+   "no",
+   "Director Krennic breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster pistol and a death trooper escort."
+  ],
+  "fire": [
+   "no",
+   "Director Krennic's weapons in Rogue One (2016) are a blaster pistol and a death trooper escort; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Director Krennic's kit of a blaster pistol and a death trooper escort freezes or chills, and he has no cold or ice power in Rogue One (2016)."
+  ],
+  "electric": [
+   "no",
+   "Director Krennic fights with a blaster pistol and a death trooper escort and wields no lightning, shock prod or electrical weapon in Rogue One (2016)."
+  ],
+  "tech": [
+   "no",
+   "Director Krennic relies on a blaster pistol and a death trooper escort rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Director Krennic fights openly with a blaster pistol and a death trooper escort; he has no camouflage, disguise or infiltration feat of his own in Rogue One (2016)."
+  ],
+  "teleport": [
+   "no",
+   "Director Krennic travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Rogue One (2016)."
+  ],
+  "healing": [
+   "no",
+   "Director Krennic has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Rogue One (2016)."
+  ],
+  "giants": [
+   "no",
+   "Director Krennic is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Director Krennic is male and is referred to as he throughout Rogue One (2016), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Director Krennic's signature look is a white Imperial uniform and cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Director Krennic is an adult in Rogue One (2016), not a child or teenager."
+  ]
+ },
+ "starwars:Droideka": {
+  "flight": [
+   "no",
+   "Droideka fights on the ground with twin blasters and a deflector shield; it has no wings, jetpack or flying power and no piloting feat of its own in The Phantom Menace and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Droideka fights with twin blasters and a deflector shield; it casts no spells and wields no sorcery or enchanted items in The Phantom Menace and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Droideka has no telepathy, telekinesis or mind control; its fighting in The Phantom Menace and The Clone Wars is twin blasters and a deflector shield."
+  ],
+  "aquatic": [
+   "no",
+   "Droideka is a destroyer droid built for land, decks and corridors, with no swimming system, water breathing or water control in The Phantom Menace and The Clone Wars."
+  ],
+  "fire": [
+   "no",
+   "Droideka's weapons in The Phantom Menace and The Clone Wars are twin blasters and a deflector shield; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Droideka's kit of twin blasters and a deflector shield freezes or chills, and it has no cold or ice power in The Phantom Menace and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Droideka fights with twin blasters and a deflector shield and wields no lightning, shock prod or electrical weapon in The Phantom Menace and The Clone Wars."
+  ],
+  "stealth": [
+   "no",
+   "Droideka fights openly with twin blasters and a deflector shield; it has no camouflage, disguise or infiltration feat of its own in The Phantom Menace and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Droideka travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in The Phantom Menace and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Droideka is a destroyer droid that others repair; it has no self-repair, regeneration or medical function for healing allies in The Phantom Menace and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Droideka is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Droideka is a destroyer droid, a machine referred to as it in The Phantom Menace and The Clone Wars, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "Droideka's signature look is bronze-brown armored droid bodies; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Droideka is a destroyer droid, a machine rather than a child or teenage character in The Phantom Menace and The Clone Wars."
+  ],
+  "mortal": [
+   "no",
+   "Droideka is a destroyer droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Dryden Vos": {
+  "flight": [
+   "no",
+   "Dryden Vos fights on the ground with kinetite blades; he has no wings, jetpack or flying power and no piloting feat of his own in Solo: A Star Wars Story (2018)."
+  ],
+  "magic": [
+   "no",
+   "Dryden Vos fights with kinetite blades; he casts no spells and wields no sorcery or enchanted items in Solo: A Star Wars Story (2018)."
+  ],
+  "psychic": [
+   "no",
+   "Dryden Vos has no telepathy, telekinesis or mind control; his fighting in Solo: A Star Wars Story (2018) is kinetite blades."
+  ],
+  "aquatic": [
+   "no",
+   "Dryden Vos breathes air and has no water breathing, swimming power or water control; he fights on land with kinetite blades."
+  ],
+  "fire": [
+   "no",
+   "Dryden Vos's weapons in Solo: A Star Wars Story (2018) are kinetite blades; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Dryden Vos's kit of kinetite blades freezes or chills, and he has no cold or ice power in Solo: A Star Wars Story (2018)."
+  ],
+  "electric": [
+   "no",
+   "Dryden Vos fights with kinetite blades and wields no lightning, shock prod or electrical weapon in Solo: A Star Wars Story (2018)."
+  ],
+  "tech": [
+   "no",
+   "Dryden Vos relies on kinetite blades rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Dryden Vos fights openly with kinetite blades; he has no camouflage, disguise or infiltration feat of his own in Solo: A Star Wars Story (2018)."
+  ],
+  "teleport": [
+   "no",
+   "Dryden Vos travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Solo: A Star Wars Story (2018)."
+  ],
+  "healing": [
+   "no",
+   "Dryden Vos has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Solo: A Star Wars Story (2018)."
+  ],
+  "giants": [
+   "no",
+   "Dryden Vos is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Dryden Vos is male and is referred to as he throughout Solo: A Star Wars Story (2018), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His facial scars flush red with anger, but his look is a dark gray suit and pale skin, so red marks him rather than dominating the design."
+  ],
+  "kids": [
+   "no",
+   "Dryden Vos is an adult in Solo: A Star Wars Story (2018), not a child or teenager."
+  ]
+ },
+ "starwars:Emperor Palpatine": {
+  "flight": [
+   "no",
+   "Emperor Palpatine fights on the ground with Force lightning, telekinesis and a lightsaber; he has no wings, jetpack or flying power and no piloting feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ],
+  "magic": [
+   "no",
+   "Emperor Palpatine draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Emperor Palpatine breathes air and has no water breathing, swimming power or water control; he fights on land with Force lightning, telekinesis and a lightsaber."
+  ],
+  "fire": [
+   "no",
+   "Emperor Palpatine's weapons in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker are Force lightning, telekinesis and a lightsaber; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Emperor Palpatine's kit of Force lightning, telekinesis and a lightsaber freezes or chills, and he has no cold or ice power in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ],
+  "tech": [
+   "no",
+   "Emperor Palpatine relies on Force lightning, telekinesis and a lightsaber rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Emperor Palpatine fights openly with Force lightning, telekinesis and a lightsaber; he has no camouflage, disguise or infiltration feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ],
+  "teleport": [
+   "no",
+   "Emperor Palpatine travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ],
+  "healing": [
+   "no",
+   "Emperor Palpatine has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ],
+  "giants": [
+   "no",
+   "Emperor Palpatine is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Emperor Palpatine is male and is referred to as he throughout the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Emperor Palpatine's signature look is a black hooded robe and pale scarred face; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Emperor Palpatine is an adult in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Emperor Palpatine is a Force user (psychic, electric in this game), with powers beyond any ordinary person in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker."
+  ]
+ },
+ "starwars:Emperor Palpatine|Clone Emperor Palpatine": {
+  "flight": [
+   "no",
+   "Emperor Palpatine fights on the ground with Force lightning, telekinesis and a lightsaber; he has no wings, jetpack or flying power and no piloting feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ],
+  "magic": [
+   "no",
+   "Emperor Palpatine draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Clone Emperor Palpatine."
+  ],
+  "aquatic": [
+   "no",
+   "Emperor Palpatine breathes air and has no water breathing, swimming power or water control; he fights on land with Force lightning, telekinesis and a lightsaber; the same holds for Clone Emperor Palpatine."
+  ],
+  "fire": [
+   "no",
+   "Emperor Palpatine's weapons in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker are Force lightning, telekinesis and a lightsaber; he carries no flamethrower and commands no fire; the same holds for Clone Emperor Palpatine."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Emperor Palpatine's kit of Force lightning, telekinesis and a lightsaber freezes or chills, and he has no cold or ice power in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ],
+  "tech": [
+   "no",
+   "Emperor Palpatine relies on Force lightning, telekinesis and a lightsaber rather than powered armor, robotics, cybernetics or gadgets of his own; the same holds for Clone Emperor Palpatine."
+  ],
+  "stealth": [
+   "no",
+   "Emperor Palpatine fights openly with Force lightning, telekinesis and a lightsaber; he has no camouflage, disguise or infiltration feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ],
+  "teleport": [
+   "no",
+   "Emperor Palpatine travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ],
+  "healing": [
+   "no",
+   "Emperor Palpatine has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ],
+  "giants": [
+   "no",
+   "Emperor Palpatine is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Clone Emperor Palpatine."
+  ],
+  "women": [
+   "no",
+   "Emperor Palpatine is male and is referred to as he throughout the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, so the women challenge does not apply; the same holds for Clone Emperor Palpatine."
+  ],
+  "red": [
+   "no",
+   "Clone Emperor Palpatine's look is a black hooded robe on a young clone body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Emperor Palpatine is an adult in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, not a child or teenager; the same holds for Clone Emperor Palpatine."
+  ],
+  "mortal": [
+   "no",
+   "Emperor Palpatine is a Force user (psychic, electric in this game), with powers beyond any ordinary person in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Clone Emperor Palpatine."
+  ]
+ },
+ "starwars:Emperor Palpatine|Sith Eternal Palpatine": {
+  "flight": [
+   "no",
+   "Emperor Palpatine fights on the ground with Force lightning, telekinesis and a lightsaber; he has no wings, jetpack or flying power and no piloting feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Sith Eternal Palpatine."
+  ],
+  "magic": [
+   "no",
+   "Emperor Palpatine draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Sith Eternal Palpatine."
+  ],
+  "aquatic": [
+   "no",
+   "Emperor Palpatine breathes air and has no water breathing, swimming power or water control; he fights on land with Force lightning, telekinesis and a lightsaber; the same holds for Sith Eternal Palpatine."
+  ],
+  "fire": [
+   "no",
+   "Emperor Palpatine's weapons in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker are Force lightning, telekinesis and a lightsaber; he carries no flamethrower and commands no fire; the same holds for Sith Eternal Palpatine."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Emperor Palpatine's kit of Force lightning, telekinesis and a lightsaber freezes or chills, and he has no cold or ice power in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Sith Eternal Palpatine."
+  ],
+  "tech": [
+   "no",
+   "Emperor Palpatine relies on Force lightning, telekinesis and a lightsaber rather than powered armor, robotics, cybernetics or gadgets of his own; the same holds for Sith Eternal Palpatine."
+  ],
+  "stealth": [
+   "no",
+   "Emperor Palpatine fights openly with Force lightning, telekinesis and a lightsaber; he has no camouflage, disguise or infiltration feat of his own in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Sith Eternal Palpatine."
+  ],
+  "teleport": [
+   "no",
+   "Emperor Palpatine travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Sith Eternal Palpatine."
+  ],
+  "giants": [
+   "no",
+   "Emperor Palpatine is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Sith Eternal Palpatine."
+  ],
+  "women": [
+   "no",
+   "Emperor Palpatine is male and is referred to as he throughout the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, so the women challenge does not apply; the same holds for Sith Eternal Palpatine."
+  ],
+  "red": [
+   "no",
+   "Sith Eternal Palpatine's look is a black robe over a withered gray body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Emperor Palpatine is an adult in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker, not a child or teenager; the same holds for Sith Eternal Palpatine."
+  ],
+  "mortal": [
+   "no",
+   "Emperor Palpatine is a Force user (psychic, electric, healing in this game), with powers beyond any ordinary person in the original and prequel trilogies, The Clone Wars and The Rise of Skywalker; the same holds for Sith Eternal Palpatine."
+  ]
+ },
+ "starwars:Enfys Nest": {
+  "magic": [
+   "no",
+   "Enfys Nest fights with an electroripper staff and a swoop bike; she casts no spells and wields no sorcery or enchanted items in Solo (2018)."
+  ],
+  "psychic": [
+   "no",
+   "Enfys Nest has no telepathy, telekinesis or mind control; her fighting in Solo (2018) is an electroripper staff and a swoop bike."
+  ],
+  "aquatic": [
+   "no",
+   "Enfys Nest breathes air and has no water breathing, swimming power or water control; she fights on land with an electroripper staff and a swoop bike."
+  ],
+  "fire": [
+   "no",
+   "Enfys Nest's weapons in Solo (2018) are an electroripper staff and a swoop bike; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Enfys Nest's kit of an electroripper staff and a swoop bike freezes or chills, and she has no cold or ice power in Solo (2018)."
+  ],
+  "tech": [
+   "no",
+   "Enfys Nest relies on an electroripper staff and a swoop bike rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Enfys Nest fights openly with an electroripper staff and a swoop bike; she has no camouflage, disguise or infiltration feat of her own in Solo (2018)."
+  ],
+  "teleport": [
+   "no",
+   "Enfys Nest travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Solo (2018)."
+  ],
+  "healing": [
+   "no",
+   "Enfys Nest has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Solo (2018)."
+  ],
+  "giants": [
+   "no",
+   "Enfys Nest is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Enfys Nest's signature look is a masked helmet and tribal armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Enfys Nest is an adult in Solo (2018), not a child or teenager."
+  ]
+ },
  "starwars:Exar Kun": {
   "flight": [
    "no",
@@ -16689,6 +22399,3066 @@ const notes={
    "He wields Sith sorcery, mind control and alchemy and survives as a spirit."
   ]
  },
+ "starwars:Ezra Bridger": {
+  "magic": [
+   "no",
+   "Ezra Bridger draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Ezra Bridger breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster-lightsaber hybrid and the Force."
+  ],
+  "fire": [
+   "no",
+   "Ezra Bridger's weapons in Star Wars Rebels (2014-2018) and Ahsoka (2023) are a blaster-lightsaber hybrid and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Ezra Bridger's kit of a blaster-lightsaber hybrid and the Force freezes or chills, and he has no cold or ice power in Star Wars Rebels (2014-2018) and Ahsoka (2023)."
+  ],
+  "electric": [
+   "no",
+   "Ezra Bridger uses no Force lightning and carries no electrical weapon; his attacks in Star Wars Rebels (2014-2018) and Ahsoka (2023) are a blaster-lightsaber hybrid and the Force."
+  ],
+  "tech": [
+   "no",
+   "Ezra Bridger relies on a blaster-lightsaber hybrid and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "healing": [
+   "no",
+   "Ezra Bridger has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Star Wars Rebels (2014-2018) and Ahsoka (2023)."
+  ],
+  "giants": [
+   "no",
+   "Ezra Bridger is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Ezra Bridger is male and is referred to as he throughout Star Wars Rebels (2014-2018) and Ahsoka (2023), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ezra Bridger's signature look is an orange jacket and blue hair; red is not the dominant color of the design."
+  ],
+  "mortal": [
+   "no",
+   "Ezra Bridger is a Force user (flight, psychic, stealth, teleport in this game), with powers beyond any ordinary person in Star Wars Rebels (2014-2018) and Ahsoka (2023)."
+  ]
+ },
+ "starwars:Fennec Shand": {
+  "flight": [
+   "no",
+   "Fennec Shand fights on the ground with a long-range sniper rifle and assassin training; she has no wings, jetpack or flying power and no piloting feat of her own in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "magic": [
+   "no",
+   "Fennec Shand fights with a long-range sniper rifle and assassin training; she casts no spells and wields no sorcery or enchanted items in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Fennec Shand has no telepathy, telekinesis or mind control; her fighting in The Mandalorian, The Book of Boba Fett and The Bad Batch is a long-range sniper rifle and assassin training."
+  ],
+  "aquatic": [
+   "no",
+   "Fennec Shand breathes air and has no water breathing, swimming power or water control; she fights on land with a long-range sniper rifle and assassin training."
+  ],
+  "fire": [
+   "no",
+   "Fennec Shand's weapons in The Mandalorian, The Book of Boba Fett and The Bad Batch are a long-range sniper rifle and assassin training; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Fennec Shand's kit of a long-range sniper rifle and assassin training freezes or chills, and she has no cold or ice power in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Fennec Shand fights with a long-range sniper rifle and assassin training and wields no lightning, shock prod or electrical weapon in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "tech": [
+   "no",
+   "Fennec's lower abdomen was rebuilt with cybernetics to save her life (The Book of Boba Fett), but she is not shown fighting with them; she relies on her rifle and training."
+  ],
+  "teleport": [
+   "no",
+   "Fennec Shand travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Fennec Shand has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Mandalorian, The Book of Boba Fett and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Fennec Shand is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Fennec Shand's signature look is black and gray bodysuit and helmet; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Fennec Shand is an adult in The Mandalorian, The Book of Boba Fett and The Bad Batch, not a child or teenager."
+  ]
+ },
+ "starwars:Finn": {
+  "flight": [
+   "no",
+   "Finn only mans a TIE's guns in The Force Awakens, and gunners do not count for Skyborne (owner ruling 2026-11-09); on Crait his ski speeder skims the salt flats on a monoski."
+  ],
+  "magic": [
+   "no",
+   "Finn fights with blasters, a lightsaber and stormtrooper training; he casts no spells and wields no sorcery or enchanted items in the sequel trilogy (2015-2019)."
+  ],
+  "psychic": [
+   "no",
+   "Finn has no telepathy, telekinesis or mind control; his fighting in the sequel trilogy (2015-2019) is blasters, a lightsaber and stormtrooper training."
+  ],
+  "aquatic": [
+   "no",
+   "Finn breathes air and has no water breathing, swimming power or water control; he fights on land with blasters, a lightsaber and stormtrooper training."
+  ],
+  "fire": [
+   "no",
+   "Finn's weapons in the sequel trilogy (2015-2019) are blasters, a lightsaber and stormtrooper training; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Finn's kit of blasters, a lightsaber and stormtrooper training freezes or chills, and he has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "Finn fights with blasters, a lightsaber and stormtrooper training and wields no lightning, shock prod or electrical weapon in the sequel trilogy (2015-2019)."
+  ],
+  "tech": [
+   "no",
+   "Finn relies on blasters, a lightsaber and stormtrooper training rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Finn travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "healing": [
+   "no",
+   "Finn has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "Finn is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Finn is male and is referred to as he throughout the sequel trilogy (2015-2019), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Finn's signature look is a brown jacket and later a dark vest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Finn is an adult in the sequel trilogy (2015-2019), not a child or teenager."
+  ]
+ },
+ "starwars:General Grievous": {
+  "magic": [
+   "no",
+   "General Grievous fights with four arms, stolen lightsabers and a cyborg body; he casts no spells and wields no sorcery or enchanted items in Revenge of the Sith and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "General Grievous has no telepathy, telekinesis or mind control; his fighting in Revenge of the Sith and The Clone Wars is four arms, stolen lightsabers and a cyborg body."
+  ],
+  "aquatic": [
+   "no",
+   "General Grievous breathes air and has no water breathing, swimming power or water control; he fights on land with four arms, stolen lightsabers and a cyborg body."
+  ],
+  "fire": [
+   "no",
+   "General Grievous's weapons in Revenge of the Sith and The Clone Wars are four arms, stolen lightsabers and a cyborg body; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in General Grievous's kit of four arms, stolen lightsabers and a cyborg body freezes or chills, and he has no cold or ice power in Revenge of the Sith and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "General Grievous fights with four arms, stolen lightsabers and a cyborg body and wields no lightning, shock prod or electrical weapon in Revenge of the Sith and The Clone Wars."
+  ],
+  "stealth": [
+   "no",
+   "General Grievous fights openly with four arms, stolen lightsabers and a cyborg body; he has no camouflage, disguise or infiltration feat of his own in Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "General Grievous travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "General Grievous has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "General Grievous is about 2.16 meters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "General Grievous is male and is referred to as he throughout Revenge of the Sith and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "General Grievous's signature look is bone-white armor plating; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "General Grievous is an adult in Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Grievous is a cyborg whose duranium body and four mechanical arms give him strength and speed beyond any human, so he is not a No Powers pick."
+  ]
+ },
+ "starwars:General Hux": {
+  "flight": [
+   "no",
+   "General Hux fights on the ground with a blaster and First Order command; he has no wings, jetpack or flying power and no piloting feat of his own in the sequel trilogy (2015-2019)."
+  ],
+  "magic": [
+   "no",
+   "General Hux fights with a blaster and First Order command; he casts no spells and wields no sorcery or enchanted items in the sequel trilogy (2015-2019)."
+  ],
+  "psychic": [
+   "no",
+   "General Hux has no telepathy, telekinesis or mind control; his fighting in the sequel trilogy (2015-2019) is a blaster and First Order command."
+  ],
+  "aquatic": [
+   "no",
+   "General Hux breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster and First Order command."
+  ],
+  "fire": [
+   "no",
+   "General Hux's weapons in the sequel trilogy (2015-2019) are a blaster and First Order command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in General Hux's kit of a blaster and First Order command freezes or chills, and he has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "General Hux fights with a blaster and First Order command and wields no lightning, shock prod or electrical weapon in the sequel trilogy (2015-2019)."
+  ],
+  "tech": [
+   "no",
+   "General Hux relies on a blaster and First Order command rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "General Hux fights openly with a blaster and First Order command; he has no camouflage, disguise or infiltration feat of his own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "General Hux travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "healing": [
+   "no",
+   "General Hux has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "General Hux is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "General Hux is male and is referred to as he throughout the sequel trilogy (2015-2019), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "General Hux's signature look is a black First Order uniform with red hair; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "General Hux is an adult in the sequel trilogy (2015-2019), not a child or teenager."
+  ]
+ },
+ "starwars:Gonk Droid": {
+  "flight": [
+   "no",
+   "Gonk Droid fights on the ground with a portable generator; it has no wings, jetpack or flying power and no piloting feat of its own in the original trilogy and later series."
+  ],
+  "magic": [
+   "no",
+   "Gonk Droid fights with a portable generator; it casts no spells and wields no sorcery or enchanted items in the original trilogy and later series."
+  ],
+  "psychic": [
+   "no",
+   "Gonk Droid has no telepathy, telekinesis or mind control; its fighting in the original trilogy and later series is a portable generator."
+  ],
+  "aquatic": [
+   "no",
+   "Gonk Droid is a GNK power droid built for land, decks and corridors, with no swimming system, water breathing or water control in the original trilogy and later series."
+  ],
+  "fire": [
+   "no",
+   "Gonk Droid's weapons in the original trilogy and later series are a portable generator; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Gonk Droid's kit of a portable generator freezes or chills, and it has no cold or ice power in the original trilogy and later series."
+  ],
+  "electric": [
+   "no",
+   "Gonk Droid fights with a portable generator and wields no lightning, shock prod or electrical weapon in the original trilogy and later series."
+  ],
+  "stealth": [
+   "no",
+   "Gonk Droid fights openly with a portable generator; it has no camouflage, disguise or infiltration feat of its own in the original trilogy and later series."
+  ],
+  "teleport": [
+   "no",
+   "Gonk Droid travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in the original trilogy and later series."
+  ],
+  "healing": [
+   "no",
+   "Gonk Droid is a GNK power droid that others repair; it has no self-repair, regeneration or medical function for healing allies in the original trilogy and later series."
+  ],
+  "giants": [
+   "no",
+   "Gonk Droid is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Gonk Droid is a GNK power droid, a machine referred to as it in the original trilogy and later series, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "Gonk Droid's signature look is a gray boxy body on two legs; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Gonk Droid is a GNK power droid, a machine rather than a child or teenage character in the original trilogy and later series."
+  ],
+  "mortal": [
+   "no",
+   "Gonk Droid is a GNK power droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Grand Admiral Thrawn": {
+  "flight": [
+   "no",
+   "Grand Admiral Thrawn fights on the ground with tactical genius and fleet command; he has no wings, jetpack or flying power and no piloting feat of his own in Star Wars Rebels and Ahsoka."
+  ],
+  "magic": [
+   "no",
+   "Grand Admiral Thrawn fights with tactical genius and fleet command; he casts no spells and wields no sorcery or enchanted items in Star Wars Rebels and Ahsoka."
+  ],
+  "psychic": [
+   "no",
+   "Grand Admiral Thrawn has no telepathy, telekinesis or mind control; his fighting in Star Wars Rebels and Ahsoka is tactical genius and fleet command."
+  ],
+  "aquatic": [
+   "no",
+   "Grand Admiral Thrawn breathes air and has no water breathing, swimming power or water control; he fights on land with tactical genius and fleet command."
+  ],
+  "fire": [
+   "no",
+   "Grand Admiral Thrawn's weapons in Star Wars Rebels and Ahsoka are tactical genius and fleet command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Grand Admiral Thrawn's kit of tactical genius and fleet command freezes or chills, and he has no cold or ice power in Star Wars Rebels and Ahsoka."
+  ],
+  "electric": [
+   "no",
+   "Grand Admiral Thrawn fights with tactical genius and fleet command and wields no lightning, shock prod or electrical weapon in Star Wars Rebels and Ahsoka."
+  ],
+  "tech": [
+   "no",
+   "Grand Admiral Thrawn relies on tactical genius and fleet command rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Grand Admiral Thrawn fights openly with tactical genius and fleet command; he has no camouflage, disguise or infiltration feat of his own in Star Wars Rebels and Ahsoka."
+  ],
+  "teleport": [
+   "no",
+   "Grand Admiral Thrawn travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Star Wars Rebels and Ahsoka."
+  ],
+  "healing": [
+   "no",
+   "Grand Admiral Thrawn has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Star Wars Rebels and Ahsoka."
+  ],
+  "giants": [
+   "no",
+   "Grand Admiral Thrawn is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Grand Admiral Thrawn is male and is referred to as he throughout Star Wars Rebels and Ahsoka, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grand Admiral Thrawn's signature look is blue Chiss skin with a white grand admiral uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Grand Admiral Thrawn is an adult in Star Wars Rebels and Ahsoka, not a child or teenager."
+  ]
+ },
+ "starwars:Grand Inquisitor": {
+  "magic": [
+   "no",
+   "Grand Inquisitor draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Grand Inquisitor breathes air and has no water breathing, swimming power or water control; he fights on land with a spinning double-bladed lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Grand Inquisitor's weapons in Star Wars Rebels and Obi-Wan Kenobi are a spinning double-bladed lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Grand Inquisitor's kit of a spinning double-bladed lightsaber and the Force freezes or chills, and he has no cold or ice power in Star Wars Rebels and Obi-Wan Kenobi."
+  ],
+  "electric": [
+   "no",
+   "Grand Inquisitor uses no Force lightning and carries no electrical weapon; his attacks in Star Wars Rebels and Obi-Wan Kenobi are a spinning double-bladed lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Grand Inquisitor relies on a spinning double-bladed lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Grand Inquisitor fights openly with a spinning double-bladed lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in Star Wars Rebels and Obi-Wan Kenobi."
+  ],
+  "teleport": [
+   "no",
+   "Grand Inquisitor travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Star Wars Rebels and Obi-Wan Kenobi."
+  ],
+  "healing": [
+   "no",
+   "Grand Inquisitor has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Star Wars Rebels and Obi-Wan Kenobi."
+  ],
+  "giants": [
+   "no",
+   "Grand Inquisitor is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Grand Inquisitor is male and is referred to as he throughout Star Wars Rebels and Obi-Wan Kenobi, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grand Inquisitor's signature look is gray Pau'an skin and black Inquisitorius armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Grand Inquisitor is an adult in Star Wars Rebels and Obi-Wan Kenobi, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Grand Inquisitor is a Force user (flight, psychic in this game), with powers beyond any ordinary person in Star Wars Rebels and Obi-Wan Kenobi."
+  ]
+ },
+ "starwars:Grand Moff Tarkin": {
+  "flight": [
+   "no",
+   "Grand Moff Tarkin fights on the ground with Imperial command; he has no wings, jetpack or flying power and no piloting feat of his own in A New Hope and Rebels."
+  ],
+  "magic": [
+   "no",
+   "Grand Moff Tarkin fights with Imperial command; he casts no spells and wields no sorcery or enchanted items in A New Hope and Rebels."
+  ],
+  "psychic": [
+   "no",
+   "Grand Moff Tarkin has no telepathy, telekinesis or mind control; his fighting in A New Hope and Rebels is Imperial command."
+  ],
+  "aquatic": [
+   "no",
+   "Grand Moff Tarkin breathes air and has no water breathing, swimming power or water control; he fights on land with Imperial command."
+  ],
+  "fire": [
+   "no",
+   "Grand Moff Tarkin's weapons in A New Hope and Rebels are Imperial command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Grand Moff Tarkin's kit of Imperial command freezes or chills, and he has no cold or ice power in A New Hope and Rebels."
+  ],
+  "electric": [
+   "no",
+   "Grand Moff Tarkin fights with Imperial command and wields no lightning, shock prod or electrical weapon in A New Hope and Rebels."
+  ],
+  "tech": [
+   "no",
+   "Grand Moff Tarkin relies on Imperial command rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Grand Moff Tarkin fights openly with Imperial command; he has no camouflage, disguise or infiltration feat of his own in A New Hope and Rebels."
+  ],
+  "teleport": [
+   "no",
+   "Grand Moff Tarkin travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in A New Hope and Rebels."
+  ],
+  "healing": [
+   "no",
+   "Grand Moff Tarkin has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in A New Hope and Rebels."
+  ],
+  "giants": [
+   "no",
+   "Grand Moff Tarkin is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Grand Moff Tarkin is male and is referred to as he throughout A New Hope and Rebels, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grand Moff Tarkin's signature look is a gray-green Imperial uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Grand Moff Tarkin is an adult in A New Hope and Rebels, not a child or teenager."
+  ]
+ },
+ "starwars:Greedo": {
+  "flight": [
+   "no",
+   "Greedo fights on the ground with a Rodian blaster pistol; he has no wings, jetpack or flying power and no piloting feat of his own in A New Hope (1977)."
+  ],
+  "magic": [
+   "no",
+   "Greedo fights with a Rodian blaster pistol; he casts no spells and wields no sorcery or enchanted items in A New Hope (1977)."
+  ],
+  "psychic": [
+   "no",
+   "Greedo has no telepathy, telekinesis or mind control; his fighting in A New Hope (1977) is a Rodian blaster pistol."
+  ],
+  "aquatic": [
+   "no",
+   "Greedo breathes air and has no water breathing, swimming power or water control; he fights on land with a Rodian blaster pistol."
+  ],
+  "fire": [
+   "no",
+   "Greedo's weapons in A New Hope (1977) are a Rodian blaster pistol; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Greedo's kit of a Rodian blaster pistol freezes or chills, and he has no cold or ice power in A New Hope (1977)."
+  ],
+  "electric": [
+   "no",
+   "Greedo fights with a Rodian blaster pistol and wields no lightning, shock prod or electrical weapon in A New Hope (1977)."
+  ],
+  "tech": [
+   "no",
+   "Greedo relies on a Rodian blaster pistol rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Greedo fights openly with a Rodian blaster pistol; he has no camouflage, disguise or infiltration feat of his own in A New Hope (1977)."
+  ],
+  "teleport": [
+   "no",
+   "Greedo travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in A New Hope (1977)."
+  ],
+  "healing": [
+   "no",
+   "Greedo has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in A New Hope (1977)."
+  ],
+  "giants": [
+   "no",
+   "Greedo is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Greedo is male and is referred to as he throughout A New Hope (1977), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Greedo's signature look is green Rodian skin and a brown vest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Greedo is an adult in A New Hope (1977), not a child or teenager."
+  ]
+ },
+ "starwars:Greef Karga": {
+  "flight": [
+   "no",
+   "Greef Karga fights on the ground with a blaster pistol and the Guild; he has no wings, jetpack or flying power and no piloting feat of his own in The Mandalorian (2019-2023)."
+  ],
+  "magic": [
+   "no",
+   "Greef Karga fights with a blaster pistol and the Guild; he casts no spells and wields no sorcery or enchanted items in The Mandalorian (2019-2023)."
+  ],
+  "psychic": [
+   "no",
+   "Greef Karga has no telepathy, telekinesis or mind control; his fighting in The Mandalorian (2019-2023) is a blaster pistol and the Guild."
+  ],
+  "aquatic": [
+   "no",
+   "Greef Karga breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster pistol and the Guild."
+  ],
+  "fire": [
+   "no",
+   "Greef Karga's weapons in The Mandalorian (2019-2023) are a blaster pistol and the Guild; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Greef Karga's kit of a blaster pistol and the Guild freezes or chills, and he has no cold or ice power in The Mandalorian (2019-2023)."
+  ],
+  "electric": [
+   "no",
+   "Greef Karga fights with a blaster pistol and the Guild and wields no lightning, shock prod or electrical weapon in The Mandalorian (2019-2023)."
+  ],
+  "tech": [
+   "no",
+   "Greef Karga relies on a blaster pistol and the Guild rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Greef Karga fights openly with a blaster pistol and the Guild; he has no camouflage, disguise or infiltration feat of his own in The Mandalorian (2019-2023)."
+  ],
+  "teleport": [
+   "no",
+   "Greef Karga travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian (2019-2023)."
+  ],
+  "healing": [
+   "no",
+   "Greef Karga has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian (2019-2023)."
+  ],
+  "giants": [
+   "no",
+   "Greef Karga is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Greef Karga is male and is referred to as he throughout The Mandalorian (2019-2023), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Greef Karga's signature look is dark brown and gray robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Greef Karga is an adult in The Mandalorian (2019-2023), not a child or teenager."
+  ]
+ },
+ "starwars:Grogu": {
+  "flight": [
+   "no",
+   "Grogu fights on the ground with the Force; he has no wings, jetpack or flying power and no piloting feat of his own in The Mandalorian and The Book of Boba Fett."
+  ],
+  "magic": [
+   "no",
+   "Grogu draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Grogu breathes air and has no water breathing, swimming power or water control; he fights on land with the Force."
+  ],
+  "fire": [
+   "no",
+   "Grogu's weapons in The Mandalorian and The Book of Boba Fett are the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Grogu's kit of the Force freezes or chills, and he has no cold or ice power in The Mandalorian and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Grogu uses no Force lightning and carries no electrical weapon; his attacks in The Mandalorian and The Book of Boba Fett are the Force."
+  ],
+  "tech": [
+   "no",
+   "Grogu relies on the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Grogu fights openly with the Force; he has no camouflage, disguise or infiltration feat of his own in The Mandalorian and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "Grogu travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian and The Book of Boba Fett."
+  ],
+  "giants": [
+   "no",
+   "Grogu is about forty centimeters tall, a toddler of Yoda's species, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Grogu is male and is referred to as he throughout The Mandalorian and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grogu's signature look is green skin with a tan robe; red is not the dominant color of the design."
+  ],
+  "mortal": [
+   "no",
+   "Grogu is a Force user (psychic, healing in this game), with powers beyond any ordinary person in The Mandalorian and The Book of Boba Fett."
+  ]
+ },
+ "starwars:Han Solo": {
+  "magic": [
+   "no",
+   "Han Solo fights with a DL-44 blaster and the Millennium Falcon; he casts no spells and wields no sorcery or enchanted items in the original trilogy, Solo and The Force Awakens."
+  ],
+  "psychic": [
+   "no",
+   "Han Solo has no telepathy, telekinesis or mind control; his fighting in the original trilogy, Solo and The Force Awakens is a DL-44 blaster and the Millennium Falcon."
+  ],
+  "aquatic": [
+   "no",
+   "Han Solo breathes air and has no water breathing, swimming power or water control; he fights on land with a DL-44 blaster and the Millennium Falcon."
+  ],
+  "fire": [
+   "no",
+   "Han Solo's weapons in the original trilogy, Solo and The Force Awakens are a DL-44 blaster and the Millennium Falcon; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Han Solo's kit of a DL-44 blaster and the Millennium Falcon freezes or chills, and he has no cold or ice power in the original trilogy, Solo and The Force Awakens."
+  ],
+  "electric": [
+   "no",
+   "Han Solo fights with a DL-44 blaster and the Millennium Falcon and wields no lightning, shock prod or electrical weapon in the original trilogy, Solo and The Force Awakens."
+  ],
+  "tech": [
+   "no",
+   "Han Solo relies on a DL-44 blaster and the Millennium Falcon rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Han Solo travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy, Solo and The Force Awakens."
+  ],
+  "healing": [
+   "no",
+   "Han Solo has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the original trilogy, Solo and The Force Awakens."
+  ],
+  "giants": [
+   "no",
+   "Han Solo is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Han Solo is male and is referred to as he throughout the original trilogy, Solo and The Force Awakens, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Han Solo's signature look is a white shirt, black vest and dark trousers; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Han Solo is an adult in the original trilogy, Solo and The Force Awakens, not a child or teenager."
+  ]
+ },
+ "starwars:Hera Syndulla": {
+  "magic": [
+   "no",
+   "Hera Syndulla fights with starfighter piloting and command; she casts no spells and wields no sorcery or enchanted items in Star Wars Rebels and Ahsoka."
+  ],
+  "psychic": [
+   "no",
+   "Hera Syndulla has no telepathy, telekinesis or mind control; her fighting in Star Wars Rebels and Ahsoka is starfighter piloting and command."
+  ],
+  "aquatic": [
+   "no",
+   "Hera Syndulla breathes air and has no water breathing, swimming power or water control; she fights on land with starfighter piloting and command."
+  ],
+  "fire": [
+   "no",
+   "Hera Syndulla's weapons in Star Wars Rebels and Ahsoka are starfighter piloting and command; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Hera Syndulla's kit of starfighter piloting and command freezes or chills, and she has no cold or ice power in Star Wars Rebels and Ahsoka."
+  ],
+  "electric": [
+   "no",
+   "Hera Syndulla fights with starfighter piloting and command and wields no lightning, shock prod or electrical weapon in Star Wars Rebels and Ahsoka."
+  ],
+  "tech": [
+   "no",
+   "Hera Syndulla relies on starfighter piloting and command rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Hera Syndulla fights openly with starfighter piloting and command; she has no camouflage, disguise or infiltration feat of her own in Star Wars Rebels and Ahsoka."
+  ],
+  "teleport": [
+   "no",
+   "Hera Syndulla travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Star Wars Rebels and Ahsoka."
+  ],
+  "healing": [
+   "no",
+   "Hera Syndulla has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Star Wars Rebels and Ahsoka."
+  ],
+  "giants": [
+   "no",
+   "Hera Syndulla is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Hera's look is green Twi'lek skin with an orange flight suit and goggles; red is not the dominant color."
+  ],
+  "kids": [
+   "no",
+   "Hera Syndulla is an adult in Star Wars Rebels and Ahsoka, not a child or teenager."
+  ]
+ },
+ "starwars:Hunter": {
+  "flight": [
+   "no",
+   "Hunter fights on the ground with a vibroknife and blaster; he has no wings, jetpack or flying power and no piloting feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "magic": [
+   "no",
+   "Hunter fights with a vibroknife and blaster; he casts no spells and wields no sorcery or enchanted items in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Hunter has no telepathy, telekinesis or mind control; his fighting in The Clone Wars season 7 and The Bad Batch is a vibroknife and blaster."
+  ],
+  "aquatic": [
+   "no",
+   "Hunter breathes air and has no water breathing, swimming power or water control; he fights on land with a vibroknife and blaster."
+  ],
+  "fire": [
+   "no",
+   "Hunter's weapons in The Clone Wars season 7 and The Bad Batch are a vibroknife and blaster; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Hunter's kit of a vibroknife and blaster freezes or chills, and he has no cold or ice power in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Hunter fights with a vibroknife and blaster and wields no lightning, shock prod or electrical weapon in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "tech": [
+   "no",
+   "Hunter relies on a vibroknife and blaster rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Hunter fights openly with a vibroknife and blaster; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "teleport": [
+   "no",
+   "Hunter travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Hunter has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Hunter is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Hunter is male and is referred to as he throughout The Clone Wars season 7 and The Bad Batch, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hunter's signature look is black and gray armor with a skull tattoo; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hunter is an adult in The Clone Wars season 7 and The Bad Batch, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Hunter is a Clone Force 99 clone whose mutation gives him enhanced senses that track people by electromagnetic signals, beyond any ordinary human."
+  ]
+ },
+ "starwars:IG-11": {
+  "flight": [
+   "no",
+   "IG-11 fights on the ground with twin blasters and a rotating torso; it has no wings, jetpack or flying power and no piloting feat of its own in The Mandalorian season 1."
+  ],
+  "magic": [
+   "no",
+   "IG-11 fights with twin blasters and a rotating torso; it casts no spells and wields no sorcery or enchanted items in The Mandalorian season 1."
+  ],
+  "psychic": [
+   "no",
+   "IG-11 has no telepathy, telekinesis or mind control; its fighting in The Mandalorian season 1 is twin blasters and a rotating torso."
+  ],
+  "aquatic": [
+   "no",
+   "IG-11 is an IG-series droid built for land, decks and corridors, with no swimming system, water breathing or water control in The Mandalorian season 1."
+  ],
+  "fire": [
+   "no",
+   "IG-11's weapons in The Mandalorian season 1 are twin blasters and a rotating torso; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in IG-11's kit of twin blasters and a rotating torso freezes or chills, and it has no cold or ice power in The Mandalorian season 1."
+  ],
+  "electric": [
+   "no",
+   "IG-11 fights with twin blasters and a rotating torso and wields no lightning, shock prod or electrical weapon in The Mandalorian season 1."
+  ],
+  "stealth": [
+   "no",
+   "IG-11 fights openly with twin blasters and a rotating torso; it has no camouflage, disguise or infiltration feat of its own in The Mandalorian season 1."
+  ],
+  "teleport": [
+   "no",
+   "IG-11 travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in The Mandalorian season 1."
+  ],
+  "giants": [
+   "no",
+   "IG-11 is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "IG-11 is an IG-series droid, a machine referred to as it in The Mandalorian season 1, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "IG-11's signature look is gray-brown chrome droid body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "IG-11 is an IG-series droid, a machine rather than a child or teenage character in The Mandalorian season 1."
+  ],
+  "mortal": [
+   "no",
+   "IG-11 is an IG-series droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:IG-88": {
+  "flight": [
+   "no",
+   "IG-88 fights on the ground with blaster rifles; it has no wings, jetpack or flying power and no piloting feat of its own in The Empire Strikes Back and the Marvel comics."
+  ],
+  "magic": [
+   "no",
+   "IG-88 fights with blaster rifles; it casts no spells and wields no sorcery or enchanted items in The Empire Strikes Back and the Marvel comics."
+  ],
+  "psychic": [
+   "no",
+   "IG-88 has no telepathy, telekinesis or mind control; its fighting in The Empire Strikes Back and the Marvel comics is blaster rifles."
+  ],
+  "aquatic": [
+   "no",
+   "IG-88 is an IG-series droid built for land, decks and corridors, with no swimming system, water breathing or water control in The Empire Strikes Back and the Marvel comics."
+  ],
+  "fire": [
+   "no",
+   "IG-88's weapons in The Empire Strikes Back and the Marvel comics are blaster rifles; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in IG-88's kit of blaster rifles freezes or chills, and it has no cold or ice power in The Empire Strikes Back and the Marvel comics."
+  ],
+  "electric": [
+   "no",
+   "IG-88 fights with blaster rifles and wields no lightning, shock prod or electrical weapon in The Empire Strikes Back and the Marvel comics."
+  ],
+  "stealth": [
+   "no",
+   "IG-88 is a chrome war droid turned bounty hunter; the databank shows him taking jobs openly, and the old assassin-blurb stealth grant was ruled incorrect."
+  ],
+  "teleport": [
+   "no",
+   "IG-88 travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in The Empire Strikes Back and the Marvel comics."
+  ],
+  "healing": [
+   "no",
+   "IG-88 is an IG-series droid that others repair; it has no self-repair, regeneration or medical function for healing allies in The Empire Strikes Back and the Marvel comics."
+  ],
+  "giants": [
+   "no",
+   "IG-88 is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "IG-88 is an IG-series droid, a machine referred to as it in The Empire Strikes Back and the Marvel comics, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "IG-88's signature look is battered chrome droid body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "IG-88 is an IG-series droid, a machine rather than a child or teenage character in The Empire Strikes Back and the Marvel comics."
+  ],
+  "mortal": [
+   "no",
+   "IG-88 is an IG-series droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Jabba the Hutt": {
+  "flight": [
+   "no",
+   "Jabba the Hutt fights on the ground with thugs, guards and a rancor pit; he has no wings, jetpack or flying power and no piloting feat of his own in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "magic": [
+   "no",
+   "Jabba the Hutt fights with thugs, guards and a rancor pit; he casts no spells and wields no sorcery or enchanted items in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "Jabba the Hutt has no telepathy, telekinesis or mind control; his fighting in Return of the Jedi and The Book of Boba Fett is thugs, guards and a rancor pit."
+  ],
+  "aquatic": [
+   "no",
+   "Jabba the Hutt breathes air and has no water breathing, swimming power or water control; he fights on land with thugs, guards and a rancor pit."
+  ],
+  "fire": [
+   "no",
+   "Jabba the Hutt's weapons in Return of the Jedi and The Book of Boba Fett are thugs, guards and a rancor pit; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jabba the Hutt's kit of thugs, guards and a rancor pit freezes or chills, and he has no cold or ice power in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Jabba the Hutt fights with thugs, guards and a rancor pit and wields no lightning, shock prod or electrical weapon in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "tech": [
+   "no",
+   "Jabba the Hutt relies on thugs, guards and a rancor pit rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Jabba the Hutt fights openly with thugs, guards and a rancor pit; he has no camouflage, disguise or infiltration feat of his own in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "Jabba the Hutt travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "Jabba the Hutt has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "women": [
+   "no",
+   "Jabba the Hutt is male and is referred to as he throughout Return of the Jedi and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jabba the Hutt's signature look is green-tan Hutt skin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jabba the Hutt is an adult in Return of the Jedi and The Book of Boba Fett, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Jabba is a Hutt crime lord of great age and bulk who shrugs off a Jedi mind trick ('your mind powers will not work on me'), so he is not ordinary physiology."
+  ]
+ },
+ "starwars:Jango Fett": {
+  "magic": [
+   "no",
+   "Jango Fett fights with twin WESTAR-34 pistols, a jetpack and gauntlet gadgets; he casts no spells and wields no sorcery or enchanted items in Attack of the Clones."
+  ],
+  "psychic": [
+   "no",
+   "Jango Fett has no telepathy, telekinesis or mind control; his fighting in Attack of the Clones is twin WESTAR-34 pistols, a jetpack and gauntlet gadgets."
+  ],
+  "aquatic": [
+   "no",
+   "Jango Fett breathes air and has no water breathing, swimming power or water control; he fights on land with twin WESTAR-34 pistols, a jetpack and gauntlet gadgets."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jango Fett's kit of twin WESTAR-34 pistols, a jetpack and gauntlet gadgets freezes or chills, and he has no cold or ice power in Attack of the Clones."
+  ],
+  "electric": [
+   "no",
+   "Jango Fett fights with twin WESTAR-34 pistols, a jetpack and gauntlet gadgets and wields no lightning, shock prod or electrical weapon in Attack of the Clones."
+  ],
+  "stealth": [
+   "no",
+   "Jango Fett fights openly with twin WESTAR-34 pistols, a jetpack and gauntlet gadgets; he has no camouflage, disguise or infiltration feat of his own in Attack of the Clones."
+  ],
+  "teleport": [
+   "no",
+   "Jango Fett travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Attack of the Clones."
+  ],
+  "healing": [
+   "no",
+   "Jango Fett has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Attack of the Clones."
+  ],
+  "giants": [
+   "no",
+   "Jango Fett is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Jango Fett is male and is referred to as he throughout Attack of the Clones, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jango Fett's signature look is silver and blue Mandalorian armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jango Fett is an adult in Attack of the Clones, not a child or teenager."
+  ]
+ },
+ "starwars:Jar Jar Binks": {
+  "flight": [
+   "no",
+   "Jar Jar Binks fights on the ground with luck and a Gungan energy ball; he has no wings, jetpack or flying power and no piloting feat of his own in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Jar Jar Binks fights with luck and a Gungan energy ball; he casts no spells and wields no sorcery or enchanted items in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Jar Jar Binks has no telepathy, telekinesis or mind control; his fighting in The Phantom Menace, Attack of the Clones and The Clone Wars is luck and a Gungan energy ball."
+  ],
+  "fire": [
+   "no",
+   "Jar Jar Binks's weapons in The Phantom Menace, Attack of the Clones and The Clone Wars are luck and a Gungan energy ball; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jar Jar Binks's kit of luck and a Gungan energy ball freezes or chills, and he has no cold or ice power in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Jar Jar Binks fights with luck and a Gungan energy ball and wields no lightning, shock prod or electrical weapon in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Jar Jar Binks relies on luck and a Gungan energy ball rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Jar Jar Binks fights openly with luck and a Gungan energy ball; he has no camouflage, disguise or infiltration feat of his own in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Jar Jar Binks travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Jar Jar Binks has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Phantom Menace, Attack of the Clones and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Jar Jar Binks is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Jar Jar Binks is male and is referred to as he throughout The Phantom Menace, Attack of the Clones and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jar Jar Binks's signature look is orange Gungan skin; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jar Jar Binks is an adult in The Phantom Menace, Attack of the Clones and The Clone Wars, not a child or teenager."
+  ]
+ },
+ "starwars:Jyn Erso": {
+  "flight": [
+   "no",
+   "Jyn Erso fights on the ground with truncheons and a blaster; she has no wings, jetpack or flying power and no piloting feat of her own in Rogue One (2016)."
+  ],
+  "magic": [
+   "no",
+   "Jyn Erso fights with truncheons and a blaster; she casts no spells and wields no sorcery or enchanted items in Rogue One (2016)."
+  ],
+  "psychic": [
+   "no",
+   "Jyn Erso has no telepathy, telekinesis or mind control; her fighting in Rogue One (2016) is truncheons and a blaster."
+  ],
+  "aquatic": [
+   "no",
+   "Jyn Erso breathes air and has no water breathing, swimming power or water control; she fights on land with truncheons and a blaster."
+  ],
+  "fire": [
+   "no",
+   "Jyn Erso's weapons in Rogue One (2016) are truncheons and a blaster; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Jyn Erso's kit of truncheons and a blaster freezes or chills, and she has no cold or ice power in Rogue One (2016)."
+  ],
+  "electric": [
+   "no",
+   "Jyn Erso fights with truncheons and a blaster and wields no lightning, shock prod or electrical weapon in Rogue One (2016)."
+  ],
+  "tech": [
+   "no",
+   "Jyn Erso relies on truncheons and a blaster rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Jyn Erso travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Rogue One (2016)."
+  ],
+  "healing": [
+   "no",
+   "Jyn Erso has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Rogue One (2016)."
+  ],
+  "giants": [
+   "no",
+   "Jyn Erso is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Jyn Erso's signature look is a brown jacket and gray vest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jyn Erso is an adult in Rogue One (2016), not a child or teenager."
+  ]
+ },
+ "starwars:K-2SO": {
+  "magic": [
+   "no",
+   "K-2SO fights with great strength and slicing; it casts no spells and wields no sorcery or enchanted items in Rogue One and Andor."
+  ],
+  "psychic": [
+   "no",
+   "K-2SO has no telepathy, telekinesis or mind control; its fighting in Rogue One and Andor is great strength and slicing."
+  ],
+  "aquatic": [
+   "no",
+   "K-2SO is a reprogrammed KX-series security droid built for land, decks and corridors, with no swimming system, water breathing or water control in Rogue One and Andor."
+  ],
+  "fire": [
+   "no",
+   "K-2SO's weapons in Rogue One and Andor are great strength and slicing; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in K-2SO's kit of great strength and slicing freezes or chills, and it has no cold or ice power in Rogue One and Andor."
+  ],
+  "electric": [
+   "no",
+   "K-2SO fights with great strength and slicing and wields no lightning, shock prod or electrical weapon in Rogue One and Andor."
+  ],
+  "teleport": [
+   "no",
+   "K-2SO travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in Rogue One and Andor."
+  ],
+  "healing": [
+   "no",
+   "K-2SO is a reprogrammed KX-series security droid that others repair; it has no self-repair, regeneration or medical function for healing allies in Rogue One and Andor."
+  ],
+  "giants": [
+   "no",
+   "K-2SO is 2.16 meters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "K-2SO is a reprogrammed KX-series security droid, a machine referred to as it in Rogue One and Andor, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "K-2SO's signature look is black Imperial droid plating; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "K-2SO is a reprogrammed KX-series security droid, a machine rather than a child or teenage character in Rogue One and Andor."
+  ],
+  "mortal": [
+   "no",
+   "K-2SO is a reprogrammed KX-series security droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Kanan Jarrus": {
+  "magic": [
+   "no",
+   "Kanan Jarrus draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Kanan Jarrus breathes air and has no water breathing, swimming power or water control; he fights on land with a Form III lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Kanan Jarrus's weapons in Star Wars Rebels and Kanan (Marvel) are a Form III lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Kanan Jarrus's kit of a Form III lightsaber and the Force freezes or chills, and he has no cold or ice power in Star Wars Rebels and Kanan (Marvel)."
+  ],
+  "electric": [
+   "no",
+   "Kanan Jarrus uses no Force lightning and carries no electrical weapon; his attacks in Star Wars Rebels and Kanan (Marvel) are a Form III lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Kanan Jarrus relies on a Form III lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Kanan Jarrus fights openly with a Form III lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in Star Wars Rebels and Kanan (Marvel)."
+  ],
+  "teleport": [
+   "no",
+   "Kanan Jarrus travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Star Wars Rebels and Kanan (Marvel)."
+  ],
+  "healing": [
+   "no",
+   "Kanan Jarrus has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Star Wars Rebels and Kanan (Marvel)."
+  ],
+  "giants": [
+   "no",
+   "Kanan Jarrus is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Kanan Jarrus is male and is referred to as he throughout Star Wars Rebels and Kanan (Marvel), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kanan Jarrus's signature look is a green and gray tunic with shoulder armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kanan Jarrus is an adult in Star Wars Rebels and Kanan (Marvel), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Kanan Jarrus is a Force user (flight, psychic in this game), with powers beyond any ordinary person in Star Wars Rebels and Kanan (Marvel)."
+  ]
+ },
+ "starwars:Kit Fisto": {
+  "flight": [
+   "no",
+   "Kit Fisto fights on the ground with a lightsaber and the Force; he has no wings, jetpack or flying power and no piloting feat of his own in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Kit Fisto draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "fire": [
+   "no",
+   "Kit Fisto's weapons in Attack of the Clones, Revenge of the Sith and The Clone Wars are a lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Kit Fisto's kit of a lightsaber and the Force freezes or chills, and he has no cold or ice power in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Kit Fisto uses no Force lightning and carries no electrical weapon; his attacks in Attack of the Clones, Revenge of the Sith and The Clone Wars are a lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Kit Fisto relies on a lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Kit Fisto fights openly with a lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Kit Fisto travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Kit Fisto has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Kit Fisto is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Kit Fisto is male and is referred to as he throughout Attack of the Clones, Revenge of the Sith and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kit Fisto's signature look is green Nautolan skin and brown Jedi robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kit Fisto is an adult in Attack of the Clones, Revenge of the Sith and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Kit Fisto is a Force user (psychic, aquatic in this game), with powers beyond any ordinary person in Attack of the Clones, Revenge of the Sith and The Clone Wars."
+  ]
+ },
+ "starwars:Kuiil": {
+  "flight": [
+   "no",
+   "Kuiil fights on the ground with a blurrg and mechanical skill; he has no wings, jetpack or flying power and no piloting feat of his own in The Mandalorian season 1."
+  ],
+  "magic": [
+   "no",
+   "Kuiil fights with a blurrg and mechanical skill; he casts no spells and wields no sorcery or enchanted items in The Mandalorian season 1."
+  ],
+  "psychic": [
+   "no",
+   "Kuiil has no telepathy, telekinesis or mind control; his fighting in The Mandalorian season 1 is a blurrg and mechanical skill."
+  ],
+  "aquatic": [
+   "no",
+   "Kuiil breathes air and has no water breathing, swimming power or water control; he fights on land with a blurrg and mechanical skill."
+  ],
+  "fire": [
+   "no",
+   "Kuiil's weapons in The Mandalorian season 1 are a blurrg and mechanical skill; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Kuiil's kit of a blurrg and mechanical skill freezes or chills, and he has no cold or ice power in The Mandalorian season 1."
+  ],
+  "electric": [
+   "no",
+   "Kuiil fights with a blurrg and mechanical skill and wields no lightning, shock prod or electrical weapon in The Mandalorian season 1."
+  ],
+  "stealth": [
+   "no",
+   "Kuiil fights openly with a blurrg and mechanical skill; he has no camouflage, disguise or infiltration feat of his own in The Mandalorian season 1."
+  ],
+  "teleport": [
+   "no",
+   "Kuiil travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian season 1."
+  ],
+  "healing": [
+   "no",
+   "Kuiil has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian season 1."
+  ],
+  "giants": [
+   "no",
+   "Kuiil is an Ugnaught about a meter tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Kuiil is male and is referred to as he throughout The Mandalorian season 1, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kuiil's signature look is an Ugnaught in brown work clothes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kuiil is an adult in The Mandalorian season 1, not a child or teenager."
+  ]
+ },
+ "starwars:Kylo Ren": {
+  "magic": [
+   "no",
+   "Kylo Ren draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Kylo Ren breathes air and has no water breathing, swimming power or water control; he fights on land with a crossguard lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Kylo Ren's weapons in the sequel trilogy (2015-2019) are a crossguard lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Kylo Ren's kit of a crossguard lightsaber and the Force freezes or chills, and he has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "Kylo Ren uses no Force lightning and carries no electrical weapon; his attacks in the sequel trilogy (2015-2019) are a crossguard lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Kylo Ren relies on a crossguard lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Kylo Ren fights openly with a crossguard lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "Kylo Ren travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "Kylo Ren is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Kylo Ren is male and is referred to as he throughout the sequel trilogy (2015-2019), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kylo Ren's signature look is black robes, hood and mask; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kylo Ren is an adult in the sequel trilogy (2015-2019), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Kylo Ren is a Force user (flight, psychic, healing in this game), with powers beyond any ordinary person in the sequel trilogy (2015-2019)."
+  ]
+ },
+ "starwars:Lando Calrissian": {
+  "magic": [
+   "no",
+   "Lando Calrissian fights with a blaster and the Millennium Falcon; he casts no spells and wields no sorcery or enchanted items in the original trilogy, Solo and The Rise of Skywalker."
+  ],
+  "psychic": [
+   "no",
+   "Lando Calrissian has no telepathy, telekinesis or mind control; his fighting in the original trilogy, Solo and The Rise of Skywalker is a blaster and the Millennium Falcon."
+  ],
+  "aquatic": [
+   "no",
+   "Lando Calrissian breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster and the Millennium Falcon."
+  ],
+  "fire": [
+   "no",
+   "Lando Calrissian's weapons in the original trilogy, Solo and The Rise of Skywalker are a blaster and the Millennium Falcon; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Lando Calrissian's kit of a blaster and the Millennium Falcon freezes or chills, and he has no cold or ice power in the original trilogy, Solo and The Rise of Skywalker."
+  ],
+  "electric": [
+   "no",
+   "Lando Calrissian fights with a blaster and the Millennium Falcon and wields no lightning, shock prod or electrical weapon in the original trilogy, Solo and The Rise of Skywalker."
+  ],
+  "tech": [
+   "no",
+   "Lando Calrissian relies on a blaster and the Millennium Falcon rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Lando Calrissian travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy, Solo and The Rise of Skywalker."
+  ],
+  "healing": [
+   "no",
+   "Lando Calrissian has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the original trilogy, Solo and The Rise of Skywalker."
+  ],
+  "giants": [
+   "no",
+   "Lando Calrissian is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Lando Calrissian is male and is referred to as he throughout the original trilogy, Solo and The Rise of Skywalker, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lando Calrissian's signature look is a blue shirt and cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Lando Calrissian is an adult in the original trilogy, Solo and The Rise of Skywalker, not a child or teenager."
+  ]
+ },
+ "starwars:Leia Organa": {
+  "magic": [
+   "no",
+   "Leia Organa draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Leia Organa breathes air and has no water breathing, swimming power or water control; she fights on land with a blaster, command and the Force."
+  ],
+  "fire": [
+   "no",
+   "Leia Organa's weapons in the original and sequel trilogies are a blaster, command and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Leia Organa's kit of a blaster, command and the Force freezes or chills, and she has no cold or ice power in the original and sequel trilogies."
+  ],
+  "electric": [
+   "no",
+   "Leia Organa uses no Force lightning and carries no electrical weapon; her attacks in the original and sequel trilogies are a blaster, command and the Force."
+  ],
+  "tech": [
+   "no",
+   "Leia Organa relies on a blaster, command and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Leia Organa travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in the original and sequel trilogies."
+  ],
+  "healing": [
+   "no",
+   "Leia Organa has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in the original and sequel trilogies."
+  ],
+  "giants": [
+   "no",
+   "Leia Organa is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Leia Organa's signature look is a white gown and later a gray Resistance general's uniform; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Leia Organa is 19 in A New Hope, already an Imperial Senator and Rebel leader, and an adult general in the sequel trilogy the roster entry spans in the original and sequel trilogies, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Leia Organa is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in the original and sequel trilogies."
+  ]
+ },
+ "starwars:Luke Skywalker": {
+  "magic": [
+   "no",
+   "Luke Skywalker draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Luke Skywalker breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Luke Skywalker's weapons in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Luke Skywalker's kit of a lightsaber and the Force freezes or chills, and he has no cold or ice power in the original and sequel trilogies and The Mandalorian."
+  ],
+  "electric": [
+   "no",
+   "Luke Skywalker uses no Force lightning and carries no electrical weapon; his attacks in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Luke's prosthetic right hand only replaces the one Vader cut off; he fights with a lightsaber and the Force, not armor, gadgets or machines."
+  ],
+  "teleport": [
+   "no",
+   "Luke Skywalker travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and sequel trilogies and The Mandalorian."
+  ],
+  "healing": [
+   "no",
+   "Luke Skywalker has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original and sequel trilogies and The Mandalorian."
+  ],
+  "giants": [
+   "no",
+   "Luke Skywalker is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Luke Skywalker is male and is referred to as he throughout the original and sequel trilogies and The Mandalorian, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Luke Skywalker's signature look is black Jedi garb in Return of the Jedi; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Luke Skywalker is 19 in A New Hope, a young adult farmhand turned Rebel pilot, and an adult Jedi Knight and Master in the later films the roster entry spans in the original and sequel trilogies and The Mandalorian, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Luke Skywalker is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in the original and sequel trilogies and The Mandalorian."
+  ]
+ },
+ "starwars:Luke Skywalker|Dark Empire Luke": {
+  "magic": [
+   "no",
+   "Luke Skywalker draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Dark Empire Luke."
+  ],
+  "aquatic": [
+   "no",
+   "Luke Skywalker breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the Force; the same holds for Dark Empire Luke."
+  ],
+  "fire": [
+   "no",
+   "Luke Skywalker's weapons in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force; he carries no flamethrower and commands no fire; the same holds for Dark Empire Luke."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Luke Skywalker's kit of a lightsaber and the Force freezes or chills, and he has no cold or ice power in the original and sequel trilogies and The Mandalorian; the same holds for Dark Empire Luke."
+  ],
+  "electric": [
+   "no",
+   "Luke Skywalker uses no Force lightning and carries no electrical weapon; his attacks in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force; the same holds for Dark Empire Luke."
+  ],
+  "tech": [
+   "no",
+   "Luke's prosthetic right hand only replaces the one Vader cut off; he fights with a lightsaber and the Force, not armor, gadgets or machines; the same holds for Dark Empire Luke."
+  ],
+  "teleport": [
+   "no",
+   "Luke Skywalker travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and sequel trilogies and The Mandalorian; the same holds for Dark Empire Luke."
+  ],
+  "healing": [
+   "no",
+   "Luke Skywalker has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original and sequel trilogies and The Mandalorian; the same holds for Dark Empire Luke."
+  ],
+  "giants": [
+   "no",
+   "Luke Skywalker is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Dark Empire Luke."
+  ],
+  "women": [
+   "no",
+   "Luke Skywalker is male and is referred to as he throughout the original and sequel trilogies and The Mandalorian, so the women challenge does not apply; the same holds for Dark Empire Luke."
+  ],
+  "red": [
+   "no",
+   "Dark Empire Luke's look is black dark side robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Luke Skywalker is 19 in A New Hope, a young adult farmhand turned Rebel pilot, and an adult Jedi Knight and Master in the later films the roster entry spans in the original and sequel trilogies and The Mandalorian, not a child or teenager; the same holds for Dark Empire Luke."
+  ],
+  "mortal": [
+   "no",
+   "Luke Skywalker is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in the original and sequel trilogies and The Mandalorian; the same holds for Dark Empire Luke."
+  ]
+ },
+ "starwars:Luke Skywalker|Grand Master Luke Skywalker": {
+  "magic": [
+   "no",
+   "Luke Skywalker draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Grand Master Luke Skywalker."
+  ],
+  "aquatic": [
+   "no",
+   "Luke Skywalker breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the Force; the same holds for Grand Master Luke Skywalker."
+  ],
+  "fire": [
+   "no",
+   "Luke Skywalker's weapons in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force; he carries no flamethrower and commands no fire; the same holds for Grand Master Luke Skywalker."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Luke Skywalker's kit of a lightsaber and the Force freezes or chills, and he has no cold or ice power in the original and sequel trilogies and The Mandalorian; the same holds for Grand Master Luke Skywalker."
+  ],
+  "electric": [
+   "no",
+   "Luke Skywalker uses no Force lightning and carries no electrical weapon; his attacks in the original and sequel trilogies and The Mandalorian are a lightsaber and the Force; the same holds for Grand Master Luke Skywalker."
+  ],
+  "tech": [
+   "no",
+   "Luke's prosthetic right hand only replaces the one Vader cut off; he fights with a lightsaber and the Force, not armor, gadgets or machines; the same holds for Grand Master Luke Skywalker."
+  ],
+  "teleport": [
+   "no",
+   "Luke Skywalker travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original and sequel trilogies and The Mandalorian; the same holds for Grand Master Luke Skywalker."
+  ],
+  "healing": [
+   "no",
+   "Luke Skywalker has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the original and sequel trilogies and The Mandalorian; the same holds for Grand Master Luke Skywalker."
+  ],
+  "giants": [
+   "no",
+   "Luke Skywalker is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Grand Master Luke Skywalker."
+  ],
+  "women": [
+   "no",
+   "Luke Skywalker is male and is referred to as he throughout the original and sequel trilogies and The Mandalorian, so the women challenge does not apply; the same holds for Grand Master Luke Skywalker."
+  ],
+  "red": [
+   "no",
+   "Grand Master Luke Skywalker's look is dark Jedi robes as an older Grand Master; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Luke Skywalker is 19 in A New Hope, a young adult farmhand turned Rebel pilot, and an adult Jedi Knight and Master in the later films the roster entry spans in the original and sequel trilogies and The Mandalorian, not a child or teenager; the same holds for Grand Master Luke Skywalker."
+  ],
+  "mortal": [
+   "no",
+   "Luke Skywalker is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in the original and sequel trilogies and The Mandalorian; the same holds for Grand Master Luke Skywalker."
+  ]
+ },
+ "starwars:Mace Windu": {
+  "flight": [
+   "no",
+   "Windu rides gunships, Republic cruisers and creatures to his battles, and Wookieepedia's article puts no starfighter or ship at his own controls; he fights with Vaapad and the Force."
+  ],
+  "magic": [
+   "no",
+   "Mace Windu draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Mace Windu breathes air and has no water breathing, swimming power or water control; he fights on land with Vaapad (Form VII) lightsaber combat and the Force."
+  ],
+  "fire": [
+   "no",
+   "Mace Windu's weapons in the prequel trilogy and The Clone Wars are Vaapad (Form VII) lightsaber combat and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Mace Windu's kit of Vaapad (Form VII) lightsaber combat and the Force freezes or chills, and he has no cold or ice power in the prequel trilogy and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Mace Windu uses no Force lightning and carries no electrical weapon; his attacks in the prequel trilogy and The Clone Wars are Vaapad (Form VII) lightsaber combat and the Force."
+  ],
+  "tech": [
+   "no",
+   "Mace Windu relies on Vaapad (Form VII) lightsaber combat and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Mace Windu fights openly with Vaapad (Form VII) lightsaber combat and the Force; he has no camouflage, disguise or infiltration feat of his own in the prequel trilogy and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Mace Windu travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel trilogy and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Mace Windu has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the prequel trilogy and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Mace Windu is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Mace Windu is male and is referred to as he throughout the prequel trilogy and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mace Windu's signature look is brown Jedi robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Mace Windu is an adult in the prequel trilogy and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Mace Windu is a Force user (psychic in this game), with powers beyond any ordinary person in the prequel trilogy and The Clone Wars."
+  ]
+ },
+ "starwars:Maz Kanata": {
+  "flight": [
+   "no",
+   "Maz Kanata fights on the ground with a pirate's guile and a long life; she has no wings, jetpack or flying power and no piloting feat of her own in the sequel trilogy (2015-2019)."
+  ],
+  "magic": [
+   "no",
+   "Maz Kanata fights with a pirate's guile and a long life; she casts no spells and wields no sorcery or enchanted items in the sequel trilogy (2015-2019)."
+  ],
+  "psychic": [
+   "no",
+   "Maz senses the Force ('I am no Jedi, but I know the Force') but shows no telekinesis, telepathy or mind trick on screen; Force-sensing alone is not a psychic power in this game."
+  ],
+  "aquatic": [
+   "no",
+   "Maz Kanata breathes air and has no water breathing, swimming power or water control; she fights on land with a pirate's guile and a long life."
+  ],
+  "fire": [
+   "no",
+   "Maz Kanata's weapons in the sequel trilogy (2015-2019) are a pirate's guile and a long life; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Maz Kanata's kit of a pirate's guile and a long life freezes or chills, and she has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "Maz Kanata fights with a pirate's guile and a long life and wields no lightning, shock prod or electrical weapon in the sequel trilogy (2015-2019)."
+  ],
+  "tech": [
+   "no",
+   "Maz Kanata relies on a pirate's guile and a long life rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Maz Kanata fights openly with a pirate's guile and a long life; she has no camouflage, disguise or infiltration feat of her own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "Maz Kanata travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "healing": [
+   "no",
+   "Maz Kanata has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "Maz Kanata is about a meter tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Maz Kanata's signature look is orange-brown skin with goggles; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Maz Kanata is an adult in the sequel trilogy (2015-2019), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Maz is over a thousand years old and Force-sensitive ('I am no Jedi, but I know the Force'), so she is not ordinary human physiology."
+  ]
+ },
+ "starwars:Migs Mayfeld": {
+  "flight": [
+   "no",
+   "Migs Mayfeld fights on the ground with a blaster and sharpshooting; he has no wings, jetpack or flying power and no piloting feat of his own in The Mandalorian seasons 1-2."
+  ],
+  "magic": [
+   "no",
+   "Migs Mayfeld fights with a blaster and sharpshooting; he casts no spells and wields no sorcery or enchanted items in The Mandalorian seasons 1-2."
+  ],
+  "psychic": [
+   "no",
+   "Migs Mayfeld has no telepathy, telekinesis or mind control; his fighting in The Mandalorian seasons 1-2 is a blaster and sharpshooting."
+  ],
+  "aquatic": [
+   "no",
+   "Migs Mayfeld breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster and sharpshooting."
+  ],
+  "fire": [
+   "no",
+   "Migs Mayfeld's weapons in The Mandalorian seasons 1-2 are a blaster and sharpshooting; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Migs Mayfeld's kit of a blaster and sharpshooting freezes or chills, and he has no cold or ice power in The Mandalorian seasons 1-2."
+  ],
+  "electric": [
+   "no",
+   "Migs Mayfeld fights with a blaster and sharpshooting and wields no lightning, shock prod or electrical weapon in The Mandalorian seasons 1-2."
+  ],
+  "tech": [
+   "no",
+   "Migs Mayfeld relies on a blaster and sharpshooting rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Migs Mayfeld travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian seasons 1-2."
+  ],
+  "healing": [
+   "no",
+   "Migs Mayfeld has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian seasons 1-2."
+  ],
+  "giants": [
+   "no",
+   "Migs Mayfeld is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Migs Mayfeld is male and is referred to as he throughout The Mandalorian seasons 1-2, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Migs Mayfeld's signature look is a dark jacket and later Imperial armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Migs Mayfeld is an adult in The Mandalorian seasons 1-2, not a child or teenager."
+  ]
+ },
+ "starwars:Moff Gideon": {
+  "magic": [
+   "no",
+   "Moff Gideon fights with the Darksaber, Imperial command and beskar Dark Trooper armor; he casts no spells and wields no sorcery or enchanted items in The Mandalorian (2019-2023)."
+  ],
+  "psychic": [
+   "no",
+   "Moff Gideon has no telepathy, telekinesis or mind control; his fighting in The Mandalorian (2019-2023) is the Darksaber, Imperial command and beskar Dark Trooper armor."
+  ],
+  "aquatic": [
+   "no",
+   "Moff Gideon breathes air and has no water breathing, swimming power or water control; he fights on land with the Darksaber, Imperial command and beskar Dark Trooper armor."
+  ],
+  "fire": [
+   "no",
+   "Moff Gideon's weapons in The Mandalorian (2019-2023) are the Darksaber, Imperial command and beskar Dark Trooper armor; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Moff Gideon's kit of the Darksaber, Imperial command and beskar Dark Trooper armor freezes or chills, and he has no cold or ice power in The Mandalorian (2019-2023)."
+  ],
+  "electric": [
+   "no",
+   "Moff Gideon fights with the Darksaber, Imperial command and beskar Dark Trooper armor and wields no lightning, shock prod or electrical weapon in The Mandalorian (2019-2023)."
+  ],
+  "stealth": [
+   "no",
+   "Moff Gideon fights openly with the Darksaber, Imperial command and beskar Dark Trooper armor; he has no camouflage, disguise or infiltration feat of his own in The Mandalorian (2019-2023)."
+  ],
+  "teleport": [
+   "no",
+   "Moff Gideon travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian (2019-2023)."
+  ],
+  "healing": [
+   "no",
+   "Moff Gideon has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian (2019-2023)."
+  ],
+  "giants": [
+   "no",
+   "Moff Gideon is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Moff Gideon is male and is referred to as he throughout The Mandalorian (2019-2023), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Moff Gideon's signature look is black Imperial uniform and cape; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Moff Gideon is an adult in The Mandalorian (2019-2023), not a child or teenager."
+  ]
+ },
+ "starwars:Mon Mothma": {
+  "flight": [
+   "no",
+   "Mon Mothma fights on the ground with politics and Rebel leadership; she has no wings, jetpack or flying power and no piloting feat of her own in Return of the Jedi, Rogue One and Andor."
+  ],
+  "magic": [
+   "no",
+   "Mon Mothma fights with politics and Rebel leadership; she casts no spells and wields no sorcery or enchanted items in Return of the Jedi, Rogue One and Andor."
+  ],
+  "psychic": [
+   "no",
+   "Mon Mothma has no telepathy, telekinesis or mind control; her fighting in Return of the Jedi, Rogue One and Andor is politics and Rebel leadership."
+  ],
+  "aquatic": [
+   "no",
+   "Mon Mothma breathes air and has no water breathing, swimming power or water control; she fights on land with politics and Rebel leadership."
+  ],
+  "fire": [
+   "no",
+   "Mon Mothma's weapons in Return of the Jedi, Rogue One and Andor are politics and Rebel leadership; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Mon Mothma's kit of politics and Rebel leadership freezes or chills, and she has no cold or ice power in Return of the Jedi, Rogue One and Andor."
+  ],
+  "electric": [
+   "no",
+   "Mon Mothma fights with politics and Rebel leadership and wields no lightning, shock prod or electrical weapon in Return of the Jedi, Rogue One and Andor."
+  ],
+  "tech": [
+   "no",
+   "Mon Mothma relies on politics and Rebel leadership rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Mon Mothma fights openly with politics and Rebel leadership; she has no camouflage, disguise or infiltration feat of her own in Return of the Jedi, Rogue One and Andor."
+  ],
+  "teleport": [
+   "no",
+   "Mon Mothma travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Return of the Jedi, Rogue One and Andor."
+  ],
+  "healing": [
+   "no",
+   "Mon Mothma has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Return of the Jedi, Rogue One and Andor."
+  ],
+  "giants": [
+   "no",
+   "Mon Mothma is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Mon Mothma's signature look is white robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Mon Mothma is an adult in Return of the Jedi, Rogue One and Andor, not a child or teenager."
+  ]
+ },
+ "starwars:Nien Nunb": {
+  "magic": [
+   "no",
+   "Nien Nunb fights with co-piloting the Millennium Falcon; he casts no spells and wields no sorcery or enchanted items in Return of the Jedi and the sequel trilogy."
+  ],
+  "psychic": [
+   "no",
+   "Nien Nunb has no telepathy, telekinesis or mind control; his fighting in Return of the Jedi and the sequel trilogy is co-piloting the Millennium Falcon."
+  ],
+  "aquatic": [
+   "no",
+   "Nien Nunb breathes air and has no water breathing, swimming power or water control; he fights on land with co-piloting the Millennium Falcon."
+  ],
+  "fire": [
+   "no",
+   "Nien Nunb's weapons in Return of the Jedi and the sequel trilogy are co-piloting the Millennium Falcon; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Nien Nunb's kit of co-piloting the Millennium Falcon freezes or chills, and he has no cold or ice power in Return of the Jedi and the sequel trilogy."
+  ],
+  "electric": [
+   "no",
+   "Nien Nunb fights with co-piloting the Millennium Falcon and wields no lightning, shock prod or electrical weapon in Return of the Jedi and the sequel trilogy."
+  ],
+  "tech": [
+   "no",
+   "Nien Nunb relies on co-piloting the Millennium Falcon rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Nien Nunb fights openly with co-piloting the Millennium Falcon; he has no camouflage, disguise or infiltration feat of his own in Return of the Jedi and the sequel trilogy."
+  ],
+  "teleport": [
+   "no",
+   "Nien Nunb travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Return of the Jedi and the sequel trilogy."
+  ],
+  "healing": [
+   "no",
+   "Nien Nunb has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Return of the Jedi and the sequel trilogy."
+  ],
+  "giants": [
+   "no",
+   "Nien Nunb is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Nien Nunb is male and is referred to as he throughout Return of the Jedi and the sequel trilogy, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nien Nunb's look is gray Sullustan skin and an orange flight suit; it reads as orange and gray, not red."
+  ],
+  "kids": [
+   "no",
+   "Nien Nunb is an adult in Return of the Jedi and the sequel trilogy, not a child or teenager."
+  ]
+ },
+ "starwars:Obi-Wan Kenobi": {
+  "magic": [
+   "no",
+   "Obi-Wan Kenobi draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Obi-Wan Kenobi swims to Otoh Gunga only with an A99 aquata breather in The Phantom Menace; he cannot breathe water and has no water power of his own."
+  ],
+  "fire": [
+   "no",
+   "Obi-Wan Kenobi's weapons in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022) are Soresu lightsaber defense and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Obi-Wan Kenobi's kit of Soresu lightsaber defense and the Force freezes or chills, and he has no cold or ice power in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022)."
+  ],
+  "electric": [
+   "no",
+   "Obi-Wan Kenobi uses no Force lightning and carries no electrical weapon; his attacks in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022) are Soresu lightsaber defense and the Force."
+  ],
+  "tech": [
+   "no",
+   "Obi-Wan Kenobi relies on Soresu lightsaber defense and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "teleport": [
+   "no",
+   "Obi-Wan Kenobi travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022)."
+  ],
+  "healing": [
+   "no",
+   "Obi-Wan Kenobi has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022)."
+  ],
+  "giants": [
+   "no",
+   "Obi-Wan Kenobi is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Obi-Wan Kenobi is male and is referred to as he throughout the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Obi-Wan Kenobi's signature look is cream and brown Jedi robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Obi-Wan Kenobi is an adult in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Obi-Wan Kenobi is a Force user (flight, psychic, stealth in this game), with powers beyond any ordinary person in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022)."
+  ]
+ },
+ "starwars:Obi-Wan Kenobi|Force Spirit Obi-Wan": {
+  "flight": [
+   "no",
+   "As a Force spirit he cannot touch a ship's controls; he only speaks to Luke while Luke does the flying in A New Hope, so the base's piloting does not carry over."
+  ],
+  "magic": [
+   "no",
+   "Obi-Wan Kenobi draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Force Spirit Obi-Wan."
+  ],
+  "aquatic": [
+   "no",
+   "Obi-Wan Kenobi swims to Otoh Gunga only with an A99 aquata breather in The Phantom Menace; he cannot breathe water and has no water power of his own; the same holds for Force Spirit Obi-Wan."
+  ],
+  "fire": [
+   "no",
+   "Obi-Wan Kenobi's weapons in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022) are Soresu lightsaber defense and the Force; he carries no flamethrower and commands no fire; the same holds for Force Spirit Obi-Wan."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Obi-Wan Kenobi's kit of Soresu lightsaber defense and the Force freezes or chills, and he has no cold or ice power in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022); the same holds for Force Spirit Obi-Wan."
+  ],
+  "electric": [
+   "no",
+   "Obi-Wan Kenobi uses no Force lightning and carries no electrical weapon; his attacks in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022) are Soresu lightsaber defense and the Force; the same holds for Force Spirit Obi-Wan."
+  ],
+  "tech": [
+   "no",
+   "A Force spirit has no body and carries no equipment; in The Empire Strikes Back he appears only as a glowing apparition and uses no device."
+  ],
+  "stealth": [
+   "no",
+   "His Death Star infiltration needed a body moving past guards; as a Force spirit he only appears and speaks to Luke, with no infiltration feat of his own."
+  ],
+  "teleport": [
+   "no",
+   "Obi-Wan Kenobi travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022); the same holds for Force Spirit Obi-Wan."
+  ],
+  "healing": [
+   "no",
+   "As a Force spirit he has no body to heal or regenerate and does not heal Luke; he only counsels him on Dagobah and Hoth in The Empire Strikes Back."
+  ],
+  "giants": [
+   "no",
+   "Obi-Wan Kenobi is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Force Spirit Obi-Wan."
+  ],
+  "women": [
+   "no",
+   "Obi-Wan Kenobi is male and is referred to as he throughout the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022), so the women challenge does not apply; the same holds for Force Spirit Obi-Wan."
+  ],
+  "red": [
+   "no",
+   "Force Spirit Obi-Wan's look is a translucent blue glow over Jedi robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Obi-Wan Kenobi is an adult in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022), not a child or teenager; the same holds for Force Spirit Obi-Wan."
+  ],
+  "mortal": [
+   "no",
+   "Obi-Wan Kenobi is a Force user (psychic in this game), with powers beyond any ordinary person in the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022); the same holds for Force Spirit Obi-Wan."
+  ]
+ },
+ "starwars:Omega": {
+  "magic": [
+   "no",
+   "Omega fights with an energy bow; she casts no spells and wields no sorcery or enchanted items in The Bad Batch (2021-2024)."
+  ],
+  "psychic": [
+   "no",
+   "Omega has no telepathy, telekinesis or mind control; her fighting in The Bad Batch (2021-2024) is an energy bow."
+  ],
+  "aquatic": [
+   "no",
+   "Omega breathes air and has no water breathing, swimming power or water control; she fights on land with an energy bow."
+  ],
+  "fire": [
+   "no",
+   "Omega's weapons in The Bad Batch (2021-2024) are an energy bow; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Omega's kit of an energy bow freezes or chills, and she has no cold or ice power in The Bad Batch (2021-2024)."
+  ],
+  "electric": [
+   "no",
+   "Omega fights with an energy bow and wields no lightning, shock prod or electrical weapon in The Bad Batch (2021-2024)."
+  ],
+  "tech": [
+   "no",
+   "Omega relies on an energy bow rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Omega fights openly with an energy bow; she has no camouflage, disguise or infiltration feat of her own in The Bad Batch (2021-2024)."
+  ],
+  "teleport": [
+   "no",
+   "Omega travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Bad Batch (2021-2024)."
+  ],
+  "healing": [
+   "no",
+   "Omega worked as Nala Se's medical assistant on Kamino, a lab role; she has no healing power or regeneration and her fighting is with an energy bow."
+  ],
+  "giants": [
+   "no",
+   "Omega is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Omega's signature look is blond hair with a brown and green outfit; red is not the dominant color of the design."
+  ]
+ },
+ "starwars:Padmé Amidala": {
+  "flight": [
+   "no",
+   "Padmé travels in her own chrome starships, but Wookieepedia's article never puts her at the controls; Captain Typho and her crews fly them while she leads with diplomacy and a blaster."
+  ],
+  "magic": [
+   "no",
+   "Padmé Amidala fights with a blaster and diplomacy; she casts no spells and wields no sorcery or enchanted items in the prequel trilogy and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "Padmé Amidala has no telepathy, telekinesis or mind control; her fighting in the prequel trilogy and The Clone Wars is a blaster and diplomacy."
+  ],
+  "aquatic": [
+   "no",
+   "Padmé Amidala goes under the sea on Mon Cala only with a breather mask (The Clone Wars season 4); she cannot breathe water and has no water power."
+  ],
+  "fire": [
+   "no",
+   "Padmé Amidala's weapons in the prequel trilogy and The Clone Wars are a blaster and diplomacy; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Padmé Amidala's kit of a blaster and diplomacy freezes or chills, and she has no cold or ice power in the prequel trilogy and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Padmé Amidala fights with a blaster and diplomacy and wields no lightning, shock prod or electrical weapon in the prequel trilogy and The Clone Wars."
+  ],
+  "tech": [
+   "no",
+   "Padmé Amidala relies on a blaster and diplomacy rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Padmé Amidala travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in the prequel trilogy and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Padmé Amidala has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in the prequel trilogy and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Padmé Amidala is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Padmé Amidala's signature look is white and colored royal gowns; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Padmé Amidala is an adult in the prequel trilogy and The Clone Wars, not a child or teenager."
+  ]
+ },
+ "starwars:Plo Koon": {
+  "magic": [
+   "no",
+   "Plo Koon draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Plo Koon breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Plo Koon's weapons in the prequel trilogy and The Clone Wars are a lightsaber and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Plo Koon's kit of a lightsaber and the Force freezes or chills, and he has no cold or ice power in the prequel trilogy and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Plo Koon uses no Force lightning and carries no electrical weapon; his attacks in the prequel trilogy and The Clone Wars are a lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Plo Koon relies on a lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Plo Koon fights openly with a lightsaber and the Force; he has no camouflage, disguise or infiltration feat of his own in the prequel trilogy and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Plo Koon travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel trilogy and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Plo Koon has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the prequel trilogy and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Plo Koon is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Plo Koon is male and is referred to as he throughout the prequel trilogy and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Plo Koon's signature look is orange-red skin under a black antiox mask with brown robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Plo Koon is an adult in the prequel trilogy and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Plo Koon is a Force user (flight, psychic in this game), with powers beyond any ordinary person in the prequel trilogy and The Clone Wars."
+  ]
+ },
+ "starwars:Poe Dameron": {
+  "magic": [
+   "no",
+   "Poe Dameron fights with an X-wing and a blaster; he casts no spells and wields no sorcery or enchanted items in the sequel trilogy (2015-2019)."
+  ],
+  "psychic": [
+   "no",
+   "Poe Dameron has no telepathy, telekinesis or mind control; his fighting in the sequel trilogy (2015-2019) is an X-wing and a blaster."
+  ],
+  "aquatic": [
+   "no",
+   "Poe Dameron breathes air and has no water breathing, swimming power or water control; he fights on land with an X-wing and a blaster."
+  ],
+  "fire": [
+   "no",
+   "Poe Dameron's weapons in the sequel trilogy (2015-2019) are an X-wing and a blaster; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Poe Dameron's kit of an X-wing and a blaster freezes or chills, and he has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "electric": [
+   "no",
+   "Poe Dameron fights with an X-wing and a blaster and wields no lightning, shock prod or electrical weapon in the sequel trilogy (2015-2019)."
+  ],
+  "tech": [
+   "no",
+   "Poe Dameron relies on an X-wing and a blaster rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Poe Dameron fights openly with an X-wing and a blaster; he has no camouflage, disguise or infiltration feat of his own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "Poe Dameron travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "healing": [
+   "no",
+   "Poe Dameron has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "Poe Dameron is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Poe Dameron is male and is referred to as he throughout the sequel trilogy (2015-2019), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Poe's flight suit is orange with a white vest; the look reads as orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Poe Dameron is an adult in the sequel trilogy (2015-2019), not a child or teenager."
+  ]
+ },
+ "starwars:Qi'ra": {
+  "flight": [
+   "no",
+   "Qi'ra fights on the ground with Teras Kasi martial arts and a dagger; she has no wings, jetpack or flying power and no piloting feat of her own in Solo (2018) and the Crimson Reign comics."
+  ],
+  "magic": [
+   "no",
+   "Qi'ra fights with Teras Kasi martial arts and a dagger; she casts no spells and wields no sorcery or enchanted items in Solo (2018) and the Crimson Reign comics."
+  ],
+  "psychic": [
+   "no",
+   "Qi'ra has no telepathy, telekinesis or mind control; her fighting in Solo (2018) and the Crimson Reign comics is Teras Kasi martial arts and a dagger."
+  ],
+  "aquatic": [
+   "no",
+   "Qi'ra breathes air and has no water breathing, swimming power or water control; she fights on land with Teras Kasi martial arts and a dagger."
+  ],
+  "fire": [
+   "no",
+   "Qi'ra's weapons in Solo (2018) and the Crimson Reign comics are Teras Kasi martial arts and a dagger; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Qi'ra's kit of Teras Kasi martial arts and a dagger freezes or chills, and she has no cold or ice power in Solo (2018) and the Crimson Reign comics."
+  ],
+  "electric": [
+   "no",
+   "Qi'ra fights with Teras Kasi martial arts and a dagger and wields no lightning, shock prod or electrical weapon in Solo (2018) and the Crimson Reign comics."
+  ],
+  "tech": [
+   "no",
+   "Qi'ra relies on Teras Kasi martial arts and a dagger rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Qi'ra fights openly with Teras Kasi martial arts and a dagger; she has no camouflage, disguise or infiltration feat of her own in Solo (2018) and the Crimson Reign comics."
+  ],
+  "teleport": [
+   "no",
+   "Qi'ra travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Solo (2018) and the Crimson Reign comics."
+  ],
+  "healing": [
+   "no",
+   "Qi'ra has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Solo (2018) and the Crimson Reign comics."
+  ],
+  "giants": [
+   "no",
+   "Qi'ra is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Qi'ra's signature look is a black and dark gray dress; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Qi'ra is an adult in Solo (2018) and the Crimson Reign comics, not a child or teenager."
+  ]
+ },
+ "starwars:Qui-Gon Jinn": {
+  "flight": [
+   "no",
+   "Qui-Gon Jinn fights on the ground with Ataru lightsaber combat and the Force; he has no wings, jetpack or flying power and no piloting feat of his own in The Phantom Menace and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Qui-Gon Jinn draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Qui-Gon Jinn swims to Otoh Gunga only with an A99 aquata breather in The Phantom Menace; he cannot breathe water and has no water power of his own."
+  ],
+  "fire": [
+   "no",
+   "Qui-Gon Jinn's weapons in The Phantom Menace and The Clone Wars are Ataru lightsaber combat and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Qui-Gon Jinn's kit of Ataru lightsaber combat and the Force freezes or chills, and he has no cold or ice power in The Phantom Menace and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Qui-Gon Jinn uses no Force lightning and carries no electrical weapon; his attacks in The Phantom Menace and The Clone Wars are Ataru lightsaber combat and the Force."
+  ],
+  "tech": [
+   "no",
+   "Qui-Gon Jinn relies on Ataru lightsaber combat and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Qui-Gon Jinn fights openly with Ataru lightsaber combat and the Force; he has no camouflage, disguise or infiltration feat of his own in The Phantom Menace and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Qui-Gon Jinn travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Phantom Menace and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Qui-Gon Jinn has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in The Phantom Menace and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Qui-Gon Jinn is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Qui-Gon Jinn is male and is referred to as he throughout The Phantom Menace and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Qui-Gon Jinn's signature look is brown and tan Jedi robes; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Qui-Gon Jinn is an adult in The Phantom Menace and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Qui-Gon Jinn is a Force user (psychic in this game), with powers beyond any ordinary person in The Phantom Menace and The Clone Wars."
+  ]
+ },
+ "starwars:R2-D2": {
+  "magic": [
+   "no",
+   "R2-D2 fights with rocket thrusters, a shock prod and tool arms; it casts no spells and wields no sorcery or enchanted items in all nine saga films and The Clone Wars."
+  ],
+  "psychic": [
+   "no",
+   "R2-D2 has no telepathy, telekinesis or mind control; its fighting in all nine saga films and The Clone Wars is rocket thrusters, a shock prod and tool arms."
+  ],
+  "aquatic": [
+   "no",
+   "R2-D2 is an astromech droid built for land, decks and corridors, with no swimming system, water breathing or water control in all nine saga films and The Clone Wars."
+  ],
+  "fire": [
+   "no",
+   "R2-D2's weapons in all nine saga films and The Clone Wars are rocket thrusters, a shock prod and tool arms; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in R2-D2's kit of rocket thrusters, a shock prod and tool arms freezes or chills, and it has no cold or ice power in all nine saga films and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "R2-D2 fights with rocket thrusters, a shock prod and tool arms and wields no lightning, shock prod or electrical weapon in all nine saga films and The Clone Wars."
+  ],
+  "stealth": [
+   "no",
+   "R2-D2 fights openly with rocket thrusters, a shock prod and tool arms; it has no camouflage, disguise or infiltration feat of its own in all nine saga films and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "R2-D2 travels on foot, by speeder or aboard starships; it never teleports, blinks or opens portals in all nine saga films and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "R2-D2 is an astromech droid that others repair; it has no self-repair, regeneration or medical function for healing allies in all nine saga films and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "R2-D2 is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "R2-D2 is an astromech droid, a machine referred to as it in all nine saga films and The Clone Wars, not a woman or female character."
+  ],
+  "red": [
+   "no",
+   "R2-D2's signature look is white and blue dome and body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "R2-D2 is an astromech droid, a machine rather than a child or teenage character in all nine saga films and The Clone Wars."
+  ],
+  "mortal": [
+   "no",
+   "R2-D2 is an astromech droid, a machine rather than a person with ordinary human physiology, so the No Powers trait does not apply."
+  ]
+ },
+ "starwars:Rancor": {
+  "flight": [
+   "no",
+   "Rancor fights on the ground with huge claws and jaws; it has no wings, jetpack or flying power and no piloting feat of its own in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "magic": [
+   "no",
+   "Rancor fights with huge claws and jaws; it casts no spells and wields no sorcery or enchanted items in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "Rancor has no telepathy, telekinesis or mind control; its fighting in Return of the Jedi and The Book of Boba Fett is huge claws and jaws."
+  ],
+  "aquatic": [
+   "no",
+   "Rancor is a rancor beast built for land, decks and corridors, with no swimming system, water breathing or water control in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "fire": [
+   "no",
+   "Rancor's weapons in Return of the Jedi and The Book of Boba Fett are huge claws and jaws; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rancor's kit of huge claws and jaws freezes or chills, and it has no cold or ice power in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "Rancor fights with huge claws and jaws and wields no lightning, shock prod or electrical weapon in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "tech": [
+   "no",
+   "The Rancor is a living beast that fights with huge claws and jaws; it uses no armor, gadgets or machinery of any kind."
+  ],
+  "stealth": [
+   "no",
+   "The Rancor attacks openly with huge claws and jaws in Return of the Jedi and The Book of Boba Fett; it has no camouflage, disguise or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Rancor travels on foot through its lair; it never teleports, blinks or opens portals in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "Rancor is a rancor beast that others repair; it has no self-repair, regeneration or medical function for healing allies in Return of the Jedi and The Book of Boba Fett."
+  ],
+  "women": [
+   "no",
+   "The Rancor in Return of the Jedi and The Book of Boba Fett is a beast, not presented as a female character or a woman."
+  ],
+  "red": [
+   "no",
+   "Rancor's signature look is brown hide; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Rancor is a fully grown beast in Return of the Jedi and The Book of Boba Fett, not a young animal or child."
+  ],
+  "mortal": [
+   "no",
+   "The Rancor is a rancor beast, a huge predatory beast rather than a person of ordinary human physiology, so No Powers does not apply."
+  ]
+ },
+ "starwars:Reva": {
+  "flight": [
+   "no",
+   "Reva fights on the ground with an Inquisitor lightsaber and the Force; she has no wings, jetpack or flying power and no piloting feat of her own in Obi-Wan Kenobi (2022)."
+  ],
+  "magic": [
+   "no",
+   "Reva draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Reva breathes air and has no water breathing, swimming power or water control; she fights on land with an Inquisitor lightsaber and the Force."
+  ],
+  "fire": [
+   "no",
+   "Reva's weapons in Obi-Wan Kenobi (2022) are an Inquisitor lightsaber and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Reva's kit of an Inquisitor lightsaber and the Force freezes or chills, and she has no cold or ice power in Obi-Wan Kenobi (2022)."
+  ],
+  "electric": [
+   "no",
+   "Reva uses no Force lightning and carries no electrical weapon; her attacks in Obi-Wan Kenobi (2022) are an Inquisitor lightsaber and the Force."
+  ],
+  "tech": [
+   "no",
+   "Reva relies on an Inquisitor lightsaber and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Reva fights openly with an Inquisitor lightsaber and the Force; she has no camouflage, disguise or infiltration feat of her own in Obi-Wan Kenobi (2022)."
+  ],
+  "teleport": [
+   "no",
+   "Reva travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Obi-Wan Kenobi (2022)."
+  ],
+  "healing": [
+   "no",
+   "Reva has no Force healing, regeneration or power to heal others; she recovers from wounds at an ordinary pace in Obi-Wan Kenobi (2022)."
+  ],
+  "giants": [
+   "no",
+   "Reva is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Reva's signature look is black Inquisitorius armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Reva is an adult in Obi-Wan Kenobi (2022), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Reva is a Force user (psychic in this game), with powers beyond any ordinary person in Obi-Wan Kenobi (2022)."
+  ]
+ },
+ "starwars:Rey": {
+  "magic": [
+   "no",
+   "Rey draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Rey breathes air and has no water breathing, swimming power or water control; she fights on land with a lightsaber, a quarterstaff and the Force."
+  ],
+  "fire": [
+   "no",
+   "Rey's weapons in the sequel trilogy (2015-2019) are a lightsaber, a quarterstaff and the Force; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rey's kit of a lightsaber, a quarterstaff and the Force freezes or chills, and she has no cold or ice power in the sequel trilogy (2015-2019)."
+  ],
+  "tech": [
+   "no",
+   "Rey relies on a lightsaber, a quarterstaff and the Force rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "stealth": [
+   "no",
+   "Rey fights openly with a lightsaber, a quarterstaff and the Force; she has no camouflage, disguise or infiltration feat of her own in the sequel trilogy (2015-2019)."
+  ],
+  "teleport": [
+   "no",
+   "Rey travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in the sequel trilogy (2015-2019)."
+  ],
+  "giants": [
+   "no",
+   "Rey is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Rey's signature look is white and tan scavenger wraps; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Rey is about 19 in The Force Awakens, a young adult who has lived alone on Jakku, and an adult Jedi by The Rise of Skywalker in the sequel trilogy (2015-2019), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Rey is a Force user (flight, psychic, electric, healing in this game), with powers beyond any ordinary person in the sequel trilogy (2015-2019)."
+  ]
+ },
+ "starwars:Rey|Rey with Dyad Empowerment": {
+  "magic": [
+   "no",
+   "Rey draws on the Force, which the game rates as psychic power rather than sorcery; she casts no spells and wields no enchanted item; the same holds for Rey with Dyad Empowerment."
+  ],
+  "aquatic": [
+   "no",
+   "Rey breathes air and has no water breathing, swimming power or water control; she fights on land with a lightsaber, a quarterstaff and the Force; the same holds for Rey with Dyad Empowerment."
+  ],
+  "fire": [
+   "no",
+   "Rey's weapons in the sequel trilogy (2015-2019) are a lightsaber, a quarterstaff and the Force; she carries no flamethrower and commands no fire; the same holds for Rey with Dyad Empowerment."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rey's kit of a lightsaber, a quarterstaff and the Force freezes or chills, and she has no cold or ice power in the sequel trilogy (2015-2019); the same holds for Rey with Dyad Empowerment."
+  ],
+  "tech": [
+   "no",
+   "Rey relies on a lightsaber, a quarterstaff and the Force rather than powered armor, robotics, cybernetics or gadgets of her own; the same holds for Rey with Dyad Empowerment."
+  ],
+  "stealth": [
+   "no",
+   "Rey fights openly with a lightsaber, a quarterstaff and the Force; she has no camouflage, disguise or infiltration feat of her own in the sequel trilogy (2015-2019); the same holds for Rey with Dyad Empowerment."
+  ],
+  "teleport": [
+   "no",
+   "Rey travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in the sequel trilogy (2015-2019); the same holds for Rey with Dyad Empowerment."
+  ],
+  "giants": [
+   "no",
+   "Rey is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger; the same holds for Rey with Dyad Empowerment."
+  ],
+  "red": [
+   "no",
+   "Rey with Dyad Empowerment's look is white wraps and a gray vest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Rey is about 19 in The Force Awakens, a young adult who has lived alone on Jakku, and an adult Jedi by The Rise of Skywalker in the sequel trilogy (2015-2019), not a child or teenager; the same holds for Rey with Dyad Empowerment."
+  ],
+  "mortal": [
+   "no",
+   "Rey is a Force user (flight, psychic, electric, healing in this game), with powers beyond any ordinary person in the sequel trilogy (2015-2019); the same holds for Rey with Dyad Empowerment."
+  ]
+ },
+ "starwars:Rose Tico": {
+  "flight": [
+   "no",
+   "Rose's one vehicle feat is a V-4X-D ski speeder that skims Crait's salt flats on a monoski to stop Finn's run; she has no starfighter or flying feat of her own."
+  ],
+  "magic": [
+   "no",
+   "Rose Tico fights with a blaster and mechanical skill; she casts no spells and wields no sorcery or enchanted items in The Last Jedi and The Rise of Skywalker."
+  ],
+  "psychic": [
+   "no",
+   "Rose Tico has no telepathy, telekinesis or mind control; her fighting in The Last Jedi and The Rise of Skywalker is a blaster and mechanical skill."
+  ],
+  "aquatic": [
+   "no",
+   "Rose Tico breathes air and has no water breathing, swimming power or water control; she fights on land with a blaster and mechanical skill."
+  ],
+  "fire": [
+   "no",
+   "Rose Tico's weapons in The Last Jedi and The Rise of Skywalker are a blaster and mechanical skill; she carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Rose Tico's kit of a blaster and mechanical skill freezes or chills, and she has no cold or ice power in The Last Jedi and The Rise of Skywalker."
+  ],
+  "electric": [
+   "no",
+   "Rose Tico fights with a blaster and mechanical skill and wields no lightning, shock prod or electrical weapon in The Last Jedi and The Rise of Skywalker."
+  ],
+  "tech": [
+   "no",
+   "Rose Tico relies on a blaster and mechanical skill rather than powered armor, robotics, cybernetics or gadgets of her own."
+  ],
+  "teleport": [
+   "no",
+   "Rose Tico travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in The Last Jedi and The Rise of Skywalker."
+  ],
+  "healing": [
+   "no",
+   "Rose Tico has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in The Last Jedi and The Rise of Skywalker."
+  ],
+  "giants": [
+   "no",
+   "Rose Tico is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Rose Tico's signature look is a brown Resistance maintenance jumpsuit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Rose Tico is an adult in The Last Jedi and The Rise of Skywalker, not a child or teenager."
+  ]
+ },
+ "starwars:Sabine Wren": {
+  "magic": [
+   "no",
+   "Sabine Wren fights with twin pistols, explosives, Mandalorian armor and a jetpack; she casts no spells and wields no sorcery or enchanted items in Star Wars Rebels and Ahsoka."
+  ],
+  "aquatic": [
+   "no",
+   "Sabine Wren breathes air and has no water breathing, swimming power or water control; she fights on land with twin pistols, explosives, Mandalorian armor and a jetpack."
+  ],
+  "fire": [
+   "no",
+   "Sabine blows things up with thermal paint and detonators but carries no flamethrower and commands no flame; explosions are not command of fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Sabine Wren's kit of twin pistols, explosives, Mandalorian armor and a jetpack freezes or chills, and she has no cold or ice power in Star Wars Rebels and Ahsoka."
+  ],
+  "electric": [
+   "no",
+   "Sabine Wren fights with twin pistols, explosives, Mandalorian armor and a jetpack and wields no lightning, shock prod or electrical weapon in Star Wars Rebels and Ahsoka."
+  ],
+  "teleport": [
+   "no",
+   "Sabine Wren travels on foot, by speeder or aboard starships; she never teleports, blinks or opens portals in Star Wars Rebels and Ahsoka."
+  ],
+  "healing": [
+   "no",
+   "Sabine Wren has no healing factor and cannot heal allies; she recovers from wounds at an ordinary pace in Star Wars Rebels and Ahsoka."
+  ],
+  "giants": [
+   "no",
+   "Sabine Wren is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "red": [
+   "no",
+   "Sabine Wren's signature look is painted multicolor Mandalorian armor with colored hair; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sabine is sixteen in the first season of Rebels, but the roster entry is built on the adult Ahsoka-era Mandalorian with jetpack and Darksaber training, not a child."
+  ]
+ },
+ "starwars:Savage Opress": {
+  "magic": [
+   "no",
+   "Savage Opress draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Savage Opress breathes air and has no water breathing, swimming power or water control; he fights on land with a double-bladed lightsaber, great strength and the Force."
+  ],
+  "fire": [
+   "no",
+   "Savage Opress's weapons in The Clone Wars (seasons 3-5) are a double-bladed lightsaber, great strength and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Savage Opress's kit of a double-bladed lightsaber, great strength and the Force freezes or chills, and he has no cold or ice power in The Clone Wars (seasons 3-5)."
+  ],
+  "electric": [
+   "no",
+   "Savage Opress uses no Force lightning and carries no electrical weapon; his attacks in The Clone Wars (seasons 3-5) are a double-bladed lightsaber, great strength and the Force."
+  ],
+  "tech": [
+   "no",
+   "Savage Opress relies on a double-bladed lightsaber, great strength and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Savage Opress fights openly with a double-bladed lightsaber, great strength and the Force; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars (seasons 3-5)."
+  ],
+  "teleport": [
+   "no",
+   "Savage Opress travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars (seasons 3-5)."
+  ],
+  "healing": [
+   "no",
+   "Savage Opress has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in The Clone Wars (seasons 3-5)."
+  ],
+  "giants": [
+   "no",
+   "Savage Opress is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Savage Opress is male and is referred to as he throughout The Clone Wars (seasons 3-5), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Savage Opress's signature look is yellow Zabrak skin with black tattoos; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Savage Opress is an adult in The Clone Wars (seasons 3-5), not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Savage Opress is a Force user (flight, psychic in this game), with powers beyond any ordinary person in The Clone Wars (seasons 3-5)."
+  ]
+ },
+ "starwars:Saw Gerrera": {
+  "flight": [
+   "no",
+   "Saw Gerrera fights on the ground with a blaster and guerrilla command; he has no wings, jetpack or flying power and no piloting feat of his own in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "magic": [
+   "no",
+   "Saw Gerrera fights with a blaster and guerrilla command; he casts no spells and wields no sorcery or enchanted items in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "psychic": [
+   "no",
+   "Saw Gerrera has no telepathy, telekinesis or mind control; his fighting in The Clone Wars, Rebels, Rogue One and Andor is a blaster and guerrilla command."
+  ],
+  "aquatic": [
+   "no",
+   "Saw Gerrera breathes air and has no water breathing, swimming power or water control; he fights on land with a blaster and guerrilla command."
+  ],
+  "fire": [
+   "no",
+   "Saw Gerrera's weapons in The Clone Wars, Rebels, Rogue One and Andor are a blaster and guerrilla command; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Saw Gerrera's kit of a blaster and guerrilla command freezes or chills, and he has no cold or ice power in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "electric": [
+   "no",
+   "Saw Gerrera fights with a blaster and guerrilla command and wields no lightning, shock prod or electrical weapon in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "tech": [
+   "no",
+   "Saw walks on a low-grade prosthetic leg and breathes through a mask and pressure suit after his injuries; they keep him alive rather than giving him a combat capability."
+  ],
+  "stealth": [
+   "no",
+   "Saw Gerrera fights openly with a blaster and guerrilla command; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "teleport": [
+   "no",
+   "Saw Gerrera travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "healing": [
+   "no",
+   "Saw Gerrera has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars, Rebels, Rogue One and Andor."
+  ],
+  "giants": [
+   "no",
+   "Saw Gerrera is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Saw Gerrera is male and is referred to as he throughout The Clone Wars, Rebels, Rogue One and Andor, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Saw Gerrera's signature look is a dark pressure suit and breath mask; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Saw Gerrera is an adult in The Clone Wars, Rebels, Rogue One and Andor, not a child or teenager."
+  ]
+ },
  "starwars:Starkiller": {
   "magic": [
    "no",
@@ -16733,6 +25503,184 @@ const notes={
   "mortal": [
    "no",
    "He has lightning, mind tricks and Force jumps, and was rebuilt for endurance."
+  ]
+ },
+ "starwars:Stormtrooper": {
+  "flight": [
+   "no",
+   "Stormtrooper fights on the ground with an E-11 blaster rifle; he has no wings, jetpack or flying power and no piloting feat of his own in the original trilogy and later films and series."
+  ],
+  "magic": [
+   "no",
+   "Stormtrooper fights with an E-11 blaster rifle; he casts no spells and wields no sorcery or enchanted items in the original trilogy and later films and series."
+  ],
+  "psychic": [
+   "no",
+   "Stormtrooper has no telepathy, telekinesis or mind control; his fighting in the original trilogy and later films and series is an E-11 blaster rifle."
+  ],
+  "aquatic": [
+   "no",
+   "Stormtrooper breathes air and has no water breathing, swimming power or water control; he fights on land with an E-11 blaster rifle."
+  ],
+  "fire": [
+   "no",
+   "Stormtrooper's weapons in the original trilogy and later films and series are an E-11 blaster rifle; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Stormtrooper's kit of an E-11 blaster rifle freezes or chills, and he has no cold or ice power in the original trilogy and later films and series."
+  ],
+  "electric": [
+   "no",
+   "Stormtrooper fights with an E-11 blaster rifle and wields no lightning, shock prod or electrical weapon in the original trilogy and later films and series."
+  ],
+  "tech": [
+   "no",
+   "Stormtrooper armor carries a HUD, comlink and air filters, but that is standard rank-and-file kit with little protection, which the owner ruled a poor fit for Tech Titans."
+  ],
+  "stealth": [
+   "no",
+   "Stormtrooper fights openly with an E-11 blaster rifle; he has no camouflage, disguise or infiltration feat of his own in the original trilogy and later films and series."
+  ],
+  "teleport": [
+   "no",
+   "Stormtrooper travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy and later films and series."
+  ],
+  "healing": [
+   "no",
+   "Stormtrooper has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the original trilogy and later films and series."
+  ],
+  "giants": [
+   "no",
+   "Stormtrooper is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "The Stormtrooper roster entry is the generic white-armored Imperial infantryman of the original trilogy, depicted as male clone and recruit troops, not a woman."
+  ],
+  "red": [
+   "no",
+   "Stormtrooper's signature look is white plastoid armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Stormtrooper is an adult in the original trilogy and later films and series, not a child or teenager."
+  ]
+ },
+ "starwars:Supreme Leader Snoke": {
+  "flight": [
+   "no",
+   "Supreme Leader Snoke fights on the ground with the Force; he has no wings, jetpack or flying power and no piloting feat of his own in The Force Awakens and The Last Jedi."
+  ],
+  "magic": [
+   "no",
+   "Supreme Leader Snoke draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Supreme Leader Snoke breathes air and has no water breathing, swimming power or water control; he fights on land with the Force."
+  ],
+  "fire": [
+   "no",
+   "Supreme Leader Snoke's weapons in The Force Awakens and The Last Jedi are the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Supreme Leader Snoke's kit of the Force freezes or chills, and he has no cold or ice power in The Force Awakens and The Last Jedi."
+  ],
+  "tech": [
+   "no",
+   "Supreme Leader Snoke relies on the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Supreme Leader Snoke fights openly with the Force; he has no camouflage, disguise or infiltration feat of his own in The Force Awakens and The Last Jedi."
+  ],
+  "teleport": [
+   "no",
+   "Supreme Leader Snoke travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Force Awakens and The Last Jedi."
+  ],
+  "healing": [
+   "no",
+   "Supreme Leader Snoke has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in The Force Awakens and The Last Jedi."
+  ],
+  "giants": [
+   "no",
+   "Supreme Leader Snoke is about 2.15 meters tall, short of the line, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Supreme Leader Snoke is male and is referred to as he throughout The Force Awakens and The Last Jedi, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Supreme Leader Snoke's signature look is a gold lamé robe over a pale scarred body; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Supreme Leader Snoke is an adult in The Force Awakens and The Last Jedi, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Supreme Leader Snoke is a Force user (psychic, electric in this game), with powers beyond any ordinary person in The Force Awakens and The Last Jedi."
+  ]
+ },
+ "starwars:Tech": {
+  "magic": [
+   "no",
+   "Tech fights with slicing gear and blasters; he casts no spells and wields no sorcery or enchanted items in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Tech has no telepathy, telekinesis or mind control; his fighting in The Clone Wars season 7 and The Bad Batch is slicing gear and blasters."
+  ],
+  "aquatic": [
+   "no",
+   "Tech breathes air and has no water breathing, swimming power or water control; he fights on land with slicing gear and blasters."
+  ],
+  "fire": [
+   "no",
+   "Tech's weapons in The Clone Wars season 7 and The Bad Batch are slicing gear and blasters; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Tech's kit of slicing gear and blasters freezes or chills, and he has no cold or ice power in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Tech fights with slicing gear and blasters and wields no lightning, shock prod or electrical weapon in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "stealth": [
+   "no",
+   "Tech fights openly with slicing gear and blasters; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "teleport": [
+   "no",
+   "Tech travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Tech has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Tech is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Tech is male and is referred to as he throughout The Clone Wars season 7 and The Bad Batch, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tech's signature look is gray armor with goggles; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Tech is an adult in The Clone Wars season 7 and The Bad Batch, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Tech is a Clone Force 99 clone whose mutation gives him enhanced intellect and processing, so he is not an ordinary-physiology clone like Rex or Cody."
   ]
  },
  "starwars:The Daughter": {
@@ -16839,6 +25787,52 @@ const notes={
    "He is immortal until the Dagger of Mortis kills him, and he wields the Force and flight."
   ]
  },
+ "starwars:The Mandalorian": {
+  "magic": [
+   "no",
+   "The Mandalorian fights with beskar armor, a jetpack, an amban rifle and the Darksaber; he casts no spells and wields no sorcery or enchanted items in The Mandalorian (2019-2023) and The Book of Boba Fett."
+  ],
+  "psychic": [
+   "no",
+   "The Mandalorian has no telepathy, telekinesis or mind control; his fighting in The Mandalorian (2019-2023) and The Book of Boba Fett is beskar armor, a jetpack, an amban rifle and the Darksaber."
+  ],
+  "aquatic": [
+   "no",
+   "The Mandalorian breathes air and has no water breathing, swimming power or water control; he fights on land with beskar armor, a jetpack, an amban rifle and the Darksaber."
+  ],
+  "ice": [
+   "no",
+   "Nothing in The Mandalorian's kit of beskar armor, a jetpack, an amban rifle and the Darksaber freezes or chills, and he has no cold or ice power in The Mandalorian (2019-2023) and The Book of Boba Fett."
+  ],
+  "electric": [
+   "no",
+   "The Mandalorian fights with beskar armor, a jetpack, an amban rifle and the Darksaber and wields no lightning, shock prod or electrical weapon in The Mandalorian (2019-2023) and The Book of Boba Fett."
+  ],
+  "teleport": [
+   "no",
+   "The Mandalorian travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Mandalorian (2019-2023) and The Book of Boba Fett."
+  ],
+  "healing": [
+   "no",
+   "The Mandalorian has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Mandalorian (2019-2023) and The Book of Boba Fett."
+  ],
+  "giants": [
+   "no",
+   "The Mandalorian is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "The Mandalorian is male and is referred to as he throughout The Mandalorian (2019-2023) and The Book of Boba Fett, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Mandalorian's signature look is silver beskar armor; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Mandalorian is an adult in The Mandalorian (2019-2023) and The Book of Boba Fett, not a child or teenager."
+  ]
+ },
  "starwars:The Son": {
   "magic": [
    "no",
@@ -16887,6 +25881,502 @@ const notes={
   "mortal": [
    "no",
    "He was immortal on Mortis and loses that only when the Father uses the Dagger; he also flies and wields lightning."
+  ]
+ },
+ "starwars:Tobias Beckett": {
+  "flight": [
+   "no",
+   "Tobias Beckett fights on the ground with two blaster pistols; he has no wings, jetpack or flying power and no piloting feat of his own in Solo (2018)."
+  ],
+  "magic": [
+   "no",
+   "Tobias Beckett fights with two blaster pistols; he casts no spells and wields no sorcery or enchanted items in Solo (2018)."
+  ],
+  "psychic": [
+   "no",
+   "Tobias Beckett has no telepathy, telekinesis or mind control; his fighting in Solo (2018) is two blaster pistols."
+  ],
+  "aquatic": [
+   "no",
+   "Tobias Beckett breathes air and has no water breathing, swimming power or water control; he fights on land with two blaster pistols."
+  ],
+  "fire": [
+   "no",
+   "Tobias Beckett's weapons in Solo (2018) are two blaster pistols; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Tobias Beckett's kit of two blaster pistols freezes or chills, and he has no cold or ice power in Solo (2018)."
+  ],
+  "electric": [
+   "no",
+   "Tobias Beckett fights with two blaster pistols and wields no lightning, shock prod or electrical weapon in Solo (2018)."
+  ],
+  "tech": [
+   "no",
+   "Tobias Beckett relies on two blaster pistols rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Tobias Beckett fights openly with two blaster pistols; he has no camouflage, disguise or infiltration feat of his own in Solo (2018)."
+  ],
+  "teleport": [
+   "no",
+   "Tobias Beckett travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Solo (2018)."
+  ],
+  "healing": [
+   "no",
+   "Tobias Beckett has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Solo (2018)."
+  ],
+  "giants": [
+   "no",
+   "Tobias Beckett is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Tobias Beckett is male and is referred to as he throughout Solo (2018), so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tobias Beckett's signature look is a brown duster; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Tobias Beckett is an adult in Solo (2018), not a child or teenager."
+  ]
+ },
+ "starwars:Wampa": {
+  "flight": [
+   "no",
+   "Wampa fights on the ground with claws and great strength; it has no wings, jetpack or flying power and no piloting feat of its own in The Empire Strikes Back (1980)."
+  ],
+  "magic": [
+   "no",
+   "Wampa fights with claws and great strength; it casts no spells and wields no sorcery or enchanted items in The Empire Strikes Back (1980)."
+  ],
+  "psychic": [
+   "no",
+   "Wampa has no telepathy, telekinesis or mind control; its fighting in The Empire Strikes Back (1980) is claws and great strength."
+  ],
+  "aquatic": [
+   "no",
+   "Wampa is a wampa built for land, decks and corridors, with no swimming system, water breathing or water control in The Empire Strikes Back (1980)."
+  ],
+  "fire": [
+   "no",
+   "Wampa's weapons in The Empire Strikes Back (1980) are claws and great strength; it carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Wampa's kit of claws and great strength freezes or chills, and it has no cold or ice power in The Empire Strikes Back (1980)."
+  ],
+  "electric": [
+   "no",
+   "Wampa fights with claws and great strength and wields no lightning, shock prod or electrical weapon in The Empire Strikes Back (1980)."
+  ],
+  "tech": [
+   "no",
+   "The Wampa is a living beast that fights with claws and great strength; it uses no armor, gadgets or machinery of any kind."
+  ],
+  "stealth": [
+   "no",
+   "The Wampa attacks openly with claws and great strength in The Empire Strikes Back (1980); it has no camouflage, disguise or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Wampa travels on foot through its lair; it never teleports, blinks or opens portals in The Empire Strikes Back (1980)."
+  ],
+  "healing": [
+   "no",
+   "Wampa is a wampa that others repair; it has no self-repair, regeneration or medical function for healing allies in The Empire Strikes Back (1980)."
+  ],
+  "women": [
+   "no",
+   "The Wampa in The Empire Strikes Back (1980) is a beast, not presented as a female character or a woman."
+  ],
+  "red": [
+   "no",
+   "Wampa's signature look is white fur; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Wampa is a fully grown beast in The Empire Strikes Back (1980), not a young animal or child."
+  ],
+  "mortal": [
+   "no",
+   "The Wampa is a wampa, a huge predatory beast rather than a person of ordinary human physiology, so No Powers does not apply."
+  ]
+ },
+ "starwars:Watto": {
+  "magic": [
+   "no",
+   "Watto fights with junk dealing and gambling; he casts no spells and wields no sorcery or enchanted items in The Phantom Menace and Attack of the Clones."
+  ],
+  "psychic": [
+   "no",
+   "Watto has no telepathy, telekinesis or mind control; his fighting in The Phantom Menace and Attack of the Clones is junk dealing and gambling."
+  ],
+  "aquatic": [
+   "no",
+   "Watto breathes air and has no water breathing, swimming power or water control; he fights on land with junk dealing and gambling."
+  ],
+  "fire": [
+   "no",
+   "Watto's weapons in The Phantom Menace and Attack of the Clones are junk dealing and gambling; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Watto's kit of junk dealing and gambling freezes or chills, and he has no cold or ice power in The Phantom Menace and Attack of the Clones."
+  ],
+  "electric": [
+   "no",
+   "Watto fights with junk dealing and gambling and wields no lightning, shock prod or electrical weapon in The Phantom Menace and Attack of the Clones."
+  ],
+  "tech": [
+   "no",
+   "Watto relies on junk dealing and gambling rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Watto fights openly with junk dealing and gambling; he has no camouflage, disguise or infiltration feat of his own in The Phantom Menace and Attack of the Clones."
+  ],
+  "teleport": [
+   "no",
+   "Watto travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Phantom Menace and Attack of the Clones."
+  ],
+  "healing": [
+   "no",
+   "Watto has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Phantom Menace and Attack of the Clones."
+  ],
+  "giants": [
+   "no",
+   "Watto is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Watto is male and is referred to as he throughout The Phantom Menace and Attack of the Clones, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Watto's signature look is blue-gray Toydarian skin with a brown vest; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Watto is an adult in The Phantom Menace and Attack of the Clones, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Watto is a Toydarian who flies on his own wings and shrugs off Qui-Gon's mind trick ('Mind tricks don't work on me'), so he is not ordinary physiology."
+  ]
+ },
+ "starwars:Wedge Antilles": {
+  "magic": [
+   "no",
+   "Wedge Antilles fights with an X-wing; he casts no spells and wields no sorcery or enchanted items in the original trilogy and Rebels."
+  ],
+  "psychic": [
+   "no",
+   "Wedge Antilles has no telepathy, telekinesis or mind control; his fighting in the original trilogy and Rebels is an X-wing."
+  ],
+  "aquatic": [
+   "no",
+   "Wedge Antilles breathes air and has no water breathing, swimming power or water control; he fights on land with an X-wing."
+  ],
+  "fire": [
+   "no",
+   "Wedge Antilles's weapons in the original trilogy and Rebels are an X-wing; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Wedge Antilles's kit of an X-wing freezes or chills, and he has no cold or ice power in the original trilogy and Rebels."
+  ],
+  "electric": [
+   "no",
+   "Wedge Antilles fights with an X-wing and wields no lightning, shock prod or electrical weapon in the original trilogy and Rebels."
+  ],
+  "tech": [
+   "no",
+   "Wedge Antilles relies on an X-wing rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Wedge Antilles fights openly with an X-wing; he has no camouflage, disguise or infiltration feat of his own in the original trilogy and Rebels."
+  ],
+  "teleport": [
+   "no",
+   "Wedge Antilles travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the original trilogy and Rebels."
+  ],
+  "healing": [
+   "no",
+   "Wedge Antilles has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in the original trilogy and Rebels."
+  ],
+  "giants": [
+   "no",
+   "Wedge Antilles is human-sized, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Wedge Antilles is male and is referred to as he throughout the original trilogy and Rebels, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wedge's X-wing flight suit is orange with a white vest; the look reads as orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Wedge Antilles is an adult in the original trilogy and Rebels, not a child or teenager."
+  ]
+ },
+ "starwars:Wicket": {
+  "flight": [
+   "no",
+   "Wicket fights on the ground with a spear and sling; he has no wings, jetpack or flying power and no piloting feat of his own in Return of the Jedi and the Ewok films."
+  ],
+  "magic": [
+   "no",
+   "Wicket fights with a spear and sling; he casts no spells and wields no sorcery or enchanted items in Return of the Jedi and the Ewok films."
+  ],
+  "psychic": [
+   "no",
+   "Wicket has no telepathy, telekinesis or mind control; his fighting in Return of the Jedi and the Ewok films is a spear and sling."
+  ],
+  "aquatic": [
+   "no",
+   "Wicket breathes air and has no water breathing, swimming power or water control; he fights on land with a spear and sling."
+  ],
+  "fire": [
+   "no",
+   "Wicket's weapons in Return of the Jedi and the Ewok films are a spear and sling; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Wicket's kit of a spear and sling freezes or chills, and he has no cold or ice power in Return of the Jedi and the Ewok films."
+  ],
+  "electric": [
+   "no",
+   "Wicket fights with a spear and sling and wields no lightning, shock prod or electrical weapon in Return of the Jedi and the Ewok films."
+  ],
+  "tech": [
+   "no",
+   "Wicket relies on a spear and sling rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Wicket fights openly with a spear and sling; he has no camouflage, disguise or infiltration feat of his own in Return of the Jedi and the Ewok films."
+  ],
+  "teleport": [
+   "no",
+   "Wicket travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Return of the Jedi and the Ewok films."
+  ],
+  "healing": [
+   "no",
+   "Wicket has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Return of the Jedi and the Ewok films."
+  ],
+  "giants": [
+   "no",
+   "Wicket is under a meter tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Wicket is male and is referred to as he throughout Return of the Jedi and the Ewok films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wicket's signature look is brown fur and an orange hood; red is not the dominant color of the design."
+  ]
+ },
+ "starwars:Wrecker": {
+  "flight": [
+   "no",
+   "Wrecker fights on the ground with great strength and explosives; he has no wings, jetpack or flying power and no piloting feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "magic": [
+   "no",
+   "Wrecker fights with great strength and explosives; he casts no spells and wields no sorcery or enchanted items in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "psychic": [
+   "no",
+   "Wrecker has no telepathy, telekinesis or mind control; his fighting in The Clone Wars season 7 and The Bad Batch is great strength and explosives."
+  ],
+  "aquatic": [
+   "no",
+   "Wrecker breathes air and has no water breathing, swimming power or water control; he fights on land with great strength and explosives."
+  ],
+  "fire": [
+   "no",
+   "Wrecker's weapons in The Clone Wars season 7 and The Bad Batch are great strength and explosives; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Wrecker's kit of great strength and explosives freezes or chills, and he has no cold or ice power in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "electric": [
+   "no",
+   "Wrecker fights with great strength and explosives and wields no lightning, shock prod or electrical weapon in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "tech": [
+   "no",
+   "Wrecker relies on great strength and explosives rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Wrecker fights openly with great strength and explosives; he has no camouflage, disguise or infiltration feat of his own in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "teleport": [
+   "no",
+   "Wrecker travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "healing": [
+   "no",
+   "Wrecker has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in The Clone Wars season 7 and The Bad Batch."
+  ],
+  "giants": [
+   "no",
+   "Wrecker is a heavily built clone of about 2 meters, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Wrecker is male and is referred to as he throughout The Clone Wars season 7 and The Bad Batch, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wrecker's signature look is gray armor and a scarred bald head; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Wrecker is an adult in The Clone Wars season 7 and The Bad Batch, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Wrecker is a Clone Force 99 clone whose mutation gives him great strength, tearing apart droids and lifting heavy machinery, beyond ordinary human limits."
+  ]
+ },
+ "starwars:Yoda": {
+  "flight": [
+   "no",
+   "Yoda fights on the ground with Ataru lightsaber combat and the Force; he has no wings, jetpack or flying power and no piloting feat of his own in the prequel and original trilogies and The Clone Wars."
+  ],
+  "magic": [
+   "no",
+   "Yoda draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Yoda breathes air and has no water breathing, swimming power or water control; he fights on land with Ataru lightsaber combat and the Force."
+  ],
+  "fire": [
+   "no",
+   "Yoda's weapons in the prequel and original trilogies and The Clone Wars are Ataru lightsaber combat and the Force; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Yoda's kit of Ataru lightsaber combat and the Force freezes or chills, and he has no cold or ice power in the prequel and original trilogies and The Clone Wars."
+  ],
+  "electric": [
+   "no",
+   "Yoda uses no Force lightning and carries no electrical weapon; his attacks in the prequel and original trilogies and The Clone Wars are Ataru lightsaber combat and the Force."
+  ],
+  "tech": [
+   "no",
+   "Yoda relies on Ataru lightsaber combat and the Force rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Yoda fights openly with Ataru lightsaber combat and the Force; he has no camouflage, disguise or infiltration feat of his own in the prequel and original trilogies and The Clone Wars."
+  ],
+  "teleport": [
+   "no",
+   "Yoda travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in the prequel and original trilogies and The Clone Wars."
+  ],
+  "healing": [
+   "no",
+   "Yoda has no Force healing, regeneration or power to heal others; he recovers from wounds at an ordinary pace in the prequel and original trilogies and The Clone Wars."
+  ],
+  "giants": [
+   "no",
+   "Yoda is 66 centimeters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Yoda is male and is referred to as he throughout the prequel and original trilogies and The Clone Wars, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Yoda's signature look is green skin and a brown robe; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Yoda is an adult in the prequel and original trilogies and The Clone Wars, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Yoda is a Force user (psychic in this game), with powers beyond any ordinary person in the prequel and original trilogies and The Clone Wars."
+  ]
+ },
+ "starwars:Zeb Orrelios": {
+  "flight": [
+   "no",
+   "Zeb Orrelios fights on the ground with a bo-rifle and Lasan honor guard training; he has no wings, jetpack or flying power and no piloting feat of his own in Star Wars Rebels and The Mandalorian."
+  ],
+  "magic": [
+   "no",
+   "Zeb Orrelios fights with a bo-rifle and Lasan honor guard training; he casts no spells and wields no sorcery or enchanted items in Star Wars Rebels and The Mandalorian."
+  ],
+  "psychic": [
+   "no",
+   "Zeb Orrelios has no telepathy, telekinesis or mind control; his fighting in Star Wars Rebels and The Mandalorian is a bo-rifle and Lasan honor guard training."
+  ],
+  "aquatic": [
+   "no",
+   "Zeb Orrelios breathes air and has no water breathing, swimming power or water control; he fights on land with a bo-rifle and Lasan honor guard training."
+  ],
+  "fire": [
+   "no",
+   "Zeb Orrelios's weapons in Star Wars Rebels and The Mandalorian are a bo-rifle and Lasan honor guard training; he carries no flamethrower and commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in Zeb Orrelios's kit of a bo-rifle and Lasan honor guard training freezes or chills, and he has no cold or ice power in Star Wars Rebels and The Mandalorian."
+  ],
+  "electric": [
+   "no",
+   "Zeb Orrelios fights with a bo-rifle and Lasan honor guard training and wields no lightning, shock prod or electrical weapon in Star Wars Rebels and The Mandalorian."
+  ],
+  "tech": [
+   "no",
+   "Zeb Orrelios relies on a bo-rifle and Lasan honor guard training rather than powered armor, robotics, cybernetics or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Zeb Orrelios fights openly with a bo-rifle and Lasan honor guard training; he has no camouflage, disguise or infiltration feat of his own in Star Wars Rebels and The Mandalorian."
+  ],
+  "teleport": [
+   "no",
+   "Zeb Orrelios travels on foot, by speeder or aboard starships; he never teleports, blinks or opens portals in Star Wars Rebels and The Mandalorian."
+  ],
+  "healing": [
+   "no",
+   "Zeb Orrelios has no healing factor and cannot heal allies; he recovers from wounds at an ordinary pace in Star Wars Rebels and The Mandalorian."
+  ],
+  "giants": [
+   "no",
+   "Zeb Orrelios is about 1.98 meters tall, short of the roughly eight-foot (2.4 meter) Giant Problems line, and never grows larger."
+  ],
+  "women": [
+   "no",
+   "Zeb Orrelios is male and is referred to as he throughout Star Wars Rebels and The Mandalorian, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Zeb Orrelios's signature look is purple-gray Lasat fur and an orange jumpsuit; red is not the dominant color of the design."
+  ],
+  "kids": [
+   "no",
+   "Zeb Orrelios is an adult in Star Wars Rebels and The Mandalorian, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Zeb is a Lasat whose species strength outmatches human troopers, and in Rebels 'Legends of the Lasat' he guides the Ghost by the Ashla, so he is not a No Powers pick."
   ]
  },
  "toons:Amethyst": {
