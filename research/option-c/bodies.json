@@ -381,6 +381,130 @@
   "games:Spawn": {
    "grade": "superhuman",
    "mechanism": "Demonic healing of severe and internal wounds"
+  },
+  "invincible:Invincible": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability: stopped a nuclear missile in space unharmed (#52)"
+  },
+  "invincible:Omni-Man": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability"
+  },
+  "invincible:Thragg": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability: Dinosaurus's claws and teeth break on him (#90-91)"
+  },
+  "invincible:Conquest": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability"
+  },
+  "invincible:Anissa": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability"
+  },
+  "invincible:Thaedus": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability"
+  },
+  "invincible:Kregg": {
+   "grade": "extreme",
+   "mechanism": "Viltrumite near-invulnerability: unaffected by Viltrum's explosion (#75)"
+  },
+  "invincible:Kid Omni-Man": {
+   "grade": "superhuman",
+   "mechanism": "Half-Viltrumite toughness: the Mauler Twins could not harm him (#51-52)"
+  },
+  "invincible:Atom Eve": {
+   "grade": "superhuman",
+   "mechanism": "Force fields and energy armour"
+  },
+  "invincible:Allen the Alien": {
+   "grade": "extreme",
+   "mechanism": "Near-Viltrumite durability after his upgrade (#38)"
+  },
+  "invincible:Battle Beast": {
+   "grade": "extreme",
+   "mechanism": "Near-invulnerable Dornian hide: bullets have no effect (#19)"
+  },
+  "invincible:The Immortal": {
+   "grade": "extreme",
+   "mechanism": "Invulnerability: an anti-tank missile barely slows him"
+  },
+  "invincible:Robot": {
+   "grade": "hardy",
+   "mechanism": "Armoured drone bodies take the hits for him"
+  },
+  "invincible:Rex Splode": {
+   "grade": "hardy",
+   "mechanism": "Durable for a human: survived Monster Girl's beating (#9) and a gunshot to the head (#41)"
+  },
+  "invincible:Dupli-Kate": {
+   "grade": "hardy",
+   "mechanism": "Any surviving duplicate keeps her alive (#46)"
+  },
+  "invincible:Monster Girl": {
+   "grade": "superhuman",
+   "mechanism": "Bulletproof monster hide that resists heat, cold, radiation and explosions"
+  },
+  "invincible:Shrinking Ray": {
+   "grade": "hardy",
+   "mechanism": "Hard to hit at six inches"
+  },
+  "invincible:Black Samson": {
+   "grade": "superhuman",
+   "mechanism": "Withstands high-calibre bullets and a terminal-velocity fall"
+  },
+  "invincible:Bulletproof": {
+   "grade": "extreme",
+   "mechanism": "Near-invulnerability, \"almost as invulnerable as Omni-Man\" (#14)"
+  },
+  "invincible:Darkwing": {
+   "grade": "hardy",
+   "mechanism": "Armoured costume"
+  },
+  "invincible:War Woman": {
+   "grade": "superhuman",
+   "mechanism": "Near-impervious body"
+  },
+  "invincible:Cecil Stedman": {
+   "grade": "hardy",
+   "mechanism": "GDA agents and teleport escapes"
+  },
+  "invincible:Angstrom Levy": {
+   "grade": "superhuman",
+   "mechanism": "Surgically enhanced strength and toughness: survived Mark's beatings (#33, #51)"
+  },
+  "invincible:Dinosaurus": {
+   "grade": "superhuman",
+   "mechanism": "Durable dinosaur hide: survived Omnipotus's energy blast (#87)"
+  },
+  "invincible:Powerplex": {
+   "grade": "superhuman",
+   "mechanism": "Absorbs energy and impacts"
+  },
+  "invincible:Red Rush": {
+   "grade": "hardy",
+   "mechanism": "Speed: hard to catch"
+  },
+  "invincible:Aquarus": {
+   "grade": "superhuman",
+   "mechanism": "Withstands ocean pressure and cold"
+  },
+  "invincible:Martian Man": {
+   "grade": "superhuman",
+   "mechanism": "Survives vacuum and re-entry heat"
+  },
+  "invincible:Green Ghost": {
+   "grade": "superhuman",
+   "mechanism": "Intangibility: attacks pass through him"
+  },
+  "invincible:Darkwing II": {
+   "grade": "hardy",
+   "mechanism": "Thin strength exoskeleton"
+  },
+  "invincible:Mauler Twins": {
+   "grade": "superhuman",
+   "mechanism": "Tough, enlarged bodies"
   }
  },
  "noDurability": {

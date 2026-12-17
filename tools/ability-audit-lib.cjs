@@ -9,7 +9,7 @@ const vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '..');
 const LEGACY_POOL_IDS = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars'];
 // Pools registered by data/new-pool-core.js (DC, Middle-earth, Harry Potter, ...).
-const ADDED_POOL_IDS = ['dc', 'lotr', 'harrypotter', 'anime'];
+const ADDED_POOL_IDS = ['dc', 'lotr', 'harrypotter', 'anime', 'invincible'];
 const POOL_IDS = [...LEGACY_POOL_IDS, ...ADDED_POOL_IDS, 'actionmovies'];
 // Research and completeness checks include the founding Action Movies roster.
 // Campaign audits cover new Action Movies entries while the founding entries
@@ -19,10 +19,10 @@ const EXTRA_POOL_FILES = { actionmovies: 'data/pools-action-movies.js' };
 const POWER_TAGS = ['flight', 'magic', 'psychic', 'aquatic', 'fire', 'ice', 'electric',
   'tech', 'stealth', 'teleport', 'healing', 'giants'];
 // Same order as the <script> tags in index.html.
-const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/mcu-top45-profiles.js', 'data/mcu-black-order-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/toons-top45-profiles.js', 'data/games-profiles.js', 'data/mixed-top45-profiles.js', 'data/games-spawn-profiles.js', 'data/games-catchup-2-profiles.js', 'data/muppets-profiles.js', 'data/pokemon-guides-part1.js', 'data/starwars-profiles.js',
-  'data/new-pool-core.js', 'data/pools-dc.js', 'data/pools-middle-earth.js', 'data/pools-harry-potter.js', 'data/pools-anime.js',
+const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/mcu-top45-profiles.js', 'data/mcu-black-order-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/toons-top45-profiles.js', 'data/games-profiles.js', 'data/mixed-top45-profiles.js', 'data/games-spawn-profiles.js', 'data/action-movies-profiles.js', 'data/games-catchup-1-profiles.js', 'data/games-catchup-2-profiles.js', 'data/muppets-profiles.js', 'data/pokemon-guides-part1.js', 'data/starwars-profiles.js',
+  'data/new-pool-core.js', 'data/pools-dc.js', 'data/pools-middle-earth.js', 'data/pools-harry-potter.js', 'data/pools-anime.js', 'data/pools-invincible.js',
   'data/new-pool-traits.js', 'data/new-pool-powers.js',
-  'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js', 'data/pool-lore-anime.js', 'data/pool-lore-pokemon-part2.js',
+  'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js', 'data/pool-lore-anime.js', 'data/pool-lore-invincible.js', 'data/pool-lore-pokemon-part2.js',
   'data/character-abilities.js', 'data/campaign-eligibility.js', 'data/variant-form-research.js', 'data/campaign-disposition-notes.js', 'data/campaign.js'];
 
 function read(p) { return fs.readFileSync(path.join(ROOT, p), 'utf8'); }

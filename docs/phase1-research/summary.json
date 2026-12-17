@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1313,
-    "forms": 300,
-    "cells": 25808,
-    "yes": 2670,
-    "no": 5119,
-    "needsReview": 18019,
-    "existingSourceYes": 1283,
-    "existingCarryoverYes": 263,
-    "existingTraitYes": 571,
-    "individualFormYes": 350,
-    "individualFormNo": 330,
+    "base": 1456,
+    "forms": 316,
+    "cells": 28352,
+    "yes": 3078,
+    "no": 9628,
+    "needsReview": 15646,
+    "existingSourceYes": 1465,
+    "existingCarryoverYes": 255,
+    "existingTraitYes": 722,
+    "individualFormYes": 436,
+    "individualFormNo": 500,
     "explicitDisputeNo": 30,
-    "formIdentityYes": 35,
-    "formIdentityNo": 184,
+    "formIdentityYes": 32,
+    "formIdentityNo": 165,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 320,
+    "positiveEvidenceDerivedNo": 337,
     "formHolds": 6,
-    "ledgerYes": 422,
-    "ledgerNo": 1713,
+    "ledgerYes": 1146,
+    "ledgerNo": 6445,
     "ledgerUnresolved": 153,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -75,9 +75,9 @@
       "games": {
         "characters": 137,
         "forms": 71,
-        "yes": 367,
-        "no": 526,
-        "needsReview": 2435
+        "yes": 462,
+        "no": 1461,
+        "needsReview": 1405
       },
       "pokemon": {
         "characters": 151,
@@ -89,9 +89,9 @@
       "starwars": {
         "characters": 108,
         "forms": 8,
-        "yes": 233,
-        "no": 238,
-        "needsReview": 1385
+        "yes": 269,
+        "no": 1545,
+        "needsReview": 42
       },
       "dc": {
         "characters": 105,
@@ -115,17 +115,24 @@
         "needsReview": 1499
       },
       "anime": {
-        "characters": 12,
-        "forms": 12,
-        "yes": 65,
-        "no": 319,
+        "characters": 24,
+        "forms": 27,
+        "yes": 110,
+        "no": 706,
+        "needsReview": 0
+      },
+      "invincible": {
+        "characters": 31,
+        "forms": 1,
+        "yes": 71,
+        "no": 441,
         "needsReview": 0
       },
       "actionmovies": {
-        "characters": 8,
+        "characters": 108,
         "forms": 3,
-        "yes": 21,
-        "no": 155,
+        "yes": 182,
+        "no": 1594,
         "needsReview": 0
       }
     }

@@ -5,21 +5,27 @@
 (function(g){
  const raw={
   women:{
+    anime:'Android 18',
+    invincible:'Anissa|Atom Eve|Dupli-Kate|Monster Girl|War Woman',
     dc:'Wonder Woman|Mera|Black Canary|Hawkgirl|Zatanna|Big Barda|Vixen|Supergirl (Kara Zor-El)|Power Girl|Starfire|Raven|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Amanda Waller|Cheetah|Circe|Giganta|Poison Ivy|Killer Frost|Death of the Endless|Perpetua',
     lotr:'Arwen Undómiel|Galadriel|Lúthien Tinúviel|Melian|Elwing|Idril Celebrindal|Aredhel|Nienor Níniel|Éowyn|Tar-Míriel|Ungoliant|Varda (Elbereth)|Vairë|Yavanna|Estë|Nienna|Vána|Nessa|Uinen|Arien',
     harrypotter:'Hermione Granger|Minerva McGonagall|Lily Potter|Luna Lovegood|Ginny Weasley|Molly Weasley|Narcissa Malfoy|Bellatrix Lestrange|Dolores Umbridge|Nymphadora Tonks|Tina Goldstein|Queenie Goldstein|Leta Lestrange|Seraphina Picquery|Nagini|Winky|Pomona Sprout|Sybill Trelawney|Madam Poppy Pomfrey|Madam Hooch|Rita Skeeter|Amelia Bones|Cho Chang|Fleur Delacour|Madame Maxime|Lavender Brown|Parvati Patil|Padma Patil|Pansy Parkinson|Rowena Ravenclaw|Helga Hufflepuff|The Grey Lady (Helena Ravenclaw)|Moaning Myrtle'
   },
   kids:{
+    invincible:'Invincible|Kid Omni-Man|Atom Eve|Rex Splode',
     anime:'Ichigo Kurosaki',
     dc:'Shazam|Robin (Damian Wayne)|Red Robin (Tim Drake)|Blue Beetle (Jaime Reyes)|Superboy (Conner Kent)|Jon Kent|Static|Beast Boy|Raven|Supergirl (Kara Zor-El)',
     harrypotter:'Harry Potter|Hermione Granger|Ron Weasley|Neville Longbottom|Luna Lovegood|Ginny Weasley|Fred Weasley|George Weasley|Draco Malfoy|Regulus Black|Cho Chang|Cedric Diggory|Seamus Finnigan|Dean Thomas|Lavender Brown|Parvati Patil|Padma Patil|Lee Jordan|Pansy Parkinson|Vincent Crabbe|Gregory Goyle|Oliver Wood'
   },
   mortal:{
+    invincible:'Robot|Darkwing|Cecil Stedman',
     dc:'Batman|Green Arrow|Nightwing|Robin (Damian Wayne)|Red Robin (Tim Drake)|Red Hood|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Alfred Pennyworth|Lucius Fox|Commissioner James Gordon|Joker|Lex Luthor|Riddler|Penguin|Talia al Ghul|Scarecrow|Two-Face|Deadshot|Peacemaker|Amanda Waller',
     lotr:'Frodo Baggins|Samwise Gamgee|Meriadoc Brandybuck|Peregrin Took|Bilbo Baggins|Aragorn|Boromir|Faramir|Denethor II|Théoden|Éowyn|Éomer|Gríma Wormtongue|Gimli|Thorin Oakenshield|Balin|Dwalin|Dáin II Ironfoot|Glóin|Bard the Bowman|Beren Erchamion|Húrin Thalion|Túrin Turambar|Nienor Níniel|Ar-Pharazôn|Elendil|Isildur|Anárion|Amandil',
     harrypotter:'Jacob Kowalski|Argus Filch'
   },
   red:{
+    anime:'Jiren',
+    invincible:'Omni-Man|Kid Omni-Man|War Woman|Dinosaurus|Red Rush',
     dc:'Superman|Supergirl (Kara Zor-El)|The Flash (Barry Allen)|The Flash (Wally West)|Shazam|Robin (Damian Wayne)|Red Hood|Atrocitus|Harley Quinn',
     lotr:'Smaug',
     harrypotter:'Fawkes'
@@ -42,20 +48,20 @@
  kids:{
    mcu:"Miles Morales",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
-   games:"Atreus|Ellie|Ness|Ash Ketchum|Link",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
-   starwars:"Grogu|Omega|Ezra Bridger"
+   starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
-   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief",
+   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
-   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest"
+   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
    mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
-   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn",
+   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman",
    pokemon:"Charmeleon|Krabby|Kingler|Magmar|Voltorb|Electrode|Paras|Parasect|Vileplume|Jynx|Flareon",
    starwars:"Darth Maul",
    dc:"Red Robin (Tim Drake)|Batwoman"
@@ -106,11 +112,33 @@
    "red:games:Zangief":{reason:"He wears red wrestling trunks with gold trim in Street Fighter II, a red cloak from Alpha 2, a red suit in Street Fighter V and red-and-white tights in Street Fighter 6.",url:"https://streetfighter.fandom.com/wiki/Zangief"},
    "mortal:games:Zangief":{reason:"The page describes a huge scarred bodybuilder and strongman who wrestles bears, with no superhuman powers listed.",url:"https://streetfighter.fandom.com/wiki/Zangief"},
    'red:games:Shao Kahn':{reason:'Shao Kahn wears a red cape, red shoulder armor and red shin guards.'},
+   "kids:games:Amy Rose":{"reason": "Sega lists Amy Rose as 12 years old in her official profile across the modern Sonic games.", "url": "https://sonic.fandom.com/wiki/Amy_Rose"},
+   "mortal:games:Ash Ketchum":{"reason": "An ordinary human boy whose battles are fought by his Pokémon, with no superpower of his own in the anime.", "url": "https://en.wikipedia.org/wiki/Ash_Ketchum"},
+   "mortal:games:Big Boss":{"reason": "A human soldier whose edge is CQC, marksmanship and survival training, with no superhuman powers.", "url": "https://en.wikipedia.org/wiki/Big_Boss_(Metal_Gear)"},
+   "kids:games:Chrono":{"reason": "Crono is a 17-year-old boy from Truce at the start of Chrono Trigger (1995).", "url": "https://squareenix.fandom.com/wiki/Crono"},
+   "mortal:games:Dr. Eggman":{"reason": "An ordinary human scientist with a 300 IQ who fights through robots and mechs, with no superhuman powers.", "url": "https://en.wikipedia.org/wiki/Doctor_Eggman"},
+   "red:games:Dr. Eggman":{"reason": "His signature look is a red jacket with a black-and-yellow trim and goggles, red since Sonic Adventure (1998).", "url": "https://en.wikipedia.org/wiki/Doctor_Eggman"},
+   "mortal:games:Dr. Light":{"reason": "An elderly human roboticist who builds Mega Man and his upgrade capsules, with no powers of his own.", "url": "https://en.wikipedia.org/wiki/List_of_Mega_Man_characters"},
+   "mortal:games:Dr. Neo Cortex":{"reason": "A human mad scientist who avoids physical fights and relies on his ray gun, inventions and mutants (Crash Bandicoot series).", "url": "https://en.wikipedia.org/wiki/Doctor_Neo_Cortex"},
+   "mortal:games:Dr. Wily":{"reason": "An elderly human scientist who fights through Robot Masters and machines and grovels when defeated.", "url": "https://en.wikipedia.org/wiki/List_of_Mega_Man_characters"},
+   "mortal:games:Duke Nukem":{"reason": "An ordinary human action hero who relies on guns, explosives and a jetpack, with no superpowers.", "url": "https://en.wikipedia.org/wiki/Duke_Nukem"},
+   "mortal:games:Falco Lombardi":{"reason": "An ordinary pilot, an anthropomorphic falcon with no superpowers, who fights with his Arwing and blaster.", "url": "https://en.wikipedia.org/wiki/Star_Fox_64"},
+   "mortal:games:Fox McCloud":{"reason": "An ordinary pilot, an anthropomorphic fox with no superpowers, who fights with the Arwing, Landmaster and a blaster.", "url": "https://en.wikipedia.org/wiki/Star_Fox_64"},
+   "mortal:games:Garrus Vakarian":{"reason": "An ordinary turian soldier with no biotics or superhuman powers, whose edge is marksmanship and tech gear.", "url": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian"},
+   "mortal:games:Gordon Freeman":{"reason": "An ordinary human physicist whose protection is the HEV suit and whose weapons are a crowbar, guns and the Gravity Gun.", "url": "https://en.wikipedia.org/wiki/Gordon_Freeman"},
+   "mortal:games:Isabelle":{"reason": "A shih tzu town secretary with no superpowers, who fights in Smash with everyday tools.", "url": "https://en.wikipedia.org/wiki/Isabelle_(Animal_Crossing)"},
+   "mortal:games:Jim Raynor":{"reason": "An ordinary human former marshal whose edge is powered combat armor, firearms and command, with no psionic powers.", "url": "https://starcraft.fandom.com/wiki/Jim_Raynor"},
+   "mortal:games:Jinx":{"reason": "An ordinary human criminal from Zaun whose threat is her homemade guns and explosives, with no superpowers.", "url": "https://wikiwand.com/en/articles/Jinx_(League_of_Legends)"},
    'red:games:Blinky':{reason:'Blinky is PAC-MAN’s red ghost.',url:'https://www.namcogames.com/_guides/User_Guide_-_PAC-MAN_Plus_by_Namco.pdf'},
    'red:muppets:Red Fraggle':{reason:'Red Fraggle has a distinct red/orange signature design.',url:'https://www.henson.com/fraggle-rock/'},
    'red:muppets:Elmo':{reason:'Elmo is a red-furred Sesame Street Muppet.',url:'https://www.sesameworkshop.org/characters'},
    'red:lotr:Glaurung':{reason:'Glaurung is described as golden, not red.',url:'https://tolkiengateway.net/wiki/Glaurung',excluded:true},
    'red:games:Scorpion':{reason:'Scorpion’s signature design is yellow, not red.',url:'https://www.mortalkombat.com/',excluded:true},
+   "kids:starwars:Wicket":{reason:"Wookieepedia calls Wicket 'still a young Ewok' in his story, and in Return of the Jedi and the Ewok films he is a youngster, played by an eleven-year-old Warwick Davis.",url:"https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"},
+   "mortal:starwars:Dryden Vos":{reason:"Dryden Vos is a Near-Human crime lord whose only weapons are kinetite blades and his Crimson Dawn guards; he shows no superhuman ability in Solo.",url:"https://starwars.fandom.com/wiki/Dryden_Vos"},
+   "mortal:starwars:Omega":{reason:"Omega is a pure, unaltered clone of Jango Fett with none of Clone Force 99's mutations; she fights with an energy bow and her wits (The Bad Batch).",url:"https://starwars.fandom.com/wiki/Omega"},
+   "mortal:starwars:Wicket":{reason:"Wicket is an Ewok scout who fights with a spear and sling and has no superhuman ability, the same standard used for Kuiil and Nien Nunb.",url:"https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"},
+   "mortal:starwars:Jar Jar Binks":{reason:"Jar Jar is a Gungan whose only edges are swimming and luck; like Admiral Ackbar he has no superhuman ability, so he counts as a mortal.",url:"https://starwars.fandom.com/wiki/Jar_Jar_Binks"},
    'red:starwars:Savage Opress':{reason:'Savage Opress has yellow and black markings, not red.',url:'https://www.starwars.com/databank/savage-opress',excluded:true},
    'red:pokemon:Charmander':{reason:'Charmander is orange, not red.',url:'https://www.pokemon.com/us/pokedex/charmander',excluded:true},
    // Base women verdicts for the Ghost Rider forms of existing characters (2026-12-12): a form inherits its base's women ruling.
