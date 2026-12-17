@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 142 |
-| Reviewed form decisions | 410 |
-| Forms with no reviewed decision (follow-up) | 158 |
+| Forms with at least one reviewed decision | 147 |
+| Reviewed form decisions | 420 |
+| Forms with no reviewed decision (follow-up) | 153 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -146,13 +146,18 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Alakazam → Mega Alakazam | psychic | — |
 | pokemon:Beedrill → Mega Beedrill | flight | — |
 | pokemon:Blastoise → Gigantamax Blastoise | giants | — |
+| pokemon:Blastoise → Mega Blastoise | aquatic | giants |
 | pokemon:Butterfree → Gigantamax Butterfree | giants, flight | — |
 | pokemon:Charizard → Gigantamax Charizard | fire, flight, giants | — |
 | pokemon:Charizard → Mega Charizard X | fire, flight | — |
 | pokemon:Charizard → Mega Charizard Y | fire, flight | — |
 | pokemon:Eevee → Gigantamax Eevee | giants | — |
 | pokemon:Exeggutor → Alolan Exeggutor | giants | — |
+| pokemon:Farfetch'd → Galarian Farfetch'd | flight | red |
 | pokemon:Gengar → Gigantamax Gengar | giants | — |
+| pokemon:Gengar → Mega Gengar | teleport | giants |
+| pokemon:Gyarados → Mega Gyarados | aquatic, giants | — |
+| pokemon:Kangaskhan → Mega Kangaskhan | fire | giants |
 | pokemon:Kingler → Gigantamax Kingler | giants, aquatic | — |
 | pokemon:Lapras → Gigantamax Lapras | giants, aquatic | — |
 | pokemon:Machamp → Gigantamax Machamp | giants | — |
@@ -177,7 +182,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (158)
+## Forms with no reviewed decision (153)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -262,11 +267,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | mcu:War Machine | Iron Patriot (Rhodey) |
 | mcu:Winter Soldier | Captain America (Bucky Barnes); White Wolf (Bucky Barnes) |
 | mcu:Wolverine | Old Man Logan; Phoenix Wolverine; Weapon X Wolverine |
-| pokemon:Blastoise | Mega Blastoise |
-| pokemon:Farfetch'd | Galarian Farfetch'd |
-| pokemon:Gengar | Mega Gengar |
-| pokemon:Gyarados | Mega Gyarados |
-| pokemon:Kangaskhan | Mega Kangaskhan |
 | pokemon:Meowth | Alolan Meowth; Galarian Meowth |
 | pokemon:Muk | Alolan Muk |
 | pokemon:Pikachu | Partner Pikachu |

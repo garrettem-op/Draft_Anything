@@ -1507,6 +1507,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/mixed-top45-profiles.js"></script>
 <script src="data/games-spawn-profiles.js"></script>
+<script src="data/pokemon-guides-part1.js"></script>
 <script src="data/starwars-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
 <script src="data/pools-dc.js?v=20261214-roster"></script>
@@ -4927,7 +4928,7 @@ function guideCollection(id) {
 }
 function renderGuideModal() {
   if (S.modal !== 'guide') return '';
-  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime'].filter(p => Object.keys(guideCollection(p)).length);
+  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime','pokemon'].filter(p => Object.keys(guideCollection(p)).length);
   if (!enabled.includes(S.guidePool)) S.guidePool = enabled[0] || 'mcu';
   const coll = guideCollection(S.guidePool);
   const names = Object.keys(coll);
@@ -4939,7 +4940,7 @@ function renderGuideModal() {
   const bullets = (items, empty) => list(items).length ? '<ul>' + list(items).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p class="muted">'+esc(empty)+'</p>';
   return `<div class="modal-back" data-act="close-modal"><div class="modal guide-modal" role="dialog" aria-modal="true" aria-label="Character research guide" data-stop="1">
     <div class="row" style="justify-content:space-between"><div><span class="eyebrow">Draft Anything research</span><h2 class="h">Character Guide</h2></div><button class="btn small" data-act="close-modal">Close</button></div>
-    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':'Cartoons'}</button>`).join('')}
+    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':p==='pokemon'?'Pokémon':'Cartoons'}</button>`).join('')}
       <input id="guide-q" aria-label="Find a character" type="search" data-input="guide-q" placeholder="Search ${names.length} characters" value="${esc(S.guideQuery)}">
       <button class="btn small" data-act="guide-reveal">${S.guideScores?'Hide scores':'Reveal scores'}</button>
     </div>
