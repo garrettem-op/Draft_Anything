@@ -512,6 +512,9 @@ const server=http.createServer((req,res)=>{
     const v=S.campaign,flight=CAMPAIGN_STAGES.length,slots=campaignSlots(v.sport,'flight');
     v.step=0;v.stageOrder[0]=flight;v.seed='mobile-surge-fixture';v.opponents={};
     v.surge=null;v.status='draft';v.result=null;v.validation='';
+    // This fixture lines Thor up beside Doctor Strange and Scarlet Witch (both God tier) and every Thor form is God
+    // tier, so the God-tier limit would correctly take his surge away. The limit has its own tests; switch it off here.
+    v.godCap=false;
     const thor=getCands('mashup').find(c=>c.pool==='mcu'&&c.n==='Thor');
     if(!thor||!campaignAllowed(thor,'flight'))throw Error('Thor should qualify as a flying character');
     const chosen=new Set([thor.id]);

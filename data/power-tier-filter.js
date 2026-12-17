@@ -149,6 +149,71 @@
   function save(storage, tiers) {
     try { if (storage) storage.setItem(STORE_KEY, JSON.stringify(normalize(tiers))); } catch (e) { /* storage full or blocked */ }
   }
+  // God-tier limit (owner request 2026-12-17): at most GOD_CAP God-tier characters in one lineup, whatever
+  // their universe, for the player and every CPU or human opponent. On by default; a setup switch turns it off.
+  // It does nothing when God tier itself is switched off. A character counts by what stands on the field: the
+  // identity drafted, or the form it surged into. Characters from generated "Any topic" pools never count.
+  const GOD_CAP = 2;
+  const CAP_KEY = 'da.godCap.v1';
+  let capActive = true;
+  function setCap(on) { capActive = on !== false; return capActive; }
+  function capOn() { return capActive; }
+  function loadCap(storage) {
+    try { const raw = storage && storage.getItem(CAP_KEY); return raw == null ? true : JSON.parse(raw) !== false; } catch (e) { return true; }
+  }
+  function saveCap(storage, on) {
+    try { if (storage) storage.setItem(CAP_KEY, JSON.stringify(on !== false)); } catch (e) { /* storage full or blocked */ }
+  }
+  const isGod = c => !!c && CLASSIFIED.has(c.pool) && tierOf(c) === 'god';
+  // God-tier members of a lineup (object of slot -> character, or an array), leaving out one slot and/or one
+  // character id: the spot being filled or replaced, or the character being checked.
+  function godCount(roster, except) {
+    const ex = except && typeof except === 'object' ? except : { slot: except };
+    const entries = Array.isArray(roster) ? roster.map((c, i) => [String(i), c]) : Object.entries(roster || {});
+    let n = 0;
+    for (const [slot, c] of entries) {
+      if (!c || (ex.slot != null && slot === ex.slot) || (ex.id != null && c.id === ex.id)) continue;
+      if (isGod(c)) n++;
+    }
+    return n;
+  }
+  // Would putting c into this lineup (at slot, replacing whoever is there) break the limit?
+  function capBlocks(c, roster, slot, on = capActive) {
+    if (!on || !isGod(c)) return false;
+    return godCount(roster, { slot: slot == null ? undefined : slot, id: c.id }) >= GOD_CAP;
+  }
+  function capFilter(list, roster, slot, on = capActive) {
+    if (!on || !Array.isArray(list)) return list;
+    return list.filter(c => !capBlocks(c, roster, slot, on));
+  }
+  // Power-surge forms for a character already in a lineup: when the rest of the lineup holds the limit, the
+  // God-tier forms drop out of the roll, the same way the tier filter drops them.
+  function capForms(base, forms, lineup, on = capActive) {
+    if (!on || !base || !lineup || !Array.isArray(forms) || !forms.length || !CLASSIFIED.has(base.pool)) return forms;
+    if (godCount(lineup, { id: base.id }) < GOD_CAP) return forms;
+    const root0 = base.variantBase ? { ...base, n: base.variantBase, variantBase: undefined, variantAbilities: undefined } : base;
+    return forms.filter(f => f && tierOf(formCandidate(root0, f)) !== 'god');
+  }
+  // Bring a finished lineup (slot -> character) under the limit: the God-tier members worth least at their spot
+  // are swapped for the best allowed non-God-tier character left in pool. value(c, slot) ranks characters.
+  function capRepair(roster, pool, value, on = capActive) {
+    if (!on || !roster || godCount(roster) <= GOD_CAP) return roster;
+    const out = { ...roster };
+    const used = new Set(Object.values(out).filter(Boolean).map(c => c.id));
+    const gods = Object.entries(out).filter(([, c]) => isGod(c)).sort((a, b) => value(a[1], a[0]) - value(b[1], b[0]));
+    for (const [slot] of gods.slice(0, gods.length - GOD_CAP)) {
+      let best = null;
+      for (const c of pool || []) {
+        if (!c || used.has(c.id) || isGod(c)) continue;
+        const v = value(c, slot);
+        if (!best || v > best.v) best = { c, v };
+      }
+      if (!best) break;
+      used.delete(out[slot].id); used.add(best.c.id); out[slot] = best.c;
+    }
+    return out;
+  }
+
   // Toggle one tier; at least one tier always stays on.
   function toggle(tiers, id) {
     const cur = normalize(tiers);
@@ -164,6 +229,14 @@
 
   // Setup panel. opts: { tiers, scope, count, disabled, note }. Clicks arrive as data-act="tier-toggle"
   // (or "tier-all") with data-scope and data-tier. Reuses the Mashup selector's styles.
+  // The God-tier limit switch, shown under the tiers while God tier is on (opts.cap: true/false; undefined hides it).
+  function capHTML(o, cur, esc, dis) {
+    if (typeof o.cap !== 'boolean' || !cur.includes('god')) return '';
+    const scope = esc(String(o.scope || 'c'));
+    const seg = [false, true].map(v => '<button type="button" data-act="godcap-toggle" data-scope="' + scope + '" data-v="' + (v ? 1 : 0) + '" aria-pressed="' + (o.cap === v) + '"' + dis + '>' + (v ? 'On' : 'Off') + '</button>').join('');
+    return '<div class="camp-rule god-cap"><div class="camp-rule-head"><b>God-tier limit</b><div class="seg">' + seg + '</div></div>'
+      + '<p class="note">On: each lineup may hold at most ' + GOD_CAP + ' God-tier characters, from any universe. Applies to ' + esc(o.capWho || 'you and every opponent') + '.</p></div>';
+  }
   function panelHTML(opts) {
     const o = opts || {}, cur = normalize(o.tiers), scope = String(o.scope || 'c');
     const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -178,11 +251,12 @@
       + '<div class="sec"><div><h3 class="h">Power tiers</h3><span class="note">' + esc(o.note || 'Choose which kinds of characters can appear across your selected pools, for you and every opponent.') + '</span></div>'
       + '<span class="num">' + cur.length + '/' + ALL.length + ' on</span></div>'
       + (isAll(cur) ? '' : '<div class="mashup-tools"><button class="btn small" data-act="tier-all" data-scope="' + esc(scope) + '"' + dis + '>Allow all tiers</button></div>')
-      + '<div class="mashup-options">' + buttons + '</div>' + count + '</div>';
+      + '<div class="mashup-options">' + buttons + '</div>' + count + capHTML(o, cur, esc, dis) + '</div>';
   }
 
   const api = Object.freeze({ TIERS, ALL, STORE_KEY, normalize, isAll, signature, tierOf, allows, filter, filterForms,
-    setActive, getActive, load, save, toggle, summary, panelHTML });
+    setActive, getActive, load, save, toggle, summary, panelHTML,
+    GOD_CAP, CAP_KEY, setCap, capOn, loadCap, saveCap, isGod, godCount, capBlocks, capFilter, capForms, capRepair });
   if (root) root.DA_TIER_FILTER = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

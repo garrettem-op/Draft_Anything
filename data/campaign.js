@@ -433,7 +433,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 function loadCampaign(){
   const saved=lsGet('da.campaign.v1',{}),v={...campaignDefault(),...saved};
   if(!SPORTS[v.sport]||!Number.isInteger(v.step)||v.step<0||v.step>10||!Array.isArray(v.history)){return campaignDefault();}
@@ -448,6 +448,7 @@ function loadCampaign(){
   if(!v.attempts||typeof v.attempts!=='object')v.attempts={};
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
+  v.godCap=v.godCap!==false;
   v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignRecoverHistory(v);
@@ -461,7 +462,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -526,6 +527,7 @@ function campaignReservedIds(v=S.campaign){
 }
 function campaignPlayerPickBlocked(c,v=S.campaign,rule=campaignStage().rule){
   if(v.rotatingBoard&&v.board?.step===v.step&&!v.board.ids.includes(c.id))return 'Not on this draft board.';
+  if(campaignGodCapBlocks(c,v))return 'God-tier limit: '+DA_TIER_FILTER.GOD_CAP+' per lineup.';
   return campaignHistoryReason(c,rule,'player',v)|| (campaignReservedIds(v).has(c.id)?'Drafted by CPU':'');
 }
 // Identity/color/age classifications remain their own legacy trait source.
@@ -740,7 +742,10 @@ function campaignFormQualifyChance(c,rule,pos,side,v){
 // The CPU rolls exactly like the player: one weighted, seeded roll per character per lineup.
 function campaignCpuSurgeSeed(v,index=0){return campaignStageSeed(v)+':cpu:'+index;}
 function campaignCpuRoll(c,pos,v,index=0){
-  const roll={sport:v.sport,roster:{[pos.id]:c},surge:null,status:'draft'};
+  // The rest of the CPU's lineup rides along so the God-tier limit can keep God-tier forms out of a full roll.
+  const lineup=index===0&&v?.godCap!==false&&v?.snake?.step===v?.step&&typeof campaignHydrateOpponent==='function'?campaignHydrateOpponent({roster:v.snake.cpu||{}}):{};
+  for(const [slot,x] of Object.entries(lineup))if(!x||x.id===c.id)delete lineup[slot];
+  const roll={sport:v.sport,roster:{...lineup,[pos.id]:c},surge:null,status:'draft'};
   useVariantSurge(roll,c.id,campaignCpuSurgeSeed(v,index));
   return variantRoster(roll)[pos.id]||c;
 }
@@ -971,6 +976,19 @@ function campaignSetTiers(v,tiers){
   if(!campaignSettingsOpen(v)||String(next)===String(v.tiers))return false;
   v.tiers=next;
   v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+  return true;
+}
+// God-tier limit (data/power-tier-filter.js): at most 2 God-tier characters in the player's lineup and in the CPU's,
+// counted as fielded (a surged form counts by its own tier). On by default; locked with the other campaign rules.
+function campaignGodCapBlocks(c,v=S.campaign,slot=v?.selected){
+  if(!c||v?.godCap===false||typeof DA_TIER_FILTER==='undefined')return false;
+  const lineup=typeof campaignVariantRoster==='function'?campaignVariantRoster(v):v.roster;
+  return DA_TIER_FILTER.capBlocks(c,lineup,slot,true);
+}
+function campaignSetGodCap(v,on){
+  if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
+  v.godCap=!!on;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
   return true;
 }
 function campaignSetSingleUse(v,on){
