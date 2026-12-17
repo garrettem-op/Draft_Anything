@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 246 |
-| Reviewed form decisions | 584 |
-| Forms with no reviewed decision (follow-up) | 54 |
+| Forms with at least one reviewed decision | 251 |
+| Reviewed form decisions | 596 |
+| Forms with no reviewed decision (follow-up) | 49 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -253,12 +253,16 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Lapras → Gigantamax Lapras | giants, aquatic | — |
 | pokemon:Machamp → Gigantamax Machamp | giants | — |
 | pokemon:Marowak → Alolan Marowak | fire | — |
+| pokemon:Meowth → Alolan Meowth | — | giants, flight |
+| pokemon:Meowth → Galarian Meowth | — | giants, flight |
 | pokemon:Meowth → Gigantamax Meowth | giants | — |
 | pokemon:Mewtwo → Mega Mewtwo X | psychic | — |
 | pokemon:Mewtwo → Mega Mewtwo Y | psychic | — |
+| pokemon:Muk → Alolan Muk | — | giants, flight |
 | pokemon:Ninetales → Alolan Ninetales | ice | fire |
 | pokemon:Pidgeot → Mega Pidgeot | flight | — |
 | pokemon:Pikachu → Gigantamax Pikachu | giants, electric | — |
+| pokemon:Pikachu → Partner Pikachu | electric, aquatic, flight | giants |
 | pokemon:Pinsir → Mega Pinsir | flight | — |
 | pokemon:Raichu → Alolan Raichu | electric, psychic | — |
 | pokemon:Sandshrew → Alolan Sandshrew | ice | — |
@@ -267,6 +271,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Slowbro → Mega Slowbro | psychic | — |
 | pokemon:Snorlax → Gigantamax Snorlax | giants | — |
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
+| pokemon:Venusaur → Mega Venusaur | — | giants, flight |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
@@ -281,7 +286,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
 | toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (54)
+## Forms with no reviewed decision (49)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -311,10 +316,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Tails | Super Tails |
 | games:Winston | Primal Rage Winston |
 | games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
-| pokemon:Meowth | Alolan Meowth; Galarian Meowth |
-| pokemon:Muk | Alolan Muk |
-| pokemon:Pikachu | Partner Pikachu |
-| pokemon:Venusaur | Mega Venusaur |
 | starwars:Ahsoka Tano | Ahsoka the White |
 | starwars:Darth Vader | Vader of Mustafar (Fully Restored) |
 | starwars:Emperor Palpatine | Clone Emperor Palpatine; Sith Eternal Palpatine |
