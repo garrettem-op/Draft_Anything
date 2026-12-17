@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 142 |
-| Reviewed form decisions | 410 |
-| Forms with no reviewed decision (follow-up) | 158 |
+| Forms with at least one reviewed decision | 164 |
+| Reviewed form decisions | 459 |
+| Forms with no reviewed decision (follow-up) | 136 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -90,11 +90,25 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
+| harrypotter:Credence Barebone → Obscurial Credence | flight | mortal |
+| harrypotter:Gellert Grindelwald → Grindelwald with Elder Wand | fire, magic | — |
+| harrypotter:Harry Potter → Harry Potter with Elder Wand | magic | giants |
 | harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
 | harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |
+| harrypotter:Nagini → Nagini (Human Maledictus) | — | magic, mortal |
+| harrypotter:Peter Pettigrew → Scabbers (Animagus Rat) | stealth, magic | giants |
+| harrypotter:Remus Lupin → Werewolf Remus Lupin | — | magic, giants |
 | harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
+| harrypotter:Severus Snape → Snape as Half-Blood Prince | magic | giants |
+| harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | — |
+| lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
+| lotr:Gollum (Sméagol) → Sméagol (Before the Ring) | — | stealth, flight |
+| lotr:Morgoth (Melkor) → Melkor Unbound | magic | mortal |
+| lotr:Saruman → Saruman of Many Colours | magic | mortal |
+| lotr:Sauron → Annatar, Lord of Gifts | stealth | mortal |
+| lotr:Sauron → Sauron with the One Ring | magic | mortal |
 | mcu:Beast → Cat-Beast | — | mortal |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
 | mcu:Blade → Blade Knight | magic, healing | red, kids, mortal, tech, stealth |
@@ -173,11 +187,19 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
+| toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
+| toons:Megatron → Galvatron (Megatron Reborn) | — | mortal, red |
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
+| toons:Optimus Prime → Jetfire-Powered Optimus Prime | flight | mortal |
+| toons:Popeye → Spinach-Powered Popeye | — | mortal, flight, giants |
+| toons:Shrek → Human Shrek | — | giants, magic, flight |
 | toons:Simba → Adult King Simba | — | kids |
+| toons:SpongeBob SquarePants → Invincibubble SpongeBob | flight | mortal |
+| toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
+| toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (158)
+## Forms with no reviewed decision (136)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -225,19 +247,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Tails | Super Tails |
 | games:Winston | Primal Rage Winston |
 | games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
-| harrypotter:Credence Barebone | Obscurial Credence |
-| harrypotter:Gellert Grindelwald | Grindelwald with Elder Wand |
-| harrypotter:Harry Potter | Harry Potter with Elder Wand |
-| harrypotter:Nagini | Nagini (Human Maledictus) |
-| harrypotter:Peter Pettigrew | Scabbers (Animagus Rat) |
-| harrypotter:Remus Lupin | Werewolf Remus Lupin |
-| harrypotter:Severus Snape | Snape as Half-Blood Prince |
-| harrypotter:Sirius Black | Sirius (Animagus Dog) |
-| lotr:Beorn | Beorn (Bear Form) |
-| lotr:Gollum (Sméagol) | Sméagol (Before the Ring) |
-| lotr:Morgoth (Melkor) | Melkor Unbound |
-| lotr:Saruman | Saruman of Many Colours |
-| lotr:Sauron | Annatar, Lord of Gifts; Sauron with the One Ring |
 | mcu:Adam Warlock | Magus (Corrupted Warlock) |
 | mcu:Black Panther | Black Panther with Infinity Gauntlet; Intergalactic Emperor T'Challa; King of the Dead Black Panther |
 | mcu:Captain America | Hydra Supreme (Steve Rogers) |
@@ -277,11 +286,3 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | starwars:Luke Skywalker | Dark Empire Luke; Grand Master Luke Skywalker |
 | starwars:Obi-Wan Kenobi | Force Spirit Obi-Wan |
 | starwars:Rey | Rey with Dyad Empowerment |
-| toons:Bugs Bunny | Big Chungus (Bugs Bunny) |
-| toons:Megatron | Galvatron (Megatron Reborn) |
-| toons:Optimus Prime | Jetfire-Powered Optimus Prime |
-| toons:Popeye | Spinach-Powered Popeye |
-| toons:Shrek | Human Shrek |
-| toons:SpongeBob SquarePants | Invincibubble SpongeBob |
-| toons:Stitch | Experiment 626 Unrestrained |
-| toons:Zuko | Blue Spirit Zuko |

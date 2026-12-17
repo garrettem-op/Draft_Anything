@@ -38,7 +38,8 @@
         {
           "claim": "Built the Chamber of Secrets beneath the Hogwarts dungeons and kept a basilisk in it.",
           "citation": "Harry Potter and the Chamber of Secrets; Harry Potter Wiki",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "notableResults": [],
@@ -56,11 +57,23 @@
       ],
       "unknowns": [
         "No recorded duel. The wiki only speculates that he and Gryffindor may have duelled.",
-        "Claimed 'Dark Magic' mastery and defensive wards: the cited source does not support them, so they were removed in review."
+        "Claimed 'Dark Magic' mastery and defensive wards: the cited source does not support them, so they were removed in review.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter film series (2001-2011)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:Seamus Finnigan",
@@ -101,12 +114,14 @@
         {
           "claim": "In the Battle of Hogwarts, he was assigned to destroy the Wooden Bridge to stop Snatchers reaching the school.",
           "citation": "Harry Potter and the Deathly Hallows – Part 2 (film)",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter film series (2001-2011)"
         },
         {
           "claim": "Fought in the Great Hall during the Battle of Hogwarts and cast a corporeal fox Patronus.",
           "citation": "Harry Potter and the Deathly Hallows",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "notableResults": [],
@@ -124,11 +139,23 @@
       ],
       "unknowns": [
         "Power level compared with adult professional wizards.",
-        "Shield-charm proficiency: claimed, but not shown in the cited source, so removed."
+        "Shield-charm proficiency: claimed, but not shown in the cited source, so removed.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter film series (2001-2011)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:Seraphina Picquery",
@@ -158,9 +185,20 @@
         {
           "url": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery",
           "supports": "President of MACUSA; commanded the Aurors to destroy Credence; 'capable of apparating successfully at will' (her only listed ability)."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery",
+          "supports": "President of the Magical Congress of the United States of America."
         }
       ],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "As MACUSA President she orders Newt Scamander arrested over the escaped creatures and the Obscurus, then releases him once Percival Graves is exposed as Grindelwald.",
+          "citation": "Fantastic Beasts and Where to Find Them (2016)",
+          "depiction": "Fantastic Beasts and Where to Find Them (2016)",
+          "source": 1
+        }
+      ],
       "notableResults": [],
       "campaignTags": [
         {
@@ -176,11 +214,19 @@
       ],
       "unknowns": [
         "Personal duelling ability is undocumented.",
-        "Removed in review because the cited source does not support them: wandless magic, elemental magic, and a feat of casting barriers to shield New York."
+        "Removed in review because the cited source does not support them: wandless magic, elemental magic, and a feat of casting barriers to shield New York.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Fantastic Beasts and Where to Find Them (2016)",
+          "kind": "source"
+        }
+      ]
     },
     {
       "id": "harrypotter:Severus Snape",
@@ -222,17 +268,20 @@
         {
           "claim": "Escaped Hogwarts by leaping from a window and flying without a broom.",
           "citation": "Harry Potter and the Deathly Hallows",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "At the Duelling Club, blasted Gilderoy Lockhart against a wall with the Disarming Charm.",
           "citation": "Harry Potter and the Chamber of Secrets",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "Invented the Sectumsempra and Levicorpus spells.",
           "citation": "Harry Potter and the Half-Blood Prince",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "notableResults": [
@@ -241,21 +290,24 @@
           "result": "win",
           "citation": "Harry Potter and the Chamber of Secrets",
           "note": "Duelling Club demonstration; disarmed him and blasted him into a wall.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "opponent": "Harry Potter",
           "result": "win",
           "citation": "Harry Potter and the Half-Blood Prince",
           "note": "After Dumbledore's death, he blocked every attack Harry made, refused to strike back until Harry used Snape's own spells, then passed the gates and Disapparated.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "opponent": "Minerva McGonagall",
           "result": "loss",
           "citation": "Harry Potter and the Deathly Hallows",
           "note": "McGonagall's attack began to overwhelm him. When Sprout, Flitwick and Slughorn joined in, he fled through a window, flying.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "campaignTags": [
@@ -278,11 +330,23 @@
       "unknowns": [
         "The cited source does not say whether he was holding back against McGonagall.",
         "Non-verbal spellcasting: not stated by the cited source.",
-        "Removed in review: the claimed weakness 'vulnerable to provocation about Lily Potter'. The source supports pride and the coward taunt instead."
+        "Removed in review: the claimed weakness 'vulnerable to provocation about Lily Potter'. The source supports pride and the coward taunt instead.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter film series (2001-2011)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:Severus Snape|Snape as Half-Blood Prince",
@@ -381,17 +445,20 @@
         {
           "claim": "Became an unregistered Animagus as a student, with James Potter and Peter Pettigrew.",
           "citation": "Harry Potter and the Prisoner of Azkaban",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "Escaped Azkaban by slipping past the Dementors in dog form, then swam the North Sea to the mainland.",
           "citation": "Harry Potter and the Prisoner of Azkaban / Goblet of Fire",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "Fought the 'extremely deadly' Antonin Dolohov to a standstill at the Department of Mysteries.",
           "citation": "Harry Potter and the Order of the Phoenix",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "notableResults": [
@@ -400,14 +467,16 @@
           "result": "draw",
           "citation": "Harry Potter and the Order of the Phoenix",
           "note": "Fought him to a standstill until Harry stunned Dolohov.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "opponent": "Bellatrix Lestrange",
           "result": "loss",
           "citation": "Harry Potter and the Order of the Phoenix",
           "note": "Killed in a frenzied duel. An unknown spell struck him and he fell through the Veil.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "campaignTags": [
@@ -424,11 +493,23 @@
       ],
       "unknowns": [
         "Effect of twelve years in Azkaban on his duelling.",
-        "Lucius Malfoy: the source describes only a punch, not a duel, so that 'inconclusive' result was removed in review. Shield-charm proficiency is also unsupported and was removed."
+        "Lucius Malfoy: the source describes only a punch, not a duel, so that 'inconclusive' result was removed in review. Shield-charm proficiency is also unsupported and was removed.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter film series (2001-2011)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:Sirius Black|Sirius (Animagus Dog)",
@@ -535,17 +616,20 @@
         {
           "claim": "Made the 1980 prophecy about the one with the power to vanquish the Dark Lord.",
           "citation": "Harry Potter and the Order of the Phoenix",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "Predicted that Voldemort's servant would escape that night (1994), which Peter Pettigrew then did.",
           "citation": "Harry Potter and the Prisoner of Azkaban",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         },
         {
           "claim": "Knocked out Fenrir Greyback with a crystal ball while he attacked Lavender Brown.",
           "citation": "Harry Potter and the Deathly Hallows",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "notableResults": [
@@ -554,7 +638,8 @@
           "result": "win",
           "citation": "Harry Potter and the Deathly Hallows",
           "note": "Dropped a crystal ball on him during the Battle of Hogwarts and knocked him out. Lavender Brown still died.",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter novels (1997-2007)"
         }
       ],
       "campaignTags": [
@@ -570,11 +655,23 @@
         }
       ],
       "unknowns": [
-        "Removed in review because it contradicts the source: the claimed weakness 'lacks practical combat proficiency'. The wiki credits her with considerable duelling skill in the Battle of Hogwarts."
+        "Removed in review because it contradicts the source: the claimed weakness 'lacks practical combat proficiency'. The wiki credits her with considerable duelling skill in the Battle of Hogwarts.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter film series (2001-2011)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:The Grey Lady (Helena Ravenclaw)",
@@ -611,7 +708,8 @@
         {
           "claim": "Told Harry everything he needed to work out where Voldemort had hidden Ravenclaw's diadem.",
           "citation": "Harry Potter and the Deathly Hallows",
-          "source": 0
+          "source": 0,
+          "depiction": "Harry Potter and the Deathly Hallows (2007 novel)"
         }
       ],
       "notableResults": [],
@@ -624,11 +722,23 @@
       ],
       "unknowns": [
         "No combat or physical-interaction ability is documented.",
-        "Removed in review: tag 'magic', because no spellcasting is documented for her ghost. Also removed: the unsourced limitation 'cannot manipulate objects' and the weakness 'vulnerable to strong curses'."
+        "Removed in review: tag 'magic', because no spellcasting is documented for her ghost. Also removed: the unsourced limitation 'cannot manipulate objects' and the weakness 'vulnerable to strong curses'.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Harry Potter and the Deathly Hallows (2007 novel)",
+          "kind": "source"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows - Part 2 (2011 film)",
+          "kind": "sequel"
+        }
+      ]
     },
     {
       "id": "harrypotter:Theseus Scamander",
@@ -666,12 +776,14 @@
         {
           "claim": "Led about fifty Aurors at Grindelwald's Père-Lachaise rally and gave the order to engage him.",
           "citation": "Fantastic Beasts: The Crimes of Grindelwald",
-          "source": 0
+          "source": 0,
+          "depiction": "Fantastic Beasts: The Crimes of Grindelwald (2018)"
         },
         {
           "claim": "Held a Shield Charm against Grindelwald's black fire for a prolonged time, and cast a joint spell with Newt to deflect it.",
           "citation": "Fantastic Beasts: The Crimes of Grindelwald",
-          "source": 0
+          "source": 0,
+          "depiction": "Fantastic Beasts: The Crimes of Grindelwald (2018)"
         }
       ],
       "notableResults": [
@@ -680,14 +792,16 @@
           "result": "inconclusive",
           "citation": "Fantastic Beasts: The Crimes of Grindelwald",
           "note": "Survived a brief duel. Grindelwald escaped and Leta Lestrange was killed. Theseus and Newt survived with help from Flamel's General Counter-Spell.",
-          "source": 0
+          "source": 0,
+          "depiction": "Fantastic Beasts: The Crimes of Grindelwald (2018)"
         },
         {
           "opponent": "Tina Goldstein",
           "result": "loss",
           "citation": "Fantastic Beasts: The Crimes of Grindelwald",
           "note": "Overpowered when caught off guard.",
-          "source": 0
+          "source": 0,
+          "depiction": "Fantastic Beasts: The Crimes of Grindelwald (2018)"
         }
       ],
       "campaignTags": [
@@ -704,11 +818,23 @@
       ],
       "unknowns": [
         "Events of The Secrets of Dumbledore (Erkstag imprisonment) were not checked against the cited source.",
-        "The wiki lists stealth among his Auror skills, but no specific stealth feat, so no stealth tag. The rally took place at Père-Lachaise, not the Lestrange Mausoleum. Broomstick flight and 'tactical positioning' are unsourced and were removed."
+        "The wiki lists stealth among his Auror skills, but no specific stealth feat, so no stealth tag. The rally took place at Père-Lachaise, not the Lestrange Mausoleum. Broomstick flight and 'tactical positioning' are unsourced and were removed.",
+        "Depiction scope set to all by the 2026-12 catch-up pass (owner ruling 2026-11-20): source, continuations and comics checked by title; claims beyond the cited sources are not independently verified."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald (2018)",
+          "kind": "source"
+        },
+        {
+          "title": "Fantastic Beasts: The Secrets of Dumbledore (2022)",
+          "kind": "sequel"
+        }
+      ]
     }
   ]
 }
