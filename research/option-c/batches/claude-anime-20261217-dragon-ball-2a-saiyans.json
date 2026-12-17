@@ -1,0 +1,1402 @@
+{
+ "batchId": "Claude manual-research batch anime-20261217-dragon-ball-2a-saiyans (Anime batch 2A: 12 Dragon Ball characters and their forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia and the Dragon Ball Wiki, plus Comicbook.com and Sportskeeda for Daima. Each feat names its chapter, episode or film.",
+ "characters": [
+  {
+   "id": "anime:Vegeta",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima; adult, tailless Vegeta as the roster default, with Super Saiyan, Super Saiyan Blue (Evolved), Ultra Ego and Super Saiyan 3 cataloged as forms",
+   "summary": "Vegeta, son of King Vegeta, came to Earth to fight Goku and became his rival and later an ally. He turned Super Saiyan after Namek, let Babidi make him Majin Vegeta to fight Goku again, and in Dragon Ball Super reached Super Saiyan Blue Evolved in the Tournament of Power and Ultra Ego under Beerus. In Daima he reached Super Saiyan 3.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Final Flash",
+     "Galick Gun",
+     "Big Bang Attack",
+     "Saiyan martial arts",
+     "Ki flight",
+     "Suppressing his ki to hide"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Saiyan durability and zenkai recovery",
+     "Ki sensing"
+    ]
+   },
+   "weaknesses": [
+    "Pride: let Cell reach his perfect form to get a better fight",
+    "Rushes in against stronger foes"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Has never learned Instant Transmission"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Vegeta",
+     "supports": "Wikipedia: Vegeta's creation, story from Dragon Ball Z to Super and abilities."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Vegeta",
+     "supports": "Dragon Ball Wiki: techniques, forms, every saga with chapter and episode references."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Goku to a standstill on Earth in their first battle, using the Galick Gun.",
+     "citation": "Dragon Ball ch. 230-240, Saiyan saga (Wikipedia: Vegeta)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Hid his ki and the Dragon Balls he stole from Frieza's soldiers on Namek, sinking one in a lake.",
+     "citation": "Namek saga (Dragon Ball Wiki: Vegeta)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Destroyed Android 19 as a new Super Saiyan.",
+     "citation": "Android saga (Dragon Ball Wiki: Vegeta)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Saiyan saga, saved by Krillin and Gohan",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Android 19",
+     "result": "win",
+     "citation": "See source",
+     "note": "Android saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Majin Buu (Fat)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Final Explosion fails, Buu saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Granolah",
+     "result": "win",
+     "citation": "See source",
+     "note": "Ultra Ego, Super manga Granolah arc",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted, the same ruling as Goku."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Vegeta|Super Saiyan",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima; form: Super Saiyan (Super Saiyan 1 and 2, first reached after Namek (Android saga))",
+   "summary": "Vegeta reached Super Saiyan in space after Namek and returned to destroy Android 19. He later reached Super Saiyan 2 as Majin Vegeta to fight Goku.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Big Bang Attack",
+     "Final Flash",
+     "Final Explosion (Majin Vegeta)"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Multiplied durability and speed"
+    ]
+   },
+   "weaknesses": [
+    "Pride drove him to power up Cell"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Has never learned Instant Transmission"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan",
+     "supports": "Dragon Ball Wiki: Super Saiyan grades and Vegeta's awakening and Majin Vegeta."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vegeta",
+     "supports": "Wikipedia: Android and Buu sagas."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed Android 19 with a Big Bang Attack as a new Super Saiyan.",
+     "citation": "Android saga (Dragon Ball Wiki: Super Saiyan)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted, the same ruling as Goku."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Golden hair and aura and a large power multiplier; Super Saiyan 2 adds lightning sparks. Flight, martial arts and stealth carry over."
+  },
+  {
+   "id": "anime:Vegeta|Super Saiyan Blue (Evolved)",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima; form: Super Saiyan Blue (Evolved) (Super Saiyan Blue from Resurrection 'F'; Evolved in the Tournament of Power)",
+   "summary": "Vegeta mastered Super Saiyan Blue under Whis and pushed past it into Super Saiyan Blue Evolved, a darker blue state, to beat Toppo in the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Final Flash",
+     "Galick Gun",
+     "Final Explosion"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "God-ki durability"
+    ]
+   },
+   "weaknesses": [
+    "Heavy stamina drain"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Has never learned Instant Transmission"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue",
+     "supports": "Dragon Ball Wiki: Super Saiyan Blue and Super Saiyan Blue Evolved, Vegeta's fight with Toppo."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vegeta",
+     "supports": "Wikipedia: Dragon Ball Super story."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Toppo in his God of Destruction state with a Final Explosion after reaching Super Saiyan Blue Evolved.",
+     "citation": "Dragon Ball Super ep. 123-124 (Dragon Ball Wiki: Super Saiyan Blue)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted, the same ruling as Goku."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Blue hair and god ki, darker in the Evolved stage. Flight, martial arts and stealth carry over."
+  },
+  {
+   "id": "anime:Vegeta|Ultra Ego",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima; form: Ultra Ego (God of Destruction power trained under Beerus (Dragon Ball Super manga, Granolah the Survivor arc))",
+   "summary": "Training with Beerus, Vegeta unlocked Ultra Ego, a God of Destruction state that grows stronger the more damage he takes and enjoys. He used it to overpower Granolah.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Destruction-powered ki strikes",
+     "Ultra Ego Galick Gun"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Grows stronger by taking hits"
+    ]
+   },
+   "weaknesses": [
+    "Ignores defence, so the damage he takes can overwhelm his body"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Has never learned Instant Transmission"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/God_of_Destruction_Power",
+     "supports": "Dragon Ball Wiki: God of Destruction Power and Vegeta's Ultra Ego."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vegeta",
+     "supports": "Wikipedia: Granolah arc."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered Granolah in Ultra Ego after Granolah's wish made him the strongest in the universe.",
+     "citation": "Dragon Ball Super manga, Granolah the Survivor arc (Dragon Ball Wiki: God of Destruction Power)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted, the same ruling as Goku."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Purple hair and a destroyer's aura; he grows stronger as he is hurt and stops defending. Flight carries over."
+  },
+  {
+   "id": "anime:Vegeta|Super Saiyan 3",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima; form: Super Saiyan 3 (Dragon Ball Daima ep. 12, against Tamagami Number One in the Demon Realm)",
+   "summary": "In Dragon Ball Daima, shrunk to child size in the Demon Realm, Vegeta reached Super Saiyan 3 for the first time to fight Tamagami Number One.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Super Saiyan 3 Galick Gun",
+     "Martial-arts rush"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Multiplied durability"
+    ]
+   },
+   "weaknesses": [
+    "Burns energy very fast"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Has never learned Instant Transmission"
+   ],
+   "sources": [
+    {
+     "url": "https://sportskeeda.com/anime/dragon-ball-daima-episode-12-vegeta-turns-super-saiyan-3-majin-duu-defeats-tamagami-one",
+     "supports": "Sportskeeda: Daima ep. 12, Vegeta turns Super Saiyan 3 against Tamagami One."
+    },
+    {
+     "url": "https://comicbook.com/anime/news/dragon-ball-daima-vegeta-super-saiyan-3-ssj3",
+     "supports": "Comicbook.com: Vegeta's Super Saiyan 3 debut in Daima."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Reached Super Saiyan 3 for the first time and fought Tamagami Number One.",
+     "citation": "Dragon Ball Daima ep. 12 (Sportskeeda)",
+     "depiction": "Dragon Ball Daima (2024-2025 anime)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted, the same ruling as Goku."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Long golden hair with no eyebrows and a huge energy drain; flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Gohan",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022); adult Gohan of Super as the roster default, with Super Saiyan 2, Ultimate and Beast cataloged as forms",
+   "summary": "Son Gohan, Goku's elder son, was trained by Piccolo after the Saiyans came. At eleven he became a Super Saiyan 2 and killed Cell. Elder Kai unlocked his potential in the Buu saga, he fought in the Tournament of Power, and in Super Hero he reached the Beast form to defeat Cell Max.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Masenko",
+     "Kamehameha and the Father-Son Kamehameha",
+     "Special Beam Cannon (Super Hero)",
+     "Piccolo-style martial arts",
+     "Ki flight"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Half-Saiyan durability",
+     "Ki sensing"
+    ]
+   },
+   "weaknesses": [
+    "Lets his training lapse in peacetime",
+    "Toyed with Cell at the Cell Games, which nearly cost Earth"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Depends on emotional triggers for his biggest leaps"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gohan",
+     "supports": "Wikipedia: Gohan's creation, story and abilities."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Gohan",
+     "supports": "Dragon Ball Wiki: techniques, forms (Super Saiyan 2, Ultimate, Beast), every saga with references."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Saiyans' Nappa and Vegeta beside Piccolo and Krillin at five years old.",
+     "citation": "Saiyan saga (Dragon Ball Wiki: Gohan)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Eliminated multiple fighters and battled Universe 11's Toppo and Dyspo in the Tournament of Power.",
+     "citation": "Dragon Ball Super ep. 97-131 (Dragon Ball Wiki: Gohan)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    },
+    {
+     "claim": "Learned his martial arts from Piccolo, who trained him in the wild for a year before the Saiyans arrived.",
+     "citation": "Saiyan saga (Wikipedia: Gohan)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Cell",
+     "result": "win",
+     "citation": "See source",
+     "note": "Cell Games, Super Saiyan 2 (Dragon Ball ch. 418)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Super Buu",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Absorbed in the Buu saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Cell Max",
+     "result": "win",
+     "citation": "See source",
+     "note": "Beast form, Super Hero",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Gohan|Super Saiyan 2",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022); form: Super Saiyan 2 (Cell Games (Dragon Ball ch. 413), first Super Saiyan 2)",
+   "summary": "At eleven, enraged by Cell's attack on Android 16, Gohan became the first Super Saiyan 2 and destroyed the Cell Juniors, then killed Cell with the Father-Son Kamehameha.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Father-Son Kamehameha",
+     "Super Saiyan 2 rush"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Overwhelming power at the Cell Games"
+    ]
+   },
+   "weaknesses": [
+    "Toyed with Cell instead of finishing him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Depends on emotional triggers for his biggest leaps"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_2",
+     "supports": "Dragon Ball Wiki: Super Saiyan 2 and Gohan's awakening at the Cell Games."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gohan",
+     "supports": "Wikipedia: the Cell Games."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed the Cell Juniors and killed Cell with the Father-Son Kamehameha at eleven years old.",
+     "citation": "Dragon Ball ch. 413-418 (Dragon Ball Wiki: Super Saiyan 2)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A child Super Saiyan 2 with sparking golden hair and a cold, cocky temper; flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Gohan|Ultimate Gohan",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022); form: Ultimate Gohan (Elder Kai's potential unlocking, Buu saga)",
+   "summary": "Elder Kai spent hours drawing out all of Gohan's hidden potential, giving him a base-form power beyond Super Saiyan 3 Goku. He outclassed Super Buu until Buu absorbed Gotenks and Piccolo, and used the state again in the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Ultimate Kamehameha",
+     "Masenko barrage"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fully unlocked potential"
+    ]
+   },
+   "weaknesses": [
+    "Overconfident against Super Buu"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Depends on emotional triggers for his biggest leaps"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Gohan",
+     "supports": "Dragon Ball Wiki: Ultimate Gohan, Elder Kai and his fights with Super Buu."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gohan",
+     "supports": "Wikipedia: Buu saga."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Outclassed Super Buu after Elder Kai unlocked his potential.",
+     "citation": "Dragon Ball ch. 486-490 (Dragon Ball Wiki: Gohan)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "No hair colour change, just a sharper aura and his full potential at once; flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Gohan|Beast Gohan",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022); form: Beast Gohan (Dragon Ball Super: Super Hero (2022), against Cell Max)",
+   "summary": "When Cell Max nearly killed Piccolo, Gohan's rage broke through into Beast, with tall silver-white hair and red eyes. He destroyed Cell Max with a Special Beam Cannon.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Beast Special Beam Cannon",
+     "Beast Kamehameha"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Beast durability"
+    ]
+   },
+   "weaknesses": [
+    "Triggered by rage at a loved one's harm"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Depends on emotional triggers for his biggest leaps"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Gohan",
+     "supports": "Dragon Ball Wiki: Beast form in Super Hero and the manga."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Super_Hero",
+     "supports": "Wikipedia: Super Hero film plot, Gohan against Cell Max."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed Cell Max with a Special Beam Cannon in his Beast form.",
+     "citation": "Dragon Ball Super: Super Hero (2022) (Wikipedia)",
+     "depiction": "Dragon Ball Super: Super Hero (2022 film)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT (1996) is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Tall silver-white hair and red eyes, his strongest form; flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Broly",
+   "continuity": "Dragon Ball Super: Broly (2018) and its Super manga adaptation, plus Super Hero (2022); the 2018 canon Broly, who also covers the Z films' Broly identity",
+   "summary": "Broly was exiled as a baby by King Vegeta for his power and raised by his father Paragus on the harsh planet Vampa. Brought to Earth by Frieza, he fought Vegeta and Goku, adapting mid-fight, until Goku and Vegeta fused into Gogeta. Spared by Goku, he later trains with him on Beerus's planet.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Gigantic Roar",
+     "Eraser Cannon",
+     "Wrathful Great Ape-powered state",
+     "Learning opponents' moves mid-battle"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Immense durability that grows during the fight"
+    ]
+   },
+   "weaknesses": [
+    "Rage costs him control",
+    "Paragus's shock collar was used to restrain him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super: Broly (2018 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super manga (Toyotarou), Broly chapters",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Barely trained before the film"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly",
+     "supports": "Wikipedia: the 2018 film plot, Broly's exile and battle with Vegeta, Goku and Gogeta."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)",
+     "supports": "Dragon Ball Wiki: Broly (DBS), abilities, Wrathful and Legendary Super Saiyan forms."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered Super Saiyan Blue Vegeta and Goku in the Arctic battle.",
+     "citation": "Dragon Ball Super: Broly (2018) (Wikipedia)",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 0
+    },
+    {
+     "claim": "Learned to fight during the battle itself, copying Vegeta's technique as they clashed.",
+     "citation": "Dragon Ball Super: Broly (2018) (Dragon Ball Wiki: Broly)",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vegeta",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dragon Ball Super: Broly",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 1
+    },
+    {
+     "opponent": "Goku",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dragon Ball Super: Broly",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 1
+    },
+    {
+     "opponent": "Gogeta",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Dragon Ball Super: Broly",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in his battle with Vegeta, Goku and Gogeta across the Arctic (Dragon Ball Super: Broly, 2018).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The non-canon Z films' Broly (1993-1994) shares his identity but is not counted for feats."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Broly|Legendary Super Saiyan (Full Power)",
+   "continuity": "Dragon Ball Super: Broly (2018) and its Super manga adaptation, plus Super Hero (2022); form: Legendary Super Saiyan (Full Power) (Full Power Super Saiyan, Dragon Ball Super: Broly (2018))",
+   "summary": "After Paragus was killed, Broly exploded into his Full Power Super Saiyan form, with green-gold hair and a hulking body, and overwhelmed Goku until Gogeta stopped him.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Eraser Cannon",
+     "Gigantic Meteor",
+     "Berserk rush"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Massive durability"
+    ]
+   },
+   "weaknesses": [
+    "Total loss of control"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super: Broly (2018 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super manga (Toyotarou), Broly chapters",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Super: Super Hero (2022 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Barely trained before the film"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)",
+     "supports": "Dragon Ball Wiki: Full Power Super Saiyan Broly."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly",
+     "supports": "Wikipedia: film plot."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overwhelmed Super Saiyan Blue Goku after turning Full Power Super Saiyan.",
+     "citation": "Dragon Ball Super: Broly (2018) (Dragon Ball Wiki: Broly)",
+     "depiction": "Dragon Ball Super: Broly (2018 film)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in his battle with Vegeta, Goku and Gogeta across the Arctic (Dragon Ball Super: Broly, 2018).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The non-canon Z films' Broly (1993-1994) shares his identity but is not counted for feats."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A hulking body with green-tinted golden hair and blank eyes; more raw power and less control. Flight carries over."
+  },
+  {
+   "id": "anime:Future Trunks",
+   "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super; the adult Trunks from the future, a separate identity from present-day Trunks",
+   "summary": "Future Trunks, trained by Future Gohan, travelled back in time to warn Goku of the Androids and cut Mecha Frieza in half on arrival. He fought Cell and later, in Dragon Ball Super, Goku Black and Zamasu, cutting Merged Zamasu in two with the Sword of Hope powered by the people of Earth.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Sword strikes (Shining Sword Attack)",
+     "Burning Attack",
+     "Finish Buster",
+     "Martial arts taught by Gohan",
+     "Time Machine travel"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Half-Saiyan durability"
+    ]
+   },
+   "weaknesses": [
+    "Lost his whole timeline's Z Fighters to the Androids",
+    "Bulky Super Saiyan grades slow him down"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight",
+    "Bulma's Time Machine"
+   ],
+   "limitations": [
+    "The Time Machine needs time to recharge between trips"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)",
+     "supports": "Wikipedia: Trunks, including Future Trunks' story in Z and Super."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Future_Trunks",
+     "supports": "Dragon Ball Wiki: Future Trunks, sword, techniques, Super Saiyan Rage and the Future Trunks arc."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Arrived from the future and cut Mecha Frieza and King Cold to pieces with his sword.",
+     "citation": "Dragon Ball ch. 330-332 (Dragon Ball Wiki: Future Trunks)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Piloted Bulma's Time Machine back to the present to warn Goku of the Androids.",
+     "citation": "Android saga (Wikipedia: Trunks)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Cut Merged Zamasu in two with the Sword of Hope.",
+     "citation": "Dragon Ball Super ep. 66 (Dragon Ball Wiki: Future Trunks)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Frieza (Mecha)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dragon Ball ch. 331",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Cell (Semi-Perfect)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Cell saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Merged Zamasu",
+     "result": "win",
+     "citation": "See source",
+     "note": "Sword of Hope, ep. 66",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Future Trunks|Super Saiyan Rage",
+   "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super; form: Super Saiyan Rage (Rage at Goku Black and Zamasu, Dragon Ball Super Future Trunks arc)",
+   "summary": "Furious at Goku Black and Zamasu, Trunks reached Super Saiyan Rage, with Blue-like power in a golden-blue form, and in the end channelled Earth's energy into the Sword of Hope to cut Merged Zamasu in two.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Sword of Hope",
+     "Final Hope Slash"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Rage-boosted durability"
+    ]
+   },
+   "weaknesses": [
+    "Zamasu's immortality outlasted him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight",
+    "Bulma's Time Machine"
+   ],
+   "limitations": [
+    "The Time Machine needs time to recharge between trips"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_Rage",
+     "supports": "Dragon Ball Wiki: Super Saiyan Rage and its use against Goku Black and Zamasu."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Future_Trunks",
+     "supports": "Dragon Ball Wiki: Future Trunks arc."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut Merged Zamasu in two with the Sword of Hope in Super Saiyan Rage.",
+     "citation": "Dragon Ball Super ep. 66 (Dragon Ball Wiki: Super Saiyan Rage)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Golden hair with a blue tint and a sparking aura; power close to Super Saiyan Blue. Sword, flight, martial arts and tech carry over."
+  },
+  {
+   "id": "anime:Goku Black",
+   "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc; Goku Black is Zamasu in Goku's body, a separate identity from Goku",
+   "summary": "Goku Black is Zamasu, a Supreme Kai apprentice who used the Super Dragon Balls to steal Goku's body and wipe out mortals in Future Trunks' timeline. He fought Trunks, Goku and Vegeta, reached Super Saiyan Rosé and merged with his future self into Merged Zamasu.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Black Kamehameha",
+     "Ki blade from his hand",
+     "Ki scythe",
+     "Divine Lasso",
+     "Time Ring travel"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Saiyan zenkai growth from every fight"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance and contempt for mortals",
+    "Goku's body is still learning under him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight",
+    "Time Ring"
+   ],
+   "limitations": [
+    "The Time Ring was his only way between timelines"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Goku_Black",
+     "supports": "Dragon Ball Wiki: Goku Black, Zamasu, ki blade, Super Saiyan Rosé, Future Trunks arc with episode references."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+     "supports": "Wikipedia: Zamasu and Goku Black entry."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut through Future Trunks' defences with a blade of ki from his hand.",
+     "citation": "Dragon Ball Super ep. 50-52 (Dragon Ball Wiki: Goku Black)",
+     "depiction": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "source": 0
+    },
+    {
+     "claim": "Grew stronger after each clash with Goku thanks to the Saiyan body's zenkai.",
+     "citation": "Dragon Ball Super ep. 61-63 (Dragon Ball Wiki: Goku Black)",
+     "depiction": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Future Trunks",
+     "result": "win",
+     "citation": "See source",
+     "note": "Repeatedly in Trunks' timeline",
+     "depiction": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "source": 0
+    },
+    {
+     "opponent": "Goku and Vegeta",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Ended by Zamasu's fusion",
+     "depiction": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in every fight with Trunks, Goku and Vegeta (Dragon Ball Wiki: Goku Black).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga and anime differ in fight details; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Goku Black|Super Saiyan Rosé",
+   "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc; form: Super Saiyan Rosé (Goku Black's god-ki Super Saiyan, Future Trunks arc)",
+   "summary": "With a god's ki in a Saiyan body, Goku Black turned Super Saiyan Rosé, with pink hair, and fought Super Saiyan Blue Goku and Vegeta with a ki scythe and Violent Rage.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Violent Rage",
+     "Divine Lasso",
+     "Ki scythe"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "God-ki durability"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight",
+    "Time Ring"
+   ],
+   "limitations": [
+    "The Time Ring was his only way between timelines"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Saiyan_Ros%C3%A9",
+     "supports": "Dragon Ball Wiki: Super Saiyan Rosé and Goku Black's fights with Goku and Vegeta."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Goku_Black",
+     "supports": "Dragon Ball Wiki: Goku Black."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Super Saiyan Blue Goku and Vegeta in Super Saiyan Rosé.",
+     "citation": "Dragon Ball Super ep. 61-64 (Dragon Ball Wiki: Super Saiyan Rosé)",
+     "depiction": "Dragon Ball Super anime and manga, Future Trunks arc (2016-2017)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in every fight with Trunks, Goku and Vegeta (Dragon Ball Wiki: Goku Black).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga and anime differ in fight details; both are cited where they agree."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Pink hair and aura from god ki; he adds a ki scythe and Divine Lasso. Flight and the ki blade carry over."
+  }
+ ]
+}
