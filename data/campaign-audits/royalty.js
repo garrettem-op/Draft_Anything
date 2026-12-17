@@ -151,7 +151,7 @@
  "actionmovies:Commodus": ["yes", "Gladiator (2000): Commodus becomes Emperor of Rome after killing his father Marcus Aurelius.", "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"],
  "actionmovies:Proximo": ["no", "Proximo is a former gladiator who trains fighters, holding no royal title by birth, marriage or reign.", "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"],
  "actionmovies:Lucilla": ["yes", "Gladiator (2000): Lucilla is the daughter of Emperor Marcus Aurelius and sister of Emperor Commodus.", "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"],
- "actionmovies:Conan": ["no", "Conan is a Cimmerian barbarian, holding no royal title by birth, marriage or reign.", "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"],
+ "actionmovies:Conan": ["yes", "Conan stories and comics: Conan seizes the crown of Aquilonia and reigns as its king, the future the 1982 film's closing narration promises.", "https://en.wikipedia.org/wiki/Conan_the_Barbarian"],
  "actionmovies:Subotai": ["no", "Subotai is a Hyrkanian thief and archer, holding no royal title by birth, marriage or reign.", "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"],
  "actionmovies:Valeria": ["no", "Valeria is a thief and warrior, holding no royal title by birth, marriage or reign.", "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"],
  "actionmovies:Thulsa Doom": ["no", "Thulsa Doom is the snake cult leader and sorcerer, holding no royal title by birth, marriage or reign.", "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"],

@@ -2014,7 +2014,7 @@ Conan the Barbarian (1982 film) and sequels
 | gunslinger (audited) | no | Conan the Barbarian (1982) is set before handheld firearms; Conan fights with his father's sword and great strength. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
 | martial-arts (audited) | no | Conan fights as a Cimmerian barbarian with his father's sword and great strength rather than a named martial art or formal unarmed system. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
 | shapeshifter (audited) | no | Conan keeps one human form throughout Conan the Barbarian (1982) and never changes into other people, creatures or objects. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
-| royalty (audited) | no | Conan is a Cimmerian barbarian, holding no royal title by birth, marriage or reign. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
+| royalty (audited) | yes | Conan stories and comics: Conan seizes the crown of Aquilonia and reigns as its king, the future the 1982 film's closing narration promises. | https://en.wikipedia.org/wiki/Conan_the_Barbarian |
 | undead (audited) | no | Conan is a living human in Conan the Barbarian (1982), not a ghost, zombie, vampire or other undead. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
 | earth (audited) | no | Conan has no command over earth, stone or sand; his weapons are his father's sword and great strength. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
 | animal (audited) | no | Conan is a human, not an animal, creature or animal hybrid, and never turns into one. | https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film) |
