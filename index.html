@@ -841,6 +841,7 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 
 /* Keep card-origin info above the dealt-hand selection popup (z-index:55). */
 .hand-info-back { z-index: 70; }
+.character-info p { margin: 6px 0; } .character-info .character-from { font-size: 1.15em; } .character-info .character-about { margin: 10px 0; line-height: 1.45; }
 
 
 /* Gauntlet: head-to-head voting and ranking ladder. */
@@ -1567,6 +1568,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-disposition-notes.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/sword.js?v=20261214-roster"></script>
 <script src="data/character-colors.js?v=20261217-anime2a"></script>
+<script src="data/character-sources.js?v=20261217-character-sources"></script>
 <script src="data/campaign-audits/dragon.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/archer.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/gunslinger.js?v=20261214-roster"></script>
@@ -5406,7 +5408,7 @@ function pickerHTML(o) {
     <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
-    ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly})}
+    ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly,infoAct:'char-info'})}
     <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${(o.cands || draftCands(o.poolId)).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
     <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div></div>
     ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName, key: o.key || 'champ' }) : ''}`;
@@ -6504,15 +6506,17 @@ document.addEventListener('keydown', e => {
 function renderHandInfo() {
   if(S.mode==='h2h'&&S.h2h.handInfoId){
     const d=S.h2h.contest,c=d&&h2hDealtHand(d).find(x=>x.id===S.h2h.handInfoId);
-    if(!c)return '';
-    const origin=campaignOrigin(c);
-    return `<div class="modal-back hand-info-back" data-act="h-hand-info-close"><div class="modal" role="dialog" aria-modal="true" aria-label="Character origin" data-stop="1"><div class="row" style="justify-content:space-between"><h2 class="h">${esc(c.n)}</h2><button class="btn small" data-act="h-hand-info-close">Close</button></div><p class="note">Where this character is from</p><p><b>${esc(origin.work)}</b></p><p class="muted">Talent pool: ${esc(origin.universe)}</p></div></div>`;
+    return c?characterInfoHTML(c,'h-hand-info-close'):'';
+  }
+  if(S.charInfoId){
+    // The ⓘ on the hero-select preview in a Championship or Head-to-Head draft.
+    const id=S.charInfoId,pool=id.slice(0,id.indexOf(':'));
+    const c=candById(pool,id)||candById('mashup',id);
+    return c?characterInfoHTML(c,'char-info-close'):'';
   }
   if(S.mode!=='deal' || !S.handInfoId) return '';
   const character = (S.champ.hand||[]).find(c=>c.id===S.handInfoId);
-  if(!character)return '';
-  const origin=campaignOrigin(character);
-  return `<div class="modal-back hand-info-back" data-act="hand-info-close"><div class="modal" role="dialog" aria-modal="true" aria-label="Character origin" data-stop="1"><div class="row" style="justify-content:space-between"><h2 class="h">${esc(character.n)}</h2><button class="btn small" data-act="hand-info-close">Close</button></div><p class="note">Where this character is from</p><p><b>${esc(origin.work)}</b></p><p class="muted">Talent pool: ${esc(origin.universe)}</p></div></div>`;
+  return character?characterInfoHTML(character,'hand-info-close'):'';
 }
 
 /* Auto-size complete character names, without ellipses or clipping.
@@ -7064,6 +7068,8 @@ document.addEventListener('click', e => {
     case 'hand-lobby-close': dealLobbyClosed = true; break;
     case 'hand-lobby-open': dealLobbyClosed = false; break;
     case 'hand-info-close': S.handInfoId=null; break;
+    case 'char-info': S.charInfoId = t.dataset.cid; break;
+    case 'char-info-close': S.charInfoId=null; break;
     case 'hand-pick': {
       // The popup chooses a character only; the player places them on the field.
       const cid = t.dataset.cid;
@@ -7204,6 +7210,7 @@ document.addEventListener('input', e => {
 document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && S.mode==='grid' && S.daily.target!==null) {S.daily.target=null;S.daily.query='';render();return;}
   if(e.key === 'Escape' && S.handInfoId){S.handInfoId=null;render();return;}
+  if(e.key === 'Escape' && S.charInfoId){S.charInfoId=null;render();return;}
   if (e.key === 'Escape' && S.campaign?.disputeSlot&&!S.campaign.disputeBusy) {S.campaign.disputeSlot=null;S.campaign.disputeResult=null;render();return;}
   if(e.key==='Escape'&&(S.mode==='deal'||(S.mode==='champ'&&!S.champ.campaignMode))&&(S.champ.surgeDialog||S.champ.surgeReveal)){S.champ.surgeDialog=null;S.champ.surgeReveal=null;render();return;}
   if(e.key==='Escape'&&S.mode==='h2h'&&!S.h2h.surgeBusy&&(S.h2h.variantTarget||S.h2h.surgeReveal)){S.h2h.variantTarget=null;S.h2h.surgeReveal=null;render();return;}

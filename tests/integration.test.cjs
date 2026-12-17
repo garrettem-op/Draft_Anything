@@ -39,7 +39,7 @@ test('campaign on-field slots use the campaign picker, not the normal draft',()=
 
 test('dealt hand shows one origin information control per deal card',()=>{
  assert.match(html,/data-act="hand-info"/);
- assert.match(html,/data-act="hand-info-close"/);
+ assert.match(html,/characterInfoHTML\(character,'hand-info-close'\)/);
  assert.match(html,/renderHandInfo\(\)/);
 });
 test('current character is fixed above the scrollable talent list',()=>{
