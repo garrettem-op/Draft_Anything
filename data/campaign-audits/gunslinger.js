@@ -85,6 +85,7 @@
  "mcu:Proxima Midnight": ["no", "Her energy bursts come from her spear, not a handheld firearm."],
  "mcu:Corvus Glaive": ["no", "He fights with his glaive, not a firearm."],
  "mcu:Cull Obsidian": ["no", "He fights with a hammer, not a firearm."],
- "games:Spawn": ["yes", "Fires submachine guns in combat with Guns Blazing and Blaze of Glory in Mortal Kombat 11 (Mortal Kombat Wiki: Spawn).", "https://mortalkombat.fandom.com/wiki/Spawn"]
+ "games:Spawn": ["yes", "Fires submachine guns in combat with Guns Blazing and Blaze of Glory in Mortal Kombat 11 (Mortal Kombat Wiki: Spawn).", "https://mortalkombat.fandom.com/wiki/Spawn"],
+ "games:Spawn|Angel Form (Armageddon)": ["yes", "Fires submachine guns in combat with Guns Blazing and Blaze of Glory in Mortal Kombat 11 (Mortal Kombat Wiki: Spawn).", "https://mortalkombat.fandom.com/wiki/Spawn"]
 };
 })(typeof window!=='undefined'?window:globalThis);

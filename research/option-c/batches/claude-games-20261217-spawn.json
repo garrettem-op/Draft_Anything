@@ -1,9 +1,9 @@
 {
- "batchId": "Claude manual-research batch games-20261217-spawn (Spawn)",
+ "batchId": "Claude manual-research batch games-20261217-spawn (Spawn and his Armageddon Angel Form)",
  "schemaVersion": 1,
  "pool": "games",
  "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
- "method": "Wikipedia, CBR, the Mortal Kombat Wiki, TV Tropes and GamesRadar, covering the Image Comics Spawn series and his Mortal Kombat 11 and Soulcalibur II appearances. Each feat names its comic or game.",
+ "method": "Wikipedia, CBR, the Spawn Wiki, the Mortal Kombat Wiki, TV Tropes and GamesRadar, covering the Image Comics Spawn series and his Mortal Kombat 11 and Soulcalibur II appearances. Each feat names its comic or game.",
  "characters": [
   {
    "id": "games:Spawn",
@@ -191,6 +191,109 @@
    "researchStatus": "reviewed",
    "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
    "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/games-spawn.cjs."
+  },
+  {
+   "id": "games:Spawn|Angel Form (Armageddon)",
+   "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (2003), all counted equally under the 2026-11-20 scope ruling; form: Angel Form (Armageddon) (Spawn #150-164 (2005-2007), the Armageddon arc: the Mother revives him with fruit from the Garden of Eden)",
+   "summary": "During Armageddon the Mother revived Spawn with a piece of fruit from the Garden of Eden, giving him an angelic form with shining white wings in place of his cloak and chains. With power the Spawn Wiki calls limitless he destroyed the armies of Heaven and Hell, called the earth to swallow Satan's Hellspawn, then resurrected humanity, erased its memory of the Rapture and closed the doors between Heaven, Hell and Earth.",
+   "offense": {
+    "domains": [
+     "magic",
+     "melee",
+     "ranged"
+    ],
+    "techniques": [
+     "Limitless necroplasm from the Mother",
+     "Mass destruction of the armies of Heaven and Hell",
+     "Commanding the earth to swallow the damned",
+     "Mass resurrection and restoring the world",
+     "Sealing the doors between Heaven, Hell and Earth"
+    ],
+    "range": "melee to long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Revived from death by the Mother; his suit merged with his necroplasmic body"
+    ]
+   },
+   "weaknesses": [
+    "God and Satan together killed him once during the war",
+    "Held only for the Armageddon arc; his power level dropped afterward"
+   ],
+   "depictions": [
+    {
+     "title": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "kind": "comic"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019), guest fighter",
+     "kind": "source"
+    },
+    {
+     "title": "Soulcalibur II (2003, Xbox), guest fighter",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Cape flight and gliding",
+    "Teleportation"
+   ],
+   "limitations": [
+    "Every necroplasm power spends a finite supply",
+    "The Armageddon-era godlike power (re-creating the world) was a one-time apex, not his standing power"
+   ],
+   "sources": [
+    {
+     "url": "https://spawn.fandom.com/wiki/Spawn",
+     "supports": "Spawn Wiki: after his resurrection his cloak and chains become shining white wings (Angel Form); his power becomes limitless; he destroys the armies of Heaven and Hell, has the earth swallow the Hellspawn, restores everyone to life and closes the doors between Heaven, Hell and Earth; his power level decreases afterward."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spawn_(character)",
+     "supports": "Wikipedia: the Mother revives Spawn with fruit from the Garden of Eden, giving him an angelic form and greater power; he resurrects everyone and leaves God and Satan to fight in their own world."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed the armies of Heaven and Hell with the power the Mother gave him.",
+     "citation": "Spawn #150-164, Armageddon (Spawn Wiki: Spawn)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 0
+    },
+    {
+     "claim": "Called on the earth to swallow Satan's Hellspawn back to Hell.",
+     "citation": "Spawn Armageddon arc (Spawn Wiki: Spawn)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 0
+    },
+    {
+     "claim": "Resurrected humanity, erased its memory of the Rapture and sealed the doors between Heaven, Hell and Earth.",
+     "citation": "Spawn #164 (2007) (Spawn Wiki: Spawn; Wikipedia: Spawn)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "In the Angel Form his cloak and chains become shining white wings, and he takes the war to Heaven's armies in the sky (Spawn Wiki: Spawn).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "He restored everyone killed in Armageddon to life and erased their memory of the Rapture (Spawn #164; Spawn Wiki and Wikipedia: Spawn).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 1997 film, HBO animated series and Medieval Spawn are other versions and add no feats to this record.",
+    "The exact feats behind Spawn #300-#350 are summarized only at the arc level here."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/games-spawn.cjs.",
+   "formDifferences": "Gains white angelic wings in place of the cape and chains and near-limitless power from the Mother: army-scale destruction, mass resurrection and the power to seal Heaven and Hell; he loses the red cape look."
   }
  ]
 }

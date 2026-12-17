@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 299 |
-| Forms with at least one reviewed decision | 141 |
-| Reviewed form decisions | 400 |
+| Catalog forms | 300 |
+| Forms with at least one reviewed decision | 142 |
+| Reviewed form decisions | 410 |
 | Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -88,6 +88,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Shao Kahn → General Shao | red | mortal, teleport, healing |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
+| games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
 | harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
 | harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |

@@ -85,6 +85,7 @@
  "mcu:Proxima Midnight": ["no", "She throws her spear and never uses a bow."],
  "mcu:Corvus Glaive": ["no", "He never uses a bow."],
  "mcu:Cull Obsidian": ["no", "He never uses a bow."],
- "games:Spawn": ["no", "He fights with chains, necroplasm and guns and never uses a bow."]
+ "games:Spawn": ["no", "He fights with chains, necroplasm and guns and never uses a bow."],
+ "games:Spawn|Angel Form (Armageddon)": ["no", "He fights with chains, necroplasm and guns and never uses a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -41,6 +41,7 @@
     ['mcu:Silver Surfer','Silver Surfer Black','Black Cosmic Alchemy','cosmic,shadow','cosmic','',4,'unbreakable','Dark cosmic struggle is specific to Silver Surfer: Black.'],
     ['mcu:Knull','King in All','Union of light and darkness','cosmic,shadow','cosmic,shadow','',5,'chaos','Queen in Black (2026): the God of Light\'s power joined to the living abyss, held only briefly before his death in Venomworld.'],
     ["mcu:Venom", "King in Black", "Hive-king axe of light", "cosmic", "cosmic,melee", "", 4, "clutch", "The hive connection ages his human body rapidly."],
+    ["games:Spawn", "Angel Form (Armageddon)", "Limitless necroplasm of the Mother", "cosmic", "cosmic,magic", "", 4, "clutch", "Held only for the Armageddon arc; God and Satan together killed him once, and his power level dropped afterward."],
     ["anime:Goku", "Great Ape", "Great Ape mouth energy wave", "energy", "melee", "", 3, "clutch", "Loses all control; cutting the tail ends the form."],
     ["anime:Goku", "Super Saiyan", "Super Saiyan Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Super Saiyan 3 drains his energy quickly."],
     ["anime:Goku", "Super Saiyan 4", "Super Saiyan 4 Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Tail-dependent form shown only in Daima."],

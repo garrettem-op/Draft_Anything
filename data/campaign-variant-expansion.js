@@ -3079,6 +3079,15 @@
       "continuity": "Marvel Comics",
       "source": "https://en.wikipedia.org/wiki/King_in_Black"
     }
+  ],
+  "games:Spawn": [
+    {
+      "name": "Angel Form (Armageddon)",
+      "changes": {"str": 4, "end": 3, "iq": 4, "clu": 5, "ldr": 8},
+      "origin": "Spawn #150-164 (2005-2007), the Armageddon arc: the Mother revives him with fruit from the Garden of Eden",
+      "continuity": "Image Comics",
+      "source": "https://spawn.fandom.com/wiki/Spawn"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

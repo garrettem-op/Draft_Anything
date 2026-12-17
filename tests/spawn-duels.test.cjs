@@ -10,11 +10,12 @@ const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (n) 
   const T = (c) => ({ rating: 80, rows: [{ pos, cand: c, fit: fitIn('brawl', c, pos) }] });
   const duel = (a, b, n = 200) => { const ta = T(find(a)), tb = T(find(b)); let w = 0; for (let s = 0; s < n; s++) if (DA_BRAWL_COMBAT.resolveBrawlCombat(ta, tb, [80, 80], rngFrom('spawn|' + s)).winner === 0) w++; return w / n; };`;
 const PAIRS = [['games:Spawn', 'games:Scorpion'], ['games:Spawn', 'games:Sub-Zero'], ['games:Spawn', 'games:Wario']];
-const r = JSON.parse(loadApp().run(`JSON.stringify((() => { ${DUEL} return { duels: Object.fromEntries(${JSON.stringify(PAIRS)}.map(([a, b]) => [a + '|' + b, duel(a, b)])), tier: DA_TIER_FILTER.tierOf(find('games:Spawn')) }; })())`));
+const r = JSON.parse(loadApp().run(`JSON.stringify((() => { ${DUEL} return { duels: Object.fromEntries(${JSON.stringify(PAIRS)}.map(([a, b]) => [a + '|' + b, duel(a, b)])), tier: DA_TIER_FILTER.tierOf(find('games:Spawn')), formTier: (() => { const b = find('games:Spawn'), form = { name: 'Angel Form (Armageddon)' }; return DA_TIER_FILTER.tierOf({ ...b, n: form.name, variantBase: b.n, variantAbilities: VARIANT_ABILITIES_API.variantAbilityProfile(b, form) }); })() }; })())`));
 const at = (k) => r.duels[k] + ' (' + k + ')';
 
-test('Spawn is classified Super tier by the battle engine', () => {
+test('Spawn is classified Super tier, and his Armageddon Angel Form God tier, by the battle engine', () => {
   assert.equal(r.tier, 'super');
+  assert.equal(r.formTier, 'god');
 });
 
 test('Spawn beats the Mortal Kombat ninjas and an ordinary brawler', () => {

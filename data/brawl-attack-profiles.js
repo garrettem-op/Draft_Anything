@@ -175,6 +175,7 @@
  ["toons:Captain Planet", "Elemental fist", "elemental", 3, 0.28, ["elemental", "melee"], 3, "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers", "Pollution weakens him until he is cleaned."],
 // Spawn (2026-12-17): sourced from research/option-c/batches/claude-games-20261217-spawn.json.
  ["games:Spawn", "Necroplasm blast and Hell chains", "magic", 3, 0.26, ["magic", "elemental"], 3, "https://en.wikipedia.org/wiki/Spawn_(character)", "Every necroplasm blast spends a limited supply; running dry sends him back to Hell (Wikipedia: Spawn)."],
+ ["games:Spawn|Angel Form (Armageddon)", "Limitless necroplasm of the Mother", "cosmic", 4, 0.34, ["cosmic", "magic"], 3, "https://spawn.fandom.com/wiki/Spawn", "Held only for the Armageddon arc; God and Satan together killed him once, and his power level dropped afterward."],
 // Wario and Action Movies top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-*-20261214-top45.json.
  ["actionmovies:Hellboy", "Right Hand of Doom", "melee", 3, 0.28, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Hellboy", "Poor aim; he can still be wounded by ordinary weapons."],
  ["actionmovies:Pennywise", "Deadlights", "psychic", 3, 0.28, ["psychic"], 3, "https://en.wikipedia.org/wiki/It_(character)", "Loses power when its victims stop fearing it."],
