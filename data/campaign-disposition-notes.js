@@ -2077,6 +2077,122 @@ const notes={
    "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
   ]
  },
+ "games:Aerith Gainsborough": {
+  "flight": [
+   "no",
+   "Aerith Gainsborough fights on the ground with staff strikes, Materia spells and healing magic and gets around on foot; she has no wings, jetpack or flying power of her own in Final Fantasy VII and its Remake."
+  ],
+  "psychic": [
+   "no",
+   "Aerith Gainsborough has no telepathy, telekinesis or mind control; her fighting in Final Fantasy VII and its Remake is staff strikes, Materia spells and healing magic."
+  ],
+  "aquatic": [
+   "no",
+   "Aerith Gainsborough has no water-breathing or underwater fighting power; she fights on land with staff strikes, Materia spells and healing magic."
+  ],
+  "fire": [
+   "no",
+   "Aerith Gainsborough neither breathes nor conjures fire; her attacks in Final Fantasy VII and its Remake are staff strikes, Materia spells and healing magic."
+  ],
+  "ice": [
+   "no",
+   "Aerith Gainsborough has no freezing or cold-based attack; she fights with staff strikes, Materia spells and healing magic."
+  ],
+  "electric": [
+   "no",
+   "Aerith Gainsborough generates and controls no electricity; her damage comes from staff strikes, Materia spells and healing magic."
+  ],
+  "tech": [
+   "no",
+   "Aerith Gainsborough relies on staff strikes, Materia spells and healing magic rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Aerith Gainsborough fights openly with staff strikes, Materia spells and healing magic; she has no invisibility, camouflage or covert infiltration feat in Final Fantasy VII and its Remake."
+  ],
+  "teleport": [
+   "no",
+   "Aerith Gainsborough travels on foot; she cannot teleport, blink or open portals in Final Fantasy VII and its Remake."
+  ],
+  "giants": [
+   "no",
+   "Aerith Gainsborough is a human-sized young woman, below the roughly eight-foot Giant Problems line, and she never grows larger in Final Fantasy VII and its Remake."
+  ],
+  "red": [
+   "no",
+   "Her signature look is a long pink dress with a short red bolero jacket; pink, not red, dominates the design."
+  ],
+  "kids": [
+   "no",
+   "Aerith Gainsborough is a young adult (22 in Final Fantasy VII) in Final Fantasy VII and its Remake, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "As an Ancient (Cetra) she hears the Planet, summons Holy and casts magic, so she is not an ordinary human without powers."
+  ]
+ },
+ "games:Agent 47": {
+  "flight": [
+   "no",
+   "Agent 47 fights on the ground with fiber wire, silenced pistols, disguises and hand-to-hand takedowns and gets around on foot and by blending into crowds; he has no wings, jetpack or flying power of his own in the Hitman series."
+  ],
+  "magic": [
+   "no",
+   "Agent 47's abilities are fiber wire, silenced pistols, disguises and hand-to-hand takedowns; he casts no spells and wields no sorcery or enchanted items in the Hitman series."
+  ],
+  "psychic": [
+   "no",
+   "Agent 47 has no telepathy, telekinesis or mind control; his fighting in the Hitman series is fiber wire, silenced pistols, disguises and hand-to-hand takedowns."
+  ],
+  "aquatic": [
+   "no",
+   "Agent 47 has no water-breathing or underwater fighting power; he fights on land with fiber wire, silenced pistols, disguises and hand-to-hand takedowns."
+  ],
+  "fire": [
+   "no",
+   "Agent 47 neither breathes nor conjures fire; his attacks in the Hitman series are fiber wire, silenced pistols, disguises and hand-to-hand takedowns."
+  ],
+  "ice": [
+   "no",
+   "Agent 47 has no freezing or cold-based attack; he fights with fiber wire, silenced pistols, disguises and hand-to-hand takedowns."
+  ],
+  "electric": [
+   "no",
+   "Agent 47 generates and controls no electricity; his damage comes from fiber wire, silenced pistols, disguises and hand-to-hand takedowns."
+  ],
+  "tech": [
+   "no",
+   "He relies on fiber wire, pistols, poisons and disguises; his gear is ordinary assassin kit rather than advanced technology, robots or powered armor."
+  ],
+  "teleport": [
+   "no",
+   "Agent 47 travels on foot and by blending into crowds; he cannot teleport, blink or open portals in the Hitman series."
+  ],
+  "healing": [
+   "no",
+   "Agent 47 has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Hitman series."
+  ],
+  "giants": [
+   "no",
+   "Agent 47 is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Hitman series."
+  ],
+  "women": [
+   "no",
+   "Agent 47 is a man, a cloned male assassin in the Hitman series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His signature look is a black suit and white shirt with only a narrow red tie, so the design reads black, not red."
+  ],
+  "kids": [
+   "no",
+   "Agent 47 is an adult professional assassin in the Hitman series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a clone genetically engineered for greater strength, durability, speed and metabolism, so the record treats his body as beyond an ordinary human."
+  ]
+ },
  "games:Akuma": {
   "flight": [
    "unresolved",
@@ -2255,6 +2371,812 @@ const notes={
    "Shin Akuma is an invincible demonic fighter whose Ashura Senku is a documented teleport."
   ]
  },
+ "games:Albert Wesker": {
+  "flight": [
+   "no",
+   "He fights on foot with superhuman speed and close-range strikes; he never flies or glides, even with the Uroboros tentacles in Resident Evil 5."
+  ],
+  "magic": [
+   "no",
+   "Albert Wesker's abilities are superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles; he casts no spells and wields no sorcery or enchanted items in the Resident Evil series."
+  ],
+  "psychic": [
+   "no",
+   "Albert Wesker has no telepathy, telekinesis or mind control; his fighting in the Resident Evil series is superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles."
+  ],
+  "aquatic": [
+   "no",
+   "Albert Wesker has no water-breathing or underwater fighting power; he fights on land with superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles."
+  ],
+  "fire": [
+   "no",
+   "Albert Wesker neither breathes nor conjures fire; his attacks in the Resident Evil series are superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles."
+  ],
+  "ice": [
+   "no",
+   "Albert Wesker has no freezing or cold-based attack; he fights with superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles."
+  ],
+  "electric": [
+   "no",
+   "Albert Wesker generates and controls no electricity; his damage comes from superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles."
+  ],
+  "tech": [
+   "no",
+   "Albert Wesker relies on superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Albert Wesker fights openly with superhuman speed, strikes, firearms and late in Resident Evil 5 Uroboros tentacles; he has no invisibility, camouflage or covert infiltration feat in the Resident Evil series."
+  ],
+  "teleport": [
+   "no",
+   "Albert Wesker travels on foot at superhuman speed; he cannot teleport, blink or open portals in the Resident Evil series."
+  ],
+  "giants": [
+   "no",
+   "Albert Wesker is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Resident Evil series."
+  ],
+  "women": [
+   "no",
+   "Albert Wesker is a man, the former S.T.A.R.S. captain in the Resident Evil series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Albert Wesker's signature look is black clothing and sunglasses; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Albert Wesker is an adult scientist and former police captain in the Resident Evil series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The progenitor virus gave him superhuman strength, speed and regeneration, so he is not an ordinary mortal after Code: Veronica."
+  ]
+ },
+ "games:Alduin": {
+  "psychic": [
+   "no",
+   "Alduin has no telepathy, telekinesis or mind control; his fighting in The Elder Scrolls V: Skyrim is Fire Breath, Frost Breath, meteor-storm shouts, bites and tail whips."
+  ],
+  "aquatic": [
+   "no",
+   "Alduin has no water-breathing or underwater fighting power; he fights on land with Fire Breath, Frost Breath, meteor-storm shouts, bites and tail whips."
+  ],
+  "electric": [
+   "no",
+   "Alduin generates and controls no electricity; his damage comes from Fire Breath, Frost Breath, meteor-storm shouts, bites and tail whips."
+  ],
+  "tech": [
+   "no",
+   "Alduin relies on Fire Breath, Frost Breath, meteor-storm shouts, bites and tail whips rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Alduin fights openly with Fire Breath, Frost Breath, meteor-storm shouts, bites and tail whips; he has no invisibility, camouflage or covert infiltration feat in The Elder Scrolls V: Skyrim."
+  ],
+  "teleport": [
+   "no",
+   "Alduin travels by flying; he cannot teleport, blink or open portals in The Elder Scrolls V: Skyrim."
+  ],
+  "healing": [
+   "no",
+   "He resurrects other dragons with a shout, which is counted under magic; he does not heal wounds on himself or allies."
+  ],
+  "women": [
+   "no",
+   "Alduin is a male dragon, the World-Eater and firstborn of Akatosh in The Elder Scrolls V: Skyrim, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His scales are black with spikes and only his eyes glow red, so his look is black rather than red."
+  ],
+  "kids": [
+   "no",
+   "Alduin is an ancient dragon from before recorded history in The Elder Scrolls V: Skyrim, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a divine dragon, firstborn of Akatosh, who breathes fire and frost and resurrects dragons, so he is not mortal in the challenge sense."
+  ]
+ },
+ "games:Aloy": {
+  "magic": [
+   "no",
+   "Aloy's abilities are a bow, a spear, traps and machine overrides; she casts no spells and wields no sorcery or enchanted items in Horizon Zero Dawn and Forbidden West."
+  ],
+  "psychic": [
+   "no",
+   "Aloy has no telepathy, telekinesis or mind control; her fighting in Horizon Zero Dawn and Forbidden West is a bow, a spear, traps and machine overrides."
+  ],
+  "aquatic": [
+   "no",
+   "Aloy has no water-breathing or underwater fighting power; she fights on land with a bow, a spear, traps and machine overrides."
+  ],
+  "teleport": [
+   "no",
+   "Aloy travels on foot and on overridden machine mounts; she cannot teleport, blink or open portals in Horizon Zero Dawn and Forbidden West."
+  ],
+  "healing": [
+   "no",
+   "Aloy has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in Horizon Zero Dawn and Forbidden West."
+  ],
+  "giants": [
+   "no",
+   "Aloy is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in Horizon Zero Dawn and Forbidden West."
+  ],
+  "red": [
+   "no",
+   "Her red hair stands out, but her outfit is Nora greens, browns and leather, so red is not the dominant colour of her design."
+  ],
+  "kids": [
+   "no",
+   "She is 19 in Horizon Zero Dawn and older in Forbidden West; only the opening prologue shows her as a child."
+  ]
+ },
+ "games:Altaïr": {
+  "flight": [
+   "no",
+   "Altaïr fights on the ground with the Hidden Blade, a sword, throwing knives and hand-to-hand combat and gets around on foot and by free-running; he has no wings, jetpack or flying power of his own in the Assassin's Creed series."
+  ],
+  "magic": [
+   "no",
+   "His skills are blade work, free-running and Eagle Vision; the Apple of Eden he once wields is Isu technology, which the series does not treat as sorcery."
+  ],
+  "psychic": [
+   "no",
+   "His fighting is blades and free-running; the Apple of Eden illusions belong to the artifact he briefly carries, not to any mental power of his own."
+  ],
+  "aquatic": [
+   "no",
+   "Altaïr has no water-breathing or underwater fighting power; he fights on land with the Hidden Blade, a sword, throwing knives and hand-to-hand combat."
+  ],
+  "fire": [
+   "no",
+   "Altaïr neither breathes nor conjures fire; his attacks in the Assassin's Creed series are the Hidden Blade, a sword, throwing knives and hand-to-hand combat."
+  ],
+  "ice": [
+   "no",
+   "Altaïr has no freezing or cold-based attack; he fights with the Hidden Blade, a sword, throwing knives and hand-to-hand combat."
+  ],
+  "electric": [
+   "no",
+   "Altaïr generates and controls no electricity; his damage comes from the Hidden Blade, a sword, throwing knives and hand-to-hand combat."
+  ],
+  "tech": [
+   "no",
+   "Altaïr relies on the Hidden Blade, a sword, throwing knives and hand-to-hand combat rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "teleport": [
+   "no",
+   "Altaïr travels on foot and by free-running; he cannot teleport, blink or open portals in the Assassin's Creed series."
+  ],
+  "healing": [
+   "no",
+   "Altaïr has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Assassin's Creed series."
+  ],
+  "giants": [
+   "no",
+   "Altaïr is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Assassin's Creed series."
+  ],
+  "women": [
+   "no",
+   "Altaïr is a man, a Master Assassin of Masyaf in the Assassin's Creed series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He wears white Assassin robes with only a red sash, so white, not red, dominates his design."
+  ],
+  "kids": [
+   "no",
+   "Altaïr is an adult Master Assassin (about 25 in Assassin's Creed) in the Assassin's Creed series, not a child or teenager."
+  ]
+ },
+ "games:Alyx Vance": {
+  "flight": [
+   "no",
+   "Alyx Vance fights on the ground with pistols, shotguns, the multi-tool for hacking and her robot Dog and gets around on foot; she has no wings, jetpack or flying power of her own in the Half-Life series."
+  ],
+  "magic": [
+   "no",
+   "Alyx Vance's abilities are pistols, shotguns, the multi-tool for hacking and her robot Dog; she casts no spells and wields no sorcery or enchanted items in the Half-Life series."
+  ],
+  "psychic": [
+   "no",
+   "Alyx Vance has no telepathy, telekinesis or mind control; her fighting in the Half-Life series is pistols, shotguns, the multi-tool for hacking and her robot Dog."
+  ],
+  "aquatic": [
+   "no",
+   "Alyx Vance has no water-breathing or underwater fighting power; she fights on land with pistols, shotguns, the multi-tool for hacking and her robot Dog."
+  ],
+  "fire": [
+   "no",
+   "Alyx Vance neither breathes nor conjures fire; her attacks in the Half-Life series are pistols, shotguns, the multi-tool for hacking and her robot Dog."
+  ],
+  "ice": [
+   "no",
+   "Alyx Vance has no freezing or cold-based attack; she fights with pistols, shotguns, the multi-tool for hacking and her robot Dog."
+  ],
+  "electric": [
+   "no",
+   "Alyx Vance generates and controls no electricity; her damage comes from pistols, shotguns, the multi-tool for hacking and her robot Dog."
+  ],
+  "stealth": [
+   "no",
+   "She fights the Combine in the open alongside Gordon; Nova Prospekt was a running gun battle rather than a covert infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Alyx Vance travels on foot; she cannot teleport, blink or open portals in the Half-Life series."
+  ],
+  "healing": [
+   "no",
+   "Alyx Vance has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Half-Life series."
+  ],
+  "giants": [
+   "no",
+   "Alyx Vance is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in the Half-Life series."
+  ],
+  "red": [
+   "no",
+   "Alyx Vance's signature look is a green jacket, jeans and a blue hoodie; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Alyx Vance is an adult resistance fighter in the Half-Life series, not a child or teenager."
+  ]
+ },
+ "games:Amy Rose": {
+  "flight": [
+   "no",
+   "Amy Rose fights on the ground with the Piko Piko Hammer, spin attacks and thrown tarot cards and gets around by running fast and spin dashing; she has no wings, jetpack or flying power of her own in the Sonic series."
+  ],
+  "magic": [
+   "no",
+   "Her tarot cards are used for fortune-telling and as thrown cards, and her hammer is a weapon; the games do not present her as a sorceress."
+  ],
+  "psychic": [
+   "no",
+   "Amy Rose has no telepathy, telekinesis or mind control; her fighting in the Sonic series is the Piko Piko Hammer, spin attacks and thrown tarot cards."
+  ],
+  "aquatic": [
+   "no",
+   "Amy Rose has no water-breathing or underwater fighting power; she fights on land with the Piko Piko Hammer, spin attacks and thrown tarot cards."
+  ],
+  "fire": [
+   "no",
+   "Amy Rose neither breathes nor conjures fire; her attacks in the Sonic series are the Piko Piko Hammer, spin attacks and thrown tarot cards."
+  ],
+  "ice": [
+   "no",
+   "Amy Rose has no freezing or cold-based attack; she fights with the Piko Piko Hammer, spin attacks and thrown tarot cards."
+  ],
+  "electric": [
+   "no",
+   "Amy Rose generates and controls no electricity; her damage comes from the Piko Piko Hammer, spin attacks and thrown tarot cards."
+  ],
+  "tech": [
+   "no",
+   "Amy Rose relies on the Piko Piko Hammer, spin attacks and thrown tarot cards rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Amy Rose fights openly with the Piko Piko Hammer, spin attacks and thrown tarot cards; she has no invisibility, camouflage or covert infiltration feat in the Sonic series."
+  ],
+  "teleport": [
+   "no",
+   "Amy Rose travels by running fast and spin dashing; she cannot teleport, blink or open portals in the Sonic series."
+  ],
+  "healing": [
+   "no",
+   "Amy Rose has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Sonic series."
+  ],
+  "giants": [
+   "no",
+   "Amy Rose is a small hedgehog, below the roughly eight-foot Giant Problems line, and she never grows larger in the Sonic series."
+  ],
+  "mortal": [
+   "no",
+   "She keeps pace with Sonic, swings a hammer that smashes robots and uses tarot cards for divination, which is beyond an ordinary mortal."
+  ]
+ },
+ "games:Arbiter": {
+  "flight": [
+   "no",
+   "He fights the Halo campaigns on foot and hijacks Covenant vehicles; he has no wings or jump pack of his own (judgement call on vehicle use)."
+  ],
+  "magic": [
+   "no",
+   "Arbiter's abilities are an energy sword, plasma rifles, a carbine and active camouflage; he casts no spells and wields no sorcery or enchanted items in the Halo series."
+  ],
+  "psychic": [
+   "no",
+   "Arbiter has no telepathy, telekinesis or mind control; his fighting in the Halo series is an energy sword, plasma rifles, a carbine and active camouflage."
+  ],
+  "aquatic": [
+   "no",
+   "Arbiter has no water-breathing or underwater fighting power; he fights on land with an energy sword, plasma rifles, a carbine and active camouflage."
+  ],
+  "fire": [
+   "no",
+   "Arbiter neither breathes nor conjures fire; his attacks in the Halo series are an energy sword, plasma rifles, a carbine and active camouflage."
+  ],
+  "ice": [
+   "no",
+   "Arbiter has no freezing or cold-based attack; he fights with an energy sword, plasma rifles, a carbine and active camouflage."
+  ],
+  "electric": [
+   "no",
+   "Arbiter generates and controls no electricity; his damage comes from an energy sword, plasma rifles, a carbine and active camouflage."
+  ],
+  "teleport": [
+   "no",
+   "Arbiter travels on foot and in Covenant vehicles; he cannot teleport, blink or open portals in the Halo series."
+  ],
+  "healing": [
+   "no",
+   "Arbiter has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Halo series."
+  ],
+  "giants": [
+   "no",
+   "Sangheili like Thel 'Vadam stand roughly seven and a half feet tall, close to but below the eight-foot Giant Problems line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "Arbiter is a male Sangheili warrior in the Halo series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His armor is silver and grey, not red, in Halo 2, Halo 3 and Halo 5."
+  ],
+  "kids": [
+   "no",
+   "Arbiter is an adult veteran commander in the Halo series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a Sangheili, an alien species stronger and tougher than humans, with powered shields, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Arthas Menethil": {
+  "flight": [
+   "no",
+   "Arthas Menethil fights on the ground with the runeblade Frostmourne, necromancy, Death Coil and frost magic and gets around on foot and on his undead horse Invincible; he has no wings, jetpack or flying power of his own in Warcraft III and World of Warcraft."
+  ],
+  "psychic": [
+   "no",
+   "Arthas Menethil has no telepathy, telekinesis or mind control; his fighting in Warcraft III and World of Warcraft is the runeblade Frostmourne, necromancy, Death Coil and frost magic."
+  ],
+  "aquatic": [
+   "no",
+   "Arthas Menethil has no water-breathing or underwater fighting power; he fights on land with the runeblade Frostmourne, necromancy, Death Coil and frost magic."
+  ],
+  "fire": [
+   "no",
+   "Arthas Menethil neither breathes nor conjures fire; his attacks in Warcraft III and World of Warcraft are the runeblade Frostmourne, necromancy, Death Coil and frost magic."
+  ],
+  "electric": [
+   "no",
+   "Arthas Menethil generates and controls no electricity; his damage comes from the runeblade Frostmourne, necromancy, Death Coil and frost magic."
+  ],
+  "tech": [
+   "no",
+   "Arthas Menethil relies on the runeblade Frostmourne, necromancy, Death Coil and frost magic rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft."
+  ],
+  "teleport": [
+   "no",
+   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft."
+  ],
+  "giants": [
+   "no",
+   "Arthas Menethil is a man of ordinary height in plate armor, below the roughly eight-foot Giant Problems line, and he never grows larger in Warcraft III and World of Warcraft."
+  ],
+  "women": [
+   "no",
+   "Arthas Menethil is a man, the fallen crown prince of Lordaeron in Warcraft III and World of Warcraft, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His armor is black and frost-blue saronite with Frostmourne's blue glow, so the design is not red."
+  ],
+  "kids": [
+   "no",
+   "Arthas Menethil is an adult prince and later king in Warcraft III and World of Warcraft, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He casts necromancy and frost magic and wields a soul-stealing runeblade, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Arthas Menethil|Death Knight Arthas": {
+  "flight": [
+   "no",
+   "Arthas Menethil fights on the ground with the runeblade Frostmourne, necromancy, Death Coil and frost magic and gets around on foot and on his undead horse Invincible; he has no wings, jetpack or flying power of his own in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
+  ],
+  "psychic": [
+   "no",
+   "Arthas Menethil has no telepathy, telekinesis or mind control; his fighting in Warcraft III and World of Warcraft is the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the Death Knight Arthas form."
+  ],
+  "aquatic": [
+   "no",
+   "Arthas Menethil has no water-breathing or underwater fighting power; he fights on land with the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the Death Knight Arthas form."
+  ],
+  "fire": [
+   "no",
+   "Arthas Menethil neither breathes nor conjures fire; his attacks in Warcraft III and World of Warcraft are the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the Death Knight Arthas form."
+  ],
+  "electric": [
+   "no",
+   "Arthas Menethil generates and controls no electricity; his damage comes from the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the Death Knight Arthas form."
+  ],
+  "tech": [
+   "no",
+   "Arthas Menethil relies on the runeblade Frostmourne, necromancy, Death Coil and frost magic rather than advanced technology, robots, powered armor or inventions The same holds in the Death Knight Arthas form."
+  ],
+  "stealth": [
+   "no",
+   "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
+  ],
+  "teleport": [
+   "no",
+   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
+  ],
+  "giants": [
+   "no",
+   "Arthas Menethil is a man of ordinary height in plate armor, below the roughly eight-foot Giant Problems line, and he never grows larger in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
+  ],
+  "women": [
+   "no",
+   "Arthas Menethil is a man, the fallen crown prince of Lordaeron in Warcraft III and World of Warcraft, so the women challenge does not apply The same holds in the Death Knight Arthas form."
+  ],
+  "red": [
+   "no",
+   "His armor is black and frost-blue saronite with Frostmourne's blue glow, so the design is not red The same holds in the Death Knight Arthas form."
+  ],
+  "kids": [
+   "no",
+   "Arthas Menethil is an adult prince and later king in Warcraft III and World of Warcraft, not a child or teenager The same holds in the Death Knight Arthas form."
+  ],
+  "mortal": [
+   "no",
+   "He casts necromancy and frost magic and wields a soul-stealing runeblade, so he is not an ordinary mortal The same holds in the Death Knight Arthas form."
+  ]
+ },
+ "games:Arthas Menethil|The Lich King": {
+  "flight": [
+   "no",
+   "Arthas Menethil fights on the ground with the runeblade Frostmourne, necromancy, Death Coil and frost magic and gets around on foot and on his undead horse Invincible; he has no wings, jetpack or flying power of his own in Warcraft III and World of Warcraft The same holds in the The Lich King form."
+  ],
+  "psychic": [
+   "no",
+   "Arthas Menethil has no telepathy, telekinesis or mind control; his fighting in Warcraft III and World of Warcraft is the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the The Lich King form."
+  ],
+  "aquatic": [
+   "no",
+   "Arthas Menethil has no water-breathing or underwater fighting power; he fights on land with the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the The Lich King form."
+  ],
+  "fire": [
+   "no",
+   "Arthas Menethil neither breathes nor conjures fire; his attacks in Warcraft III and World of Warcraft are the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the The Lich King form."
+  ],
+  "electric": [
+   "no",
+   "Arthas Menethil generates and controls no electricity; his damage comes from the runeblade Frostmourne, necromancy, Death Coil and frost magic The same holds in the The Lich King form."
+  ],
+  "tech": [
+   "no",
+   "Arthas Menethil relies on the runeblade Frostmourne, necromancy, Death Coil and frost magic rather than advanced technology, robots, powered armor or inventions The same holds in the The Lich King form."
+  ],
+  "stealth": [
+   "no",
+   "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft The same holds in the The Lich King form."
+  ],
+  "teleport": [
+   "no",
+   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft The same holds in the The Lich King form."
+  ],
+  "giants": [
+   "no",
+   "Arthas Menethil is a man of ordinary height in plate armor, below the roughly eight-foot Giant Problems line, and he never grows larger in Warcraft III and World of Warcraft The same holds in the The Lich King form."
+  ],
+  "women": [
+   "no",
+   "Arthas Menethil is a man, the fallen crown prince of Lordaeron in Warcraft III and World of Warcraft, so the women challenge does not apply The same holds in the The Lich King form."
+  ],
+  "red": [
+   "no",
+   "His armor is black and frost-blue saronite with Frostmourne's blue glow, so the design is not red The same holds in the The Lich King form."
+  ],
+  "kids": [
+   "no",
+   "Arthas Menethil is an adult prince and later king in Warcraft III and World of Warcraft, not a child or teenager The same holds in the The Lich King form."
+  ],
+  "mortal": [
+   "no",
+   "He casts necromancy and frost magic and wields a soul-stealing runeblade, so he is not an ordinary mortal The same holds in the The Lich King form."
+  ]
+ },
+ "games:Ash Ketchum": {
+  "flight": [
+   "no",
+   "He rides flying Pokémon such as Charizard as a passenger, but the flying and the fighting are done by his Pokémon, not by Ash (judgement call)."
+  ],
+  "magic": [
+   "no",
+   "Ash Ketchum's abilities are commands to his Pokémon, led by Pikachu; he casts no spells and wields no sorcery or enchanted items in the Pokémon anime."
+  ],
+  "psychic": [
+   "no",
+   "Ash Ketchum has no telepathy, telekinesis or mind control; his fighting in the Pokémon anime is commands to his Pokémon, led by Pikachu."
+  ],
+  "aquatic": [
+   "no",
+   "Ash Ketchum has no water-breathing or underwater fighting power; he fights on land with commands to his Pokémon, led by Pikachu."
+  ],
+  "fire": [
+   "no",
+   "Ash Ketchum neither breathes nor conjures fire; his attacks in the Pokémon anime are commands to his Pokémon, led by Pikachu."
+  ],
+  "ice": [
+   "no",
+   "Ash Ketchum has no freezing or cold-based attack; he fights with commands to his Pokémon, led by Pikachu."
+  ],
+  "electric": [
+   "no",
+   "The lightning belongs to his partner Pikachu; Ash himself commands Pokémon and generates no electricity."
+  ],
+  "tech": [
+   "no",
+   "Poké Balls are everyday devices in his world; he is a Trainer, not an inventor, and wears no armor or gadget kit."
+  ],
+  "stealth": [
+   "no",
+   "Ash Ketchum fights openly with commands to his Pokémon, led by Pikachu; he has no invisibility, camouflage or covert infiltration feat in the Pokémon anime."
+  ],
+  "teleport": [
+   "no",
+   "Ash Ketchum travels on foot, by bike and on his Pokémon; he cannot teleport, blink or open portals in the Pokémon anime."
+  ],
+  "healing": [
+   "no",
+   "Ash Ketchum has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Pokémon anime."
+  ],
+  "giants": [
+   "no",
+   "Ash Ketchum is a ten-year-old boy, below the roughly eight-foot Giant Problems line, and he never grows larger in the Pokémon anime."
+  ],
+  "women": [
+   "no",
+   "Ash Ketchum is a boy, a Pokémon Trainer from Pallet Town in the Pokémon anime, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His cap is red and white, but his outfits are mostly blue vests and jackets, so red is not the dominant colour."
+  ]
+ },
+ "games:Atreus": {
+  "flight": [
+   "no",
+   "Atreus fights on the ground with the Talon Bow, runic and lightning-imbued arrows and shapeshifting and gets around on foot and in animal form; he has no wings, jetpack or flying power of his own in God of War (2018) and Ragnarök."
+  ],
+  "psychic": [
+   "no",
+   "Atreus has no telepathy, telekinesis or mind control; his fighting in God of War (2018) and Ragnarök is the Talon Bow, runic and lightning-imbued arrows and shapeshifting."
+  ],
+  "aquatic": [
+   "no",
+   "Atreus has no water-breathing or underwater fighting power; he fights on land with the Talon Bow, runic and lightning-imbued arrows and shapeshifting."
+  ],
+  "fire": [
+   "no",
+   "Atreus neither breathes nor conjures fire; his attacks in God of War (2018) and Ragnarök are the Talon Bow, runic and lightning-imbued arrows and shapeshifting."
+  ],
+  "ice": [
+   "no",
+   "Atreus has no freezing or cold-based attack; he fights with the Talon Bow, runic and lightning-imbued arrows and shapeshifting."
+  ],
+  "tech": [
+   "no",
+   "Atreus relies on the Talon Bow, runic and lightning-imbued arrows and shapeshifting rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Atreus fights openly with the Talon Bow, runic and lightning-imbued arrows and shapeshifting; he has no invisibility, camouflage or covert infiltration feat in God of War (2018) and Ragnarök."
+  ],
+  "teleport": [
+   "no",
+   "Atreus travels on foot and in animal form; he cannot teleport, blink or open portals in God of War (2018) and Ragnarök."
+  ],
+  "healing": [
+   "no",
+   "Atreus has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in God of War (2018) and Ragnarök."
+  ],
+  "giants": [
+   "no",
+   "Atreus is a boy who grows into a teenager, below the roughly eight-foot Giant Problems line, and he never grows larger in God of War (2018) and Ragnarök."
+  ],
+  "women": [
+   "no",
+   "Atreus is a boy, the son of Kratos and Faye in God of War (2018) and Ragnarök, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Atreus's signature look is green and brown Norse clothing; red is not the dominant colour of the design."
+  ],
+  "mortal": [
+   "no",
+   "He is half-giant and half-god (Loki), casts runic magic and shapeshifts into a wolf and the bear Björn, so he is not mortal."
+  ]
+ },
+ "games:Bayonetta": {
+  "psychic": [
+   "no",
+   "Bayonetta has no telepathy, telekinesis or mind control; her fighting in the Bayonetta series is Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time."
+  ],
+  "aquatic": [
+   "no",
+   "Bayonetta has no water-breathing or underwater fighting power; she fights on land with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time."
+  ],
+  "fire": [
+   "no",
+   "Bayonetta neither breathes nor conjures fire; her attacks in the Bayonetta series are Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time."
+  ],
+  "ice": [
+   "no",
+   "Bayonetta has no freezing or cold-based attack; she fights with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time."
+  ],
+  "electric": [
+   "no",
+   "Bayonetta generates and controls no electricity; her damage comes from Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time."
+  ],
+  "tech": [
+   "no",
+   "Bayonetta relies on Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Bayonetta fights openly with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time; she has no invisibility, camouflage or covert infiltration feat in the Bayonetta series."
+  ],
+  "teleport": [
+   "no",
+   "Bayonetta travels by Witch Walk and animal transformations; she cannot teleport, blink or open portals in the Bayonetta series."
+  ],
+  "healing": [
+   "no",
+   "Bayonetta has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Bayonetta series."
+  ],
+  "giants": [
+   "no",
+   "Bayonetta is a tall woman of human size, below the roughly eight-foot Giant Problems line, and she never grows larger in the Bayonetta series."
+  ],
+  "red": [
+   "no",
+   "Her outfit is a black bodysuit woven from her hair, with only red ribbon accents, so the design reads black."
+  ],
+  "kids": [
+   "no",
+   "Bayonetta is an adult Umbra Witch over 500 years old in the Bayonetta series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "She is an Umbra Witch who summons demons and slows time, so she is not an ordinary mortal."
+  ]
+ },
+ "games:Bayonetta|Demon Masquerade Bayonetta": {
+  "psychic": [
+   "no",
+   "Bayonetta has no telepathy, telekinesis or mind control; her fighting in the Bayonetta series is Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "aquatic": [
+   "no",
+   "Bayonetta has no water-breathing or underwater fighting power; she fights on land with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "fire": [
+   "no",
+   "Bayonetta neither breathes nor conjures fire; her attacks in the Bayonetta series are Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "ice": [
+   "no",
+   "Bayonetta has no freezing or cold-based attack; she fights with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "electric": [
+   "no",
+   "Bayonetta generates and controls no electricity; her damage comes from Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "tech": [
+   "no",
+   "Bayonetta relies on Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time rather than advanced technology, robots, powered armor or inventions The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "stealth": [
+   "no",
+   "Bayonetta fights openly with Bullet Arts gunplay, Wicked Weaves, demon summoning and Witch Time; she has no invisibility, camouflage or covert infiltration feat in the Bayonetta series The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "teleport": [
+   "no",
+   "Bayonetta travels by Witch Walk and animal transformations; she cannot teleport, blink or open portals in the Bayonetta series The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "healing": [
+   "no",
+   "Bayonetta has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Bayonetta series The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "giants": [
+   "no",
+   "Bayonetta is a tall woman of human size, below the roughly eight-foot Giant Problems line, and she never grows larger in the Bayonetta series The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "red": [
+   "no",
+   "Her outfit is a black bodysuit woven from her hair, with only red ribbon accents, so the design reads black The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "kids": [
+   "no",
+   "Bayonetta is an adult Umbra Witch over 500 years old in the Bayonetta series, not a child or teenager The same holds in the Demon Masquerade Bayonetta form."
+  ],
+  "mortal": [
+   "no",
+   "She is an Umbra Witch who summons demons and slows time, so she is not an ordinary mortal The same holds in the Demon Masquerade Bayonetta form."
+  ]
+ },
+ "games:Big Boss": {
+  "flight": [
+   "no",
+   "Big Boss fights on the ground with CQC, suppressed firearms, sniping and disguises and gets around on foot, crawling and hiding; he has no wings, jetpack or flying power of his own in the Metal Gear series."
+  ],
+  "magic": [
+   "no",
+   "Big Boss's abilities are CQC, suppressed firearms, sniping and disguises; he casts no spells and wields no sorcery or enchanted items in the Metal Gear series."
+  ],
+  "psychic": [
+   "no",
+   "Big Boss has no telepathy, telekinesis or mind control; his fighting in the Metal Gear series is CQC, suppressed firearms, sniping and disguises."
+  ],
+  "aquatic": [
+   "no",
+   "Big Boss has no water-breathing or underwater fighting power; he fights on land with CQC, suppressed firearms, sniping and disguises."
+  ],
+  "fire": [
+   "no",
+   "Big Boss neither breathes nor conjures fire; his attacks in the Metal Gear series are CQC, suppressed firearms, sniping and disguises."
+  ],
+  "ice": [
+   "no",
+   "Big Boss has no freezing or cold-based attack; he fights with CQC, suppressed firearms, sniping and disguises."
+  ],
+  "electric": [
+   "no",
+   "Big Boss generates and controls no electricity; his damage comes from CQC, suppressed firearms, sniping and disguises."
+  ],
+  "tech": [
+   "no",
+   "He leads armies that build Metal Gears, but he fights personally with CQC, guns and disguises rather than advanced technology."
+  ],
+  "teleport": [
+   "no",
+   "Big Boss travels on foot, crawling and hiding; he cannot teleport, blink or open portals in the Metal Gear series."
+  ],
+  "healing": [
+   "no",
+   "Big Boss has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Metal Gear series."
+  ],
+  "giants": [
+   "no",
+   "Big Boss is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Metal Gear series."
+  ],
+  "women": [
+   "no",
+   "Big Boss is a man, the legendary soldier Naked Snake in the Metal Gear series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Big Boss's signature look is olive camouflage fatigues and a black eyepatch; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Big Boss is an adult soldier in the Metal Gear series, not a child or teenager."
+  ]
+ },
  "games:Blanka": {
   "flight": [
    "no",
@@ -2315,6 +3237,356 @@ const notes={
   "mortal": [
    "no",
    "He was mutated by electric eels into a green-skinned electricity generator, so his body is superhuman."
+  ]
+ },
+ "games:Blinky": {
+  "flight": [
+   "no",
+   "He glides along the maze corridors chasing Pac-Man; the arcade game never shows him flying above the maze."
+  ],
+  "magic": [
+   "no",
+   "Blinky's abilities are direct pursuit of Pac-Man and Cruise Elroy speed bursts; he casts no spells and wields no sorcery or enchanted items in Pac-Man."
+  ],
+  "psychic": [
+   "no",
+   "Blinky has no telepathy, telekinesis or mind control; his fighting in Pac-Man is direct pursuit of Pac-Man and Cruise Elroy speed bursts."
+  ],
+  "aquatic": [
+   "no",
+   "Blinky has no water-breathing or underwater fighting power; he fights on land with direct pursuit of Pac-Man and Cruise Elroy speed bursts."
+  ],
+  "fire": [
+   "no",
+   "Blinky neither breathes nor conjures fire; his attacks in Pac-Man are direct pursuit of Pac-Man and Cruise Elroy speed bursts."
+  ],
+  "ice": [
+   "no",
+   "Blinky has no freezing or cold-based attack; he fights with direct pursuit of Pac-Man and Cruise Elroy speed bursts."
+  ],
+  "electric": [
+   "no",
+   "Blinky generates and controls no electricity; his damage comes from direct pursuit of Pac-Man and Cruise Elroy speed bursts."
+  ],
+  "tech": [
+   "no",
+   "Blinky relies on direct pursuit of Pac-Man and Cruise Elroy speed bursts rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "He is the most direct and visible chaser, always targeting Pac-Man's position; he has no invisibility or ambush feat."
+  ],
+  "teleport": [
+   "no",
+   "Blinky travels by gliding through the maze; he cannot teleport, blink or open portals in Pac-Man."
+  ],
+  "healing": [
+   "no",
+   "Blinky has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in Pac-Man."
+  ],
+  "giants": [
+   "no",
+   "Blinky is a small ghost, below the roughly eight-foot Giant Problems line, and he never grows larger in Pac-Man."
+  ],
+  "women": [
+   "no",
+   "Blinky is the red ghost, presented as a male character in Pac-Man, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Blinky is an ageless ghost in Pac-Man, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a ghost who comes back to life at the ghost house after being eaten, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Bowser": {
+  "psychic": [
+   "no",
+   "Bowser has no telepathy, telekinesis or mind control; his fighting in the Super Mario series is fire breath, spiked-shell attacks, ground pounds, dark magic and airships."
+  ],
+  "aquatic": [
+   "no",
+   "Bowser has no water-breathing or underwater fighting power; he fights on land with fire breath, spiked-shell attacks, ground pounds, dark magic and airships."
+  ],
+  "ice": [
+   "no",
+   "Bowser has no freezing or cold-based attack; he fights with fire breath, spiked-shell attacks, ground pounds, dark magic and airships."
+  ],
+  "tech": [
+   "no",
+   "Bowser relies on fire breath, spiked-shell attacks, ground pounds, dark magic and airships rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Bowser fights openly with fire breath, spiked-shell attacks, ground pounds, dark magic and airships; he has no invisibility, camouflage or covert infiltration feat in the Super Mario series."
+  ],
+  "healing": [
+   "no",
+   "Bowser has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Super Mario series."
+  ],
+  "women": [
+   "no",
+   "Bowser is a male Koopa, the King of the Koopas in the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His shell is green and his skin yellow-green; only his hair is red, so the design is not red-dominant."
+  ],
+  "kids": [
+   "no",
+   "Bowser is an adult king in the Super Mario series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He breathes fire, uses dark magic and lightning and survives lava, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Bowser|Dreamy Bowser": {
+  "psychic": [
+   "no",
+   "Bowser has no telepathy, telekinesis or mind control; his fighting in the Super Mario series is fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dreamy Bowser form."
+  ],
+  "aquatic": [
+   "no",
+   "Bowser has no water-breathing or underwater fighting power; he fights on land with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dreamy Bowser form."
+  ],
+  "ice": [
+   "no",
+   "Bowser has no freezing or cold-based attack; he fights with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dreamy Bowser form."
+  ],
+  "tech": [
+   "no",
+   "Bowser relies on fire breath, spiked-shell attacks, ground pounds, dark magic and airships rather than advanced technology, robots, powered armor or inventions The same holds in the Dreamy Bowser form."
+  ],
+  "stealth": [
+   "no",
+   "Bowser fights openly with fire breath, spiked-shell attacks, ground pounds, dark magic and airships; he has no invisibility, camouflage or covert infiltration feat in the Super Mario series The same holds in the Dreamy Bowser form."
+  ],
+  "healing": [
+   "no",
+   "Bowser has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Super Mario series The same holds in the Dreamy Bowser form."
+  ],
+  "women": [
+   "no",
+   "Bowser is a male Koopa, the King of the Koopas in the Super Mario series, so the women challenge does not apply The same holds in the Dreamy Bowser form."
+  ],
+  "red": [
+   "no",
+   "Dreamy Bowser glows with rainbow dream energy over his usual green shell, so the design is not red."
+  ],
+  "kids": [
+   "no",
+   "Bowser is an adult king in the Super Mario series, not a child or teenager The same holds in the Dreamy Bowser form."
+  ],
+  "mortal": [
+   "no",
+   "He breathes fire, uses dark magic and lightning and survives lava, so he is not an ordinary mortal The same holds in the Dreamy Bowser form."
+  ]
+ },
+ "games:Bowser|Dry Bowser": {
+  "flight": [
+   "no",
+   "In New Super Mario Bros. he jumps and drops from the ceiling; he never flies in this skeletal form."
+  ],
+  "magic": [
+   "no",
+   "As a skeleton he throws bones and breathes blue fire; he casts no spells in this form."
+  ],
+  "psychic": [
+   "no",
+   "Bowser has no telepathy, telekinesis or mind control; his fighting in the Super Mario series is fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dry Bowser form."
+  ],
+  "aquatic": [
+   "no",
+   "Bowser has no water-breathing or underwater fighting power; he fights on land with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dry Bowser form."
+  ],
+  "ice": [
+   "no",
+   "Bowser has no freezing or cold-based attack; he fights with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Dry Bowser form."
+  ],
+  "electric": [
+   "no",
+   "His attacks are bone tosses and blue fire; he calls down no lightning in this form."
+  ],
+  "tech": [
+   "no",
+   "Bowser relies on fire breath, spiked-shell attacks, ground pounds, dark magic and airships rather than advanced technology, robots, powered armor or inventions The same holds in the Dry Bowser form."
+  ],
+  "stealth": [
+   "no",
+   "Bowser fights openly with fire breath, spiked-shell attacks, ground pounds, dark magic and airships; he has no invisibility, camouflage or covert infiltration feat in the Super Mario series The same holds in the Dry Bowser form."
+  ],
+  "teleport": [
+   "no",
+   "His skeletal fights in New Super Mario Bros. involve jumping and bone tosses, with no teleport."
+  ],
+  "healing": [
+   "no",
+   "Bowser has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Super Mario series The same holds in the Dry Bowser form."
+  ],
+  "giants": [
+   "no",
+   "Dry Bowser is Bowser's bare skeleton at his normal size; he never grows giant the way Bowser does in Bowser's Inside Story."
+  ],
+  "women": [
+   "no",
+   "Bowser is a male Koopa, the King of the Koopas in the Super Mario series, so the women challenge does not apply The same holds in the Dry Bowser form."
+  ],
+  "red": [
+   "no",
+   "Dry Bowser is bone-white with a dark grey shell and blue flames, so the design is not red."
+  ],
+  "kids": [
+   "no",
+   "Bowser is an adult king in the Super Mario series, not a child or teenager The same holds in the Dry Bowser form."
+  ],
+  "mortal": [
+   "no",
+   "He is an animated skeleton who reassembles after falling apart, so he is not mortal."
+  ]
+ },
+ "games:Bowser|Fury Bowser": {
+  "flight": [
+   "no",
+   "As a kaiju of black goop in Bowser's Fury he leaps and stomps across Lake Lapcat; he never flies or uses the Clown Car in this form."
+  ],
+  "magic": [
+   "no",
+   "Fury Bowser is a mindless rampage driven by black goop; he casts no spells in this form."
+  ],
+  "psychic": [
+   "no",
+   "Bowser has no telepathy, telekinesis or mind control; his fighting in the Super Mario series is fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Fury Bowser form."
+  ],
+  "aquatic": [
+   "no",
+   "Bowser has no water-breathing or underwater fighting power; he fights on land with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Fury Bowser form."
+  ],
+  "ice": [
+   "no",
+   "Bowser has no freezing or cold-based attack; he fights with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Fury Bowser form."
+  ],
+  "electric": [
+   "no",
+   "His Fury attacks are fire blasts, falling fireballs and spikes; he calls down no lightning in this form."
+  ],
+  "tech": [
+   "no",
+   "Bowser relies on fire breath, spiked-shell attacks, ground pounds, dark magic and airships rather than advanced technology, robots, powered armor or inventions The same holds in the Fury Bowser form."
+  ],
+  "stealth": [
+   "no",
+   "Bowser fights openly with fire breath, spiked-shell attacks, ground pounds, dark magic and airships; he has no invisibility, camouflage or covert infiltration feat in the Super Mario series The same holds in the Fury Bowser form."
+  ],
+  "teleport": [
+   "no",
+   "In Bowser's Fury he rises from the Fury Sun and rampages in place; the form has no teleport."
+  ],
+  "healing": [
+   "no",
+   "Bowser has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Super Mario series The same holds in the Fury Bowser form."
+  ],
+  "women": [
+   "no",
+   "Bowser is a male Koopa, the King of the Koopas in the Super Mario series, so the women challenge does not apply The same holds in the Fury Bowser form."
+  ],
+  "red": [
+   "no",
+   "Fury Bowser is black and dark grey with burning orange spikes and hair, so black dominates the design."
+  ],
+  "kids": [
+   "no",
+   "Bowser is an adult king in the Super Mario series, not a child or teenager The same holds in the Fury Bowser form."
+  ],
+  "mortal": [
+   "no",
+   "He breathes fire, uses dark magic and lightning and survives lava, so he is not an ordinary mortal The same holds in the Fury Bowser form."
+  ]
+ },
+ "games:Bowser|Giga Bowser": {
+  "psychic": [
+   "no",
+   "Bowser has no telepathy, telekinesis or mind control; his fighting in the Super Mario series is fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Giga Bowser form."
+  ],
+  "aquatic": [
+   "no",
+   "Bowser has no water-breathing or underwater fighting power; he fights on land with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Giga Bowser form."
+  ],
+  "ice": [
+   "no",
+   "Bowser has no freezing or cold-based attack; he fights with fire breath, spiked-shell attacks, ground pounds, dark magic and airships The same holds in the Giga Bowser form."
+  ],
+  "tech": [
+   "no",
+   "Bowser relies on fire breath, spiked-shell attacks, ground pounds, dark magic and airships rather than advanced technology, robots, powered armor or inventions The same holds in the Giga Bowser form."
+  ],
+  "stealth": [
+   "no",
+   "Bowser fights openly with fire breath, spiked-shell attacks, ground pounds, dark magic and airships; he has no invisibility, camouflage or covert infiltration feat in the Super Mario series The same holds in the Giga Bowser form."
+  ],
+  "healing": [
+   "no",
+   "Bowser has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Super Mario series The same holds in the Giga Bowser form."
+  ],
+  "women": [
+   "no",
+   "Bowser is a male Koopa, the King of the Koopas in the Super Mario series, so the women challenge does not apply The same holds in the Giga Bowser form."
+  ],
+  "red": [
+   "no",
+   "Giga Bowser is dark green and purple with white spikes and horns, so the design is not red."
+  ],
+  "kids": [
+   "no",
+   "Bowser is an adult king in the Super Mario series, not a child or teenager The same holds in the Giga Bowser form."
+  ],
+  "mortal": [
+   "no",
+   "He breathes fire, uses dark magic and lightning and survives lava, so he is not an ordinary mortal The same holds in the Giga Bowser form."
+  ]
+ },
+ "games:Calamity Ganon": {
+  "flight": [
+   "no",
+   "Calamity Ganon fights on the ground with Malice beams, Guardian lasers and the elemental attacks of the four Blights and gets around by crawling on spider-like legs and later as a vast beast; it has no wings, jetpack or flying power of its own in The Legend of Zelda: Breath of the Wild."
+  ],
+  "psychic": [
+   "no",
+   "Calamity Ganon has no telepathy, telekinesis or mind control; its fighting in The Legend of Zelda: Breath of the Wild is Malice beams, Guardian lasers and the elemental attacks of the four Blights."
+  ],
+  "aquatic": [
+   "no",
+   "Calamity Ganon has no water-breathing or underwater fighting power; it fights on land with Malice beams, Guardian lasers and the elemental attacks of the four Blights."
+  ],
+  "stealth": [
+   "no",
+   "Calamity Ganon fights openly with Malice beams, Guardian lasers and the elemental attacks of the four Blights; it has no invisibility, camouflage or covert infiltration feat in The Legend of Zelda: Breath of the Wild."
+  ],
+  "teleport": [
+   "no",
+   "Calamity Ganon travels by crawling on spider-like legs and later as a vast beast; it cannot teleport, blink or open portals in The Legend of Zelda: Breath of the Wild."
+  ],
+  "healing": [
+   "no",
+   "Calamity Ganon has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in The Legend of Zelda: Breath of the Wild."
+  ],
+  "women": [
+   "no",
+   "Calamity Ganon is a primal manifestation of Ganon's hatred, not a woman in The Legend of Zelda: Breath of the Wild, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He is black and purple Malice with magenta glows; red is not the dominant colour of his design."
+  ],
+  "kids": [
+   "no",
+   "Calamity Ganon is an ancient force of evil in The Legend of Zelda: Breath of the Wild, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a primal evil made of Malice that corrupts Guardians and Divine Beasts, so he is not mortal."
   ]
  },
  "games:Cammy": {
@@ -2429,6 +3701,990 @@ const notes={
    "She is a clone of M. Bison with enhanced Doll abilities and part of his Psycho Power."
   ]
  },
+ "games:Captain Falcon": {
+  "flight": [
+   "no",
+   "He drives the hovering Blue Falcon in F-Zero races, a ground racer rather than an aircraft, and fights on foot in Super Smash Bros."
+  ],
+  "magic": [
+   "no",
+   "Captain Falcon's abilities are the Falcon Punch, fiery kicks and fast hand-to-hand strikes; he casts no spells and wields no sorcery or enchanted items in F-Zero and Super Smash Bros.."
+  ],
+  "psychic": [
+   "no",
+   "Captain Falcon has no telepathy, telekinesis or mind control; his fighting in F-Zero and Super Smash Bros. is the Falcon Punch, fiery kicks and fast hand-to-hand strikes."
+  ],
+  "aquatic": [
+   "no",
+   "Captain Falcon has no water-breathing or underwater fighting power; he fights on land with the Falcon Punch, fiery kicks and fast hand-to-hand strikes."
+  ],
+  "fire": [
+   "no",
+   "His Smash attacks show flames as a visual effect, while F-Zero canon gives him no fire power; the research queue holds this for an owner ruling, so it stays no (judgement call)."
+  ],
+  "ice": [
+   "no",
+   "Captain Falcon has no freezing or cold-based attack; he fights with the Falcon Punch, fiery kicks and fast hand-to-hand strikes."
+  ],
+  "electric": [
+   "no",
+   "Captain Falcon generates and controls no electricity; his damage comes from the Falcon Punch, fiery kicks and fast hand-to-hand strikes."
+  ],
+  "tech": [
+   "no",
+   "He races the hovering Blue Falcon, but in his fights he relies on punches and kicks rather than gadgets or armor (judgement call)."
+  ],
+  "stealth": [
+   "no",
+   "Captain Falcon fights openly with the Falcon Punch, fiery kicks and fast hand-to-hand strikes; he has no invisibility, camouflage or covert infiltration feat in F-Zero and Super Smash Bros.."
+  ],
+  "teleport": [
+   "no",
+   "Captain Falcon travels on foot and in his Blue Falcon racer; he cannot teleport, blink or open portals in F-Zero and Super Smash Bros.."
+  ],
+  "healing": [
+   "no",
+   "Captain Falcon has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in F-Zero and Super Smash Bros.."
+  ],
+  "giants": [
+   "no",
+   "Captain Falcon is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in F-Zero and Super Smash Bros.."
+  ],
+  "women": [
+   "no",
+   "Captain Falcon is a man, an F-Zero pilot and bounty hunter in F-Zero and Super Smash Bros., so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His racing suit is blue with a red helmet accent and yellow scarf, so blue dominates the design."
+  ],
+  "kids": [
+   "no",
+   "Captain Falcon is an adult bounty hunter in F-Zero and Super Smash Bros., not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "F-Zero presents him as a near-legendary bounty hunter and his Smash strikes explode on impact; the record does not treat him as an ordinary human (judgement call)."
+  ]
+ },
+ "games:Charizard": {
+  "magic": [
+   "no",
+   "Charizard's abilities are Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it casts no spells and wields no sorcery or enchanted items in the Pokémon games and anime."
+  ],
+  "psychic": [
+   "no",
+   "Charizard has no telepathy, telekinesis or mind control; its fighting in the Pokémon games and anime is Flamethrower, Fire Blast, Dragon Claw and Seismic Toss."
+  ],
+  "aquatic": [
+   "no",
+   "Charizard has no water-breathing or underwater fighting power; it fights on land with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss."
+  ],
+  "ice": [
+   "no",
+   "Charizard has no freezing or cold-based attack; it fights with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss."
+  ],
+  "electric": [
+   "no",
+   "Charizard generates and controls no electricity; its damage comes from Flamethrower, Fire Blast, Dragon Claw and Seismic Toss."
+  ],
+  "tech": [
+   "no",
+   "Charizard relies on Flamethrower, Fire Blast, Dragon Claw and Seismic Toss rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Charizard fights openly with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it has no invisibility, camouflage or covert infiltration feat in the Pokémon games and anime."
+  ],
+  "teleport": [
+   "no",
+   "Charizard travels by flying; it cannot teleport, blink or open portals in the Pokémon games and anime."
+  ],
+  "healing": [
+   "no",
+   "Charizard has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in the Pokémon games and anime."
+  ],
+  "giants": [
+   "no",
+   "Charizard is a Pokémon 5 ft 7 in tall, below the roughly eight-foot Giant Problems line, and it never grows larger in the Pokémon games and anime."
+  ],
+  "women": [
+   "no",
+   "Charizard is a Pokémon species that appears as either sex, and the roster pick is the species, not a female character."
+  ],
+  "red": [
+   "no",
+   "Charizard is orange with teal wing membranes, so its colour is orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Charizard is a fully evolved Pokémon in the Pokémon games and anime, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "It breathes fire hot enough to melt boulders and flies, so it is not an ordinary mortal."
+  ]
+ },
+ "games:Charizard|Gigantamax Charizard": {
+  "magic": [
+   "no",
+   "Charizard's abilities are Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it casts no spells and wields no sorcery or enchanted items in the Pokémon games and anime The same holds in the Gigantamax Charizard form."
+  ],
+  "psychic": [
+   "no",
+   "Charizard has no telepathy, telekinesis or mind control; its fighting in the Pokémon games and anime is Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Gigantamax Charizard form."
+  ],
+  "aquatic": [
+   "no",
+   "Charizard has no water-breathing or underwater fighting power; it fights on land with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Gigantamax Charizard form."
+  ],
+  "ice": [
+   "no",
+   "Charizard has no freezing or cold-based attack; it fights with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Gigantamax Charizard form."
+  ],
+  "electric": [
+   "no",
+   "Charizard generates and controls no electricity; its damage comes from Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Gigantamax Charizard form."
+  ],
+  "tech": [
+   "no",
+   "Charizard relies on Flamethrower, Fire Blast, Dragon Claw and Seismic Toss rather than advanced technology, robots, powered armor or inventions The same holds in the Gigantamax Charizard form."
+  ],
+  "stealth": [
+   "no",
+   "Charizard fights openly with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it has no invisibility, camouflage or covert infiltration feat in the Pokémon games and anime The same holds in the Gigantamax Charizard form."
+  ],
+  "teleport": [
+   "no",
+   "Charizard travels by flying; it cannot teleport, blink or open portals in the Pokémon games and anime The same holds in the Gigantamax Charizard form."
+  ],
+  "healing": [
+   "no",
+   "Charizard has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in the Pokémon games and anime The same holds in the Gigantamax Charizard form."
+  ],
+  "women": [
+   "no",
+   "Charizard is a Pokémon species that appears as either sex, and the roster pick is the species, not a female character The same holds in the Gigantamax Charizard form."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Charizard is orange wreathed in orange-yellow flame wings, so its colour is orange."
+  ],
+  "kids": [
+   "no",
+   "Charizard is a fully evolved Pokémon in the Pokémon games and anime, not a child or teenager The same holds in the Gigantamax Charizard form."
+  ],
+  "mortal": [
+   "no",
+   "It breathes fire hot enough to melt boulders and flies, so it is not an ordinary mortal The same holds in the Gigantamax Charizard form."
+  ]
+ },
+ "games:Charizard|Mega Charizard X": {
+  "magic": [
+   "no",
+   "Charizard's abilities are Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it casts no spells and wields no sorcery or enchanted items in the Pokémon games and anime The same holds in the Mega Charizard X form."
+  ],
+  "psychic": [
+   "no",
+   "Charizard has no telepathy, telekinesis or mind control; its fighting in the Pokémon games and anime is Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard X form."
+  ],
+  "aquatic": [
+   "no",
+   "Charizard has no water-breathing or underwater fighting power; it fights on land with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard X form."
+  ],
+  "ice": [
+   "no",
+   "Charizard has no freezing or cold-based attack; it fights with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard X form."
+  ],
+  "electric": [
+   "no",
+   "Charizard generates and controls no electricity; its damage comes from Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard X form."
+  ],
+  "tech": [
+   "no",
+   "Charizard relies on Flamethrower, Fire Blast, Dragon Claw and Seismic Toss rather than advanced technology, robots, powered armor or inventions The same holds in the Mega Charizard X form."
+  ],
+  "stealth": [
+   "no",
+   "Charizard fights openly with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it has no invisibility, camouflage or covert infiltration feat in the Pokémon games and anime The same holds in the Mega Charizard X form."
+  ],
+  "teleport": [
+   "no",
+   "Charizard travels by flying; it cannot teleport, blink or open portals in the Pokémon games and anime The same holds in the Mega Charizard X form."
+  ],
+  "healing": [
+   "no",
+   "Charizard has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in the Pokémon games and anime The same holds in the Mega Charizard X form."
+  ],
+  "giants": [
+   "no",
+   "Charizard is a Pokémon 5 ft 7 in tall, below the roughly eight-foot Giant Problems line, and it never grows larger in the Pokémon games and anime The same holds in the Mega Charizard X form."
+  ],
+  "women": [
+   "no",
+   "Charizard is a Pokémon species that appears as either sex, and the roster pick is the species, not a female character The same holds in the Mega Charizard X form."
+  ],
+  "red": [
+   "no",
+   "Mega Charizard X is black with blue flames and blue wing membranes, so its colour is black."
+  ],
+  "kids": [
+   "no",
+   "Charizard is a fully evolved Pokémon in the Pokémon games and anime, not a child or teenager The same holds in the Mega Charizard X form."
+  ],
+  "mortal": [
+   "no",
+   "It breathes fire hot enough to melt boulders and flies, so it is not an ordinary mortal The same holds in the Mega Charizard X form."
+  ]
+ },
+ "games:Charizard|Mega Charizard Y": {
+  "magic": [
+   "no",
+   "Charizard's abilities are Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it casts no spells and wields no sorcery or enchanted items in the Pokémon games and anime The same holds in the Mega Charizard Y form."
+  ],
+  "psychic": [
+   "no",
+   "Charizard has no telepathy, telekinesis or mind control; its fighting in the Pokémon games and anime is Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard Y form."
+  ],
+  "aquatic": [
+   "no",
+   "Charizard has no water-breathing or underwater fighting power; it fights on land with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard Y form."
+  ],
+  "ice": [
+   "no",
+   "Charizard has no freezing or cold-based attack; it fights with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard Y form."
+  ],
+  "electric": [
+   "no",
+   "Charizard generates and controls no electricity; its damage comes from Flamethrower, Fire Blast, Dragon Claw and Seismic Toss The same holds in the Mega Charizard Y form."
+  ],
+  "tech": [
+   "no",
+   "Charizard relies on Flamethrower, Fire Blast, Dragon Claw and Seismic Toss rather than advanced technology, robots, powered armor or inventions The same holds in the Mega Charizard Y form."
+  ],
+  "stealth": [
+   "no",
+   "Charizard fights openly with Flamethrower, Fire Blast, Dragon Claw and Seismic Toss; it has no invisibility, camouflage or covert infiltration feat in the Pokémon games and anime The same holds in the Mega Charizard Y form."
+  ],
+  "teleport": [
+   "no",
+   "Charizard travels by flying; it cannot teleport, blink or open portals in the Pokémon games and anime The same holds in the Mega Charizard Y form."
+  ],
+  "healing": [
+   "no",
+   "Charizard has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in the Pokémon games and anime The same holds in the Mega Charizard Y form."
+  ],
+  "giants": [
+   "no",
+   "Charizard is a Pokémon 5 ft 7 in tall, below the roughly eight-foot Giant Problems line, and it never grows larger in the Pokémon games and anime The same holds in the Mega Charizard Y form."
+  ],
+  "women": [
+   "no",
+   "Charizard is a Pokémon species that appears as either sex, and the roster pick is the species, not a female character The same holds in the Mega Charizard Y form."
+  ],
+  "red": [
+   "no",
+   "Charizard is orange with teal wing membranes, so its colour is orange, not red The same holds in the Mega Charizard Y form."
+  ],
+  "kids": [
+   "no",
+   "Charizard is a fully evolved Pokémon in the Pokémon games and anime, not a child or teenager The same holds in the Mega Charizard Y form."
+  ],
+  "mortal": [
+   "no",
+   "It breathes fire hot enough to melt boulders and flies, so it is not an ordinary mortal The same holds in the Mega Charizard Y form."
+  ]
+ },
+ "games:Chell": {
+  "flight": [
+   "no",
+   "Chell fights on the ground with the Portal Gun, momentum flings and redirected turret fire and gets around on foot and through portals; she has no wings, jetpack or flying power of her own in Portal and Portal 2."
+  ],
+  "magic": [
+   "no",
+   "Chell's abilities are the Portal Gun, momentum flings and redirected turret fire; she casts no spells and wields no sorcery or enchanted items in Portal and Portal 2."
+  ],
+  "psychic": [
+   "no",
+   "Chell has no telepathy, telekinesis or mind control; her fighting in Portal and Portal 2 is the Portal Gun, momentum flings and redirected turret fire."
+  ],
+  "aquatic": [
+   "no",
+   "Chell has no water-breathing or underwater fighting power; she fights on land with the Portal Gun, momentum flings and redirected turret fire."
+  ],
+  "fire": [
+   "no",
+   "Chell neither breathes nor conjures fire; her attacks in Portal and Portal 2 are the Portal Gun, momentum flings and redirected turret fire."
+  ],
+  "ice": [
+   "no",
+   "Chell has no freezing or cold-based attack; she fights with the Portal Gun, momentum flings and redirected turret fire."
+  ],
+  "electric": [
+   "no",
+   "Chell generates and controls no electricity; her damage comes from the Portal Gun, momentum flings and redirected turret fire."
+  ],
+  "stealth": [
+   "no",
+   "Chell fights openly with the Portal Gun, momentum flings and redirected turret fire; she has no invisibility, camouflage or covert infiltration feat in Portal and Portal 2."
+  ],
+  "healing": [
+   "no",
+   "Chell has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in Portal and Portal 2."
+  ],
+  "giants": [
+   "no",
+   "Chell is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in Portal and Portal 2."
+  ],
+  "red": [
+   "no",
+   "Chell's signature look is an orange jumpsuit tied at the waist over a white tank top; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Chell is an adult test subject in Portal and Portal 2, not a child or teenager."
+  ]
+ },
+ "games:Chrono": {
+  "flight": [
+   "no",
+   "He travels by time gates and rides in the Epoch, but he fights on foot with his katana and never flies under his own power."
+  ],
+  "psychic": [
+   "no",
+   "Chrono has no telepathy, telekinesis or mind control; his fighting in Chrono Trigger is a katana, Lightning magic and techs such as Cyclone and Luminaire."
+  ],
+  "aquatic": [
+   "no",
+   "Chrono has no water-breathing or underwater fighting power; he fights on land with a katana, Lightning magic and techs such as Cyclone and Luminaire."
+  ],
+  "fire": [
+   "no",
+   "Chrono neither breathes nor conjures fire; his attacks in Chrono Trigger are a katana, Lightning magic and techs such as Cyclone and Luminaire."
+  ],
+  "ice": [
+   "no",
+   "Chrono has no freezing or cold-based attack; he fights with a katana, Lightning magic and techs such as Cyclone and Luminaire."
+  ],
+  "tech": [
+   "no",
+   "Chrono relies on a katana, Lightning magic and techs such as Cyclone and Luminaire rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Chrono fights openly with a katana, Lightning magic and techs such as Cyclone and Luminaire; he has no invisibility, camouflage or covert infiltration feat in Chrono Trigger."
+  ],
+  "teleport": [
+   "no",
+   "Chrono travels on foot and through time gates and the Epoch; he cannot teleport, blink or open portals in Chrono Trigger."
+  ],
+  "giants": [
+   "no",
+   "Chrono is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in Chrono Trigger."
+  ],
+  "women": [
+   "no",
+   "Chrono is a young man, Crono of Truce in Chrono Trigger, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His spiky red hair stands out, but his clothes are a blue-green tunic and pants, so red does not dominate the design (judgement call)."
+  ],
+  "mortal": [
+   "no",
+   "He casts Lightning magic such as Luminaire and is revived from death by the Chrono Trigger, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Chun-Li": {
+  "flight": [
+   "no",
+   "Chun-Li fights on the ground with rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick and gets around on foot with wall jumps; she has no wings, jetpack or flying power of her own in the Street Fighter series."
+  ],
+  "magic": [
+   "no",
+   "Chun-Li's abilities are rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick; she casts no spells and wields no sorcery or enchanted items in the Street Fighter series."
+  ],
+  "psychic": [
+   "no",
+   "Chun-Li has no telepathy, telekinesis or mind control; her fighting in the Street Fighter series is rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick."
+  ],
+  "aquatic": [
+   "no",
+   "Chun-Li has no water-breathing or underwater fighting power; she fights on land with rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick."
+  ],
+  "fire": [
+   "no",
+   "Her Kikoken is a blue ki projectile rather than a flame, and her other attacks are kicks; she does not breathe or conjure fire."
+  ],
+  "ice": [
+   "no",
+   "Chun-Li has no freezing or cold-based attack; she fights with rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick."
+  ],
+  "electric": [
+   "no",
+   "Hyakuretsu Kyaku is called Lightning Legs for its speed, but it is a flurry of kicks; she generates no electricity."
+  ],
+  "tech": [
+   "no",
+   "Chun-Li relies on rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Chun-Li fights openly with rapid kicks, the Kikoken ki projectile and the Spinning Bird Kick; she has no invisibility, camouflage or covert infiltration feat in the Street Fighter series."
+  ],
+  "teleport": [
+   "no",
+   "Chun-Li travels on foot with wall jumps; she cannot teleport, blink or open portals in the Street Fighter series."
+  ],
+  "healing": [
+   "no",
+   "Chun-Li has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Street Fighter series."
+  ],
+  "giants": [
+   "no",
+   "Chun-Li is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in the Street Fighter series."
+  ],
+  "red": [
+   "no",
+   "Her signature qipao is blue with gold trim, so blue, not red, is her colour."
+  ],
+  "kids": [
+   "no",
+   "Chun-Li is an adult Interpol officer in the Street Fighter series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "She fires the Kikoken ki projectile and the Kikosho, which the series treats as a supernatural ki power, so she is not an ordinary mortal."
+  ]
+ },
+ "games:Ciri": {
+  "flight": [
+   "no",
+   "Ciri fights on the ground with witcher-style swordplay, the Blink teleport and Elder Blood power and gets around by teleporting between places and worlds; she has no wings, jetpack or flying power of her own in The Witcher 3: Wild Hunt."
+  ],
+  "psychic": [
+   "no",
+   "Ciri has no telepathy, telekinesis or mind control; her fighting in The Witcher 3: Wild Hunt is witcher-style swordplay, the Blink teleport and Elder Blood power."
+  ],
+  "aquatic": [
+   "no",
+   "Ciri has no water-breathing or underwater fighting power; she fights on land with witcher-style swordplay, the Blink teleport and Elder Blood power."
+  ],
+  "fire": [
+   "no",
+   "Her one fire attack is a thrown magic-stone fireball; her own powers are teleportation and the Elder Blood, not fire control (judgement call)."
+  ],
+  "ice": [
+   "no",
+   "Ciri has no freezing or cold-based attack; she fights with witcher-style swordplay, the Blink teleport and Elder Blood power."
+  ],
+  "electric": [
+   "no",
+   "Ciri generates and controls no electricity; her damage comes from witcher-style swordplay, the Blink teleport and Elder Blood power."
+  ],
+  "tech": [
+   "no",
+   "Ciri relies on witcher-style swordplay, the Blink teleport and Elder Blood power rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Ciri fights openly with witcher-style swordplay, the Blink teleport and Elder Blood power; she has no invisibility, camouflage or covert infiltration feat in The Witcher 3: Wild Hunt."
+  ],
+  "healing": [
+   "no",
+   "Ciri has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in The Witcher 3: Wild Hunt."
+  ],
+  "giants": [
+   "no",
+   "Ciri is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in The Witcher 3: Wild Hunt."
+  ],
+  "red": [
+   "no",
+   "Ciri's signature look is ashen-white hair with a white shirt and dark trousers; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "She is about 21 in The Witcher 3; her childhood appears only in flashback, so the roster's Ciri is an adult."
+  ],
+  "mortal": [
+   "no",
+   "She carries the Elder Blood, teleports and opens portals between worlds, so she is not an ordinary mortal."
+  ]
+ },
+ "games:Clank": {
+  "magic": [
+   "no",
+   "Clank's abilities are gadgets, the Heli-Pack and transforming into Giant Clank; he casts no spells and wields no sorcery or enchanted items in the Ratchet & Clank series."
+  ],
+  "psychic": [
+   "no",
+   "Clank has no telepathy, telekinesis or mind control; his fighting in the Ratchet & Clank series is gadgets, the Heli-Pack and transforming into Giant Clank."
+  ],
+  "aquatic": [
+   "no",
+   "Clank has no water-breathing or underwater fighting power; he fights on land with gadgets, the Heli-Pack and transforming into Giant Clank."
+  ],
+  "fire": [
+   "no",
+   "Clank neither breathes nor conjures fire; his attacks in the Ratchet & Clank series are gadgets, the Heli-Pack and transforming into Giant Clank."
+  ],
+  "ice": [
+   "no",
+   "Clank has no freezing or cold-based attack; he fights with gadgets, the Heli-Pack and transforming into Giant Clank."
+  ],
+  "electric": [
+   "no",
+   "Clank generates and controls no electricity; his damage comes from gadgets, the Heli-Pack and transforming into Giant Clank."
+  ],
+  "stealth": [
+   "no",
+   "Clank fights openly with gadgets, the Heli-Pack and transforming into Giant Clank; he has no invisibility, camouflage or covert infiltration feat in the Ratchet & Clank series."
+  ],
+  "teleport": [
+   "no",
+   "Clank travels on Ratchet's back with the Heli-Pack and on his own legs; he cannot teleport, blink or open portals in the Ratchet & Clank series."
+  ],
+  "healing": [
+   "no",
+   "Clank has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Ratchet & Clank series."
+  ],
+  "women": [
+   "no",
+   "Clank is a robot who is consistently referred to as he and voiced by a male actor, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He is silver-grey metal with a green eye glow, so his design is not red."
+  ],
+  "kids": [
+   "no",
+   "Clank is a robot built during Ratchet & Clank in the Ratchet & Clank series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a robot who turns into Giant Clank, so he is not an ordinary living mortal."
+  ]
+ },
+ "games:Cloud Strife": {
+  "flight": [
+   "no",
+   "Cloud Strife fights on the ground with the Buster Sword, Limit Breaks and Materia spells and gets around on foot and by motorcycle; he has no wings, jetpack or flying power of his own in Final Fantasy VII and its sequels."
+  ],
+  "psychic": [
+   "no",
+   "Cloud Strife has no telepathy, telekinesis or mind control; his fighting in Final Fantasy VII and its sequels is the Buster Sword, Limit Breaks and Materia spells."
+  ],
+  "aquatic": [
+   "no",
+   "Cloud Strife has no water-breathing or underwater fighting power; he fights on land with the Buster Sword, Limit Breaks and Materia spells."
+  ],
+  "fire": [
+   "no",
+   "Cloud Strife neither breathes nor conjures fire; his attacks in Final Fantasy VII and its sequels are the Buster Sword, Limit Breaks and Materia spells."
+  ],
+  "ice": [
+   "no",
+   "Cloud Strife has no freezing or cold-based attack; he fights with the Buster Sword, Limit Breaks and Materia spells."
+  ],
+  "electric": [
+   "no",
+   "Cloud Strife generates and controls no electricity; his damage comes from the Buster Sword, Limit Breaks and Materia spells."
+  ],
+  "tech": [
+   "no",
+   "Cloud Strife relies on the Buster Sword, Limit Breaks and Materia spells rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Cloud Strife fights openly with the Buster Sword, Limit Breaks and Materia spells; he has no invisibility, camouflage or covert infiltration feat in Final Fantasy VII and its sequels."
+  ],
+  "teleport": [
+   "no",
+   "Cloud Strife travels on foot and by motorcycle; he cannot teleport, blink or open portals in Final Fantasy VII and its sequels."
+  ],
+  "healing": [
+   "no",
+   "Cloud Strife has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in Final Fantasy VII and its sequels."
+  ],
+  "giants": [
+   "no",
+   "Cloud Strife is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in Final Fantasy VII and its sequels."
+  ],
+  "women": [
+   "no",
+   "Cloud Strife is a man, a mercenary and former Shinra infantryman in Final Fantasy VII and its sequels, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cloud Strife's signature look is spiky blond hair and a dark blue uniform; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Cloud Strife is an adult (21 in Final Fantasy VII) in Final Fantasy VII and its sequels, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Mako exposure and Jenova cells give him superhuman strength and speed, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Commander Shepard": {
+  "flight": [
+   "no",
+   "Commander Shepard fights on the ground with firearms, tech powers and, in some classes, biotics and gets around on foot and in the Normandy; he has no wings, jetpack or flying power of his own in the Mass Effect trilogy."
+  ],
+  "magic": [
+   "no",
+   "Commander Shepard's abilities are firearms, tech powers and, in some classes, biotics; he casts no spells and wields no sorcery or enchanted items in the Mass Effect trilogy."
+  ],
+  "aquatic": [
+   "no",
+   "Commander Shepard has no water-breathing or underwater fighting power; he fights on land with firearms, tech powers and, in some classes, biotics."
+  ],
+  "ice": [
+   "no",
+   "Commander Shepard has no freezing or cold-based attack; he fights with firearms, tech powers and, in some classes, biotics."
+  ],
+  "electric": [
+   "no",
+   "Commander Shepard generates and controls no electricity; his damage comes from firearms, tech powers and, in some classes, biotics."
+  ],
+  "teleport": [
+   "no",
+   "Commander Shepard travels on foot and in the Normandy; he cannot teleport, blink or open portals in the Mass Effect trilogy."
+  ],
+  "healing": [
+   "no",
+   "Commander Shepard has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Mass Effect trilogy."
+  ],
+  "giants": [
+   "no",
+   "Commander Shepard is a human of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Mass Effect trilogy."
+  ],
+  "women": [
+   "no",
+   "The roster card shows the default male Shepard of the Mass Effect cover art; a female Shepard exists as a player choice, but the roster pick is the default (judgement call)."
+  ],
+  "red": [
+   "no",
+   "The N7 armor is black with a red-and-white stripe down one arm; black dominates the design."
+  ],
+  "kids": [
+   "no",
+   "Commander Shepard is an adult Alliance officer in the Mass Effect trilogy, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "Biotic Shepard bends mass effect fields with the mind and Lazarus implants rebuilt the body, so the record does not treat Shepard as an ordinary mortal."
+  ]
+ },
+ "games:Cortana": {
+  "flight": [
+   "no",
+   "Cortana fights on the ground with hacking, electronic warfare and ship systems control and gets around by copying herself through networks and riding in Master Chief's armor; she has no wings, jetpack or flying power of her own in the Halo series."
+  ],
+  "magic": [
+   "no",
+   "Cortana's abilities are hacking, electronic warfare and ship systems control; she casts no spells and wields no sorcery or enchanted items in the Halo series."
+  ],
+  "psychic": [
+   "no",
+   "Cortana has no telepathy, telekinesis or mind control; her fighting in the Halo series is hacking, electronic warfare and ship systems control."
+  ],
+  "aquatic": [
+   "no",
+   "Cortana has no water-breathing or underwater fighting power; she fights on land with hacking, electronic warfare and ship systems control."
+  ],
+  "fire": [
+   "no",
+   "Cortana neither breathes nor conjures fire; her attacks in the Halo series are hacking, electronic warfare and ship systems control."
+  ],
+  "ice": [
+   "no",
+   "Cortana has no freezing or cold-based attack; she fights with hacking, electronic warfare and ship systems control."
+  ],
+  "electric": [
+   "no",
+   "Cortana generates and controls no electricity; her damage comes from hacking, electronic warfare and ship systems control."
+  ],
+  "stealth": [
+   "no",
+   "Cortana fights openly with hacking, electronic warfare and ship systems control; she has no invisibility, camouflage or covert infiltration feat in the Halo series."
+  ],
+  "teleport": [
+   "no",
+   "She moves by copying herself into networks and riding in the Master Chief's armor; she does not teleport herself or others."
+  ],
+  "healing": [
+   "no",
+   "Cortana has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Halo series."
+  ],
+  "giants": [
+   "no",
+   "Cortana is a small holographic projection, below the roughly eight-foot Giant Problems line, and she never grows larger in the Halo series."
+  ],
+  "red": [
+   "no",
+   "Her hologram is blue and purple in every Halo game, so her design is not red in any depiction."
+  ],
+  "kids": [
+   "no",
+   "Cortana is an AI built in 2549 from Dr. Halsey's brain scan in the Halo series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "She is a smart AI with no body of her own, so the ordinary-human test of the mortal challenge does not apply to her."
+  ]
+ },
+ "games:Crash Bandicoot": {
+  "magic": [
+   "no",
+   "Aku Aku is a separate witch-doctor spirit who shields him; Crash himself casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Crash Bandicoot has no telepathy, telekinesis or mind control; his fighting in the Crash Bandicoot series is spin attacks, slides and body slams."
+  ],
+  "aquatic": [
+   "no",
+   "He swims in Warped's underwater levels only with a scuba tank and jet-scooter; he cannot breathe or fight underwater unaided."
+  ],
+  "fire": [
+   "no",
+   "Crash Bandicoot neither breathes nor conjures fire; his attacks in the Crash Bandicoot series are spin attacks, slides and body slams."
+  ],
+  "ice": [
+   "no",
+   "Crash Bandicoot has no freezing or cold-based attack; he fights with spin attacks, slides and body slams."
+  ],
+  "electric": [
+   "no",
+   "Crash Bandicoot generates and controls no electricity; his damage comes from spin attacks, slides and body slams."
+  ],
+  "tech": [
+   "no",
+   "Crash Bandicoot relies on spin attacks, slides and body slams rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Crash Bandicoot fights openly with spin attacks, slides and body slams; he has no invisibility, camouflage or covert infiltration feat in the Crash Bandicoot series."
+  ],
+  "teleport": [
+   "no",
+   "Crash Bandicoot travels by running, jumping and riding vehicles; he cannot teleport, blink or open portals in the Crash Bandicoot series."
+  ],
+  "healing": [
+   "no",
+   "Crash Bandicoot has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Crash Bandicoot series."
+  ],
+  "giants": [
+   "no",
+   "Crash Bandicoot is a small bandicoot, below the roughly eight-foot Giant Problems line, and he never grows larger in the Crash Bandicoot series."
+  ],
+  "women": [
+   "no",
+   "Crash Bandicoot is a male bandicoot in the Crash Bandicoot series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His fur is orange with blue jeans; only his sneakers are red, so the design is orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Crash Bandicoot is an adult bandicoot in the Crash Bandicoot series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He was mutated by Cortex's Evolvo-Ray and survives explosions and falls, so the series presents him as more than an ordinary animal."
+  ]
+ },
+ "games:Creeper": {
+  "flight": [
+   "no",
+   "Creeper fights on the ground with a silent approach and an explosive self-detonation and gets around by walking silently; it has no wings, jetpack or flying power of its own in Minecraft."
+  ],
+  "magic": [
+   "no",
+   "Creeper's abilities are a silent approach and an explosive self-detonation; it casts no spells and wields no sorcery or enchanted items in Minecraft."
+  ],
+  "psychic": [
+   "no",
+   "Creeper has no telepathy, telekinesis or mind control; its fighting in Minecraft is a silent approach and an explosive self-detonation."
+  ],
+  "aquatic": [
+   "no",
+   "Creeper has no water-breathing or underwater fighting power; it fights on land with a silent approach and an explosive self-detonation."
+  ],
+  "fire": [
+   "no",
+   "Creeper neither breathes nor conjures fire; its attacks in Minecraft are a silent approach and an explosive self-detonation."
+  ],
+  "ice": [
+   "no",
+   "Creeper has no freezing or cold-based attack; it fights with a silent approach and an explosive self-detonation."
+  ],
+  "electric": [
+   "no",
+   "Lightning striking a creeper turns it into a Charged Creeper, but the creeper itself does not generate or direct electricity."
+  ],
+  "tech": [
+   "no",
+   "Creeper relies on a silent approach and an explosive self-detonation rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "teleport": [
+   "no",
+   "Creeper travels by walking silently; it cannot teleport, blink or open portals in Minecraft."
+  ],
+  "healing": [
+   "no",
+   "Creeper has no healing factor and cannot heal allies; it shrugs off or recovers from wounds without any healing power in Minecraft."
+  ],
+  "giants": [
+   "no",
+   "Creeper is a mob under two blocks tall, below the roughly eight-foot Giant Problems line, and it never grows larger in Minecraft."
+  ],
+  "women": [
+   "no",
+   "Creeper is a Minecraft mob with no sex in Minecraft, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "A creeper is mottled green all over with a black face, so no part of its design is red."
+  ],
+  "kids": [
+   "no",
+   "Creeper is a Minecraft mob in Minecraft, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "It is a hostile Minecraft mob that explodes, not a human, so the ordinary-human mortal test does not fit it."
+  ]
+ },
+ "games:Dante": {
+  "magic": [
+   "no",
+   "Dante's abilities are the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he casts no spells and wields no sorcery or enchanted items in the Devil May Cry series."
+  ],
+  "psychic": [
+   "no",
+   "Dante has no telepathy, telekinesis or mind control; his fighting in the Devil May Cry series is the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger."
+  ],
+  "aquatic": [
+   "no",
+   "Dante has no water-breathing or underwater fighting power; he fights on land with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger."
+  ],
+  "ice": [
+   "no",
+   "Dante has no freezing or cold-based attack; he fights with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger."
+  ],
+  "tech": [
+   "no",
+   "Dante relies on the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Dante fights openly with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he has no invisibility, camouflage or covert infiltration feat in the Devil May Cry series."
+  ],
+  "giants": [
+   "no",
+   "Dante is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Devil May Cry series."
+  ],
+  "women": [
+   "no",
+   "Dante is a man, the half-demon son of Sparda in the Devil May Cry series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Dante is an adult demon hunter in the Devil May Cry series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is half demon, heals rapidly and triggers a demon form, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Dante|Devil Trigger Dante": {
+  "magic": [
+   "no",
+   "Dante's abilities are the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he casts no spells and wields no sorcery or enchanted items in the Devil May Cry series The same holds in the Devil Trigger Dante form."
+  ],
+  "psychic": [
+   "no",
+   "Dante has no telepathy, telekinesis or mind control; his fighting in the Devil May Cry series is the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Devil Trigger Dante form."
+  ],
+  "aquatic": [
+   "no",
+   "Dante has no water-breathing or underwater fighting power; he fights on land with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Devil Trigger Dante form."
+  ],
+  "ice": [
+   "no",
+   "Dante has no freezing or cold-based attack; he fights with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Devil Trigger Dante form."
+  ],
+  "tech": [
+   "no",
+   "Dante relies on the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger rather than advanced technology, robots, powered armor or inventions The same holds in the Devil Trigger Dante form."
+  ],
+  "stealth": [
+   "no",
+   "Dante fights openly with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he has no invisibility, camouflage or covert infiltration feat in the Devil May Cry series The same holds in the Devil Trigger Dante form."
+  ],
+  "giants": [
+   "no",
+   "Dante is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Devil May Cry series The same holds in the Devil Trigger Dante form."
+  ],
+  "women": [
+   "no",
+   "Dante is a man, the half-demon son of Sparda in the Devil May Cry series, so the women challenge does not apply The same holds in the Devil Trigger Dante form."
+  ],
+  "kids": [
+   "no",
+   "Dante is an adult demon hunter in the Devil May Cry series, not a child or teenager The same holds in the Devil Trigger Dante form."
+  ],
+  "mortal": [
+   "no",
+   "He is half demon, heals rapidly and triggers a demon form, so he is not an ordinary mortal The same holds in the Devil Trigger Dante form."
+  ]
+ },
+ "games:Dante|Sin Devil Trigger Dante": {
+  "magic": [
+   "no",
+   "Dante's abilities are the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he casts no spells and wields no sorcery or enchanted items in the Devil May Cry series The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "psychic": [
+   "no",
+   "Dante has no telepathy, telekinesis or mind control; his fighting in the Devil May Cry series is the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "aquatic": [
+   "no",
+   "Dante has no water-breathing or underwater fighting power; he fights on land with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "ice": [
+   "no",
+   "Dante has no freezing or cold-based attack; he fights with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "tech": [
+   "no",
+   "Dante relies on the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger rather than advanced technology, robots, powered armor or inventions The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "stealth": [
+   "no",
+   "Dante fights openly with the sword Rebellion, the pistols Ebony and Ivory, Devil Arms and Devil Trigger; he has no invisibility, camouflage or covert infiltration feat in the Devil May Cry series The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "giants": [
+   "no",
+   "Dante is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Devil May Cry series The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "women": [
+   "no",
+   "Dante is a man, the half-demon son of Sparda in the Devil May Cry series, so the women challenge does not apply The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "kids": [
+   "no",
+   "Dante is an adult demon hunter in the Devil May Cry series, not a child or teenager The same holds in the Sin Devil Trigger Dante form."
+  ],
+  "mortal": [
+   "no",
+   "He is half demon, heals rapidly and triggers a demon form, so he is not an ordinary mortal The same holds in the Sin Devil Trigger Dante form."
+  ]
+ },
  "games:Dhalsim": {
   "aquatic": [
    "unresolved",
@@ -2473,6 +4729,1140 @@ const notes={
   "mortal": [
    "no",
    "He levitates, teleports, breathes fire and stretches his limbs, which are documented supernatural abilities."
+  ]
+ },
+ "games:Diddy Kong": {
+  "magic": [
+   "no",
+   "Diddy Kong's abilities are cartwheels, Peanut Popguns and the Rocketbarrel jetpack; he casts no spells and wields no sorcery or enchanted items in the Donkey Kong series."
+  ],
+  "psychic": [
+   "no",
+   "Diddy Kong has no telepathy, telekinesis or mind control; his fighting in the Donkey Kong series is cartwheels, Peanut Popguns and the Rocketbarrel jetpack."
+  ],
+  "aquatic": [
+   "no",
+   "Diddy Kong has no water-breathing or underwater fighting power; he fights on land with cartwheels, Peanut Popguns and the Rocketbarrel jetpack."
+  ],
+  "fire": [
+   "no",
+   "Diddy Kong neither breathes nor conjures fire; his attacks in the Donkey Kong series are cartwheels, Peanut Popguns and the Rocketbarrel jetpack."
+  ],
+  "ice": [
+   "no",
+   "Diddy Kong has no freezing or cold-based attack; he fights with cartwheels, Peanut Popguns and the Rocketbarrel jetpack."
+  ],
+  "electric": [
+   "no",
+   "Diddy Kong generates and controls no electricity; his damage comes from cartwheels, Peanut Popguns and the Rocketbarrel jetpack."
+  ],
+  "tech": [
+   "no",
+   "Diddy Kong relies on cartwheels, Peanut Popguns and the Rocketbarrel jetpack rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Diddy Kong fights openly with cartwheels, Peanut Popguns and the Rocketbarrel jetpack; he has no invisibility, camouflage or covert infiltration feat in the Donkey Kong series."
+  ],
+  "teleport": [
+   "no",
+   "Diddy Kong travels by running, jumping and flying with his jetpack; he cannot teleport, blink or open portals in the Donkey Kong series."
+  ],
+  "healing": [
+   "no",
+   "Diddy Kong has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Donkey Kong series."
+  ],
+  "giants": [
+   "no",
+   "Diddy Kong is a small monkey, below the roughly eight-foot Giant Problems line, and he never grows larger in the Donkey Kong series."
+  ],
+  "women": [
+   "no",
+   "Diddy Kong is a male monkey, Donkey Kong's nephew in the Donkey Kong series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Nintendo presents him as Donkey Kong's young adult nephew and sidekick; no game gives him a child's age."
+  ],
+  "mortal": [
+   "no",
+   "He is a talking monkey who flies with a jetpack and fires peanuts from popguns; the series presents him as a cartoon creature, not an ordinary human mortal."
+  ]
+ },
+ "games:Donkey Kong": {
+  "flight": [
+   "no",
+   "Donkey Kong fights on the ground with giant punches, ground pounds and rolling charges and gets around by running, jumping and swinging from vines; he has no wings, jetpack or flying power of his own in the Donkey Kong series."
+  ],
+  "magic": [
+   "no",
+   "Donkey Kong's abilities are giant punches, ground pounds and rolling charges; he casts no spells and wields no sorcery or enchanted items in the Donkey Kong series."
+  ],
+  "psychic": [
+   "no",
+   "Donkey Kong has no telepathy, telekinesis or mind control; his fighting in the Donkey Kong series is giant punches, ground pounds and rolling charges."
+  ],
+  "aquatic": [
+   "no",
+   "Donkey Kong has no water-breathing or underwater fighting power; he fights on land with giant punches, ground pounds and rolling charges."
+  ],
+  "fire": [
+   "no",
+   "Donkey Kong neither breathes nor conjures fire; his attacks in the Donkey Kong series are giant punches, ground pounds and rolling charges."
+  ],
+  "ice": [
+   "no",
+   "Donkey Kong has no freezing or cold-based attack; he fights with giant punches, ground pounds and rolling charges."
+  ],
+  "electric": [
+   "no",
+   "Donkey Kong generates and controls no electricity; his damage comes from giant punches, ground pounds and rolling charges."
+  ],
+  "tech": [
+   "no",
+   "Donkey Kong relies on giant punches, ground pounds and rolling charges rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Donkey Kong fights openly with giant punches, ground pounds and rolling charges; he has no invisibility, camouflage or covert infiltration feat in the Donkey Kong series."
+  ],
+  "teleport": [
+   "no",
+   "Donkey Kong travels by running, jumping and swinging from vines; he cannot teleport, blink or open portals in the Donkey Kong series."
+  ],
+  "healing": [
+   "no",
+   "Donkey Kong has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Donkey Kong series."
+  ],
+  "giants": [
+   "no",
+   "Donkey Kong is a gorilla under seven feet tall, below the roughly eight-foot Giant Problems line, and he never grows larger in the Donkey Kong series."
+  ],
+  "women": [
+   "no",
+   "Donkey Kong is a male gorilla in the Donkey Kong series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His fur is brown and only his necktie is red, so the design is brown."
+  ],
+  "kids": [
+   "no",
+   "Donkey Kong is an adult gorilla in the Donkey Kong series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a cartoon gorilla whose punches send the moon crashing down in Donkey Kong Country Returns, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Doomguy": {
+  "flight": [
+   "no",
+   "Doomguy fights on the ground with shotguns, the chainsaw, the BFG and the powered Praetor suit and gets around on foot with dashes and double jumps; he has no wings, jetpack or flying power of his own in the Doom series."
+  ],
+  "magic": [
+   "no",
+   "His Crucible blade and Argent upgrades are Maykr technology and demonic energy he harvests; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Doomguy has no telepathy, telekinesis or mind control; his fighting in the Doom series is shotguns, the chainsaw, the BFG and the powered Praetor suit."
+  ],
+  "aquatic": [
+   "no",
+   "Doomguy has no water-breathing or underwater fighting power; he fights on land with shotguns, the chainsaw, the BFG and the powered Praetor suit."
+  ],
+  "ice": [
+   "no",
+   "Doomguy has no freezing or cold-based attack; he fights with shotguns, the chainsaw, the BFG and the powered Praetor suit."
+  ],
+  "electric": [
+   "no",
+   "Doomguy generates and controls no electricity; his damage comes from shotguns, the chainsaw, the BFG and the powered Praetor suit."
+  ],
+  "stealth": [
+   "no",
+   "Doomguy fights openly with shotguns, the chainsaw, the BFG and the powered Praetor suit; he has no invisibility, camouflage or covert infiltration feat in the Doom series."
+  ],
+  "teleport": [
+   "no",
+   "Doomguy travels on foot with dashes and double jumps; he cannot teleport, blink or open portals in the Doom series."
+  ],
+  "healing": [
+   "no",
+   "He regains health from medkits and the health drops of glory-killed demons, a game mechanic rather than a regeneration power."
+  ],
+  "giants": [
+   "no",
+   "Doomguy is a man in powered armor of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Doom series."
+  ],
+  "women": [
+   "no",
+   "Doomguy is a man, the Doom Slayer in the Doom series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Doomguy's signature look is green Praetor armor; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Doomguy is an adult space marine of ancient service in the Doom series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The Divinity Machine gave him unnatural strength and speed, so he is not an ordinary mortal (Doom Eternal)."
+  ]
+ },
+ "games:Dovahkiin": {
+  "psychic": [
+   "no",
+   "Dovahkiin has no telepathy, telekinesis or mind control; his fighting in The Elder Scrolls V: Skyrim is weapons, destruction magic and Thu'um shouts."
+  ],
+  "aquatic": [
+   "no",
+   "Dovahkiin has no water-breathing or underwater fighting power; he fights on land with weapons, destruction magic and Thu'um shouts."
+  ],
+  "tech": [
+   "no",
+   "Dovahkiin relies on weapons, destruction magic and Thu'um shouts rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "teleport": [
+   "no",
+   "Dovahkiin travels on foot and on horseback or dragonback; he cannot teleport, blink or open portals in The Elder Scrolls V: Skyrim."
+  ],
+  "giants": [
+   "no",
+   "Dovahkiin is a human of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in The Elder Scrolls V: Skyrim."
+  ],
+  "women": [
+   "no",
+   "The roster pick is the default male Last Dragonborn of the cover art; the player can choose a female Dragonborn, but the roster pick is the default (judgement call)."
+  ],
+  "red": [
+   "no",
+   "Dovahkiin's signature look is iron and steel armor with a horned helmet; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Dovahkiin is an adult adventurer in The Elder Scrolls V: Skyrim, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He absorbs dragon souls and uses the Thu'um, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Dr. Eggman": {
+  "magic": [
+   "no",
+   "Dr. Eggman's abilities are Badniks, combat mechs and the Egg Mobile; he casts no spells and wields no sorcery or enchanted items in the Sonic series."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Eggman has no telepathy, telekinesis or mind control; his fighting in the Sonic series is Badniks, combat mechs and the Egg Mobile."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Eggman has no water-breathing or underwater fighting power; he fights on land with Badniks, combat mechs and the Egg Mobile."
+  ],
+  "fire": [
+   "no",
+   "Dr. Eggman neither breathes nor conjures fire; his attacks in the Sonic series are Badniks, combat mechs and the Egg Mobile."
+  ],
+  "ice": [
+   "no",
+   "Dr. Eggman has no freezing or cold-based attack; he fights with Badniks, combat mechs and the Egg Mobile."
+  ],
+  "electric": [
+   "no",
+   "Dr. Eggman generates and controls no electricity; his damage comes from Badniks, combat mechs and the Egg Mobile."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Eggman fights openly with Badniks, combat mechs and the Egg Mobile; he has no invisibility, camouflage or covert infiltration feat in the Sonic series."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Eggman travels in the hovering Egg Mobile; he cannot teleport, blink or open portals in the Sonic series."
+  ],
+  "healing": [
+   "no",
+   "Dr. Eggman has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Sonic series."
+  ],
+  "giants": [
+   "no",
+   "Dr. Eggman is a large man of human height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Sonic series."
+  ],
+  "women": [
+   "no",
+   "Dr. Eggman is a man, the scientist Ivo Robotnik in the Sonic series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Dr. Eggman is an adult scientist in the Sonic series, not a child or teenager."
+  ]
+ },
+ "games:Dr. Light": {
+  "flight": [
+   "no",
+   "Dr. Light fights on the ground with inventions and support capsules rather than direct combat and gets around on foot in his laboratory; he has no wings, jetpack or flying power of his own in the Mega Man series."
+  ],
+  "magic": [
+   "no",
+   "Dr. Light's abilities are inventions and support capsules rather than direct combat; he casts no spells and wields no sorcery or enchanted items in the Mega Man series."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Light has no telepathy, telekinesis or mind control; his fighting in the Mega Man series is inventions and support capsules rather than direct combat."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Light has no water-breathing or underwater fighting power; he fights on land with inventions and support capsules rather than direct combat."
+  ],
+  "fire": [
+   "no",
+   "Dr. Light neither breathes nor conjures fire; his attacks in the Mega Man series are inventions and support capsules rather than direct combat."
+  ],
+  "ice": [
+   "no",
+   "Dr. Light has no freezing or cold-based attack; he fights with inventions and support capsules rather than direct combat."
+  ],
+  "electric": [
+   "no",
+   "Dr. Light generates and controls no electricity; his damage comes from inventions and support capsules rather than direct combat."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Light fights openly with inventions and support capsules rather than direct combat; he has no invisibility, camouflage or covert infiltration feat in the Mega Man series."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Light travels on foot in his laboratory; he cannot teleport, blink or open portals in the Mega Man series."
+  ],
+  "healing": [
+   "no",
+   "Dr. Light has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Mega Man series."
+  ],
+  "giants": [
+   "no",
+   "Dr. Light is an elderly man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Mega Man series."
+  ],
+  "women": [
+   "no",
+   "Dr. Light is a man, the roboticist Thomas Light in the Mega Man series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Light's signature look is a white lab coat and a white beard; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Dr. Light is an elderly scientist in the Mega Man series, not a child or teenager."
+  ]
+ },
+ "games:Dr. Neo Cortex": {
+  "magic": [
+   "no",
+   "Dr. Neo Cortex's abilities are a ray gun, the Evolvo-Ray and mutant minions; he casts no spells and wields no sorcery or enchanted items in the Crash Bandicoot series."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Neo Cortex has no telepathy, telekinesis or mind control; his fighting in the Crash Bandicoot series is a ray gun, the Evolvo-Ray and mutant minions."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Neo Cortex has no water-breathing or underwater fighting power; he fights on land with a ray gun, the Evolvo-Ray and mutant minions."
+  ],
+  "fire": [
+   "no",
+   "Dr. Neo Cortex neither breathes nor conjures fire; his attacks in the Crash Bandicoot series are a ray gun, the Evolvo-Ray and mutant minions."
+  ],
+  "ice": [
+   "no",
+   "Dr. Neo Cortex has no freezing or cold-based attack; he fights with a ray gun, the Evolvo-Ray and mutant minions."
+  ],
+  "electric": [
+   "no",
+   "Dr. Neo Cortex generates and controls no electricity; his damage comes from a ray gun, the Evolvo-Ray and mutant minions."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Neo Cortex fights openly with a ray gun, the Evolvo-Ray and mutant minions; he has no invisibility, camouflage or covert infiltration feat in the Crash Bandicoot series."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Neo Cortex travels on hoverboards, airships and jetpacks; he cannot teleport, blink or open portals in the Crash Bandicoot series."
+  ],
+  "healing": [
+   "no",
+   "Dr. Neo Cortex has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Crash Bandicoot series."
+  ],
+  "giants": [
+   "no",
+   "Dr. Neo Cortex is a man of short height with an oversized head, below the roughly eight-foot Giant Problems line, and he never grows larger in the Crash Bandicoot series."
+  ],
+  "women": [
+   "no",
+   "Dr. Neo Cortex is a man, the mad scientist Neo Cortex in the Crash Bandicoot series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Neo Cortex's signature look is a white lab coat with a yellow N on his forehead; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Dr. Neo Cortex is an adult scientist in the Crash Bandicoot series, not a child or teenager."
+  ]
+ },
+ "games:Dr. Wily": {
+  "flight": [
+   "no",
+   "Dr. Wily fights on the ground with Robot Masters and the Wily Capsule and gets around in the Wily Capsule and his saucer; he has no wings, jetpack or flying power of his own in the Mega Man series."
+  ],
+  "magic": [
+   "no",
+   "Dr. Wily's abilities are Robot Masters and the Wily Capsule; he casts no spells and wields no sorcery or enchanted items in the Mega Man series."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Wily has no telepathy, telekinesis or mind control; his fighting in the Mega Man series is Robot Masters and the Wily Capsule."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Wily has no water-breathing or underwater fighting power; he fights on land with Robot Masters and the Wily Capsule."
+  ],
+  "fire": [
+   "no",
+   "Dr. Wily neither breathes nor conjures fire; his attacks in the Mega Man series are Robot Masters and the Wily Capsule."
+  ],
+  "ice": [
+   "no",
+   "Dr. Wily has no freezing or cold-based attack; he fights with Robot Masters and the Wily Capsule."
+  ],
+  "electric": [
+   "no",
+   "Dr. Wily generates and controls no electricity; his damage comes from Robot Masters and the Wily Capsule."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Wily fights openly with Robot Masters and the Wily Capsule; he has no invisibility, camouflage or covert infiltration feat in the Mega Man series."
+  ],
+  "healing": [
+   "no",
+   "Dr. Wily has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Mega Man series."
+  ],
+  "giants": [
+   "no",
+   "Dr. Wily is an elderly man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Mega Man series."
+  ],
+  "women": [
+   "no",
+   "Dr. Wily is a man, the scientist Albert Wily in the Mega Man series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Wily's signature look is a white lab coat and grey hair; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Dr. Wily is an elderly scientist in the Mega Man series, not a child or teenager."
+  ]
+ },
+ "games:Duke Nukem": {
+  "magic": [
+   "no",
+   "Duke Nukem's abilities are pistols, shotguns, the RPG, pipe bombs and the Shrink Ray; he casts no spells and wields no sorcery or enchanted items in Duke Nukem 3D."
+  ],
+  "psychic": [
+   "no",
+   "Duke Nukem has no telepathy, telekinesis or mind control; his fighting in Duke Nukem 3D is pistols, shotguns, the RPG, pipe bombs and the Shrink Ray."
+  ],
+  "aquatic": [
+   "no",
+   "Duke Nukem has no water-breathing or underwater fighting power; he fights on land with pistols, shotguns, the RPG, pipe bombs and the Shrink Ray."
+  ],
+  "fire": [
+   "no",
+   "Duke Nukem neither breathes nor conjures fire; his attacks in Duke Nukem 3D are pistols, shotguns, the RPG, pipe bombs and the Shrink Ray."
+  ],
+  "electric": [
+   "no",
+   "Duke Nukem generates and controls no electricity; his damage comes from pistols, shotguns, the RPG, pipe bombs and the Shrink Ray."
+  ],
+  "tech": [
+   "no",
+   "He uses a jetpack and exotic guns such as the Shrink Ray, but he does not build machines or wear powered armor; the record treats his kit as weapons."
+  ],
+  "stealth": [
+   "no",
+   "Duke Nukem fights openly with pistols, shotguns, the RPG, pipe bombs and the Shrink Ray; he has no invisibility, camouflage or covert infiltration feat in Duke Nukem 3D."
+  ],
+  "teleport": [
+   "no",
+   "Duke Nukem travels on foot and by jetpack; he cannot teleport, blink or open portals in Duke Nukem 3D."
+  ],
+  "healing": [
+   "no",
+   "Duke Nukem has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in Duke Nukem 3D."
+  ],
+  "giants": [
+   "no",
+   "Duke Nukem is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in Duke Nukem 3D."
+  ],
+  "women": [
+   "no",
+   "Duke Nukem is a man, the action hero Duke Nukem in Duke Nukem 3D, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His classic look is a red tank top with blue jeans and blond flat-top; the series does not single out red as his defining design (judgement call)."
+  ],
+  "kids": [
+   "no",
+   "Duke Nukem is an adult action hero in Duke Nukem 3D, not a child or teenager."
+  ]
+ },
+ "games:Ellie": {
+  "flight": [
+   "no",
+   "Ellie fights on the ground with a switchblade, a bow, firearms, Molotovs and stealth and gets around on foot, swimming and on horseback; she has no wings, jetpack or flying power of her own in The Last of Us and Part II."
+  ],
+  "magic": [
+   "no",
+   "Ellie's abilities are a switchblade, a bow, firearms, Molotovs and stealth; she casts no spells and wields no sorcery or enchanted items in The Last of Us and Part II."
+  ],
+  "psychic": [
+   "no",
+   "Ellie has no telepathy, telekinesis or mind control; her fighting in The Last of Us and Part II is a switchblade, a bow, firearms, Molotovs and stealth."
+  ],
+  "aquatic": [
+   "no",
+   "She learns to swim in Part II and drowns Abby's attackers in the surf, but she cannot breathe underwater or fight beneath the water."
+  ],
+  "fire": [
+   "no",
+   "She throws crafted Molotov cocktails as an item; she has no power to conjure or control fire."
+  ],
+  "ice": [
+   "no",
+   "Ellie has no freezing or cold-based attack; she fights with a switchblade, a bow, firearms, Molotovs and stealth."
+  ],
+  "electric": [
+   "no",
+   "Ellie generates and controls no electricity; her damage comes from a switchblade, a bow, firearms, Molotovs and stealth."
+  ],
+  "tech": [
+   "no",
+   "Ellie relies on a switchblade, a bow, firearms, Molotovs and stealth rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "teleport": [
+   "no",
+   "Ellie travels on foot, swimming and on horseback; she cannot teleport, blink or open portals in The Last of Us and Part II."
+  ],
+  "healing": [
+   "no",
+   "She crafts health kits from scavenged supplies; she has no healing power of her own."
+  ],
+  "giants": [
+   "no",
+   "Ellie is a human-sized young woman, below the roughly eight-foot Giant Problems line, and she never grows larger in The Last of Us and Part II."
+  ],
+  "red": [
+   "no",
+   "Ellie's signature look is a green jacket or plaid shirt with jeans; red is not the dominant colour of the design."
+  ]
+ },
+ "games:Ezio Auditore": {
+  "magic": [
+   "no",
+   "His tools are blades and Leonardo's inventions; the Apple of Eden he carries in Brotherhood is Isu technology, which the series does not treat as sorcery."
+  ],
+  "psychic": [
+   "no",
+   "The Apple of Eden's mind effects belong to the artifact he briefly carries; Ezio has no mental power of his own."
+  ],
+  "aquatic": [
+   "no",
+   "Ezio Auditore has no water-breathing or underwater fighting power; he fights on land with twin hidden blades, swords, poison darts, a hidden gun and smoke bombs."
+  ],
+  "fire": [
+   "no",
+   "Ezio Auditore neither breathes nor conjures fire; his attacks in the Assassin's Creed Ezio trilogy are twin hidden blades, swords, poison darts, a hidden gun and smoke bombs."
+  ],
+  "ice": [
+   "no",
+   "Ezio Auditore has no freezing or cold-based attack; he fights with twin hidden blades, swords, poison darts, a hidden gun and smoke bombs."
+  ],
+  "electric": [
+   "no",
+   "Ezio Auditore generates and controls no electricity; his damage comes from twin hidden blades, swords, poison darts, a hidden gun and smoke bombs."
+  ],
+  "tech": [
+   "no",
+   "His hidden blades, hidden gun and flying machine are Leonardo's Renaissance inventions; the record does not treat period craftsmanship as advanced technology (judgement call)."
+  ],
+  "teleport": [
+   "no",
+   "Ezio Auditore travels by free-running, horseback and Leonardo's flying machine; he cannot teleport, blink or open portals in the Assassin's Creed Ezio trilogy."
+  ],
+  "healing": [
+   "no",
+   "Ezio Auditore has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Assassin's Creed Ezio trilogy."
+  ],
+  "giants": [
+   "no",
+   "Ezio Auditore is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Assassin's Creed Ezio trilogy."
+  ],
+  "women": [
+   "no",
+   "Ezio Auditore is a man, the Florentine Assassin in the Assassin's Creed Ezio trilogy, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His robes are white with a red sash and red-lined cape, so white dominates the design."
+  ],
+  "kids": [
+   "no",
+   "Ezio Auditore is an adult Master Assassin in the Assassin's Creed Ezio trilogy, not a child or teenager."
+  ]
+ },
+ "games:Ezreal": {
+  "flight": [
+   "no",
+   "Ezreal fights on the ground with arcane blasts from his Shuriman gauntlet and Arcane Shift and gets around on foot and by Arcane Shift blinks; he has no wings, jetpack or flying power of his own in League of Legends."
+  ],
+  "psychic": [
+   "no",
+   "Ezreal has no telepathy, telekinesis or mind control; his fighting in League of Legends is arcane blasts from his Shuriman gauntlet and Arcane Shift."
+  ],
+  "aquatic": [
+   "no",
+   "Ezreal has no water-breathing or underwater fighting power; he fights on land with arcane blasts from his Shuriman gauntlet and Arcane Shift."
+  ],
+  "fire": [
+   "no",
+   "Ezreal neither breathes nor conjures fire; his attacks in League of Legends are arcane blasts from his Shuriman gauntlet and Arcane Shift."
+  ],
+  "ice": [
+   "no",
+   "Ezreal has no freezing or cold-based attack; he fights with arcane blasts from his Shuriman gauntlet and Arcane Shift."
+  ],
+  "electric": [
+   "no",
+   "Ezreal generates and controls no electricity; his damage comes from arcane blasts from his Shuriman gauntlet and Arcane Shift."
+  ],
+  "tech": [
+   "no",
+   "Ezreal relies on arcane blasts from his Shuriman gauntlet and Arcane Shift rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Ezreal fights openly with arcane blasts from his Shuriman gauntlet and Arcane Shift; he has no invisibility, camouflage or covert infiltration feat in League of Legends."
+  ],
+  "healing": [
+   "no",
+   "Ezreal has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in League of Legends."
+  ],
+  "giants": [
+   "no",
+   "Ezreal is a young man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in League of Legends."
+  ],
+  "women": [
+   "no",
+   "Ezreal is a man, the Prodigal Explorer of Piltover in League of Legends, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ezreal's signature look is a blue jacket with blond hair and goggles; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Riot's lore presents him as a young adult explorer, not a child."
+  ],
+  "mortal": [
+   "no",
+   "His gauntlet amplifies his own magical essence, and he blinks with Arcane Shift, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Falco Lombardi": {
+  "magic": [
+   "no",
+   "Falco Lombardi's abilities are Arwing dogfighting, a blaster and the Reflector; he casts no spells and wields no sorcery or enchanted items in the Star Fox series."
+  ],
+  "psychic": [
+   "no",
+   "Falco Lombardi has no telepathy, telekinesis or mind control; his fighting in the Star Fox series is Arwing dogfighting, a blaster and the Reflector."
+  ],
+  "aquatic": [
+   "no",
+   "Falco Lombardi has no water-breathing or underwater fighting power; he fights on land with Arwing dogfighting, a blaster and the Reflector."
+  ],
+  "fire": [
+   "no",
+   "Falco Lombardi neither breathes nor conjures fire; his attacks in the Star Fox series are Arwing dogfighting, a blaster and the Reflector."
+  ],
+  "ice": [
+   "no",
+   "Falco Lombardi has no freezing or cold-based attack; he fights with Arwing dogfighting, a blaster and the Reflector."
+  ],
+  "electric": [
+   "no",
+   "Falco Lombardi generates and controls no electricity; his damage comes from Arwing dogfighting, a blaster and the Reflector."
+  ],
+  "stealth": [
+   "no",
+   "Falco Lombardi fights openly with Arwing dogfighting, a blaster and the Reflector; he has no invisibility, camouflage or covert infiltration feat in the Star Fox series."
+  ],
+  "teleport": [
+   "no",
+   "Falco Lombardi travels in his Arwing; he cannot teleport, blink or open portals in the Star Fox series."
+  ],
+  "healing": [
+   "no",
+   "Falco Lombardi has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Star Fox series."
+  ],
+  "giants": [
+   "no",
+   "Falco Lombardi is an anthropomorphic bird of human size, below the roughly eight-foot Giant Problems line, and he never grows larger in the Star Fox series."
+  ],
+  "women": [
+   "no",
+   "Falco Lombardi is a male falcon, a Star Fox pilot in the Star Fox series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His feathers are blue with a red marking around his eyes, so blue is his colour."
+  ],
+  "kids": [
+   "no",
+   "Falco Lombardi is an adult ace pilot in the Star Fox series, not a child or teenager."
+  ]
+ },
+ "games:Fox McCloud": {
+  "magic": [
+   "no",
+   "Fox McCloud's abilities are Arwing dogfighting, the Landmaster, a blaster and the Reflector; he casts no spells and wields no sorcery or enchanted items in the Star Fox series."
+  ],
+  "psychic": [
+   "no",
+   "Fox McCloud has no telepathy, telekinesis or mind control; his fighting in the Star Fox series is Arwing dogfighting, the Landmaster, a blaster and the Reflector."
+  ],
+  "aquatic": [
+   "no",
+   "He fights the Aquas mission from inside the Blue-Marine submarine; he cannot breathe or fight underwater himself."
+  ],
+  "fire": [
+   "no",
+   "Fox McCloud neither breathes nor conjures fire; his attacks in the Star Fox series are Arwing dogfighting, the Landmaster, a blaster and the Reflector."
+  ],
+  "ice": [
+   "no",
+   "Fox McCloud has no freezing or cold-based attack; he fights with Arwing dogfighting, the Landmaster, a blaster and the Reflector."
+  ],
+  "electric": [
+   "no",
+   "Fox McCloud generates and controls no electricity; his damage comes from Arwing dogfighting, the Landmaster, a blaster and the Reflector."
+  ],
+  "stealth": [
+   "no",
+   "Fox McCloud fights openly with Arwing dogfighting, the Landmaster, a blaster and the Reflector; he has no invisibility, camouflage or covert infiltration feat in the Star Fox series."
+  ],
+  "teleport": [
+   "no",
+   "Fox McCloud travels in his Arwing and Landmaster; he cannot teleport, blink or open portals in the Star Fox series."
+  ],
+  "healing": [
+   "no",
+   "Fox McCloud has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Star Fox series."
+  ],
+  "giants": [
+   "no",
+   "Fox McCloud is an anthropomorphic fox of human size, below the roughly eight-foot Giant Problems line, and he never grows larger in the Star Fox series."
+  ],
+  "women": [
+   "no",
+   "Fox McCloud is a male fox, leader of Star Fox in the Star Fox series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fox McCloud's signature look is brown fur with a green jacket; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Fox McCloud is an adult team leader in the Star Fox series, not a child or teenager."
+  ]
+ },
+ "games:GLaDOS": {
+  "flight": [
+   "no",
+   "GLaDOS fights on the ground with test-chamber control, neurotoxin, turrets and mechanical arms and gets around by controlling the facility from her central chamber; she has no wings, jetpack or flying power of her own in Portal and Portal 2."
+  ],
+  "magic": [
+   "no",
+   "GLaDOS's abilities are test-chamber control, neurotoxin, turrets and mechanical arms; she casts no spells and wields no sorcery or enchanted items in Portal and Portal 2."
+  ],
+  "psychic": [
+   "no",
+   "GLaDOS has no telepathy, telekinesis or mind control; her fighting in Portal and Portal 2 is test-chamber control, neurotoxin, turrets and mechanical arms."
+  ],
+  "aquatic": [
+   "no",
+   "GLaDOS has no water-breathing or underwater fighting power; she fights on land with test-chamber control, neurotoxin, turrets and mechanical arms."
+  ],
+  "fire": [
+   "no",
+   "GLaDOS neither breathes nor conjures fire; her attacks in Portal and Portal 2 are test-chamber control, neurotoxin, turrets and mechanical arms."
+  ],
+  "ice": [
+   "no",
+   "GLaDOS has no freezing or cold-based attack; she fights with test-chamber control, neurotoxin, turrets and mechanical arms."
+  ],
+  "electric": [
+   "no",
+   "GLaDOS generates and controls no electricity; her damage comes from test-chamber control, neurotoxin, turrets and mechanical arms."
+  ],
+  "stealth": [
+   "no",
+   "GLaDOS fights openly with test-chamber control, neurotoxin, turrets and mechanical arms; she has no invisibility, camouflage or covert infiltration feat in Portal and Portal 2."
+  ],
+  "teleport": [
+   "no",
+   "GLaDOS travels by controlling the facility from her central chamber; she cannot teleport, blink or open portals in Portal and Portal 2."
+  ],
+  "healing": [
+   "no",
+   "GLaDOS has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in Portal and Portal 2."
+  ],
+  "giants": [
+   "no",
+   "Her body is a large hanging machine, but she is a fixed facility installation rather than a giant creature, and in Portal 2 she spends time as a potato battery."
+  ],
+  "red": [
+   "no",
+   "Her chassis is white and black with a yellow eye, so her design is not red."
+  ],
+  "kids": [
+   "no",
+   "GLaDOS is an AI activated in Portal's backstory in Portal and Portal 2, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "She is a superintelligent AI controlling a whole facility, so the ordinary-human mortal test does not fit her."
+  ]
+ },
+ "games:Ganondorf": {
+  "psychic": [
+   "no",
+   "Ganondorf has no telepathy, telekinesis or mind control; his fighting in The Legend of Zelda series is dark magic, energy balls, swordplay and the Triforce of Power."
+  ],
+  "aquatic": [
+   "no",
+   "Ganondorf has no water-breathing or underwater fighting power; he fights on land with dark magic, energy balls, swordplay and the Triforce of Power."
+  ],
+  "fire": [
+   "no",
+   "Ganondorf neither breathes nor conjures fire; his attacks in The Legend of Zelda series are dark magic, energy balls, swordplay and the Triforce of Power."
+  ],
+  "ice": [
+   "no",
+   "Ganondorf has no freezing or cold-based attack; he fights with dark magic, energy balls, swordplay and the Triforce of Power."
+  ],
+  "tech": [
+   "no",
+   "Ganondorf relies on dark magic, energy balls, swordplay and the Triforce of Power rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Ganondorf fights openly with dark magic, energy balls, swordplay and the Triforce of Power; he has no invisibility, camouflage or covert infiltration feat in The Legend of Zelda series."
+  ],
+  "healing": [
+   "no",
+   "Ganondorf has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in The Legend of Zelda series."
+  ],
+  "giants": [
+   "no",
+   "Ganondorf himself is a very tall Gerudo man, but under eight feet; his giant beast form Ganon is a separate transformation the roster does not list as a form."
+  ],
+  "women": [
+   "no",
+   "Ganondorf is a man, the Gerudo King of Evil in The Legend of Zelda series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His hair is red, but his design is dominated by dark armor and brown Gerudo skin, so red is not the defining colour."
+  ],
+  "kids": [
+   "no",
+   "Ganondorf is an adult Gerudo king in The Legend of Zelda series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He holds the Triforce of Power and wields sorcery, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Ganondorf|Demon Dragon Ganondorf": {
+  "psychic": [
+   "no",
+   "Ganondorf has no telepathy, telekinesis or mind control; his fighting in The Legend of Zelda series is dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "aquatic": [
+   "no",
+   "Ganondorf has no water-breathing or underwater fighting power; he fights on land with dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "fire": [
+   "no",
+   "Ganondorf neither breathes nor conjures fire; his attacks in The Legend of Zelda series are dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "ice": [
+   "no",
+   "Ganondorf has no freezing or cold-based attack; he fights with dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "tech": [
+   "no",
+   "Ganondorf relies on dark magic, energy balls, swordplay and the Triforce of Power rather than advanced technology, robots, powered armor or inventions The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "stealth": [
+   "no",
+   "Ganondorf fights openly with dark magic, energy balls, swordplay and the Triforce of Power; he has no invisibility, camouflage or covert infiltration feat in The Legend of Zelda series The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "healing": [
+   "no",
+   "Ganondorf has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in The Legend of Zelda series The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "women": [
+   "no",
+   "Ganondorf is a man, the Gerudo King of Evil in The Legend of Zelda series, so the women challenge does not apply The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "red": [
+   "no",
+   "His hair is red, but his design is dominated by dark armor and brown Gerudo skin, so red is not the defining colour The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "kids": [
+   "no",
+   "Ganondorf is an adult Gerudo king in The Legend of Zelda series, not a child or teenager The same holds in the Demon Dragon Ganondorf form."
+  ],
+  "mortal": [
+   "no",
+   "He holds the Triforce of Power and wields sorcery, so he is not an ordinary mortal The same holds in the Demon Dragon Ganondorf form."
+  ]
+ },
+ "games:Ganondorf|Demon King Ganondorf": {
+  "psychic": [
+   "no",
+   "Ganondorf has no telepathy, telekinesis or mind control; his fighting in The Legend of Zelda series is dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon King Ganondorf form."
+  ],
+  "aquatic": [
+   "no",
+   "Ganondorf has no water-breathing or underwater fighting power; he fights on land with dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon King Ganondorf form."
+  ],
+  "fire": [
+   "no",
+   "Ganondorf neither breathes nor conjures fire; his attacks in The Legend of Zelda series are dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon King Ganondorf form."
+  ],
+  "ice": [
+   "no",
+   "Ganondorf has no freezing or cold-based attack; he fights with dark magic, energy balls, swordplay and the Triforce of Power The same holds in the Demon King Ganondorf form."
+  ],
+  "tech": [
+   "no",
+   "Ganondorf relies on dark magic, energy balls, swordplay and the Triforce of Power rather than advanced technology, robots, powered armor or inventions The same holds in the Demon King Ganondorf form."
+  ],
+  "stealth": [
+   "no",
+   "Ganondorf fights openly with dark magic, energy balls, swordplay and the Triforce of Power; he has no invisibility, camouflage or covert infiltration feat in The Legend of Zelda series The same holds in the Demon King Ganondorf form."
+  ],
+  "healing": [
+   "no",
+   "Ganondorf has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in The Legend of Zelda series The same holds in the Demon King Ganondorf form."
+  ],
+  "giants": [
+   "no",
+   "Ganondorf himself is a very tall Gerudo man, but under eight feet; his giant beast form Ganon is a separate transformation the roster does not list as a form The same holds in the Demon King Ganondorf form."
+  ],
+  "women": [
+   "no",
+   "Ganondorf is a man, the Gerudo King of Evil in The Legend of Zelda series, so the women challenge does not apply The same holds in the Demon King Ganondorf form."
+  ],
+  "red": [
+   "no",
+   "His hair is red, but his design is dominated by dark armor and brown Gerudo skin, so red is not the defining colour The same holds in the Demon King Ganondorf form."
+  ],
+  "kids": [
+   "no",
+   "Ganondorf is an adult Gerudo king in The Legend of Zelda series, not a child or teenager The same holds in the Demon King Ganondorf form."
+  ],
+  "mortal": [
+   "no",
+   "He holds the Triforce of Power and wields sorcery, so he is not an ordinary mortal The same holds in the Demon King Ganondorf form."
+  ]
+ },
+ "games:Garrus Vakarian": {
+  "flight": [
+   "no",
+   "Garrus Vakarian fights on the ground with sniper and assault rifles with tech powers such as Overload and Concussive Shot and gets around on foot; he has no wings, jetpack or flying power of his own in the Mass Effect trilogy."
+  ],
+  "magic": [
+   "no",
+   "Garrus Vakarian's abilities are sniper and assault rifles with tech powers such as Overload and Concussive Shot; he casts no spells and wields no sorcery or enchanted items in the Mass Effect trilogy."
+  ],
+  "psychic": [
+   "no",
+   "Garrus Vakarian has no telepathy, telekinesis or mind control; his fighting in the Mass Effect trilogy is sniper and assault rifles with tech powers such as Overload and Concussive Shot."
+  ],
+  "aquatic": [
+   "no",
+   "Garrus Vakarian has no water-breathing or underwater fighting power; he fights on land with sniper and assault rifles with tech powers such as Overload and Concussive Shot."
+  ],
+  "fire": [
+   "no",
+   "Garrus Vakarian neither breathes nor conjures fire; his attacks in the Mass Effect trilogy are sniper and assault rifles with tech powers such as Overload and Concussive Shot."
+  ],
+  "ice": [
+   "no",
+   "Garrus Vakarian has no freezing or cold-based attack; he fights with sniper and assault rifles with tech powers such as Overload and Concussive Shot."
+  ],
+  "electric": [
+   "no",
+   "Overload is an electromagnetic pulse from his tech gear, counted under tech; he does not generate or control lightning himself."
+  ],
+  "stealth": [
+   "no",
+   "Garrus Vakarian fights openly with sniper and assault rifles with tech powers such as Overload and Concussive Shot; he has no invisibility, camouflage or covert infiltration feat in the Mass Effect trilogy."
+  ],
+  "teleport": [
+   "no",
+   "Garrus Vakarian travels on foot; he cannot teleport, blink or open portals in the Mass Effect trilogy."
+  ],
+  "healing": [
+   "no",
+   "Garrus Vakarian has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Mass Effect trilogy."
+  ],
+  "giants": [
+   "no",
+   "Garrus Vakarian is a turian of human height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Mass Effect trilogy."
+  ],
+  "women": [
+   "no",
+   "Garrus Vakarian is a male turian, Shepard's squadmate in the Mass Effect trilogy, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His armor is blue and grey across the Mass Effect trilogy, so his design is not red."
+  ],
+  "kids": [
+   "no",
+   "Garrus Vakarian is an adult ex-C-Sec officer in the Mass Effect trilogy, not a child or teenager."
+  ]
+ },
+ "games:Geralt of Rivia": {
+  "flight": [
+   "no",
+   "Geralt of Rivia fights on the ground with steel and silver swords, the five witcher Signs and alchemy and gets around on foot and on his horse Roach; he has no wings, jetpack or flying power of his own in The Witcher games."
+  ],
+  "aquatic": [
+   "no",
+   "Geralt of Rivia has no water-breathing or underwater fighting power; he fights on land with steel and silver swords, the five witcher Signs and alchemy."
+  ],
+  "ice": [
+   "no",
+   "Geralt of Rivia has no freezing or cold-based attack; he fights with steel and silver swords, the five witcher Signs and alchemy."
+  ],
+  "electric": [
+   "no",
+   "Geralt of Rivia generates and controls no electricity; his damage comes from steel and silver swords, the five witcher Signs and alchemy."
+  ],
+  "tech": [
+   "no",
+   "Geralt of Rivia relies on steel and silver swords, the five witcher Signs and alchemy rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Geralt of Rivia fights openly with steel and silver swords, the five witcher Signs and alchemy; he has no invisibility, camouflage or covert infiltration feat in The Witcher games."
+  ],
+  "teleport": [
+   "no",
+   "Geralt of Rivia travels on foot and on his horse Roach; he cannot teleport, blink or open portals in The Witcher games."
+  ],
+  "healing": [
+   "no",
+   "He drinks alchemical potions such as Swallow to recover vitality; the games treat that as alchemy he brews, not a healing power of his body (judgement call)."
+  ],
+  "giants": [
+   "no",
+   "Geralt of Rivia is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in The Witcher games."
+  ],
+  "women": [
+   "no",
+   "Geralt of Rivia is a man, the witcher known as the White Wolf in The Witcher games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Geralt of Rivia's signature look is white hair with black armor; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Geralt of Rivia is an adult witcher about a century old in The Witcher games, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "His witcher mutations make him superhumanly fast and resistant, and he casts Signs, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Gordon Freeman": {
+  "flight": [
+   "no",
+   "Gordon Freeman fights on the ground with a crowbar, firearms, the Gravity Gun and the HEV suit and gets around on foot; he has no wings, jetpack or flying power of his own in the Half-Life series."
+  ],
+  "magic": [
+   "no",
+   "Gordon Freeman's abilities are a crowbar, firearms, the Gravity Gun and the HEV suit; he casts no spells and wields no sorcery or enchanted items in the Half-Life series."
+  ],
+  "psychic": [
+   "no",
+   "Gordon Freeman has no telepathy, telekinesis or mind control; his fighting in the Half-Life series is a crowbar, firearms, the Gravity Gun and the HEV suit."
+  ],
+  "aquatic": [
+   "no",
+   "Gordon Freeman has no water-breathing or underwater fighting power; he fights on land with a crowbar, firearms, the Gravity Gun and the HEV suit."
+  ],
+  "fire": [
+   "no",
+   "Gordon Freeman neither breathes nor conjures fire; his attacks in the Half-Life series are a crowbar, firearms, the Gravity Gun and the HEV suit."
+  ],
+  "ice": [
+   "no",
+   "Gordon Freeman has no freezing or cold-based attack; he fights with a crowbar, firearms, the Gravity Gun and the HEV suit."
+  ],
+  "electric": [
+   "no",
+   "Gordon Freeman generates and controls no electricity; his damage comes from a crowbar, firearms, the Gravity Gun and the HEV suit."
+  ],
+  "stealth": [
+   "no",
+   "Gordon Freeman fights openly with a crowbar, firearms, the Gravity Gun and the HEV suit; he has no invisibility, camouflage or covert infiltration feat in the Half-Life series."
+  ],
+  "teleport": [
+   "no",
+   "Gordon Freeman travels on foot; he cannot teleport, blink or open portals in the Half-Life series."
+  ],
+  "healing": [
+   "no",
+   "Gordon Freeman has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Half-Life series."
+  ],
+  "giants": [
+   "no",
+   "Gordon Freeman is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Half-Life series."
+  ],
+  "women": [
+   "no",
+   "Gordon Freeman is a man, the MIT physicist in the Half-Life series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His HEV suit is orange and black, so his design is orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Gordon Freeman is an adult physicist in the Half-Life series, not a child or teenager."
   ]
  },
  "games:Goro": {
@@ -2531,6 +5921,300 @@ const notes={
   "mortal": [
    "no",
    "He is a half-dragon Shokan with four arms who breathes fire, which is superhuman physiology."
+  ]
+ },
+ "games:Guile": {
+  "magic": [
+   "no",
+   "Guile's abilities are military martial arts, the Sonic Boom and the Flash Kick; he casts no spells and wields no sorcery or enchanted items in the Street Fighter series."
+  ],
+  "psychic": [
+   "no",
+   "Guile has no telepathy, telekinesis or mind control; his fighting in the Street Fighter series is military martial arts, the Sonic Boom and the Flash Kick."
+  ],
+  "aquatic": [
+   "no",
+   "Guile has no water-breathing or underwater fighting power; he fights on land with military martial arts, the Sonic Boom and the Flash Kick."
+  ],
+  "fire": [
+   "no",
+   "Guile neither breathes nor conjures fire; his attacks in the Street Fighter series are military martial arts, the Sonic Boom and the Flash Kick."
+  ],
+  "ice": [
+   "no",
+   "Guile has no freezing or cold-based attack; he fights with military martial arts, the Sonic Boom and the Flash Kick."
+  ],
+  "electric": [
+   "no",
+   "Guile generates and controls no electricity; his damage comes from military martial arts, the Sonic Boom and the Flash Kick."
+  ],
+  "tech": [
+   "no",
+   "Guile relies on military martial arts, the Sonic Boom and the Flash Kick rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Guile fights openly with military martial arts, the Sonic Boom and the Flash Kick; he has no invisibility, camouflage or covert infiltration feat in the Street Fighter series."
+  ],
+  "teleport": [
+   "no",
+   "Guile travels on foot and in military aircraft; he cannot teleport, blink or open portals in the Street Fighter series."
+  ],
+  "healing": [
+   "no",
+   "Guile has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Street Fighter series."
+  ],
+  "giants": [
+   "no",
+   "Guile is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Street Fighter series."
+  ],
+  "women": [
+   "no",
+   "Guile is a man, a US Air Force major in the Street Fighter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He wears green fatigues and has a blond flat-top, so his design is green, not red."
+  ],
+  "kids": [
+   "no",
+   "Guile is an adult Air Force officer in the Street Fighter series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "His Sonic Boom is a projectile the series treats as a ki-like wave, so by the Street Fighter rulings he has a supernatural attack."
+  ]
+ },
+ "games:Heihachi Mishima": {
+  "flight": [
+   "no",
+   "Heihachi Mishima fights on the ground with Mishima-style karate with the Electric Wind God Fist and gets around on foot; he has no wings, jetpack or flying power of his own in the Tekken series."
+  ],
+  "magic": [
+   "no",
+   "Heihachi Mishima's abilities are Mishima-style karate with the Electric Wind God Fist; he casts no spells and wields no sorcery or enchanted items in the Tekken series."
+  ],
+  "psychic": [
+   "no",
+   "Heihachi Mishima has no telepathy, telekinesis or mind control; his fighting in the Tekken series is Mishima-style karate with the Electric Wind God Fist."
+  ],
+  "aquatic": [
+   "no",
+   "Heihachi Mishima has no water-breathing or underwater fighting power; he fights on land with Mishima-style karate with the Electric Wind God Fist."
+  ],
+  "fire": [
+   "no",
+   "Heihachi Mishima neither breathes nor conjures fire; his attacks in the Tekken series are Mishima-style karate with the Electric Wind God Fist."
+  ],
+  "ice": [
+   "no",
+   "Heihachi Mishima has no freezing or cold-based attack; he fights with Mishima-style karate with the Electric Wind God Fist."
+  ],
+  "electric": [
+   "no",
+   "The \"Electric\" in his Electric Wind God Fist names a frame-perfect karate technique and its spark effect; he does not generate or control electricity (judgement call)."
+  ],
+  "tech": [
+   "no",
+   "Heihachi Mishima relies on Mishima-style karate with the Electric Wind God Fist rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Heihachi Mishima fights openly with Mishima-style karate with the Electric Wind God Fist; he has no invisibility, camouflage or covert infiltration feat in the Tekken series."
+  ],
+  "teleport": [
+   "no",
+   "Heihachi Mishima travels on foot; he cannot teleport, blink or open portals in the Tekken series."
+  ],
+  "healing": [
+   "no",
+   "Heihachi Mishima has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Tekken series."
+  ],
+  "giants": [
+   "no",
+   "Heihachi Mishima is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Tekken series."
+  ],
+  "women": [
+   "no",
+   "Heihachi Mishima is a man, the patriarch of the Mishima Zaibatsu in the Tekken series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Heihachi Mishima's signature look is a white gi with grey hair; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Heihachi Mishima is an elderly fighter in his seventies in the Tekken series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He survives being thrown into a volcano and other lethal falls, and the Tekken series gives him a superhuman body even without the Devil Gene."
+  ]
+ },
+ "games:Illidan Stormrage": {
+  "psychic": [
+   "no",
+   "Illidan Stormrage has no telepathy, telekinesis or mind control; his fighting in Warcraft III and World of Warcraft is the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis."
+  ],
+  "aquatic": [
+   "no",
+   "Illidan Stormrage has no water-breathing or underwater fighting power; he fights on land with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis."
+  ],
+  "ice": [
+   "no",
+   "Illidan Stormrage has no freezing or cold-based attack; he fights with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis."
+  ],
+  "electric": [
+   "no",
+   "Illidan Stormrage generates and controls no electricity; his damage comes from the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis."
+  ],
+  "tech": [
+   "no",
+   "Illidan Stormrage relies on the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Illidan Stormrage fights openly with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft."
+  ],
+  "teleport": [
+   "no",
+   "Illidan Stormrage travels on foot and with demonic wings; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft."
+  ],
+  "healing": [
+   "no",
+   "Illidan Stormrage has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in Warcraft III and World of Warcraft."
+  ],
+  "giants": [
+   "no",
+   "Night elves like Illidan stand around seven feet tall, below the eight-foot line; his demon form is listed separately as Metamorphosis Illidan."
+  ],
+  "women": [
+   "no",
+   "Illidan Stormrage is a male night elf, the first demon hunter in Warcraft III and World of Warcraft, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His skin is purple with green fel tattoos, so his design is not red."
+  ],
+  "kids": [
+   "no",
+   "Illidan Stormrage is an ancient night elf in Warcraft III and World of Warcraft, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He wields fel magic, sees with spectral sight and turns into a demon, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Illidan Stormrage|Metamorphosis Illidan": {
+  "psychic": [
+   "no",
+   "Illidan Stormrage has no telepathy, telekinesis or mind control; his fighting in Warcraft III and World of Warcraft is the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis The same holds in the Metamorphosis Illidan form."
+  ],
+  "aquatic": [
+   "no",
+   "Illidan Stormrage has no water-breathing or underwater fighting power; he fights on land with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis The same holds in the Metamorphosis Illidan form."
+  ],
+  "ice": [
+   "no",
+   "Illidan Stormrage has no freezing or cold-based attack; he fights with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis The same holds in the Metamorphosis Illidan form."
+  ],
+  "electric": [
+   "no",
+   "Illidan Stormrage generates and controls no electricity; his damage comes from the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis The same holds in the Metamorphosis Illidan form."
+  ],
+  "tech": [
+   "no",
+   "Illidan Stormrage relies on the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis rather than advanced technology, robots, powered armor or inventions The same holds in the Metamorphosis Illidan form."
+  ],
+  "stealth": [
+   "no",
+   "Illidan Stormrage fights openly with the Warglaives of Azzinoth, fel magic, Eye Beam and Metamorphosis; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft The same holds in the Metamorphosis Illidan form."
+  ],
+  "teleport": [
+   "no",
+   "Illidan Stormrage travels on foot and with demonic wings; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft The same holds in the Metamorphosis Illidan form."
+  ],
+  "healing": [
+   "no",
+   "Illidan Stormrage has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in Warcraft III and World of Warcraft The same holds in the Metamorphosis Illidan form."
+  ],
+  "giants": [
+   "no",
+   "His Metamorphosis demon is larger than a night elf but stays below the eight-foot line in the Warcraft III and WoW depictions (judgement call)."
+  ],
+  "women": [
+   "no",
+   "Illidan Stormrage is a male night elf, the first demon hunter in Warcraft III and World of Warcraft, so the women challenge does not apply The same holds in the Metamorphosis Illidan form."
+  ],
+  "red": [
+   "no",
+   "His skin is purple with green fel tattoos, so his design is not red The same holds in the Metamorphosis Illidan form."
+  ],
+  "kids": [
+   "no",
+   "Illidan Stormrage is an ancient night elf in Warcraft III and World of Warcraft, not a child or teenager The same holds in the Metamorphosis Illidan form."
+  ],
+  "mortal": [
+   "no",
+   "He wields fel magic, sees with spectral sight and turns into a demon, so he is not an ordinary mortal The same holds in the Metamorphosis Illidan form."
+  ]
+ },
+ "games:Isabelle": {
+  "flight": [
+   "no",
+   "Her Balloon Trip recovery lifts her briefly on balloons in Smash Ultimate, but she does not fly; she is a walking townsperson."
+  ],
+  "magic": [
+   "no",
+   "Isabelle's abilities are everyday tools such as a fishing rod, a party popper and Lloid traps; she casts no spells and wields no sorcery or enchanted items in Animal Crossing and Super Smash Bros. Ultimate."
+  ],
+  "psychic": [
+   "no",
+   "Isabelle has no telepathy, telekinesis or mind control; her fighting in Animal Crossing and Super Smash Bros. Ultimate is everyday tools such as a fishing rod, a party popper and Lloid traps."
+  ],
+  "aquatic": [
+   "no",
+   "Isabelle has no water-breathing or underwater fighting power; she fights on land with everyday tools such as a fishing rod, a party popper and Lloid traps."
+  ],
+  "fire": [
+   "no",
+   "Isabelle neither breathes nor conjures fire; her attacks in Animal Crossing and Super Smash Bros. Ultimate are everyday tools such as a fishing rod, a party popper and Lloid traps."
+  ],
+  "ice": [
+   "no",
+   "Isabelle has no freezing or cold-based attack; she fights with everyday tools such as a fishing rod, a party popper and Lloid traps."
+  ],
+  "electric": [
+   "no",
+   "Isabelle generates and controls no electricity; her damage comes from everyday tools such as a fishing rod, a party popper and Lloid traps."
+  ],
+  "tech": [
+   "no",
+   "Isabelle relies on everyday tools such as a fishing rod, a party popper and Lloid traps rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Isabelle fights openly with everyday tools such as a fishing rod, a party popper and Lloid traps; she has no invisibility, camouflage or covert infiltration feat in Animal Crossing and Super Smash Bros. Ultimate."
+  ],
+  "teleport": [
+   "no",
+   "Isabelle travels on foot and by balloon trip; she cannot teleport, blink or open portals in Animal Crossing and Super Smash Bros. Ultimate."
+  ],
+  "healing": [
+   "no",
+   "Isabelle has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in Animal Crossing and Super Smash Bros. Ultimate."
+  ],
+  "giants": [
+   "no",
+   "Isabelle is a small dog, below the roughly eight-foot Giant Problems line, and she never grows larger in Animal Crossing and Super Smash Bros. Ultimate."
+  ],
+  "red": [
+   "no",
+   "She has yellow fur and wears a green vest, so her design is yellow, not red."
+  ],
+  "kids": [
+   "no",
+   "Isabelle is an adult town secretary in Animal Crossing and Super Smash Bros. Ultimate, not a child or teenager."
   ]
  },
  "games:Jax": {
@@ -2655,6 +6339,486 @@ const notes={
   "mortal": [
    "no",
    "He is an undead revenant raised by Quan Chi with cybernetic arms, so he is not an ordinary human."
+  ]
+ },
+ "games:Jigglypuff": {
+  "flight": [
+   "no",
+   "It floats with five midair jumps in Smash, but it does not fly; it is not a Flying type."
+  ],
+  "magic": [
+   "no",
+   "Jigglypuff's abilities are Sing to put foes to sleep, Rest, Pound and Rollout; it casts no spells and wields no sorcery or enchanted items in the Pokémon games and Super Smash Bros.."
+  ],
+  "psychic": [
+   "no",
+   "Its Sing is a lullaby that sends listeners to sleep; it is a Normal/Fairy type with no telepathy or telekinesis."
+  ],
+  "aquatic": [
+   "no",
+   "Jigglypuff has no water-breathing or underwater fighting power; it fights on land with Sing to put foes to sleep, Rest, Pound and Rollout."
+  ],
+  "fire": [
+   "no",
+   "Jigglypuff neither breathes nor conjures fire; its attacks in the Pokémon games and Super Smash Bros. are Sing to put foes to sleep, Rest, Pound and Rollout."
+  ],
+  "ice": [
+   "no",
+   "Jigglypuff has no freezing or cold-based attack; it fights with Sing to put foes to sleep, Rest, Pound and Rollout."
+  ],
+  "electric": [
+   "no",
+   "Jigglypuff generates and controls no electricity; its damage comes from Sing to put foes to sleep, Rest, Pound and Rollout."
+  ],
+  "tech": [
+   "no",
+   "Jigglypuff relies on Sing to put foes to sleep, Rest, Pound and Rollout rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Jigglypuff fights openly with Sing to put foes to sleep, Rest, Pound and Rollout; it has no invisibility, camouflage or covert infiltration feat in the Pokémon games and Super Smash Bros.."
+  ],
+  "teleport": [
+   "no",
+   "Jigglypuff travels by rolling and floating with midair jumps; it cannot teleport, blink or open portals in the Pokémon games and Super Smash Bros.."
+  ],
+  "healing": [
+   "no",
+   "Rest in Smash is a close-range knockout attack that leaves it asleep; the record counts it as an attack rather than a healing power (judgement call)."
+  ],
+  "giants": [
+   "no",
+   "Jigglypuff is a 1 ft 8 in Pokémon, below the roughly eight-foot Giant Problems line, and it never grows larger in the Pokémon games and Super Smash Bros.."
+  ],
+  "women": [
+   "no",
+   "Jigglypuff is a Pokémon species that appears as either sex, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Jigglypuff is round and pink with large blue eyes, so its colour is pink, not red."
+  ],
+  "kids": [
+   "no",
+   "Jigglypuff is a Pokémon in the Pokémon games and Super Smash Bros., not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "It is a Pokémon whose song puts any listener to sleep, so it is not an ordinary mortal."
+  ]
+ },
+ "games:Jill Valentine": {
+  "flight": [
+   "no",
+   "Jill Valentine fights on the ground with firearms, explosives and lock-picking and gets around on foot; she has no wings, jetpack or flying power of her own in the Resident Evil series."
+  ],
+  "magic": [
+   "no",
+   "Jill Valentine's abilities are firearms, explosives and lock-picking; she casts no spells and wields no sorcery or enchanted items in the Resident Evil series."
+  ],
+  "psychic": [
+   "no",
+   "Jill Valentine has no telepathy, telekinesis or mind control; her fighting in the Resident Evil series is firearms, explosives and lock-picking."
+  ],
+  "aquatic": [
+   "no",
+   "Jill Valentine has no water-breathing or underwater fighting power; she fights on land with firearms, explosives and lock-picking."
+  ],
+  "fire": [
+   "no",
+   "Jill Valentine neither breathes nor conjures fire; her attacks in the Resident Evil series are firearms, explosives and lock-picking."
+  ],
+  "ice": [
+   "no",
+   "Jill Valentine has no freezing or cold-based attack; she fights with firearms, explosives and lock-picking."
+  ],
+  "electric": [
+   "no",
+   "Jill Valentine generates and controls no electricity; her damage comes from firearms, explosives and lock-picking."
+  ],
+  "tech": [
+   "no",
+   "She fires a prototype railgun once to finish Nemesis, but her kit is ordinary firearms, explosives and lock-picks."
+  ],
+  "stealth": [
+   "no",
+   "Jill Valentine fights openly with firearms, explosives and lock-picking; she has no invisibility, camouflage or covert infiltration feat in the Resident Evil series."
+  ],
+  "teleport": [
+   "no",
+   "Jill Valentine travels on foot; she cannot teleport, blink or open portals in the Resident Evil series."
+  ],
+  "healing": [
+   "no",
+   "Jill Valentine has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in the Resident Evil series."
+  ],
+  "giants": [
+   "no",
+   "Jill Valentine is a human-sized woman, below the roughly eight-foot Giant Problems line, and she never grows larger in the Resident Evil series."
+  ],
+  "red": [
+   "no",
+   "Jill Valentine's signature look is a blue S.T.A.R.S. top and beret or a blue tube top; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Jill Valentine is an adult police officer in the Resident Evil series, not a child or teenager."
+  ]
+ },
+ "games:Jim Raynor": {
+  "flight": [
+   "no",
+   "Jim Raynor fights on the ground with a gauss rifle, a revolver and CMC powered combat armor and gets around on foot, on a vulture hovercycle and in the Hyperion; he has no wings, jetpack or flying power of his own in the StarCraft series."
+  ],
+  "magic": [
+   "no",
+   "Jim Raynor's abilities are a gauss rifle, a revolver and CMC powered combat armor; he casts no spells and wields no sorcery or enchanted items in the StarCraft series."
+  ],
+  "psychic": [
+   "no",
+   "Jim Raynor has no telepathy, telekinesis or mind control; his fighting in the StarCraft series is a gauss rifle, a revolver and CMC powered combat armor."
+  ],
+  "aquatic": [
+   "no",
+   "Jim Raynor has no water-breathing or underwater fighting power; he fights on land with a gauss rifle, a revolver and CMC powered combat armor."
+  ],
+  "fire": [
+   "no",
+   "Jim Raynor neither breathes nor conjures fire; his attacks in the StarCraft series are a gauss rifle, a revolver and CMC powered combat armor."
+  ],
+  "ice": [
+   "no",
+   "Jim Raynor has no freezing or cold-based attack; he fights with a gauss rifle, a revolver and CMC powered combat armor."
+  ],
+  "electric": [
+   "no",
+   "Jim Raynor generates and controls no electricity; his damage comes from a gauss rifle, a revolver and CMC powered combat armor."
+  ],
+  "stealth": [
+   "no",
+   "Jim Raynor fights openly with a gauss rifle, a revolver and CMC powered combat armor; he has no invisibility, camouflage or covert infiltration feat in the StarCraft series."
+  ],
+  "teleport": [
+   "no",
+   "Jim Raynor travels on foot, on a vulture hovercycle and in the Hyperion; he cannot teleport, blink or open portals in the StarCraft series."
+  ],
+  "healing": [
+   "no",
+   "Jim Raynor has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the StarCraft series."
+  ],
+  "giants": [
+   "no",
+   "Jim Raynor is a man of ordinary height in armor, below the roughly eight-foot Giant Problems line, and he never grows larger in the StarCraft series."
+  ],
+  "women": [
+   "no",
+   "Jim Raynor is a man, the Terran rebel leader in the StarCraft series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jim Raynor's signature look is blue combat armor; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Jim Raynor is an adult former marshal in the StarCraft series, not a child or teenager."
+  ]
+ },
+ "games:Jin Kazama": {
+  "magic": [
+   "no",
+   "Jin Kazama's abilities are karate and the Devil Gene; he casts no spells and wields no sorcery or enchanted items in the Tekken series."
+  ],
+  "psychic": [
+   "no",
+   "Jin Kazama has no telepathy, telekinesis or mind control; his fighting in the Tekken series is karate and the Devil Gene."
+  ],
+  "aquatic": [
+   "no",
+   "Jin Kazama has no water-breathing or underwater fighting power; he fights on land with karate and the Devil Gene."
+  ],
+  "fire": [
+   "no",
+   "Jin Kazama neither breathes nor conjures fire; his attacks in the Tekken series are karate and the Devil Gene."
+  ],
+  "ice": [
+   "no",
+   "Jin Kazama has no freezing or cold-based attack; he fights with karate and the Devil Gene."
+  ],
+  "electric": [
+   "no",
+   "The \"Electric\" in his Electric Wind God Fist names a frame-perfect karate technique; he does not generate electricity (judgement call)."
+  ],
+  "tech": [
+   "no",
+   "Jin Kazama relies on karate and the Devil Gene rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "stealth": [
+   "no",
+   "Jin Kazama fights openly with karate and the Devil Gene; he has no invisibility, camouflage or covert infiltration feat in the Tekken series."
+  ],
+  "teleport": [
+   "no",
+   "Jin Kazama travels on foot and, in Devil form, on wings; he cannot teleport, blink or open portals in the Tekken series."
+  ],
+  "healing": [
+   "no",
+   "Jin Kazama has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Tekken series."
+  ],
+  "giants": [
+   "no",
+   "Jin Kazama is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Tekken series."
+  ],
+  "women": [
+   "no",
+   "Jin Kazama is a man, the grandson of Heihachi in the Tekken series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "His trademark is a red flame tattoo on black, but his overall look is black and grey, so red does not dominate."
+  ],
+  "kids": [
+   "no",
+   "Jin Kazama is an adult fighter in the Tekken series, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He carries the Devil Gene, which turns him into the winged Devil Jin, so he is not an ordinary mortal."
+  ]
+ },
+ "games:Jin Kazama|Angel Jin": {
+  "magic": [
+   "no",
+   "Jin Kazama's abilities are karate and the Devil Gene; he casts no spells and wields no sorcery or enchanted items in the Tekken series The same holds in the Angel Jin form."
+  ],
+  "psychic": [
+   "no",
+   "Jin Kazama has no telepathy, telekinesis or mind control; his fighting in the Tekken series is karate and the Devil Gene The same holds in the Angel Jin form."
+  ],
+  "aquatic": [
+   "no",
+   "Jin Kazama has no water-breathing or underwater fighting power; he fights on land with karate and the Devil Gene The same holds in the Angel Jin form."
+  ],
+  "fire": [
+   "no",
+   "Jin Kazama neither breathes nor conjures fire; his attacks in the Tekken series are karate and the Devil Gene The same holds in the Angel Jin form."
+  ],
+  "ice": [
+   "no",
+   "Jin Kazama has no freezing or cold-based attack; he fights with karate and the Devil Gene The same holds in the Angel Jin form."
+  ],
+  "electric": [
+   "no",
+   "The \"Electric\" in his Electric Wind God Fist names a frame-perfect karate technique; he does not generate electricity (judgement call) The same holds in the Angel Jin form."
+  ],
+  "tech": [
+   "no",
+   "Jin Kazama relies on karate and the Devil Gene rather than advanced technology, robots, powered armor or inventions The same holds in the Angel Jin form."
+  ],
+  "stealth": [
+   "no",
+   "Jin Kazama fights openly with karate and the Devil Gene; he has no invisibility, camouflage or covert infiltration feat in the Tekken series The same holds in the Angel Jin form."
+  ],
+  "teleport": [
+   "no",
+   "Jin Kazama travels on foot and, in Devil form, on wings; he cannot teleport, blink or open portals in the Tekken series The same holds in the Angel Jin form."
+  ],
+  "healing": [
+   "no",
+   "Jin Kazama has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Tekken series The same holds in the Angel Jin form."
+  ],
+  "giants": [
+   "no",
+   "Jin Kazama is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Tekken series The same holds in the Angel Jin form."
+  ],
+  "women": [
+   "no",
+   "Jin Kazama is a man, the grandson of Heihachi in the Tekken series, so the women challenge does not apply The same holds in the Angel Jin form."
+  ],
+  "red": [
+   "no",
+   "Angel Jin has white feathered wings and a radiant white glow, so the design is white."
+  ],
+  "kids": [
+   "no",
+   "Jin Kazama is an adult fighter in the Tekken series, not a child or teenager The same holds in the Angel Jin form."
+  ],
+  "mortal": [
+   "no",
+   "He carries the Devil Gene, which turns him into the winged Devil Jin, so he is not an ordinary mortal The same holds in the Angel Jin form."
+  ]
+ },
+ "games:Jin Kazama|Devil Jin": {
+  "magic": [
+   "no",
+   "Jin Kazama's abilities are karate and the Devil Gene; he casts no spells and wields no sorcery or enchanted items in the Tekken series The same holds in the Devil Jin form."
+  ],
+  "psychic": [
+   "no",
+   "Jin Kazama has no telepathy, telekinesis or mind control; his fighting in the Tekken series is karate and the Devil Gene The same holds in the Devil Jin form."
+  ],
+  "aquatic": [
+   "no",
+   "Jin Kazama has no water-breathing or underwater fighting power; he fights on land with karate and the Devil Gene The same holds in the Devil Jin form."
+  ],
+  "fire": [
+   "no",
+   "Jin Kazama neither breathes nor conjures fire; his attacks in the Tekken series are karate and the Devil Gene The same holds in the Devil Jin form."
+  ],
+  "ice": [
+   "no",
+   "Jin Kazama has no freezing or cold-based attack; he fights with karate and the Devil Gene The same holds in the Devil Jin form."
+  ],
+  "electric": [
+   "no",
+   "The \"Electric\" in his Electric Wind God Fist names a frame-perfect karate technique; he does not generate electricity (judgement call) The same holds in the Devil Jin form."
+  ],
+  "tech": [
+   "no",
+   "Jin Kazama relies on karate and the Devil Gene rather than advanced technology, robots, powered armor or inventions The same holds in the Devil Jin form."
+  ],
+  "stealth": [
+   "no",
+   "Jin Kazama fights openly with karate and the Devil Gene; he has no invisibility, camouflage or covert infiltration feat in the Tekken series The same holds in the Devil Jin form."
+  ],
+  "teleport": [
+   "no",
+   "Jin Kazama travels on foot and, in Devil form, on wings; he cannot teleport, blink or open portals in the Tekken series The same holds in the Devil Jin form."
+  ],
+  "healing": [
+   "no",
+   "Jin Kazama has no healing factor and cannot heal allies; he shrugs off or recovers from wounds without any healing power in the Tekken series The same holds in the Devil Jin form."
+  ],
+  "giants": [
+   "no",
+   "Jin Kazama is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in the Tekken series The same holds in the Devil Jin form."
+  ],
+  "women": [
+   "no",
+   "Jin Kazama is a man, the grandson of Heihachi in the Tekken series, so the women challenge does not apply The same holds in the Devil Jin form."
+  ],
+  "red": [
+   "no",
+   "Devil Jin is grey-black with black feathered wings and a forehead eye, so the design is black."
+  ],
+  "kids": [
+   "no",
+   "Jin Kazama is an adult fighter in the Tekken series, not a child or teenager The same holds in the Devil Jin form."
+  ],
+  "mortal": [
+   "no",
+   "He carries the Devil Gene, which turns him into the winged Devil Jin, so he is not an ordinary mortal The same holds in the Devil Jin form."
+  ]
+ },
+ "games:Jinx": {
+  "flight": [
+   "no",
+   "Jinx fights on the ground with the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers and gets around on foot; she has no wings, jetpack or flying power of her own in League of Legends and Arcane."
+  ],
+  "magic": [
+   "no",
+   "Jinx's abilities are the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers; she casts no spells and wields no sorcery or enchanted items in League of Legends and Arcane."
+  ],
+  "psychic": [
+   "no",
+   "Jinx has no telepathy, telekinesis or mind control; her fighting in League of Legends and Arcane is the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers."
+  ],
+  "aquatic": [
+   "no",
+   "Jinx has no water-breathing or underwater fighting power; she fights on land with the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers."
+  ],
+  "fire": [
+   "no",
+   "Flame Chompers are explosive snapping traps that root foes; she does not breathe or control fire."
+  ],
+  "ice": [
+   "no",
+   "Jinx has no freezing or cold-based attack; she fights with the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers."
+  ],
+  "electric": [
+   "no",
+   "Zap! is a shock-pistol shot whose damage League of Legends lists as physical; the Zapper counts as a gadget under tech, not as control of electricity."
+  ],
+  "stealth": [
+   "no",
+   "Jinx fights openly with the Pow-Pow minigun, the Fishbones rocket launcher, the Zapper shock pistol and Flame Chompers; she has no invisibility, camouflage or covert infiltration feat in League of Legends and Arcane."
+  ],
+  "teleport": [
+   "no",
+   "Jinx travels on foot; she cannot teleport, blink or open portals in League of Legends and Arcane."
+  ],
+  "healing": [
+   "no",
+   "Jinx has no healing factor and cannot heal allies; she shrugs off or recovers from wounds without any healing power in League of Legends and Arcane."
+  ],
+  "giants": [
+   "no",
+   "Jinx is a human-sized young woman, below the roughly eight-foot Giant Problems line, and she never grows larger in League of Legends and Arcane."
+  ],
+  "red": [
+   "no",
+   "Her braids are blue and her outfit is pink and purple, so her design is not red."
+  ],
+  "kids": [
+   "no",
+   "She is a young adult in League of Legends; her childhood as Powder appears only in Arcane flashback episodes."
+  ]
+ },
+ "games:Joel Miller": {
+  "flight": [
+   "no",
+   "Joel Miller fights on the ground with firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting and gets around on foot and on horseback; he has no wings, jetpack or flying power of his own in The Last of Us."
+  ],
+  "magic": [
+   "no",
+   "Joel Miller's abilities are firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting; he casts no spells and wields no sorcery or enchanted items in The Last of Us."
+  ],
+  "psychic": [
+   "no",
+   "Joel Miller has no telepathy, telekinesis or mind control; his fighting in The Last of Us is firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Joel Miller has no water-breathing or underwater fighting power; he fights on land with firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting."
+  ],
+  "fire": [
+   "no",
+   "He throws crafted Molotov cocktails as an item; he has no power to conjure or control fire."
+  ],
+  "ice": [
+   "no",
+   "Joel Miller has no freezing or cold-based attack; he fights with firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting."
+  ],
+  "electric": [
+   "no",
+   "Joel Miller generates and controls no electricity; his damage comes from firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting."
+  ],
+  "tech": [
+   "no",
+   "Joel Miller relies on firearms, a bow, shivs, Molotovs and brutal hand-to-hand fighting rather than advanced technology, robots, powered armor or inventions."
+  ],
+  "teleport": [
+   "no",
+   "Joel Miller travels on foot and on horseback; he cannot teleport, blink or open portals in The Last of Us."
+  ],
+  "healing": [
+   "no",
+   "He crafts health kits from scavenged supplies; he has no healing power of his own."
+  ],
+  "giants": [
+   "no",
+   "Joel Miller is a man of ordinary height, below the roughly eight-foot Giant Problems line, and he never grows larger in The Last of Us."
+  ],
+  "women": [
+   "no",
+   "Joel Miller is a man, the smuggler from Boston in The Last of Us, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Joel Miller's signature look is a grey shirt and jeans with a backpack; red is not the dominant colour of the design."
+  ],
+  "kids": [
+   "no",
+   "Joel Miller is an adult in his late forties in The Last of Us, not a child or teenager."
   ]
  },
  "games:Johnny Cage": {
