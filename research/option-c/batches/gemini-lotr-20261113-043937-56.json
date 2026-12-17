@@ -46,6 +46,10 @@
         {
           "title": "The Silmarillion / Tolkien Legendarium",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Silmarillion",
+          "kind": "sequel"
         }
       ],
       "mobility": [
@@ -70,6 +74,14 @@
         {
           "url": "https://en.wikipedia.org/wiki/Maia_(Middle-earth)",
           "supports": "Curumo (Saruman) worked with Aulë the smith."
+        },
+        {
+          "url": "https://lotr.fandom.com/wiki/Aul%C3%AB",
+          "supports": "Aulë the Smith, the Vala of crafts and earth who made the Dwarves and the lamps of the Valar."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aul%C3%AB",
+          "supports": "Reference article on Aulë, Angainor and the making of the Dwarves."
         }
       ],
       "campaignTags": [
@@ -93,7 +105,26 @@
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Aulë is the smith of the Valar and one of the Aratar. The cited sources describe his craft and rank but no fights.",
-      "feats": []
+      "feats": [
+        {
+          "claim": "Secretly shapes the Seven Fathers of the Dwarves, then raises his hammer to destroy them when Ilúvatar confronts him, and is spared when Ilúvatar adopts them.",
+          "citation": "The Silmarillion, \"Of Aulë and Yavanna\"",
+          "depiction": "The Silmarillion",
+          "source": 4
+        },
+        {
+          "claim": "Forges the chain Angainor that binds Melkor after the War of the Powers.",
+          "citation": "The Silmarillion, \"Of the Chaining of Melkor\"",
+          "depiction": "The Silmarillion",
+          "source": 4
+        },
+        {
+          "claim": "Makes the two lamps Illuin and Ormal to light Middle-earth before the Sun and Moon.",
+          "citation": "The Silmarillion, \"Of the Beginning of Days\"",
+          "depiction": "The Silmarillion",
+          "source": 5
+        }
+      ]
     },
     {
       "id": "lotr:Azog",

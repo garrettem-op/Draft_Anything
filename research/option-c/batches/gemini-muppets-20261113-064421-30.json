@@ -70,7 +70,22 @@
       "earlierSummary": "Prairie Dawn is an articulate, organized, and creative young Muppet who directs pageants and plays, fighting mostly with words, direction, and organizational oversight rather than direct physical combat.",
       "unknowns": [
         "Combat capabilities outside of theatrical direction are entirely unexplored.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Directed Sesame Street pageants despite cast disasters.",
+          "citation": "Sesame Street (1971-present) (Muppet Wiki: Prairie Dawn)",
+          "depiction": "Sesame Street (1969-present television series)",
+          "source": 1
+        },
+        {
+          "claim": "Accompanied Cookie Monster on piano.",
+          "citation": "Sesame Street (1970s) (Wikipedia: Prairie Dawn)",
+          "depiction": "Sesame Street (1969-present television series)",
+          "source": 0
+        }
       ]
     },
     {
@@ -124,6 +139,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Fraggle_Rock_characters",
           "supports": "Red Fraggle is athletic, competitive and one of the best swimmers in Fraggle Rock."
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Red_Fraggle",
+          "supports": "Muppet Wiki: Red Fraggle: Swam and dove in the Fraggle Rock pond."
         }
       ],
       "researchStatus": "provisional",
@@ -141,7 +160,22 @@
         "Unsupported by cited source (term check, 2/8 key terms found): swimmer: Proficient swimmer who frequently explores underground waters and pools in Fraggle Rock",
         "Unsupported by cited source (term check, 1/6 key terms found): aquatic: Comfortable operating and swimming in aquatic subterranean environments",
         "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Swam and dove in the Fraggle Rock pond.",
+          "citation": "Fraggle Rock (1983-1987) (Muppet Wiki: Red Fraggle)",
+          "depiction": "Fraggle Rock (1983-1987 television series)",
+          "source": 2
+        },
+        {
+          "claim": "Competed in contests against Gobo.",
+          "citation": "Fraggle Rock (1983-1987) (Wikipedia: List of Fraggle Rock characters)",
+          "depiction": "Fraggle Rock (1983-1987 television series)",
+          "source": 1
+        }
       ]
     },
     {
@@ -196,6 +230,10 @@
         {
           "title": "Muppet Productions / The Muppet Christmas Carol / Muppet Treasure Island",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Muppet Christmas Carol (1992)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -220,7 +258,22 @@
       "earlierSummary": "Rizzo the Rat is a street-smart, fast-talking rat who relies on stealth, scavenging, and comedic survivability to get out of trouble.",
       "unknowns": [
         "Actual combat skill in a direct confrontation is minimal.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Co-narrated the story with Gonzo, surviving falls and scrapes as Dickens' sidekick.",
+          "citation": "The Muppet Christmas Carol (1992) (Muppet Wiki: Rizzo the Rat)",
+          "depiction": "The Muppet Christmas Carol (1992)",
+          "source": 1
+        },
+        {
+          "claim": "Brought a tour group of rats aboard the Hispaniola and survived the pirate voyage.",
+          "citation": "Muppet Treasure Island (1996) (Wikipedia: Rizzo the Rat)",
+          "depiction": "Muppet Treasure Island (1996 film)",
+          "source": 0
+        }
       ]
     },
     {
@@ -267,6 +320,10 @@
         {
           "title": "The Muppet Show / Muppet movies",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Muppet Christmas Carol (1992)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -290,7 +347,22 @@
       "earlierSummary": "Robin the Frog is Kermit the Frog's young nephew, possessing a gentle disposition and small size, typically participating in musical performances rather than combat.",
       "unknowns": [
         "No combat feats recorded.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Sang \"Halfway Down the Stairs\", which became a UK chart hit.",
+          "citation": "The Muppet Show, second season (1977) (Muppet Wiki: Robin the Frog)",
+          "depiction": "The Muppet Show (television series)",
+          "source": 1
+        },
+        {
+          "claim": "Played Tiny Tim Cratchit.",
+          "citation": "The Muppet Christmas Carol (1992) (Wikipedia: Robin the Frog)",
+          "depiction": "The Muppet Christmas Carol (1992)",
+          "source": 0
+        }
       ]
     },
     {
@@ -354,7 +426,22 @@
       "earlierSummary": "Roosevelt Franklin is a spirited, articulate young Muppet known for teaching through rhythm, blues, and spoken-word performance.",
       "unknowns": [
         "Appeared primarily in early seasons of Sesame Street with limited modern appearances.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Taught classes at Roosevelt Franklin Elementary School.",
+          "citation": "Sesame Street (1970-1975) (Muppet Wiki: Roosevelt Franklin)",
+          "depiction": "Sesame Street (early seasons television series)",
+          "source": 1
+        },
+        {
+          "claim": "Led songs about counting and letters.",
+          "citation": "Sesame Street (1970s) (Wikipedia: Roosevelt Franklin)",
+          "depiction": "Sesame Street (early seasons television series)",
+          "source": 0
+        }
       ]
     },
     {
@@ -419,7 +506,22 @@
       "earlierSummary": "Rosita is a bilingual, guitar-playing turquoise monster who uses friendliness, expressive communication, and occasional physical assistance to help her friends.",
       "unknowns": [
         "Full extent of monster physical strength is unspecified outside of standard daily tasks.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Became Sesame Street's first bilingual Muppet.",
+          "citation": "Sesame Street (1991-present) (Muppet Wiki: Rosita)",
+          "depiction": "Sesame Street (1993-present television series)",
+          "source": 1
+        },
+        {
+          "claim": "Helped her father, a veteran who uses a wheelchair, in a military families special.",
+          "citation": "Sesame Street (2008) (Wikipedia: Rosita (Sesame Street))",
+          "depiction": "Sesame Street (1993-present television series)",
+          "source": 0
+        }
       ]
     },
     {
@@ -464,6 +566,10 @@
         {
           "title": "The Muppet Show",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Jimmy Dean Show (1963-1966)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -487,7 +593,22 @@
       "earlierSummary": "Rowlf the Dog is a laid-back, piano-playing dog with a dry wit, relying mostly on his musical talent and calm demeanor.",
       "unknowns": [
         "Physical combat capabilities are non-existent outside of comedic sketches.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Was the Muppets' first television star as Jimmy Dean's sidekick.",
+          "citation": "The Jimmy Dean Show (1963-1966) (Muppet Wiki: Rowlf the Dog)",
+          "depiction": "The Jimmy Dean Show (1963-1966)",
+          "source": 1
+        },
+        {
+          "claim": "Played piano and sang with Kermit in \"I Hope That Somethin' Better Comes Along\".",
+          "citation": "The Muppet Movie (1979) (Wikipedia: Rowlf the Dog)",
+          "depiction": "The Muppet Movie (1979 film)",
+          "source": 0
+        }
       ]
     },
     {
@@ -551,7 +672,22 @@
       "earlierSummary": "Sal Minella is a dim-witted chimpanzee who acts as Johnny Fiamma's loyal associate, frequently participating in stunts and physical comedy.",
       "unknowns": [
         "Actual combat competence is overshadowed by comedic incompetence.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Served as Johnny Fiama's loyal sidekick and bodyguard.",
+          "citation": "Muppets Tonight (1996-1998) (Muppet Wiki: Sal Minella)",
+          "depiction": "Muppets Tonight (1996-1998 television series)",
+          "source": 1
+        },
+        {
+          "claim": "Took part in slapstick stunts on the show.",
+          "citation": "Muppets Tonight (1996-1998) (Wikipedia: Muppets Tonight)",
+          "depiction": "Muppets Tonight (1996-1998 television series)",
+          "source": 0
+        }
       ]
     },
     {
@@ -598,6 +734,10 @@
         {
           "title": "The Muppet Show",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Muppets Most Wanted (2014)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -621,7 +761,22 @@
       "earlierSummary": "Sam Eagle is a stern, fiercely patriotic American bald eagle who attempts to uphold high moral standards and dignity, fighting primarily with moralizing speeches and stern disapproval.",
       "unknowns": [
         "Whether his bird wings allow true flight in combat is unverified in standard stage settings.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Policed the show's decency and gave patriotic lectures as its self-appointed censor.",
+          "citation": "The Muppet Show (1976-1981) (Muppet Wiki: Sam Eagle)",
+          "depiction": "The Muppet Show (television series)",
+          "source": 1
+        },
+        {
+          "claim": "Played CIA agent Sam the Eagle alongside Interpol's Jean Pierre Napoleon.",
+          "citation": "Muppets Most Wanted (2014) (Wikipedia: Sam Eagle)",
+          "depiction": "Muppets Most Wanted (2014)",
+          "source": 0
+        }
       ]
     },
     {
@@ -691,7 +846,22 @@
       "earlierSummary": "Scooter is the diligent, clipboard-wielding stage manager of The Muppet Show, relying on organization, communication, and backstage access to manage chaos.",
       "unknowns": [
         "No combat record.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
+      ],
+      "feats": [
+        {
+          "claim": "Ran the show's backstage as stage manager, calling \"Fifteen seconds to curtain\".",
+          "citation": "The Muppet Show (1976-1981) (Muppet Wiki: Scooter)",
+          "depiction": "The Muppet Show (television series)",
+          "source": 1
+        },
+        {
+          "claim": "Worked at Google before rejoining the troupe.",
+          "citation": "The Muppets (2011) (Wikipedia: Scooter (Muppet))",
+          "depiction": "The Muppets (2011 film)",
+          "source": 0
+        }
       ]
     }
   ]

@@ -600,6 +600,10 @@
         {
           "title": "The Silmarillion (Legendarium)",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Silmarillion",
+          "kind": "sequel"
         }
       ],
       "mobility": [
@@ -625,6 +629,14 @@
         {
           "url": "https://tolkiengateway.net/wiki/Osse",
           "supports": "His storms wrecked the ships sent west; in the Second Age he raised the island of Númenor."
+        },
+        {
+          "url": "https://lotr.fandom.com/wiki/Oss%C3%AB",
+          "supports": "Ossë, Maia of the waves, is Ulmo's vassal, teaches the Teleri shipbuilding, and was beguiled by Melkor."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Valar_(Middle-earth)",
+          "supports": "Overview of the Valar and Maiar including Ossë and Uinen."
         }
       ],
       "campaignTags": [
@@ -646,7 +658,20 @@
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Ossë is a Maia of Uinen and a vassal of Ulmo, holding dominion over the seas and storms that wash the shores of Middle-earth. He fights by commanding violent waters, tempests, and waves.",
-      "feats": []
+      "feats": [
+        {
+          "claim": "Is beguiled by Melkor into raising storms and wrecking ships, until Uinen pleads with Ulmo and he returns to the service of the Valar.",
+          "citation": "The Silmarillion, \"Valaquenta\" and \"Of Aulë and Yavanna\"",
+          "depiction": "The Silmarillion",
+          "source": 4
+        },
+        {
+          "claim": "Teaches the Teleri the craft of ships and sails after they settle on the shores of Eldamar.",
+          "citation": "The Silmarillion, \"Of Eldamar and the Princes of the Eldalië\"",
+          "depiction": "The Silmarillion",
+          "source": 4
+        }
+      ]
     },
     {
       "id": "lotr:Peregrin Took",
@@ -911,6 +936,14 @@
         {
           "title": "The Lord of the Rings / Unfinished Tales (Legendarium)",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Lord of the Rings (1954-55)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Hobbit film trilogy (2012-2014)",
+          "kind": "sequel"
         }
       ],
       "mobility": [
@@ -927,6 +960,14 @@
         {
           "url": "https://en.wikipedia.org/wiki/Wizards_in_Middle-earth",
           "supports": "Communes with animals; no notable combat; alerted Gwaihir."
+        },
+        {
+          "url": "https://lotr.fandom.com/wiki/Radagast",
+          "supports": "Radagast the Brown, an Istari who befriends beasts and birds, relays Saruman's summons and gives Gandalf the beast-and-bird spy network."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey",
+          "supports": "Film depiction: draws the Gundabad Wargs and orcs away from the Dwarves on his rabbit-drawn sled."
         }
       ],
       "campaignTags": [
@@ -949,7 +990,20 @@
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Radagast the Brown is one of the Istari (Wizards), sent to Middle-earth to aid against Sauron, though he became deeply absorbed in the study of birds, beasts, and botany. He fights using nature-based magic, animal allies, and herbal lore.",
-      "feats": []
+      "feats": [
+        {
+          "claim": "Brings Gandalf word that the Nine are abroad and that Saruman wants to see him, and agrees to send word through the birds and beasts of Middle-earth.",
+          "citation": "The Fellowship of the Ring, Book II ch. 2 \"The Council of Elrond\"",
+          "depiction": "The Lord of the Rings (1954-55)",
+          "source": 2
+        },
+        {
+          "claim": "Lures a pack of Wargs and their orc riders away from the Dwarves on his rabbit-drawn sled.",
+          "citation": "The Hobbit: An Unexpected Journey (2012)",
+          "depiction": "The Hobbit film trilogy (2012-2014)",
+          "source": 3
+        }
+      ]
     }
   ]
 }

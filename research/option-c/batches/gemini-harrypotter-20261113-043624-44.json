@@ -892,6 +892,10 @@
         {
           "title": "Harry Potter and the Order of the Phoenix (Books/Films)",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "mobility": [
@@ -916,6 +920,10 @@
         {
           "url": "https://potterlex.com/prime_minister",
           "supports": "Fudge arrives through the fireplace via the Floo Network to brief the Muggle Prime Minister."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Cornelius_Fudge",
+          "supports": "Minister of Magic during the first Dark Lord's return."
         }
       ],
       "unknowns": [
@@ -929,7 +937,20 @@
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Cornelius Fudge is the Minister for Magic for most of Harry's school years: a politician whose power is institutional. The cited sources describe no duelling record.",
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Posts Dementors around Hogwarts after Sirius Black's escape.",
+          "citation": "Harry Potter and the Prisoner of Azkaban, ch. 8 \"Flight of the Fat Lady\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 4
+        },
+        {
+          "claim": "Sees Voldemort in the Ministry Atrium, and acknowledges his return.",
+          "citation": "Harry Potter and the Order of the Phoenix, ch. 36 \"The Only One He Ever Feared\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 4
+        }
+      ],
       "campaignTags": [],
       "notableResults": []
     },

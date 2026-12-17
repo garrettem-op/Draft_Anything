@@ -26,7 +26,7 @@ function harness(){
       {id:'commander',coach:true}
     ]}}
   });
-  for(const file of ['data/mcu-profiles.js','data/mcu-celestials-profiles.js','data/mcu-xmen-profiles.js','data/mcu-knull-profiles.js','data/mcu-ghost-rider-profiles.js','data/mcu-top45-profiles.js','data/mcu-black-order-profiles.js','data/toons-profiles.js','data/toons-top45-profiles.js','data/games-profiles.js','data/mixed-top45-profiles.js','data/games-spawn-profiles.js','data/games-catchup-2-profiles.js',
+  for(const file of ['data/mcu-profiles.js','data/mcu-celestials-profiles.js','data/mcu-xmen-profiles.js','data/mcu-knull-profiles.js','data/mcu-ghost-rider-profiles.js','data/mcu-top45-profiles.js','data/mcu-black-order-profiles.js','data/toons-profiles.js','data/toons-top45-profiles.js','data/games-profiles.js','data/mixed-top45-profiles.js','data/games-spawn-profiles.js','data/games-catchup-2-profiles.js','data/muppets-profiles.js','data/pokemon-guides-part1.js',
                      'data/character-abilities.js','data/campaign-eligibility.js','data/campaign.js']){
     vm.runInContext(read(file),ctx,{filename:file});
   }

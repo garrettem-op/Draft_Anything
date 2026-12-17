@@ -33,32 +33,32 @@ const CAMPAIGN_RULE_TACTICS=Object.freeze({
 // Some forms cross from the film incarnation into comic continuity by design.
 const BASE_CAMPAIGN_VARIANTS=Object.freeze({
   'mcu:Thor':[
-    {name:'Rune King Thor',changes:{iq:14,tch:12,clu:9,ldr:7},ratingBonus:3,origin:'Marvel Comics · Rune King Thor'},
-    {name:'King Thor',changes:{str:8,end:9,iq:10,ldr:12},origin:'Marvel Comics · King Thor'}
+    {name:'Rune King Thor',changes:{iq:14,tch:12,clu:9,ldr:7},ratingBonus:3,origin:'Marvel Comics · Rune King Thor',continuity:"Marvel Comics Earth-616, Thor vol. 2 #80-85 (2004): Thor sacrifices an eye at Yggdrasil to learn the runes and ends the Ragnarok cycle"},
+    {name:'King Thor',changes:{str:8,end:9,iq:10,ldr:12},origin:'Marvel Comics · King Thor',continuity:"Marvel Comics Earth-14412, far-future All-Father Thor: Thor: God of Thunder #1-11 and #19-25 (2012-2014) and King Thor #1-4 (2019-2020)"}
   ],
   'mcu:Jean Grey':[
-    {name:'White Phoenix of the Crown',changes:{iq:12,tch:13,ref:12,clu:12},ratingBonus:3.5,origin:'Marvel Comics · White Phoenix'},
-    {name:'Dark Phoenix',changes:{str:10,tch:13,clu:-5,spd:8},origin:'Marvel Comics · Dark Phoenix'}
+    {name:'White Phoenix of the Crown',changes:{iq:12,tch:13,ref:12,clu:12},ratingBonus:3.5,origin:'Marvel Comics · White Phoenix',continuity:"Marvel Comics Earth-616, Jean Grey fully one with the Phoenix Force: New X-Men #154 (2004, Here Comes Tomorrow) and X-Men: Phoenix - Endsong #5 (2005)"},
+    {name:'Dark Phoenix',changes:{str:10,tch:13,clu:-5,spd:8},origin:'Marvel Comics · Dark Phoenix',continuity:"Marvel Comics Earth-616, The Dark Phoenix Saga, Uncanny X-Men #134-137 (1980); the Fox film Dark Phoenix (2019) is outside this pool's research scope"}
   ],
   'mcu:Scarlet Witch':[
-    {name:'House of M Scarlet Witch',changes:{tch:14,iq:12,ref:11,clu:5},ratingBonus:3,origin:'Marvel Comics · House of M'},
-    {name:'Darkhold Scarlet Witch',changes:{tch:11,str:9,clu:-5,iq:8},origin:'Marvel Studios · Multiverse of Madness'}
+    {name:'House of M Scarlet Witch',changes:{tch:14,iq:12,ref:11,clu:5},ratingBonus:3,origin:'Marvel Comics · House of M',continuity:"Marvel Comics Earth-616, House of M #1-8 (2005): Wanda's chaos magic rewrites reality into Earth-58163, then 'No more mutants' (#7)"},
+    {name:'Darkhold Scarlet Witch',changes:{tch:11,str:9,clu:-5,iq:8},origin:'Marvel Studios · Multiverse of Madness',continuity:"Marvel Cinematic Universe, WandaVision (2021) episode 9 post-credits and Doctor Strange in the Multiverse of Madness (2022)"}
   ],
   'mcu:Hulk':[
-    {name:'World Breaker Hulk',changes:{str:13,end:13,siz:8,clu:-8},ratingBonus:2,origin:'Marvel Comics · World Breaker'},
-    {name:'Immortal Hulk',changes:{end:14,str:10,ref:7},origin:'Marvel Comics · Immortal Hulk'}
+    {name:'World Breaker Hulk',changes:{str:13,end:13,siz:8,clu:-8},ratingBonus:2,origin:'Marvel Comics · World Breaker',continuity:"Marvel Comics Earth-616, World War Hulk #1-5 (2007), after Planet Hulk (Incredible Hulk vol. 3 #92-105)"},
+    {name:'Immortal Hulk',changes:{end:14,str:10,ref:7},origin:'Marvel Comics · Immortal Hulk',continuity:"Marvel Comics Earth-616, The Immortal Hulk #0-50 (2018-2021): the Devil Hulk persona returning from death through the Green Door"}
   ],
   'mcu:Iron Man':[
-    {name:'Bleeding Edge Iron Man',changes:{tch:12,ref:10,agi:9,iq:8},origin:'Marvel Comics · Bleeding Edge armor'}
+    {name:'Bleeding Edge Iron Man',changes:{tch:12,ref:10,agi:9,iq:8},origin:'Marvel Comics · Bleeding Edge armor',continuity:"Marvel Comics Earth-616, Bleeding Edge armor (Model 37) stored in Tony's body, introduced in Invincible Iron Man #25 (2010)"}
   ],
   'mcu:Loki':[
-    {name:'God of Stories Loki',changes:{iq:13,tch:12,ref:10,clu:9},ratingBonus:2.5,origin:'Marvel Comics · God of Stories'}
+    {name:'God of Stories Loki',changes:{iq:13,tch:12,ref:10,clu:9},ratingBonus:2.5,origin:'Marvel Comics · God of Stories',continuity:"Marvel Cinematic Universe, Loki season 2 episode 6 'Glorious Purpose' (2023); the title echoes Loki: Agent of Asgard #17 (2015) in Marvel Comics"}
   ],
   'mcu:Doctor Strange':[
-    {name:'Black Priest Doctor Strange',changes:{tch:13,iq:11,ref:8},origin:'Marvel Comics · Black Priests'}
+    {name:'Black Priest Doctor Strange',changes:{tch:13,iq:11,ref:8},origin:'Marvel Comics · Black Priests',continuity:"Marvel Comics Earth-616, New Avengers vol. 3 #29-33 (2015): Strange leads the Black Priests during the Incursions"}
   ],
   'mcu:Captain America':[
-    {name:'Worthy Captain America',changes:{str:12,end:8,tch:10,ldr:7},origin:'Marvel Studios · Avengers: Endgame'}
+    {name:'Worthy Captain America',changes:{str:12,end:8,tch:10,ldr:7},origin:'Marvel Studios · Avengers: Endgame',continuity:"Marvel Cinematic Universe, Avengers: Endgame (2019), Battle of Earth; comics parallel in Thor #390 (1988) and Fear Itself #7 (2011)"}
   ],
   'games:Sonic the Hedgehog':[
     {name:'Super Sonic',changes:{spd:12,agi:10,ref:11,end:10},origin:'Sonic · Chaos Emerald transformation',continuity:'Sega; Sonic the Hedgehog 2 (1992) onward, Sonic games and Archie/IDW comics'}
