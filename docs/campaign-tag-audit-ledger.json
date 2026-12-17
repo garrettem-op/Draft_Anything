@@ -913,11 +913,11 @@
   "totals": {
     "characters": 1313,
     "forms": 300,
-    "abilityGranted": 1546,
-    "abilityMissing": 14210,
-    "traitGranted": 711,
+    "abilityGranted": 1576,
+    "abilityMissing": 14180,
+    "traitGranted": 728,
     "traitRejected": 13,
-    "traitUnreviewed": 4528,
+    "traitUnreviewed": 4511,
     "formTagsPending": 4800
   },
   "byPool": {
@@ -21447,16 +21447,16 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "fire",
+            "electric",
             "teleport",
             "giants"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing"
@@ -22007,7 +22007,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ash_Ketchum",
+            "reason": "An ordinary human boy whose battles are fought by his Pokémon, with no superpower of his own in the anime."
           }
         }
       },
@@ -22110,14 +22112,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Star_Fox_64",
+            "reason": "An ordinary pilot, an anthropomorphic fox with no superpowers, who fights with the Arwing, Landmaster and a blaster."
           }
         }
       },
       "Falco Lombardi": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -22126,7 +22131,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -22145,7 +22149,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Star_Fox_64",
+            "reason": "An ordinary pilot, an anthropomorphic falcon with no superpowers, who fights with his Arwing and blaster."
           }
         }
       },
@@ -22386,13 +22392,17 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Doctor_Eggman",
+            "reason": "His signature look is a red jacket with a black-and-yellow trim and goggles, red since Sonic Adventure (1998)."
           },
           "kids": {
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Doctor_Eggman",
+            "reason": "An ordinary human scientist with a 300 IQ who fights through robots and mechs, with no superhuman powers."
           }
         }
       },
@@ -22462,7 +22472,9 @@
             "reason": "Curated red classification for this universe."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://sonic.fandom.com/wiki/Amy_Rose",
+            "reason": "Sega lists Amy Rose as 12 years old in her official profile across the modern Sonic games."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -22544,6 +22556,7 @@
       "Arbiter": {
         "abilities": {
           "granted": [
+            "tech",
             "stealth"
           ],
           "notGranted": [
@@ -22554,7 +22567,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -22756,7 +22768,9 @@
       },
       "Joel Miller": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -22766,7 +22780,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -22792,7 +22805,9 @@
       },
       "Ellie": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -22802,7 +22817,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -22834,6 +22848,9 @@
         "abilities": {
           "granted": [
             "flight",
+            "fire",
+            "ice",
+            "electric",
             "tech",
             "stealth"
           ],
@@ -22841,9 +22858,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
-            "electric",
             "teleport",
             "healing",
             "giants"
@@ -22907,10 +22921,11 @@
       "Clank": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "tech",
+            "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -22919,8 +22934,7 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -22976,9 +22990,10 @@
       },
       "Crash Bandicoot": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -23039,7 +23054,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Doctor_Neo_Cortex",
+            "reason": "A human mad scientist who avoids physical fights and relies on his ray gun, inventions and mutants (Crash Bandicoot series)."
           }
         }
       },
@@ -23183,7 +23200,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Big_Boss_(Metal_Gear)",
+            "reason": "A human soldier whose edge is CQC, marksmanship and survival training, with no superhuman powers."
           }
         }
       },
@@ -23262,10 +23281,10 @@
       "Ezio Auditore": {
         "abilities": {
           "granted": [
+            "flight",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -23445,19 +23464,19 @@
       "Dovahkiin": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
             "fire",
             "ice",
-            "electric"
+            "electric",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -23481,19 +23500,19 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "fire",
-            "ice"
+            "ice",
+            "giants"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -23516,16 +23535,16 @@
         "abilities": {
           "granted": [
             "psychic",
-            "tech"
+            "fire",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
             "magic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -23549,7 +23568,9 @@
       },
       "Garrus Vakarian": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -23558,7 +23579,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -23577,7 +23597,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian",
+            "reason": "An ordinary turian soldier with no biotics or superhuman powers, whose edge is marksmanship and tech gear."
           }
         }
       },
@@ -23722,7 +23744,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Gordon_Freeman",
+            "reason": "An ordinary human physicist whose protection is the HEV suit and whose weapons are a crowbar, guns and the Gravity Gun."
           }
         }
       },
@@ -23768,6 +23792,7 @@
       "Doomguy": {
         "abilities": {
           "granted": [
+            "fire",
             "tech"
           ],
           "notGranted": [
@@ -23775,7 +23800,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "stealth",
@@ -23803,14 +23827,14 @@
       "Duke Nukem": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "ice"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
             "stealth",
@@ -23831,7 +23855,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Duke_Nukem",
+            "reason": "An ordinary human action hero who relies on guns, explosives and a jetpack, with no superpowers."
           }
         }
       },
@@ -24077,7 +24103,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/List_of_Mega_Man_characters",
+            "reason": "An elderly human scientist who fights through Robot Masters and machines and grovels when defeated."
           }
         }
       },
@@ -24112,7 +24140,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/List_of_Mega_Man_characters",
+            "reason": "An elderly human roboticist who builds Mega Man and his upgrade capsules, with no powers of his own."
           }
         }
       },
@@ -24652,7 +24682,8 @@
         "abilities": {
           "granted": [
             "magic",
-            "electric"
+            "electric",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -24663,7 +24694,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24676,7 +24706,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://squareenix.fandom.com/wiki/Crono",
+            "reason": "Crono is a 17-year-old boy from Truce at the start of Chrono Trigger (1995)."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -24937,16 +24969,16 @@
         "abilities": {
           "granted": [
             "magic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
             "giants"
           ],
           "notGranted": [
             "flight",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
-            "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing"
@@ -25000,7 +25032,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Isabelle_(Animal_Crossing)",
+            "reason": "A shih tzu town secretary with no superpowers, who fights in Smash with everyday tools."
           }
         }
       },
@@ -25141,7 +25175,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://wikiwand.com/en/articles/Jinx_(League_of_Legends)",
+            "reason": "An ordinary human criminal from Zaun whose threat is her homemade guns and explosives, with no superpowers."
           }
         }
       },
@@ -25256,12 +25292,12 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "fire"
           ],
           "notGranted": [
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -25388,7 +25424,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starcraft.fandom.com/wiki/Jim_Raynor",
+            "reason": "An ordinary human former marshal whose edge is powered combat armor, firearms and command, with no psionic powers."
           }
         }
       },
@@ -25503,10 +25541,10 @@
       "Bayonetta": {
         "abilities": {
           "granted": [
+            "flight",
             "magic"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -50551,7 +50589,7 @@
       {
         "name": "Fury Bowser",
         "origin": "Super Mario 3D World + Bowser's Fury",
-        "continuity": "",
+        "continuity": "Super Mario 3D World + Bowser's Fury (2021)",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
@@ -50789,7 +50827,7 @@
       {
         "name": "Mega Charizard X",
         "origin": "Pokémon · Mega Evolution",
-        "continuity": "",
+        "continuity": "Pokémon X and Y (2013) onward, Mega Evolution",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {
@@ -50848,7 +50886,7 @@
       {
         "name": "Mega Charizard Y",
         "origin": "Pokémon · Mega Evolution",
-        "continuity": "",
+        "continuity": "Pokémon X and Y (2013) onward, Mega Evolution",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {

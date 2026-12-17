@@ -119,7 +119,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18262 -> 18260 the same day: verified Apocalypse and the Kuurth form for Giant Problems.
  // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
  // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
- assert.equal(load().summary.needsReview,18257);
+ // 18257 -> 17227 on 2026-12-17: catch-up batch 3 gave all 16 tags of 59 grandfathered Games characters and 17 forms a
+ // reviewed disposition (1,216 cells), replacing their needs-review placeholders.
+ assert.equal(load().summary.needsReview,17227);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

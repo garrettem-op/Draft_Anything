@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 142 |
-| Reviewed form decisions | 410 |
-| Forms with no reviewed decision (follow-up) | 158 |
+| Forms with at least one reviewed decision | 154 |
+| Reviewed form decisions | 516 |
+| Forms with no reviewed decision (follow-up) | 146 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -26,7 +26,6 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | Form | Challenge | Why it is held |
 | --- | --- | --- |
 | dc:Batman → Devastator Batman | giants | Doomsday-virus hybrid; sources give 6’8”, below the eight-foot bar. Needs a scale feat. |
-| games:Bowser → Dreamy Bowser | magic | Dream Stone empowerment; not shown as spellcasting. Needs a ruling on artifact power. |
 | mcu:Wolverine → Hellverine (Logan) | magic | Demonic possession and hellfire; fire is granted, spellcasting is not shown. |
 | mcu:Wolverine → Phoenix Wolverine | flight | Far-future Phoenix host; no specific flight scene cited yet. |
 
@@ -61,13 +60,25 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Superman → Superman Blue | electric | red |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
-| games:Bowser → Fury Bowser | fire, giants | — |
-| games:Bowser → Giga Bowser | giants | — |
+| games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |
+| games:Arthas Menethil → The Lich King | magic, ice, healing | red, kids, mortal |
+| games:Bayonetta → Demon Masquerade Bayonetta | flight, magic | red, kids, mortal |
+| games:Bowser → Dreamy Bowser | flight, magic, fire, electric, teleport, giants | red, kids, mortal |
+| games:Bowser → Dry Bowser | fire | flight, magic, electric, teleport, giants, red, kids, mortal |
+| games:Bowser → Fury Bowser | fire, giants | flight, magic, electric, teleport, red, kids, mortal |
+| games:Bowser → Giga Bowser | giants, flight, magic, fire, electric, teleport | red, kids, mortal |
 | games:Cammy → Killer Bee | — | flight |
-| games:Charizard → Gigantamax Charizard | giants | — |
-| games:Charizard → Mega Charizard X | fire, flight | — |
-| games:Charizard → Mega Charizard Y | fire, flight | — |
+| games:Charizard → Gigantamax Charizard | giants, flight, fire | red, kids, mortal |
+| games:Charizard → Mega Charizard X | fire, flight | red, kids, mortal |
+| games:Charizard → Mega Charizard Y | fire, flight | red, kids, mortal |
+| games:Dante → Devil Trigger Dante | flight, fire, electric, teleport, healing, red | kids, mortal |
+| games:Dante → Sin Devil Trigger Dante | flight, fire, electric, teleport, healing, red | kids, mortal |
+| games:Ganondorf → Demon Dragon Ganondorf | flight, magic, electric, teleport, giants | red, kids, mortal |
+| games:Ganondorf → Demon King Ganondorf | flight, magic, electric, teleport | red, kids, mortal |
+| games:Illidan Stormrage → Metamorphosis Illidan | flight, magic, fire | red, kids, mortal |
 | games:Jax → Revenant Jax | tech | — |
+| games:Jin Kazama → Angel Jin | flight | red, kids, mortal |
+| games:Jin Kazama → Devil Jin | flight | red, kids, mortal |
 | games:Ken Masters → Violent Ken | teleport | — |
 | games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
 | games:Kitana → Revenant Kitana | — | mortal |
@@ -177,7 +188,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (158)
+## Forms with no reviewed decision (146)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -202,13 +213,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | dc:The Flash (Barry Allen) | Black Racer Barry Allen; Future Flash (Barry Allen) |
 | dc:The Flash (Wally West) | Doctor Manhattan-Powered Wally; Mobius Chair Wally West |
 | dc:Wonder Woman | Flashpoint Wonder Woman; Golden Eagle Armor Wonder Woman; Witching Hour Wonder Woman |
-| games:Arthas Menethil | Death Knight Arthas; The Lich King |
-| games:Bayonetta | Demon Masquerade Bayonetta |
-| games:Bowser | Dreamy Bowser; Dry Bowser |
-| games:Dante | Devil Trigger Dante; Sin Devil Trigger Dante |
-| games:Ganondorf | Demon Dragon Ganondorf; Demon King Ganondorf |
-| games:Illidan Stormrage | Metamorphosis Illidan |
-| games:Jin Kazama | Angel Jin; Devil Jin |
 | games:Kirby | Hypernova Kirby; Star Rod Kirby; Ultra Sword Kirby |
 | games:Knuckles | Hyper Knuckles |
 | games:Link | Fierce Deity Link; Wolf Link |
