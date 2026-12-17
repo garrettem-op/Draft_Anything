@@ -80,6 +80,10 @@
  "actionmovies:RoboCop": ["yes", "Fires his holstered Auto-9 machine pistol with computer targeting against Boddicker's gang in RoboCop (1987) (Wikipedia: RoboCop (character)).", "https://en.wikipedia.org/wiki/RoboCop_(character)"],
  "actionmovies:Neytiri": ["no", "Never fires a gun in a fight."],
  "actionmovies:Snake Eyes": ["yes", "Equally skilled with firearms; he fires submachine guns in the Paris chase of The Rise of Cobra (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
- "actionmovies:Storm Shadow": ["no", "Never fires a gun in a fight."]
+ "actionmovies:Storm Shadow": ["no", "Never fires a gun in a fight."],
+ "mcu:Ebony Maw": ["no", "He carries no firearm or blaster; his attacks are telekinetic."],
+ "mcu:Proxima Midnight": ["no", "Her energy bursts come from her spear, not a handheld firearm."],
+ "mcu:Corvus Glaive": ["no", "He fights with his glaive, not a firearm."],
+ "mcu:Cull Obsidian": ["no", "He fights with a hammer, not a firearm."]
 };
 })(typeof window!=='undefined'?window:globalThis);

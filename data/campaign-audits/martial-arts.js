@@ -80,6 +80,10 @@
  "actionmovies:RoboCop": ["no", "Fights without a trained martial art."],
  "actionmovies:Neytiri": ["no", "Fights without a trained martial art."],
  "actionmovies:Snake Eyes": ["yes", "Holds black belts in twelve fighting systems including ninjutsu and uses them against Storm Shadow (Wikipedia: Snake Eyes).", "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"],
- "actionmovies:Storm Shadow": ["yes", "A master of ninjutsu trained by the Arashikage clan, using it in every duel with Snake Eyes (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"]
+ "actionmovies:Storm Shadow": ["yes", "A master of ninjutsu trained by the Arashikage clan, using it in every duel with Snake Eyes (Wikipedia: Storm Shadow).", "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"],
+ "mcu:Ebony Maw": ["no", "Wikipedia calls him \"not a fighter, but a dangerous thinker\"; he wins with telekinesis and words, not a trained fighting style."],
+ "mcu:Proxima Midnight": ["yes", "The MCU Wiki calls her a master combatant, and Marvel.com says she relies on combat training to hold her own; she outfought Black Widow and Okoye hand to hand in Avengers: Infinity War (2018).", "https://marvelcinematicuniverse.fandom.com/wiki/Proxima_Midnight"],
+ "mcu:Corvus Glaive": ["yes", "Wikipedia lists him as an expert hand-to-hand combatant, and he overpowered Captain America in close combat in Avengers: Infinity War (2018).", "https://en.wikipedia.org/wiki/Corvus_Glaive"],
+ "mcu:Cull Obsidian": ["no", "A reckless brute who wins with strength and his hammer, without a trained fighting style."]
 };
 })(typeof window!=='undefined'?window:globalThis);

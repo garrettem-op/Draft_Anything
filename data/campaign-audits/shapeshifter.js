@@ -80,6 +80,10 @@
  "actionmovies:RoboCop": ["no", "Keeps one fixed shape and form."],
  "actionmovies:Neytiri": ["no", "Keeps one fixed shape and form."],
  "actionmovies:Snake Eyes": ["no", "Keeps one fixed shape and form."],
- "actionmovies:Storm Shadow": ["no", "Keeps one fixed shape and form."]
+ "actionmovies:Storm Shadow": ["no", "Keeps one fixed shape and form."],
+ "mcu:Ebony Maw": ["no", "He keeps one fixed body and never takes another shape."],
+ "mcu:Proxima Midnight": ["no", "She keeps one fixed body and never takes another shape."],
+ "mcu:Corvus Glaive": ["no", "He keeps one fixed body and never takes another shape."],
+ "mcu:Cull Obsidian": ["no", "He keeps one fixed body and never takes another shape."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -4213,6 +4213,130 @@ const notes={
    "A mutant whose steel body shrugs off bullets and falls, beyond ordinary human limits."
   ]
  },
+ "mcu:Corvus Glaive": {
+  "flight": [
+   "no",
+   "He runs and leaps; Marvel.com says he keeps up with fast-flying heroes, but he never flies himself."
+  ],
+  "magic": [
+   "no",
+   "His glaive is a weapon of power, but he casts no spells and studies no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He reads and controls no minds; his edge is superhuman senses, speed and glaive skill."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and aboard ships; nothing has him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His attacks are cuts and thrusts of the glaive; he throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His glaive cuts and blocks energy; nothing in his kit freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "His glaive absorbs energy attacks but projects no electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with a single glaive and his own body, never with gadgets, armor tech or machines."
+  ],
+  "teleport": [
+   "no",
+   "His ship's beam carried him from Edinburgh; he has no teleport power of his own."
+  ],
+  "giants": [
+   "no",
+   "He is a lean, man-sized alien, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Corvus Glaive is male, Proxima Midnight's husband in both the comics and the films."
+  ],
+  "red": [
+   "no",
+   "He is a gray-skinned alien in black and dark armor; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown general and husband who leads the Black Order, an adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "He has superhuman strength, speed, stamina and durability, and his glaive makes him immortal (Wikipedia: Corvus Glaive)."
+  ]
+ },
+ "mcu:Cull Obsidian": {
+  "flight": [
+   "no",
+   "He runs and swings his hammer; nothing lifts him off the ground."
+  ],
+  "magic": [
+   "no",
+   "He wins with raw strength, a dense body and a chain hammer; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He reads and controls no minds; he is the Black Order's blunt instrument of strength."
+  ],
+  "aquatic": [
+   "no",
+   "He guarded the Atlantean colony of the Peak, but never fights or breathes under water himself."
+  ],
+  "fire": [
+   "no",
+   "His attacks are hammer blows and blades; he throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His hammer, blades and fists strike by force; nothing in his kit freezes or chills."
+  ],
+  "electric": [
+   "no",
+   "His hammer can deflect energy but he projects no electricity."
+  ],
+  "tech": [
+   "no",
+   "The bladed prosthetic replaces his lost hand as a weapon; it is a replacement limb, not a gadget arsenal, and he fights by strength."
+  ],
+  "stealth": [
+   "no",
+   "A hulking brute who charges openly into New York and Wakanda."
+  ],
+  "teleport": [
+   "no",
+   "Wong's portal moved him against his will; he has no teleport power of his own."
+  ],
+  "healing": [
+   "no",
+   "His defense is dense skin, not regeneration; he lost his hand for good to the portal."
+  ],
+  "giants": [
+   "no",
+   "Comic Vine gives Black Dwarf as 6 ft 6 in and 2,645 lb: huge and heavy, but under the eight-foot giants line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "Cull Obsidian is male, as Black Dwarf in the comics and as Cull in Infinity War."
+  ],
+  "red": [
+   "no",
+   "He is a gray, stone-skinned alien in dark armor; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown warrior who led Thanos's army into Wakanda, an adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "His strength matches the Hulk's and his skin is unbreakable, far beyond human (MCU Wiki; Marvel.com: Black Dwarf)."
+  ]
+ },
  "mcu:Doctor Strange|Damnation Ghost Rider": {
   "aquatic": [
    "no",
@@ -4249,6 +4373,56 @@ const notes={
   "mortal": [
    "no",
    "Bonded to a Spirit of Vengeance Doctor Strange has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Ebony Maw": {
+  "magic": [
+   "no",
+   "His powers are telekinesis and persuasion, not sorcery; he forced Doctor Strange to cast the summoning rather than casting it himself."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land and starship schemer; nothing in the films or comics has him breathe or fight under water."
+  ],
+  "ice": [
+   "no",
+   "His attacks are telekinesis, persuasion and, in the comics, fire; none of them freezes a foe."
+  ],
+  "electric": [
+   "no",
+   "He moves matter and minds; he projects no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "He fights with his mind, not gadgets; flying the Q-Ship is piloting, not a tech power."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself with speeches; Marvel.com calls him the Children's most vocal member, and he never strikes unseen."
+  ],
+  "healing": [
+   "no",
+   "He has no healing factor; Iron Man's hull breach killed him outright in Infinity War."
+  ],
+  "giants": [
+   "no",
+   "He is a slight, man-sized alien, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Ebony Maw is male, referred to as he throughout Infinity War, Endgame and the Infinity comics."
+  ],
+  "red": [
+   "no",
+   "He is a pale gray alien in black robes; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown herald who served Thanos long before Earth, an adult in every film and comic."
+  ],
+  "mortal": [
+   "no",
+   "Telekinesis, levitation and mind control put him far beyond an ordinary human."
   ]
  },
  "mcu:Eson the Searcher": {
@@ -5199,6 +5373,68 @@ const notes={
   "mortal": [
    "no",
    "While the Spirit holds him he has its invulnerable body and hellfire, so the form is not an ordinary human even though base Coulson is."
+  ]
+ },
+ "mcu:Proxima Midnight": {
+  "flight": [
+   "no",
+   "She runs, leaps and throws her spear; she is beamed to her ship by its systems, but never flies under her own power."
+  ],
+  "magic": [
+   "no",
+   "Her spear is a forged weapon and her strength is physical; she casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds and controls none; she wins by combat training and her spear."
+  ],
+  "aquatic": [
+   "no",
+   "She threatened Atlantis from outside but never fights or breathes under water."
+  ],
+  "fire": [
+   "no",
+   "Her spear fires energy bursts, not flame, and its star form entangles foes in energy rather than burning them."
+  ],
+  "ice": [
+   "no",
+   "Nothing in her kit freezes or chills; her spear works by impact, energy and toxins."
+  ],
+  "electric": [
+   "no",
+   "The spear's bursts are energy blasts, never shown as lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "She fights with a single forged spear, not gadgets or machines."
+  ],
+  "stealth": [
+   "no",
+   "She attacks openly at the head of Thanos's forces in Edinburgh and Wakanda."
+  ],
+  "teleport": [
+   "no",
+   "Her ship's beam carried her away from Edinburgh; she has no teleport power of her own."
+  ],
+  "healing": [
+   "no",
+   "She has superhuman durability but no healing factor; she died to Hela and to the thresher."
+  ],
+  "giants": [
+   "no",
+   "She is about the height of a tall woman, far below the eight-foot giants line."
+  ],
+  "red": [
+   "no",
+   "She wears dark armor over gray-blue skin; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "She is a grown warrior married to Corvus Glaive, an adult in every film and comic depiction."
+  ],
+  "mortal": [
+   "no",
+   "The comics give her superhuman strength, speed, endurance and durability (Wikipedia: Proxima Midnight)."
   ]
  },
  "mcu:Red Hulk": {
