@@ -10,9 +10,9 @@ const newly=['dc','lotr','harrypotter'];
 const old=['nba','mcu','toons','muppets','games','pokemon','starwars'];
 const modules=[
   'data/new-pool-core.js',
-  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js',
+  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js','data/pools-invincible.js',
   'data/new-pool-traits.js','data/new-pool-powers.js',
-  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js'
+  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js','data/pool-lore-invincible.js'
 ];
 
 function harness(){
@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1409); // includes all seven new fighters, no name collisions
+  assert.equal(mashup.length,1452); // includes all seven new fighters, no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -242,11 +242,11 @@ test('every roster member is evaluated by all 44 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1409);
+  assert.equal(report.count,1452);
   assert.equal(report.ruleCount,44);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1409,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1452,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });
 
@@ -283,6 +283,44 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
     assert.ok(r.ok.includes(id),id);
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
+});
+
+test('Bullseye is fully audited, live, and keeps thrown weapons and bowless arrows out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/archer.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'archer')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='archer');
+    return {ok,missing:campaignAuditMissing('archer'),live:campaignAuditLive('archer'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','archer')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' archers for a limit of '+r.limit);
+  for(const id of ['mcu:Hawkeye','lotr:Legolas','dc:Green Arrow','games:Link','actionmovies:Neytiri','starwars:Chewbacca'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Yondu','mcu:Bullseye','toons:Sokka','lotr:Aragorn','dc:Batman'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
+
+test('Quick Draw is fully audited, live, and keeps mounted and built-in guns out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/gunslinger.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'gunslinger')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='gunslinger');
+    return {ok,missing:campaignAuditMissing('gunslinger'),live:campaignAuditLive('gunslinger'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','gunslinger')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' gunslingers for a limit of '+r.limit);
+  for(const id of ['starwars:Han Solo','mcu:The Punisher','dc:Deadshot','toons:Yosemite Sam','games:Master Chief','actionmovies:John Wick'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:War Machine','games:Samus Aran','games:Mega Man','dc:Batman','dc:Cyborg'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
 });
 
 test('Dojo Masters is fully audited, live, and keeps untrained brawlers out',()=>{
