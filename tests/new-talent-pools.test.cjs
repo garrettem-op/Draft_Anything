@@ -284,3 +284,22 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
 });
+
+test('Royal Court is fully audited, live, and keeps nicknames and nobility out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/royalty.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'royalty')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='royalty');
+    return {ok,missing:campaignAuditMissing('royalty'),live:campaignAuditLive('royalty'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','royalty')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' royals for a limit of '+r.limit);
+  for(const id of ['mcu:Black Panther','dc:Aquaman','lotr:Aragorn','toons:Simba','starwars:Leia Organa','games:Princess Peach'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Kingpin','mcu:Ghost Rider (Johnny Blaze)','pokemon:Nidoking','starwars:Count Dooku','lotr:Denethor II'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
