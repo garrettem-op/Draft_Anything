@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "c75e8081bce9b2cc9687800bfa5aa03c6fc0464c36dcd820ec46e2ea4aaf7afe",
- "grants": 1576,
+ "indexDigest": "bdd8d90c6368d9b54cf2a500112defed2a0e3cab1d23b031d655bc418d03701a",
+ "grants": 1627,
  "totals": {
-  "owner-ruling": 24,
+  "owner-ruling": 25,
   "corroborated": 10,
-  "credible": 1161,
+  "credible": 1211,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
-  "owner": 24,
+  "owner": 25,
   "review": 348,
-  "automated": 949,
+  "automated": 999,
   "none": 255
  },
  "byPool": {
@@ -107,9 +107,9 @@
    "unsourced": 0
   },
   "actionmovies": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 13,
+   "credible": 63,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 169,
+   "credible": 177,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 73
@@ -127,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 161,
+   "credible": 168,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 14
@@ -135,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 108,
+   "credible": 111,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -151,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 96,
+   "credible": 97,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 15
@@ -159,7 +159,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 75,
+   "credible": 76,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 83,
+   "credible": 90,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 32
@@ -183,13 +183,13 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 101,
+   "credible": 117,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
-   "owner-ruling": 5,
+   "owner-ruling": 6,
    "corroborated": 0,
    "credible": 120,
    "needs-review": 9,
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 76,
+   "credible": 81,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,24 +207,24 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 60,
+   "credible": 62,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 7
   }
  },
  "communityOnly": {
-  "owner-ruling": 23,
+  "owner-ruling": 24,
   "corroborated": 0,
-  "credible": 882,
+  "credible": 925,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 267,
-  "community\t*.fandom.com": 623,
+  "community\ten.wikipedia.org": 309,
+  "community\t*.fandom.com": 625,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -233,7 +233,7 @@
   "official\tprimagames.com": 2,
   "community\ten.uesp.net": 4,
   "dialogue\timsdb.com": 1,
-  "dialogue\tsellingyourscreenplay.com": 1,
+  "dialogue\tsellingyourscreenplay.com": 2,
   "game-data\tpokemondb.net": 224,
   "community\tzeldawiki.wiki": 12,
   "official\td23.com": 7,
@@ -293,7 +293,8 @@
   "editorial\tgamesradar.com": 2,
   "community\tcomicbookrealm.com": 1,
   "editorial\tcbr.com": 3,
-  "community\tmasseffect2.wiki.fextralife.com": 1
+  "community\tmasseffect2.wiki.fextralife.com": 1,
+  "editorial\tfilmsite.org": 6
  },
  "conditions": [
   {
@@ -21928,6 +21929,669 @@
     "community"
    ],
    "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
+  },
+  {
+   "id": "actionmovies:Xerxes",
+   "pool": "actionmovies",
+   "character": "Xerxes",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/300_(film)"
+  },
+  {
+   "id": "actionmovies:Conan",
+   "pool": "actionmovies",
+   "character": "Conan",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Thulsa Doom",
+   "pool": "actionmovies",
+   "character": "Thulsa Doom",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Thulsa Doom",
+   "pool": "actionmovies",
+   "character": "Thulsa Doom",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Valeria",
+   "pool": "actionmovies",
+   "character": "Valeria",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Subotai",
+   "pool": "actionmovies",
+   "character": "Subotai",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Aslan",
+   "pool": "actionmovies",
+   "character": "Aslan",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:Aslan",
+   "pool": "actionmovies",
+   "character": "Aslan",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:White Witch (Jadis)",
+   "pool": "actionmovies",
+   "character": "White Witch (Jadis)",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:White Witch (Jadis)",
+   "pool": "actionmovies",
+   "character": "White Witch (Jadis)",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:Lucy Pevensie",
+   "pool": "actionmovies",
+   "character": "Lucy Pevensie",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:Lucy Pevensie",
+   "pool": "actionmovies",
+   "character": "Lucy Pevensie",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:John Rambo",
+   "pool": "actionmovies",
+   "character": "John Rambo",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/First_Blood"
+  },
+  {
+   "id": "actionmovies:Dutch Schaefer",
+   "pool": "actionmovies",
+   "character": "Dutch Schaefer",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
+  },
+  {
+   "id": "actionmovies:Jungle Hunter Predator",
+   "pool": "actionmovies",
+   "character": "Jungle Hunter Predator",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
+  },
+  {
+   "id": "actionmovies:Jungle Hunter Predator",
+   "pool": "actionmovies",
+   "character": "Jungle Hunter Predator",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
+  },
+  {
+   "id": "actionmovies:Ellen Ripley",
+   "pool": "actionmovies",
+   "character": "Ellen Ripley",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Ellen Ripley",
+   "pool": "actionmovies",
+   "character": "Ellen Ripley",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Xenomorph Queen",
+   "pool": "actionmovies",
+   "character": "Xenomorph Queen",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Bishop",
+   "pool": "actionmovies",
+   "character": "Bishop",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Bishop",
+   "pool": "actionmovies",
+   "character": "Bishop",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:T-800 (Terminator 2)",
+   "pool": "actionmovies",
+   "character": "T-800 (Terminator 2)",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-terminator2.html"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-terminator2.html"
+  },
+  {
+   "id": "actionmovies:Hans Gruber",
+   "pool": "actionmovies",
+   "character": "Hans Gruber",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Die_Hard"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
+  },
+  {
+   "id": "actionmovies:Trinity",
+   "pool": "actionmovies",
+   "character": "Trinity",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trinity_(The_Matrix)"
+  },
+  {
+   "id": "actionmovies:Agent Smith",
+   "pool": "actionmovies",
+   "character": "Agent Smith",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+  },
+  {
+   "id": "actionmovies:Agent Smith",
+   "pool": "actionmovies",
+   "character": "Agent Smith",
+   "tag": "teleport",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://matrix.fandom.com/wiki/Agent"
+  },
+  {
+   "id": "actionmovies:Yu Shu Lien",
+   "pool": "actionmovies",
+   "character": "Yu Shu Lien",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Li Mu Bai",
+   "pool": "actionmovies",
+   "character": "Li Mu Bai",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Jen Yu",
+   "pool": "actionmovies",
+   "character": "Jen Yu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Jen Yu",
+   "pool": "actionmovies",
+   "character": "Jen Yu",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon"
+  },
+  {
+   "id": "actionmovies:Jade Fox",
+   "pool": "actionmovies",
+   "character": "Jade Fox",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon"
+  },
+  {
+   "id": "actionmovies:Lee",
+   "pool": "actionmovies",
+   "character": "Lee",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon"
+  },
+  {
+   "id": "actionmovies:Han",
+   "pool": "actionmovies",
+   "character": "Han",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon"
+  },
+  {
+   "id": "actionmovies:Bryan Mills",
+   "pool": "actionmovies",
+   "character": "Bryan Mills",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taken_(film)"
+  },
+  {
+   "id": "actionmovies:Jason Bourne",
+   "pool": "actionmovies",
+   "character": "Jason Bourne",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "dialogue"
+   ],
+   "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80"
+  },
+  {
+   "id": "actionmovies:The Professor",
+   "pool": "actionmovies",
+   "character": "The Professor",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-bourne.html"
+  },
+  {
+   "id": "actionmovies:Ethan Hunt",
+   "pool": "actionmovies",
+   "character": "Ethan Hunt",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:Ethan Hunt",
+   "pool": "actionmovies",
+   "character": "Ethan Hunt",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:August Walker",
+   "pool": "actionmovies",
+   "character": "August Walker",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:Evelyn Carnahan",
+   "pool": "actionmovies",
+   "character": "Evelyn Carnahan",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Jack Sparrow",
+   "pool": "actionmovies",
+   "character": "Jack Sparrow",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://pirates.fandom.com/wiki/Jack_Sparrow%27s_compass"
   },
   {
    "id": "actionmovies:Connor MacLeod",
