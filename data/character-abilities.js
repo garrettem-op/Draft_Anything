@@ -7320,9 +7320,573 @@ const CHARACTER_ABILITY_RECORDS_INVINCIBLE = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_ANIME_2A = {
+  "anime:Vegeta": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Gohan": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Gohan",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Cell": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki at the Cell Games and in every fight of the Cell saga (Dragon Ball Wiki: Cell).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates lost limbs and half his body thanks to Piccolo's Namekian cells (Dragon Ball Wiki: Cell, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Majin Buu": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Regenerates from almost any damage and healed Mr. Satan and Bee after they were shot (Buu saga; Wikipedia: Majin Buu).",
+      "source": "https://en.wikipedia.org/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Beerus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers in his battles with Goku and Champa (Dragon Ball Wiki: Beerus, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Beerus",
+      "continuity": "Toyotarou and Akira Toriyama canon: Dragon Ball Super (manga and anime) from Battle of Gods on, and the Super films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Broly": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in his battle with Vegeta, Goku and Gogeta across the Arctic (Dragon Ball Super: Broly, 2018).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly",
+      "continuity": "Dragon Ball Super: Broly (2018) and its Super manga adaptation, plus Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Jiren": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).",
+      "source": "https://dragonball.fandom.com/wiki/Jiren",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Future Trunks": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).",
+      "source": "https://dragonball.fandom.com/wiki/Future_Trunks",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).",
+      "source": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Goku Black": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight with Trunks, Goku and Vegeta (Dragon Ball Wiki: Goku Black).",
+      "source": "https://dragonball.fandom.com/wiki/Goku_Black",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Android 18": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight from the Android saga to the Tournament of Power (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "A human-based cyborg built by Dr. Gero with an infinite energy reactor inside her body (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Krillin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Saiyan saga on, across Namek and in the Tournament of Power (Dragon Ball Wiki: Krillin).",
+      "source": "https://dragonball.fandom.com/wiki/Krillin",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ]
+};
+/* Star Wars 16-tag catch-up (2026-12-17): grants the review found sourced but missing. */
+const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
+  "starwars:Ahsoka Tano": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In The Mandalorian 'Chapter 13: The Jedi' she fades into the mist outside Calodan's walls and takes down the Magistrate's hostiles from cover before her open assault.",
+      "source": "https://starwars.fandom.com/wiki/Chapter_13:_The_Jedi",
+      "continuity": "Star Wars: The Clone Wars, Rebels, The Mandalorian and Ahsoka",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Anakin Skywalker": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "Anakin built C-3PO and his own podracer from scrap as a boy on Tatooine (The Phantom Menace), and Wookieepedia records his mechanical aptitude throughout the Clone Wars.",
+      "source": "https://starwars.fandom.com/wiki/Anakin_Skywalker",
+      "continuity": "Star Wars: The Phantom Menace, Attack of the Clones, Revenge of the Sith and The Clone Wars",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Ezra Bridger": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In Rebels 'Breaking Ranks' Ezra goes undercover as a cadet in the Imperial academy on Lothal to steal a decoder, hiding his identity among the Imperials.",
+      "source": "https://starwars.fandom.com/wiki/Breaking_Ranks",
+      "continuity": "Star Wars: Star Wars Rebels (2014-2018) and Ahsoka (2023)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "In Rebels 'A World Between Worlds' he reaches through a portal in the World Between Worlds and pulls Ahsoka out of her duel on Malachor, saving her.",
+      "source": "https://starwars.fandom.com/wiki/A_World_Between_Worlds",
+      "continuity": "Star Wars: Star Wars Rebels (2014-2018) and Ahsoka (2023)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Luke Skywalker": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In A New Hope he and Han Solo put on stormtrooper armor to move through the Death Star unchallenged and reach Leia's cell in detention block AA-23.",
+      "source": "https://starwars.fandom.com/wiki/Luke_Skywalker",
+      "continuity": "Star Wars: the original and sequel trilogies and The Mandalorian",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Obi-Wan Kenobi": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In A New Hope he slips alone through the Death Star to shut down the tractor beam, using the Force to distract the guards so they never see him.",
+      "source": "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi",
+      "continuity": "Star Wars: the prequel and original trilogies, The Clone Wars and Obi-Wan Kenobi (2022)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Bossk": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Bossk owns and flies the Hound's Tooth, his own starship, in his bounty-hunting career (Wookieepedia: Bossk; Hound's Tooth).",
+      "source": "https://starwars.fandom.com/wiki/Bossk",
+      "continuity": "Star Wars: The Empire Strikes Back and The Clone Wars",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Wookieepedia's Trandoshan article quotes an ISB file on Bossk: he had his arm torn off and 'has since regenerated that arm', a reptilian regrowth no human has.",
+      "source": "https://starwars.fandom.com/wiki/Trandoshan",
+      "continuity": "Star Wars: The Empire Strikes Back and The Clone Wars",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Cad Bane": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "His gauntlets carry flamethrowers: he tries to burn Fennec Shand on Bora Vio (The Bad Batch 'Bounty Lost') and scares off Boba's rancor with flame (The Book of Boba Fett 'Chapter 7').",
+      "source": "https://starwars.fandom.com/wiki/Cad_Bane",
+      "continuity": "Star Wars: The Clone Wars, The Bad Batch and The Book of Boba Fett",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Cobb Vanth": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "In 'Chapter 9: The Marshal' he uses the jetpack on Boba Fett's old armor: he and Din Djarin fly up to fire on the krayt dragon, and he blows up a Mining Collective transport.",
+      "source": "https://starwars.fandom.com/wiki/Cobb_Vanth",
+      "continuity": "Star Wars: The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "He fights in Boba Fett's old Mandalorian armor with its jetpack and missile, using it against the Mining Collective and the krayt dragon ('Chapter 9: The Marshal').",
+      "source": "https://starwars.fandom.com/wiki/Cobb_Vanth",
+      "continuity": "Star Wars: The Mandalorian 'Chapter 9: The Marshal' and The Book of Boba Fett",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Moff Gideon": [
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "In 'Chapter 24: The Return' he fights in beskar Dark Trooper armor that deflects Din's blaster bolts and lets him hurl Din and Bo-Katan aside.",
+      "source": "https://starwars.fandom.com/wiki/Chapter_24:_The_Return",
+      "continuity": "Star Wars: The Mandalorian (2019-2023)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Jabba the Hutt": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Jabba is an enormous Hutt filling his throne dais; Wookieepedia's Legends article notes the fifteen-foot-long, one-ton body built to play him in Return of the Jedi.",
+      "source": "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure/Legends",
+      "continuity": "Star Wars: Return of the Jedi and The Book of Boba Fett",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Admiral Holdo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Alone on the Raddus in The Last Jedi she 'had complete control over the massive vessel from her station' and brings it about into the Holdo maneuver ram.",
+      "source": "https://starwars.fandom.com/wiki/Amilyn_Holdo",
+      "continuity": "Star Wars: The Last Jedi (2017)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Finn": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In The Last Jedi he and Rose sneak aboard the Supremacy in First Order uniforms to find the tracker, slipping into the ship unnoticed.",
+      "source": "https://starwars.fandom.com/wiki/Finn",
+      "continuity": "Star Wars: the sequel trilogy (2015-2019)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Han Solo": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In A New Hope he and Luke wear stormtrooper armor to move through the Death Star undetected, escorting Chewbacca as a fake prisoner to the detention block.",
+      "source": "https://starwars.fandom.com/wiki/Han_Solo",
+      "continuity": "Star Wars: the original trilogy, Solo and The Force Awakens",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Lando Calrissian": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In Return of the Jedi he infiltrates Jabba's palace disguised as the skiff guard Tamtel Skreej, waiting undercover to help rescue Han.",
+      "source": "https://starwars.fandom.com/wiki/Lando_Calrissian",
+      "continuity": "Star Wars: the original trilogy, Solo and The Rise of Skywalker",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Migs Mayfeld": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In 'Chapter 15: The Believer' he and Din Djarin disguise themselves as juggernaut pilots and drive into the Imperial refinery on Morak unchallenged.",
+      "source": "https://starwars.fandom.com/wiki/Migs_Mayfeld",
+      "continuity": "Star Wars: The Mandalorian seasons 1-2",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Padmé Amidala": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In The Phantom Menace she poses as the handmaiden Padmé while her decoy Sabé plays the queen, hiding her identity from the Trade Federation and the Jedi.",
+      "source": "https://starwars.fandom.com/wiki/Padm%C3%A9_Amidala",
+      "continuity": "Star Wars: the prequel trilogy and The Clone Wars",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Rose Tico": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In The Last Jedi she and Finn sneak aboard the Supremacy disguised in First Order uniforms to disable the hyperspace tracker.",
+      "source": "https://starwars.fandom.com/wiki/Rose_Tico",
+      "continuity": "Star Wars: The Last Jedi and The Rise of Skywalker",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Enfys Nest": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "Her electroripper staff runs a current of energy through a coil to shred metal (Wookieepedia: Enfys Nest, Equipment), an electrically powered weapon.",
+      "source": "https://starwars.fandom.com/wiki/Enfys_Nest",
+      "continuity": "Star Wars: Solo (2018)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Kuiil": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He rebuilt and reprogrammed the wrecked IG-11 'despite little remaining of the neural harness' (Wookieepedia: Kuiil; 'Chapter 7: The Reckoning'), an inventor's feat.",
+      "source": "https://starwars.fandom.com/wiki/Kuiil",
+      "continuity": "Star Wars: The Mandalorian season 1",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ],
+  "starwars:Wampa": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Wampas stand 2.5 to 3 meters tall (Wookieepedia: Wampa, Biology and appearance), above the eight-foot line; Luke hangs upside down in its Hoth cave.",
+      "source": "https://starwars.fandom.com/wiki/Wampa",
+      "continuity": "Star Wars: The Empire Strikes Back (1980)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-starwars-tags"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -8326,24 +8890,24 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mew": ["flight", "natural-flight", "psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
   }),
   starwars: Object.freeze({
-    "Luke Skywalker": ["flight", "pilot", "psychic", "telekinesis", "mind-control"],
+    "Luke Skywalker": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "stealth", "infiltration"],
     "Yoda": ["psychic", "telekinesis"],
-    "Obi-Wan Kenobi": ["flight", "pilot", "psychic", "mind-control"],
-    "Anakin Skywalker": ["flight", "pilot", "psychic", "telekinesis"],
+    "Obi-Wan Kenobi": ["flight", "pilot", "psychic", "mind-control", "stealth", "infiltration"],
+    "Anakin Skywalker": ["flight", "pilot", "psychic", "telekinesis", "tech", "inventor"],
     "Mace Windu": ["psychic", "telekinesis", "mind-control"],
     "Qui-Gon Jinn": ["psychic", "mind-control"],
-    "Ahsoka Tano": ["flight", "pilot", "psychic", "telepathy", "telekinesis"],
+    "Ahsoka Tano": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "stealth", "infiltration"],
     "Plo Koon": ["flight", "pilot", "psychic", "telekinesis"],
     "Kit Fisto": ["psychic", "telekinesis", "aquatic", "water-breathing", "swimmer"],
     "Aayla Secura": ["psychic", "telekinesis"],
     "Kanan Jarrus": ["flight", "pilot", "psychic", "telekinesis", "mind-control"],
-    "Ezra Bridger": ["flight", "pilot", "psychic", "telepathy", "telekinesis"],
+    "Ezra Bridger": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "stealth", "infiltration", "teleport", "portals"],
     "Cal Kestis": ["psychic", "telekinesis", "mind-control"],
     "Grogu": ["psychic", "telekinesis", "healing", "heals-others"],
     "Rey": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control", "healing", "heals-others"],
     "Kylo Ren": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "healing", "heals-others"],
     "Leia Organa": ["flight", "natural-flight", "psychic", "telekinesis", "stealth", "infiltration"],
-    "Padmé Amidala": [],
+    "Padmé Amidala": ["stealth", "infiltration"],
     "Darth Vader": ["flight", "pilot", "psychic", "telekinesis", "tech", "cyborg"],
     "Emperor Palpatine": ["psychic", "telekinesis", "electric", "electric-control"],
     "Darth Maul": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "tech", "cyborg"],
@@ -8354,9 +8918,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Grand Inquisitor": ["flight", "pilot", "psychic", "telekinesis", "mind-control"],
     "Reva": ["psychic", "telepathy", "telekinesis"],
     "Supreme Leader Snoke": ["psychic", "telepathy", "telekinesis", "electric", "electric-control"],
-    "Han Solo": ["flight", "pilot"],
+    "Han Solo": ["flight", "pilot", "stealth", "infiltration"],
     "Chewbacca": ["flight", "pilot"],
-    "Lando Calrissian": ["flight", "pilot"],
+    "Lando Calrissian": ["flight", "pilot", "stealth", "infiltration"],
     "Wedge Antilles": ["flight", "pilot"],
     "Nien Nunb": ["flight", "pilot"],
     "Admiral Ackbar": ["aquatic", "water-breathing", "swimmer"],
@@ -8373,9 +8937,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Zeb Orrelios": [],
     "Chopper": ["tech", "robot-or-ai"],
     "Poe Dameron": ["flight", "pilot"],
-    "Finn": [],
-    "Rose Tico": [],
-    "Admiral Holdo": [],
+    "Finn": ["stealth", "infiltration"],
+    "Rose Tico": ["stealth", "infiltration"],
+    "Admiral Holdo": ["flight", "pilot"],
     "Maz Kanata": [],
     "R2-D2": ["flight", "powered-flight", "tech", "robot-or-ai"],
     "C-3PO": ["tech", "robot-or-ai"],
@@ -8387,7 +8951,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Grand Moff Tarkin": [],
     "Grand Admiral Thrawn": [],
     "Director Krennic": [],
-    "Moff Gideon": ["flight", "pilot"],
+    "Moff Gideon": ["flight", "pilot", "tech", "powered-armor"],
     "Stormtrooper": [],
     "Death Trooper": ["tech", "powered-armor"],
     "Captain Phasma": [],
@@ -8396,17 +8960,17 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Jango Fett": ["flight", "powered-flight", "pilot", "fire", "fire-weapon", "tech", "gadgets"],
     "The Mandalorian": ["flight", "powered-flight", "pilot", "fire", "fire-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Bo-Katan Kryze": ["flight", "powered-flight", "tech", "gadgets"],
-    "Cad Bane": ["flight", "powered-flight", "pilot", "tech", "gadgets", "stealth", "infiltration"],
+    "Cad Bane": ["flight", "powered-flight", "pilot", "fire", "fire-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Fennec Shand": ["stealth", "infiltration"],
     "Aurra Sing": [],
-    "Bossk": [],
+    "Bossk": ["flight", "pilot", "healing", "self-regeneration"],
     "IG-88": ["tech", "robot-or-ai"],
     "Greedo": [],
     "Cara Dune": [],
-    "Cobb Vanth": [],
+    "Cobb Vanth": ["flight", "powered-flight", "tech", "powered-armor"],
     "Greef Karga": [],
-    "Kuiil": [],
-    "Migs Mayfeld": [],
+    "Kuiil": ["tech", "inventor"],
+    "Migs Mayfeld": ["stealth", "infiltration"],
     "Captain Rex": ["tech", "gadgets"],
     "Commander Cody": [],
     "Hunter": [],
@@ -8417,10 +8981,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Qi'ra": [],
     "Tobias Beckett": [],
     "Dryden Vos": [],
-    "Enfys Nest": ["flight", "mount"],
-    "Jabba the Hutt": [],
+    "Enfys Nest": ["flight", "mount", "electric", "electric-weapon"],
+    "Jabba the Hutt": ["giants", "giant-sized"],
     "Rancor": ["giants", "giant-sized"],
-    "Wampa": [],
+    "Wampa": ["giants", "giant-sized"],
     "Wicket": [],
     "Jar Jar Binks": ["aquatic", "water-breathing", "swimmer"],
     "Watto": ["flight", "natural-flight"],
@@ -8780,6 +9344,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
     "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
+    "Vegeta": ["flight", "natural-flight", "stealth", "infiltration"],
+    "Gohan": ["flight", "natural-flight"],
+    "Cell": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Majin Buu": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others"],
+    "Beerus": ["flight", "natural-flight"],
+    "Broly": ["flight", "natural-flight"],
+    "Jiren": ["flight", "natural-flight"],
+    "Future Trunks": ["flight", "natural-flight", "tech", "gadgets"],
+    "Goku Black": ["flight", "natural-flight"],
+    "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
+    "Krillin": ["flight", "natural-flight"],
+    "Master Roshi": [],
   }),
   invincible: Object.freeze({
     "Invincible": ["flight", "natural-flight"],

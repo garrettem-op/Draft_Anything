@@ -51,7 +51,11 @@ const CAMPAIGN_EXTRA = [
   {name:'Royal Court',rule:'royalty',criteria:{auditedTag:'royalty'},blurb:'Every pick must hold a royal title by birth, marriage or reign: king, queen, prince, princess, emperor and the like.',rival:'The Crown'},
   {name:'Graveyard Shift',rule:'undead',criteria:{auditedTag:'undead'},blurb:'Every pick must be undead, a ghost or a spirit of the dead: vampires, zombies, wraiths and liches included. Coming back to life does not count.',rival:'The Restless'},
   {name:'Earthshakers',rule:'earth',criteria:{auditedTag:'earth'},blurb:'Every pick must control earth, stone or sand, or have a body of rock.',rival:'The Landslide'},
-  {name:'Animal Instincts',rule:'animal',criteria:{auditedTag:'animal'},blurb:'Every pick must be an animal or creature, an animal hybrid, or able to turn into an animal.',rival:'The Pack'}
+  {name:'Animal Instincts',rule:'animal',criteria:{auditedTag:'animal'},blurb:'Every pick must be an animal or creature, an animal hybrid, or able to turn into an animal.',rival:'The Pack'},
+  // Color Wheel (owner request 2026-12-17). Each side drafts only its own main color
+  // (data/character-colors.js, "Primary Color"). Seeing Red stays a separate challenge. Keep this entry last:
+  // saved stage orders and the rotation history refer to challenges by position.
+  {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'}
 ];
 // Challenge data is the sole source of accepted tags and numeric constraints.
 // Broad tags remain accepted while Claude adds granular ability sub-tags.
@@ -433,7 +437,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 function loadCampaign(){
   const saved=lsGet('da.campaign.v1',{}),v={...campaignDefault(),...saved};
   if(!SPORTS[v.sport]||!Number.isInteger(v.step)||v.step<0||v.step>10||!Array.isArray(v.history)){return campaignDefault();}
@@ -448,6 +452,7 @@ function loadCampaign(){
   if(!v.attempts||typeof v.attempts!=='object')v.attempts={};
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
+  v.godCap=v.godCap!==false;
   v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignRecoverHistory(v);
@@ -461,7 +466,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -526,6 +531,7 @@ function campaignReservedIds(v=S.campaign){
 }
 function campaignPlayerPickBlocked(c,v=S.campaign,rule=campaignStage().rule){
   if(v.rotatingBoard&&v.board?.step===v.step&&!v.board.ids.includes(c.id))return 'Not on this draft board.';
+  if(campaignGodCapBlocks(c,v))return 'God-tier limit: '+DA_TIER_FILTER.GOD_CAP+' per lineup.';
   return campaignHistoryReason(c,rule,'player',v)|| (campaignReservedIds(v).has(c.id)?'Drafted by CPU':'');
 }
 // Identity/color/age classifications remain their own legacy trait source.
@@ -654,7 +660,57 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
     if(rec[0]==='no')return fail('Reviewed: '+rec[1],'reviewed-audit');
     return {allowed:true,reason:'Audited: '+rec[1],source:'campaign-audit'};
   }
+  if(criteria.colorWheel)return campaignColorCheck(c,null,side,v);
   return {allowed:true,reason:'Verified against the Campaign criteria.',source:'campaign-eligibility'};
+}
+// ----- Color Wheel -----
+// The wheel only holds colors with at least twice a full lineup in this campaign's pool (power tiers
+// applied), so both sides can always fill a roster. The landing spot is seeded from the stage, so a
+// reload or retry never rerolls it; the player's spin only reveals it. The CPU gets a different color.
+const CAMPAIGN_WHEEL_COLORS=Object.freeze(['red','orange','yellow','green','blue','purple','pink','brown','black','white','gray']);
+const CAMPAIGN_WHEEL_HEX=Object.freeze({red:'#d93a35',orange:'#f08a24',yellow:'#f4d03f',green:'#3fa34d',blue:'#2f6fdb',purple:'#8146c2',pink:'#ef7fb5',brown:'#8b5a2b',black:'#222327',white:'#f4f4f0',gray:'#8d9096'});
+function campaignColorRecords(){
+  return (typeof window!=='undefined'&&window.DA_CHARACTER_COLORS)||globalThis.DA_CHARACTER_COLORS||{};
+}
+// A form keeps its base identity's color unless it has its own record ('pool:Name|Form').
+function campaignCharacterColor(c,form=null){
+  if(!c?.pool||!c?.n)return null;
+  const all=campaignColorRecords(),base=c.pool+':'+c.n;
+  const rec=(form&&all[base+'|'+form])||all[base];
+  return Array.isArray(rec)?rec[0]:null;
+}
+const campaignWheelMemo=new Map();
+function campaignWheelColors(v=S.campaign){
+  const sport=v?.sport||'basketball',list=campaignTierPool(typeof getCands==='function'?getCands('mashup'):[],v);
+  const need=2*campaignLimit(sport,'color-wheel'),key=sport+'|'+String(v?.tiers||'all')+'|'+list.length;
+  if(campaignWheelMemo.has(key))return campaignWheelMemo.get(key);
+  const counts=Object.fromEntries(CAMPAIGN_WHEEL_COLORS.map(x=>[x,0]));
+  for(const c of list){const color=campaignCharacterColor(c);if(Object.hasOwn(counts,color))counts[color]++;}
+  const out=Object.freeze(CAMPAIGN_WHEEL_COLORS.filter(x=>counts[x]>=need));
+  campaignWheelMemo.set(key,out);
+  return out;
+}
+function campaignWheelHash(text){
+  let h=2166136261;
+  for(let i=0;i<text.length;i++){h^=text.charCodeAt(i);h=Math.imul(h,16777619);}
+  return h>>>0;
+}
+// {player,cpu,colors} for the current stage, or null when fewer than two colors can fill a lineup.
+function campaignColorWheel(v=S.campaign,step=v?.step||0){
+  const colors=campaignWheelColors(v);
+  if(colors.length<2)return null;
+  const seed=String(v?.seed||'legacy-campaign')+'|'+(v?.sport||'basketball')+'|'+step+'|'+(v?.stageOrder?.[step]??step)+'|color-wheel';
+  const a=campaignWheelHash(seed),b=campaignWheelHash(seed+'|cpu');
+  const player=colors[a%colors.length],rest=colors.filter(x=>x!==player);
+  return {player,cpu:rest[b%rest.length],colors};
+}
+function campaignWheelSpun(v=S.campaign){return v?.colorWheel?.step===v?.step;}
+function campaignColorCheck(c,form,side,v){
+  const wheel=campaignColorWheel(v),want=wheel&&(side==='cpu'?wheel.cpu:wheel.player);
+  if(!want)return {allowed:false,reason:'This pool does not have two colors with enough characters for a Color Wheel round.',source:'color-wheel'};
+  const color=campaignCharacterColor(c,form);
+  if(color===want)return {allowed:true,reason:'Main color is '+color+', matching the wheel.',source:'color-wheel'};
+  return {allowed:false,reason:color?'Main color is '+color+'; '+(side==='cpu'?'the CPU':'your')+' color is '+want+'.':'No main color is recorded for this character.',source:'color-wheel'};
 }
 function campaignMatchesCriteria(c,criteria,rule){
   return campaignCriteriaResult(c,criteria,rule).allowed;
@@ -708,6 +764,8 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
       ?{allowed:true,reason:active.n+' qualifies in this form. Audited: '+rec[1],source:'campaign-audit'}
       :{allowed:false,reason:active.n+' does not qualify in this form. Reviewed: '+rec[1],source:'reviewed-audit'};
   }
+  // Color Wheel reads the form's own color record when its look changes.
+  if(criteria?.colorWheel)return campaignColorCheck(base,active.n,side,v);
   // Numerical challenges read the transformed attributes.
   if(criteria?.stats)return campaignEligibilityResult(active,rule,pos,side,v);
   const formKey=base.pool+':'+base.n+'|'+active.n;
@@ -735,12 +793,22 @@ function campaignActivePickResult(c,rule,pos,side,v,active){
 // roll uses. It looks only at the published odds, never at the outcome of a particular roll.
 function campaignFormQualifyChance(c,rule,pos,side,v){
   if(!c||pos?.coach||typeof variantOdds!=='function')return 0;
-  return variantOdds(c).reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  const odds=variantOdds(c);
+  if(!odds.length)return 0;
+  const landed=odds.reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  // A single-form surge can fizzle and leave the base in play (variantSurgeSuccessChance).
+  const success=typeof variantSurgeSuccessChance==='function'?variantSurgeSuccessChance(c,odds)/100:1;
+  if(success>=1)return landed;
+  const baseAllowed=campaignFormEligibility(c,c,rule,pos,side,v).allowed?1:0;
+  return success*landed+(1-success)*baseAllowed;
 }
 // The CPU rolls exactly like the player: one weighted, seeded roll per character per lineup.
 function campaignCpuSurgeSeed(v,index=0){return campaignStageSeed(v)+':cpu:'+index;}
 function campaignCpuRoll(c,pos,v,index=0){
-  const roll={sport:v.sport,roster:{[pos.id]:c},surge:null,status:'draft'};
+  // The rest of the CPU's lineup rides along so the God-tier limit can keep God-tier forms out of a full roll.
+  const lineup=index===0&&v?.godCap!==false&&v?.snake?.step===v?.step&&typeof campaignHydrateOpponent==='function'?campaignHydrateOpponent({roster:v.snake.cpu||{}}):{};
+  for(const [slot,x] of Object.entries(lineup))if(!x||x.id===c.id)delete lineup[slot];
+  const roll={sport:v.sport,roster:{...lineup,[pos.id]:c},surge:null,status:'draft'};
   useVariantSurge(roll,c.id,campaignCpuSurgeSeed(v,index));
   return variantRoster(roll)[pos.id]||c;
 }
@@ -973,6 +1041,19 @@ function campaignSetTiers(v,tiers){
   v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
   return true;
 }
+// God-tier limit (data/power-tier-filter.js): at most 2 God-tier characters in the player's lineup and in the CPU's,
+// counted as fielded (a surged form counts by its own tier). On by default; locked with the other campaign rules.
+function campaignGodCapBlocks(c,v=S.campaign,slot=v?.selected){
+  if(!c||v?.godCap===false||typeof DA_TIER_FILTER==='undefined')return false;
+  const lineup=typeof campaignVariantRoster==='function'?campaignVariantRoster(v):v.roster;
+  return DA_TIER_FILTER.capBlocks(c,lineup,slot,true);
+}
+function campaignSetGodCap(v,on){
+  if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
+  v.godCap=!!on;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
+  return true;
+}
 function campaignSetSingleUse(v,on){
   if(!campaignSettingsOpen(v))return false;
   v.singleUse=!!on;
@@ -1046,20 +1127,48 @@ function campaignSurgeSlots(v){
 }
 // One mystery-surge dialog for every roster-based mode. Only editability and lock scope differ.
 function renderBoardSurgeDialog({reveal,base,scope,closeAct,confirmAct,editAct,busy=false}){
+  if(reveal?.fizzled){
+    return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge fizzled"><h3>Surge fizzled!</h3><p>${esc(reveal.base)} could not reach their other form and stays as they are.</p><p class="note">The surge is spent for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
+  }
   if(reveal){
     const original=reveal.id?candById('mashup',reveal.id):null;
     const ability=original&&globalThis.DA_VARIANT_ABILITY_API?.variantAbilityProfile(original,{name:reveal.name});
     return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge revealed"><h3>Variant Surge!</h3><p>${esc(reveal.base)} has transformed into</p><h3>${esc(reveal.name)}</h3>${ability?.move?`<p class="note">Unique move: ${esc(ability.move)}</p>`:'' }<p class="note">Transformation locked for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
   }
   if(!base)return '';
-  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
+  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise, a character with only one other form may fizzle, and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
 }
 function renderCampaignSurgeDialog(v){
   const slot=v.surgeDialog;
   return renderBoardSurgeDialog({reveal:v.surgeReveal,base:campaignSurgeSlots(v).has(slot)?v.roster[slot]:null,scope:'challenge',closeAct:'camp-surge-close',confirmAct:'camp-variant',editAct:'camp-surge-edit'});
 }
+// The wheel screen opens a Color Wheel round: spin first, then draft. Spinning reveals the seeded result.
+let campaignWheelReveal=false;
+function campaignWheelSVG(wheel){
+  const n=wheel.colors.length,seg=360/n,r=100,cx=110,cy=110;
+  const pt=a=>{const t=(a-90)*Math.PI/180;return (cx+r*Math.cos(t)).toFixed(2)+' '+(cy+r*Math.sin(t)).toFixed(2);};
+  return wheel.colors.map((color,i)=>`<path d="M${cx} ${cy} L${pt(i*seg)} A${r} ${r} 0 ${seg>180?1:0} 1 ${pt((i+1)*seg)} Z" fill="${CAMPAIGN_WHEEL_HEX[color]}" stroke="#0e0f14" stroke-width="2"><title>${color}</title></path>`).join('');
+}
+function campaignWheelChip(color){return `<span class="cw-chip"><i style="background:${CAMPAIGN_WHEEL_HEX[color]||'#888'}"></i>${esc(color[0].toUpperCase()+color.slice(1))}</span>`;}
+function renderCampaignColorWheel(v,st){
+  const wheel=campaignColorWheel(v),spun=campaignWheelSpun(v);
+  if(!wheel)return `<section><div class="panel" style="padding:16px"><h2 class="h">${esc(st.name)}</h2><p>This pool does not have two colors with enough characters for a Color Wheel round.</p><button class="btn" data-act="camp-setup">Campaign overview</button></div></section>`;
+  const i=wheel.colors.indexOf(wheel.player),seg=360/wheel.colors.length,land=360*6-(i+0.5)*seg;
+  const count=color=>campaignTierPool(getCands('mashup'),v).filter(c=>campaignCharacterColor(c)===color).length;
+  return `<section class="cw-screen"><div class="camp-exit-row"><button class="btn" data-act="camp-setup">&larr; Exit to Campaign overview</button></div>
+    <div class="panel cw-panel"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h">${esc(st.name)}</h2><p class="note">${esc(st.blurb)}</p>
+    <div class="cw-wheel"><span class="cw-pointer" aria-hidden="true"></span><svg class="cw-disc${spun?' spin':''}" style="--cw-land:${land}deg" viewBox="0 0 220 220" role="img" aria-label="Color wheel with ${wheel.colors.length} colors">${campaignWheelSVG(wheel)}<circle cx="110" cy="110" r="16" fill="#0e0f14"/></svg></div>
+    ${spun?`<div class="cw-result"><p class="cw-line">Your color: ${campaignWheelChip(wheel.player)} <span class="note">${count(wheel.player)} characters</span></p><p class="cw-line">${esc(st.rival)}: ${campaignWheelChip(wheel.cpu)} <span class="note">${count(wheel.cpu)} characters</span></p><button class="btn primary big" data-act="camp-wheel-go">Draft your ${esc(wheel.player)} team</button></div>`
+      :`<button class="btn primary big" data-act="camp-spin">Spin the wheel</button><p class="note">The wheel only holds colors with enough characters for two full lineups. The CPU gets a different color.</p>`}
+    </div></section>`;
+}
 function renderCampaignDraft(){
-  const v=S.campaign,st=campaignStage(),slots=campaignSlots(v.sport,st.rule),allowedSet=new Set(slots.map(p=>p.id)),opponent=campaignSnakeOpponent(v,st);
+  const v=S.campaign,st=campaignStage();
+  if(st.criteria?.colorWheel&&(!campaignWheelSpun(v)||campaignWheelReveal))return renderCampaignColorWheel(v,st);
+  return renderCampaignDraftBoard(v,st);
+}
+function renderCampaignDraftBoard(v,st){
+  const slots=campaignSlots(v.sport,st.rule),allowedSet=new Set(slots.map(p=>p.id)),opponent=campaignSnakeOpponent(v,st);
   const second=opponent&&campaignReady()&&st.criteria?.encounters===2?campaignSnakeSecond(v,st,opponent):null;
   if(campaignCheckExhaustion(v,st))return renderCampaignDefeat();
   const tactic=CAMPAIGN_TACTICS[opponent?.tactic||v.snake?.tactic]||CAMPAIGN_TACTICS.assault;
@@ -1067,19 +1176,22 @@ function renderCampaignDraft(){
   const distinctPools=new Set(slots.filter(p=>v.roster[p.id]).map(p=>v.roster[p.id].pool)).size,minPools=st.criteria?.minDistinctPools||0;
   const pos=SPORTS[v.sport].pos.find(p=>p.id===v.selected);
   const q=v.query.toLowerCase().trim(),pools=campaignPickerPools(v);
-  const matches=pos?[...all].sort((a,b)=>a.n.localeCompare(b.n)):[];
+  // Color Wheel: offer only the player's color (both colors stay on the shared board for the CPU).
+  const wheel=st.criteria?.colorWheel?campaignColorWheel(v):null;
+  const offered=wheel?all.filter(c=>campaignCharacterColor(c)===wheel.player):all;
+  const matches=pos?[...offered].sort((a,b)=>a.n.localeCompare(b.n)):[];
   const blocked=c=>campaignPlayerPickBlocked(c,v,st.rule);
   const cpuRoster=Object.fromEntries(Object.entries(v.snake?.cpu||{}).map(([slot,id])=>[slot,candById('mashup',id)]).filter(([,c])=>c));
   const picker=pos?`<div class="panel picker open lobby">${lobbyTeamHTML(v.sport,v.roster,{sel:pos.id,name:v.teamName,slots:allowedSet,key:'camp'})}<div class="lobby-main">
     <div class="picker-head"><div class="row" style="justify-content:space-between"><div><div class="eyebrow">Campaign draft</div><h3 class="h">${esc(pos.nm)}</h3></div><div class="row"><button class="btn small" data-act="camp-remove" ${v.roster[pos.id]?"":"disabled"}>Remove</button><button class="btn small" data-act="camp-close">Done</button></div></div><div class="needs">${needsText(pos).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(v.roster[pos.id],pos,{pickAct:'camp-pick',infoAct:'camp-info'})}
-    <div class="picker-tools"><input id="camp-query" data-input="camp-query" type="text" value="${esc(v.query)}" placeholder="Search all ${all.length} characters" autocomplete="off" aria-label="Search characters">${campaignPickerFilterHTML(v)}</div>
+    <div class="picker-tools"><input id="camp-query" data-input="camp-query" type="text" value="${esc(v.query)}" placeholder="Search all ${offered.length} ${wheel?esc(wheel.player)+' ':''}characters" autocomplete="off" aria-label="Search characters">${campaignPickerFilterHTML(v)}</div>
     <div class="picker-list-shell"><div class="plist hero-grid" id="camp-plist">${matches.map(c=>{const search=(c.n+" "+c.t).toLowerCase(),sources=campaignPoolMembership(c);const hidden=(q&&!search.includes(q))||(pools.size&&!sources.some(p=>pools.has(p)));return `<div class="talent-entry" data-search="${esc(search)}" data-pools="${esc(sources.join(" "))}" ${hidden?"hidden":""}><button class="cand" data-act="camp-pick" data-cid="${esc(c.id)}" ${blocked(c)||taken.has(c.id)&&v.roster[pos.id]?.id!==c.id?'disabled':''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span>${blocked(c)?'<span class="meta muted">'+esc(blocked(c))+'</span>':taken.has(c.id)?'<span class="meta muted">On roster</span>':''}</button><button type="button" class="btn info-button" data-act="camp-info" data-cid="${esc(c.id)}" aria-label="Where is ${esc(c.n)} from?" title="Character origin">ⓘ</button></div>`}).join('')}<div class="empty-state camp-no-matches" ${matches.some(c=>(!q||(c.n+' '+c.t).toLowerCase().includes(q))&&(!pools.size||campaignPoolMembership(c).some(p=>pools.has(p))))?'hidden':''}>No characters match your search.</div></div>${pickerIndexHTML('camp-plist')}</div>
   </div>${lobbyTeamHTML(v.sport,cpuRoster,{theirs:true,name:st.rival,slots:allowedSet,key:'camp'})}</div><div class="sheet-backdrop open" data-act="camp-close"></div>`:
   `<div class="panel" style="padding:14px"><b>${filled===limit?'Roster ready':'Select a position on the field'}</b><p class="note" style="margin:6px 0 0">${filled}/${limit} selected. Tap a position to draft or replace; hold a filled position to drag and swap. Eligibility is checked in the active form when you submit. A Surge can qualify or disqualify a pick.</p></div>`;
   return `<section><div class="camp-exit-row"><button class="btn" data-act="camp-setup" aria-label="Exit the draft and go back to the Campaign overview">&larr; Exit to Campaign overview</button></div>
     ${v.history.some(h=>!h.ids?.length||!h.cpuIds?.length)?'<p class="note">Some older saved rounds have missing lineup records. Recoverable characters are blocked, but a new campaign is required for fully reliable history enforcement.</p>':''}
-    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p></div>
+    <div class="panel" style="padding:16px;margin-bottom:14px"><div class="eyebrow">Challenge ${v.step+1} / 10 · ${esc(SPORTS[v.sport].name)}</div><h2 class="h" style="margin:4px 0 8px">${esc(st.name)}</h2><p style="margin:0">${esc(st.blurb)}</p>${wheel?`<p class="cw-line" style="margin:8px 0 0">You: ${campaignWheelChip(wheel.player)} · ${esc(st.rival)}: ${campaignWheelChip(wheel.cpu)}</p>`:''}</div>
     ${campaignSurgeSlots(v).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
     <div class="board-head"><div class="title"><span class="eyebrow">Campaign · All-Star Mashup</span><h2 class="h">${esc(v.teamName||'Your team')}</h2></div><span class="chip num">${filled}/${limit}</span>${filled===limit&&(!opponent||st.criteria?.encounters===2&&!second)?'<button class="btn" data-act="camp-redraft">Repair CPU draft</button>':''}<button class="btn" data-act="camp-concede">Concede campaign</button><button class="btn" data-act="camp-setup">Campaign overview</button><button class="btn primary" data-act="camp-play" ${valid&&opponent&&(st.criteria?.encounters!==2||second)?'':'disabled'}>Submit lineup & play</button></div>
     <div class="board"><div>${renderField(v.sport,campaignVariantRoster(v),{sel:v.selected,interactive:true,eligibleSlots:allowedSet,invalidSlots:v.validation?campaignInvalidSlots():new Set(),variantSlots:campaignSurgeSlots(v),variantAction:'slot',variantShakeSlot:v.surgeReveal?.slot})}</div><div class="board-side">${picker}</div></div>

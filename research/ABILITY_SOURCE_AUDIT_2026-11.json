@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "62abba2f6be0b27c5f129b43ba9d9d76b6a557af22ef83b765aca04d667fd065",
- "grants": 1680,
+ "indexDigest": "787ef7cf900383bd4944509e26bec39c21a5160a4a7718ddbdd91d9fd1530fff",
+ "grants": 1720,
  "totals": {
   "owner-ruling": 25,
   "corroborated": 10,
-  "credible": 1264,
+  "credible": 1304,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 25,
-  "review": 401,
+  "review": 441,
   "automated": 999,
   "none": 255
  },
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 114,
+   "credible": 137,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 22
@@ -101,7 +101,7 @@
   "anime": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 32,
+   "credible": 49,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -127,7 +127,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 194,
+   "credible": 208,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 73
@@ -135,7 +135,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 170,
+   "credible": 171,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 14
@@ -159,7 +159,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 97,
+   "credible": 98,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 15
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 85,
+   "credible": 86,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 98,
+   "credible": 104,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 32
@@ -191,7 +191,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 122,
+   "credible": 133,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +199,7 @@
   "teleport": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 124,
+   "credible": 125,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -207,7 +207,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 90,
+   "credible": 93,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -215,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 64,
+   "credible": 66,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 7
@@ -224,15 +224,15 @@
  "communityOnly": {
   "owner-ruling": 24,
   "corroborated": 0,
-  "credible": 978,
+  "credible": 1018,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 309,
-  "community\t*.fandom.com": 678,
+  "community\ten.wikipedia.org": 312,
+  "community\t*.fandom.com": 715,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -14615,6 +14615,19 @@
    "source": "https://starwars.fandom.com/wiki/Mind_trick"
   },
   {
+   "id": "starwars:Luke Skywalker",
+   "pool": "starwars",
+   "character": "Luke Skywalker",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Luke_Skywalker"
+  },
+  {
    "id": "starwars:Yoda",
    "pool": "starwars",
    "character": "Yoda",
@@ -14654,6 +14667,19 @@
    "source": "https://starwars.fandom.com/wiki/Mind_trick"
   },
   {
+   "id": "starwars:Obi-Wan Kenobi",
+   "pool": "starwars",
+   "character": "Obi-Wan Kenobi",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi"
+  },
+  {
    "id": "starwars:Anakin Skywalker",
    "pool": "starwars",
    "character": "Anakin Skywalker",
@@ -14681,6 +14707,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Telekinesis"
+  },
+  {
+   "id": "starwars:Anakin Skywalker",
+   "pool": "starwars",
+   "character": "Anakin Skywalker",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Anakin_Skywalker"
   },
   {
    "id": "starwars:Mace Windu",
@@ -14728,6 +14767,19 @@
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Chapter_13:_The_Jedi"
+  },
+  {
+   "id": "starwars:Ahsoka Tano",
+   "pool": "starwars",
+   "character": "Ahsoka Tano",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -14850,6 +14902,32 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Ezra_Bridger"
+  },
+  {
+   "id": "starwars:Ezra Bridger",
+   "pool": "starwars",
+   "character": "Ezra Bridger",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Breaking_Ranks"
+  },
+  {
+   "id": "starwars:Ezra Bridger",
+   "pool": "starwars",
+   "character": "Ezra Bridger",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/A_World_Between_Worlds"
   },
   {
    "id": "starwars:Cal Kestis",
@@ -15023,6 +15101,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Leia_Organa"
+  },
+  {
+   "id": "starwars:Padmé Amidala",
+   "pool": "starwars",
+   "character": "Padmé Amidala",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Padm%C3%A9_Amidala"
   },
   {
    "id": "starwars:Darth Vader",
@@ -15337,6 +15428,19 @@
    "basis": "Curated aerial record: pilots starfighters and other spacecraft"
   },
   {
+   "id": "starwars:Han Solo",
+   "pool": "starwars",
+   "character": "Han Solo",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Han_Solo"
+  },
+  {
    "id": "starwars:Chewbacca",
    "pool": "starwars",
    "character": "Chewbacca",
@@ -15361,6 +15465,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Curated aerial record: pilots starfighters and other spacecraft"
+  },
+  {
+   "id": "starwars:Lando Calrissian",
+   "pool": "starwars",
+   "character": "Lando Calrissian",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Lando_Calrissian"
   },
   {
    "id": "starwars:Wedge Antilles",
@@ -15571,6 +15688,45 @@
    "basis": "Best pilot in the Resistance"
   },
   {
+   "id": "starwars:Finn",
+   "pool": "starwars",
+   "character": "Finn",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Finn"
+  },
+  {
+   "id": "starwars:Rose Tico",
+   "pool": "starwars",
+   "character": "Rose Tico",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Rose_Tico"
+  },
+  {
+   "id": "starwars:Admiral Holdo",
+   "pool": "starwars",
+   "character": "Admiral Holdo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Amilyn_Holdo"
+  },
+  {
    "id": "starwars:R2-D2",
    "pool": "starwars",
    "character": "R2-D2",
@@ -15701,6 +15857,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Gideon"
+  },
+  {
+   "id": "starwars:Moff Gideon",
+   "pool": "starwars",
+   "character": "Moff Gideon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Chapter_24:_The_Return"
   },
   {
    "id": "starwars:Death Trooper",
@@ -15901,6 +16070,19 @@
    "id": "starwars:Cad Bane",
    "pool": "starwars",
    "character": "Cad Bane",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cad_Bane"
+  },
+  {
+   "id": "starwars:Cad Bane",
+   "pool": "starwars",
+   "character": "Cad Bane",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -15937,6 +16119,32 @@
    "source": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheBookOfBobaFettS1E7InTheNameOfHonor"
   },
   {
+   "id": "starwars:Bossk",
+   "pool": "starwars",
+   "character": "Bossk",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Bossk"
+  },
+  {
+   "id": "starwars:Bossk",
+   "pool": "starwars",
+   "character": "Bossk",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Trandoshan"
+  },
+  {
    "id": "starwars:IG-88",
    "pool": "starwars",
    "character": "IG-88",
@@ -15948,6 +16156,58 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/ig-88"
+  },
+  {
+   "id": "starwars:Cobb Vanth",
+   "pool": "starwars",
+   "character": "Cobb Vanth",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cobb_Vanth"
+  },
+  {
+   "id": "starwars:Cobb Vanth",
+   "pool": "starwars",
+   "character": "Cobb Vanth",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cobb_Vanth"
+  },
+  {
+   "id": "starwars:Kuiil",
+   "pool": "starwars",
+   "character": "Kuiil",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Kuiil"
+  },
+  {
+   "id": "starwars:Migs Mayfeld",
+   "pool": "starwars",
+   "character": "Migs Mayfeld",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Migs_Mayfeld"
   },
   {
    "id": "starwars:Captain Rex",
@@ -16015,6 +16275,32 @@
    "source": "https://starwars.fandom.com/wiki/Enfys_Nest"
   },
   {
+   "id": "starwars:Enfys Nest",
+   "pool": "starwars",
+   "character": "Enfys Nest",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Enfys_Nest"
+  },
+  {
+   "id": "starwars:Jabba the Hutt",
+   "pool": "starwars",
+   "character": "Jabba the Hutt",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure/Legends"
+  },
+  {
    "id": "starwars:Rancor",
    "pool": "starwars",
    "character": "Rancor",
@@ -16026,6 +16312,19 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/rancor"
+  },
+  {
+   "id": "starwars:Wampa",
+   "pool": "starwars",
+   "character": "Wampa",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Wampa"
   },
   {
    "id": "starwars:Jar Jar Binks",
@@ -21937,6 +22236,227 @@
     "community"
    ],
    "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
+  },
+  {
+   "id": "anime:Vegeta",
+   "pool": "anime",
+   "character": "Vegeta",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Vegeta"
+  },
+  {
+   "id": "anime:Vegeta",
+   "pool": "anime",
+   "character": "Vegeta",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Vegeta"
+  },
+  {
+   "id": "anime:Gohan",
+   "pool": "anime",
+   "character": "Gohan",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Gohan"
+  },
+  {
+   "id": "anime:Cell",
+   "pool": "anime",
+   "character": "Cell",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Cell"
+  },
+  {
+   "id": "anime:Cell",
+   "pool": "anime",
+   "character": "Cell",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Cell"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Beerus",
+   "pool": "anime",
+   "character": "Beerus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Beerus"
+  },
+  {
+   "id": "anime:Broly",
+   "pool": "anime",
+   "character": "Broly",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly"
+  },
+  {
+   "id": "anime:Jiren",
+   "pool": "anime",
+   "character": "Jiren",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Jiren"
+  },
+  {
+   "id": "anime:Future Trunks",
+   "pool": "anime",
+   "character": "Future Trunks",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Future_Trunks"
+  },
+  {
+   "id": "anime:Future Trunks",
+   "pool": "anime",
+   "character": "Future Trunks",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)"
+  },
+  {
+   "id": "anime:Goku Black",
+   "pool": "anime",
+   "character": "Goku Black",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku_Black"
+  },
+  {
+   "id": "anime:Android 18",
+   "pool": "anime",
+   "character": "Android 18",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Android_18"
+  },
+  {
+   "id": "anime:Android 18",
+   "pool": "anime",
+   "character": "Android 18",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Android_18"
+  },
+  {
+   "id": "anime:Krillin",
+   "pool": "anime",
+   "character": "Krillin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Krillin"
   },
   {
    "id": "invincible:Invincible",

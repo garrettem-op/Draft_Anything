@@ -3097,6 +3097,129 @@
       "continuity": "Invincible (Image Comics)",
       "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)"
     }
+  ],
+  "anime:Vegeta": [
+    {
+      "name": "Super Saiyan",
+      "changes": {"str": 2, "spd": 2, "clu": -2},
+      "origin": "Super Saiyan 1 and 2, first reached after Namek (Android saga)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan"
+    },
+    {
+      "name": "Super Saiyan Blue (Evolved)",
+      "changes": {"str": 3, "spd": 3, "end": 1},
+      "origin": "Super Saiyan Blue from Resurrection 'F'; Evolved in the Tournament of Power",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue"
+    },
+    {
+      "name": "Ultra Ego",
+      "changes": {"str": 4, "end": 3, "tch": -2, "iq": -2},
+      "origin": "God of Destruction power trained under Beerus (Dragon Ball Super manga, Granolah the Survivor arc)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/God_of_Destruction_Power"
+    },
+    {
+      "name": "Super Saiyan 3",
+      "changes": {"str": 3, "spd": 1, "end": -1, "clu": 1},
+      "origin": "Dragon Ball Daima ep. 12, against Tamagami Number One in the Demon Realm",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://sportskeeda.com/anime/dragon-ball-daima-episode-12-vegeta-turns-super-saiyan-3-majin-duu-defeats-tamagami-one"
+    }
+  ],
+  "anime:Gohan": [
+    {
+      "name": "Super Saiyan 2",
+      "changes": {"str": 3, "spd": 2, "clu": -2, "iq": -2},
+      "origin": "Cell Games (Dragon Ball ch. 413), first Super Saiyan 2",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan_2"
+    },
+    {
+      "name": "Ultimate Gohan",
+      "changes": {"str": 3, "spd": 2, "tch": 2, "end": 1},
+      "origin": "Elder Kai's potential unlocking, Buu saga",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Gohan"
+    },
+    {
+      "name": "Beast Gohan",
+      "changes": {"str": 5, "spd": 4, "end": 2, "clu": 2},
+      "origin": "Dragon Ball Super: Super Hero (2022), against Cell Max",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Gohan"
+    }
+  ],
+  "anime:Cell": [
+    {
+      "name": "Super Perfect Cell",
+      "changes": {"str": 3, "spd": 2, "end": 2},
+      "origin": "Regeneration after his self-destruction, Cell Games",
+      "continuity": "Akira Toriyama canon",
+      "source": "https://dragonball.fandom.com/wiki/Cell"
+    }
+  ],
+  "anime:Majin Buu": [
+    {
+      "name": "Super Buu",
+      "changes": {"iq": 15, "tch": 10, "agi": 6, "siz": -10, "ldr": 10},
+      "origin": "Evil Buu absorbing the good Buu, Buu saga",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Buu"
+    },
+    {
+      "name": "Kid Buu",
+      "changes": {"iq": -10, "agi": 8, "siz": -15, "str": 2},
+      "origin": "Buu's original form, released when Gohan and the others were pulled out, Buu saga",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Kid_Buu"
+    }
+  ],
+  "anime:Broly": [
+    {
+      "name": "Legendary Super Saiyan (Full Power)",
+      "changes": {"str": 1, "spd": 3, "siz": 4, "tch": -4},
+      "origin": "Full Power Super Saiyan, Dragon Ball Super: Broly (2018)",
+      "continuity": "Dragon Ball Super",
+      "source": "https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)"
+    }
+  ],
+  "anime:Jiren": [
+    {
+      "name": "Full Power",
+      "changes": {"str": 1, "spd": 1, "end": 1, "clu": 2},
+      "origin": "Full Power Jiren, Tournament of Power (Dragon Ball Super ep. 123-131)",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+      "source": "https://dragonball.fandom.com/wiki/Jiren"
+    }
+  ],
+  "anime:Future Trunks": [
+    {
+      "name": "Super Saiyan Rage",
+      "changes": {"str": 3, "spd": 2, "end": 2, "clu": 2},
+      "origin": "Rage at Goku Black and Zamasu, Dragon Ball Super Future Trunks arc",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan_Rage"
+    }
+  ],
+  "anime:Goku Black": [
+    {
+      "name": "Super Saiyan Rosé",
+      "changes": {"str": 3, "spd": 2, "end": 1},
+      "origin": "Goku Black's god-ki Super Saiyan, Future Trunks arc",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc; Goku Black is Zamasu in Goku's body, a separate identity from Goku",
+      "source": "https://dragonball.fandom.com/wiki/Super_Saiyan_Ros%C3%A9"
+    }
+  ],
+  "anime:Master Roshi": [
+    {
+      "name": "MAX Power",
+      "changes": {"str": 10, "siz": 12, "end": 5, "agi": -6},
+      "origin": "MAX Power muscle form, first used to destroy the moon (Dragon Ball ch. 52)",
+      "continuity": "Akira Toriyama and Toyotarou canon",
+      "source": "https://dragonball.fandom.com/wiki/Master_Roshi"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

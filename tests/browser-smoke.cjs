@@ -197,6 +197,11 @@ const server=http.createServer((req,res)=>{
   assert.ok(styles.poor.pts<-.15&&styles.poor.match==='Poor fit','Expected mismatched roster to be penalized');
   await page.locator('button[data-act="c-kind"][data-v="campaign"]').click();
   await page.locator('button[data-act="camp-start"]').click();
+  // A Color Wheel round opens on its wheel: spin, then draft (tests/campaign-color-wheel.test.cjs covers the rules).
+  if(await page.locator('button[data-act="camp-spin"]').count()){
+   await page.locator('button[data-act="camp-spin"]').click();
+   await page.locator('button[data-act="camp-wheel-go"]').click();
+  }
   const firstChallenge=await page.evaluate(()=>campaignStage().name);
   await page.getByRole('heading',{name:firstChallenge,exact:true}).waitFor();
   assert.equal(await page.locator('#camp-plist').count(),0,'A new Campaign must show its board before the picker');
@@ -512,6 +517,9 @@ const server=http.createServer((req,res)=>{
     const v=S.campaign,flight=CAMPAIGN_STAGES.length,slots=campaignSlots(v.sport,'flight');
     v.step=0;v.stageOrder[0]=flight;v.seed='mobile-surge-fixture';v.opponents={};
     v.surge=null;v.status='draft';v.result=null;v.validation='';
+    // This fixture lines Thor up beside Doctor Strange and Scarlet Witch (both God tier) and every Thor form is God
+    // tier, so the God-tier limit would correctly take his surge away. The limit has its own tests; switch it off here.
+    v.godCap=false;
     const thor=getCands('mashup').find(c=>c.pool==='mcu'&&c.n==='Thor');
     if(!thor||!campaignAllowed(thor,'flight'))throw Error('Thor should qualify as a flying character');
     const chosen=new Set([thor.id]);
