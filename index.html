@@ -1507,6 +1507,8 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/mixed-top45-profiles.js"></script>
 <script src="data/games-spawn-profiles.js"></script>
+<script src="data/muppets-profiles.js"></script>
+<script src="data/pokemon-guides-part1.js"></script>
 <script src="data/starwars-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
 <script src="data/pools-dc.js?v=20261214-roster"></script>
@@ -1520,6 +1522,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/pool-lore-middle-earth.js"></script>
 <script src="data/pool-lore-harry-potter.js"></script>
 <script src="data/pool-lore-anime.js?v=20261214-anime"></script>
+<script src="data/pool-lore-pokemon-part2.js?v=20261217-pokemon2"></script>
 <script src="data/character-images.js"></script>
 <script src="data/character-abilities.js?v=20261214-ghost-protocol"></script>
 <script src="data/campaign-eligibility.js"></script>
@@ -1542,6 +1545,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/variant-form-research.js?v=20261214-roster"></script>
 <script src="data/campaign-disposition-notes.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/sword.js?v=20261214-roster"></script>
+<script src="data/character-colors.js?v=20261213-main-colors"></script>
 <script src="data/campaign-audits/dragon.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/archer.js?v=20261214-roster"></script>
 <script src="data/campaign-audits/gunslinger.js?v=20261214-roster"></script>
@@ -4908,8 +4912,11 @@ function guideCollection(id) {
         effect:force?(profile.effect||'')+' ToonForce multiplies this character\'s normal role fit by ×'+toonForceMultiplier({pool:'toons',n:name},'basketball',{})+' in regulated sports and ×'+toonForceMultiplier({pool:'toons',n:name},'brawl',{})+' in Battle Royale; no team-wide aura.':profile.effect}];
     }));
   }
-  if (['dc','lotr','harrypotter','anime'].includes(id)) {
+  if (['dc','lotr','harrypotter','anime','pokemon'].includes(id)) {
     return Object.fromEntries(getCands(id).map(c => {
+      // A full Character Guide (e.g. Pokémon part 1, data/pokemon-guides-part1.js) wins over the shorter lore entry.
+      const guide = window.DA_CHARACTER_GUIDES?.[id]?.[c.n];
+      if (guide) return [c.n, guide];
       const research = window.DA_POOL_LORE?.[id]?.[c.n] || {};
       return [c.n, {
         name:c.n,works:[universeLabel(id)],
@@ -4927,7 +4934,7 @@ function guideCollection(id) {
 }
 function renderGuideModal() {
   if (S.modal !== 'guide') return '';
-  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime'].filter(p => Object.keys(guideCollection(p)).length);
+  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime','pokemon'].filter(p => Object.keys(guideCollection(p)).length);
   if (!enabled.includes(S.guidePool)) S.guidePool = enabled[0] || 'mcu';
   const coll = guideCollection(S.guidePool);
   const names = Object.keys(coll);
@@ -4939,7 +4946,7 @@ function renderGuideModal() {
   const bullets = (items, empty) => list(items).length ? '<ul>' + list(items).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p class="muted">'+esc(empty)+'</p>';
   return `<div class="modal-back" data-act="close-modal"><div class="modal guide-modal" role="dialog" aria-modal="true" aria-label="Character research guide" data-stop="1">
     <div class="row" style="justify-content:space-between"><div><span class="eyebrow">Draft Anything research</span><h2 class="h">Character Guide</h2></div><button class="btn small" data-act="close-modal">Close</button></div>
-    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':'Cartoons'}</button>`).join('')}
+    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':p==='pokemon'?'Pokémon':'Cartoons'}</button>`).join('')}
       <input id="guide-q" aria-label="Find a character" type="search" data-input="guide-q" placeholder="Search ${names.length} characters" value="${esc(S.guideQuery)}">
       <button class="btn small" data-act="guide-reveal">${S.guideScores?'Hide scores':'Reveal scores'}</button>
     </div>
