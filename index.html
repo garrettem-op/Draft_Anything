@@ -1411,6 +1411,7 @@ html.lobby-page .camp-hero input.camp-team-input:focus { outline: none; border-b
 .camp-rule-head b { font-size: 16px; }
 .camp-rule .note { margin-top: 8px; }
 .camp-rule .seg button { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+.tier-config .god-cap { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .camp-locked { margin-top: 12px !important; color: var(--accent-strong) !important; }
 .camp-how p { margin: 10px 0 0; color: var(--muted); }
 .camp-cta { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 3; }
@@ -3552,7 +3553,7 @@ function maxTeams(sportKey, poolSize) { return Math.floor(poolSize / SPORTS[spor
 // Each pick takes the (candidate, open slot) with the highest value over replacement,
 // so the best talent spreads evenly and every team fills every position.
 function aiDraft(sportKey, available, nTeams, rng) {
-  const sp = SPORTS[sportKey];
+  const sp = SPORTS[sportKey], cap = DA_TIER_FILTER.capOn(); // God-tier limit: a team at the limit passes over God-tier characters
   const S = sp.pos.length;
   const fits = new Map(); // cand.id -> array of fits per pos index
   for (const c of available) fits.set(c.id, sp.pos.map(p => fitAI(sportKey, c, p)));
@@ -3575,6 +3576,7 @@ function aiDraft(sportKey, available, nTeams, rng) {
       for (let pi = 0; pi < S; pi++) {
         if (rosters[t][sp.pos[pi].id]) continue;
         for (const id of avail) {
+          if (cap && DA_TIER_FILTER.capBlocks(byId.get(id), rosters[t])) continue;
           const v = (fits.get(id)[pi] - repl[pi]) * imps[pi];
           if (!best || v > best.v) best = { v, id, pi };
         }
@@ -3626,7 +3628,7 @@ function aiStackDraft(sportKey, available, nTeams, polish = true) {
   for (let t = 0; t < nTeams && pool.length >= P.length; t++) {
     const w = P.map((q, qi) => pool.map(c => imps[qi] * fitAI(sportKey, c, q)));
     const pick = assignMax(w);
-    const roster = {}; P.forEach((q, qi) => { roster[q.id] = pool[pick[qi]]; });
+    let roster = {}; P.forEach((q, qi) => { roster[q.id] = pool[pick[qi]]; });
     // polish with chemistry: try the strongest alternatives at each spot
     const taken = new Set(pick);
     for (let pass = 0; polish && pass < 2; pass++) {
@@ -3643,6 +3645,8 @@ function aiStackDraft(sportKey, available, nTeams, polish = true) {
       });
       if (!improved) break;
     }
+    // God-tier limit: the God-tier members worth least at their spot give way to the best others left
+    roster = DA_TIER_FILTER.capRepair(roster, pool, (c, slot) => { const qi = P.findIndex(q => q.id === slot); return imps[qi] * fitAI(sportKey, c, P[qi]); });
     rosters.push(roster);
     const used = new Set(Object.values(roster).map(c => c.id));
     pool = pool.filter(c => !used.has(c.id));
@@ -3664,8 +3668,10 @@ function aiHandDraft(sportKey, available, nTeams, rng, handSize, noise = 0) {
     const seq = round % 2 === 0 ? order : [...order].reverse();
     for (const t of seq) {
       if (!avail.length) break;
-      const idx = new Set(); const n = Math.min(handSize, avail.length);
-      while (idx.size < n) idx.add(Math.floor(rng() * avail.length));
+      // God-tier limit: a team at the limit is only dealt cards it may take
+      const ok = DA_TIER_FILTER.capOn() ? avail.map((_, i) => i).filter(i => !DA_TIER_FILTER.capBlocks(avail[i], rosters[t])) : null;
+      const idx = new Set(); const n = Math.min(handSize, ok ? ok.length : avail.length);
+      while (idx.size < n) idx.add(ok ? ok[Math.floor(rng() * ok.length)] : Math.floor(rng() * avail.length));
       let best = null;
       for (const i of idx) {
         const f = fits.get(avail[i].id);
@@ -3693,6 +3699,7 @@ function handBase(sportKey, poolKey, cands) {
   return (HAND_BASE[key] = { base, imps: sp.pos.map(p => slotImp(sportKey, p)) });
 }
 function aiHandPick(sportKey, roster, avail, handSize, rng, hb, noise = 0) {
+  avail = DA_TIER_FILTER.capFilter(avail, roster); // God-tier limit
   const sp = SPORTS[sportKey], n = Math.min(handSize, avail.length), idx = new Set();
   while (idx.size < n) idx.add(Math.floor(rng() * avail.length));
   let best = null;
@@ -3709,7 +3716,11 @@ function aiHandPick(sportKey, roster, avail, handSize, rng, hb, noise = 0) {
 
 function randomRosters(sportKey, available, nTeams, rng) {
   const avail = available.slice(), sp = SPORTS[sportKey];
-  return Array.from({ length: nTeams }, () => { const r = {}; for (const p of sp.pos) { if (!avail.length) break; r[p.id] = avail.splice(Math.floor(rng() * avail.length), 1)[0]; } return r; });
+  return Array.from({ length: nTeams }, () => { const r = {}; for (const p of sp.pos) {
+    // God-tier limit: once a team holds the limit, its random picks come from everyone else
+    const ok = DA_TIER_FILTER.capOn() ? avail.map((_, i) => i).filter(i => !DA_TIER_FILTER.capBlocks(avail[i], r)) : null;
+    if (!(ok ? ok.length : avail.length)) break;
+    r[p.id] = avail.splice(ok ? ok[Math.floor(rng() * ok.length)] : Math.floor(rng() * avail.length), 1)[0]; } return r; });
 }
 
 const UPSET_SIGMA = { off: 0, low: 2.5, high: 6 };
@@ -4563,6 +4574,7 @@ const S = {
   guideScores: false,
   gen: null,            // pool generation progress
   tiers: DA_TIER_FILTER.load(localStorage), // power tier filter (setup option, every drafting mode)
+  godCap: DA_TIER_FILTER.loadCap(localStorage), // God-tier limit: at most 2 per lineup (on by default)
 };
 function saveChamp() {
   if (S.mode === 'h2h' || S.mode === 'grid' || S.mode === 'gauntlet') return;
@@ -4626,7 +4638,9 @@ function contestCands(d) { return draftCands(d.poolId, d.rules?.tiers || 'all');
 function tierFilterPanel(poolId, scope, sportKey) {
   const tiers = scope === 'camp' ? S.campaign.tiers : S.tiers, n = poolId ? draftCands(poolId, tiers).length : null;
   const need = sportKey && SPORTS[sportKey] ? SPORTS[sportKey].pos.length * 2 : 0;
-  return DA_TIER_FILTER.panelHTML({ tiers, scope, count: n ?? undefined, short: n != null && need && n < need,
+  const cap = scope === 'tap' ? undefined : scope === 'camp' ? S.campaign.godCap !== false : S.godCap !== false;
+  return DA_TIER_FILTER.panelHTML({ tiers, scope, count: n ?? undefined, short: n != null && need && n < need, cap,
+    capWho: scope === 'camp' ? 'you and the CPU' : scope === 'h' ? 'both players in this contest' : 'you and every rival team',
     disabled: scope === 'camp' && !campaignSettingsOpen(), note: scope === 'camp' ? 'Choose which kinds of characters can appear in this campaign, for you and the CPU.'
       : scope === 'h' ? 'Choose which kinds of characters can appear in this contest. Your opponent drafts under the same rule.' : undefined });
 }
@@ -5099,17 +5113,28 @@ function ensureSharedDeck() {
   c.deck = shuffleDeck(available.filter(id => !seen.has(id)));
   c.discard = available.filter(id => seen.has(id));
 }
-function drawSharedHand() {
+// roster: the lineup the hand is dealt to. Under the God-tier limit a team that already holds the limit is never
+// dealt a God-tier card: those cards are set aside to the discard pile and the next card is drawn instead.
+function drawSharedHand(roster = null) {
   const c = S.champ;
   const byId = new Map(availCands().map(x => [x.id, x]));
-  return takeDeckHand(c, HAND_SIZE).map(id => byId.get(id)).filter(Boolean);
+  if (!roster || !DA_TIER_FILTER.capOn() || DA_TIER_FILTER.godCount(roster) < DA_TIER_FILTER.GOD_CAP)
+    return takeDeckHand(c, HAND_SIZE).map(id => byId.get(id)).filter(Boolean);
+  const hand = [], skipped = [];
+  for (let guard = (c.deck?.length || 0) + (c.discard?.length || 0); hand.length < HAND_SIZE && guard > 0; guard--) {
+    const [id] = takeDeckHand(c, 1); if (id == null) break;
+    const x = byId.get(id); if (!x) continue;
+    if (DA_TIER_FILTER.capBlocks(x, roster)) skipped.push(id); else hand.push(x);
+  }
+  c.discard.push(...skipped);
+  return hand;
 }
 function dealHand() {
   const c = S.champ;
   ensureSharedDeck();
   // On a redeal, hold the rejected hand aside until its replacement is drawn.
   const previous = (c.hand || []).map(x => x.id);
-  c.hand = drawSharedHand();
+  c.hand = drawSharedHand(c.roster);
   discardDeckHand(c, previous);
   c.handSel = null; c.sel = null;
   handDealPending = true;
@@ -5138,7 +5163,7 @@ function advanceDraft() {
   ensureSharedDeck();
   while (c.pickIdx < c.queue.length && c.queue[c.pickIdx] !== 0) {
     const team = c.queue[c.pickIdx] - 1;
-    const hand = drawSharedHand();
+    const hand = drawSharedHand(c.ai[team]);
     const pick = c.rivals in RIVAL_NOISE
       ? aiHandPick(c.sport, c.ai[team], hand, hand.length, Math.random, hb, RIVAL_NOISE[c.rivals])
       : randomPick(c.sport, c.ai[team], hand);
@@ -5161,6 +5186,7 @@ function placeFromHand(slot, cid) {
 }
 // Random-roster rival: a random available candidate in a random open spot.
 function randomPick(sportKey, roster, from) {
+  from = DA_TIER_FILTER.capFilter(from, roster); // God-tier limit
   const open = SPORTS[sportKey].pos.filter(p => !roster[p.id]);
   if (!open.length || !from.length) return null;
   return { c: from[Math.floor(Math.random() * from.length)], slot: open[Math.floor(Math.random() * open.length)].id };
@@ -5378,8 +5404,11 @@ function plistHTML(o) {
   let list = (o.cands || draftCands(o.poolId)).filter(c => !q || c.n.toLowerCase().includes(q) || c.t.toLowerCase().includes(q));
   list = [...list].sort((a, b) => a.n.localeCompare(b.n));
   if (!list.length) return `<div class="empty-state">No one matches “${esc(o.query)}”.</div>`;
+  // God-tier limit (data/power-tier-filter.js): with the limit reached elsewhere in this lineup, God-tier cards stay
+  // visible for scouting but cannot be picked for this spot.
+  const capped = c => !!o.roster && DA_TIER_FILTER.capBlocks(c, o.roster, o.sel);
   return list.map(c => {
-    const t = o.taken.get(c.id);
+    const t = o.taken.get(c.id) || (capped(c) ? 'Max ' + DA_TIER_FILTER.GOD_CAP + ' God tier' : '');
     const meta = t ? `<span class="muted">${esc(t)}</span>` : '';
     return `<button class="cand" data-act="${o.pickAct}" data-cid="${esc(c.id)}" ${t || (o.readOnly && !(window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready())) ? 'disabled' : ''}>${avatar(c)}<span class="who"><b>${esc(c.n)}</b><small>${esc(c.t)}</small>${sigLine(c)}</span><span class="meta">${meta}</span></button>`;
   }).join('');
@@ -5535,7 +5564,7 @@ function shuffleWith(arr, rng) { const a = arr.slice(); for (let i = a.length - 
 const PERFECT_TIERS = { basketball: [1.4, 2.0, 3.8], football: [1.1, 1.5, 3.2], soccer: [1.3, 1.8, 3.6], baseball: [1.6, 2.0, 4.0], hockey: [1.6, 2.0, 4.0], volleyball: [1.2, 1.7, 3.4], brawl: [1.05, 1.5, 3.4] };
 const CEILING = {};
 function poolCeiling(sportKey, poolId) {
-  const k = sportKey + '|' + poolId + '|' + getCands(poolId).length;
+  const k = sportKey + '|' + poolId + '|' + getCands(poolId).length + '|' + (DA_TIER_FILTER.capOn() ? 'cap' : '');
   if (CEILING[k] == null) { const r = aiStackDraft(sportKey, getCands(poolId), 1)[0]; CEILING[k] = r ? teamScore(sportKey, r).rating : 70; }
   return CEILING[k];
 }
@@ -5794,14 +5823,17 @@ function h2hDealtHand(d,k=d.picks.length) {
   // Each pick's offer is derived from the same shuffled, contest-seeded deck.
   // Both players see identical choices for that pick; refreshes cannot reroll.
   const taken=new Set((d.picks||[]).map(p=>p.cid));
+  // God-tier limit room rule: a side already holding the limit is never offered God-tier cards (both clients agree).
+  const lineup=d.rules?.godCap&&k<totalPicks(d)?rosterOf({...d,picks:(d.picks||[]).slice(0,k)},sideForPick(k,d)):null;
+  const ok=c=>!taken.has(c.id)&&!(lineup&&DA_TIER_FILTER.capBlocks(c,lineup,null,true));
   const deck=contestCands(d).slice(),rng=rngFrom('h2h-hand|'+d.code+'|'+d.poolId);
   for(let i=deck.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]];}
-  const current=deck.slice(k*HAND_SIZE,(k+1)*HAND_SIZE).filter(c=>!taken.has(c.id));
+  const current=deck.slice(k*HAND_SIZE,(k+1)*HAND_SIZE).filter(ok);
   if(current.length===HAND_SIZE)return current;
   // Small pools may exhaust the unused deck before all 2x roster picks.
   // Recycle *unpicked* candidates only, never drafted characters.
   const seen=new Set(current.map(c=>c.id));
-  const remaining=deck.filter(c=>!taken.has(c.id)&&!seen.has(c.id));
+  const remaining=deck.filter(c=>ok(c)&&!seen.has(c.id));
   const fallbackRng=rngFrom('h2h-hand-fallback|'+d.code+'|'+k);
   for(let i=remaining.length-1;i>0;i--){const j=Math.floor(fallbackRng()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]];}
   return current.concat(remaining.slice(0,HAND_SIZE-current.length));
@@ -5895,7 +5927,7 @@ async function createContest() {
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(S.godCap !== false && DA_TIER_FILTER.normalize(S.tiers).includes('god') ? { godCap: DA_TIER_FILTER.GOD_CAP } : {}), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
@@ -5937,7 +5969,7 @@ async function cancelContest() {
 function autoChoice(d, side) {
   const k = d.picks.length, sp = SPORTS[d.sport], roster = rosterOf(d, side);
   const taken = new Set(d.picks.map(p => p.cid));
-  const avail = (d.rules.style === 'hand' ? h2hDealtHand(d,k) : contestCands(d)).filter(c => !taken.has(c.id));
+  const avail = (d.rules.style === 'hand' ? h2hDealtHand(d,k) : contestCands(d)).filter(c => !taken.has(c.id) && !(d.rules.godCap && DA_TIER_FILTER.capBlocks(c, roster, null, true)));
   const forced = forcedSlot(k, d);
   const slots = forced ? [sp.pos.find(p => p.id === forced)] : sp.pos.filter(p => !roster[p.id]).sort((a, b) => slotImp(d.sport, b) - slotImp(d.sport, a)).slice(0, 1);
   const pos = slots[0]; let best = null;
@@ -5961,6 +5993,7 @@ async function makePick(slot, cid, auto = false, expectK = null) {
       if (forced && slot !== forced) throw { code: 'forced' };
       if (d.rules.style==='hand' && !h2hDealtHand(d,k).some(c=>c.id===cid)) throw {code:'invalid_hand'};
       if (d.rules.tiers && !contestCands(d).some(c=>c.id===cid)) throw {code:'invalid_hand'};
+      if (d.rules.godCap && DA_TIER_FILTER.capBlocks(candById(d.poolId, cid), rosterOf(d, side), slot, true)) throw {code:'god_cap'};
       if (!SPORTS[d.sport].pos.some(p=>p.id===slot)) throw {code:'filled'};
       if (d.picks.some(p => p.cid === cid)) throw { code: 'gone' };
       if (d.picks.some(p => p.s === side && p.slot === slot)) throw { code: 'filled' };
@@ -5970,7 +6003,7 @@ async function makePick(slot, cid, auto = false, expectK = null) {
     });
     S.h2h.sel = null; S.h2h.query = ''; S.h2h.handPick=null;
   } catch (e) {
-    const m = { turn: 'It’s not your pick yet.', gone: 'Just taken by your opponent. Pick someone else.', filled: 'You already filled that spot.', forced: 'This round fills a specific position.', invalid_hand: 'This character is not in the current three-card hand.' }[e.code];
+    const m = { turn: 'It’s not your pick yet.', gone: 'Just taken by your opponent. Pick someone else.', filled: 'You already filled that spot.', forced: 'This round fills a specific position.', invalid_hand: 'This character is not in the current three-card hand.', god_cap: 'God-tier limit: at most ' + DA_TIER_FILTER.GOD_CAP + ' God-tier characters per lineup.' }[e.code];
     if (m) toast(m); else if (e.code !== 'stale') toast(dbErr(e));
   } finally { picking = false; }
 }
@@ -6085,7 +6118,7 @@ function renderLobby() {
   const mine = live.filter(c => c.host === uid || c.guest === uid);
   const open = live.filter(c => c.status === 'waiting' && c.host !== uid && Date.now() - (c.createdAt || 0) < 7 * 864e5);
   const enough = draftCands(f.poolId).length >= SPORTS[f.sport].pos.length * 2;
-  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')}${c.rules?.tiers ? ' · ' + esc(DA_TIER_FILTER.summary(c.rules.tiers)) : ''} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
+  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')}${c.rules?.tiers ? ' · ' + esc(DA_TIER_FILTER.summary(c.rules.tiers)) : ''}${c.rules?.godCap ? ' · Max ' + DA_TIER_FILTER.GOD_CAP + ' God tier' : ''} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
   return `<section class="lobby">
     <div class="stack">
       <div class="step-head"><span class="n">1</span><h2 class="h">Create a contest</h2></div>
@@ -6538,8 +6571,17 @@ function activeTiers() {
   if (S.mode === 'champ' && S.champ.campaignMode) return S.campaign.tiers || 'all';
   return S.tiers;
 }
+// The God-tier limit in force for this screen, chosen the same way. Old Head-to-Head rooms without the rule stay
+// unlimited; the shared daily modes and Tap One (no lineups) never apply it.
+function activeGodCap() {
+  if (S.mode === 'h2h') return S.h2h.stage === 'room' ? !!S.h2h.contest?.rules?.godCap : S.godCap !== false;
+  if (S.mode === 'grid' || S.mode === 'gauntlet' || S.mode === 'tapone') return false;
+  if (S.mode === 'champ' && S.champ.campaignMode) return S.campaign.godCap !== false;
+  return S.godCap !== false;
+}
 function render() {
   DA_TIER_FILTER.setActive(activeTiers());
+  DA_TIER_FILTER.setCap(activeGodCap());
   const accordionKey=h2hResultAccordionKey();
   if(accordionKey)captureH2HAccordions(accordionKey);
   else {S.h2h.resultAccordionKey=null;S.h2h.resultAccordions=null;}
@@ -6585,8 +6627,8 @@ function render() {
 }
 function refreshPlist() {
   const el = $('#plist'); if (!el) return;
-  if (S.mode !== 'h2h') { const c = S.champ; el.innerHTML = plistHTML({ sportKey: c.sport, poolId: c.poolId, sel: c.sel, taken: champTaken(), showRatings: c.showRatings, query: c.query, pickAct: 'c-pick' }); }
-  else { const d = S.h2h.contest; if (!d) return; const me = mySide(d), sp = SPORTS[d.sport]; const taken = new Map(); for (const p of d.picks) taken.set(p.cid, p.s === me ? 'Your ' + sp.pos.find(x => x.id === p.slot).ab : contestName(d, p.s)); el.innerHTML = plistHTML({ sportKey: d.sport, poolId: d.poolId, cands: contestCands(d), sel: S.h2h.sel, taken, showRatings: d.rules.ratings === 'shown', query: S.h2h.query, pickAct: 'h-pick', readOnly: sideForPick(d.picks.length, d) !== me }); }
+  if (S.mode !== 'h2h') { const c = S.champ; el.innerHTML = plistHTML({ sportKey: c.sport, poolId: c.poolId, sel: c.sel, roster: c.roster, taken: champTaken(), showRatings: c.showRatings, query: c.query, pickAct: 'c-pick' }); }
+  else { const d = S.h2h.contest; if (!d) return; const me = mySide(d), sp = SPORTS[d.sport]; const taken = new Map(); for (const p of d.picks) taken.set(p.cid, p.s === me ? 'Your ' + sp.pos.find(x => x.id === p.slot).ab : contestName(d, p.s)); el.innerHTML = plistHTML({ sportKey: d.sport, poolId: d.poolId, cands: contestCands(d), sel: S.h2h.sel, roster: rosterOf(d, me), taken, showRatings: d.rules.ratings === 'shown', query: S.h2h.query, pickAct: 'h-pick', readOnly: sideForPick(d.picks.length, d) !== me }); }
 }
 
 
@@ -6927,7 +6969,7 @@ document.addEventListener('click', e => {
     }
     case 'camp-random': {
       const v=S.campaign,slots=campaignSlots(v.sport,campaignStage().rule);
-      const st=campaignStage();campaignSnakeOpponent(v,st);
+      const st=campaignStage();campaignSnakeOpponent(v,st);v.selected=null;
       for(const p of slots)if(!v.roster[p.id]&&Object.keys(v.roster).length<campaignLimit(v.sport,st.rule)){
         const taken=new Set(Object.values(v.roster).map(c=>c.id));
         const options=shuffleDeck(campaignBoardPool(v,st).filter(c=>!taken.has(c.id)&&!campaignPlayerPickBlocked(c,v,st.rule)));
@@ -6969,6 +7011,21 @@ document.addEventListener('click', e => {
       S.tiers=F.normalize(next); F.save(localStorage,S.tiers);
       if (scope==='c' && c.stage==='setup') resetDraft();
       if (scope==='tap' && typeof TapOne!=='undefined') { S.tapone=S.tapone||TapOne.newState(); TapOne.again(S.tapone); }
+      break;
+    }
+    case 'godcap-toggle': {
+      // God-tier limit switch, under the power tiers. Campaign keeps its own locked setting like its other rules.
+      const on=t.dataset.v==='1';
+      if (t.dataset.scope==='camp') {
+        const v=S.campaign;
+        if (!campaignSettingsOpen(v)||(v.godCap!==false)===on) break;
+        if (Object.keys(v.roster||{}).length&&!window.confirm('Change the God-tier limit? Your challenge 1 picks will be cleared and the draft starts over.')) break;
+        if (campaignSetGodCap(v,on)) saveCampaign();
+        break;
+      }
+      if ((S.godCap!==false)===on) break;
+      S.godCap=on; DA_TIER_FILTER.saveCap(localStorage,on); DA_TIER_FILTER.setCap(activeGodCap());
+      if (t.dataset.scope==='c' && c.stage==='setup') resetDraft();
       break;
     }
     case 'mashup-toggle': case 'mashup-all': case 'mashup-clear': {
@@ -7039,9 +7096,9 @@ document.addEventListener('click', e => {
       else { h.sel = t.dataset.slot; h.query = ''; }
       break;
     case 'c-close': c.sel = null; champLobbyClosed = true; break;
-    case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = nextEmpty(c.sport, c.roster, c.sel); break; }
+    case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; if (DA_TIER_FILTER.capBlocks(cand, c.roster, c.sel)) { toast('God-tier limit: at most ' + DA_TIER_FILTER.GOD_CAP + ' God-tier characters per lineup.'); break; } c.roster[c.sel] = cand; c.query = ''; c.sel = nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
-    case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = draftCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
+    case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = draftCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) { const i = pool.findLastIndex(x => !DA_TIER_FILTER.capBlocks(x, c.roster, p.id)); if (i >= 0) c.roster[p.id] = pool.splice(i, 1)[0]; } c.sel = null; break; }
     case 'c-surge-close': c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-surge-edit': if(!handMode()&&c.surgeDialog){c.sel=c.surgeDialog;c.query='';}c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-variant': {
