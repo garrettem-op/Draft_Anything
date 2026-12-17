@@ -284,3 +284,22 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
 });
+
+test('Animal Instincts is fully audited, live, and keeps animal codenames out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/animal.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'animal')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='animal');
+    return {ok,missing:campaignAuditMissing('animal'),live:campaignAuditLive('animal'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','animal')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' animals for a limit of '+r.limit);
+  for(const id of ['mcu:Rocket','toons:Bugs Bunny','muppets:Kermit the Frog','pokemon:Bulbasaur','games:Sonic the Hedgehog','lotr:Smaug'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Black Panther','dc:Batman','dc:Catwoman','mcu:Spider-Man','muppets:Animal'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
