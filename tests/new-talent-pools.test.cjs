@@ -284,3 +284,22 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
 });
+
+test('Bullseye is fully audited, live, and keeps thrown weapons and bowless arrows out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/archer.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'archer')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='archer');
+    return {ok,missing:campaignAuditMissing('archer'),live:campaignAuditLive('archer'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','archer')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' archers for a limit of '+r.limit);
+  for(const id of ['mcu:Hawkeye','lotr:Legolas','dc:Green Arrow','games:Link','actionmovies:Neytiri','starwars:Chewbacca'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Yondu','mcu:Bullseye','toons:Sokka','lotr:Aragorn','dc:Batman'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
