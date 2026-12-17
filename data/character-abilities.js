@@ -5384,9 +5384,760 @@ const CHARACTER_ABILITY_RECORDS_SPAWN = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_INVINCIBLE = {
+  "invincible:Invincible": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "His powers arrive in #1 with Viltrumite flight; he flies to space, to Thraxa (#25) and through the Viltrumite War (#60-75).",
+      "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)",
+      "continuity": "Mark Grayson (Invincible) of Robert Kirkman's Invincible: the comic #1-144 with its Invincible Universe titles and the Prime Video series; the roster Mark is th",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency drops him (#50)"
+    }
+  ],
+  "invincible:Omni-Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at great speed and across space: he leaves Earth after fighting Mark (#12) and later flies home to Earth from Thraxa.",
+      "source": "https://imagecomics.fandom.com/wiki/Nolan_Grayson",
+      "continuity": "Nolan Grayson (Omni-Man) of Kirkman's Invincible: the comic #1-144 and its Invincible Universe titles, plus the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency drops him"
+    }
+  ],
+  "invincible:Thragg": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies between worlds and fights in space and at speed throughout the Viltrumite War and his final war against Earth (#75-76, #115-120).",
+      "source": "https://imagecomics.fandom.com/wiki/Thragg",
+      "continuity": "Thragg, Grand Regent of the Viltrum Empire, in Kirkman's Invincible comic #11-144 and the Prime Video series (seasons 3-4)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Conquest": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies to Earth from space and fights Mark through the sky and across the surface in #61-64.",
+      "source": "https://imagecomics.fandom.com/wiki/Conquest",
+      "continuity": "Conquest of Kirkman's Invincible: the comic #61-72 and the Prime Video series (season 3)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Overconfidence and love of the fight"
+    }
+  ],
+  "invincible:Anissa": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies between worlds and in space, crashing through the Coalition headquarters on Talescria (#74) and saving Monster Girl in space (#113).",
+      "source": "https://imagecomics.fandom.com/wiki/Anissa",
+      "continuity": "Anissa of Kirkman's Invincible: the comic #44-139 and the Prime Video series (seasons 2-3)",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Thaedus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in battle on Talescria (#74) and with Mark and Nolan through the planet Viltrum to destroy it (#75).",
+      "source": "https://imagecomics.fandom.com/wiki/Thaedus",
+      "continuity": "Thaedus of Kirkman's Invincible: the comic #23-75 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Kregg": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in the battles of Talescria (#74) and Viltrum (#75) and across Earth during the Flaxan invasion of London (#94).",
+      "source": "https://imagecomics.fandom.com/wiki/Kregg",
+      "continuity": "General Kregg of Kirkman's Invincible: the comic #29-144",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A Viltrumite-ear frequency"
+    }
+  ],
+  "invincible:Kid Omni-Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies as Kid Omni-Man from his debut (#51) and fights in space against Lucan (#71).",
+      "source": "https://imagecomics.fandom.com/wiki/Oliver_Grayson_II",
+      "continuity": "Oliver Grayson as Kid Omni-Man in Kirkman's Invincible: the comic #51-67 (the child era; he becomes Young Omni-Man in #68) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A child's temper and recklessness"
+    }
+  ],
+  "invincible:Atom Eve": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at about 130 mph on her own energy constructs (OHIU #1) and holds a force bubble in space during the Sequid war on Mars (#39-40).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "Moves objects by thought: telekinesis is listed among her powers with an issue cite (#113, Image Comics Database: Samantha Eve Wilkins).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from fatal wounds when trauma breaks her mental blocks: Conquest runs her through and she rebuilds her body (#63-64).",
+      "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+      "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Mental blocks stop her reshaping living matter"
+    }
+  ],
+  "invincible:Allen the Alien": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies through space at close to light speed and at Mach 10 in an atmosphere (OHIU #1), and carried Mark out of the sun's corona (#140).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks mind to mind and reads thoughts: telepathy is among his listed powers from his first fight with Mark (#5; OHIU #1).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrew lost limbs and organs within days after an Elia bomb nearly killed him (#128-129).",
+      "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+      "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A single, sensitive eye (#133)"
+    }
+  ],
+  "invincible:Battle Beast": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals at an accelerated rate (Battle Beast #7, cited by OHIU) and does not age (#67).",
+      "source": "https://imagecomics.fandom.com/wiki/Thokk",
+      "continuity": "Thokk (Battle Beast) of Kirkman's Invincible: the comic #19-120, his Invincible Universe mini-series and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Endless battle rage (a curse, #67)"
+    }
+  ],
+  "invincible:The Immortal": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at escape velocity within seconds and crosses from Switzerland to New Zealand in under four minutes (OHIU #1-2).",
+      "source": "https://imagecomics.fandom.com/wiki/The_Immortal",
+      "continuity": "The Immortal of Kirkman's Invincible: the comic #7-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Dismemberment leaves him catatonic until reassembled (#121)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrows organs and limbs in days and revives when his severed head is reattached (#9, #13; OHIU #1-2).",
+      "source": "https://imagecomics.fandom.com/wiki/The_Immortal",
+      "continuity": "The Immortal of Kirkman's Invincible: the comic #7-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Dismemberment leaves him catatonic until reassembled (#121)"
+    }
+  ],
+  "invincible:Robot": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "Fights through drones and robot bodies he builds and runs remotely, and built the device that broke the Sequid link (#37, #41).",
+      "source": "https://imagecomics.fandom.com/wiki/Rudolph_Conners",
+      "continuity": "Rudolph \"Rudy\" Conners (Robot) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "A frail human body behind the machines"
+    }
+  ],
+  "invincible:Rex Splode": [
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "His power came from chemical and cybernetic enhancement as a child spy, and he fights with a cybernetic left hand after #43 (Image Comics Database: Rex Sloan).",
+      "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan",
+      "continuity": "Rex Sloan (Rex Splode) of Kirkman's Invincible: the comic #2-60, Invincible Presents: Atom Eve & Rex Splode and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Can only charge inorganic matter"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Raised and trained as a covert operative and assassin for Director Radcliffe (Invincible Presents: Atom Eve & Rex Splode #1-3; OHIU #2).",
+      "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan",
+      "continuity": "Rex Sloan (Rex Splode) of Kirkman's Invincible: the comic #2-60, Invincible Presents: Atom Eve & Rex Splode and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Can only charge inorganic matter"
+    }
+  ],
+  "invincible:Dupli-Kate": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her power comes from an ancient emperor's curse on the Cha family line (#25). Judgement call: a magical origin, though she casts no spells.",
+      "source": "https://imagecomics.fandom.com/wiki/Kate_Cha",
+      "continuity": "Katherine Cha (Dupli-Kate) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each duplicate is only as tough as an ordinary woman"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Her duplicates are telepathically linked, sharing what each one sees and knows (OHIU #1, cited by the Image Comics Database: Kate Cha).",
+      "source": "https://imagecomics.fandom.com/wiki/Kate_Cha",
+      "continuity": "Katherine Cha (Dupli-Kate) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each duplicate is only as tough as an ordinary woman"
+    }
+  ],
+  "invincible:Monster Girl": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her monster form is the result of a curse laid on her by a practitioner's grandmother (#25). Judgement call: a magical origin, though she casts no spells.",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals when she reverts from monster form (Invincible Universe #6) and regenerates (#116).",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Her monster form stands 12 feet tall and weighs 2,800 lb (OHIU #2, cited by the Image Comics Database: Amanda).",
+      "source": "https://imagecomics.fandom.com/wiki/Amanda",
+      "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Every change reverses her aging"
+    }
+  ],
+  "invincible:Shrinking Ray": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Sheds mass to drift and fall slowly (OHIU #2). Judgement call: a slow glide counts for flight, as with other gliders.",
+      "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray",
+      "continuity": "Raymond (Shrinking Ray) of Kirkman's Invincible: the comic #9-40. The Prime Video series has a woman, Shrinking Rae, in this role; the drafted hero is the comic",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Ordinary human toughness"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Crept up on Mastermind unseen at six inches tall (#31) and beat Magmaniac by crawling inside his head (#19).",
+      "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray",
+      "continuity": "Raymond (Shrinking Ray) of Kirkman's Invincible: the comic #9-40. The Prime Video series has a woman, Shrinking Rae, in this role; the drafted hero is the comic",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Ordinary human toughness"
+    }
+  ],
+  "invincible:Black Samson": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Has an accelerated healing factor (OHIU #1, cited by the Image Comics Database: Markus Grimshaw).",
+      "source": "https://imagecomics.fandom.com/wiki/Markus_Grimshaw",
+      "continuity": "Markus Grimshaw (Black Samson) of Kirkman's Invincible: the comic #6-112 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "No flight"
+    }
+  ],
+  "invincible:Bulletproof": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at about 750 mph and into space, though he still needs air (OHIU #1; #88).",
+      "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph",
+      "continuity": "Zandale Randolph (Bulletproof) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drained after full exertion"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Recovered within about two weeks from Battle Beast's beating (#21), an accelerated recovery for the injuries shown.",
+      "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph",
+      "continuity": "Zandale Randolph (Bulletproof) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drained after full exertion"
+    }
+  ],
+  "invincible:Darkwing": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A genius scientist who fights with gadgets and equipment he builds himself (OHIU #1, cited by the Image Comics Database: Darkwing).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing",
+      "continuity": "Darkwing of Kirkman's Invincible: the comic #7 (with flashbacks, #11) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A night vigilante and master of disguise in a city of endless night (OHIU #1, cited by the Image Comics Database: Darkwing).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing",
+      "continuity": "Darkwing of Kirkman's Invincible: the comic #7 (with flashbacks, #11) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    }
+  ],
+  "invincible:War Woman": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: War Woman).",
+      "source": "https://imagecomics.fandom.com/wiki/War_Woman",
+      "continuity": "Holly Haven (War Woman) of Kirkman's Invincible: the comic #7 (and the later relaunch issues) and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "No match for a Viltrumite (#7)"
+    }
+  ],
+  "invincible:Cecil Stedman": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Runs the GDA's arsenal: teleporters, Reanimen, and the Viltrumite-ear frequency weapon he turned on Mark (#50).",
+      "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman",
+      "continuity": "Cecil Stedman of Kirkman's Invincible: Brit: Cold Death #1, the comic to #111 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body that needs chemical baths for its artificial skin"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Moves about by the GDA's teleportation device, his preferred way to travel (Image Comics Database: Cecil Stedman). Judgement call: device teleport counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman",
+      "continuity": "Cecil Stedman of Kirkman's Invincible: Brit: Cold Death #1, the comic to #111 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body that needs chemical baths for its artificial skin"
+    }
+  ],
+  "invincible:Angstrom Levy": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "Opens portals to other realities and through them crosses from place to place, sending Mark through a chain of dimensions (#17, #33). Judgement call: portal travel counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Angstrom_Levy",
+      "continuity": "Angstrom Levy of Kirkman's Invincible: the comic #16-108 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Blind hatred of Mark"
+    }
+  ],
+  "invincible:Dinosaurus": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A genius in dinosaur form who builds bombs and devices, such as the Greenland bomb that floods the world's cities (#99).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Teleports to Los Angeles by technology during his last plan (#99). Judgement call: device teleport counts.",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates his wounds when he reverts from the dinosaur to his human form (#91).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "His dinosaur form is a tyrannosaur-sized creature far above the eight-foot line (judgement call from the art; the wiki gives no height).",
+      "source": "https://imagecomics.fandom.com/wiki/David_Anders",
+      "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+    }
+  ],
+  "invincible:Powerplex": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by propelling himself on his own energy bolts (#59). Judgement call: propulsion flight counts.",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Releases the energy he absorbs as electric blasts through the bio-therm discs on his suit (#59; Image Comics Database: Scott Duvall).",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "His blasts run through the bio-therm discs of a suit he built as a GDA scientist (#59).",
+      "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+      "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Drains if held so he cannot release energy"
+    }
+  ],
+  "invincible:Aquarus": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Amphibious without limit; swims at 63 mph, or 500 mph by supercavitation, and withstands ocean depths (OHIU #1).",
+      "source": "https://imagecomics.fandom.com/wiki/Aquarus",
+      "continuity": "Aquarus of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Weakens out of water: about 4 tons after an hour dry"
+    }
+  ],
+  "invincible:Martian Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks telepathically with anyone in his line of sight (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Can copy people well enough to fool retina and fingerprint scans (OHIU #2), a power for infiltration.",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from injuries (OHIU #2, cited by the Image Comics Database: Martian Man).",
+      "source": "https://imagecomics.fandom.com/wiki/Martian_Man",
+      "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Strength only about 2 tons even as a gorilla"
+    }
+  ],
+  "invincible:Green Ghost": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at high speed in his near-massless state and survives in space (OHIU #1, cited by the Image Comics Database: Green Ghost II).",
+      "source": "https://imagecomics.fandom.com/wiki/Green_Ghost_II",
+      "continuity": "Green Ghost of Kirkman's Invincible: the comic #7. In the comic he is the second Green Ghost, a man; the Prime Video series has a woman in the role. The drafted",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Only a month of experience"
+    }
+  ],
+  "invincible:Darkwing II": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights with gadgets: explosives, nerve toxins, smoke bombs, bolarangs, a grapple gun and a thin strength exoskeleton (OHIU #1; #21).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Strikes from shadows and smoke and slips away through the Shadowverse (#21, #49).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "Steps into the Shadowverse through shadows, where a short trip crosses a long distance on Earth (OHIU #1, cited by the Image Comics Database: Darkwing II).",
+      "source": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+      "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "An ordinary human body"
+    }
+  ],
+  "invincible:Mauler Twins": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "Genius scientists who build cloning machines, robot armies and the memory machine that changed Angstrom Levy (#2, #24).",
+      "source": "https://imagecomics.fandom.com/wiki/Mauler",
+      "continuity": "The Mauler Twins of Kirkman's Invincible: the comic #2-52 and later issues, Guarding the Globe and the Prime Video series",
+      "verification": "credible",
+      "audit": "2026-12-invincible",
+      "limitation": "Each claims to be the original and they bicker"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_INVINCIBLE]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -6844,6 +7595,39 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
     "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
+  }),
+  invincible: Object.freeze({
+    "Invincible": ["flight", "natural-flight"],
+    "Omni-Man": ["flight", "natural-flight"],
+    "Thragg": ["flight", "natural-flight"],
+    "Conquest": ["flight", "natural-flight"],
+    "Anissa": ["flight", "natural-flight"],
+    "Thaedus": ["flight", "natural-flight"],
+    "Kregg": ["flight", "natural-flight"],
+    "Kid Omni-Man": ["flight", "natural-flight"],
+    "Atom Eve": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "self-regeneration"],
+    "Allen the Alien": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration"],
+    "Battle Beast": ["healing", "self-regeneration"],
+    "The Immortal": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Robot": ["tech", "inventor"],
+    "Rex Splode": ["tech", "cyborg", "stealth", "infiltration"],
+    "Dupli-Kate": ["magic", "innate-magic", "psychic", "telepathy"],
+    "Monster Girl": ["magic", "innate-magic", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Shrinking Ray": ["flight", "glide", "stealth", "infiltration"],
+    "Black Samson": ["healing", "self-regeneration"],
+    "Bulletproof": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Darkwing": ["tech", "inventor", "stealth", "infiltration"],
+    "War Woman": ["flight", "natural-flight"],
+    "Cecil Stedman": ["tech", "gadgets", "teleport", "self-teleport"],
+    "Angstrom Levy": ["teleport", "portals"],
+    "Dinosaurus": ["tech", "inventor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Powerplex": ["flight", "natural-flight", "electric", "electric-control", "tech", "powered-armor"],
+    "Red Rush": [],
+    "Aquarus": ["aquatic", "water-breathing"],
+    "Martian Man": ["flight", "natural-flight", "psychic", "telepathy", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Green Ghost": ["flight", "natural-flight"],
+    "Darkwing II": ["tech", "gadgets", "stealth", "infiltration", "teleport", "dimensional-transport"],
+    "Mauler Twins": ["tech", "inventor"],
   }),
   actionmovies: Object.freeze({
     "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],

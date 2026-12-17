@@ -325,6 +325,8 @@ test('roster-wide evidence coverage is measured and far from complete', () => {
   assert.equal(out.errors, 0, 'every roster identity yields a profile');
   assert.ok(out.total >= 1300);
   assert.equal(out.reviewed + out.provisional + out.unknown, out.total);
-  assert.ok(out.reviewed / out.total < 0.1, 'typed combat coverage is a small sample; the #83 atlas is not done');
+  // 0.15 (was 0.1) since the Invincible pool add (2026-12-17): its 31 fully reviewed characters bring reviewed coverage to about 11%,
+  // still a small sample of the roster.
+  assert.ok(out.reviewed / out.total < 0.15, 'typed combat coverage is a small sample; the #83 atlas is not done');
   assert.ok(out.formsReviewed < out.forms, 'most alternate forms are unreviewed and stay power-less');
 });

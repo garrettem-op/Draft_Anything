@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "1d835930e225672b625ec702ee1284a9ef76760e5597ba152fc4ba28af668d54",
- "grants": 1546,
+ "indexDigest": "d974a20e152244be471d3f0aec9dccce00ffbdee0f722a7390c24b2ccf9689fd",
+ "grants": 1599,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1123,
+  "credible": 1176,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 310,
+  "review": 363,
   "automated": 949,
   "none": 263
  },
@@ -106,6 +106,14 @@
    "investigate": 0,
    "unsourced": 0
   },
+  "invincible": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 53,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
+  },
   "actionmovies": {
    "owner-ruling": 0,
    "corroborated": 0,
@@ -119,7 +127,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 161,
+   "credible": 178,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -127,7 +135,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 158,
+   "credible": 160,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -135,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 108,
+   "credible": 112,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -143,7 +151,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 28,
+   "credible": 29,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -167,7 +175,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 82,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 86,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +191,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 102,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -191,7 +199,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 120,
+   "credible": 124,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -199,7 +207,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 74,
+   "credible": 83,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 57,
+   "credible": 59,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -216,7 +224,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 847,
+  "credible": 900,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -224,7 +232,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 261,
-  "community\t*.fandom.com": 611,
+  "community\t*.fandom.com": 664,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -21533,6 +21541,695 @@
     "community"
    ],
    "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
+  },
+  {
+   "id": "invincible:Invincible",
+   "pool": "invincible",
+   "character": "Invincible",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)"
+  },
+  {
+   "id": "invincible:Omni-Man",
+   "pool": "invincible",
+   "character": "Omni-Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Nolan_Grayson"
+  },
+  {
+   "id": "invincible:Thragg",
+   "pool": "invincible",
+   "character": "Thragg",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Thragg"
+  },
+  {
+   "id": "invincible:Conquest",
+   "pool": "invincible",
+   "character": "Conquest",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Conquest"
+  },
+  {
+   "id": "invincible:Anissa",
+   "pool": "invincible",
+   "character": "Anissa",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Anissa"
+  },
+  {
+   "id": "invincible:Thaedus",
+   "pool": "invincible",
+   "character": "Thaedus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Thaedus"
+  },
+  {
+   "id": "invincible:Kregg",
+   "pool": "invincible",
+   "character": "Kregg",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Kregg"
+  },
+  {
+   "id": "invincible:Kid Omni-Man",
+   "pool": "invincible",
+   "character": "Kid Omni-Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Oliver_Grayson_II"
+  },
+  {
+   "id": "invincible:Atom Eve",
+   "pool": "invincible",
+   "character": "Atom Eve",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
+  },
+  {
+   "id": "invincible:Atom Eve",
+   "pool": "invincible",
+   "character": "Atom Eve",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
+  },
+  {
+   "id": "invincible:Atom Eve",
+   "pool": "invincible",
+   "character": "Atom Eve",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
+  },
+  {
+   "id": "invincible:Allen the Alien",
+   "pool": "invincible",
+   "character": "Allen the Alien",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
+  },
+  {
+   "id": "invincible:Allen the Alien",
+   "pool": "invincible",
+   "character": "Allen the Alien",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
+  },
+  {
+   "id": "invincible:Allen the Alien",
+   "pool": "invincible",
+   "character": "Allen the Alien",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
+  },
+  {
+   "id": "invincible:Battle Beast",
+   "pool": "invincible",
+   "character": "Battle Beast",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Thokk"
+  },
+  {
+   "id": "invincible:The Immortal",
+   "pool": "invincible",
+   "character": "The Immortal",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/The_Immortal"
+  },
+  {
+   "id": "invincible:The Immortal",
+   "pool": "invincible",
+   "character": "The Immortal",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/The_Immortal"
+  },
+  {
+   "id": "invincible:Robot",
+   "pool": "invincible",
+   "character": "Robot",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Rudolph_Conners"
+  },
+  {
+   "id": "invincible:Rex Splode",
+   "pool": "invincible",
+   "character": "Rex Splode",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan"
+  },
+  {
+   "id": "invincible:Rex Splode",
+   "pool": "invincible",
+   "character": "Rex Splode",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan"
+  },
+  {
+   "id": "invincible:Dupli-Kate",
+   "pool": "invincible",
+   "character": "Dupli-Kate",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Kate_Cha"
+  },
+  {
+   "id": "invincible:Dupli-Kate",
+   "pool": "invincible",
+   "character": "Dupli-Kate",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Kate_Cha"
+  },
+  {
+   "id": "invincible:Monster Girl",
+   "pool": "invincible",
+   "character": "Monster Girl",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Amanda"
+  },
+  {
+   "id": "invincible:Monster Girl",
+   "pool": "invincible",
+   "character": "Monster Girl",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Amanda"
+  },
+  {
+   "id": "invincible:Monster Girl",
+   "pool": "invincible",
+   "character": "Monster Girl",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Amanda"
+  },
+  {
+   "id": "invincible:Shrinking Ray",
+   "pool": "invincible",
+   "character": "Shrinking Ray",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray"
+  },
+  {
+   "id": "invincible:Shrinking Ray",
+   "pool": "invincible",
+   "character": "Shrinking Ray",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray"
+  },
+  {
+   "id": "invincible:Black Samson",
+   "pool": "invincible",
+   "character": "Black Samson",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Markus_Grimshaw"
+  },
+  {
+   "id": "invincible:Bulletproof",
+   "pool": "invincible",
+   "character": "Bulletproof",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph"
+  },
+  {
+   "id": "invincible:Bulletproof",
+   "pool": "invincible",
+   "character": "Bulletproof",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph"
+  },
+  {
+   "id": "invincible:Darkwing",
+   "pool": "invincible",
+   "character": "Darkwing",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Darkwing"
+  },
+  {
+   "id": "invincible:Darkwing",
+   "pool": "invincible",
+   "character": "Darkwing",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Darkwing"
+  },
+  {
+   "id": "invincible:War Woman",
+   "pool": "invincible",
+   "character": "War Woman",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/War_Woman"
+  },
+  {
+   "id": "invincible:Cecil Stedman",
+   "pool": "invincible",
+   "character": "Cecil Stedman",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman"
+  },
+  {
+   "id": "invincible:Cecil Stedman",
+   "pool": "invincible",
+   "character": "Cecil Stedman",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman"
+  },
+  {
+   "id": "invincible:Angstrom Levy",
+   "pool": "invincible",
+   "character": "Angstrom Levy",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Angstrom_Levy"
+  },
+  {
+   "id": "invincible:Dinosaurus",
+   "pool": "invincible",
+   "character": "Dinosaurus",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
+  },
+  {
+   "id": "invincible:Dinosaurus",
+   "pool": "invincible",
+   "character": "Dinosaurus",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
+  },
+  {
+   "id": "invincible:Dinosaurus",
+   "pool": "invincible",
+   "character": "Dinosaurus",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
+  },
+  {
+   "id": "invincible:Dinosaurus",
+   "pool": "invincible",
+   "character": "Dinosaurus",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
+  },
+  {
+   "id": "invincible:Powerplex",
+   "pool": "invincible",
+   "character": "Powerplex",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
+  },
+  {
+   "id": "invincible:Powerplex",
+   "pool": "invincible",
+   "character": "Powerplex",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
+  },
+  {
+   "id": "invincible:Powerplex",
+   "pool": "invincible",
+   "character": "Powerplex",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
+  },
+  {
+   "id": "invincible:Aquarus",
+   "pool": "invincible",
+   "character": "Aquarus",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Aquarus"
+  },
+  {
+   "id": "invincible:Martian Man",
+   "pool": "invincible",
+   "character": "Martian Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+  },
+  {
+   "id": "invincible:Martian Man",
+   "pool": "invincible",
+   "character": "Martian Man",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+  },
+  {
+   "id": "invincible:Martian Man",
+   "pool": "invincible",
+   "character": "Martian Man",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+  },
+  {
+   "id": "invincible:Martian Man",
+   "pool": "invincible",
+   "character": "Martian Man",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+  },
+  {
+   "id": "invincible:Green Ghost",
+   "pool": "invincible",
+   "character": "Green Ghost",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Green_Ghost_II"
+  },
+  {
+   "id": "invincible:Darkwing II",
+   "pool": "invincible",
+   "character": "Darkwing II",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+  },
+  {
+   "id": "invincible:Darkwing II",
+   "pool": "invincible",
+   "character": "Darkwing II",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+  },
+  {
+   "id": "invincible:Darkwing II",
+   "pool": "invincible",
+   "character": "Darkwing II",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+  },
+  {
+   "id": "invincible:Mauler Twins",
+   "pool": "invincible",
+   "character": "Mauler Twins",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Mauler"
   },
   {
    "id": "actionmovies:Connor MacLeod",

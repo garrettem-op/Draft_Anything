@@ -402,7 +402,7 @@ details.st-row .roster-mini { padding-top: 10px; }
 
 /* Championship: perfect season */
 .uchip { display: inline-block; vertical-align: 1px; margin-left: 4px; font-family: var(--f-mono); font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 1px 5px; border-radius: 4px; color: #fff; background: #5B6670; white-space: nowrap; }
-.uchip.u-nba { background: #1D4E9E; } .uchip.u-mcu { background: #B4232A; } .uchip.u-toons { background: #6A3BB8; } .uchip.u-muppets { background: #2E8B45; } .uchip.u-games { background: #3A3F8F; } .uchip.u-pokemon { background: #C9561F; } .uchip.u-starwars { background: #1C1C1C; } .uchip.u-dc { background: #2157A5; } .uchip.u-lotr { background: #3C6540; } .uchip.u-harrypotter { background: #604A7C; } .uchip.u-actionmovies { background: #772B23; } .uchip.u-anime { background: #D9442B; } .uchip.u-mashup { background: #8A5A00; } .uchip.u-custom { background: #0F7C8C; }
+.uchip.u-nba { background: #1D4E9E; } .uchip.u-mcu { background: #B4232A; } .uchip.u-toons { background: #6A3BB8; } .uchip.u-muppets { background: #2E8B45; } .uchip.u-games { background: #3A3F8F; } .uchip.u-pokemon { background: #C9561F; } .uchip.u-starwars { background: #1C1C1C; } .uchip.u-dc { background: #2157A5; } .uchip.u-lotr { background: #3C6540; } .uchip.u-harrypotter { background: #604A7C; } .uchip.u-actionmovies { background: #772B23; } .uchip.u-anime { background: #D9442B; } .uchip.u-invincible { background: #1E4FA0; } .uchip.u-mashup { background: #8A5A00; } .uchip.u-custom { background: #0F7C8C; }
 .game .w .uchip, .game .l .uchip { font-size: 9px; }
 .result-hero .meter { height: 8px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; max-width: 520px; margin: 4px 0 8px; }
 .result-hero .meter i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
@@ -716,6 +716,7 @@ html.draft-active .clock .who, html.draft-active .clock .time { font-size: 17px;
 .trading-card .tc-art[data-pool="harrypotter"] { background: radial-gradient(ellipse at 50% 28%, #d6bea3, #51406a); }
 .trading-card .tc-art[data-pool="actionmovies"] { background: radial-gradient(ellipse at 50% 28%, #f0bd79, #67241e); }
 .trading-card .tc-art[data-pool="anime"] { background: radial-gradient(ellipse at 50% 28%, #ffd0a8, #a8321f); }
+.trading-card .tc-art[data-pool="invincible"] { background: radial-gradient(ellipse at 50% 28%, #ffe07a, #1e4fa0); }
 
 
 /* Individually recognizable pool emblems instead of the generic DA logo. */
@@ -739,6 +740,7 @@ html.draft-active .clock .who, html.draft-active .clock .time { font-size: 17px;
 .trading-card .tc-name > .tc-pool-harrypotter { background: #604a78; color: #e5c879; }
 .trading-card .tc-name > .tc-pool-actionmovies { background: #772b23; color: #f5b96b; }
 .trading-card .tc-name > .tc-pool-anime { background: #d9442b; color: #fff1d6; }
+.trading-card .tc-name > .tc-pool-invincible { background: #1e4fa0; color: #ffd84a; }
 .trading-card .tc-name > .tc-pool-mashup { background: #9056a4; color: #fff1c3; }
 @media (max-width:899px) {
   .trading-card .tc-name > .tc-pool-mark { flex:0 0 18px; width:18px; height:18px; min-width:18px; }
@@ -1514,12 +1516,14 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/pools-harry-potter.js?v=20261130-v2"></script>
 <script src="data/pools-action-movies.js?v=20261214-roster"></script>
 <script src="data/pools-anime.js?v=20261214-anime"></script>
+<script src="data/pools-invincible.js?v=20261217-invincible"></script>
 <script src="data/new-pool-traits.js?v=20261215-no-powers"></script>
 <script src="data/new-pool-powers.js"></script>
 <script src="data/pool-lore-dc.js?v=20261214-roster"></script>
 <script src="data/pool-lore-middle-earth.js"></script>
 <script src="data/pool-lore-harry-potter.js"></script>
 <script src="data/pool-lore-anime.js?v=20261214-anime"></script>
+<script src="data/pool-lore-invincible.js?v=20261217-invincible"></script>
 <script src="data/character-images.js"></script>
 <script src="data/character-abilities.js?v=20261214-ghost-protocol"></script>
 <script src="data/campaign-eligibility.js"></script>
@@ -4094,7 +4098,7 @@ function sportGlyph(sportKey) {
 // Player tokens: a designed jersey for every candidate. No photos or character art.
 // Pool sets the kit colors; on the field the jersey takes the team color.
 const JERSEY = 'M12 4 L16 4 Q20 8.5 24 4 L28 4 L36.5 10.5 L32.5 17.5 L29 15.5 L29 35.5 Q20 37.5 11 35.5 L11 15.5 L7.5 17.5 L3.5 10.5 Z';
-const POOL_KIT = { nba: ['#1D4E9E', '#F2B33A'], mcu: ['#B4232A', '#F5C64F'], toons: ['#6A3BB8', '#FF8C2A'], muppets: ['#2E8B45', '#F7D84A'], games: ['#3A3F8F', '#5BD2F0'], pokemon: ['#E0662A', '#1F3A68'], starwars: ['#1C1C1C', '#FFE81F'], dc: ['#2157A5', '#F9C53C'], lotr: ['#3C6540', '#D6B86E'], harrypotter: ['#604A7C', '#D8B777'], actionmovies: ['#772B23', '#F5B96B'], anime: ['#D9442B', '#FFE08A'] };
+const POOL_KIT = { nba: ['#1D4E9E', '#F2B33A'], mcu: ['#B4232A', '#F5C64F'], toons: ['#6A3BB8', '#FF8C2A'], muppets: ['#2E8B45', '#F7D84A'], games: ['#3A3F8F', '#5BD2F0'], pokemon: ['#E0662A', '#1F3A68'], starwars: ['#1C1C1C', '#FFE81F'], dc: ['#2157A5', '#F9C53C'], lotr: ['#3C6540', '#D6B86E'], harrypotter: ['#604A7C', '#D8B777'], actionmovies: ['#772B23', '#F5B96B'], anime: ['#D9442B', '#FFE08A'], invincible: ['#1E4FA0', '#F2C230'] };
 const CUSTOM_KIT = ['#0F7C8C', '#F4E9D8'];
 // Real jersey numbers for the NBA pool (the number each is best known for).
 const NBA_NUM = {
@@ -4565,7 +4569,7 @@ POOLS.mashup = { id: 'mashup', name: 'All-Star Mashup', short: 'Mashup', blurb: 
 function mashupOnly(id) { const seen = new Set(getCands('games').map(c => c.n)); return getCands(id).filter(c => !seen.has(c.n)); }
 // Mashup selections are encoded in the pool ID so saved drafts and multiplayer
 // contests preserve the exact same universe subset across devices.
-const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr', 'harrypotter', 'actionmovies', 'anime', 'mashup'];
+const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr', 'harrypotter', 'actionmovies', 'anime', 'invincible', 'mashup'];
 if (POOLS.rangers) BUILTIN.splice(BUILTIN.indexOf('mashup'), 0, 'rangers');
 const MASHUP_SOURCES = BUILTIN.filter(id => id !== 'mashup');
 function isMashupId(id) { return id === 'mashup' || (typeof id === 'string' && id.startsWith('mashup:')); }
@@ -4908,7 +4912,7 @@ function guideCollection(id) {
         effect:force?(profile.effect||'')+' ToonForce multiplies this character\'s normal role fit by ×'+toonForceMultiplier({pool:'toons',n:name},'basketball',{})+' in regulated sports and ×'+toonForceMultiplier({pool:'toons',n:name},'brawl',{})+' in Battle Royale; no team-wide aura.':profile.effect}];
     }));
   }
-  if (['dc','lotr','harrypotter','anime'].includes(id)) {
+  if (['dc','lotr','harrypotter','anime','invincible'].includes(id)) {
     return Object.fromEntries(getCands(id).map(c => {
       const research = window.DA_POOL_LORE?.[id]?.[c.n] || {};
       return [c.n, {
@@ -4927,7 +4931,7 @@ function guideCollection(id) {
 }
 function renderGuideModal() {
   if (S.modal !== 'guide') return '';
-  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime'].filter(p => Object.keys(guideCollection(p)).length);
+  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime','invincible'].filter(p => Object.keys(guideCollection(p)).length);
   if (!enabled.includes(S.guidePool)) S.guidePool = enabled[0] || 'mcu';
   const coll = guideCollection(S.guidePool);
   const names = Object.keys(coll);
@@ -4939,7 +4943,7 @@ function renderGuideModal() {
   const bullets = (items, empty) => list(items).length ? '<ul>' + list(items).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p class="muted">'+esc(empty)+'</p>';
   return `<div class="modal-back" data-act="close-modal"><div class="modal guide-modal" role="dialog" aria-modal="true" aria-label="Character research guide" data-stop="1">
     <div class="row" style="justify-content:space-between"><div><span class="eyebrow">Draft Anything research</span><h2 class="h">Character Guide</h2></div><button class="btn small" data-act="close-modal">Close</button></div>
-    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':'Cartoons'}</button>`).join('')}
+    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':p==='invincible'?'Invincible':'Cartoons'}</button>`).join('')}
       <input id="guide-q" aria-label="Find a character" type="search" data-input="guide-q" placeholder="Search ${names.length} characters" value="${esc(S.guideQuery)}">
       <button class="btn small" data-act="guide-reveal">${S.guideScores?'Hide scores':'Reveal scores'}</button>
     </div>
@@ -5204,6 +5208,7 @@ function handPoolMark(poolId) {
     lotr: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.7"/><path d="M8 5.1 12 2.2l4 2.9M7 18.9l5 2.7 5-2.7"/>',
     harrypotter: '<path d="m5 19 12-12m-2-2 4 4M4 20l2-2M7 4l.8 2.2L10 7l-2.2.8L7 10l-.8-2.2L4 7l2.2-.8zM19.5 14l.6 1.5 1.4.5-1.4.5-.6 1.5-.5-1.5-1.5-.5 1.5-.5z"/>',
     anime: '<path d="M12 3.5c4.7 0 8.5 3.8 8.5 8.5s-3.8 8.5-8.5 8.5S3.5 16.7 3.5 12 7.3 3.5 12 3.5z"/><path d="m12 7 1.3 3.2 3.4.2-2.6 2.2.8 3.4-2.9-1.8-2.9 1.8.8-3.4-2.6-2.2 3.4-.2z"/>',
+    invincible: '<path d="M5 3.5h14v4.2h-4.8v8.6H19v4.2H5v-4.2h4.8V7.7H5z"/>',
     mashup: '<path d="m12 2 2.1 7 7.4 3-7.4 2.9L12 22l-2.1-7.1L2.5 12l7.4-3zM19 3l.6 1.6L21 5l-1.4.6L19 7l-.5-1.4L17 5l1.5-.4z"/>'
   };
   const kind = Object.hasOwn(glyphs,poolId) ? poolId : 'custom';
@@ -5509,7 +5514,7 @@ function champResultText() {
 // Each opponent comes from ONE universe (NBA, Marvel, Cartoons, Muppets); mixed All-Star
 // teams only show up when you cast from the All-Star Mashup yourself.
 const LEAGUE_SIZE = { basketball: 30, football: 16, soccer: 20, baseball: 30, hockey: 32, volleyball: 14, brawl: 16 };
-const UNIVERSE_LABEL = { nba: 'NBA', mcu: 'Marvel', toons: 'Cartoons', muppets: 'Muppets', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', dc: 'DC Comics', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', mashup: 'All-Stars' };
+const UNIVERSE_LABEL = { nba: 'NBA', mcu: 'Marvel', toons: 'Cartoons', muppets: 'Muppets', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', dc: 'DC Comics', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', invincible: 'Invincible', mashup: 'All-Stars' };
 function universeLabel(id) { return UNIVERSE_LABEL[id] || (S.custom[id] ? (S.custom[id].short || S.custom[id].name) : 'Custom'); }
 
 function shuffleWith(arr, rng) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }

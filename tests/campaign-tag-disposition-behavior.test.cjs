@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (96 bases and 47 forms, 16 tags each; the Black Order (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian) added 2026-12-16; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form the Toons top-45 batch of 18 characters, and Wario plus the Action Movies seven added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (127 bases and 48 forms, 16 tags each; the Invincible pool's 31 characters and the Emperor Mark form added 2026-12-17; the Black Order (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian) added 2026-12-16; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form the Toons top-45 batch of 18 characters, and Wario plus the Action Movies seven added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -55,6 +55,10 @@ const EXPECTED_BASE=[
   ['mcu:Tiamut the Dreaming Celestial','red',false],['mcu:Tiamut the Dreaming Celestial','healing',true],
   ['starwars:Darth Plagueis','psychic',true],['starwars:Darth Plagueis','fire',false],
   // Anime pool (2026-12-14): Instant Transmission, Reverse Cursed Technique, Ichigo's age, Kamui, Saitama's leaps.
+  // Invincible pool (2026-12-17): Viltrumite flight, Allen's telepathy, Eve's regeneration, Cecil's teleporter, Monster Girl's size, Robot is mortal.
+  ['invincible:Omni-Man','flight',true],['invincible:Omni-Man','red',true],['invincible:Thragg','healing',false],['invincible:Allen the Alien','psychic',true],
+  ['invincible:Atom Eve','healing',true],['invincible:Atom Eve','kids',true],['invincible:Cecil Stedman','teleport',true],['invincible:Cecil Stedman','mortal',true],
+  ['invincible:Monster Girl','giants',true],['invincible:Monster Girl','kids',false],['invincible:Robot','mortal',true],['invincible:Aquarus','aquatic',true],
   ['anime:Goku','teleport',true],['anime:Goku','magic',false],['anime:Satoru Gojo','healing',true],['anime:Satoru Gojo','teleport',true],
   ['anime:Ichigo Kurosaki','kids',true],['anime:Ichigo Kurosaki','magic',false],['anime:Tobi (Obito Uchiha)','teleport',true],
   ['anime:Saitama','flight',false],['anime:Saitama','mortal',false],['anime:Jinbe','aquatic',true],['anime:Doraemon','tech',true],
@@ -75,6 +79,7 @@ const EXPECTED_BASE=[
 ];
 const EXPECTED_FORM=[
   ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
+  ['invincible:Invincible','Emperor Mark','kids',false],['invincible:Invincible','Emperor Mark','flight',true],['invincible:Invincible','Emperor Mark','red',false],
   ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
   ['anime:Goku','Ultra Instinct','teleport',true],['anime:Ichigo Kurosaki','Vasto Lorde Ichigo','healing',true],
   ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
@@ -121,7 +126,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, and Spawn added 2026-12-17) is what the evaluator does',()=>{
+test('sweep: every ledger decision (127 bases x 16 tags, 48 forms x 16 tags, Invincible pool, Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, and Spawn added 2026-12-17) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -139,7 +144,7 @@ test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anim
       cells++;
     }
   }
-  assert.equal(bases,96);assert.equal(forms,47);assert.equal(cells,143*16);
+  assert.equal(bases,127);assert.equal(forms,48);assert.equal(cells,175*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

@@ -3088,6 +3088,15 @@
       "continuity": "Image Comics",
       "source": "https://spawn.fandom.com/wiki/Spawn"
     }
+  ],
+  "invincible:Invincible": [
+    {
+      "name": "Emperor Mark",
+      "changes": {"str": 3, "end": 2, "iq": 10, "clu": 4, "ldr": 15, "tch": 10},
+      "origin": "Invincible #141-144 (2018): Mark kills Thragg and becomes Emperor of the Viltrum Empire",
+      "continuity": "Invincible (Image Comics)",
+      "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
