@@ -150,6 +150,19 @@ Where the record shows a mind or magic power working on that exact opponent (Lú
 | Batman | Bane | even | 1.15 | 40 to 60% |
 | Superman | Darkseid | even | 1.2 | 35 to 60% |
 
+## 13. Speed classes (owner ruling, 2026-12-17)
+
+On the 1-99 scale the Flash (Speed 99) and an Elf-lord (88) are both "very fast", and Speed only fed initiative and hit chance, so the Flash beat Fëanor 53% of the time. Speed-debate communities (VS Battles, Death Battle) rate speed on its own scale: a large speed gap decides a fight unless the slower fighter can shrug off every blow. `data/speed-classes.js` lists documented speed classes with a feat and a source: 1 superhuman, 2 supersonic (Sonic, Thor, Wonder Woman, Makkari, Iron Man's armours), 3 light speed (the Speed Force runners, Kryptonians, Viltrumites, the Silver Surfer, Dragon Ball's top fighters). Everyone else is class 0; cartoons keep cartoon physics. A form keeps its base class.
+
+A fighter two or more classes faster than its opponent outpaces it:
+
+- it takes a speed action each round (at the second action's 0.82 damage), used only on an opponent it outpaces;
+- that opponent's aimed blows land 30 points less often (floor 30%); an area or splash blast and an unaimed power (reality, cosmic, magic, psychic, control, time) still land.
+
+Speed is equalized by matching speed (one class apart is no edge), a combat rank (Galactus, Odin), and a beyond-human body (guard tier 3 or more): speed cannot knock out what it cannot hurt (the Flash against the Hulk or a Balrog), and such powerhouses fight at speeds their peers can follow (Doomsday with Superman, Battle Beast with Invincible). Time travel and erasing opponents from history are not modelled: they would make the Speed Force runners win every fight. Version 2 only.
+
+Measured (200 seeded duels, Damage slot, before to after): Wally West vs Fëanor 53% to 98%, vs Black Panther 58% to 100%, vs Captain America 71% to 100%, vs Batman 78% to 100%; Sonic vs Captain America 37% to 81%; Makkari vs Black Widow 59% to 100%. Unchanged: Wally vs Omni-Man 45%, vs Superman 40%, vs Thor 46%, vs the Hulk 43%, vs Durin's Bane 37%, vs Galactus 0%; Barry Allen vs Reverse-Flash 52%; Thor vs Iron Man 56%; Superman vs Wonder Woman 35%.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 
