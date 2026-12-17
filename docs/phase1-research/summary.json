@@ -24,14 +24,14 @@
     "base": 1313,
     "forms": 300,
     "cells": 25808,
-    "yes": 2618,
-    "no": 5963,
-    "needsReview": 17227,
+    "yes": 2765,
+    "no": 6054,
+    "needsReview": 16989,
     "existingSourceYes": 1321,
     "existingCarryoverYes": 255,
     "existingTraitYes": 588,
-    "individualFormYes": 252,
-    "individualFormNo": 313,
+    "individualFormYes": 399,
+    "individualFormNo": 404,
     "explicitDisputeNo": 30,
     "formIdentityYes": 34,
     "formIdentityNo": 171,
@@ -54,16 +54,16 @@
       "mcu": {
         "characters": 184,
         "forms": 93,
-        "yes": 465,
-        "no": 869,
-        "needsReview": 3098
+        "yes": 518,
+        "no": 884,
+        "needsReview": 3030
       },
       "toons": {
         "characters": 152,
         "forms": 12,
-        "yes": 252,
-        "no": 364,
-        "needsReview": 2008
+        "yes": 255,
+        "no": 381,
+        "needsReview": 1988
       },
       "muppets": {
         "characters": 101,
@@ -75,44 +75,44 @@
       "games": {
         "characters": 137,
         "forms": 71,
-        "yes": 443,
-        "no": 1444,
-        "needsReview": 1441
+        "yes": 462,
+        "no": 1461,
+        "needsReview": 1405
       },
       "pokemon": {
         "characters": 151,
         "forms": 40,
-        "yes": 381,
-        "no": 67,
-        "needsReview": 2608
+        "yes": 390,
+        "no": 80,
+        "needsReview": 2586
       },
       "starwars": {
         "characters": 108,
         "forms": 8,
-        "yes": 219,
-        "no": 236,
-        "needsReview": 1401
+        "yes": 233,
+        "no": 238,
+        "needsReview": 1385
       },
       "dc": {
         "characters": 105,
         "forms": 41,
-        "yes": 232,
-        "no": 271,
-        "needsReview": 1833
+        "yes": 268,
+        "no": 282,
+        "needsReview": 1786
       },
       "lotr": {
         "characters": 115,
         "forms": 8,
-        "yes": 129,
-        "no": 133,
-        "needsReview": 1706
+        "yes": 133,
+        "no": 141,
+        "needsReview": 1694
       },
       "harrypotter": {
         "characters": 106,
         "forms": 12,
-        "yes": 225,
-        "no": 147,
-        "needsReview": 1516
+        "yes": 234,
+        "no": 155,
+        "needsReview": 1499
       },
       "anime": {
         "characters": 12,

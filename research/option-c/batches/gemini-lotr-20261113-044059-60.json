@@ -44,6 +44,10 @@
         {
           "title": "The Silmarillion / J.R.R. Tolkien Legendarium",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Silmarillion",
+          "kind": "sequel"
         }
       ],
       "limitations": [
@@ -61,6 +65,10 @@
         {
           "url": "https://glyphweb.com/arda/p/powersofarda.php",
           "supports": "Estë the Gentle brings healing and rest; spouse of Lórien, with whom she dwells in his gardens."
+        },
+        {
+          "url": "https://lotr.fandom.com/wiki/Est%C3%AB",
+          "supports": "Estë the Gentle, Vala of healing and rest, wife of Irmo, sleeps by day on an island in the Lake of Lórellin."
         }
       ],
       "campaignTags": [
@@ -80,7 +88,14 @@
       "researchStatus": "provisional",
       "earlierSummary": "Estë is the Vala of healing and rest, spouse of Irmo. The cited sources describe no combat.",
       "mobility": [],
-      "feats": []
+      "feats": [
+        {
+          "claim": "Heals the hurts and weariness of Arda and gives rest to the Valar and Elves in Valinor by day on an island in the lake of Lórellin in the gardens of Lórien.",
+          "citation": "The Silmarillion, \"Valaquenta\"",
+          "depiction": "The Silmarillion",
+          "source": 3
+        }
+      ]
     },
     {
       "id": "lotr:Faramir",

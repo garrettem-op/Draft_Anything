@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 154 |
-| Reviewed form decisions | 516 |
-| Forms with no reviewed decision (follow-up) | 146 |
+| Forms with at least one reviewed decision | 300 |
+| Reviewed form decisions | 754 |
+| Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -48,16 +48,47 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
 | anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
 | anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
+| dc:Aquaman → Water-Hand Aquaman | aquatic, healing | — |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |
 | dc:Batman → Hellbat Armor Batman | tech | — |
+| dc:Batman → Kingdom Come Batman | tech, mortal | — |
 | dc:Batman → Murder Machine Batman | — | mortal |
 | dc:Batman → Red Death Batman | red | mortal |
+| dc:Batman → The Batman Who Laughs | tech | red |
 | dc:Batman → The Darkest Knight | flight, teleport | mortal |
+| dc:Beast Boy → Starro Beast Boy | giants | — |
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
+| dc:Darkseid → Infinite Frontier Darkseid | — | mortal |
+| dc:Deathstroke → Godkiller Deathstroke | healing | — |
+| dc:Green Lantern (Hal Jordan) → Parallax Hal Jordan | flight | mortal |
+| dc:Green Lantern (Hal Jordan) → The Spectre (Hal Jordan) | magic, flight | — |
+| dc:Green Lantern (Hal Jordan) → White Lantern Hal Jordan | flight | — |
+| dc:Green Lantern (John Stewart) → Ascended John Stewart | flight | — |
+| dc:Joker → Emperor Joker | — | mortal |
 | dc:Kilowog → Dark Lantern | magic, giants | red, kids, mortal, flight, psychic, tech |
+| dc:Lex Luthor → Apex Lex | — | mortal |
+| dc:Lex Luthor → Superman-Lex in Apokolips Armor | tech | — |
+| dc:Martian Manhunter → Fernus the Burning | fire, psychic | — |
+| dc:Raven → The Unkindness | magic | — |
+| dc:Raven → White Raven | magic | — |
+| dc:Shazam → King Shazam | magic, electric | — |
+| dc:Sinestro → Parallax Sinestro | flight | — |
+| dc:Sinestro → White Lantern Sinestro | flight | — |
 | dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
+| dc:Superman → Kingdom Come Superman | flight, ice | — |
 | dc:Superman → Superman Blue | electric | red |
+| dc:Superman → Superman Doomed | flight | mortal |
+| dc:Superman → Superman Prime One Million | flight | mortal |
+| dc:Superman → Superman Red | red, electric | — |
+| dc:Swamp Thing → Parliament of Trees Swamp Thing | healing | mortal |
+| dc:The Flash (Barry Allen) → Black Racer Barry Allen | — | mortal |
+| dc:The Flash (Barry Allen) → Future Flash (Barry Allen) | healing | mortal |
+| dc:The Flash (Wally West) → Doctor Manhattan-Powered Wally | teleport | mortal |
+| dc:The Flash (Wally West) → Mobius Chair Wally West | flight, teleport | — |
+| dc:Wonder Woman → Flashpoint Wonder Woman | flight | — |
+| dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight | — |
+| dc:Wonder Woman → Witching Hour Wonder Woman | magic, flight | — |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
 | games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |
@@ -80,100 +111,198 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Jin Kazama → Angel Jin | flight | red, kids, mortal |
 | games:Jin Kazama → Devil Jin | flight | red, kids, mortal |
 | games:Ken Masters → Violent Ken | teleport | — |
+| games:Kirby → Hypernova Kirby | flight | — |
+| games:Kirby → Star Rod Kirby | — | tech |
+| games:Kirby → Ultra Sword Kirby | — | giants |
 | games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
 | games:Kitana → Revenant Kitana | — | mortal |
+| games:Knuckles → Hyper Knuckles | flight | — |
 | games:Link → Ancient Hero's Aspect Link | kids | — |
+| games:Link → Fierce Deity Link | magic | kids |
+| games:Link → Wolf Link | — | tech, red |
+| games:Liu Kang → Fire God Liu Kang | fire | mortal |
 | games:Luigi → Ice Luigi | ice | — |
+| games:Luigi → Super Star Luigi | — | fire, red |
 | games:Mario → Cat Mario | — | red |
 | games:Mario → Fire Mario | fire | — |
 | games:Mario → Ice Mario | ice | red |
 | games:Mario → Mega Mario | giants | — |
+| games:Mario → Metal Mario | aquatic | red |
+| games:Mario → Starman Mario | — | fire |
 | games:Mario → Tanooki Mario | flight | — |
+| games:Mega Man → Super Adapter Mega Man | tech | — |
 | games:Mewtwo → Armored Mewtwo | tech | — |
 | games:Mewtwo → Mega Mewtwo X | psychic | — |
 | games:Mewtwo → Mega Mewtwo Y | psychic | — |
 | games:Motaro → Minotaur Motaro | — | mortal |
+| games:Princess Peach → Elephant Peach | — | giants |
+| games:Princess Peach → Radiant Peach | — | kids |
+| games:Princess Peach → Swordfighter Peach | — | kids |
+| games:Ryu → Evil Ryu | teleport | — |
+| games:Ryu → Power of Nothingness Ryu | — | psychic |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
+| games:Samus Aran → Gravity Suit Samus | aquatic | — |
+| games:Samus Aran → Metroid Suit Samus | tech | — |
+| games:Samus Aran → Phazon Suit Samus | tech | — |
+| games:Sephiroth → Bizarro Sephiroth | magic | — |
+| games:Sephiroth → Safer Sephiroth | flight, magic | — |
+| games:Shadow the Hedgehog → Doom Wings Shadow | flight | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
 | games:Shao Kahn → General Shao | red | mortal, teleport, healing |
+| games:Sonic the Hedgehog → Darkspine Sonic | flight | — |
+| games:Sonic the Hedgehog → Excalibur Sonic | — | red |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
+| games:Sonic the Hedgehog → Sonic the Werehog | — | giants |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
+| games:Tails → Super Tails | flight | — |
+| games:Winston → Primal Rage Winston | — | tech |
+| games:Zelda → Light Dragon Zelda | flight, giants | — |
+| games:Zelda → Sheik (Princess Zelda) | stealth | — |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
+| harrypotter:Credence Barebone → Obscurial Credence | flight | mortal |
+| harrypotter:Gellert Grindelwald → Grindelwald with Elder Wand | fire, magic | — |
+| harrypotter:Harry Potter → Harry Potter with Elder Wand | magic | giants |
 | harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
 | harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |
+| harrypotter:Nagini → Nagini (Human Maledictus) | — | magic, mortal |
+| harrypotter:Peter Pettigrew → Scabbers (Animagus Rat) | stealth, magic | giants |
+| harrypotter:Remus Lupin → Werewolf Remus Lupin | — | magic, giants |
 | harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
+| harrypotter:Severus Snape → Snape as Half-Blood Prince | magic | giants |
+| harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | — |
+| lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
+| lotr:Gollum (Sméagol) → Sméagol (Before the Ring) | — | stealth, flight |
+| lotr:Morgoth (Melkor) → Melkor Unbound | magic | mortal |
+| lotr:Saruman → Saruman of Many Colours | magic | mortal |
+| lotr:Sauron → Annatar, Lord of Gifts | stealth | mortal |
+| lotr:Sauron → Sauron with the One Ring | magic | mortal |
+| mcu:Adam Warlock → Magus (Corrupted Warlock) | flight | mortal |
 | mcu:Beast → Cat-Beast | — | mortal |
+| mcu:Black Panther → Black Panther with Infinity Gauntlet | teleport, tech | — |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
+| mcu:Black Panther → Intergalactic Emperor T'Challa | tech | — |
+| mcu:Black Panther → King of the Dead Black Panther | tech | — |
 | mcu:Blade → Blade Knight | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Blade → Switchblade | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Blade → Varnae-Possessed Blade | magic, healing | red, kids, mortal, tech, stealth |
+| mcu:Captain America → Hydra Supreme (Steve Rogers) | tech | — |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
+| mcu:Captain Marvel → Binary (Carol Danvers) | flight | mortal |
 | mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
 | mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
+| mcu:Deadpool → Zenpool | healing | — |
+| mcu:Doctor Doom → Beyonder-Powered Doom | magic | mortal |
+| mcu:Doctor Doom → Doom 2099 | tech | — |
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
+| mcu:Doctor Doom → Infamous Iron Man (Victor von Doom) | tech, magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
+| mcu:Doctor Strange → Black Priest Doctor Strange | magic | — |
 | mcu:Doctor Strange → Damnation Ghost Rider | fire, healing, red | aquatic, ice, electric, tech, stealth, giants, kids, mortal |
+| mcu:Doctor Strange → Defender Strange | magic | — |
+| mcu:Doctor Strange → God of Magic Strange | magic | — |
+| mcu:Doctor Strange → Strange Supreme | magic | — |
+| mcu:Falcon → Captain America (Sam Wilson) | flight, mortal | — |
 | mcu:Falcon → Damnation Ghost Rider | fire, healing, red | mortal, magic, psychic, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Gambit → Horseman Death | — | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
 | mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |
 | mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
+| mcu:Hulk → Green Scar Hulk | — | mortal |
 | mcu:Hulk → Immortal Hulk | healing | — |
+| mcu:Hulk → Maestro Hulk | — | mortal |
+| mcu:Hulk → Titan Hulk | giants | mortal |
+| mcu:Hulk → World Breaker Hulk | — | mortal |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
 | mcu:Iron Man → Godbuster Iron Man | tech | — |
 | mcu:Iron Man → Model Prime Iron Man | tech | — |
 | mcu:Iron Man → Nanotech Mark L | tech | — |
 | mcu:Iron Man → Superior Iron Man | tech | — |
+| mcu:Jean Grey → Dark Phoenix | psychic, fire | — |
+| mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire | — |
+| mcu:Jean Grey → White Phoenix of the Crown | psychic, flight | — |
 | mcu:Juggernaut → Captain Universe | — | mortal |
 | mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants | — |
 | mcu:Juggernaut → Trion Juggernaut | magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |
+| mcu:Loki → God of Stories Loki | magic, teleport | — |
+| mcu:Loki → God of Stories Loki (TVA) | magic, teleport | — |
 | mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
+| mcu:Moon Knight → Jake Lockley (Moon Knight) | — | mortal |
+| mcu:Moon Knight → Mr. Knight | — | flight, mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |
+| mcu:Namor → Phoenix Five Namor | aquatic, fire, flight | — |
 | mcu:Odin → Odin in Destroyer Armor | electric, giants | — |
+| mcu:Odin → Young Odin (Prehistoric Avengers) | — | mortal |
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
 | mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
+| mcu:Scarlet Witch → Darkhold Scarlet Witch | magic, red | — |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
+| mcu:Scarlet Witch → Scarlet Witch of Wundagore | magic | — |
+| mcu:Sentry → Death Seed Sentry | flight | mortal |
 | mcu:Sentry → The Void (Sentry) | — | magic |
+| mcu:Silver Surfer → Silver Surfer Black | flight | — |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |
+| mcu:Spider-Man → Symbiote Spider-Man | — | red |
 | mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
+| mcu:Thanos → Heart of the Universe Thanos | teleport | mortal |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
+| mcu:Thanos → King Thanos | — | mortal |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
+| mcu:Thor → Herald of Thunder Thor | flight, electric | — |
+| mcu:Thor → King Thor | electric, flight | — |
+| mcu:Thor → Necrosword Thor | electric | — |
 | mcu:Thor → Rune King Thor | magic | — |
 | mcu:Ultron → Infinity Ultron | tech | — |
+| mcu:Ultron → Phalanx Ultron | tech | — |
+| mcu:Ultron → Ultron Pym | tech | — |
 | mcu:Venom → King in Black | flight, psychic, aquatic, stealth, healing | red, kids, mortal |
 | mcu:Vulcan → Kid Vulcan | kids, flight | red, mortal, electric |
+| mcu:War Machine → Iron Patriot (Rhodey) | tech, flight | — |
+| mcu:Winter Soldier → Captain America (Bucky Barnes) | tech | — |
+| mcu:Winter Soldier → White Wolf (Bucky Barnes) | tech | — |
 | mcu:Wolverine → Hellverine (Logan) | fire | — |
+| mcu:Wolverine → Old Man Logan | healing | — |
+| mcu:Wolverine → Phoenix Wolverine | healing, fire | — |
+| mcu:Wolverine → Weapon X Wolverine | healing | — |
 | mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |
 | mcu:Wonder Man → Zombie Wonder Man | — | red, kids, mortal, flight, tech, healing |
 | pokemon:Aerodactyl → Mega Aerodactyl | flight | — |
 | pokemon:Alakazam → Mega Alakazam | psychic | — |
 | pokemon:Beedrill → Mega Beedrill | flight | — |
 | pokemon:Blastoise → Gigantamax Blastoise | giants | — |
+| pokemon:Blastoise → Mega Blastoise | aquatic | giants |
 | pokemon:Butterfree → Gigantamax Butterfree | giants, flight | — |
 | pokemon:Charizard → Gigantamax Charizard | fire, flight, giants | — |
 | pokemon:Charizard → Mega Charizard X | fire, flight | — |
 | pokemon:Charizard → Mega Charizard Y | fire, flight | — |
 | pokemon:Eevee → Gigantamax Eevee | giants | — |
 | pokemon:Exeggutor → Alolan Exeggutor | giants | — |
+| pokemon:Farfetch'd → Galarian Farfetch'd | flight | red |
 | pokemon:Gengar → Gigantamax Gengar | giants | — |
+| pokemon:Gengar → Mega Gengar | teleport | giants |
+| pokemon:Gyarados → Mega Gyarados | aquatic, giants | — |
+| pokemon:Kangaskhan → Mega Kangaskhan | fire | giants |
 | pokemon:Kingler → Gigantamax Kingler | giants, aquatic | — |
 | pokemon:Lapras → Gigantamax Lapras | giants, aquatic | — |
 | pokemon:Machamp → Gigantamax Machamp | giants | — |
 | pokemon:Marowak → Alolan Marowak | fire | — |
+| pokemon:Meowth → Alolan Meowth | — | giants, flight |
+| pokemon:Meowth → Galarian Meowth | — | giants, flight |
 | pokemon:Meowth → Gigantamax Meowth | giants | — |
 | pokemon:Mewtwo → Mega Mewtwo X | psychic | — |
 | pokemon:Mewtwo → Mega Mewtwo Y | psychic | — |
+| pokemon:Muk → Alolan Muk | — | giants, flight |
 | pokemon:Ninetales → Alolan Ninetales | ice | fire |
 | pokemon:Pidgeot → Mega Pidgeot | flight | — |
 | pokemon:Pikachu → Gigantamax Pikachu | giants, electric | — |
+| pokemon:Pikachu → Partner Pikachu | electric, aquatic, flight | giants |
 | pokemon:Pinsir → Mega Pinsir | flight | — |
 | pokemon:Raichu → Alolan Raichu | electric, psychic | — |
 | pokemon:Sandshrew → Alolan Sandshrew | ice | — |
@@ -182,110 +311,33 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Slowbro → Mega Slowbro | psychic | — |
 | pokemon:Snorlax → Gigantamax Snorlax | giants | — |
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
+| pokemon:Venusaur → Mega Venusaur | — | giants, flight |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
+| starwars:Ahsoka Tano → Ahsoka the White | psychic, flight | — |
+| starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic | — |
+| starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | — |
+| starwars:Emperor Palpatine → Sith Eternal Palpatine | electric, psychic, healing | — |
+| starwars:Luke Skywalker → Dark Empire Luke | psychic | — |
+| starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight | — |
+| starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech |
+| starwars:Rey → Rey with Dyad Empowerment | psychic, healing | — |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
+| toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
+| toons:Megatron → Galvatron (Megatron Reborn) | — | mortal, red |
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
+| toons:Optimus Prime → Jetfire-Powered Optimus Prime | flight | mortal |
+| toons:Popeye → Spinach-Powered Popeye | — | mortal, flight, giants |
+| toons:Shrek → Human Shrek | — | giants, magic, flight |
 | toons:Simba → Adult King Simba | — | kids |
+| toons:SpongeBob SquarePants → Invincibubble SpongeBob | flight | mortal |
+| toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
+| toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (146)
+## Forms with no reviewed decision (0)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
 
 | Base character | Forms |
 | --- | --- |
-| dc:Aquaman | Water-Hand Aquaman |
-| dc:Batman | Kingdom Come Batman; The Batman Who Laughs |
-| dc:Beast Boy | Starro Beast Boy |
-| dc:Darkseid | Infinite Frontier Darkseid |
-| dc:Deathstroke | Godkiller Deathstroke |
-| dc:Green Lantern (Hal Jordan) | Parallax Hal Jordan; The Spectre (Hal Jordan); White Lantern Hal Jordan |
-| dc:Green Lantern (John Stewart) | Ascended John Stewart |
-| dc:Joker | Emperor Joker |
-| dc:Lex Luthor | Apex Lex; Superman-Lex in Apokolips Armor |
-| dc:Martian Manhunter | Fernus the Burning |
-| dc:Raven | The Unkindness; White Raven |
-| dc:Shazam | King Shazam |
-| dc:Sinestro | Parallax Sinestro; White Lantern Sinestro |
-| dc:Superman | Kingdom Come Superman; Superman Doomed; Superman Prime One Million; Superman Red |
-| dc:Swamp Thing | Parliament of Trees Swamp Thing |
-| dc:The Flash (Barry Allen) | Black Racer Barry Allen; Future Flash (Barry Allen) |
-| dc:The Flash (Wally West) | Doctor Manhattan-Powered Wally; Mobius Chair Wally West |
-| dc:Wonder Woman | Flashpoint Wonder Woman; Golden Eagle Armor Wonder Woman; Witching Hour Wonder Woman |
-| games:Kirby | Hypernova Kirby; Star Rod Kirby; Ultra Sword Kirby |
-| games:Knuckles | Hyper Knuckles |
-| games:Link | Fierce Deity Link; Wolf Link |
-| games:Liu Kang | Fire God Liu Kang |
-| games:Luigi | Super Star Luigi |
-| games:Mario | Metal Mario; Starman Mario |
-| games:Mega Man | Super Adapter Mega Man |
-| games:Princess Peach | Elephant Peach; Radiant Peach; Swordfighter Peach |
-| games:Ryu | Evil Ryu; Power of Nothingness Ryu |
-| games:Samus Aran | Gravity Suit Samus; Metroid Suit Samus; Phazon Suit Samus |
-| games:Sephiroth | Bizarro Sephiroth; Safer Sephiroth |
-| games:Shadow the Hedgehog | Doom Wings Shadow |
-| games:Sonic the Hedgehog | Darkspine Sonic; Excalibur Sonic; Sonic the Werehog |
-| games:Tails | Super Tails |
-| games:Winston | Primal Rage Winston |
-| games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
-| harrypotter:Credence Barebone | Obscurial Credence |
-| harrypotter:Gellert Grindelwald | Grindelwald with Elder Wand |
-| harrypotter:Harry Potter | Harry Potter with Elder Wand |
-| harrypotter:Nagini | Nagini (Human Maledictus) |
-| harrypotter:Peter Pettigrew | Scabbers (Animagus Rat) |
-| harrypotter:Remus Lupin | Werewolf Remus Lupin |
-| harrypotter:Severus Snape | Snape as Half-Blood Prince |
-| harrypotter:Sirius Black | Sirius (Animagus Dog) |
-| lotr:Beorn | Beorn (Bear Form) |
-| lotr:Gollum (Sméagol) | Sméagol (Before the Ring) |
-| lotr:Morgoth (Melkor) | Melkor Unbound |
-| lotr:Saruman | Saruman of Many Colours |
-| lotr:Sauron | Annatar, Lord of Gifts; Sauron with the One Ring |
-| mcu:Adam Warlock | Magus (Corrupted Warlock) |
-| mcu:Black Panther | Black Panther with Infinity Gauntlet; Intergalactic Emperor T'Challa; King of the Dead Black Panther |
-| mcu:Captain America | Hydra Supreme (Steve Rogers) |
-| mcu:Captain Marvel | Binary (Carol Danvers) |
-| mcu:Deadpool | Zenpool |
-| mcu:Doctor Doom | Beyonder-Powered Doom; Doom 2099; Infamous Iron Man (Victor von Doom) |
-| mcu:Doctor Strange | Black Priest Doctor Strange; Defender Strange; God of Magic Strange; Strange Supreme |
-| mcu:Falcon | Captain America (Sam Wilson) |
-| mcu:Hulk | Green Scar Hulk; Maestro Hulk; Titan Hulk; World Breaker Hulk |
-| mcu:Jean Grey | Dark Phoenix; Phoenix Force Jean Grey; White Phoenix of the Crown |
-| mcu:Loki | God of Stories Loki; God of Stories Loki (TVA) |
-| mcu:Moon Knight | Jake Lockley (Moon Knight); Mr. Knight |
-| mcu:Namor | Phoenix Five Namor |
-| mcu:Odin | Young Odin (Prehistoric Avengers) |
-| mcu:Scarlet Witch | Darkhold Scarlet Witch; Scarlet Witch of Wundagore |
-| mcu:Sentry | Death Seed Sentry |
-| mcu:Silver Surfer | Silver Surfer Black |
-| mcu:Spider-Man | Symbiote Spider-Man |
-| mcu:Thanos | Heart of the Universe Thanos; King Thanos |
-| mcu:Thor | Herald of Thunder Thor; King Thor; Necrosword Thor |
-| mcu:Ultron | Phalanx Ultron; Ultron Pym |
-| mcu:War Machine | Iron Patriot (Rhodey) |
-| mcu:Winter Soldier | Captain America (Bucky Barnes); White Wolf (Bucky Barnes) |
-| mcu:Wolverine | Old Man Logan; Phoenix Wolverine; Weapon X Wolverine |
-| pokemon:Blastoise | Mega Blastoise |
-| pokemon:Farfetch'd | Galarian Farfetch'd |
-| pokemon:Gengar | Mega Gengar |
-| pokemon:Gyarados | Mega Gyarados |
-| pokemon:Kangaskhan | Mega Kangaskhan |
-| pokemon:Meowth | Alolan Meowth; Galarian Meowth |
-| pokemon:Muk | Alolan Muk |
-| pokemon:Pikachu | Partner Pikachu |
-| pokemon:Venusaur | Mega Venusaur |
-| starwars:Ahsoka Tano | Ahsoka the White |
-| starwars:Darth Vader | Vader of Mustafar (Fully Restored) |
-| starwars:Emperor Palpatine | Clone Emperor Palpatine; Sith Eternal Palpatine |
-| starwars:Luke Skywalker | Dark Empire Luke; Grand Master Luke Skywalker |
-| starwars:Obi-Wan Kenobi | Force Spirit Obi-Wan |
-| starwars:Rey | Rey with Dyad Empowerment |
-| toons:Bugs Bunny | Big Chungus (Bugs Bunny) |
-| toons:Megatron | Galvatron (Megatron Reborn) |
-| toons:Optimus Prime | Jetfire-Powered Optimus Prime |
-| toons:Popeye | Spinach-Powered Popeye |
-| toons:Shrek | Human Shrek |
-| toons:SpongeBob SquarePants | Invincibubble SpongeBob |
-| toons:Stitch | Experiment 626 Unrestrained |
-| toons:Zuko | Blue Spirit Zuko |
