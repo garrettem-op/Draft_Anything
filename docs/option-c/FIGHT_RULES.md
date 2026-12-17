@@ -150,6 +150,14 @@ Where the record shows a mind or magic power working on that exact opponent (Lú
 | Batman | Bane | even | 1.15 | 40 to 60% |
 | Superman | Darkseid | even | 1.2 | 35 to 60% |
 
+## 12. An extreme body overpowers an ordinary one (owner ruling, 2026-12-17)
+
+Durability already turns aside a weaker body's blows (rule 6); nothing worked the other way, so Omni-Man hit an Elf no harder than anyone else did. Now a bodily blow from a striker two or more body tiers above an ordinary body's guard (a Viltrumite or Kryptonian, strike tier 4, on an Elf or a human, guard tier 2) lands 25% harder per tier (x1.5), and each landed blow has a 10% chance per tier beyond the first to end the fight outright (`finisher: 'overpowered'`): Omni-Man tears through those who fight him.
+
+An ordinary body is a human one ('No Powers Allowed'), documented durability no better than hardy, or, where durability is not recorded, a fighter with no power behind the body. So superhuman durability (Black Panther, Spider-Man, Captain America), an unrecorded body that fights with a power (Goku's ki), cartoons and Muppets are not overpowered, and a one-tier gap (Deathstroke on Cassandra Cain) stays a fight of skill. Version 2 only.
+
+Measured (200 seeded duels, Damage slot, before to after): Omni-Man vs Fëanor 91% to 100%, Invincible vs Legolas 96% to 100%, Doomsday vs Batman 94% to 100%, Superman vs Lex Luthor 91% to 100%; unchanged: Omni-Man vs Black Panther 71%, Superman vs Spider-Man 82%, Superman vs Goku 65%, Hulk vs Captain America 90%, Gorr vs Omni-Man 43%.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 
