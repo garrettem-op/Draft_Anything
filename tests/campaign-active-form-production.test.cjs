@@ -210,8 +210,11 @@ test('every reviewed form record names a real catalog form of a live character a
 test('variants without reviewed eligibility data are listed for follow-up, and the report is current',()=>{
   const c=coverage();
   const open=c.forms.filter(f=>!Object.keys(f.reviewed).length);
-  assert.ok(open.length>0);
-  assert.ok(open.some(f=>f.key==='mcu:Odin|Young Odin (Prehistoric Avengers)'));
+  // Every variant form has reviewed eligibility data since catch-up batch 3 (Games part 1, 2026-12-17) closed the last open forms;
+  // a new form without decisions would show up here and in the report.
+  assert.equal(open.length,0,open.map(f=>f.key).join(', '));
+  // Young Odin was the example open form until catch-up batch 2 (MCU + DC, 2026-12-17) reviewed it.
+  assert.ok(!open.some(f=>f.key==='mcu:Odin|Young Odin (Prehistoric Avengers)'));
   const doc=fs.readFileSync(path.join(ROOT,'docs/variant-eligibility-coverage.md'),'utf8');
   assert.equal(doc,require('../tools/variant-eligibility-coverage.cjs').render(c),'run node tools/variant-eligibility-coverage.cjs --write');
 });

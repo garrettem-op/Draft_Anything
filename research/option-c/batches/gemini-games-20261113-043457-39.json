@@ -43,13 +43,64 @@
         {
           "url": "https://sonic.fandom.com/wiki/Sonic_the_Hedgehog",
           "supports": "Specific techniques like Homing Attack and Spin Dash."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "supports": "Plot: Sonic stops Robotnik, freeing animals trapped in robots, and attacks by rolling into a ball."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure_2",
+          "supports": "Plot: Sonic and Shadow transform with the Chaos Emeralds, defeat the Biolizard and stop the ARK."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Frontiers",
+          "supports": "Plot: Sonic fights the Titans and, as Super Sonic, defeats The End."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(Archie_Comics)",
+          "supports": "Premise: Sonic and the Freedom Fighters oppose Robotnik on Mobius."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(IDW_Publishing)",
+          "supports": "Story arcs: the Metal Virus saga, in which Sonic fights the Zombot plague."
         }
       ],
       "feats": [
         {
           "claim": "Defeated Dr. Eggman's numerous mechs and robots using the Homing Attack and Spin Dash.",
           "citation": "Sonic the Hedgehog (1991) and subsequent main titles",
-          "source": 0
+          "source": 0,
+          "depiction": "Sonic the Hedgehog series (earlier record)"
+        },
+        {
+          "claim": "Runs through South Island's zones, frees the animals Dr. Robotnik turned into Badniks and defeats Robotnik's machines with his spin attack.",
+          "citation": "Sonic the Hedgehog (1991 video game)",
+          "depiction": "Sonic the Hedgehog (1991 video game)",
+          "source": 2
+        },
+        {
+          "claim": "As Super Sonic, with Super Shadow, stops the Space Colony ARK from crashing into Earth after defeating the Finalhazard.",
+          "citation": "Sonic Adventure 2 (2001 video game)",
+          "depiction": "Sonic Adventure 2 (2001 video game)",
+          "source": 3
+        },
+        {
+          "claim": "Defeats the Titans of the Starfall Islands and, as Super Sonic, the entity The End.",
+          "citation": "Sonic Frontiers (2022 video game)",
+          "depiction": "Sonic Frontiers (2022 video game)",
+          "source": 4
+        },
+        {
+          "claim": "Fights Dr. Robotnik's forces as a member of the Knothole Freedom Fighters across the long-running Archie series.",
+          "citation": "Sonic the Hedgehog (Archie Comics, 1993-2017)",
+          "depiction": "Sonic the Hedgehog (Archie Comics, 1993-2017)",
+          "source": 5
+        },
+        {
+          "claim": "Leads the resistance against Dr. Eggman's Metal Virus and the Zombot plague in the IDW series.",
+          "citation": "Sonic the Hedgehog (IDW Publishing, 2018-)",
+          "depiction": "Sonic the Hedgehog (IDW Publishing, 2018-)",
+          "source": 6
         }
       ],
       "notableResults": [
@@ -58,24 +109,54 @@
           "result": "draw",
           "citation": "Wikipedia: Sonic the Hedgehog",
           "note": "Fought to a standstill aboard the Ark before teaming up.",
-          "source": 0
+          "source": 0,
+          "depiction": "Sonic Adventure 2 (2001 video game)"
         },
         {
           "opponent": "Dr. Eggman",
           "result": "win",
           "citation": "Wikipedia: Sonic the Hedgehog",
           "note": "Consistently defeats Eggman's technology.",
-          "source": 0
+          "source": 0,
+          "depiction": "Sonic the Hedgehog series (earlier record)"
         }
       ],
       "campaignTags": [],
       "unknowns": [
         "Exact top speed limits vary across different media and game engines.",
-        "Removed by review (not supported by the cited source): technique: Homing Attack; defense: Superhuman agility and evasion; weakness: Inability to swim (hydrophobia); weakness: Vulnerable when caught off-guard or stripped of speed momentum; limitation: Cannot swim in deep water; limitation: Speed requires traction and momentum to reach maximum capacity; tag: Sonic can fly briefly or maintain high-speed aerial movement in certain states, though primarily relies on running."
+        "Removed by review (not supported by the cited source): technique: Homing Attack; defense: Superhuman agility and evasion; weakness: Inability to swim (hydrophobia); weakness: Vulnerable when caught off-guard or stripped of speed momentum; limitation: Cannot swim in deep water; limitation: Speed requires traction and momentum to reach maximum capacity; tag: Sonic can fly briefly or maintain high-speed aerial movement in certain states, though primarily relies on running.",
+        "Catch-up batch 4 (Claude, 2026-12-17): widened to the all-depictions scope; carried-over claims are labelled with the earlier record, new feats name their depiction and cite an added source."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Sonic the Hedgehog (1991 video game)",
+          "kind": "source"
+        },
+        {
+          "title": "Sonic Adventure 2 (2001 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Sonic Frontiers (2022 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Sonic the Hedgehog (Archie Comics, 1993-2017)",
+          "kind": "comic"
+        },
+        {
+          "title": "Sonic the Hedgehog (IDW Publishing, 2018-)",
+          "kind": "comic"
+        },
+        {
+          "title": "Sonic the Hedgehog series (earlier record)",
+          "kind": "earlier-record"
+        }
+      ]
     },
     {
       "id": "games:Sonic the Hedgehog|Darkspine Sonic",
@@ -376,13 +457,54 @@
         {
           "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
           "supports": "Sora is the Keyblade-wielding protagonist who fights the Heartless alongside Donald and Goofy."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "supports": "Plot: Sora fights Ansem-possessed Riku and defeats Ansem at the End of the World."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+          "supports": "Plot: Sora and Riku defeat Xemnas."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "supports": "Plot: the guardians of light defeat Master Xehanort."
+        },
+        {
+          "url": "https://kingdomhearts.fandom.com/wiki/Kingdom_Hearts_(manga)",
+          "supports": "Kingdom Hearts manga by Shiro Amano adapts the game with Sora as lead."
         }
       ],
       "feats": [
         {
           "claim": "Sealed Keyholes across multiple worlds and defeated Xehanort's incarnations.",
           "citation": "Wikipedia: Sora (Kingdom Hearts)",
-          "source": 0
+          "source": 0,
+          "depiction": "Kingdom Hearts series (earlier record)"
+        },
+        {
+          "claim": "Defeats Riku while Riku is possessed by Ansem, Seeker of Darkness, and then Ansem himself at the End of the World.",
+          "citation": "Kingdom Hearts (2002 video game)",
+          "depiction": "Kingdom Hearts (2002 video game)",
+          "source": 3
+        },
+        {
+          "claim": "Defeats Xemnas, leader of Organization XIII, in The World That Never Was.",
+          "citation": "Kingdom Hearts II (2005 video game)",
+          "depiction": "Kingdom Hearts II (2005 video game)",
+          "source": 4
+        },
+        {
+          "claim": "Defeats Master Xehanort with the other guardians of light in the Keyblade Graveyard.",
+          "citation": "Kingdom Hearts III (2019 video game)",
+          "depiction": "Kingdom Hearts III (2019 video game)",
+          "source": 5
+        },
+        {
+          "claim": "Retells his Keyblade journey and fights against the Heartless in Shiro Amano's manga adaptation.",
+          "citation": "Kingdom Hearts manga (Shiro Amano, 2003-)",
+          "depiction": "Kingdom Hearts manga (Shiro Amano, 2003-)",
+          "source": 6
         }
       ],
       "notableResults": [
@@ -391,25 +513,51 @@
           "result": "win",
           "citation": "Wikipedia: Sora (Kingdom Hearts)",
           "note": "Defeated Riku when possessed by Ansem.",
-          "source": 0
+          "source": 0,
+          "depiction": "Kingdom Hearts (2002 video game)"
         },
         {
           "opponent": "Master Xehanort",
           "result": "win",
           "citation": "Wikipedia: Sora (Kingdom Hearts)",
           "note": "Defeated Xehanort with Keyblade wielders' assistance.",
-          "source": 0
+          "source": 0,
+          "depiction": "Kingdom Hearts III (2019 video game)"
         }
       ],
       "campaignTags": [],
       "unknowns": [
         "Full extent of powers without the Keyblade.",
         "Removed by review (not supported by the cited source): technique: Keyblade strikes; technique: Firaga / Blizzaga / Thundaga spells; technique: Flowmotion; technique: Shotlock; defense: Guard and Parry; defense: Reflega magic barrier; defense: Dodge Roll; weakness: Vulnerable when MP is recharging after casting spells; limitation: MP recharge period after depleting magic meter; mobility: Glide; mobility: Dodge Roll; mobility: Flowmotion; tag: Sora casts a wide variety of offensive and defensive spells (Fire, Blizzard, Thunder, Cure).; tag: Proficient in casting magic spells via MP consumption.; tag: Can glide and fly in certain worlds and Drive forms.",
-        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed."
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Catch-up batch 4 (Claude, 2026-12-17): widened to the all-depictions scope; carried-over claims are labelled with the earlier record, new feats name their depiction and cite an added source."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Kingdom Hearts (2002 video game)",
+          "kind": "source"
+        },
+        {
+          "title": "Kingdom Hearts II (2005 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Kingdom Hearts III (2019 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Kingdom Hearts manga (Shiro Amano, 2003-)",
+          "kind": "comic"
+        },
+        {
+          "title": "Kingdom Hearts series (earlier record)",
+          "kind": "earlier-record"
+        }
+      ]
     },
     {
       "id": "games:Spyro",
@@ -457,9 +605,40 @@
         {
           "url": "https://en.wikipedia.org/wiki/Spyro",
           "supports": "Across the series Spyro defeats villains including Gnasty Gnorc and Ripto."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro_the_Dragon_(1998_video_game)",
+          "supports": "Plot: Gnasty Gnorc encases the dragons in crystal; Spyro frees them and defeats Gnorc."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro_2:_Ripto%27s_Rage!",
+          "supports": "Plot: Spyro is summoned to Avalar and defeats Ripto."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro:_Year_of_the_Dragon",
+          "supports": "Plot: Spyro recovers the dragon eggs and defeats the Sorceress."
         }
       ],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Frees the dragons Gnasty Gnorc crystallised across the Dragon Kingdom and defeats Gnasty Gnorc.",
+          "citation": "Spyro the Dragon (1998 video game)",
+          "depiction": "Spyro the Dragon (1998 video game)",
+          "source": 4
+        },
+        {
+          "claim": "Defeats the sorcerer Ripto and his guards Crush and Gulp to save Avalar.",
+          "citation": "Spyro 2: Ripto's Rage! (1999 video game)",
+          "depiction": "Spyro 2: Ripto's Rage! (1999 video game)",
+          "source": 5
+        },
+        {
+          "claim": "Recovers the stolen dragon eggs and defeats the Sorceress in the Forgotten Worlds.",
+          "citation": "Spyro: Year of the Dragon (2000 video game)",
+          "depiction": "Spyro: Year of the Dragon (2000 video game)",
+          "source": 6
+        }
+      ],
       "notableResults": [],
       "campaignTags": [
         {
@@ -476,11 +655,31 @@
       "unknowns": [
         "Differences in breath powers between classic continuity and The Legend of Spyro trilogy.",
         "Removed by review (not supported by the cited source): technique: Flame breath; technique: Supercharge; defense: Dragon scales durability; defense: Sparx the Dragonfly acting as a health buffer against hits; weakness: Cannot sustain true powered flight indefinitely without specific power-ups; limitation: Gliding is limited in duration and altitude gain without whirlwinds; feat: Defeated Gnasty Gnorc, Ripto, and the Sorceress.; result: Gnasty Gnorc; result: Ripto; tag: Spyro breathes fire to attack enemies and burn obstacles.",
-        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed."
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Catch-up batch 4 (Claude, 2026-12-17): widened to the all-depictions scope; carried-over claims are labelled with the earlier record, new feats name their depiction and cite an added source."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Spyro the Dragon (1998 video game)",
+          "kind": "source"
+        },
+        {
+          "title": "Spyro 2: Ripto's Rage! (1999 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Spyro: Year of the Dragon (2000 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Spyro the Dragon series (earlier record)",
+          "kind": "earlier-record"
+        }
+      ]
     },
     {
       "id": "games:Sub-Zero",
@@ -521,13 +720,36 @@
         {
           "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_11",
           "supports": "Sub-Zero works with Hasashi and Cyrax to shut down Sektor's Cyber Lin Kuei factory."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_Mythologies:_Sub-Zero",
+          "supports": "Plot: Sub-Zero steals the amulet, then defeats Shinnok and returns it to Raiden."
         }
       ],
       "feats": [
         {
           "claim": "Defeated Scorpion, Sektor, and various combatants in Mortal Kombat tournaments.",
           "citation": "Wikipedia: Sub-Zero (Mortal Kombat)",
+          "source": 0,
+          "depiction": "Mortal Kombat series (earlier record)"
+        },
+        {
+          "claim": "As Bi-Han, retrieves Shinnok's amulet for Quan Chi, then defeats Shinnok and returns the amulet to Raiden.",
+          "citation": "Mortal Kombat Mythologies: Sub-Zero (1997 video game)",
+          "depiction": "Mortal Kombat Mythologies: Sub-Zero (1997 video game)",
+          "source": 3
+        },
+        {
+          "claim": "As Kuai Liang, leads the Lin Kuei as Grandmaster and makes peace with Scorpion's Shirai Ryu.",
+          "citation": "Mortal Kombat X (2015 video game)",
+          "depiction": "Mortal Kombat X (2015 video game)",
           "source": 0
+        },
+        {
+          "claim": "With Hanzo Hasashi and Cyrax, shuts down Sektor's Cyber Lin Kuei factory.",
+          "citation": "Mortal Kombat 11 (2019 video game)",
+          "depiction": "Mortal Kombat 11 (2019 video game)",
+          "source": 2
         }
       ],
       "notableResults": [
@@ -536,14 +758,16 @@
           "result": "win",
           "citation": "Wikipedia: Sub-Zero (Mortal Kombat)",
           "note": "Won various encounters across timelines.",
-          "source": 0
+          "source": 0,
+          "depiction": "Mortal Kombat series (earlier record)"
         },
         {
           "opponent": "Scorpion",
           "result": "loss",
           "citation": "Wikipedia: Sub-Zero (Mortal Kombat)",
           "note": "Killed by Scorpion in vengeance for the Shirai Ryu clan.",
-          "source": 0
+          "source": 0,
+          "depiction": "Mortal Kombat (1992 video game)"
         }
       ],
       "campaignTags": [
@@ -561,11 +785,35 @@
       "unknowns": [
         "Distinctions between Bi-Han and Kuai Liang's power levels in certain reboot timelines.",
         "Removed by review (not supported by the cited source): technique: Ice Clone; technique: Ice Sword creation; technique: Slide attack; defense: Ice Clone decoys; defense: Freezing incoming projectiles; weakness: Vulnerable to extreme heat or fire-based combatants who can melt his ice constructs; limitation: Ice attacks require stamina and focus; sustained heavy attacks can shatter his constructs; mobility: Martial arts footwork; mobility: Ice slide; tag: Creates melee weapons out of solid ice such as swords and axes.",
-        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed."
+        "Review pass 2026-11-15 (Claude): added independent sources; only claims named in the cited sources were restored. Not independently reviewed.",
+        "Catch-up batch 4 (Claude, 2026-12-17): widened to the all-depictions scope; carried-over claims are labelled with the earlier record, new feats name their depiction and cite an added source."
       ],
       "researchStatus": "reviewed",
       "reviewedBy": "Garrett Minyard (owner decision, 2026-11-15)",
-      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns."
+      "reviewNotes": "Owner decision 2026-11-15: independent source review is no longer part of the research process, so this record is marked reviewed without a separate fact-check. Its claims rest on the cited sources as the researcher wrote them; open questions stay in unknowns.",
+      "depictionScope": "all",
+      "depictions": [
+        {
+          "title": "Mortal Kombat (1992 video game)",
+          "kind": "source"
+        },
+        {
+          "title": "Mortal Kombat Mythologies: Sub-Zero (1997 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Mortal Kombat X (2015 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Mortal Kombat 11 (2019 video game)",
+          "kind": "sequel"
+        },
+        {
+          "title": "Mortal Kombat series (earlier record)",
+          "kind": "earlier-record"
+        }
+      ]
     }
   ]
 }
