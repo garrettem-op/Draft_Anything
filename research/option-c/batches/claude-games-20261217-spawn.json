@@ -1,0 +1,196 @@
+{
+ "batchId": "Claude manual-research batch games-20261217-spawn (Spawn)",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia, CBR, the Mortal Kombat Wiki, TV Tropes and GamesRadar, covering the Image Comics Spawn series and his Mortal Kombat 11 and Soulcalibur II appearances. Each feat names its comic or game.",
+ "characters": [
+  {
+   "id": "games:Spawn",
+   "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (2003), all counted equally under the 2026-11-20 scope ruling; the roster version is the standard Hellspawn of the comics",
+   "summary": "Spawn is Al Simmons, a Marine and government assassin who was murdered, went to Hell and traded his soul to Malebolgia for a chance to see his wife again, returning five years later as a Hellspawn. His living K7-Leetha suit gives him a flying cape, chains and spikes, and his necroplasm fuels blasts, teleportation, shapeshifting and healing, though every use draws on a limited supply. He killed Malebolgia in Spawn #100 and has fought both Heaven and Hell; he is a guest fighter in Mortal Kombat 11 and Soulcalibur II.",
+   "offense": {
+    "domains": [
+     "magic",
+     "melee",
+     "ranged"
+    ],
+    "techniques": [
+     "Necroplasm energy blasts",
+     "Hell chains that ensnare and slash",
+     "Living K7-Leetha cape for gliding, flight and parrying",
+     "Teleportation and phasing",
+     "Shapeshifting and camouflage",
+     "Demonic healing",
+     "Hellfire",
+     "Firearms and the axe Agony"
+    ],
+    "range": "melee to long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Living symbiote suit that protects him even unconscious",
+     "Demonic healing of severe and internal wounds",
+     "Cape parries projectiles"
+    ]
+   },
+   "weaknesses": [
+    "His necroplasm is limited; exhausting it sends him back to Hell",
+    "Heaven-forged weapons and angels such as Angela can wound him"
+   ],
+   "depictions": [
+    {
+     "title": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "kind": "comic"
+    },
+    {
+     "title": "Mortal Kombat 11 (2019), guest fighter",
+     "kind": "source"
+    },
+    {
+     "title": "Soulcalibur II (2003, Xbox), guest fighter",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Cape flight and gliding",
+    "Teleportation"
+   ],
+   "limitations": [
+    "Every necroplasm power spends a finite supply",
+    "The Armageddon-era godlike power (re-creating the world) was a one-time apex, not his standing power"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spawn_(character)",
+     "supports": "Spawn (Wikipedia): Al Simmons, a government assassin murdered and sent to Hell, deals with Malebolgia and returns five years later as a Hellspawn; powers include superhuman strength and durability, shapeshifting, demonic healing, teleportation, flight via the cape and necroplasm blasts; the K7-Leetha suit forms chains and a cape; exhausting his necroplasm returns him to Hell; Armageddon gives him an angelic form; Mammon offers him Hell's throne; guest fighter in Mortal Kombat 11 and Soulcalibur II."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Malebolgia",
+     "supports": "Malebolgia (Wikipedia): Spawn kills Malebolgia in Spawn #100, is offered the crown of the Eighth Circle and declines it, gaining greatly enhanced power."
+    },
+    {
+     "url": "https://www.cbr.com/spawn-overpowered-90s-icon/",
+     "supports": "CBR: Spawn phases and vanishes when caught stealing Jason Wynn's weapons, fires necroplasm blasts and breathes fire, heals severe and internal wounds, weighs over 400 pounds, is trained in weapons, hand-to-hand combat and several martial arts as a former mercenary, raises the dead and affects minds and souls; shrugged off a Batarang from Batman."
+    },
+    {
+     "url": "https://www.cbr.com/spawns-cape-powers/",
+     "supports": "CBR: the K7-Leetha symbiote shapeshifts for camouflage, lets him glide and fly with the cape, adds strength and durability and manifests spikes and chains."
+    },
+    {
+     "url": "https://mortalkombat.fandom.com/wiki/Spawn",
+     "supports": "Mortal Kombat Wiki: in Mortal Kombat 11 he fires Necro Blasts through his Hell Chains, summons Hellfire, fires submachine guns, glides on his cape, turns invisible with an amplified Hell Chain and teleports behind foes; bio as a Marine lieutenant colonel and CIA assassin."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Comicbook/Spawn",
+     "supports": "TV Tropes: Spawn is an undead soldier of Hell; he cures Terry's cancer with his power, kills Malebolgia with Angela's help but refuses his mantle, and in Armageddon fights Heaven and Hell and re-creates the world."
+    },
+    {
+     "url": "https://www.gamesradar.com/spawn-marks-its-350th-issue-with-a-new-ruler-of-hell-and-big-changes-to-the-record-breaking-comics-status-quo",
+     "supports": "GamesRadar: in Spawn #350 Nyx becomes Queen of Hell; Spawn never meant to rule and is banished from Hell."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Malebolgia, ruler of Hell's Eighth Circle, with Angela's help, and declined his crown.",
+     "citation": "Spawn #100 (2000) (Wikipedia: Malebolgia)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 1
+    },
+    {
+     "claim": "Phased and vanished when caught stealing weapons from Jason Wynn.",
+     "citation": "Spawn comics (CBR: Spawn is overpowered)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 2
+    },
+    {
+     "claim": "Cured Terry Fitzgerald's cancer with his necroplasm.",
+     "citation": "Spawn comics (TV Tropes: Spawn)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 5
+    },
+    {
+     "claim": "Took a Batarang from Batman to the face and walked away mostly unhurt.",
+     "citation": "Spawn-Batman crossover (CBR: Spawn is overpowered)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 2
+    },
+    {
+     "claim": "Fought the armies of Heaven and Hell during Armageddon and re-created the world.",
+     "citation": "Spawn #150-185, Armageddon (TV Tropes: Spawn; Wikipedia: Spawn)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 5
+    },
+    {
+     "claim": "Sends Kronika and Malebolgia to Hell in his arcade ending.",
+     "citation": "Mortal Kombat 11 (2019) (Wikipedia: Spawn)",
+     "depiction": "Mortal Kombat 11 (2019), guest fighter",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Malebolgia",
+     "result": "win",
+     "citation": "See source",
+     "note": "Spawn #100 (2000)",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 1
+    },
+    {
+     "opponent": "Urizen",
+     "result": "win",
+     "citation": "See source",
+     "note": "Imprisoned him inside the earth with a Greenworld gift",
+     "depiction": "Spawn (Image Comics, 1992-), including the Armageddon arc (#150-185) and King Spawn (2021-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "His living cape lets him glide and fly; Wikipedia lists flight via the cape and Mortal Kombat 11 gives him the Air Leetha Glide.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "His powers are Hell's necroplasm granted by Malebolgia, used for blasts, hellfire, conjuring and resurrection; the Mortal Kombat Wiki says the Leetha suit grants magic.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "CBR lists manipulating the minds and souls of others among his necroplasm powers, beyond the suit's own link to his mind (judgement call).",
+     "source": 2
+    },
+    {
+     "tag": "fire",
+     "claim": "He summons Hellfire in Mortal Kombat 11 (Soul Shattering War Club, Raising Hell) and CBR notes he can breathe fire.",
+     "source": 4
+    },
+    {
+     "tag": "stealth",
+     "claim": "The K7-Leetha suit shapeshifts for camouflage and blends him into his surroundings (CBR), and an amplified Hell Chain turns him invisible in Mortal Kombat 11.",
+     "source": 3
+    },
+    {
+     "tag": "teleport",
+     "claim": "Wikipedia lists teleportation, and in Mortal Kombat 11 he teleports behind his opponent for the Severed Spine brutality.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Demonic healing restores severe and internal wounds (CBR; Wikipedia), and he cured Terry Fitzgerald's cancer (TV Tropes).",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The 1997 film, HBO animated series and Medieval Spawn are other versions and add no feats to this record.",
+    "The exact feats behind Spawn #300-#350 are summarized only at the arc level here."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/games-spawn.cjs."
+  }
+ ]
+}

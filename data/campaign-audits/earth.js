@@ -84,6 +84,7 @@
  "mcu:Ebony Maw": ["no", "He moves concrete telekinetically along with any other debris; that is telekinesis, not power over earth or stone."],
  "mcu:Proxima Midnight": ["no", "She has no power over earth, stone or sand."],
  "mcu:Corvus Glaive": ["no", "He has no power over earth, stone or sand."],
- "mcu:Cull Obsidian": ["no", "His dense skin is a tough body, not a body of rock, and he has no power over earth or stone despite the \"Obsidian\" name."]
+ "mcu:Cull Obsidian": ["no", "His dense skin is a tough body, not a body of rock, and he has no power over earth or stone despite the \"Obsidian\" name."],
+ "games:Spawn": ["no", "He commands necroplasm, chains and hellfire, but never controls earth, stone or sand."]
 };
 })(typeof window!=='undefined'?window:globalThis);

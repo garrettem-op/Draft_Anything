@@ -377,6 +377,10 @@
   "actionmovies:RoboCop": {
    "grade": "superhuman",
    "mechanism": "Titanium-laminated Kevlar armor"
+  },
+  "games:Spawn": {
+   "grade": "superhuman",
+   "mechanism": "Demonic healing of severe and internal wounds"
   }
  },
  "noDurability": {

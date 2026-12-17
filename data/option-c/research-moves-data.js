@@ -997,6 +997,7 @@
     ["games:Sonic the Hedgehog",[],[],null,null,"https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",["standard","Shield power-ups"]],
     ["games:Sonic the Hedgehog|Excalibur Sonic",[],[],null,["trained","Armored super form granted when the sacred swords restore Caliburn…"],"https://en.wikipedia.org/wiki/Sonic_and_the_Black_Knight",null],
     ["games:Sonya Blade",[],[],null,["expert","Leg Grab",1],"https://mortalkombat.fandom.com/wiki/Sonya_Blade",["standard","Special Forces training and body armor"]],
+    ["games:Spawn",[],[],null,["trained","Firearms and the axe Agony"],"https://en.wikipedia.org/wiki/Spawn_(character)",null,["superhuman","Demonic healing of severe and internal wounds",1],null],
     ["games:Sully",[],[],null,["trained","Hand-to-hand combat"],"https://en.wikipedia.org/wiki/Victor_Sullivan",null],
     ["games:Tails",["energy"],[],["energy","Energy shields"],null,"https://en.wikipedia.org/wiki/Miles_%22Tails%22_Prower",null],
     ["games:Tails|Super Tails",[],[],null,null,"https://en.wikipedia.org/wiki/Miles_%22Tails%22_Prower",null,["extreme","Complete invulnerability to standard attacks"],null],

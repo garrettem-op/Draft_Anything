@@ -84,6 +84,7 @@
  "mcu:Ebony Maw": ["no", "He is a living alien; he dies outright in space in Infinity War."],
  "mcu:Proxima Midnight": ["no", "The Challenger revived her as a living warrior, not as an undead creature."],
  "mcu:Corvus Glaive": ["no", "The glaive revives him as a living man, which the standard does not count as undead."],
- "mcu:Cull Obsidian": ["no", "The Challenger revived him as a living warrior, not as an undead creature."]
+ "mcu:Cull Obsidian": ["no", "The Challenger revived him as a living warrior, not as an undead creature."],
+ "games:Spawn": ["yes", "An undead soldier of Hell, a dead man returned from Hell in a Hellspawn body (TV Tropes: Spawn; Wikipedia: Spawn).", "https://tvtropes.org/pmwiki/pmwiki.php/Comicbook/Spawn"]
 };
 })(typeof window!=='undefined'?window:globalThis);

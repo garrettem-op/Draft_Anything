@@ -84,6 +84,7 @@
  "mcu:Ebony Maw": ["no", "Wikipedia calls him \"not a fighter, but a dangerous thinker\"; he wins with telekinesis and words, not a trained fighting style."],
  "mcu:Proxima Midnight": ["yes", "The MCU Wiki calls her a master combatant, and Marvel.com says she relies on combat training to hold her own; she outfought Black Widow and Okoye hand to hand in Avengers: Infinity War (2018).", "https://marvelcinematicuniverse.fandom.com/wiki/Proxima_Midnight"],
  "mcu:Corvus Glaive": ["yes", "Wikipedia lists him as an expert hand-to-hand combatant, and he overpowered Captain America in close combat in Avengers: Infinity War (2018).", "https://en.wikipedia.org/wiki/Corvus_Glaive"],
- "mcu:Cull Obsidian": ["no", "A reckless brute who wins with strength and his hammer, without a trained fighting style."]
+ "mcu:Cull Obsidian": ["no", "A reckless brute who wins with strength and his hammer, without a trained fighting style."],
+ "games:Spawn": ["yes", "Trained in hand-to-hand combat and several martial arts as a Marine and mercenary, used in his Spawn fights (CBR: Spawn is overpowered).", "https://www.cbr.com/spawn-overpowered-90s-icon/"]
 };
 })(typeof window!=='undefined'?window:globalThis);

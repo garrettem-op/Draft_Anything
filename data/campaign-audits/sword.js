@@ -1721,6 +1721,7 @@
  "mcu:Ebony Maw": ["no", "He fights with his mind and never swings a sword."],
  "mcu:Proxima Midnight": ["no", "Her weapon is a spear; spears do not count as swords."],
  "mcu:Corvus Glaive": ["no", "His glaive is a polearm with a curved blade on a staff; spears and polearms do not count as swords."],
- "mcu:Cull Obsidian": ["no", "He fights with a chain hammer that can take a blade shape, not a sword."]
+ "mcu:Cull Obsidian": ["no", "He fights with a chain hammer that can take a blade shape, not a sword."],
+ "games:Spawn": ["no", "His blades are the axe Agony from Soulcalibur II, his chains and spikes; in Mortal Kombat 11 a sword only erupts from the ground in a finisher."]
 };
 })(typeof window!=='undefined'?window:globalThis);

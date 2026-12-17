@@ -84,6 +84,7 @@
  "mcu:Ebony Maw": ["no", "He is Thanos's herald and servant, with no royal title."],
  "mcu:Proxima Midnight": ["no", "Thanos adopted her, but she holds no royal title."],
  "mcu:Corvus Glaive": ["no", "He leads the Black Order for Thanos but holds no royal title."],
- "mcu:Cull Obsidian": ["no", "He serves Thanos and holds no royal title."]
+ "mcu:Cull Obsidian": ["no", "He serves Thanos and holds no royal title."],
+ "games:Spawn": ["no", "He declined Malebolgia's crown in Spawn #100 and installed Nyx as Queen of Hell in #350 rather than reign; King Spawn is a title, not a reign."]
 };
 })(typeof window!=='undefined'?window:globalThis);

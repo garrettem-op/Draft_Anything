@@ -3615,6 +3615,40 @@ const notes={
    "Same fact as her magic ruling: the origin of the Energy Rings in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
   ]
  },
+ "games:Spawn": {
+  "aquatic": [
+   "no",
+   "He is a street-level Hellspawn of New York alleys; no comic or game gives him underwater breathing or water powers."
+  ],
+  "ice": [
+   "no",
+   "His attacks are necroplasm, hellfire, chains and guns; none of them freezes a foe in the comics or games."
+  ],
+  "electric": [
+   "no",
+   "He projects necroplasm and hellfire, never electricity or lightning, in any comic or game."
+  ],
+  "tech": [
+   "no",
+   "His powers come from Hell and a living symbiote suit; guns are plain weapons, not a tech power or armor."
+  ],
+  "giants": [
+   "no",
+   "He is a heavy man-sized figure of over 400 pounds, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Spawn is Al Simmons, a man, referred to as he throughout the comics and Mortal Kombat 11."
+  ],
+  "kids": [
+   "no",
+   "He is an adult, a former Marine lieutenant colonel and CIA assassin when he died."
+  ],
+  "mortal": [
+   "no",
+   "He is an undead soldier of Hell who returned five years after his death and survives wounds no ordinary human could."
+  ]
+ },
  "games:Wario": {
   "magic": [
    "no",

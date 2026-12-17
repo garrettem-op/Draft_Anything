@@ -1721,6 +1721,7 @@
  "mcu:Ebony Maw": ["no", "He is a humanoid alien, not a dragon."],
  "mcu:Proxima Midnight": ["no", "She is a humanoid alien, not a dragon."],
  "mcu:Corvus Glaive": ["no", "He is a humanoid alien, not a dragon."],
- "mcu:Cull Obsidian": ["no", "He is a humanoid alien, not a dragon."]
+ "mcu:Cull Obsidian": ["no", "He is a humanoid alien, not a dragon."],
+ "games:Spawn": ["no", "A Hellspawn in human form, never a dragon in any comic or game."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -911,13 +911,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1312,
+    "characters": 1313,
     "forms": 299,
-    "abilityGranted": 1539,
-    "abilityMissing": 14205,
-    "traitGranted": 710,
+    "abilityGranted": 1546,
+    "abilityMissing": 14210,
+    "traitGranted": 711,
     "traitRejected": 13,
-    "traitUnreviewed": 4525,
+    "traitUnreviewed": 4528,
     "formTagsPending": 4784
   },
   "byPool": {
@@ -26173,6 +26173,43 @@
           },
           "red": {
             "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Spawn": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
           },
           "kids": {
             "decision": "needs-individual-review"
