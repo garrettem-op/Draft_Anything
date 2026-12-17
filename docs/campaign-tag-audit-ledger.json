@@ -911,14 +911,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1413,
-    "forms": 300,
-    "abilityGranted": 1627,
-    "abilityMissing": 15329,
-    "traitGranted": 838,
+    "characters": 1456,
+    "forms": 316,
+    "abilityGranted": 1720,
+    "abilityMissing": 15752,
+    "traitGranted": 862,
     "traitRejected": 13,
-    "traitUnreviewed": 4801,
-    "formTagsPending": 4800
+    "traitUnreviewed": 4949,
+    "formTagsPending": 5056
   },
   "byPool": {
     "nba": {
@@ -31561,7 +31561,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31570,7 +31571,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31631,7 +31631,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31640,7 +31641,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31666,7 +31666,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -31674,7 +31675,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -31771,7 +31771,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31780,7 +31781,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31950,7 +31950,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "magic",
@@ -31959,8 +31961,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -32166,7 +32166,9 @@
       },
       "Padmé Amidala": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -32176,7 +32178,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -32563,7 +32564,8 @@
       "Han Solo": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -32573,7 +32575,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -32635,7 +32636,8 @@
       "Lando Calrissian": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -32645,7 +32647,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33257,7 +33258,9 @@
       },
       "Finn": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -33267,7 +33270,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33293,7 +33295,9 @@
       },
       "Rose Tico": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -33303,7 +33307,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33331,9 +33334,10 @@
       },
       "Admiral Holdo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -33759,7 +33763,8 @@
       "Moff Gideon": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -33768,7 +33773,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34094,6 +34098,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "fire",
             "tech",
             "stealth"
           ],
@@ -34101,7 +34106,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "teleport",
@@ -34206,9 +34210,11 @@
       },
       "Bossk": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -34218,7 +34224,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -34349,16 +34354,17 @@
       },
       "Cobb Vanth": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34421,7 +34427,9 @@
       },
       "Kuiil": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34430,7 +34438,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34457,7 +34464,9 @@
       },
       "Migs Mayfeld": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34467,7 +34476,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -34736,7 +34744,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Omega",
+            "reason": "Omega is a pure, unaltered clone of Jango Fett with none of Clone Force 99's mutations; she fights with an energy bow and her wits (The Bad Batch)."
           }
         }
       },
@@ -34844,14 +34854,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Dryden_Vos",
+            "reason": "Dryden Vos is a Near-Human crime lord whose only weapons are kinetite blades and his Crimson Dawn guards; he shows no superhuman ability in Solo."
           }
         }
       },
       "Enfys Nest": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "electric"
           ],
           "notGranted": [
             "magic",
@@ -34859,7 +34872,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -34889,7 +34901,9 @@
       },
       "Jabba the Hutt": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34901,8 +34915,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -34958,7 +34971,9 @@
       },
       "Wampa": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34970,8 +34985,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -35017,10 +35031,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick",
+            "reason": "Wookieepedia calls Wicket 'still a young Ewok' in his story, and in Return of the Jedi and the Ewok films he is a youngster, played by an eleven-year-old Warwick Davis."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick",
+            "reason": "Wicket is an Ewok scout who fights with a spear and sling and has no superhuman ability, the same standard used for Kuiil and Nien Nunb."
           }
         }
       },
@@ -35055,7 +35073,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Jar_Jar_Binks",
+            "reason": "Jar Jar is a Gungan whose only edges are swimming and luck; like Admiral Ackbar he has no superhuman ability, so he counts as a mortal."
           }
         }
       },
@@ -47535,6 +47555,1549 @@
             "ice",
             "electric",
             "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Vegeta": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "stealth"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Gohan": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Cell": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Majin Buu": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "healing"
+          ],
+          "notGranted": [
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Beerus": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Broly": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Jiren": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Future Trunks": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Goku Black": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Android 18": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Krillin": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Master Roshi": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      }
+    },
+    "invincible": {
+      "Invincible": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Omni-Man": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Thragg": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Conquest": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Anissa": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Thaedus": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Kregg": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Kid Omni-Man": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Atom Eve": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Allen the Alien": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Battle Beast": {
+        "abilities": {
+          "granted": [
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Immortal": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Robot": {
+        "abilities": {
+          "granted": [
+            "tech"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated mortal classification for this universe."
+          }
+        }
+      },
+      "Rex Splode": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated kids classification for this universe."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dupli-Kate": {
+        "abilities": {
+          "granted": [
+            "magic",
+            "psychic"
+          ],
+          "notGranted": [
+            "flight",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Monster Girl": {
+        "abilities": {
+          "granted": [
+            "magic",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Shrinking Ray": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "stealth"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Black Samson": {
+        "abilities": {
+          "granted": [
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Bulletproof": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darkwing": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated mortal classification for this universe."
+          }
+        }
+      },
+      "War Woman": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Cecil Stedman": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "teleport"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated mortal classification for this universe."
+          }
+        }
+      },
+      "Angstrom Levy": {
+        "abilities": {
+          "granted": [
+            "teleport"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dinosaurus": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Powerplex": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "electric",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Red Rush": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Aquarus": {
+        "abilities": {
+          "granted": [
+            "aquatic"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Martian Man": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Green Ghost": {
+        "abilities": {
+          "granted": [
+            "flight"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Darkwing II": {
+        "abilities": {
+          "granted": [
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Mauler Twins": {
+        "abilities": {
+          "granted": [
+            "tech"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
             "healing",
             "giants"
           ],
@@ -69489,6 +71052,970 @@
         "name": "Angel Form (Armageddon)",
         "origin": "Spawn #150-164 (2005-2007), the Armageddon arc: the Mother revives him with fruit from the Garden of Eden",
         "continuity": "Image Comics",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "invincible:Invincible": [
+      {
+        "name": "Emperor Mark",
+        "origin": "Invincible #141-144 (2018): Mark kills Thragg and becomes Emperor of the Viltrum Empire",
+        "continuity": "Invincible (Image Comics)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Vegeta": [
+      {
+        "name": "Super Saiyan",
+        "origin": "Super Saiyan 1 and 2, first reached after Namek (Android saga)",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Super Saiyan Blue (Evolved)",
+        "origin": "Super Saiyan Blue from Resurrection 'F'; Evolved in the Tournament of Power",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Ultra Ego",
+        "origin": "God of Destruction power trained under Beerus (Dragon Ball Super manga, Granolah the Survivor arc)",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Super Saiyan 3",
+        "origin": "Dragon Ball Daima ep. 12, against Tamagami Number One in the Demon Realm",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Gohan": [
+      {
+        "name": "Super Saiyan 2",
+        "origin": "Cell Games (Dragon Ball ch. 413), first Super Saiyan 2",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Ultimate Gohan",
+        "origin": "Elder Kai's potential unlocking, Buu saga",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Beast Gohan",
+        "origin": "Dragon Ball Super: Super Hero (2022), against Cell Max",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Cell": [
+      {
+        "name": "Super Perfect Cell",
+        "origin": "Regeneration after his self-destruction, Cell Games",
+        "continuity": "Akira Toriyama canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Majin Buu": [
+      {
+        "name": "Super Buu",
+        "origin": "Evil Buu absorbing the good Buu, Buu saga",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Kid Buu",
+        "origin": "Buu's original form, released when Gohan and the others were pulled out, Buu saga",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Broly": [
+      {
+        "name": "Legendary Super Saiyan (Full Power)",
+        "origin": "Full Power Super Saiyan, Dragon Ball Super: Broly (2018)",
+        "continuity": "Dragon Ball Super",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Jiren": [
+      {
+        "name": "Full Power",
+        "origin": "Full Power Jiren, Tournament of Power (Dragon Ball Super ep. 123-131)",
+        "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Future Trunks": [
+      {
+        "name": "Super Saiyan Rage",
+        "origin": "Rage at Goku Black and Zamasu, Dragon Ball Super Future Trunks arc",
+        "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Goku Black": [
+      {
+        "name": "Super Saiyan Rosé",
+        "origin": "Goku Black's god-ki Super Saiyan, Future Trunks arc",
+        "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc; Goku Black is Zamasu in Goku's body, a separate identity from Goku",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "anime:Master Roshi": [
+      {
+        "name": "MAX Power",
+        "origin": "MAX Power muscle form, first used to destroy the moon (Dragon Ball ch. 52)",
+        "continuity": "Akira Toriyama and Toyotarou canon",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {

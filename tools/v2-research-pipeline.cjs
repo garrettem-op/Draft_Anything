@@ -68,6 +68,7 @@ const POOL_SOURCES={
  lotr:'J.R.R. Tolkien\'s Middle-earth writings',
  harrypotter:'Harry Potter books and films',
  anime:'the manga and anime series the character comes from',
+ invincible:'Robert Kirkman\'s Invincible comic (Image Comics, 2003-2018), its Invincible Universe titles and the Prime Video series',
  nba:'NBA career',
 };
 const inScope=id=>!SCOPE_EXEMPT_POOLS.has(String(id).split(':')[0]);
