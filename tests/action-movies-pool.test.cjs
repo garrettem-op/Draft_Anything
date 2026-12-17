@@ -68,8 +68,8 @@ test('Action Movies roster: 108 unique characters, 32 films, original four per f
 test('Action Movies is wired into every game mode, Mashup, labels and kits', ()=>{
   const {html}=harness();
   { const {scriptTagPattern}=require('./lib/html-scripts.cjs');
-    assert.match(html,new RegExp(scriptTagPattern('data/pools-action-movies.js').source+'\\s*(?:<script src="data/pools-anime\\.js[^"]*"></script>\\s*)?<script src="data/new-pool-traits\\.js'));}
-  assert.match(html,/const BUILTIN = \[[^\]]*'harrypotter', 'actionmovies', (?:'anime', )?'mashup'\]/);
+    assert.match(html,new RegExp(scriptTagPattern('data/pools-action-movies.js').source+'\\s*(?:<script src="data/pools-(?:anime|invincible)\\.js[^"]*"></script>\\s*)*<script src="data/new-pool-traits\\.js'));}
+  assert.match(html,/const BUILTIN = \[[^\]]*'harrypotter', 'actionmovies', (?:'anime', )?(?:'invincible', )?'mashup'\]/);
   assert.match(html,/actionmovies: 'Action Movies'/);
   assert.match(html,/actionmovies: \['#772B23', '#F5B96B'\]/);
   assert.match(html,/\.uchip\.u-actionmovies/);
