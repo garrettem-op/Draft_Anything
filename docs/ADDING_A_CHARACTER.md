@@ -53,6 +53,7 @@ The rest are process and must be answered in the PR description.
   - A genuinely unresolved case uses `open(why, disputed, needed, sources)`: it names the disputed fact and the evidence that would settle it. It stays visibly open in the game ("Open research question") and in `docs/campaign-tag-retro-open.json`, and it counts as NOT eligible. Missing evidence is never recorded as a researched "no". A new character cannot ship with an open tag unless an owner ruling resolves it.
   - The gate fails on 16 placeholder entries, on a form with only one reviewed tag, and on any record missing the fields above. Older identities not in the retro scope stay in the frozen backlog (`docs/campaign-tag-backlog-baseline.json`, which may only shrink); future PRs are not required to clear it.
   - After editing records, regenerate (never hand-edit): `node tools/ability-audit.cjs --write-index`, `node tools/phase1-research-audit.cjs --write`, `node tools/full-campaign-tag-audit.cjs --write`, `node tools/variant-eligibility-coverage.cjs --write`, `node tools/campaign-tag-completeness.cjs --write-open`, `node tools/campaign-disposition-runtime.cjs --write`. The disposition decides what the game does: a ledger yes needs a runtime grant (ability record, trait list or form research) and a no or open tag must have none. `phase1-research-audit` throws on a contradiction, and `campaign-tag-disposition-behavior` checks the production evaluator for both the base and the surged form.
+- **Main color (required, owner request 2026-12-12).** Every base and every form needs a record in `data/character-colors.js`: `[color, basis]` or `[color, basis, https source]`. The color is one of red, orange, yellow, green, blue, purple, pink, brown, black, white, gray; the basis names the depiction and what carries the color (costume, skin, fur, armor, team jersey). Pokémon use their Pokédex color; NBA players and coaches use the primary color of their signature team; a form whose look keeps the base color says so. Check with `node tools/character-colors.cjs` (`--red` lists where main color and the Seeing Red trait disagree; they are separate rulings). **[test]** (`character-colors`)
 - Ability tags in `data/character-abilities.js` with evidence; follow the Campaign power rulings (giants about 8 ft+, stealth needs a feat, glide counts for Skyborne, and so on).
 - Numeric challenges (Speed, Game IQ, Strength, averages) come from the ratings; no separate tag.
 
@@ -80,6 +81,7 @@ The rest are process and must be answered in the PR description.
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
+- `node tools/character-colors.cjs` exits 0 (every base and form has a main color).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.
 
