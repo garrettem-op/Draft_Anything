@@ -201,10 +201,12 @@ function campaignHydrateOpponent(o){
 function campaignLockedOpponent(v,stage){
   if(!v.opponents||typeof v.opponents!=='object')v.opponents={};
   let o=v.opponents[v.step],roster=campaignHydrateOpponent(o);
+  // Color Wheel is the one challenge whose rule differs by side: the CPU drafts its own color.
+  const side=campaignCriteria(stage.rule)?.colorWheel?'cpu':'player';
   // Migrate old saved opponents in place; preserve seed, current picks and wins.
   if(o?.ruleVersion!==CAMPAIGN_OPPONENT_RULE_VERSION||o.rule!==stage.rule||
-     !CAMPAIGN_TACTICS[o.tactic]||!campaignRosterLegal(v.sport,stage.rule,roster)){
-    o=campaignBuildOpponent(v,stage);
+     !CAMPAIGN_TACTICS[o.tactic]||!campaignRosterLegal(v.sport,stage.rule,roster,side,v)){
+    o=campaignBuildOpponent(v,stage,new Set(),side);
     if(!o)return null;
     v.opponents[v.step]=o;
     saveCampaign();

@@ -24,8 +24,10 @@ function auditCampaignTags(){
   for(const r of taxonomy.rules){
     const tag=stages.find(s=>s.rule===r.rule).criteria?.auditedTag;
     if(tag)r.conditions=[{kind:'audited',key:tag,scope:'character',records:'data/campaign-audits/'+tag+'.js'}];
+    // Color Wheel reads each character's main color; it asks nothing of the tag audit.
+    if(stages.find(s=>s.rule===r.rule).criteria?.colorWheel)r.conditions=[{kind:'color',key:'main-color',scope:'character',records:'data/character-colors.js'}];
   }
-  if(taxonomy.rules.length!==44)throw new Error('Campaign stage count changed; inspect the new taxonomy before updating the check');
+  if(taxonomy.rules.length!==45)throw new Error('Campaign stage count changed; inspect the new taxonomy before updating the check');
   const actualAbilities=[...new Set(taxonomy.abilityTags)].filter(t=>POWER_TAGS.includes(t));
   const actualTraits=[...new Set(taxonomy.traitTags)].filter(t=>TRAITS.includes(t));
   if(actualTraits.length!==TRAITS.length)throw new Error('Trait registry did not cover every identity challenge.');

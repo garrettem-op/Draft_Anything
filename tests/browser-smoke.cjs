@@ -197,6 +197,11 @@ const server=http.createServer((req,res)=>{
   assert.ok(styles.poor.pts<-.15&&styles.poor.match==='Poor fit','Expected mismatched roster to be penalized');
   await page.locator('button[data-act="c-kind"][data-v="campaign"]').click();
   await page.locator('button[data-act="camp-start"]').click();
+  // A Color Wheel round opens on its wheel: spin, then draft (tests/campaign-color-wheel.test.cjs covers the rules).
+  if(await page.locator('button[data-act="camp-spin"]').count()){
+   await page.locator('button[data-act="camp-spin"]').click();
+   await page.locator('button[data-act="camp-wheel-go"]').click();
+  }
   const firstChallenge=await page.evaluate(()=>campaignStage().name);
   await page.getByRole('heading',{name:firstChallenge,exact:true}).waitFor();
   assert.equal(await page.locator('#camp-plist').count(),0,'A new Campaign must show its board before the picker');

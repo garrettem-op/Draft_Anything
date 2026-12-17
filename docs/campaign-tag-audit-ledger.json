@@ -759,6 +759,18 @@
             "records": "data/campaign-audits/animal.js"
           }
         ]
+      },
+      {
+        "name": "Color Wheel",
+        "rule": "color-wheel",
+        "conditions": [
+          {
+            "kind": "color",
+            "key": "main-color",
+            "scope": "character",
+            "records": "data/character-colors.js"
+          }
+        ]
       }
     ],
     "abilityTags": [
@@ -900,7 +912,8 @@
       "royalty",
       "undead",
       "earth",
-      "animal"
+      "animal",
+      "color-wheel"
     ]
   },
   "status": "PHASE_1_IN_PROGRESS",
