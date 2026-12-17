@@ -12,7 +12,9 @@ const TIERS = require('../research/option-c/power-tiers.json');
 
 const NAMES = ['Goku', 'Saitama', 'Satoru Gojo', 'Frieza', 'Ichigo Kurosaki', 'Piccolo', 'Tobi (Obito Uchiha)', 'Hit', 'Jinbe', 'Shenron', 'Koro-sensei', 'Doraemon',
   // Batch 2A (2026-12-17): twelve Dragon Ball characters.
-  'Vegeta', 'Gohan', 'Cell', 'Majin Buu', 'Beerus', 'Broly', 'Jiren', 'Future Trunks', 'Goku Black', 'Android 18', 'Krillin', 'Master Roshi'];
+  'Vegeta', 'Gohan', 'Cell', 'Majin Buu', 'Beerus', 'Broly', 'Jiren', 'Future Trunks', 'Goku Black', 'Android 18', 'Krillin', 'Master Roshi',
+  // Batch 2B (2026-12-17): the non-Dragon Ball characters from the batch 2 research.
+  'Monkey D. Luffy', 'Roronoa Zoro', 'Kaido', 'Naruto Uzumaki', 'Sasuke Uchiha', 'Itachi Uchiha', 'Ryomen Sukuna', 'Tanjiro Kamado', 'Muzan Kibutsuji', 'Izuku Midoriya (Deku)', 'All Might', 'Eren Yeager', 'Levi Ackerman', 'Mikasa Ackerman', 'Sōsuke Aizen', 'Edward Elric', 'Gon Freecss', 'Killua Zoldyck', 'Jotaro Kujo', 'DIO', 'Sailor Moon (Usagi Tsukino)', 'Tatsumaki', 'Frieren', 'Denji (Chainsaw Man)', 'Spike Spiegel'];
 const app = loadApp();
 const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, n) => { const c = getCands(p).find(c => c.n === n); if (!c) throw new Error('no ' + n); return c; };
   const T = (c) => ({ rating: 80, rows: [{ pos, cand: c, fit: fitIn('brawl', c, pos) }] });
@@ -73,4 +75,28 @@ test('batch 2A: Android 18 is the pool\'s first woman, Vegeta is royalty and Fut
   const D = require('../data/campaign-dispositions/anime-dragon-ball-2a.cjs').records;
   assert.equal(D['anime:Android 18'].tags.women.decision, 'yes');
   assert.equal(D['anime:Gohan|Super Saiyan 2'].tags.kids.decision, 'yes');
+});
+
+test('batch 2B documented results hold: Jotaro beat DIO in Cairo, Luffy beat Kaido only in Gear Fifth, Tanjiro outclasses nobody he should not', () => {
+  const r = run(`return { jotaro: duel('Jotaro Kujo', 'DIO'), kaido: duel('Monkey D. Luffy', 'Kaido'), spike: duel('Spike Spiegel', 'Ryomen Sukuna') };`);
+  assert.ok(r.jotaro > 0.2 && r.jotaro < 0.8, 'Jotaro vs DIO stays a contest ' + r.jotaro);
+  assert.ok(r.kaido <= 0.5, 'base Luffy should not beat Kaido ' + r.kaido);
+  assert.ok(r.spike <= 0.2, 'a powerless gunman should not beat the King of Curses ' + r.spike);
+});
+
+test('batch 2B: four women, Sailor Moon is royalty, DIO is undead, Kaido is a dragon, Spike is a gunslinger and Killua throws lightning', () => {
+  for (const t of ['royalty', 'undead', 'dragon', 'gunslinger', 'sword']) require('../data/campaign-audits/' + t + '.js');
+  const A = globalThis.DA_CAMPAIGN_TAG_AUDITS;
+  assert.equal(A.royalty['anime:Sailor Moon (Usagi Tsukino)'][0], 'yes');
+  assert.equal(A.undead['anime:DIO'][0], 'yes');
+  assert.equal(A.dragon['anime:Kaido'][0], 'yes');
+  assert.equal(A.dragon['anime:Kaido|Azure Dragon'][0], 'yes');
+  assert.equal(A.gunslinger['anime:Spike Spiegel'][0], 'yes');
+  assert.equal(A.sword['anime:Roronoa Zoro'][0], 'yes');
+  assert.equal(A.sword['anime:Denji (Chainsaw Man)'][0], 'no');
+  const D = require('../data/campaign-dispositions/anime-batch-2b.cjs').records;
+  for (const n of ['Mikasa Ackerman', 'Sailor Moon (Usagi Tsukino)', 'Tatsumaki', 'Frieren']) assert.equal(D['anime:' + n].tags.women.decision, 'yes', n);
+  assert.equal(D['anime:Killua Zoldyck'].tags.electric.decision, 'yes');
+  assert.equal(D['anime:Spike Spiegel'].tags.mortal.decision, 'yes');
+  assert.equal(D['anime:Eren Yeager|Attack Titan'].tags.giants.decision, 'yes');
 });

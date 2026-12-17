@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "49001109994f97fc21c54657270e6657ebcc758a6e8ed47ec734757b517a42b5",
- "grants": 1697,
+ "indexDigest": "89e5a11cd4db51f342fa5843d9354ffcf0545ac93015716af3295972031fefc1",
+ "grants": 1746,
  "totals": {
   "owner-ruling": 25,
   "corroborated": 10,
-  "credible": 1281,
+  "credible": 1330,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 25,
-  "review": 418,
+  "review": 467,
   "automated": 999,
   "none": 255
  },
@@ -101,7 +101,7 @@
   "anime": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 49,
+   "credible": 98,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -127,7 +127,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 205,
+   "credible": 210,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 73
@@ -135,7 +135,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 171,
+   "credible": 176,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 14
@@ -143,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 115,
+   "credible": 121,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -159,7 +159,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 97,
+   "credible": 102,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 15
@@ -167,7 +167,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 76,
+   "credible": 77,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 85,
+   "credible": 88,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 100,
+   "credible": 106,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 32
@@ -191,7 +191,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 123,
+   "credible": 131,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +199,7 @@
   "teleport": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 124,
+   "credible": 125,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -207,7 +207,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 92,
+   "credible": 100,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -215,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 64,
+   "credible": 65,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 7
@@ -224,15 +224,15 @@
  "communityOnly": {
   "owner-ruling": 24,
   "corroborated": 0,
-  "credible": 995,
+  "credible": 1044,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 312,
-  "community\t*.fandom.com": 692,
+  "community\ten.wikipedia.org": 319,
+  "community\t*.fandom.com": 734,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -22158,6 +22158,643 @@
     "community"
    ],
    "source": "https://dragonball.fandom.com/wiki/Krillin"
+  },
+  {
+   "id": "anime:Monkey D. Luffy",
+   "pool": "anime",
+   "character": "Monkey D. Luffy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
+  },
+  {
+   "id": "anime:Kaido",
+   "pool": "anime",
+   "character": "Kaido",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Kaido"
+  },
+  {
+   "id": "anime:Naruto Uzumaki",
+   "pool": "anime",
+   "character": "Naruto Uzumaki",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Sasuke Uchiha",
+   "pool": "anime",
+   "character": "Sasuke Uchiha",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Sasuke_Uchiha"
+  },
+  {
+   "id": "anime:Sasuke Uchiha",
+   "pool": "anime",
+   "character": "Sasuke Uchiha",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Sasuke_Uchiha"
+  },
+  {
+   "id": "anime:Sasuke Uchiha",
+   "pool": "anime",
+   "character": "Sasuke Uchiha",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sasuke_Uchiha"
+  },
+  {
+   "id": "anime:Sasuke Uchiha",
+   "pool": "anime",
+   "character": "Sasuke Uchiha",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Amenotejikara"
+  },
+  {
+   "id": "anime:Itachi Uchiha",
+   "pool": "anime",
+   "character": "Itachi Uchiha",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Itachi_Uchiha"
+  },
+  {
+   "id": "anime:Itachi Uchiha",
+   "pool": "anime",
+   "character": "Itachi Uchiha",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Itachi_Uchiha"
+  },
+  {
+   "id": "anime:Itachi Uchiha",
+   "pool": "anime",
+   "character": "Itachi Uchiha",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Itachi_Uchiha"
+  },
+  {
+   "id": "anime:Ryomen Sukuna",
+   "pool": "anime",
+   "character": "Ryomen Sukuna",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna"
+  },
+  {
+   "id": "anime:Ryomen Sukuna",
+   "pool": "anime",
+   "character": "Ryomen Sukuna",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna"
+  },
+  {
+   "id": "anime:Ryomen Sukuna",
+   "pool": "anime",
+   "character": "Ryomen Sukuna",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna"
+  },
+  {
+   "id": "anime:Muzan Kibutsuji",
+   "pool": "anime",
+   "character": "Muzan Kibutsuji",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji"
+  },
+  {
+   "id": "anime:Muzan Kibutsuji",
+   "pool": "anime",
+   "character": "Muzan Kibutsuji",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji"
+  },
+  {
+   "id": "anime:Muzan Kibutsuji",
+   "pool": "anime",
+   "character": "Muzan Kibutsuji",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji"
+  },
+  {
+   "id": "anime:Izuku Midoriya (Deku)",
+   "pool": "anime",
+   "character": "Izuku Midoriya (Deku)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://myheroacademia.fandom.com/wiki/Izuku_Midoriya"
+  },
+  {
+   "id": "anime:Izuku Midoriya (Deku)",
+   "pool": "anime",
+   "character": "Izuku Midoriya (Deku)",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://myheroacademia.fandom.com/wiki/Izuku_Midoriya"
+  },
+  {
+   "id": "anime:All Might",
+   "pool": "anime",
+   "character": "All Might",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://myheroacademia.fandom.com/wiki/All_Might"
+  },
+  {
+   "id": "anime:Eren Yeager",
+   "pool": "anime",
+   "character": "Eren Yeager",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://attackontitan.fandom.com/wiki/Eren_Yeager"
+  },
+  {
+   "id": "anime:Eren Yeager",
+   "pool": "anime",
+   "character": "Eren Yeager",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://attackontitan.fandom.com/wiki/Eren_Yeager"
+  },
+  {
+   "id": "anime:Eren Yeager",
+   "pool": "anime",
+   "character": "Eren Yeager",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eren_Yeager"
+  },
+  {
+   "id": "anime:Levi Ackerman",
+   "pool": "anime",
+   "character": "Levi Ackerman",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://attackontitan.fandom.com/wiki/Levi_Ackerman"
+  },
+  {
+   "id": "anime:Mikasa Ackerman",
+   "pool": "anime",
+   "character": "Mikasa Ackerman",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://attackontitan.fandom.com/wiki/Mikasa_Ackerman"
+  },
+  {
+   "id": "anime:Sōsuke Aizen",
+   "pool": "anime",
+   "character": "Sōsuke Aizen",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen"
+  },
+  {
+   "id": "anime:Sōsuke Aizen",
+   "pool": "anime",
+   "character": "Sōsuke Aizen",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen"
+  },
+  {
+   "id": "anime:Sōsuke Aizen",
+   "pool": "anime",
+   "character": "Sōsuke Aizen",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen"
+  },
+  {
+   "id": "anime:Sōsuke Aizen",
+   "pool": "anime",
+   "character": "Sōsuke Aizen",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen"
+  },
+  {
+   "id": "anime:Edward Elric",
+   "pool": "anime",
+   "character": "Edward Elric",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fma.fandom.com/wiki/Edward_Elric"
+  },
+  {
+   "id": "anime:Edward Elric",
+   "pool": "anime",
+   "character": "Edward Elric",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Edward_Elric"
+  },
+  {
+   "id": "anime:Edward Elric",
+   "pool": "anime",
+   "character": "Edward Elric",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fma.fandom.com/wiki/Edward_Elric"
+  },
+  {
+   "id": "anime:Gon Freecss",
+   "pool": "anime",
+   "character": "Gon Freecss",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss"
+  },
+  {
+   "id": "anime:Killua Zoldyck",
+   "pool": "anime",
+   "character": "Killua Zoldyck",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck"
+  },
+  {
+   "id": "anime:Killua Zoldyck",
+   "pool": "anime",
+   "character": "Killua Zoldyck",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Killua_Zoldyck"
+  },
+  {
+   "id": "anime:DIO",
+   "pool": "anime",
+   "character": "DIO",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jojo.fandom.com/wiki/DIO"
+  },
+  {
+   "id": "anime:DIO",
+   "pool": "anime",
+   "character": "DIO",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jojo.fandom.com/wiki/DIO"
+  },
+  {
+   "id": "anime:DIO",
+   "pool": "anime",
+   "character": "DIO",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jojo.fandom.com/wiki/DIO"
+  },
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)",
+   "pool": "anime",
+   "character": "Sailor Moon (Usagi Tsukino)",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino"
+  },
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)",
+   "pool": "anime",
+   "character": "Sailor Moon (Usagi Tsukino)",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sailor_Moon_(character)"
+  },
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)",
+   "pool": "anime",
+   "character": "Sailor Moon (Usagi Tsukino)",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino"
+  },
+  {
+   "id": "anime:Tatsumaki",
+   "pool": "anime",
+   "character": "Tatsumaki",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepunchman.fandom.com/wiki/Tatsumaki"
+  },
+  {
+   "id": "anime:Tatsumaki",
+   "pool": "anime",
+   "character": "Tatsumaki",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepunchman.fandom.com/wiki/Tatsumaki"
+  },
+  {
+   "id": "anime:Frieren",
+   "pool": "anime",
+   "character": "Frieren",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://frieren.fandom.com/wiki/Frieren"
+  },
+  {
+   "id": "anime:Frieren",
+   "pool": "anime",
+   "character": "Frieren",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://frieren.fandom.com/wiki/Frieren"
+  },
+  {
+   "id": "anime:Frieren",
+   "pool": "anime",
+   "character": "Frieren",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://frieren.fandom.com/wiki/Frieren"
+  },
+  {
+   "id": "anime:Frieren",
+   "pool": "anime",
+   "character": "Frieren",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://frieren.fandom.com/wiki/Frieren"
+  },
+  {
+   "id": "anime:Frieren",
+   "pool": "anime",
+   "character": "Frieren",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://frieren.fandom.com/wiki/Frieren"
+  },
+  {
+   "id": "anime:Denji (Chainsaw Man)",
+   "pool": "anime",
+   "character": "Denji (Chainsaw Man)",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://chainsaw-man.fandom.com/wiki/Denji"
+  },
+  {
+   "id": "anime:Spike Spiegel",
+   "pool": "anime",
+   "character": "Spike Spiegel",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spike_Spiegel"
   },
   {
    "id": "invincible:Invincible",

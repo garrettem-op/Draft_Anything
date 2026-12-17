@@ -5,7 +5,7 @@
 (function(g){
  const raw={
   women:{
-    anime:'Android 18',
+    anime:'Android 18|Mikasa Ackerman|Sailor Moon (Usagi Tsukino)|Tatsumaki|Frieren',
     invincible:'Anissa|Atom Eve|Dupli-Kate|Monster Girl|War Woman',
     dc:'Wonder Woman|Mera|Black Canary|Hawkgirl|Zatanna|Big Barda|Vixen|Supergirl (Kara Zor-El)|Power Girl|Starfire|Raven|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Amanda Waller|Cheetah|Circe|Giganta|Poison Ivy|Killer Frost|Death of the Endless|Perpetua',
     lotr:'Arwen Undómiel|Galadriel|Lúthien Tinúviel|Melian|Elwing|Idril Celebrindal|Aredhel|Nienor Níniel|Éowyn|Tar-Míriel|Ungoliant|Varda (Elbereth)|Vairë|Yavanna|Estë|Nienna|Vána|Nessa|Uinen|Arien',
@@ -13,18 +13,19 @@
   },
   kids:{
     invincible:'Invincible|Kid Omni-Man|Atom Eve|Rex Splode',
-    anime:'Ichigo Kurosaki',
+    anime:'Ichigo Kurosaki|Monkey D. Luffy|Tanjiro Kamado|Izuku Midoriya (Deku)|Eren Yeager|Mikasa Ackerman|Edward Elric|Gon Freecss|Killua Zoldyck|Jotaro Kujo|Sailor Moon (Usagi Tsukino)|Denji (Chainsaw Man)',
     dc:'Shazam|Robin (Damian Wayne)|Red Robin (Tim Drake)|Blue Beetle (Jaime Reyes)|Superboy (Conner Kent)|Jon Kent|Static|Beast Boy|Raven|Supergirl (Kara Zor-El)',
     harrypotter:'Harry Potter|Hermione Granger|Ron Weasley|Neville Longbottom|Luna Lovegood|Ginny Weasley|Fred Weasley|George Weasley|Draco Malfoy|Regulus Black|Cho Chang|Cedric Diggory|Seamus Finnigan|Dean Thomas|Lavender Brown|Parvati Patil|Padma Patil|Lee Jordan|Pansy Parkinson|Vincent Crabbe|Gregory Goyle|Oliver Wood'
   },
   mortal:{
+    anime:'Spike Spiegel',
     invincible:'Robot|Darkwing|Cecil Stedman',
     dc:'Batman|Green Arrow|Nightwing|Robin (Damian Wayne)|Red Robin (Tim Drake)|Red Hood|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Alfred Pennyworth|Lucius Fox|Commissioner James Gordon|Joker|Lex Luthor|Riddler|Penguin|Talia al Ghul|Scarecrow|Two-Face|Deadshot|Peacemaker|Amanda Waller',
     lotr:'Frodo Baggins|Samwise Gamgee|Meriadoc Brandybuck|Peregrin Took|Bilbo Baggins|Aragorn|Boromir|Faramir|Denethor II|Théoden|Éowyn|Éomer|Gríma Wormtongue|Gimli|Thorin Oakenshield|Balin|Dwalin|Dáin II Ironfoot|Glóin|Bard the Bowman|Beren Erchamion|Húrin Thalion|Túrin Turambar|Nienor Níniel|Ar-Pharazôn|Elendil|Isildur|Anárion|Amandil',
     harrypotter:'Jacob Kowalski|Argus Filch'
   },
   red:{
-    anime:'Jiren',
+    anime:'Jiren|Monkey D. Luffy|Mikasa Ackerman|Edward Elric|Sailor Moon (Usagi Tsukino)',
     invincible:'Omni-Man|Kid Omni-Man|War Woman|Dinosaurus|Red Rush',
     dc:'Superman|Supergirl (Kara Zor-El)|The Flash (Barry Allen)|The Flash (Wally West)|Shazam|Robin (Damian Wayne)|Red Hood|Atrocitus|Harley Quinn',
     lotr:'Smaug',

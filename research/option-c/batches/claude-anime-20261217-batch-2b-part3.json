@@ -1,0 +1,743 @@
+{
+ "batchId": "Claude manual-research batch anime-20261217-batch-2b-part3 (Anime batch 2B: non-Dragon Ball characters and their forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia and each series' fan wiki, plus CBR, Comicbook.com, Looper and Game Rant for forms. Each feat names its arc, chapter, episode or film.",
+ "characters": [
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)",
+   "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films; Sailor Moon of the first arc as the roster default, with Super and Eternal Sailor Moon cataloged as forms",
+   "summary": "Usagi Tsukino is a clumsy 14-year-old in Tokyo who learns from the cat Luna that she is Sailor Moon, Guardian of love and justice, and the reborn Princess Serenity of the Moon Kingdom. With the Silver Crystal she defeated Queen Beryl and Queen Metaria, and in later seasons Wiseman, Pharaoh 90, Nehelenia and Galaxia.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Moon Tiara Action",
+     "Moon Healing Escalation",
+     "Moon Princess Halation",
+     "Silver Crystal Power",
+     "Luna Pen disguises"
+    ],
+    "range": "thrown tiara / wand beams at range"
+   },
+   "defense": {
+    "mechanisms": [
+     "The Silver Crystal's protection"
+    ]
+   },
+   "weaknesses": [
+    "Clumsy and cries easily",
+    "Using the Silver Crystal at full power can kill her"
+   ],
+   "depictions": [
+    {
+     "title": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "kind": "source"
+    },
+    {
+     "title": "Sailor Moon anime (Toei, 1992-1997), Sailor Moon Crystal and the Eternal and Cosmos films (2014-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Needs her brooch to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sailor_Moon_(character)",
+     "supports": "Wikipedia: Usagi Tsukino / Sailor Moon's creation, story summary and powers."
+    },
+    {
+     "url": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino",
+     "supports": "Sailor Moon Wiki: Usagi's history, Princess Serenity, attacks and items in the manga and anime."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Queen Beryl with the Silver Crystal at the end of the first season.",
+     "citation": "Sailor Moon (1992) and Dark Kingdom arc (Sailor Moon Wiki: Usagi Tsukino)",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 1
+    },
+    {
+     "claim": "Turned possessed people back into themselves with Moon Healing Escalation.",
+     "citation": "Sailor Moon (1992) anime (Sailor Moon Wiki: Usagi Tsukino)",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 1
+    },
+    {
+     "claim": "Disguised herself with the Luna Pen to get into places as a nurse, a flight attendant and others.",
+     "citation": "Sailor Moon (1992) anime (Wikipedia: Sailor Moon)",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Queen Beryl",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dark Kingdom arc",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 1
+    },
+    {
+     "opponent": "Wiseman (Death Phantom)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Black Moon arc",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 1
+    },
+    {
+     "opponent": "Sailor Galaxia",
+     "result": "win",
+     "citation": "See source",
+     "note": "Sailor Stars arc",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "Draws on the Silver Crystal, a magic gem, for Moon Healing Escalation and every finishing attack (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Uses the Luna Pen to disguise herself and slip into places undercover, as a nurse, a flight attendant and more (Wikipedia: Sailor Moon).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Moon Healing Escalation restores people the youma have possessed or drained back to health (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga and the 1990s anime differ in many details; feats here hold in both unless the citation says otherwise."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)|Super Sailor Moon",
+   "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films; form: Super Sailor Moon (Powered up by the Holy Grail (Sailor Moon S))",
+   "summary": "With the Holy Grail and the Purity Chalice, Usagi became Super Sailor Moon. She used Rainbow Moon Heartache and Moon Gorgeous Meditation against the Death Busters and the Dead Moon Circus.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Rainbow Moon Heartache",
+     "Moon Gorgeous Meditation"
+    ],
+    "range": "thrown tiara / wand beams at range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Silver Crystal"
+    ]
+   },
+   "weaknesses": [
+    "Same fragile body"
+   ],
+   "depictions": [
+    {
+     "title": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "kind": "source"
+    },
+    {
+     "title": "Sailor Moon anime (Toei, 1992-1997), Sailor Moon Crystal and the Eternal and Cosmos films (2014-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Needs her brooch to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://sailormoon.fandom.com/wiki/Super_Sailor_Moon",
+     "supports": "Sailor Moon Wiki: Super Sailor Moon, its origin and attacks."
+    },
+    {
+     "url": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino",
+     "supports": "Sailor Moon Wiki: Usagi in the S and SuperS arcs."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Purified the Death Busters' Daimons with Rainbow Moon Heartache.",
+     "citation": "Sailor Moon S (Sailor Moon Wiki: Super Sailor Moon)",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "Draws on the Silver Crystal, a magic gem, for Moon Healing Escalation and every finishing attack (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Uses the Luna Pen to disguise herself and slip into places undercover, as a nurse, a flight attendant and more (Wikipedia: Sailor Moon).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Moon Healing Escalation restores people the youma have possessed or drained back to health (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga and the 1990s anime differ in many details; feats here hold in both unless the citation says otherwise."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "Stronger finishing attacks drawn from the Holy Grail; the same Silver Crystal powers carry over, with a more ornate uniform."
+  },
+  {
+   "id": "anime:Sailor Moon (Usagi Tsukino)|Eternal Sailor Moon",
+   "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films; form: Eternal Sailor Moon (Her final form, gained in the Dream arc and used in Sailor Stars)",
+   "summary": "As Eternal Sailor Moon, Usagi wears white wings and a long cape and wields the Eternal Tiare. She used Silver Moon Crystal Power Kiss and Starlight Honeymoon Therapy Kiss and in the end freed Galaxia from Chaos.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Starlight Honeymoon Therapy Kiss",
+     "Silver Moon Crystal Power Kiss"
+    ],
+    "range": "thrown tiara / wand beams at range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Silver Crystal"
+    ]
+   },
+   "weaknesses": [
+    "Same fragile body"
+   ],
+   "depictions": [
+    {
+     "title": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "kind": "source"
+    },
+    {
+     "title": "Sailor Moon anime (Toei, 1992-1997), Sailor Moon Crystal and the Eternal and Cosmos films (2014-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Needs her brooch to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://sailormoon.fandom.com/wiki/Eternal_Sailor_Moon",
+     "supports": "Sailor Moon Wiki: Eternal Sailor Moon, wings, flight and attacks."
+    },
+    {
+     "url": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino",
+     "supports": "Sailor Moon Wiki: Usagi against Galaxia and Chaos."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Freed Sailor Galaxia from Chaos at the end of Sailor Stars.",
+     "citation": "Sailor Stars (Sailor Moon Wiki: Eternal Sailor Moon)",
+     "depiction": "Sailor Moon manga (Naoko Takeuchi, 1991-1997)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Eternal Sailor Moon's white wings let her fly, as she does to reach Galaxia (Sailor Moon Wiki: Eternal Sailor Moon).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Draws on the Silver Crystal, a magic gem, for Moon Healing Escalation and every finishing attack (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Uses the Luna Pen to disguise herself and slip into places undercover, as a nurse, a flight attendant and more (Wikipedia: Sailor Moon).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Moon Healing Escalation restores people the youma have possessed or drained back to health (Sailor Moon Wiki: Usagi Tsukino).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga and the 1990s anime differ in many details; feats here hold in both unless the citation says otherwise."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "White wings that let her fly and her strongest attacks; the same healing and Silver Crystal power carry over."
+  },
+  {
+   "id": "anime:Tatsumaki",
+   "continuity": "ONE and Yusuke Murata's One-Punch Man manga and the Madhouse / J.C.Staff anime; Tatsumaki of the Hero Association's S-Class",
+   "summary": "Tatsumaki is the Hero Association's S-Class rank 2 hero, the Tornado of Terror, and Fubuki's older sister. Her telekinesis lets her fly, shield herself and tear up the landscape; she stopped a meteor shower of debris from the Boros ship, lifted the Monster Association's underground base out of the earth, and beat the fused Psykos and Orochi.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Telekinetic crushing and throwing",
+     "Telekinetic barrier",
+     "Lifting whole buildings and city blocks"
+    ],
+    "range": "long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Telekinetic barrier"
+    ]
+   },
+   "weaknesses": [
+    "A frail body without her barrier",
+    "Arrogant; will not cooperate"
+   ],
+   "depictions": [
+    {
+     "title": "One-Punch Man manga (ONE and Yusuke Murata, 2012-)",
+     "kind": "source"
+    },
+    {
+     "title": "One-Punch Man anime (Madhouse / J.C.Staff, 2015-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Telekinetic flight"
+   ],
+   "limitations": [
+    "Her power drops when she is exhausted"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters",
+     "supports": "Wikipedia: Tatsumaki entry, her rank, powers and role."
+    },
+    {
+     "url": "https://onepunchman.fandom.com/wiki/Tatsumaki",
+     "supports": "One-Punch Man Wiki: Tatsumaki's telekinesis, flight, age 28 and major fights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Ripped the Monster Association's underground headquarters out of the earth with telekinesis.",
+     "citation": "Monster Association arc (One-Punch Man Wiki: Tatsumaki)",
+     "depiction": "One-Punch Man manga (ONE and Yusuke Murata, 2012-)",
+     "source": 1
+    },
+    {
+     "claim": "Tore apart most of the monster formed by Psykos fusing with Orochi before Saitama arrived.",
+     "citation": "Monster Association arc (One-Punch Man Wiki: Tatsumaki)",
+     "depiction": "One-Punch Man manga (ONE and Yusuke Murata, 2012-)",
+     "source": 1
+    },
+    {
+     "claim": "Stopped a bombardment from Boros's spaceship and sent it back at the ship.",
+     "citation": "Boros arc (One-Punch Man Wiki: Tatsumaki)",
+     "depiction": "One-Punch Man manga (ONE and Yusuke Murata, 2012-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by telekinesis, hovering over cities through every fight (One-Punch Man Wiki: Tatsumaki).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "The most powerful esper in the Hero Association, crushing and throwing monsters and buildings with her telekinesis (One-Punch Man Wiki: Tatsumaki).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her full past at the esper research lab is still being revealed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Frieren",
+   "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime; Frieren after Himmel's death as the roster default",
+   "summary": "Frieren is an elf mage who spent ten years helping the Hero Himmel defeat the Demon King. After Himmel's death she set out to understand people, travelling north with her apprentice Fern and the warrior Stark. She has kept her mana hidden for a thousand years so that demons underestimate her, and with it defeated Aura the Guillotine and Qual.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Zoltraak, the ordinary offensive magic",
+     "Vollzanbel fire magic",
+     "Judradjim lightning magic",
+     "Defensive magic barriers",
+     "Dispelling magic",
+     "Mana suppression",
+     "Flying magic"
+    ],
+    "range": "long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Defensive barriers"
+    ]
+   },
+   "weaknesses": [
+    "A frail body",
+    "A blind spot while casting"
+   ],
+   "depictions": [
+    {
+     "title": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "kind": "source"
+    },
+    {
+     "title": "Frieren anime (Madhouse, 2023-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flying magic"
+   ],
+   "limitations": [
+    "Cannot use goddess (healing) magic"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Frieren",
+     "supports": "Wikipedia: Frieren: Beyond Journey's End, the series about the elf mage Frieren, her story and the Hero party."
+    },
+    {
+     "url": "https://frieren.fandom.com/wiki/Frieren",
+     "supports": "Frieren Wiki: Frieren's magic, mana suppression, flight and her fights with Aura and Qual."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Aura the Guillotine by revealing that her hidden mana was far larger than Aura's.",
+     "citation": "Aura the Guillotine arc (Frieren Wiki: Frieren)",
+     "depiction": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "source": 1
+    },
+    {
+     "claim": "Killed Qual, whose Zoltraak she had turned into the ordinary magic of the age.",
+     "citation": "Qual arc (Frieren Wiki: Frieren)",
+     "depiction": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "source": 1
+    },
+    {
+     "claim": "Flew with flying magic to fight from above during the First-Class Mage Exam.",
+     "citation": "First-Class Mage Exam arc (Frieren Wiki: Frieren)",
+     "depiction": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Aura the Guillotine",
+     "result": "win",
+     "citation": "See source",
+     "note": "Aura arc",
+     "depiction": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "source": 1
+    },
+    {
+     "opponent": "Qual",
+     "result": "win",
+     "citation": "See source",
+     "note": "Qual arc",
+     "depiction": "Frieren: Beyond Journey's End manga (Kanehito Yamada and Tsukasa Abe, 2020-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies with flying magic, a spell every modern mage learns, during her fights and travels (Frieren Wiki: Frieren).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A thousand-year-old mage who casts Zoltraak, barriers and countless other spells (Frieren Wiki: Frieren).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Casts Vollzanbel, a huge blast of fire magic that engulfs the battlefield (Frieren Wiki: Frieren, spells).",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Casts Judradjim, calling down several bolts of lightning from her staff onto a target (Frieren Wiki: Frieren, spells).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Has kept her mana suppressed for over a thousand years so demons misjudge her, the deception that beat Aura (Frieren Wiki: Frieren).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga is ongoing; her fights after the Golden Land arc are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Denji (Chainsaw Man)",
+   "continuity": "Tatsuki Fujimoto's Chainsaw Man manga, which ended in March 2026, and the MAPPA anime and Reze Arc film; Denji as Chainsaw Man as the roster default",
+   "summary": "Denji was a poor boy paying off his dead father's debt to the yakuza by hunting devils with his pet Chainsaw Devil, Pochita. Killed by the yakuza, he was revived when Pochita became his heart, letting him turn into Chainsaw Man. As a Public Safety devil hunter he beat Katana Man and the Bomb Devil Reze, and in the end killed Makima by eating her.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Chainsaws from head and arms",
+     "Chain whips",
+     "Pulling his starter cord to transform"
+    ],
+    "range": "melee / chain mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates by drinking blood"
+    ]
+   },
+   "weaknesses": [
+    "Runs out of blood quickly",
+    "Easily manipulated"
+   ],
+   "depictions": [
+    {
+     "title": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "kind": "source"
+    },
+    {
+     "title": "Chainsaw Man anime (MAPPA, 2022) and Chainsaw Man - The Movie: Reze Arc (2025)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Needs blood to keep going"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Denji_(Chainsaw_Man)",
+     "supports": "Wikipedia: Denji's creation, story summary and powers."
+    },
+    {
+     "url": "https://chainsaw-man.fandom.com/wiki/Denji",
+     "supports": "Chainsaw Man Wiki: Denji's Chainsaw form, blood regeneration, age and major fights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Katana Man after a chainsaw-versus-blade duel on a speeding train.",
+     "citation": "Katana Man arc (Chainsaw Man Wiki: Denji)",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 1
+    },
+    {
+     "claim": "Beat the Bomb Devil Reze by chaining himself to her and dragging them both into the water, her weakness.",
+     "citation": "Bomb Girl arc (Chainsaw Man Wiki: Denji)",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 1
+    },
+    {
+     "claim": "Killed Makima by cooking and eating her, which her contract could not protect her from.",
+     "citation": "International Assassins arc finale (Wikipedia: Denji)",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Katana Man",
+     "result": "win",
+     "citation": "See source",
+     "note": "Katana Man arc",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 1
+    },
+    {
+     "opponent": "Reze (Bomb Devil)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Bomb Girl arc",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 1
+    },
+    {
+     "opponent": "Makima",
+     "result": "win",
+     "citation": "See source",
+     "note": "Control Devil arc",
+     "depiction": "Chainsaw Man manga (Tatsuki Fujimoto, 2018-2026)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Heals his wounds and regrows limbs by drinking blood, returning to fight again and again (Chainsaw Man Wiki: Denji).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The second part's final chapters are newly released; feats are taken from the main arcs."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Spike Spiegel",
+   "continuity": "Sunrise's Cowboy Bebop anime (1998-1999) and Cowboy Bebop: The Movie (2001)",
+   "summary": "Spike Spiegel is a bounty hunter aboard the Bebop with Jet Black, Faye Valentine, Ed and Ein. A former hitman for the Red Dragon Crime Syndicate, he faked his death to leave it. A master of Jeet Kune Do and a crack shot with his Jericho 941, he flies the Swordfish II in space dogfights and finally fights his old partner Vicious to the end.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Jeet Kune Do",
+     "Jericho 941 pistol",
+     "Swordfish II fighter craft"
+    ],
+    "range": "melee / pistol range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reflexes and evasion"
+    ]
+   },
+   "weaknesses": [
+    "Ordinary human body",
+    "Haunted by Julia and the syndicate"
+   ],
+   "depictions": [
+    {
+     "title": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "kind": "source"
+    },
+    {
+     "title": "Cowboy Bebop: The Movie (2001) and the manga adaptations",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Swordfish II"
+   ],
+   "limitations": [
+    "No superhuman powers"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spike_Spiegel",
+     "supports": "Wikipedia: Spike's creation, story summary, Jeet Kune Do and the Jericho 941."
+    },
+    {
+     "url": "https://cowboybebop.fandom.com/wiki/Spike_Spiegel",
+     "supports": "Cowboy Bebop Wiki: Spike's history, skills, weapons and the Swordfish II."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought and killed Vicious at the Red Dragon headquarters in the final episode.",
+     "citation": "The Real Folk Blues, Part 2 (Cowboy Bebop Wiki: Spike Spiegel)",
+     "depiction": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "source": 1
+    },
+    {
+     "claim": "Dogfought the Red Tail and other craft in his Swordfish II.",
+     "citation": "Cowboy Bebop anime (Wikipedia: Spike Spiegel)",
+     "depiction": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "source": 0
+    },
+    {
+     "claim": "Beat the assassin Mad Pierrot after his bullets failed against the assassin's shield.",
+     "citation": "Pierrot le Fou, episode 20",
+     "depiction": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vicious",
+     "result": "win",
+     "citation": "See source",
+     "note": "The Real Folk Blues, Part 2",
+     "depiction": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "source": 1
+    },
+    {
+     "opponent": "Mad Pierrot",
+     "result": "win",
+     "citation": "See source",
+     "note": "Pierrot le Fou",
+     "depiction": "Cowboy Bebop anime (Sunrise, 1998-1999)",
+     "source": 1
+    },
+    {
+     "opponent": "Vincent Volaju",
+     "result": "win",
+     "citation": "See source",
+     "note": "Cowboy Bebop: The Movie",
+     "depiction": "Cowboy Bebop: The Movie (2001) and the manga adaptations",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Pilots his own Swordfish II fighter craft through atmospheric and space dogfights (Wikipedia: Spike Spiegel).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Whether Spike dies at the end of the series is left open on purpose."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  }
+ ]
+}

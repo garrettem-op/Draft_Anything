@@ -7565,9 +7565,692 @@ const CHARACTER_ABILITY_RECORDS_ANIME_2A = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_ANIME_2B = {
+  "anime:Monkey D. Luffy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Red Hawk sets his Haki-coated fist on fire through friction, used against Hody Jones and Doflamingo (One Piece Wiki: Monkey D. Luffy, Gear Second).",
+      "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Kaido": [
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "Stands 710 cm (about 23 ft 4 in) tall in his human form, towering over Luffy and the samurai (One Piece Wiki: Kaido).",
+      "source": "https://onepiece.fandom.com/wiki/Kaido",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, Wano Country arc",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Naruto Uzumaki": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Kurama's chakra heals his wounds as a jinchūriki throughout the series (Naruto Wiki: Kurama, abilities).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Sasuke Uchiha": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Trapped all nine tailed beasts in a Rinnegan genjutsu after Kaguya was sealed, and uses Sharingan genjutsu throughout (Naruto Wiki: Sasuke Uchiha).",
+      "source": "https://naruto.fandom.com/wiki/Sasuke_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Uses Fire Release: Great Fireball and the black flames of Amaterasu, which he shapes with Blaze Release (Naruto Wiki: Sasuke Uchiha).",
+      "source": "https://naruto.fandom.com/wiki/Sasuke_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Lightning Release user whose Chidori and Kirin, a lightning bolt called down on Itachi, are signature attacks (Wikipedia: Sasuke Uchiha).",
+      "source": "https://en.wikipedia.org/wiki/Sasuke_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "His Rinnegan's Amenotejikara instantly swaps his position with objects or people, which he used against Kaguya (Naruto Wiki: Amenotejikara).",
+      "source": "https://naruto.fandom.com/wiki/Amenotejikara",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Itachi Uchiha": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Trapped Kakashi in Tsukuyomi with a glance and trapped Kabuto's mind in the Izanami loop (Naruto Wiki: Itachi Uchiha).",
+      "source": "https://naruto.fandom.com/wiki/Itachi_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and Itachi Shinden",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Uses Fire Release: Great Fireball and the black flames of Amaterasu against Kakashi's team and Sasuke (Naruto Wiki: Itachi Uchiha).",
+      "source": "https://naruto.fandom.com/wiki/Itachi_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and Itachi Shinden",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Spent years as Konoha's double agent inside Akatsuki, hiding his loyalty from both sides until his death (Wikipedia: Itachi Uchiha).",
+      "source": "https://en.wikipedia.org/wiki/Itachi_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and Itachi Shinden",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Ryomen Sukuna": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A jujutsu sorcerer who casts cursed techniques and a domain expansion, the same sorcery the roster already counts for Satoru Gojo (Jujutsu Kaisen Wiki: Sukuna).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Casts Fuga, a flame arrow that burned the fire curse Jogo to death and later set the ruins of Shibuya ablaze after beating Mahoraga (Shibuya Incident; Jujutsu Kaisen Wiki: Sukuna).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Uses reverse cursed technique to heal himself in battle and rebuilt Yuji's destroyed heart (Jujutsu Kaisen Wiki: Sukuna, abilities).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Muzan Kibutsuji": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Reads the thoughts of any demon carrying his blood, sees through their eyes and can kill them from afar (Demon Slayer Wiki: Muzan Kibutsuji, abilities).",
+      "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji",
+      "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Hid among humans for a thousand years under false names, living in Tokyo as the businessman Tsukihiko with a human family (Demon Slayer Wiki: Muzan Kibutsuji).",
+      "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji",
+      "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates from beheading and dismemberment; the Hashira cut him apart all night and he regrew every time (Demon Slayer Wiki: Muzan Kibutsuji).",
+      "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji",
+      "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Izuku Midoriya (Deku)": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Uses Nana Shimura's Float quirk to stay airborne, flying above the battlefield against Shigaraki in the Final War (My Hero Academia Wiki: Izuku Midoriya).",
+      "source": "https://myheroacademia.fandom.com/wiki/Izuku_Midoriya",
+      "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights in support gear built for him, including iron-soled boots and gauntlets that focus his Smash attacks (My Hero Academia Wiki: Izuku Midoriya, equipment).",
+      "source": "https://myheroacademia.fandom.com/wiki/Izuku_Midoriya",
+      "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:All Might": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fought All For One in the Final War in the Armored All Might suit, a battle suit fitted with quirk-imitating gadgets (My Hero Academia Wiki: All Might).",
+      "source": "https://myheroacademia.fandom.com/wiki/All_Might",
+      "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Eren Yeager": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights as a soldier with Omni-Directional Mobility gear, gas-powered grappling equipment with twin blades (Attack on Titan Wiki: Eren Yeager).",
+      "source": "https://attackontitan.fandom.com/wiki/Eren_Yeager",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Lived undercover in Liberio for months as a wounded Marleyan soldier, Mr. Kruger, before attacking the Tybur declaration (Attack on Titan Wiki: Eren Yeager).",
+      "source": "https://attackontitan.fandom.com/wiki/Eren_Yeager",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals and regrows lost limbs in human form, starting with the arm and leg he lost at Trost (Wikipedia: Eren Yeager).",
+      "source": "https://en.wikipedia.org/wiki/Eren_Yeager",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Levi Ackerman": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights with Omni-Directional Mobility gear and, later, thunder spear rockets against the Beast Titan (Attack on Titan Wiki: Levi Ackerman).",
+      "source": "https://attackontitan.fandom.com/wiki/Levi_Ackerman",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Mikasa Ackerman": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Fights with Omni-Directional Mobility gear and fires thunder spears at the Armored Titan (Attack on Titan Wiki: Mikasa Ackerman).",
+      "source": "https://attackontitan.fandom.com/wiki/Mikasa_Ackerman",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Sōsuke Aizen": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Stands and moves on spirit particles in the sky over Fake Karakura Town, like every Soul Reaper the roster counts for flight (Bleach Wiki: Sōsuke Aizen).",
+      "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+      "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Casts Kidō spells such as Hado #90 Kurohitsugi, even without their incantations (Soul Society arc; Bleach Wiki: Sōsuke Aizen).",
+      "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+      "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Kyōka Suigetsu puts anyone who saw its release under complete hypnosis, controlling all five of their senses (Bleach Wiki: Sōsuke Aizen).",
+      "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+      "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Hid his betrayal for a century and faked his own death with an illusion of his corpse before leaving Soul Society (Bleach Wiki: Sōsuke Aizen).",
+      "source": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+      "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Edward Elric": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A master of alchemy, which transmutes matter through arrays and the Truth; he raises walls and weapons by clapping (Fullmetal Alchemist Wiki: Edward Elric).",
+      "source": "https://fma.fandom.com/wiki/Edward_Elric",
+      "continuity": "Hiromu Arakawa's Fullmetal Alchemist manga and the Brotherhood anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His right arm and left leg are automail, mechanical prosthetics built by Winry that he turns into a blade (Wikipedia: Edward Elric).",
+      "source": "https://en.wikipedia.org/wiki/Edward_Elric",
+      "continuity": "Hiromu Arakawa's Fullmetal Alchemist manga and the Brotherhood anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "At Baschool he healed his own impaled body by turning his life force into a Philosopher's Stone (Fullmetal Alchemist Wiki: Edward Elric).",
+      "source": "https://fma.fandom.com/wiki/Edward_Elric",
+      "continuity": "Hiromu Arakawa's Fullmetal Alchemist manga and the Brotherhood anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Gon Freecss": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Uses Zetsu to hide his presence and scout the Chimera Ant palace unseen with Killua (Hunter x Hunter Wiki: Gon Freecss).",
+      "source": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
+      "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Killua Zoldyck": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Transmutes his aura into electricity for Thunderbolt and Lightning Palm, built from years of electric torture (Hunter x Hunter Wiki: Killua Zoldyck).",
+      "source": "https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck",
+      "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "An assassin trained from birth to move silently; he suppresses his presence with Zetsu to scout the Chimera Ant palace (Wikipedia: Killua Zoldyck).",
+      "source": "https://en.wikipedia.org/wiki/Killua_Zoldyck",
+      "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:DIO": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Plants flesh buds in victims' brains to control their minds, enslaving Kakyoin and Polnareff (JoJo Wiki: DIO).",
+      "source": "https://jojo.fandom.com/wiki/DIO",
+      "continuity": "Hirohiko Araki's JoJo's Bizarre Adventure Parts 1 and 3 and the David Production anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "His Vaporization Freezing Technique freezes whatever he touches, used against Jonathan and Zeppeli (Phantom Blood; JoJo Wiki: DIO).",
+      "source": "https://jojo.fandom.com/wiki/DIO",
+      "continuity": "Hirohiko Araki's JoJo's Bizarre Adventure Parts 1 and 3 and the David Production anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "A vampire who regenerates from wounds and reattaches severed parts, surviving as a lone head (JoJo Wiki: DIO).",
+      "source": "https://jojo.fandom.com/wiki/DIO",
+      "continuity": "Hirohiko Araki's JoJo's Bizarre Adventure Parts 1 and 3 and the David Production anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Sailor Moon (Usagi Tsukino)": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Draws on the Silver Crystal, a magic gem, for Moon Healing Escalation and every finishing attack (Sailor Moon Wiki: Usagi Tsukino).",
+      "source": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino",
+      "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Uses the Luna Pen to disguise herself and slip into places undercover, as a nurse, a flight attendant and more (Wikipedia: Sailor Moon).",
+      "source": "https://en.wikipedia.org/wiki/Sailor_Moon_(character)",
+      "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Moon Healing Escalation restores people the youma have possessed or drained back to health (Sailor Moon Wiki: Usagi Tsukino).",
+      "source": "https://sailormoon.fandom.com/wiki/Usagi_Tsukino",
+      "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Tatsumaki": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by telekinesis, hovering over cities through every fight (One-Punch Man Wiki: Tatsumaki).",
+      "source": "https://onepunchman.fandom.com/wiki/Tatsumaki",
+      "continuity": "ONE and Yusuke Murata's One-Punch Man manga and the Madhouse / J.C.Staff anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "The most powerful esper in the Hero Association, crushing and throwing monsters and buildings with her telekinesis (One-Punch Man Wiki: Tatsumaki).",
+      "source": "https://onepunchman.fandom.com/wiki/Tatsumaki",
+      "continuity": "ONE and Yusuke Murata's One-Punch Man manga and the Madhouse / J.C.Staff anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Frieren": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies with flying magic, a spell every modern mage learns, during her fights and travels (Frieren Wiki: Frieren).",
+      "source": "https://frieren.fandom.com/wiki/Frieren",
+      "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A thousand-year-old mage who casts Zoltraak, barriers and countless other spells (Frieren Wiki: Frieren).",
+      "source": "https://frieren.fandom.com/wiki/Frieren",
+      "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Casts Vollzanbel, a huge blast of fire magic that engulfs the battlefield (Frieren Wiki: Frieren, spells).",
+      "source": "https://frieren.fandom.com/wiki/Frieren",
+      "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Casts Judradjim, calling down several bolts of lightning from her staff onto a target (Frieren Wiki: Frieren, spells).",
+      "source": "https://frieren.fandom.com/wiki/Frieren",
+      "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Has kept her mana suppressed for over a thousand years so demons misjudge her, the deception that beat Aura (Frieren Wiki: Frieren).",
+      "source": "https://frieren.fandom.com/wiki/Frieren",
+      "continuity": "Kanehito Yamada and Tsukasa Abe's Frieren: Beyond Journey's End manga and the Madhouse anime",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Denji (Chainsaw Man)": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals his wounds and regrows limbs by drinking blood, returning to fight again and again (Chainsaw Man Wiki: Denji).",
+      "source": "https://chainsaw-man.fandom.com/wiki/Denji",
+      "continuity": "Tatsuki Fujimoto's Chainsaw Man manga, which ended in March 2026, and the MAPPA anime and Reze Arc film",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ],
+  "anime:Spike Spiegel": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Pilots his own Swordfish II fighter craft through atmospheric and space dogfights (Wikipedia: Spike Spiegel).",
+      "source": "https://en.wikipedia.org/wiki/Spike_Spiegel",
+      "continuity": "Sunrise's Cowboy Bebop anime (1998-1999) and Cowboy Bebop: The Movie (2001)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2b",
+      "limitation": "Reviewed for the Anime batch 2B add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_ANIME_2B]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -9037,6 +9720,31 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
     "Krillin": ["flight", "natural-flight"],
     "Master Roshi": [],
+    "Monkey D. Luffy": ["fire", "fire-control"],
+    "Roronoa Zoro": [],
+    "Kaido": ["giants", "size-change"],
+    "Naruto Uzumaki": ["healing", "self-regeneration"],
+    "Sasuke Uchiha": ["psychic", "telepathy", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport"],
+    "Itachi Uchiha": ["psychic", "telepathy", "fire", "fire-control", "stealth", "infiltration"],
+    "Ryomen Sukuna": ["magic", "spellcaster", "fire", "fire-control", "healing", "self-regeneration"],
+    "Tanjiro Kamado": [],
+    "Muzan Kibutsuji": ["psychic", "telepathy", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Izuku Midoriya (Deku)": ["flight", "natural-flight", "tech", "gadgets"],
+    "All Might": ["tech", "gadgets"],
+    "Eren Yeager": ["tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Levi Ackerman": ["tech", "gadgets"],
+    "Mikasa Ackerman": ["tech", "gadgets"],
+    "Sōsuke Aizen": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration"],
+    "Edward Elric": ["magic", "spellcaster", "tech", "gadgets", "healing", "self-regeneration"],
+    "Gon Freecss": ["stealth", "infiltration"],
+    "Killua Zoldyck": ["electric", "electric-control", "stealth", "infiltration"],
+    "Jotaro Kujo": [],
+    "DIO": ["psychic", "telepathy", "ice", "ice-control", "healing", "self-regeneration"],
+    "Sailor Moon (Usagi Tsukino)": ["magic", "spellcaster", "stealth", "infiltration", "healing", "heals-others"],
+    "Tatsumaki": ["flight", "natural-flight", "psychic", "telepathy"],
+    "Frieren": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "electric", "electric-control", "stealth", "infiltration"],
+    "Denji (Chainsaw Man)": ["healing", "self-regeneration"],
+    "Spike Spiegel": ["flight", "pilot"],
   }),
   invincible: Object.freeze({
     "Invincible": ["flight", "natural-flight"],

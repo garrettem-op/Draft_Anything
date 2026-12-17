@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 316 |
-| Forms with at least one reviewed decision | 316 |
-| Reviewed form decisions | 829 |
+| Catalog forms | 335 |
+| Forms with at least one reviewed decision | 335 |
+| Reviewed form decisions | 933 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -36,8 +36,11 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| anime:All Might → Prime All Might | tech | red, kids, mortal |
 | anime:Broly → Legendary Super Saiyan (Full Power) | flight | red, kids, mortal |
 | anime:Cell → Super Perfect Cell | flight, teleport, healing | red, kids, mortal |
+| anime:Eren Yeager → Attack Titan | healing, giants, kids | tech, stealth, red, mortal |
+| anime:Eren Yeager → Founding Titan (Rumbling) | psychic, healing, giants, kids | tech, stealth, red, mortal |
 | anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
 | anime:Frieza → Golden Frieza | flight, psychic | red, kids, mortal |
 | anime:Future Trunks → Super Saiyan Rage | flight, tech | red, kids, mortal |
@@ -50,14 +53,30 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Goku → Super Saiyan 4 | flight, psychic, teleport, red | kids, mortal |
 | anime:Goku → Super Saiyan Blue | flight, psychic, teleport | red, kids, mortal |
 | anime:Goku → Ultra Instinct | flight, psychic, teleport | red, kids, mortal |
+| anime:Gon Freecss → Adult Gon | — | stealth, red, kids, mortal |
 | anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
+| anime:Izuku Midoriya (Deku) → One For All 100% | flight, tech, kids | red, mortal |
 | anime:Jiren → Full Power | flight, red | kids, mortal |
+| anime:Kaido → Azure Dragon | flight, fire, giants | red, kids, mortal |
+| anime:Killua Zoldyck → Godspeed | electric, stealth, kids | red, mortal |
 | anime:Majin Buu → Kid Buu | flight, magic, teleport, healing | red, kids, mortal |
 | anime:Majin Buu → Super Buu | flight, magic, healing | red, kids, mortal |
 | anime:Master Roshi → MAX Power | — | red, kids, mortal |
+| anime:Monkey D. Luffy → Gear 4 (Boundman) | fire, red, kids | mortal |
+| anime:Monkey D. Luffy → Gear 5 (Sun God Nika) | electric, giants, kids | fire, red, mortal |
+| anime:Naruto Uzumaki → Baryon Mode | — | healing, red, kids, mortal |
+| anime:Naruto Uzumaki → Kurama Chakra Mode | healing | red, kids, mortal |
+| anime:Naruto Uzumaki → Sage Mode | healing | red, kids, mortal |
+| anime:Naruto Uzumaki → Six Paths Sage Mode | flight, healing | red, kids, mortal |
 | anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
+| anime:Ryomen Sukuna → Heian-era True Form | magic, fire, healing | red, kids, mortal |
+| anime:Sailor Moon (Usagi Tsukino) → Eternal Sailor Moon | flight, magic, stealth, healing, red, kids | mortal |
+| anime:Sailor Moon (Usagi Tsukino) → Super Sailor Moon | magic, stealth, healing, red, kids | mortal |
+| anime:Sasuke Uchiha → Perfect Susanoo | flight, psychic, fire, electric, teleport | red, kids, mortal |
+| anime:Sōsuke Aizen → Hōgyoku Fusion | flight, magic, psychic, healing | stealth, red, kids, mortal |
+| anime:Tanjiro Kamado → Demon Slayer Mark | kids | red, mortal |
 | anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
 | anime:Vegeta → Super Saiyan | flight, stealth | red, kids, mortal |
 | anime:Vegeta → Super Saiyan 3 | flight | stealth, red, kids, mortal |

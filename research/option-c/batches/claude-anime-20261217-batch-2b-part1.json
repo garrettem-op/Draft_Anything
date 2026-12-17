@@ -1,0 +1,2045 @@
+{
+ "batchId": "Claude manual-research batch anime-20261217-batch-2b-part1 (Anime batch 2B: non-Dragon Ball characters and their forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia and each series' fan wiki, plus CBR, Comicbook.com, Looper and Game Rant for forms. Each feat names its arc, chapter, episode or film.",
+ "characters": [
+  {
+   "id": "anime:Monkey D. Luffy",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; post-timeskip Luffy (19) as the roster default, with Gear Fourth and Gear Fifth cataloged as forms",
+   "summary": "Monkey D. Luffy ate the Gomu Gomu no Mi as a boy, giving him a rubber body, and set out to become King of the Pirates. He beat Crocodile at Alabasta, Rob Lucci at Enies Lobby, Doflamingo at Dressrosa and Katakuri on Whole Cake Island, and in Wano awakened his fruit, revealed as the Hito Hito no Mi, Model: Nika, to defeat Kaido. He was named one of the Four Emperors afterwards.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Gomu Gomu no Pistol, Gatling and Bazooka stretching strikes",
+     "Gear Second: pumped blood for speed, and Red Hawk flaming punches",
+     "Gear Third: giant inflated limbs",
+     "Armament, Observation and Conqueror's Haki"
+    ],
+    "range": "melee / stretched mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Rubber body shrugs off blunt force, bullets and electricity",
+     "Armament Haki hardening",
+     "Observation Haki to read attacks"
+    ]
+   },
+   "weaknesses": [
+    "Cannot swim: like every Devil Fruit user he sinks in the sea",
+    "Seastone and sea water drain his strength",
+    "Reckless and easily goaded"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Gomu Gomu no Rocket slingshot leaps"
+   ],
+   "limitations": [
+    "Gear Fourth and Fifth exhaust him when they end"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Monkey_D._Luffy",
+     "supports": "Wikipedia: Luffy's creation, story summary from Romance Dawn to Wano, abilities and the Gomu Gomu no Mi."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+     "supports": "One Piece Wiki: abilities, Gears, Haki, every major fight with chapter references, age and height."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi",
+     "supports": "One Piece Wiki: the Gomu Gomu no Mi, its true name Hito Hito no Mi, Model: Nika, and Devil Fruit weaknesses."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Sir Crocodile at Alabasta, using water and his own blood to hit Crocodile's sand body.",
+     "citation": "Alabasta arc (One Piece Wiki: Monkey D. Luffy)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated Rob Lucci of CP9 at Enies Lobby with Gear Second and Gear Third.",
+     "citation": "Enies Lobby arc (Wikipedia: Monkey D. Luffy)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Set his fist alight with Red Hawk, a Haki-and-friction punch first thrown at Fish-Man Island and again at Dressrosa.",
+     "citation": "Fish-Man Island and Dressrosa arcs (One Piece Wiki: Monkey D. Luffy, Gear Second)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated Charlotte Katakuri in a day-long duel inside the Mirror World on Whole Cake Island.",
+     "citation": "Whole Cake Island arc (One Piece Wiki: Monkey D. Luffy)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Crocodile",
+     "result": "win",
+     "citation": "See source",
+     "note": "Alabasta arc",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Rob Lucci",
+     "result": "win",
+     "citation": "See source",
+     "note": "Enies Lobby arc",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Donquixote Doflamingo",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dressrosa arc, Gear Fourth",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Charlotte Katakuri",
+     "result": "win",
+     "citation": "See source",
+     "note": "Whole Cake Island arc",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Kaido",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Kaido knocked him out at Kuri and on the Onigashima rooftop before Gear Fifth (Wano arc)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Red Hawk sets his Haki-coated fist on fire through friction, used against Hody Jones and Doflamingo (One Piece Wiki: Monkey D. Luffy, Gear Second).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Egghead and Elbaf arc events are still being serialized; feats after Egghead are not counted yet."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Monkey D. Luffy|Gear 4 (Boundman)",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; form: Gear 4 (Boundman) (Gear Fourth, first used against Doflamingo at Dressrosa)",
+   "summary": "Luffy inflates his muscles and coats his body in Armament Haki to become Boundman, a bouncing, bulked-up form strong enough to beat Doflamingo at Dressrosa. He also used Gear Fourth Snakeman against Katakuri and Kaido.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Gomu Gomu no King Kong Gun",
+     "Leo Bazooka",
+     "Kong Organ"
+    ],
+    "range": "melee / stretched mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Haki-hardened, springy body"
+    ]
+   },
+   "weaknesses": [
+    "Ten minutes without Haki once the form ends"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Gomu Gomu no Rocket slingshot leaps"
+   ],
+   "limitations": [
+    "Gear Fourth and Fifth exhaust him when they end"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cbr.com/one-piece-luffy-gear-fourth-facts/",
+     "supports": "CBR: Gear Fourth, its Boundman, Tankman and Snakeman variants, time limit and debut against Doflamingo."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+     "supports": "One Piece Wiki: Gear Fourth in the Dressrosa and Whole Cake Island arcs."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Donquixote Doflamingo in Boundman with King Kong Gun.",
+     "citation": "Dressrosa arc, ch. 790 (One Piece Wiki: Monkey D. Luffy)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "claim": "Fought Katakuri with Gear Fourth Snakeman until he won.",
+     "citation": "Whole Cake Island arc (CBR: Gear Fourth)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Red Hawk sets his Haki-coated fist on fire through friction, used against Hody Jones and Doflamingo (One Piece Wiki: Monkey D. Luffy, Gear Second).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Egghead and Elbaf arc events are still being serialized; feats after Egghead are not counted yet."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A muscled, Haki-blackened body that bounces like a ball and hits with compressed rubber force; he cannot hold it long and is left unable to use Haki for ten minutes afterwards. Fire (Red Hawk carries over through Haki) and the red outfit carry over."
+  },
+  {
+   "id": "anime:Monkey D. Luffy|Gear 5 (Sun God Nika)",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; form: Gear 5 (Sun God Nika) (Awakening of the Hito Hito no Mi, Model: Nika, against Kaido on Onigashima (Wano arc, ch. 1044))",
+   "summary": "On the Onigashima rooftop Luffy's fruit awakened, revealing it as the Hito Hito no Mi, Model: Nika. In Gear Fifth his hair and clothes turn white and his rubber body follows cartoon logic: he stretches the ground like rubber, grabs lightning and grows to giant size. He defeated Kaido with Bajrang Gun.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Bajrang Gun",
+     "Gomu Gomu no Dawn Whip",
+     "Rubber Thunder: grabbing and throwing lightning",
+     "Turning the ground and objects into rubber",
+     "Giant growth"
+    ],
+    "range": "melee / stretched mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Cartoon-elastic body that shrugs off and rebounds attacks"
+    ]
+   },
+   "weaknesses": [
+    "Burns through his stamina quickly and leaves him aged and drained afterwards"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Gomu Gomu no Rocket slingshot leaps"
+   ],
+   "limitations": [
+    "Gear Fourth and Fifth exhaust him when they end"
+   ],
+   "sources": [
+    {
+     "url": "https://onepiece.fandom.com/wiki/Nika",
+     "supports": "One Piece Wiki: Nika, the Sun God, Gear Fifth abilities including rubberizing the environment."
+    },
+    {
+     "url": "https://www.looper.com/1337236/what-luffy-gear-5-powers-abilities-one-piece",
+     "supports": "Looper: Gear Fifth abilities, including grabbing lightning, giant size and the Bajrang Gun that beat Kaido."
+    },
+    {
+     "url": "https://comicbook.com/anime/news/one-piece-cosplay-gear-fifth-luffy-lightning",
+     "supports": "Comicbook.com: Gear Fifth Luffy holding lightning against Kaido."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Kaido on Onigashima with the giant Bajrang Gun punch.",
+     "citation": "Wano arc, ch. 1049 (One Piece Wiki: Nika)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Grabbed one of Kaido's lightning bolts and hurled it back at him.",
+     "citation": "Wano arc (Comicbook.com: Gear Fifth lightning)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 2
+    },
+    {
+     "claim": "Grew to giant size and turned the ground of Onigashima to rubber under Kaido.",
+     "citation": "Wano arc (Looper: Gear 5 powers)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Grabbed Kaido's lightning bolt in Gear Fifth and threw it back at him (Wano arc; Comicbook.com and Looper on Gear 5).",
+     "source": 2
+    },
+    {
+     "tag": "giants",
+     "claim": "Grows himself to giant size in Gear Fifth, towering over Kaido's dragon form on Onigashima (Looper: Gear 5 powers).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Egghead and Elbaf arc events are still being serialized; feats after Egghead are not counted yet."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "White hair and clothes, a laughing toon-like rubber body that bends the ground and objects around it, and giant growth at will. The red outfit is gone, so red no longer applies; fire gives way to rubber physics, and he gains lightning-grabbing and giant size."
+  },
+  {
+   "id": "anime:Roronoa Zoro",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; post-timeskip Zoro (21) as the roster default",
+   "summary": "Roronoa Zoro is a former pirate hunter and Luffy's first crewmate, a master of Santōryū, the Three Sword Style, who fights with a blade in each hand and one in his mouth. He swore to become the world's greatest swordsman after losing to Dracule Mihawk, beat Mr. 1, Kaku and Pica, and in Wano used Conqueror's Haki and King of Hell Three Sword Style to defeat King.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Santōryū (Three Sword Style)",
+     "Ittōryū Iai: Shishi Sonson",
+     "Asura: Nine-Sword Style",
+     "King of Hell Three Sword Style with Conqueror's Haki",
+     "Flying slashes (Pound Ho)"
+    ],
+    "range": "melee / flying-slash mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme endurance and pain tolerance",
+     "Armament Haki"
+    ]
+   },
+   "weaknesses": [
+    "Hopeless sense of direction",
+    "Took on Luffy's pain at Thriller Bark and nearly died"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Enma drains his Haki if he cannot control it"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Roronoa_Zoro",
+     "supports": "Wikipedia: Zoro's creation, story summary and Three Sword Style."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
+     "supports": "One Piece Wiki: abilities, swords (Wado Ichimonji, Sandai Kitetsu, Enma), Haki and major fights with chapter references."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Mr. 1 (Daz Bones) at Alabasta after learning to cut steel.",
+     "citation": "Alabasta arc (One Piece Wiki: Roronoa Zoro)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "claim": "Took all of Luffy's pain and fatigue from Bartholomew Kuma to save the crew at Thriller Bark.",
+     "citation": "Thriller Bark arc (Wikipedia: Roronoa Zoro)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated King, Kaido's right-hand man, with King of Hell Three Sword Style.",
+     "citation": "Wano arc (One Piece Wiki: Roronoa Zoro)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Dracule Mihawk",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Baratie, Mihawk spared him",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Mr. 1",
+     "result": "win",
+     "citation": "See source",
+     "note": "Alabasta",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Kaku",
+     "result": "win",
+     "citation": "See source",
+     "note": "Enies Lobby",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "Pica",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dressrosa",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    },
+    {
+     "opponent": "King",
+     "result": "win",
+     "citation": "See source",
+     "note": "Wano, Onigashima",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Egghead and Elbaf arc events are still being serialized."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Kaido",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, Wano Country arc; Kaido in his human-shaped form as the roster default, with his Azure Dragon form cataloged apart",
+   "summary": "Kaido of the Beasts Pirates was one of the Four Emperors and ruled Wano through Orochi. He ate the Uo Uo no Mi, Model: Seiryu, letting him turn into a huge Azure Dragon, and is 7.1 m tall in his human form. He defeated Kozuki Oden, beat Luffy twice, and fell to Gear Fifth Luffy on Onigashima.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Thunder Bagua (Raimei Hakke) kanabō strike",
+     "Conqueror's Haki-coated swings",
+     "Hybrid dragon-man form",
+     "Turning into the Azure Dragon"
+    ],
+    "range": "melee / breath and wind attacks in dragon form"
+   },
+   "defense": {
+    "mechanisms": [
+     "Dragon-scale hide and an almost indestructible body",
+     "Armament Haki"
+    ]
+   },
+   "weaknesses": [
+    "Drunken mood swings",
+    "Oden's scar on his body never healed",
+    "Lost to Luffy's Gear Fifth"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flies in dragon form"
+   ],
+   "limitations": [
+    "Breath and flight belong to the dragon form"
+   ],
+   "sources": [
+    {
+     "url": "https://onepiece.fandom.com/wiki/Kaido",
+     "supports": "One Piece Wiki: Kaido, the Uo Uo no Mi, Model: Seiryu, height 710 cm, fights with Oden and Luffy."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Uo_Uo_no_Mi,_Model:_Seiryu",
+     "supports": "One Piece Wiki: the Azure Dragon fruit, dragon and hybrid forms, breath and wind attacks."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_One_Piece_characters",
+     "supports": "Wikipedia: Kaido entry, Beasts Pirates and the Wano arc."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Kozuki Oden after Kurozumi Higurashi's trick, twenty years before the story.",
+     "citation": "Wano arc, Oden flashback (One Piece Wiki: Kaido)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Knocked out Luffy with a single Thunder Bagua at Kuri.",
+     "citation": "Wano arc (One Piece Wiki: Kaido)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "claim": "Survived a combined assault by the Worst Generation captains on the Onigashima rooftop.",
+     "citation": "Wano arc (One Piece Wiki: Kaido)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kozuki Oden",
+     "result": "win",
+     "citation": "See source",
+     "note": "Wano flashback",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "opponent": "Monkey D. Luffy",
+     "result": "win",
+     "citation": "See source",
+     "note": "Kuri and the first rooftop fight",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    },
+    {
+     "opponent": "Monkey D. Luffy (Gear Fifth)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Onigashima, ch. 1049",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Stands 710 cm (about 23 ft 4 in) tall in his human form, towering over Luffy and the samurai (One Piece Wiki: Kaido).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Details of his life before the Rocks Pirates are only sketched in flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Kaido|Azure Dragon",
+   "continuity": "Eiichiro Oda's One Piece manga and anime, Wano Country arc; form: Azure Dragon (Uo Uo no Mi, Model: Seiryu, used on Onigashima (Wano arc))",
+   "summary": "Kaido turns into a vast blue Eastern dragon that flies over Onigashima, breathes fire (Boro Breath), throws wind blades and lifts the island in the air. He fought the Nine Red Scabbards and Luffy in this form.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Boro Breath fire breath",
+     "Kazaeiga wind blades",
+     "Coiling and tail strikes"
+    ],
+    "range": "melee / breath and wind attacks in dragon form"
+   },
+   "defense": {
+    "mechanisms": [
+     "Dragon scales"
+    ]
+   },
+   "weaknesses": [
+    "The Scabbards cut him with Oden's techniques in this form"
+   ],
+   "depictions": [
+    {
+     "title": "One Piece manga (Eiichiro Oda, 1997-)",
+     "kind": "source"
+    },
+    {
+     "title": "One Piece anime (Toei, 1999-) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flies in dragon form"
+   ],
+   "limitations": [
+    "Breath and flight belong to the dragon form"
+   ],
+   "sources": [
+    {
+     "url": "https://onepiece.fandom.com/wiki/Uo_Uo_no_Mi,_Model:_Seiryu",
+     "supports": "One Piece Wiki: dragon form, Boro Breath, Kazaeiga and flight."
+    },
+    {
+     "url": "https://onepiece.fandom.com/wiki/Kaido",
+     "supports": "One Piece Wiki: Kaido's dragon-form fights on Onigashima."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Flew over Onigashima as the Azure Dragon and breathed Boro Breath at the Nine Red Scabbards.",
+     "citation": "Wano arc (One Piece Wiki: Uo Uo no Mi, Model: Seiryu)",
+     "depiction": "One Piece manga (Eiichiro Oda, 1997-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies as the Azure Dragon above Onigashima and the Flower Capital (One Piece Wiki: Uo Uo no Mi, Model: Seiryu).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Breathes Boro Breath, a stream of fire, at the Scabbards and Luffy in dragon form (One Piece Wiki: Uo Uo no Mi, Model: Seiryu).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "As the Azure Dragon he is many times longer than his 7 m human body and coils around Onigashima (One Piece Wiki: Kaido).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Details of his life before the Rocks Pirates are only sketched in flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A huge flying blue dragon instead of a 7 m man: he gains flight, fire breath and wind attacks but loses the club and fine technique."
+  },
+  {
+   "id": "anime:Naruto Uzumaki",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; adult Hokage Naruto as the roster default, with Sage Mode, Kurama Chakra Mode, Six Paths Sage Mode and Baryon Mode cataloged as forms",
+   "summary": "Naruto Uzumaki grew up shunned as the host of the Nine-Tails and became the Seventh Hokage. He defeated Pain in Konoha, befriended Kurama, fought Obito, Madara and Kaguya in the Fourth Shinobi World War beside Sasuke, and in Boruto gave up Kurama's life in Baryon Mode to defeat Isshiki Ōtsutsuki.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Multi Shadow Clone Technique",
+     "Rasengan and Wind Release: Rasenshuriken",
+     "Transformation Technique",
+     "Taijutsu (Uzumaki Barrage)",
+     "Toad summoning"
+    ],
+    "range": "melee / thrown Rasenshuriken"
+   },
+   "defense": {
+    "mechanisms": [
+     "Uzumaki life force and Kurama's healing chakra",
+     "Hundreds of shadow clones as decoys"
+    ]
+   },
+   "weaknesses": [
+    "Rasenshuriken damaged his own arm until he learned to throw it",
+    "Can be baited by appeals to his friends"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ninja running and leaping"
+   ],
+   "limitations": [
+    "Shadow clones share his chakra pool"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+     "supports": "Wikipedia: Naruto's creation, story through Shippuden and Boruto, abilities."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
+     "supports": "Naruto Wiki: abilities (Shadow Clones, Rasengan, Sage Mode, Kurama), battles with chapter references."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Kurama",
+     "supports": "Naruto Wiki: Kurama, the Nine-Tails, healing chakra and his death in Baryon Mode."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned himself into a shuriken with the Transformation Technique to trick Zabuza in the Land of Waves.",
+     "citation": "Land of Waves arc (Naruto Wiki: Naruto Uzumaki)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "claim": "Beat Neji Hyūga in the Chūnin Exam finals with taijutsu and a tunnelling clone.",
+     "citation": "Chūnin Exam finals (Wikipedia: Naruto Uzumaki)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Kurama's chakra healed Naruto's wounds again and again, from the Valley of the End onward.",
+     "citation": "Naruto Wiki: Kurama, abilities",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Neji Hyūga",
+     "result": "win",
+     "citation": "See source",
+     "note": "Chūnin Exam finals",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Pain",
+     "result": "win",
+     "citation": "See source",
+     "note": "Pain's Assault",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Sasuke Uchiha",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Final Valley, both lose an arm",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Isshiki Ōtsutsuki",
+     "result": "win",
+     "citation": "See source",
+     "note": "Baryon Mode, Boruto",
+     "depiction": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Kurama's chakra heals his wounds as a jinchūriki throughout the series (Naruto Wiki: Kurama, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Naruto Uzumaki|Sage Mode",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; form: Sage Mode (Toad sage training at Mount Myōboku (Pain's Assault arc))",
+   "summary": "Naruto learned to draw natural energy at Mount Myōboku, gaining toad-like eye markings, sensing and hugely boosted strength. He used Sage Mode to defeat the Six Paths of Pain in Konoha.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Sage Art: Massive Rasengan",
+     "Frog Kata",
+     "Senjutsu sensing"
+    ],
+    "range": "melee / thrown Rasenshuriken"
+   },
+   "defense": {
+    "mechanisms": [
+     "Senses attacks through natural energy"
+    ]
+   },
+   "weaknesses": [
+    "Must stay still to gather natural energy, so he uses clones to keep it up"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ninja running and leaping"
+   ],
+   "limitations": [
+    "Shadow clones share his chakra pool"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Sage_Mode",
+     "supports": "Naruto Wiki: Sage Mode, Frog Kata and Naruto's training."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+     "supports": "Wikipedia: Pain's Assault."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated the Six Paths of Pain in Sage Mode during the assault on Konoha.",
+     "citation": "Pain's Assault arc (Naruto Wiki: Sage Mode)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Kurama's chakra heals his wounds as a jinchūriki throughout the series (Naruto Wiki: Kurama, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "Orange toad markings around his eyes, sensing of nature energy and stronger senjutsu strikes; the jinchūriki healing and clone techniques carry over."
+  },
+  {
+   "id": "anime:Naruto Uzumaki|Kurama Chakra Mode",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; form: Kurama Chakra Mode (Partnership with Kurama in the Fourth Shinobi World War)",
+   "summary": "After befriending Kurama, Naruto cloaks himself in the fox's golden chakra, moving at blinding speed, sharing chakra with allies and forming a giant chakra fox avatar for Tailed Beast Bombs.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Tailed Beast Bomb",
+     "Kurama chakra arms",
+     "Chakra sharing with allies"
+    ],
+    "range": "melee / thrown Rasenshuriken"
+   },
+   "defense": {
+    "mechanisms": [
+     "Chakra cloak and avatar"
+    ]
+   },
+   "weaknesses": [
+    "Draining for both him and Kurama"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ninja running and leaping"
+   ],
+   "limitations": [
+    "Shadow clones share his chakra pool"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Kurama",
+     "supports": "Naruto Wiki: Kurama Chakra Mode, Tailed Beast Mode and chakra transfer."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+     "supports": "Wikipedia: Fourth Shinobi World War."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the Ten-Tails and Obito in the Fourth Shinobi World War in Kurama Chakra Mode.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Kurama)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Kurama's chakra heals his wounds as a jinchūriki throughout the series (Naruto Wiki: Kurama, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A golden chakra cloak with black seal markings and a giant chakra fox avatar; he shares chakra that shields and restores his allies. Healing carries over."
+  },
+  {
+   "id": "anime:Naruto Uzumaki|Six Paths Sage Mode",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; form: Six Paths Sage Mode (Hagoromo Ōtsutsuki's chakra, Fourth Shinobi World War)",
+   "summary": "Given half of Hagoromo's power, Naruto gained Six Paths Sage Mode: a floating, robe-like chakra cloak, Truth-Seeking Balls and Six Paths Yang power, which he used to fight Madara and seal Kaguya with Sasuke.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Six Paths: Ultra-Big Ball Rasenshuriken",
+     "Truth-Seeking Balls",
+     "Six Paths Yang healing",
+     "Flight"
+    ],
+    "range": "melee / thrown Rasenshuriken"
+   },
+   "defense": {
+    "mechanisms": [
+     "Truth-Seeking Balls negate ninjutsu"
+    ]
+   },
+   "weaknesses": [
+    "Ended when the war did; Kurama's and his chakra ran low"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ninja running and leaping"
+   ],
+   "limitations": [
+    "Shadow clones share his chakra pool"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Six_Paths_Sage_Mode",
+     "supports": "Naruto Wiki: Six Paths Sage Mode, flight, Truth-Seeking Balls and Yang healing."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+     "supports": "Wikipedia: Madara and Kaguya battles."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Sealed Kaguya Ōtsutsuki with Sasuke using Six Paths power.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Six Paths Sage Mode)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Used Six Paths Yang power to save Might Guy's life after Eight Gates.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Six Paths Sage Mode)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies freely in Six Paths Sage Mode while fighting Madara and Kaguya (Naruto Wiki: Six Paths Sage Mode).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Kurama's chakra heals his wounds as a jinchūriki throughout the series (Naruto Wiki: Kurama, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Anime-only filler fights are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A golden robe-like cloak with Truth-Seeking Balls and Six Paths Yang healing; he flies. Shadow clones and Rasengan carry over."
+  },
+  {
+   "id": "anime:Naruto Uzumaki|Baryon Mode",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; form: Baryon Mode (Boruto: Naruto Next Generations, against Isshiki Ōtsutsuki)",
+   "summary": "To stop Isshiki Ōtsutsuki, Naruto and Kurama fused their chakras like nuclear fusion. Every touch drains the enemy's life span. Naruto won, but the mode cost Kurama his life.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Baryon Mode strikes that drain life span",
+     "Fusion-powered speed"
+    ],
+    "range": "melee / thrown Rasenshuriken"
+   },
+   "defense": {
+    "mechanisms": [
+     "Speed that outpaced Isshiki"
+    ]
+   },
+   "weaknesses": [
+    "Burns Naruto's own life force; cost Kurama his life"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ninja running and leaping"
+   ],
+   "limitations": [
+    "Shadow clones share his chakra pool"
+   ],
+   "sources": [
+    {
+     "url": "https://gamerant.com/what-is-narutos-baryon-mode/",
+     "supports": "Game Rant: Baryon Mode, how it drains life span and why Kurama dies."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Kurama",
+     "supports": "Naruto Wiki: Kurama's death after Baryon Mode."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overwhelmed and defeated Isshiki Ōtsutsuki in Baryon Mode.",
+     "citation": "Boruto ch. 51-52 (Game Rant: Baryon Mode)",
+     "depiction": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Anime-only filler fights are not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "An orange flame-like cloak; every hit burns away the enemy's life force while also burning Naruto's own. It can only be used once, because it killed Kurama, so Kurama's healing ends with it."
+  },
+  {
+   "id": "anime:Sasuke Uchiha",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto; adult Sasuke with the Rinnegan as the roster default, with his Perfect Susanoo cataloged as a form",
+   "summary": "Sasuke Uchiha survived his brother Itachi's massacre of their clan, trained under Orochimaru and killed him, then fought Itachi to the death. He awakened the Eternal Mangekyō Sharingan and, in the Fourth Shinobi World War, the Rinnegan, sealing Kaguya alongside Naruto before their last fight at the Valley of the End.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "psychic",
+     "reality"
+    ],
+    "techniques": [
+     "Chidori and Kirin (Lightning Release)",
+     "Amaterasu black flames and Blaze Release",
+     "Great Fireball Technique",
+     "Sharingan genjutsu",
+     "Amenotejikara Rinnegan position swap",
+     "Kusanagi sword kenjutsu",
+     "Taijutsu copied with the Sharingan"
+    ],
+    "range": "melee / ranged / lightning from the sky"
+   },
+   "defense": {
+    "mechanisms": [
+     "Sharingan precognition",
+     "Partial Susanoo ribcage"
+    ]
+   },
+   "weaknesses": [
+    "Mangekyō overuse once blinded him before Itachi's eyes",
+    "Amenotejikara needs time to recharge"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Amenotejikara swaps"
+   ],
+   "limitations": [
+    "Lost his Rinnegan in Boruto"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sasuke_Uchiha",
+     "supports": "Wikipedia: Sasuke's creation, story through Shippuden and Boruto."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Sasuke_Uchiha",
+     "supports": "Naruto Wiki: abilities (Chidori, Kirin, Amaterasu, Susanoo, Amenotejikara, Kusanagi), battles with chapter references."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Amenotejikara",
+     "supports": "Naruto Wiki: Amenotejikara, Sasuke's Rinnegan space-time swap."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Copied Rock Lee's Shadow of the Dancing Leaf and Lion Combo to beat Yoroi in the Chūnin Exam preliminaries.",
+     "citation": "Chūnin Exam preliminaries (Naruto Wiki: Sasuke Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "claim": "Called down Kirin, a lightning strike shaped like a beast, on Itachi.",
+     "citation": "Sasuke vs Itachi (Wikipedia: Sasuke Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Swapped places across the battlefield with Amenotejikara while fighting Kaguya.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Amenotejikara)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 2
+    },
+    {
+     "claim": "Caught all nine tailed beasts in a Rinnegan genjutsu after Kaguya was sealed.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Sasuke Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Deidara",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hunt for Itachi",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Itachi Uchiha",
+     "result": "win",
+     "citation": "See source",
+     "note": "Itachi dies of illness at the end",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Danzō Shimura",
+     "result": "win",
+     "citation": "See source",
+     "note": "Five Kage Summit",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Naruto Uzumaki",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Final Valley",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Trapped all nine tailed beasts in a Rinnegan genjutsu after Kaguya was sealed, and uses Sharingan genjutsu throughout (Naruto Wiki: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Uses Fire Release: Great Fireball and the black flames of Amaterasu, which he shapes with Blaze Release (Naruto Wiki: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Lightning Release user whose Chidori and Kirin, a lightning bolt called down on Itachi, are signature attacks (Wikipedia: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "His Rinnegan's Amenotejikara instantly swaps his position with objects or people, which he used against Kaguya (Naruto Wiki: Amenotejikara).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Boruto events after Two Blue Vortex began are not counted for his powers."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Sasuke Uchiha|Perfect Susanoo",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto; form: Perfect Susanoo (Eternal Mangekyō Sharingan, perfected in the Fourth Shinobi World War)",
+   "summary": "Sasuke's complete Susanoo is a giant winged, armoured chakra warrior that carries a bow. Loaded with the nine tailed beasts' chakra, it fired Indra's Arrow at Naruto in their final battle.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "psychic",
+     "reality"
+    ],
+    "techniques": [
+     "Indra's Arrow",
+     "Susanoo bow and sword",
+     "Flight on Susanoo wings"
+    ],
+    "range": "melee / ranged / lightning from the sky"
+   },
+   "defense": {
+    "mechanisms": [
+     "Susanoo armour"
+    ]
+   },
+   "weaknesses": [
+    "Heavy chakra cost"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Amenotejikara swaps"
+   ],
+   "limitations": [
+    "Lost his Rinnegan in Boruto"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Susanoo",
+     "supports": "Naruto Wiki: Susanoo, Sasuke's Perfect Susanoo, its bow and Indra's Arrow."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sasuke_Uchiha",
+     "supports": "Wikipedia: final battle with Naruto."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fired Indra's Arrow from his Perfect Susanoo against Naruto at the Valley of the End.",
+     "citation": "Naruto ch. 695-698 (Naruto Wiki: Susanoo)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "His Perfect Susanoo spreads wings and flies over the Valley of the End (Naruto Wiki: Susanoo).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Trapped all nine tailed beasts in a Rinnegan genjutsu after Kaguya was sealed, and uses Sharingan genjutsu throughout (Naruto Wiki: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Uses Fire Release: Great Fireball and the black flames of Amaterasu, which he shapes with Blaze Release (Naruto Wiki: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Lightning Release user whose Chidori and Kirin, a lightning bolt called down on Itachi, are signature attacks (Wikipedia: Sasuke Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "His Rinnegan's Amenotejikara instantly swaps his position with objects or people, which he used against Kaguya (Naruto Wiki: Amenotejikara).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Boruto events after Two Blue Vortex began are not counted for his powers."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A giant purple winged chakra warrior surrounds him; he flies and fires Indra's Arrow from its bow. The Kusanagi, lightning and fire carry over."
+  },
+  {
+   "id": "anime:Itachi Uchiha",
+   "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and Itachi Shinden; the living Akatsuki Itachi at his peak as the roster default",
+   "summary": "Itachi Uchiha slaughtered his clan on Konoha's orders to stop a coup, spared Sasuke and joined Akatsuki as a spy. Dying of illness, he let Sasuke win their final fight. Reanimated in the Fourth War, he and Sasuke stopped Kabuto with Izanami.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "elemental",
+     "physical"
+    ],
+    "techniques": [
+     "Tsukuyomi genjutsu",
+     "Amaterasu black flames",
+     "Fire Release: Great Fireball",
+     "Susanoo with the Totsuka Blade and Yata Mirror",
+     "Crow clones",
+     "Izanami"
+    ],
+    "range": "melee / ranged / gaze genjutsu"
+   },
+   "defense": {
+    "mechanisms": [
+     "Susanoo and the Yata Mirror",
+     "Sharingan precognition"
+    ]
+   },
+   "weaknesses": [
+    "A terminal illness drained him",
+    "Mangekyō use was blinding him"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Body Flicker running"
+   ],
+   "limitations": [
+    "Mangekyō techniques cost him heavily"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Itachi_Uchiha",
+     "supports": "Wikipedia: Itachi's creation, story and abilities."
+    },
+    {
+     "url": "https://naruto.fandom.com/wiki/Itachi_Uchiha",
+     "supports": "Naruto Wiki: abilities (Tsukuyomi, Amaterasu, Susanoo, Totsuka Blade, Izanami), battles with chapter references."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Trapped Kakashi in Tsukuyomi in a single glance when he and Kisame came to Konoha.",
+     "citation": "Itachi Pursuit arc (Naruto Wiki: Itachi Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "claim": "Sealed Orochimaru away with Susanoo's Totsuka Blade during his fight with Sasuke.",
+     "citation": "Sasuke vs Itachi (Wikipedia: Itachi Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Stopped Kabuto's reanimation with Izanami alongside Sasuke.",
+     "citation": "Fourth Shinobi World War arc (Naruto Wiki: Itachi Uchiha)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kakashi Hatake",
+     "result": "win",
+     "citation": "See source",
+     "note": "Itachi Pursuit arc",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Sasuke Uchiha",
+     "result": "loss",
+     "citation": "See source",
+     "note": "He let Sasuke win and died of illness",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Nagato",
+     "result": "win",
+     "citation": "See source",
+     "note": "Fourth War, reanimated",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    },
+    {
+     "opponent": "Kabuto Yakushi",
+     "result": "win",
+     "citation": "See source",
+     "note": "Izanami, Fourth War",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Trapped Kakashi in Tsukuyomi with a glance and trapped Kabuto's mind in the Izanami loop (Naruto Wiki: Itachi Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Uses Fire Release: Great Fireball and the black flames of Amaterasu against Kakashi's team and Sasuke (Naruto Wiki: Itachi Uchiha).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Spent years as Konoha's double agent inside Akatsuki, hiding his loyalty from both sides until his death (Wikipedia: Itachi Uchiha).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Itachi Shinden novel details are counted only where the manga agrees."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Ryomen Sukuna",
+   "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime; Sukuna incarnated in Megumi Fushiguro's body for the Shinjuku Showdown as the roster default, with his four-armed Heian-era form cataloged apart",
+   "summary": "Ryomen Sukuna was the most feared sorcerer of the Heian era. After his death his twenty fingers became indestructible cursed objects, and Yuji Itadori swallowed one, becoming his vessel. Sukuna later took over Megumi Fushiguro's body, killed Satoru Gojo in the Shinjuku Showdown with the World-Cutting Slash, and was finally beaten by Yuji and the surviving sorcerers.",
+   "offense": {
+    "domains": [
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Dismantle: a cutting slash at range",
+     "Cleave: a cut that adjusts to the target's toughness",
+     "Malevolent Shrine domain expansion",
+     "Fuga (Divine Flame): a fire arrow",
+     "World-Cutting Slash",
+     "Reverse cursed technique healing",
+     "Summoning Megumi's shikigami, including Mahoraga"
+    ],
+    "range": "melee / mid-range slashes / domain-wide"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reverse cursed technique heals his wounds",
+     "Mahoraga adapts to the attacks it takes"
+    ]
+   },
+   "weaknesses": [
+    "Bound to his vessel's soul; Yuji's Black Flashes on his soul broke his hold on Megumi",
+    "Arrogant and toys with weaker foes"
+   ],
+   "depictions": [
+    {
+     "title": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "Jujutsu Kaisen anime (MAPPA, 2020-) and Jujutsu Kaisen 0 (2021 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps and speed"
+   ],
+   "limitations": [
+    "Needs a vessel body to act in the present day"
+   ],
+   "sources": [
+    {
+     "url": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna",
+     "supports": "Jujutsu Kaisen Wiki: Sukuna's history, techniques (Dismantle, Cleave, Malevolent Shrine, Fuga), reverse cursed technique and every major fight."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_characters",
+     "supports": "Wikipedia: Ryomen Sukuna entry, his fingers, his vessels Yuji and Megumi and his role in the story."
+    },
+    {
+     "url": "https://comicbook.com/anime/news/jujutsu-kaisen-manga-ending-explained",
+     "supports": "Comicbook.com: how the manga ended, including Sukuna's defeat in the final battle (ch. 271, September 2024)."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Satoru Gojo in the Shinjuku Showdown with the World-Cutting Slash after copying Mahoraga's adaptation.",
+     "citation": "Shinjuku Showdown arc, ch. 236 (Jujutsu Kaisen Wiki: Sukuna)",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    },
+    {
+     "claim": "Burned the special-grade curse Jogo to death with Fuga inside Malevolent Shrine in Shibuya.",
+     "citation": "Shibuya Incident arc (Jujutsu Kaisen Wiki: Sukuna)",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    },
+    {
+     "claim": "Healed Yuji's missing heart with reverse cursed technique to bargain for control.",
+     "citation": "Origin arc (Jujutsu Kaisen Wiki: Sukuna)",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Satoru Gojo",
+     "result": "win",
+     "citation": "See source",
+     "note": "Shinjuku Showdown",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Jogo",
+     "result": "win",
+     "citation": "See source",
+     "note": "Shibuya Incident",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Mahoraga",
+     "result": "win",
+     "citation": "See source",
+     "note": "Shibuya Incident",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Yuji Itadori and the jujutsu sorcerers",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Shinjuku Showdown finale, ch. 268-271",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "A jujutsu sorcerer who casts cursed techniques and a domain expansion, the same sorcery the roster already counts for Satoru Gojo (Jujutsu Kaisen Wiki: Sukuna).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Casts Fuga, a flame arrow that burned the fire curse Jogo to death and later set the ruins of Shibuya ablaze after beating Mahoraga (Shibuya Incident; Jujutsu Kaisen Wiki: Sukuna).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Uses reverse cursed technique to heal himself in battle and rebuilt Yuji's destroyed heart (Jujutsu Kaisen Wiki: Sukuna, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How many of his Heian-era feats are literal history and how many are legend is left open by the manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Ryomen Sukuna|Heian-era True Form",
+   "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime; form: Heian-era True Form (His four-armed, two-faced body, regained in Megumi's body during the Shinjuku Showdown (ch. 258))",
+   "summary": "In the final stretch of the Shinjuku Showdown Sukuna reshaped Megumi's body into his true Heian-era form: four arms, a second face on his abdomen and a body built for close fighting. In this form he fought Yuji, Maki, Yuta and the others at once.",
+   "offense": {
+    "domains": [
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Four-armed close fighting",
+     "Casting hand signs while fighting",
+     "Dismantle and Cleave",
+     "Fuga"
+    ],
+    "range": "melee / mid-range slashes / domain-wide"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reverse cursed technique"
+    ]
+   },
+   "weaknesses": [
+    "Worn down by the combined attacks of Yuji, Maki, Yuta and Higuruma's domain"
+   ],
+   "depictions": [
+    {
+     "title": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "Jujutsu Kaisen anime (MAPPA, 2020-) and Jujutsu Kaisen 0 (2021 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps and speed"
+   ],
+   "limitations": [
+    "Needs a vessel body to act in the present day"
+   ],
+   "sources": [
+    {
+     "url": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna",
+     "supports": "Jujutsu Kaisen Wiki: the Heian-era form, its four arms and second face, and the fights in it during the Shinjuku Showdown."
+    },
+    {
+     "url": "https://comicbook.com/anime/news/jujutsu-kaisen-manga-ending-explained",
+     "supports": "Comicbook.com: the end of the Shinjuku Showdown and Sukuna's defeat."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took on his four-armed true form mid-battle and fought Yuji, Maki and Yuta together in Shinjuku.",
+     "citation": "Shinjuku Showdown arc (Jujutsu Kaisen Wiki: Sukuna)",
+     "depiction": "Jujutsu Kaisen manga (Gege Akutami, 2018-2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "A jujutsu sorcerer who casts cursed techniques and a domain expansion, the same sorcery the roster already counts for Satoru Gojo (Jujutsu Kaisen Wiki: Sukuna).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Casts Fuga, a flame arrow that burned the fire curse Jogo to death and later set the ruins of Shibuya ablaze after beating Mahoraga (Shibuya Incident; Jujutsu Kaisen Wiki: Sukuna).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Uses reverse cursed technique to heal himself in battle and rebuilt Yuji's destroyed heart (Jujutsu Kaisen Wiki: Sukuna, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How many of his Heian-era feats are literal history and how many are legend is left open by the manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "Four arms and a second mouth on the abdomen let him cast and fight at once; the same Dismantle, Cleave, Fuga and healing carry over. He stands taller but not giant."
+  },
+  {
+   "id": "anime:Tanjiro Kamado",
+   "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films; the Tanjiro of the Infinity Castle and final battle as the roster default, with the Demon Slayer Mark cataloged as a form",
+   "summary": "Tanjiro Kamado came home to find his family killed by Muzan Kibutsuji and his sister Nezuko turned into a demon. Trained by Sakonji Urokodaki in Water Breathing, he joined the Demon Slayer Corps, learned his family's Hinokami Kagura (Sun Breathing), and helped slay Upper Moons Gyutaro, Hantengu and Akaza before the corps defeated Muzan at dawn.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Water Breathing forms",
+     "Hinokami Kagura (Sun Breathing)",
+     "Total Concentration Breathing: Constant",
+     "Keen sense of smell for finding weak points (the opening thread)"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hard head",
+     "Total Concentration Breathing to slow bleeding"
+    ]
+   },
+   "weaknesses": [
+    "Human body; injuries pile up",
+    "Too kind to demons he pities"
+   ],
+   "depictions": [
+    {
+     "title": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "kind": "source"
+    },
+    {
+     "title": "Demon Slayer anime (ufotable, 2019-) and the Infinity Castle films (2025-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Sun Breathing strains his body before the Mark"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tanjiro_Kamado",
+     "supports": "Wikipedia: Tanjiro's creation, story summary and abilities."
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/wiki/Tanjiro_Kamado",
+     "supports": "Demon Slayer Wiki: Water Breathing and Hinokami Kagura forms, the Demon Slayer Mark, and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beheaded the Upper Moon Six Gyutaro with Tengen Uzui, Inosuke and Zenitsu in the Entertainment District.",
+     "citation": "Entertainment District arc (Demon Slayer Wiki: Tanjiro Kamado)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "claim": "Beheaded the Upper Moon Four Hantengu's true body at the Swordsmith Village at sunrise.",
+     "citation": "Swordsmith Village arc (Wikipedia: Tanjiro Kamado)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 0
+    },
+    {
+     "claim": "Beheaded the Upper Moon Three Akaza with Giyu Tomioka in the Infinity Castle after reaching the Selfless State.",
+     "citation": "Infinity Castle arc (Demon Slayer Wiki: Tanjiro Kamado)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Rui",
+     "result": "win",
+     "citation": "See source",
+     "note": "Mount Natagumo, with Nezuko; Giyu finished him",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "opponent": "Gyutaro and Daki",
+     "result": "win",
+     "citation": "See source",
+     "note": "Entertainment District",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "opponent": "Hantengu",
+     "result": "win",
+     "citation": "See source",
+     "note": "Swordsmith Village",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "opponent": "Akaza",
+     "result": "win",
+     "citation": "See source",
+     "note": "Infinity Castle, with Giyu",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "opponent": "Muzan Kibutsuji",
+     "result": "win",
+     "citation": "See source",
+     "note": "Final battle at dawn, with the Hashira",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The anime's Infinity Castle trilogy is still being released; feats are taken from the finished manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Tanjiro Kamado|Demon Slayer Mark",
+   "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films; form: Demon Slayer Mark (Awakened against Gyutaro and Hantengu; full Sun Breathing in the final battle against Muzan)",
+   "summary": "Tanjiro's forehead scar flares into the Demon Slayer Mark, raising his body heat and heart rate. With it he turned his blade red, linked all thirteen Sun Breathing forms into one endless chain, and held Muzan in place until sunrise.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Sun Breathing: thirteen linked forms",
+     "Red nichirin blade",
+     "Selfless State"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Raised body heat and heart rate"
+    ]
+   },
+   "weaknesses": [
+    "The Mark is said to kill its bearer by 25"
+   ],
+   "depictions": [
+    {
+     "title": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "kind": "source"
+    },
+    {
+     "title": "Demon Slayer anime (ufotable, 2019-) and the Infinity Castle films (2025-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Sun Breathing strains his body before the Mark"
+   ],
+   "sources": [
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/wiki/Tanjiro_Kamado",
+     "supports": "Demon Slayer Wiki: Tanjiro's Mark, red blade and the thirteenth form against Muzan."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tanjiro_Kamado",
+     "supports": "Wikipedia: the final battle against Muzan."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Linked all thirteen Sun Breathing forms into one chain and kept Muzan pinned down until sunrise.",
+     "citation": "Sunrise Countdown arc (Demon Slayer Wiki: Tanjiro Kamado)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The anime's Infinity Castle trilogy is still being released; feats are taken from the finished manga."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "Faster, stronger and able to turn his blade red, which stops demons from healing; he links all thirteen Sun Breathing forms. The Mark shortens a slayer's life."
+  },
+  {
+   "id": "anime:Muzan Kibutsuji",
+   "continuity": "Koyoharu Gotouge's Demon Slayer: Kimetsu no Yaiba manga and the ufotable anime and films; Muzan in his usual human-looking form as the roster default",
+   "summary": "Muzan Kibutsuji became the first demon in the Heian era when a doctor's medicine turned the dying young noble into an immortal who must avoid sunlight. He made every other demon with his blood, led the Twelve Kizuki, and hid among humans for a thousand years. He was finally held by the Hashira and Tanjiro until dawn and burned away by the sun.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Whip-like flesh tendrils from his back and arms",
+     "Clawed thighs and mouths across his body",
+     "Turning humans into demons with his blood",
+     "Controlling and killing any demon carrying his blood"
+    ],
+    "range": "melee / tendril mid-range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates from almost any wound; seven hearts and five brains"
+    ]
+   },
+   "weaknesses": [
+    "Burns to ash in sunlight",
+    "Tamayo's drug aged him nine thousand years in the final battle",
+    "Cowardly; flees when he might lose"
+   ],
+   "depictions": [
+    {
+     "title": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "kind": "source"
+    },
+    {
+     "title": "Demon Slayer anime (ufotable, 2019-) and the Infinity Castle films (2025-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Superhuman speed"
+   ],
+   "limitations": [
+    "Must stay out of sunlight"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Demon_Slayer:_Kimetsu_no_Yaiba_characters",
+     "supports": "Wikipedia: Muzan Kibutsuji entry in the Demon Slayer character list, his origin as the first demon and the final battle."
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/wiki/Muzan_Kibutsuji",
+     "supports": "Demon Slayer Wiki: Muzan's powers, regeneration, shapeshifting, telepathic link to demons and disguises."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought the surviving Hashira and Tanjiro through the night, regrowing from every cut until sunrise.",
+     "citation": "Sunrise Countdown arc (Demon Slayer Wiki: Muzan Kibutsuji)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "claim": "Killed or turned demons at will through his blood, slaughtering most of the Lower Moons at once.",
+     "citation": "Infinity Train lead-in (Demon Slayer Wiki: Muzan Kibutsuji)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "claim": "Lived for decades in Tokyo disguised as the businessman Tsukihiko with a human wife and daughter.",
+     "citation": "Asakusa (Wikipedia: List of Demon Slayer characters)",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Yoriichi Tsugikuni",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Sengoku era; he fled, cut to pieces",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    },
+    {
+     "opponent": "The Hashira and Tanjiro",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Final battle; burned by the sun at dawn",
+     "depiction": "Demon Slayer: Kimetsu no Yaiba manga (Koyoharu Gotouge, 2016-2020)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Reads the thoughts of any demon carrying his blood, sees through their eyes and can kill them from afar (Demon Slayer Wiki: Muzan Kibutsuji, abilities).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Hid among humans for a thousand years under false names, living in Tokyo as the businessman Tsukihiko with a human family (Demon Slayer Wiki: Muzan Kibutsuji).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates from beheading and dismemberment; the Hashira cut him apart all night and he regrew every time (Demon Slayer Wiki: Muzan Kibutsuji).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Most of his thousand years before the story are told only in short flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  }
+ ]
+}

@@ -1,0 +1,1878 @@
+{
+ "batchId": "Claude manual-research batch anime-20261217-batch-2b-part2 (Anime batch 2B: non-Dragon Ball characters and their forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia and each series' fan wiki, plus CBR, Comicbook.com, Looper and Game Rant for forms. Each feat names its arc, chapter, episode or film.",
+ "characters": [
+  {
+   "id": "anime:Izuku Midoriya (Deku)",
+   "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; Deku in his second year during the Final War as the roster default, with One For All 100% cataloged as a form",
+   "summary": "Izuku Midoriya was born quirkless but was chosen by All Might to inherit One For All. At U.A. High he learned to control its power with Full Cowling, unlocked the quirks of earlier holders such as Blackwhip, Float and Danger Sense, beat Muscular and Overhaul, and in the Final War defeated Tomura Shigaraki and All For One.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Detroit, Delaware and St. Louis Smash",
+     "Full Cowling",
+     "Blackwhip",
+     "Float",
+     "Danger Sense",
+     "Smokescreen",
+     "Fa Jin"
+    ],
+    "range": "melee / air-pressure ranged smashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Danger Sense warns him of attacks",
+     "Full Cowling speed"
+    ]
+   },
+   "weaknesses": [
+    "Overusing One For All breaks his own bones",
+    "Rushes in to save anyone"
+   ],
+   "depictions": [
+    {
+     "title": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "My Hero Academia anime (Bones, 2016-2025) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Float and Blackwhip swinging"
+   ],
+   "limitations": [
+    "Holding every quirk at 100% wrecks his body"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Izuku_Midoriya",
+     "supports": "Wikipedia: Deku's creation, story summary and abilities."
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/wiki/Izuku_Midoriya",
+     "supports": "My Hero Academia Wiki: One For All, the inherited quirks, support gear and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat the villain Muscular with a One Million Percent Delaware Detroit Smash to save Kota.",
+     "citation": "Forest Training Camp arc (My Hero Academia Wiki: Izuku Midoriya)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated Overhaul at 100% Full Cowling while Eri rewound his injuries.",
+     "citation": "Shie Hassaikai arc (Wikipedia: Izuku Midoriya)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 0
+    },
+    {
+     "claim": "Flew with Float and pinned Tomura Shigaraki and All For One in the sky in the Final War.",
+     "citation": "Final War arc (My Hero Academia Wiki: Izuku Midoriya)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Muscular",
+     "result": "win",
+     "citation": "See source",
+     "note": "Forest Training Camp",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "opponent": "Overhaul",
+     "result": "win",
+     "citation": "See source",
+     "note": "Shie Hassaikai raid",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "opponent": "Katsuki Bakugo",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Deku vs. Kacchan 2",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "opponent": "Lady Nagant",
+     "result": "win",
+     "citation": "See source",
+     "note": "Dark Hero arc",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "opponent": "Tomura Shigaraki",
+     "result": "win",
+     "citation": "See source",
+     "note": "Final War",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Uses Nana Shimura's Float quirk to stay airborne, flying above the battlefield against Shigaraki in the Final War (My Hero Academia Wiki: Izuku Midoriya).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Fights in support gear built for him, including iron-soled boots and gauntlets that focus his Smash attacks (My Hero Academia Wiki: Izuku Midoriya, equipment).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The epilogue shows him eight years later without One For All; that later period is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Izuku Midoriya (Deku)|One For All 100%",
+   "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; form: One For All 100% (Every inherited quirk at full power in the last fight against Shigaraki (Final War, ch. 420s))",
+   "summary": "In the last fight of the Final War Deku released all of One For All at 100%, combining every quirk the holders had passed on. He used it to tear All For One out of Shigaraki and end the war, giving One For All away to Shigaraki's heart in the process.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "United States of Smash",
+     "Full Cowling 100%",
+     "Every inherited quirk at once"
+    ],
+    "range": "melee / air-pressure ranged smashes"
+   },
+   "defense": {
+    "mechanisms": [
+     "Danger Sense at full power"
+    ]
+   },
+   "weaknesses": [
+    "Uses up One For All and wrecks his body"
+   ],
+   "depictions": [
+    {
+     "title": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "My Hero Academia anime (Bones, 2016-2025) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Float and Blackwhip swinging"
+   ],
+   "limitations": [
+    "Holding every quirk at 100% wrecks his body"
+   ],
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/wiki/One_For_All",
+     "supports": "My Hero Academia Wiki: One For All, its holders' quirks and Deku's final use of it."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Izuku_Midoriya",
+     "supports": "Wikipedia: the Final War and Deku's defeat of Shigaraki."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Released One For All at 100% and defeated Tomura Shigaraki and All For One together.",
+     "citation": "Final War arc (My Hero Academia Wiki: One For All)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies with Float at full power during the final fight against Shigaraki (My Hero Academia Wiki: One For All, Float).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Fights in support gear built for him, including iron-soled boots and gauntlets that focus his Smash attacks (My Hero Academia Wiki: Izuku Midoriya, equipment).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The epilogue shows him eight years later without One For All; that later period is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "Every inherited quirk at full output at once: far stronger and faster, with Float, Blackwhip and Fa Jin stacked together, but the strain wrecks his body and the power is spent at the end."
+  },
+  {
+   "id": "anime:All Might",
+   "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; All Might of the U.A. years, from the USJ to Kamino and the Final War, as the roster default, with Prime All Might cataloged apart",
+   "summary": "Toshinori Yagi was born quirkless, received One For All from Nana Shimura and became All Might, the Symbol of Peace. A wound from All For One left him able to hold his muscle form only a few hours a day. He still beat the Nomu at the USJ and All For One at Kamino with United States of Smash, then passed One For All to Izuku Midoriya, and later fought All For One again in the Armored All Might suit.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Detroit, Texas and Carolina Smash",
+     "United States of Smash",
+     "Armored All Might suit and its gadgets (Final War)"
+    ],
+    "range": "melee / air-pressure punches"
+   },
+   "defense": {
+    "mechanisms": [
+     "Extreme durability in his muscle form"
+    ]
+   },
+   "weaknesses": [
+    "Old wound: missing stomach and lung damage",
+    "His muscle form runs out after a few hours"
+   ],
+   "depictions": [
+    {
+     "title": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "My Hero Academia anime (Bones, 2016-2025) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Leaps across a city in one bound"
+   ],
+   "limitations": [
+    "Passed One For All to Deku after Kamino"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/All_Might",
+     "supports": "Wikipedia: All Might's creation, story summary and abilities."
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/wiki/All_Might",
+     "supports": "My Hero Academia Wiki: One For All, his injury, the fights at the USJ, Kamino and the Final War, height 220 cm."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Punched the USJ Nomu, built to beat him, out of the facility with a barrage of punches, each one beyond 100%.",
+     "citation": "U.S.J. arc (My Hero Academia Wiki: All Might)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "claim": "Beat All For One at Kamino with United States of Smash, using up his last embers of One For All.",
+     "citation": "Kamino Incident (Wikipedia: All Might)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 0
+    },
+    {
+     "claim": "Fought All For One again without a quirk in the Armored All Might suit to stop him reaching Deku.",
+     "citation": "Final War arc (My Hero Academia Wiki: All Might)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Nomu (USJ)",
+     "result": "win",
+     "citation": "See source",
+     "note": "U.S.J. arc",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 1
+    },
+    {
+     "opponent": "All For One",
+     "result": "win",
+     "citation": "See source",
+     "note": "Kamino Incident",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fought All For One in the Final War in the Armored All Might suit, a battle suit fitted with quirk-imitating gadgets (My Hero Academia Wiki: All Might).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His Golden and Silver Age adventures are only shown in short flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:All Might|Prime All Might",
+   "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; form: Prime All Might (All Might at his peak, before All For One's wound, about six years before the story)",
+   "summary": "At his prime All Might had no time limit and no injury. In that era he fought All For One for the first time and nearly killed him, taking the wound that later crippled him. He was Japan's unchallenged number one hero and kept crime at a record low.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Smash attacks without limit"
+    ],
+    "range": "melee / air-pressure punches"
+   },
+   "defense": {
+    "mechanisms": [
+     "Full durability"
+    ]
+   },
+   "weaknesses": [
+    "Took the wound that crippled him from All For One"
+   ],
+   "depictions": [
+    {
+     "title": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "kind": "source"
+    },
+    {
+     "title": "My Hero Academia anime (Bones, 2016-2025) and films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Leaps across a city in one bound"
+   ],
+   "limitations": [
+    "Passed One For All to Deku after Kamino"
+   ],
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/wiki/All_Might",
+     "supports": "My Hero Academia Wiki: his prime, his first fight with All For One and his career."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/All_Might",
+     "supports": "Wikipedia: All Might's history and the first battle with All For One."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought All For One in his prime and nearly killed him, six years before the story.",
+     "citation": "Flashback (My Hero Academia Wiki: All Might)",
+     "depiction": "My Hero Academia manga (Kohei Horikoshi, 2014-2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fought All For One in the Final War in the Armored All Might suit, a battle suit fitted with quirk-imitating gadgets (My Hero Academia Wiki: All Might).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His Golden and Silver Age adventures are only shown in short flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "No time limit and no missing organs: the full Symbol of Peace, stronger in staying power than the injured All Might of the story."
+  },
+  {
+   "id": "anime:Eren Yeager",
+   "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; Eren of the Marley and Rumbling arcs (19) as the roster default, with the Attack Titan and the Founding Titan cataloged as forms",
+   "summary": "Eren Yeager watched a Titan eat his mother when the Wall fell, joined the Survey Corps and learned he could become the Attack Titan, which his father had given him with the Founding Titan. He sealed Wall Rose, retook Shiganshina, spent months undercover in Marley before the Liberio raid, and finally used the Founding Titan to start the Rumbling until Mikasa killed him.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "ODM gear and twin blades",
+     "Hand-to-hand fighting learned from Annie",
+     "Biting his hand to become the Attack Titan",
+     "Crystal hardening"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regrows lost limbs and heals almost any wound in human form"
+    ]
+   },
+   "weaknesses": [
+    "Losing the nape of his Titan ends the form",
+    "Only thirteen years to live after inheriting the power"
+   ],
+   "depictions": [
+    {
+     "title": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Attack on Titan anime (Wit Studio / MAPPA, 2013-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "ODM gear swinging"
+   ],
+   "limitations": [
+    "Needs a wound and a clear purpose to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eren_Yeager",
+     "supports": "Wikipedia: Eren's creation, story summary and powers."
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Eren_Yeager",
+     "supports": "Attack on Titan Wiki: Eren's Titan powers, regeneration, the Liberio infiltration and the Rumbling."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Lived undercover for months in Liberio as a wounded Marleyan soldier calling himself Kruger before the raid.",
+     "citation": "Marley arc (Attack on Titan Wiki: Eren Yeager)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Regrew an arm and a leg bitten off by a Titan at Trost when he first transformed.",
+     "citation": "Battle of Trost District (Wikipedia: Eren Yeager)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Sealed the breach in Wall Rose by carrying a boulder as the Attack Titan.",
+     "citation": "Battle of Trost District (Attack on Titan Wiki: Eren Yeager)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Annie Leonhart (Female Titan)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Stohess District",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Reiner Braun (Armored Titan)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Return to Shiganshina",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Lara Tybur (War Hammer Titan)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Raid on Liberio",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Mikasa Ackerman",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Battle of Heaven and Earth",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fights as a soldier with Omni-Directional Mobility gear, gas-powered grappling equipment with twin blades (Attack on Titan Wiki: Eren Yeager).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Lived undercover in Liberio for months as a wounded Marleyan soldier, Mr. Kruger, before attacking the Tybur declaration (Attack on Titan Wiki: Eren Yeager).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals and regrows lost limbs in human form, starting with the arm and leg he lost at Trost (Wikipedia: Eren Yeager).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How much of his Rumbling plan he saw in future memories is left open by the story."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Eren Yeager|Attack Titan",
+   "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; form: Attack Titan (Eren's inherited 15-meter Titan, first used at Trost)",
+   "summary": "Eren's Attack Titan is a 15-meter Titan with dark hair and exposed teeth. He used it to seal Wall Rose, fight the Female and Armored Titans, and lead the raid on Liberio, adding the War Hammer Titan's crystal weapons.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Hardened punches",
+     "War Hammer crystal spikes",
+     "Titan grappling"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerating Titan body",
+     "Crystal hardening"
+    ]
+   },
+   "weaknesses": [
+    "A cut to the nape ends the form"
+   ],
+   "depictions": [
+    {
+     "title": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Attack on Titan anime (Wit Studio / MAPPA, 2013-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "ODM gear swinging"
+   ],
+   "limitations": [
+    "Needs a wound and a clear purpose to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Attack_Titan",
+     "supports": "Attack on Titan Wiki: the Attack Titan, its height and abilities, and its holders."
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Eren_Yeager",
+     "supports": "Attack on Titan Wiki: Eren's fights as the Attack Titan."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat the Female Titan in Stohess using Annie's own hold against her.",
+     "citation": "Stohess District (Attack on Titan Wiki: Eren Yeager)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Ate the War Hammer Titan in Liberio and gained its crystal weapons.",
+     "citation": "Raid on Liberio (Attack on Titan Wiki: Attack Titan)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Heals and regrows lost limbs in human form, starting with the arm and leg he lost at Trost (Wikipedia: Eren Yeager).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "The Attack Titan stands 15 meters tall, towering over the soldiers and buildings of Trost (Attack on Titan Wiki: Attack Titan).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How much of his Rumbling plan he saw in future memories is left open by the story."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A 15-meter Titan instead of a soldier: huge strength and size, with hardened fists and War Hammer spikes, but ODM blades and stealth are gone."
+  },
+  {
+   "id": "anime:Eren Yeager|Founding Titan (Rumbling)",
+   "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; form: Founding Titan (Rumbling) (The skeletal colossus Eren became after touching Zeke and seizing the Founding Titan's power (Rumbling arc))",
+   "summary": "After touching Zeke, Eren seized the Founding Titan's full power and became a vast skeletal Titan. He spoke to every Eldian through the Paths, froze their bodies, and released the Wall Titans to trample the world in the Rumbling until Mikasa killed him.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Coordinate: commanding every Eldian",
+     "Releasing the Wall Titans",
+     "Creating Titans from the Paths"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Sheer size and armies of Titans"
+    ]
+   },
+   "weaknesses": [
+    "Mikasa reached his real body inside the spine"
+   ],
+   "depictions": [
+    {
+     "title": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Attack on Titan anime (Wit Studio / MAPPA, 2013-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "ODM gear swinging"
+   ],
+   "limitations": [
+    "Needs a wound and a clear purpose to transform"
+   ],
+   "sources": [
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Founding_Titan",
+     "supports": "Attack on Titan Wiki: the Founding Titan's Coordinate, control of Eldians and the Rumbling."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Eren_Yeager",
+     "supports": "Wikipedia: the Rumbling and Eren's death."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Addressed every Eldian at once through the Paths and froze them in place.",
+     "citation": "Rumbling arc (Attack on Titan Wiki: Founding Titan)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Released the Colossal Titans of the Walls to trample the world.",
+     "citation": "Rumbling arc (Wikipedia: Eren Yeager)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Speaks into the minds of every Eldian through the Paths and freezes their bodies at will (Rumbling arc; Attack on Titan Wiki: Founding Titan).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals and regrows lost limbs in human form, starting with the arm and leg he lost at Trost (Wikipedia: Eren Yeager).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "The Founding Titan is a skeletal colossus far taller than the 50-meter Colossal Titans it walks with (Attack on Titan Wiki: Founding Titan).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How much of his Rumbling plan he saw in future memories is left open by the story."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A mountain-sized skeletal Titan who controls every Eldian through the Paths and commands an army of Colossal Titans; almost unable to fight up close and helpless once his head is reached."
+  },
+  {
+   "id": "anime:Levi Ackerman",
+   "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; Levi as captain of the Survey Corps",
+   "summary": "Levi grew up in the Underground under his uncle Kenny Ackerman and was recruited into the Survey Corps by Erwin Smith. Known as humanity's strongest soldier, he rescued Eren from the Female Titan, cut the Beast Titan apart at Shiganshina and again in the forest, and finally beheaded Zeke during the Battle of Heaven and Earth.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "ODM gear spinning blade attack",
+     "Twin blades",
+     "Thunder spears"
+    ],
+    "range": "melee / short-range spears"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ackerman reflexes and speed"
+    ]
+   },
+   "weaknesses": [
+    "Ordinary human durability",
+    "Badly scarred and maimed by a thunder spear blast in the forest"
+   ],
+   "depictions": [
+    {
+     "title": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Attack on Titan anime (Wit Studio / MAPPA, 2013-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "ODM gear swinging"
+   ],
+   "limitations": [
+    "Gas and blades run out"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Levi_Ackerman",
+     "supports": "Wikipedia: Levi's creation, story summary and reception."
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Levi_Ackerman",
+     "supports": "Attack on Titan Wiki: Levi's history, Ackerman powers and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut the Beast Titan apart at Shiganshina and pulled Zeke out of the nape.",
+     "citation": "Return to Shiganshina (Attack on Titan Wiki: Levi Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Rescued Eren from the Female Titan's mouth, cutting through her face and hands.",
+     "citation": "57th Expedition (Attack on Titan Wiki: Levi Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Beheaded Zeke Yeager during the Battle of Heaven and Earth.",
+     "citation": "Battle of Heaven and Earth (Wikipedia: Levi Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Beast Titan (Zeke)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Return to Shiganshina and the forest",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Female Titan",
+     "result": "win",
+     "citation": "See source",
+     "note": "57th Expedition rescue",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Kenny Ackerman",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Uprising arc; Kenny escaped him",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fights with Omni-Directional Mobility gear and, later, thunder spear rockets against the Beast Titan (Attack on Titan Wiki: Levi Ackerman).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His years in the Underground are told only in No Regrets and short flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Mikasa Ackerman",
+   "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; Mikasa of the Marley and Rumbling arcs (19) as the roster default",
+   "summary": "Mikasa Ackerman was taken in by the Yeagers after Eren saved her from traffickers, and her Ackerman powers awakened that night. She graduated first in the 104th Cadet Corps, fought beside Eren in every battle, and in the end killed Eren inside the Founding Titan to stop the Rumbling.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "ODM gear and twin blades",
+     "Thunder spears",
+     "Hand-to-hand fighting"
+    ],
+    "range": "melee / short-range spears"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ackerman reflexes and speed"
+    ]
+   },
+   "weaknesses": [
+    "Ordinary human durability",
+    "Headaches when torn over Eren"
+   ],
+   "depictions": [
+    {
+     "title": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Attack on Titan anime (Wit Studio / MAPPA, 2013-2023)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "ODM gear swinging"
+   ],
+   "limitations": [
+    "Gas and blades run out"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mikasa_Ackerman",
+     "supports": "Wikipedia: Mikasa's creation, story summary and reception."
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Mikasa_Ackerman",
+     "supports": "Attack on Titan Wiki: Mikasa's history, Ackerman powers, red scarf and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Graduated first in the 104th Cadet Corps.",
+     "citation": "Training Corps (Attack on Titan Wiki: Mikasa Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "claim": "Cut down Titan after Titan in Trost while leading the retreat to the supply depot.",
+     "citation": "Battle of Trost District (Wikipedia: Mikasa Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Eren inside the Founding Titan's mouth and ended the Rumbling.",
+     "citation": "Battle of Heaven and Earth (Attack on Titan Wiki: Mikasa Ackerman)",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Female Titan",
+     "result": "loss",
+     "citation": "See source",
+     "note": "57th Expedition; Levi had to save her",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    },
+    {
+     "opponent": "Eren Yeager (Founding Titan)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Battle of Heaven and Earth",
+     "depiction": "Attack on Titan manga (Hajime Isayama, 2009-2021)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fights with Omni-Directional Mobility gear and fires thunder spears at the Armored Titan (Attack on Titan Wiki: Mikasa Ackerman).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her later life is shown only in the closing pages."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Sōsuke Aizen",
+   "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War; Aizen before his fusion with the Hōgyoku as the roster default, with the Hōgyoku fusion cataloged apart",
+   "summary": "Sōsuke Aizen led the Fifth Division while secretly experimenting on Soul Reapers and Hollows. He faked his own death with Kyōka Suigetsu, stole the Hōgyoku, and left for Hueco Mundo to build the Arrancar army. At Fake Karakura Town he cut down several captains, fused with the Hōgyoku, and was sealed after Ichigo's Mugetsu and Urahara's Kidō.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Kyōka Suigetsu: complete hypnosis of all five senses",
+     "Hado #90 Kurohitsugi without incantation",
+     "Master swordsmanship",
+     "Shunpo"
+    ],
+    "range": "melee / Kidō at range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Perfect illusions that hide where he really is",
+     "Hierro-like toughness after the Hōgyoku"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance",
+    "Kyōka Suigetsu cannot fool someone who touches the blade before its release"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (Tite Kubo, 2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime (Pierrot, 2004-2012) and Bleach: Thousand-Year Blood War (2022-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shunpo and walking on spirit particles in the air"
+   ],
+   "limitations": [
+    "Hypnosis only works on those who saw the release"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sōsuke_Aizen",
+     "supports": "Wikipedia: Aizen's creation, story summary and reception."
+    },
+    {
+     "url": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+     "supports": "Bleach Wiki: Kyōka Suigetsu, Kidō, the faked death, the Hōgyoku and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Faked his own death with a Kyōka Suigetsu illusion of his corpse while he took the Hōgyoku.",
+     "citation": "Soul Society arc (Bleach Wiki: Sōsuke Aizen)",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 1
+    },
+    {
+     "claim": "Cast Hado #90 Kurohitsugi without its incantation on Komamura.",
+     "citation": "Soul Society arc (Bleach Wiki: Sōsuke Aizen)",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 1
+    },
+    {
+     "claim": "Cut down Hirako, Hiyori, Soifon, Komamura and other captains at Fake Karakura Town.",
+     "citation": "Fake Karakura Town arc (Wikipedia: Sōsuke Aizen)",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Sajin Komamura",
+     "result": "win",
+     "citation": "See source",
+     "note": "Soul Society arc",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 1
+    },
+    {
+     "opponent": "The Gotei 13 captains and Visored",
+     "result": "win",
+     "citation": "See source",
+     "note": "Fake Karakura Town",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 1
+    },
+    {
+     "opponent": "Ichigo Kurosaki (Mugetsu)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Fake Karakura Town; sealed by Urahara's Kidō",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Stands and moves on spirit particles in the sky over Fake Karakura Town, like every Soul Reaper the roster counts for flight (Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Casts Kidō spells such as Hado #90 Kurohitsugi, even without their incantations (Soul Society arc; Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Kyōka Suigetsu puts anyone who saw its release under complete hypnosis, controlling all five of their senses (Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Hid his betrayal for a century and faked his own death with an illusion of his corpse before leaving Soul Society (Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His past before joining the Gotei 13 is not shown."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Sōsuke Aizen|Hōgyoku Fusion",
+   "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War; form: Hōgyoku Fusion (Fused with the Hōgyoku during the battle at Fake Karakura Town)",
+   "summary": "At Fake Karakura Town the Hōgyoku merged with Aizen, encasing him in a white chrysalis and then a winged, monstrous body. He healed instantly from any wound, cast the full-incantation Kurohitsugi and outclassed Ichigo until Mugetsu and Urahara's sealing Kidō stopped him.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Full-incantation Kurohitsugi",
+     "Instant regeneration",
+     "Evolving bodies"
+    ],
+    "range": "melee / Kidō at range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates from any wound"
+    ]
+   },
+   "weaknesses": [
+    "Urahara's hidden sealing Kidō; Ichigo's Mugetsu"
+   ],
+   "depictions": [
+    {
+     "title": "Bleach manga (Tite Kubo, 2001-2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Bleach anime (Pierrot, 2004-2012) and Bleach: Thousand-Year Blood War (2022-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shunpo and walking on spirit particles in the air"
+   ],
+   "limitations": [
+    "Hypnosis only works on those who saw the release"
+   ],
+   "sources": [
+    {
+     "url": "https://bleach.fandom.com/wiki/Hōgyoku",
+     "supports": "Bleach Wiki: the Hōgyoku, its fusion with Aizen and his transformations."
+    },
+    {
+     "url": "https://bleach.fandom.com/wiki/Sōsuke_Aizen",
+     "supports": "Bleach Wiki: Aizen's fight with Ichigo after the fusion."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Regenerated from Ichigo's attacks instantly after fusing with the Hōgyoku.",
+     "citation": "Fake Karakura Town arc (Bleach Wiki: Hōgyoku)",
+     "depiction": "Bleach manga (Tite Kubo, 2001-2016)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Stands and moves on spirit particles in the sky over Fake Karakura Town, like every Soul Reaper the roster counts for flight (Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Casts Kidō spells such as Hado #90 Kurohitsugi, even without their incantations (Soul Society arc; Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Kyōka Suigetsu puts anyone who saw its release under complete hypnosis, controlling all five of their senses (Bleach Wiki: Sōsuke Aizen).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Fused with the Hōgyoku he regenerates instantly from any wound, even Ichigo's strongest cuts (Bleach Wiki: Hōgyoku).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His past before joining the Gotei 13 is not shown."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "The Hōgyoku makes him regenerate instantly and evolve through new bodies; the same Kidō, sword and flight carry over, but the Hōgyoku rejected him after Mugetsu."
+  },
+  {
+   "id": "anime:Edward Elric",
+   "continuity": "Hiromu Arakawa's Fullmetal Alchemist manga and the Brotherhood anime; Ed during his State Alchemist years as the roster default",
+   "summary": "Edward Elric lost his left leg trying to bring his mother back with human transmutation and gave his right arm to bind his brother Alphonse's soul to a suit of armor. As the Fullmetal Alchemist he hunted the Philosopher's Stone, uncovered the Homunculi and helped defeat Father on the Promised Day, giving up his alchemy to bring Al back.",
+   "offense": {
+    "domains": [
+     "physical",
+     "elemental"
+    ],
+    "techniques": [
+     "Circle-free alchemy by clapping his hands",
+     "Transmuting his automail into a blade",
+     "Raising walls, spikes and fists of stone",
+     "Martial arts taught by Izumi Curtis"
+    ],
+    "range": "melee / mid-range transmutations"
+   },
+   "defense": {
+    "mechanisms": [
+     "Automail arm and leg",
+     "Stone walls raised in an instant"
+    ]
+   },
+   "weaknesses": [
+    "Automail breaks and needs Winry to repair it",
+    "Short temper"
+   ],
+   "depictions": [
+    {
+     "title": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "kind": "source"
+    },
+    {
+     "title": "Fullmetal Alchemist: Brotherhood anime (Bones, 2009-2010)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Alchemy needs raw material at hand"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Edward_Elric",
+     "supports": "Wikipedia: Edward's creation, story summary, automail and alchemy."
+    },
+    {
+     "url": "https://fma.fandom.com/wiki/Edward_Elric",
+     "supports": "Fullmetal Alchemist Wiki: alchemy, automail, training with Izumi and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Healed his own impaled body by using his own life force as a Philosopher's Stone.",
+     "citation": "Baschool (Fullmetal Alchemist Wiki: Edward Elric)",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 1
+    },
+    {
+     "claim": "Defeated the Homunculus Envy in the tunnels under Central with Mustang's help.",
+     "citation": "Promised Day (Wikipedia: Edward Elric)",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 0
+    },
+    {
+     "claim": "Punched Father down with his returned flesh arm in the final battle.",
+     "citation": "Promised Day (Fullmetal Alchemist Wiki: Edward Elric)",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Father",
+     "result": "win",
+     "citation": "See source",
+     "note": "Promised Day, with every ally",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 1
+    },
+    {
+     "opponent": "Scar",
+     "result": "loss",
+     "citation": "See source",
+     "note": "East City; Mustang arrived to stop it",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 1
+    },
+    {
+     "opponent": "Solf J. Kimblee",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Baschool; he escaped badly wounded",
+     "depiction": "Fullmetal Alchemist manga (Hiromu Arakawa, 2001-2010)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "A master of alchemy, which transmutes matter through arrays and the Truth; he raises walls and weapons by clapping (Fullmetal Alchemist Wiki: Edward Elric).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "His right arm and left leg are automail, mechanical prosthetics built by Winry that he turns into a blade (Wikipedia: Edward Elric).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "At Baschool he healed his own impaled body by turning his life force into a Philosopher's Stone (Fullmetal Alchemist Wiki: Edward Elric).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The 2003 anime follows a different story and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Gon Freecss",
+   "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; Gon at 12 to 14 as the roster default, with Adult Gon cataloged apart",
+   "summary": "Gon Freecss left Whale Island at 12 to become a Hunter and find his father Ging. He passed the Hunter Exam, learned Nen from Wing, beat the bomber Genthru on Greed Island and invaded the Chimera Ant palace. Furious at Kite's death, he forced his body into adulthood to kill Neferpitou, losing his Nen afterwards.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Jajanken: Rock, Paper and Scissors",
+     "Fishing rod",
+     "Zetsu, Ten, Ren and Hatsu",
+     "Training under Wing and Biscuit Krueger"
+    ],
+    "range": "melee / short-range Paper"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ken"
+    ]
+   },
+   "weaknesses": [
+    "Rock needs a charge-up",
+    "Rash and driven by anger"
+   ],
+   "depictions": [
+    {
+     "title": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "kind": "source"
+    },
+    {
+     "title": "Hunter x Hunter anime (Madhouse, 2011-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Lost his Nen after the Pact"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gon_Freecss",
+     "supports": "Wikipedia: Gon's creation, story summary and abilities."
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
+     "supports": "Hunter x Hunter Wiki: Nen, Jajanken, Shingen-ryu training with Wing and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat the Bomber Genthru on Greed Island, letting the blast take his left arm to land Rock.",
+     "citation": "Greed Island arc (Hunter x Hunter Wiki: Gon Freecss)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "claim": "Hid his presence with Zetsu while scouting the Chimera Ant palace with Killua.",
+     "citation": "Chimera Ant arc (Hunter x Hunter Wiki: Gon Freecss)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "claim": "Took Hisoka's number-plate badge in the Hunter Exam fourth phase.",
+     "citation": "Hunter Exam arc (Wikipedia: Gon Freecss)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Genthru",
+     "result": "win",
+     "citation": "See source",
+     "note": "Greed Island",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "opponent": "Hisoka",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Heavens Arena",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "opponent": "Knuckle Bine",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Chimera Ant arc; Knuckle stopped the fight",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Uses Zetsu to hide his presence and scout the Chimera Ant palace unseen with Killua (Hunter x Hunter Wiki: Gon Freecss).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga is on hiatus; Gon has not returned since the Election arc."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Gon Freecss|Adult Gon",
+   "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; form: Adult Gon (Gon's Pact, forcing his body into adulthood to fight Neferpitou (Chimera Ant arc, ch. 306))",
+   "summary": "Enraged by Kite's death, Gon made a Nen vow that aged his body into adulthood and gave him the power to kill Neferpitou. Tall, long-haired and overflowing with aura, he crushed Pitou and nearly died afterwards, losing access to his Nen.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Jajanken: Rock at full power"
+    ],
+    "range": "melee / short-range Paper"
+   },
+   "defense": {
+    "mechanisms": [
+     "Overwhelming aura"
+    ]
+   },
+   "weaknesses": [
+    "The Pact nearly kills him and costs him his Nen"
+   ],
+   "depictions": [
+    {
+     "title": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "kind": "source"
+    },
+    {
+     "title": "Hunter x Hunter anime (Madhouse, 2011-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Lost his Nen after the Pact"
+   ],
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
+     "supports": "Hunter x Hunter Wiki: Gon's transformation and fight with Neferpitou."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gon_Freecss",
+     "supports": "Wikipedia: Gon's transformation and its aftermath."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Crushed Neferpitou after forcing his body into adulthood.",
+     "citation": "Chimera Ant arc (Hunter x Hunter Wiki: Gon Freecss)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "The manga is on hiatus; Gon has not returned since the Election arc."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A grown man's body overflowing with Nen: far stronger and faster, cold and single-minded; afterwards he nearly died and lost his Nen. Zetsu and sneaking are gone."
+  },
+  {
+   "id": "anime:Killua Zoldyck",
+   "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; Killua at 12 to 14 as the roster default, with Godspeed cataloged as a form",
+   "summary": "Killua Zoldyck was raised to be the next head of a family of assassins and ran away to take the Hunter Exam, where he met Gon. A Transmuter, he turned his aura into electricity, built Godspeed to move at lightning speed, and fought the Chimera Ants with Gon before saving his sister Alluka.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Assassin's clawed hand",
+     "Rhythm Echo after-images",
+     "Thunderbolt and Lightning Palm",
+     "Yo-yos",
+     "Zetsu"
+    ],
+    "range": "melee / short-range lightning"
+   },
+   "defense": {
+    "mechanisms": [
+     "Electric resistance from childhood torture",
+     "Poison resistance"
+    ]
+   },
+   "weaknesses": [
+    "Illumi's needle once made him flee stronger foes",
+    "Must recharge his electricity"
+   ],
+   "depictions": [
+    {
+     "title": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "kind": "source"
+    },
+    {
+     "title": "Hunter x Hunter anime (Madhouse, 2011-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot at extreme speed"
+   ],
+   "limitations": [
+    "Godspeed burns his stored electricity fast"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Killua_Zoldyck",
+     "supports": "Wikipedia: Killua's creation, story summary and abilities."
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck",
+     "supports": "Hunter x Hunter Wiki: assassin training, electric Nen, Godspeed and every major fight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Tore out the heart of the murderer Johness in the Hunter Exam before he could move.",
+     "citation": "Hunter Exam arc (Hunter x Hunter Wiki: Killua Zoldyck)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "claim": "Beat the Chimera Ant Rammot with electric Nen.",
+     "citation": "Chimera Ant arc (Hunter x Hunter Wiki: Killua Zoldyck)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "claim": "Hid his presence with Zetsu to scout the Chimera Ant palace beside Gon.",
+     "citation": "Chimera Ant arc (Wikipedia: Killua Zoldyck)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Johness",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hunter Exam",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    },
+    {
+     "opponent": "Rammot",
+     "result": "win",
+     "citation": "See source",
+     "note": "Chimera Ant arc",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Transmutes his aura into electricity for Thunderbolt and Lightning Palm, built from years of electric torture (Hunter x Hunter Wiki: Killua Zoldyck).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "An assassin trained from birth to move silently; he suppresses his presence with Zetsu to scout the Chimera Ant palace (Wikipedia: Killua Zoldyck).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga is on hiatus; Killua and Alluka's travels after the Election arc are not shown."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:Killua Zoldyck|Godspeed",
+   "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; form: Godspeed (Kanmuru: Killua's lightning-speed Nen, first used against the Royal Guard Youpi (Chimera Ant arc))",
+   "summary": "In Godspeed Killua wraps his whole body in electricity. In Speed of Lightning he moves faster than the eye can follow, and in Whirlwind his body reacts automatically to an attacker. He used it to outmaneuver Youpi and fight Meruem's Royal Guard.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Speed of Lightning",
+     "Whirlwind"
+    ],
+    "range": "melee / short-range lightning"
+   },
+   "defense": {
+    "mechanisms": [
+     "Automatic counter-movement"
+    ]
+   },
+   "weaknesses": [
+    "Drains his stored electricity fast"
+   ],
+   "depictions": [
+    {
+     "title": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "kind": "source"
+    },
+    {
+     "title": "Hunter x Hunter anime (Madhouse, 2011-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot at extreme speed"
+   ],
+   "limitations": [
+    "Godspeed burns his stored electricity fast"
+   ],
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck",
+     "supports": "Hunter x Hunter Wiki: Godspeed, its two modes and the fight with Youpi."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Killua_Zoldyck",
+     "supports": "Wikipedia: Killua's Nen abilities."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Outmaneuvered the Royal Guard Youpi with Godspeed during the palace invasion.",
+     "citation": "Chimera Ant arc (Hunter x Hunter Wiki: Killua Zoldyck)",
+     "depiction": "Hunter x Hunter manga (Yoshihiro Togashi, 1998-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Transmutes his aura into electricity for Thunderbolt and Lightning Palm, built from years of electric torture (Hunter x Hunter Wiki: Killua Zoldyck).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "An assassin trained from birth to move silently; he suppresses his presence with Zetsu to scout the Chimera Ant palace (Wikipedia: Killua Zoldyck).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The manga is on hiatus; Killua and Alluka's travels after the Election arc are not shown."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs.",
+   "formDifferences": "A body sheathed in lightning: faster reactions and automatic counters, but it burns through his stored electricity quickly."
+  },
+  {
+   "id": "anime:Jotaro Kujo",
+   "continuity": "Hirohiko Araki's JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga and the David Production anime; 17-year-old Jotaro of Part 3 as the roster default",
+   "summary": "Jotaro Kujo awoke to his Stand, Star Platinum, when DIO's return endangered the Joestar bloodline. He travelled from Japan to Cairo with Joseph, Avdol, Kakyoin and Polnareff to save his mother Holly, beat DIO's Stand users one by one, and finally defeated DIO himself after learning to stop time with Star Platinum.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Star Platinum's ORA ORA rush",
+     "Star Platinum: The World (stopping time for a few seconds)",
+     "Star Finger",
+     "Precision and eyesight to catch bullets"
+    ],
+    "range": "melee / Stand range of a few meters"
+   },
+   "defense": {
+    "mechanisms": [
+     "Star Platinum blocks and catches attacks",
+     "Calm bluffing"
+    ]
+   },
+   "weaknesses": [
+    "Damage to Star Platinum hurts Jotaro",
+    "Stopped time lasts only a few seconds"
+   ],
+   "depictions": [
+    {
+     "title": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "kind": "source"
+    },
+    {
+     "title": "Stardust Crusaders anime (David Production, 2014-2015) and later Parts",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Star Platinum stays within a few meters of him"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jotaro_Kujo",
+     "supports": "Wikipedia: Jotaro's creation, story summary and Star Platinum."
+    },
+    {
+     "url": "https://jojo.fandom.com/wiki/Jotaro_Kujo",
+     "supports": "JoJo Wiki: Jotaro's history, Part 3 fights and age."
+    },
+    {
+     "url": "https://jojo.fandom.com/wiki/Star_Platinum",
+     "supports": "JoJo Wiki: Star Platinum's strength, precision and time stop."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stopped time with Star Platinum during the final fight in Cairo and beat DIO.",
+     "citation": "Stardust Crusaders, DIO's World (JoJo Wiki: Jotaro Kujo)",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 1
+    },
+    {
+     "claim": "Caught a bullet fired at point-blank range with Star Platinum's fingers.",
+     "citation": "Stardust Crusaders (JoJo Wiki: Star Platinum)",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 2
+    },
+    {
+     "claim": "Beat D'Arby the Elder at poker on a bluff without looking at his cards.",
+     "citation": "D'Arby the Gambler (Wikipedia: Jotaro Kujo)",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "DIO",
+     "result": "win",
+     "citation": "See source",
+     "note": "Cairo, DIO's World",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 1
+    },
+    {
+     "opponent": "Dark Blue Moon",
+     "result": "win",
+     "citation": "See source",
+     "note": "Stardust Crusaders",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 1
+    },
+    {
+     "opponent": "Kakyoin (Hierophant Green)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Stardust Crusaders, the first Stand fight",
+     "depiction": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders manga (Hirohiko Araki, 1989-1992)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Parts 4 to 6 show an older Jotaro; this record keeps to Part 3."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  },
+  {
+   "id": "anime:DIO",
+   "continuity": "Hirohiko Araki's JoJo's Bizarre Adventure Parts 1 and 3 and the David Production anime; DIO of Stardust Crusaders, in Jonathan's body with The World, as the roster default",
+   "summary": "Dio Brando was adopted by the Joestars and became a vampire with the Stone Mask. Beaten by Jonathan, he survived as a head, took Jonathan's body and slept at the bottom of the sea for a century. Awakened, he gained the Stand The World, gathered Stand users in Cairo, and fell to Jotaro's Star Platinum.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "The World: MUDA rush and stopping time for several seconds",
+     "Vaporization Freezing Technique",
+     "Space Ripper Stingy Eyes",
+     "Flesh buds that control a victim's mind",
+     "Draining blood through the hands"
+    ],
+    "range": "melee / Stand range / eye beams"
+   },
+   "defense": {
+    "mechanisms": [
+     "Vampire regeneration",
+     "Stopping time to dodge"
+    ]
+   },
+   "weaknesses": [
+    "Sunlight destroys him",
+    "Hamon ripples burn him",
+    "Arrogant gloating"
+   ],
+   "depictions": [
+    {
+     "title": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "kind": "source"
+    },
+    {
+     "title": "Phantom Blood and Stardust Crusaders anime (David Production, 2012-2015)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps"
+   ],
+   "limitations": [
+    "Must avoid sunlight"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dio_Brando",
+     "supports": "Wikipedia: Dio Brando's creation, story summary and powers in Parts 1 and 3."
+    },
+    {
+     "url": "https://jojo.fandom.com/wiki/DIO",
+     "supports": "JoJo Wiki: DIO's vampire powers, flesh buds, freezing, The World and his fights."
+    },
+    {
+     "url": "https://jojo.fandom.com/wiki/The_World",
+     "supports": "JoJo Wiki: The World Stand and its time stop."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Froze Jonathan's and Zeppeli's attacks with his Vaporization Freezing Technique.",
+     "citation": "Phantom Blood (JoJo Wiki: DIO)",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 1
+    },
+    {
+     "claim": "Controlled Kakyoin and Polnareff with flesh buds planted in their brains.",
+     "citation": "Stardust Crusaders (JoJo Wiki: DIO)",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 1
+    },
+    {
+     "claim": "Stopped time with The World and dropped a road roller on Jotaro in Cairo.",
+     "citation": "Stardust Crusaders, DIO's World (JoJo Wiki: The World)",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jonathan Joestar",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Phantom Blood; survived as a head and took his body",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 1
+    },
+    {
+     "opponent": "Joseph Joestar",
+     "result": "win",
+     "citation": "See source",
+     "note": "Cairo; drained his blood",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 1
+    },
+    {
+     "opponent": "Jotaro Kujo",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Cairo, DIO's World",
+     "depiction": "JoJo's Bizarre Adventure Part 1: Phantom Blood and Part 3: Stardust Crusaders manga (Hirohiko Araki, 1987-1992)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Plants flesh buds in victims' brains to control their minds, enslaving Kakyoin and Polnareff (JoJo Wiki: DIO).",
+     "source": 0
+    },
+    {
+     "tag": "ice",
+     "claim": "His Vaporization Freezing Technique freezes whatever he touches, used against Jonathan and Zeppeli (Phantom Blood; JoJo Wiki: DIO).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "A vampire who regenerates from wounds and reattaches severed parts, surviving as a lone head (JoJo Wiki: DIO).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His century under the sea and his heaven plan are told only in Part 6 flashbacks."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-batch-2b.cjs."
+  }
+ ]
+}

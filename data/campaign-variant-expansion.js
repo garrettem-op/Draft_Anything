@@ -3220,6 +3220,165 @@
       "continuity": "Akira Toriyama and Toyotarou canon",
       "source": "https://dragonball.fandom.com/wiki/Master_Roshi"
     }
+  ],
+  "anime:Monkey D. Luffy": [
+    {
+      "name": "Gear 4 (Boundman)",
+      "changes": {"str": 4, "end": -2, "spd": 2, "acc": 1},
+      "origin": "Gear Fourth, first used against Doflamingo at Dressrosa",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; post-timeskip Luffy (19) as the roster default, with Gear Fourth and Gear Fifth cataloged as forms",
+      "source": "https://www.cbr.com/one-piece-luffy-gear-fourth-facts/"
+    },
+    {
+      "name": "Gear 5 (Sun God Nika)",
+      "changes": {"str": 5, "agi": 4, "clu": 2, "iq": -2},
+      "origin": "Awakening of the Hito Hito no Mi, Model: Nika, against Kaido on Onigashima (Wano arc, ch. 1044)",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Romance Dawn through Wano and Egghead; post-timeskip Luffy (19) as the roster default, with Gear Fourth and Gear Fifth cataloged as forms",
+      "source": "https://onepiece.fandom.com/wiki/Nika"
+    }
+  ],
+  "anime:Kaido": [
+    {
+      "name": "Azure Dragon",
+      "changes": {"siz": 3, "agi": -8, "tch": -6, "str": 1},
+      "origin": "Uo Uo no Mi, Model: Seiryu, used on Onigashima (Wano arc)",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, Wano Country arc; Kaido in his human-shaped form as the roster default, with his Azure Dragon form cataloged apart",
+      "source": "https://onepiece.fandom.com/wiki/Uo_Uo_no_Mi,_Model:_Seiryu"
+    }
+  ],
+  "anime:Naruto Uzumaki": [
+    {
+      "name": "Sage Mode",
+      "changes": {"str": 2, "end": 2, "ref": 2, "acc": 1},
+      "origin": "Toad sage training at Mount Myōboku (Pain's Assault arc)",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; adult Hokage Naruto as the roster default, with Sage Mode, Kurama Chakra Mode, Six Paths Sage Mode and Baryon Mode cataloged as forms",
+      "source": "https://naruto.fandom.com/wiki/Sage_Mode"
+    },
+    {
+      "name": "Kurama Chakra Mode",
+      "changes": {"spd": 3, "str": 3, "end": 2},
+      "origin": "Partnership with Kurama in the Fourth Shinobi World War",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; adult Hokage Naruto as the roster default, with Sage Mode, Kurama Chakra Mode, Six Paths Sage Mode and Baryon Mode cataloged as forms",
+      "source": "https://naruto.fandom.com/wiki/Kurama"
+    },
+    {
+      "name": "Six Paths Sage Mode",
+      "changes": {"spd": 4, "str": 4, "end": 3, "ref": 3},
+      "origin": "Hagoromo Ōtsutsuki's chakra, Fourth Shinobi World War",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; adult Hokage Naruto as the roster default, with Sage Mode, Kurama Chakra Mode, Six Paths Sage Mode and Baryon Mode cataloged as forms",
+      "source": "https://naruto.fandom.com/wiki/Six_Paths_Sage_Mode"
+    },
+    {
+      "name": "Baryon Mode",
+      "changes": {"str": 5, "spd": 5, "end": -2, "clu": 2},
+      "origin": "Boruto: Naruto Next Generations, against Isshiki Ōtsutsuki",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), The Last and Boruto; adult Hokage Naruto as the roster default, with Sage Mode, Kurama Chakra Mode, Six Paths Sage Mode and Baryon Mode cataloged as forms",
+      "source": "https://gamerant.com/what-is-narutos-baryon-mode/"
+    }
+  ],
+  "anime:Sasuke Uchiha": [
+    {
+      "name": "Perfect Susanoo",
+      "changes": {"str": 6, "end": 5, "siz": 3, "agi": -3},
+      "origin": "Eternal Mangekyō Sharingan, perfected in the Fourth Shinobi World War",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga and anime) and The Last / Boruto; adult Sasuke with the Rinnegan as the roster default, with his Perfect Susanoo cataloged as a form",
+      "source": "https://naruto.fandom.com/wiki/Susanoo"
+    }
+  ],
+  "anime:Ryomen Sukuna": [
+    {
+      "name": "Heian-era True Form",
+      "changes": {"str": 5, "end": 4, "agi": 2},
+      "origin": "His four-armed, two-faced body, regained in Megumi's body during the Shinjuku Showdown (ch. 258)",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga and the MAPPA anime; Sukuna incarnated in Megumi Fushiguro's body for the Shinjuku Showdown as the roster default, with his four-armed Heian-era form cataloged apart",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Sukuna"
+    }
+  ],
+  "anime:Tanjiro Kamado": [
+    {
+      "name": "Demon Slayer Mark",
+      "changes": {"spd": 5, "str": 4, "ref": 3},
+      "origin": "Awakened against Gyutaro and Hantengu; full Sun Breathing in the final battle against Muzan",
+      "continuity": "Koyoharu Gotouge's Demon Slayer",
+      "source": "https://kimetsu-no-yaiba.fandom.com/wiki/Tanjiro_Kamado"
+    }
+  ],
+  "anime:Izuku Midoriya (Deku)": [
+    {
+      "name": "One For All 100%",
+      "changes": {"str": 6, "spd": 4, "end": -3},
+      "origin": "Every inherited quirk at full power in the last fight against Shigaraki (Final War, ch. 420s)",
+      "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; Deku in his second year during the Final War as the roster default, with One For All 100% cataloged as a form",
+      "source": "https://myheroacademia.fandom.com/wiki/One_For_All"
+    }
+  ],
+  "anime:All Might": [
+    {
+      "name": "Prime All Might",
+      "changes": {"end": 8, "str": 2, "spd": 3},
+      "origin": "All Might at his peak, before All For One's wound, about six years before the story",
+      "continuity": "Kohei Horikoshi's My Hero Academia manga and the Bones anime; All Might of the U.A. years, from the USJ to Kamino and the Final War, as the roster default, with Prime All Might cataloged apart",
+      "source": "https://myheroacademia.fandom.com/wiki/All_Might"
+    }
+  ],
+  "anime:Eren Yeager": [
+    {
+      "name": "Attack Titan",
+      "changes": {"str": 10, "siz": 14, "agi": -8, "tch": -6},
+      "origin": "Eren's inherited 15-meter Titan, first used at Trost",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; Eren of the Marley and Rumbling arcs (19) as the roster default, with the Attack Titan and the Founding Titan cataloged as forms",
+      "source": "https://attackontitan.fandom.com/wiki/Attack_Titan"
+    },
+    {
+      "name": "Founding Titan (Rumbling)",
+      "changes": {"siz": 15, "iq": 4, "agi": -12, "spd": -6},
+      "origin": "The skeletal colossus Eren became after touching Zeke and seizing the Founding Titan's power (Rumbling arc)",
+      "continuity": "Hajime Isayama's Attack on Titan manga and the Wit Studio / MAPPA anime; Eren of the Marley and Rumbling arcs (19) as the roster default, with the Attack Titan and the Founding Titan cataloged as forms",
+      "source": "https://attackontitan.fandom.com/wiki/Founding_Titan"
+    }
+  ],
+  "anime:Sōsuke Aizen": [
+    {
+      "name": "Hōgyoku Fusion",
+      "changes": {"end": 8, "str": 5, "spd": 3},
+      "origin": "Fused with the Hōgyoku during the battle at Fake Karakura Town",
+      "continuity": "Tite Kubo's Bleach manga and the Pierrot anime, including Thousand-Year Blood War; Aizen before his fusion with the Hōgyoku as the roster default, with the Hōgyoku fusion cataloged apart",
+      "source": "https://bleach.fandom.com/wiki/Hōgyoku"
+    }
+  ],
+  "anime:Gon Freecss": [
+    {
+      "name": "Adult Gon",
+      "changes": {"str": 12, "siz": 12, "spd": 8, "iq": -6},
+      "origin": "Gon's Pact, forcing his body into adulthood to fight Neferpitou (Chimera Ant arc, ch. 306)",
+      "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; Gon at 12 to 14 as the roster default, with Adult Gon cataloged apart",
+      "source": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss"
+    }
+  ],
+  "anime:Killua Zoldyck": [
+    {
+      "name": "Godspeed",
+      "changes": {"spd": 5, "ref": 4, "agi": 3},
+      "origin": "Kanmuru: Killua's lightning-speed Nen, first used against the Royal Guard Youpi (Chimera Ant arc)",
+      "continuity": "Yoshihiro Togashi's Hunter x Hunter manga and the Madhouse 2011 anime; Killua at 12 to 14 as the roster default, with Godspeed cataloged as a form",
+      "source": "https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck"
+    }
+  ],
+  "anime:Sailor Moon (Usagi Tsukino)": [
+    {
+      "name": "Super Sailor Moon",
+      "changes": {"clu": 3, "end": 4, "acc": 3},
+      "origin": "Powered up by the Holy Grail (Sailor Moon S)",
+      "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films; Sailor Moon of the first arc as the roster default, with Super and Eternal Sailor Moon cataloged as forms",
+      "source": "https://sailormoon.fandom.com/wiki/Super_Sailor_Moon"
+    },
+    {
+      "name": "Eternal Sailor Moon",
+      "changes": {"clu": 4, "end": 6, "acc": 4, "spd": 2},
+      "origin": "Her final form, gained in the Dream arc and used in Sailor Stars",
+      "continuity": "Naoko Takeuchi's Sailor Moon manga, the 1990s Toei anime and Sailor Moon Crystal and films; Sailor Moon of the first arc as the roster default, with Super and Eternal Sailor Moon cataloged as forms",
+      "source": "https://sailormoon.fandom.com/wiki/Eternal_Sailor_Moon"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

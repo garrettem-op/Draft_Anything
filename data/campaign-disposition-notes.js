@@ -6601,6 +6601,130 @@ const notes={
    "Shu Lien runs up walls and over rooftops with wuxia lightness skill beyond any ordinary human."
   ]
  },
+ "anime:All Might": {
+  "flight": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "One For All is a quirk passed from holder to holder, a biological power in this world rather than a spell."
+  ],
+  "psychic": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of it lets All Might breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "The Symbol of Peace arrives shouting \"I am here!\" and is meant to be seen; none of his fights turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Stands 220 cm (about 7 ft 3 in) in his muscle form, very tall but under the roughly eight-foot giants line (My Hero Academia Wiki: All Might)."
+  ],
+  "women": [
+   "no",
+   "All Might is a man in every depiction: Toshinori Yagi, the eighth holder of One For All and Japan's Symbol of Peace."
+  ],
+  "red": [
+   "no",
+   "Blond hair with two antenna bangs and a blue, white and gold costume; red is only trim on the costume."
+  ],
+  "kids": [
+   "no",
+   "An adult hero in his late forties to fifties, a teacher at U.A. High (My Hero Academia Wiki: All Might)."
+  ],
+  "mortal": [
+   "no",
+   "In his muscle form One For All gives him strength able to change the weather with a punch."
+  ]
+ },
+ "anime:All Might|Prime All Might": {
+  "flight": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "One For All is a quirk passed from holder to holder, a biological power in this world rather than a spell."
+  ],
+  "psychic": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of it lets All Might breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "The Symbol of Peace arrives shouting \"I am here!\" and is meant to be seen; none of his fights turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "All Might fights with One For All's Smash punches and his own enormous strength; All Might has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Stands 220 cm (about 7 ft 3 in) in his muscle form, very tall but under the roughly eight-foot giants line (My Hero Academia Wiki: All Might)."
+  ],
+  "women": [
+   "no",
+   "All Might is a man in every depiction: Toshinori Yagi, the eighth holder of One For All and Japan's Symbol of Peace."
+  ],
+  "red": [
+   "no",
+   "Blond hair with two antenna bangs and a blue, white and gold costume; red is only trim on the costume."
+  ],
+  "kids": [
+   "no",
+   "All Might in his thirties to forties at his peak, already Japan's number one hero (My Hero Academia Wiki: All Might)."
+  ],
+  "mortal": [
+   "no",
+   "In his muscle form One For All gives him strength able to change the weather with a punch."
+  ]
+ },
  "anime:Android 18": {
   "magic": [
    "no",
@@ -6953,6 +7077,118 @@ const notes={
    "A bio-android with every great fighter's power and regeneration, far beyond an ordinary human."
   ]
  },
+ "anime:DIO": {
+  "flight": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; DIO runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers come from the Stone Mask's vampirism and a Stand, which this world treats as biology and fighting spirit, not spells."
+  ],
+  "aquatic": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; none of it lets DIO breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; none of his attacks produces fire, flame or burning heat."
+  ],
+  "electric": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; DIO brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He sits in his Cairo mansion and faces the Joestars openly in the end; none of his cited fights turn on sneaking."
+  ],
+  "teleport": [
+   "no",
+   "DIO fights with a vampire body, freezing touch, eye beams and The World's stopped time; DIO has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "DIO is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "DIO is a man in every depiction: Dio Brando, the vampire who took Jonathan Joestar's body."
+  ],
+  "red": [
+   "no",
+   "Blond hair and a yellow jacket with green trim; yellow leads his look."
+  ],
+  "kids": [
+   "no",
+   "An adult vampire more than a century old by Stardust Crusaders (JoJo Wiki: DIO)."
+  ],
+  "mortal": [
+   "no",
+   "A vampire made by the Stone Mask who also wields a time-stopping Stand, far beyond any human."
+  ]
+ },
+ "anime:Denji (Chainsaw Man)": {
+  "flight": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; Denji runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power comes from Pochita, a devil fused into his heart; he casts no spells and makes no contracts."
+  ],
+  "psychic": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; Denji neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; none of it lets Denji breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; Denji brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He roars in with his chainsaws revving; none of his fights turn on sneaking or hiding."
+  ],
+  "teleport": [
+   "no",
+   "Denji fights by pulling his chest cord to sprout chainsaws from his head and arms; Denji has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Denji is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Denji is a man in every depiction: a teenage devil hunter fused with the Chainsaw Devil Pochita."
+  ],
+  "red": [
+   "no",
+   "In Chainsaw Man form his head is an orange chainsaw, and as Denji he has blond hair and a white shirt; red is not his look."
+  ],
+  "mortal": [
+   "no",
+   "A human-devil hybrid who regrows his body from blood, far beyond an ordinary human."
+  ]
+ },
  "anime:Doraemon": {
   "magic": [
    "no",
@@ -7005,6 +7241,248 @@ const notes={
   "mortal": [
    "no",
    "A robot built in a 22nd-century factory to care for Nobita, not a human being of any kind."
+  ]
+ },
+ "anime:Edward Elric": {
+  "flight": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; Ed runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "psychic": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; Ed neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; none of it lets Ed breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He charges in with a clap and a shout; even his break-ins, like Lab 5, end in open fights."
+  ],
+  "teleport": [
+   "no",
+   "Ed fights with circle-free alchemy, an automail arm that becomes a blade and martial arts; Ed has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Ed is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Ed is a man in every depiction: the Fullmetal Alchemist, the youngest State Alchemist in Amestris."
+  ],
+  "mortal": [
+   "no",
+   "Circle-free alchemy and automail limbs put him beyond an ordinary human."
+  ]
+ },
+ "anime:Eren Yeager": {
+  "flight": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His Titan powers come from Ymir's inherited curse and the Paths, a biological inheritance in this world rather than spells he casts."
+  ],
+  "psychic": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of it lets Eren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks throws lightning or electric current."
+  ],
+  "teleport": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Eren is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Eren is a man in every depiction: a Shiganshina boy who joined the Survey Corps and inherited the Attack and Founding Titans."
+  ],
+  "red": [
+   "no",
+   "Brown hair and a green Survey Corps cloak over a white shirt; green and brown lead his look."
+  ],
+  "mortal": [
+   "no",
+   "A Titan shifter who regrows lost limbs, beyond an ordinary human."
+  ]
+ },
+ "anime:Eren Yeager|Attack Titan": {
+  "flight": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His Titan powers come from Ymir's inherited curse and the Paths, a biological inheritance in this world rather than spells he casts."
+  ],
+  "psychic": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of it lets Eren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "As a Titan he fights with his own huge body and crystal spikes; the ODM gear stays with his human form."
+  ],
+  "stealth": [
+   "no",
+   "A 15-meter Titan that bursts out with a lightning strike, impossible to hide once he transforms."
+  ],
+  "teleport": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren has no power to vanish from one place and reappear in another."
+  ],
+  "women": [
+   "no",
+   "Eren is a man in every depiction: a Shiganshina boy who joined the Survey Corps and inherited the Attack and Founding Titans."
+  ],
+  "red": [
+   "no",
+   "Brown hair and a green Survey Corps cloak over a white shirt; green and brown lead his look."
+  ],
+  "mortal": [
+   "no",
+   "A Titan shifter who regrows lost limbs, beyond an ordinary human."
+  ]
+ },
+ "anime:Eren Yeager|Founding Titan (Rumbling)": {
+  "flight": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His Titan powers come from Ymir's inherited curse and the Paths, a biological inheritance in this world rather than spells he casts."
+  ],
+  "aquatic": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of it lets Eren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "The Founding Titan has no gear at all; its power is the Coordinate and the Wall Titans."
+  ],
+  "stealth": [
+   "no",
+   "A walking skeletal mountain at the head of the Rumbling, seen across the whole world."
+  ],
+  "teleport": [
+   "no",
+   "Eren fights with ODM gear blades, hand-to-hand moves and by turning into a Titan; Eren has no power to vanish from one place and reappear in another."
+  ],
+  "women": [
+   "no",
+   "Eren is a man in every depiction: a Shiganshina boy who joined the Survey Corps and inherited the Attack and Founding Titans."
+  ],
+  "red": [
+   "no",
+   "Brown hair and a green Survey Corps cloak over a white shirt; green and brown lead his look."
+  ],
+  "mortal": [
+   "no",
+   "A Titan shifter who regrows lost limbs, beyond an ordinary human."
+  ]
+ },
+ "anime:Frieren": {
+  "psychic": [
+   "no",
+   "Frieren fights with Zoltraak, defensive barriers and a thousand years of spells; Frieren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Frieren fights with Zoltraak, defensive barriers and a thousand years of spells; none of it lets Frieren breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Frieren fights with Zoltraak, defensive barriers and a thousand years of spells; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Frieren fights with Zoltraak, defensive barriers and a thousand years of spells; Frieren brings no gadgets, machines or devices of her own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Frieren fights with Zoltraak, defensive barriers and a thousand years of spells; Frieren has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "She cannot use goddess magic, the priests' healing spells, and leaves healing to others in the party."
+  ],
+  "giants": [
+   "no",
+   "Frieren is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "red": [
+   "no",
+   "Long white hair in twin tails, a white-and-gold coat and green eyes; white leads her look."
+  ],
+  "kids": [
+   "no",
+   "She looks small and young but is over a thousand years old (Frieren Wiki: Frieren)."
+  ],
+  "mortal": [
+   "no",
+   "A thousand-year-old elf mage whose spells have killed more demons than anyone, beyond any ordinary human."
   ]
  },
  "anime:Frieza": {
@@ -7989,6 +8467,130 @@ const notes={
    "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
   ]
  },
+ "anime:Gon Freecss": {
+  "flight": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Nen, life energy trained as a technique in this world; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of it lets Gon breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Gon is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Gon is a man in every depiction: a boy from Whale Island searching for his father Ging."
+  ],
+  "red": [
+   "no",
+   "Black spiky hair and a green jacket and shorts; green leads his look."
+  ],
+  "mortal": [
+   "no",
+   "A Nen Enhancer with strength and senses well beyond an ordinary boy."
+  ]
+ },
+ "anime:Gon Freecss|Adult Gon": {
+  "flight": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Nen, life energy trained as a technique in this world; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of it lets Gon breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks straight up to Neferpitou with his aura blazing, the opposite of Zetsu."
+  ],
+  "teleport": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gon fights with Jajanken, a fishing rod and raw Enhancer strength; Gon has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Gon is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Gon is a man in every depiction: a boy from Whale Island searching for his father Ging."
+  ],
+  "red": [
+   "no",
+   "Black spiky hair and a green jacket and shorts; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "The Pact aged his body into a grown man; the form is drawn and fights as an adult."
+  ],
+  "mortal": [
+   "no",
+   "A Nen Enhancer with strength and senses well beyond an ordinary boy."
+  ]
+ },
  "anime:Hit": {
   "magic": [
    "no",
@@ -8275,6 +8877,168 @@ const notes={
    "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
   ]
  },
+ "anime:Itachi Uchiha": {
+  "flight": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; Itachi runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, the same ruling as Tobi."
+  ],
+  "aquatic": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; none of it lets Itachi breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; Itachi brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; Itachi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Itachi fights with genjutsu, Amaterasu, fire ninjutsu, crow clones and Susanoo; Itachi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "He is a slight man of ordinary height; his giant Susanoo is a chakra avatar around him, not his own body."
+  ],
+  "women": [
+   "no",
+   "Itachi is a man in every depiction: an Uchiha prodigy, Akatsuki member and secret Konoha spy."
+  ],
+  "red": [
+   "no",
+   "A black Akatsuki cloak with red clouds over dark hair; black leads his look, and the red is an accent on the cloak and his eyes."
+  ],
+  "kids": [
+   "no",
+   "The roster Itachi is the adult Akatsuki member of Shippuden, 21 when he died."
+  ],
+  "mortal": [
+   "no",
+   "A Mangekyō Sharingan ninja whose genjutsu and Susanoo are far beyond an ordinary human."
+  ]
+ },
+ "anime:Izuku Midoriya (Deku)": {
+  "magic": [
+   "no",
+   "His power is One For All, a passed-down quirk; quirks are biological powers in this world, not spells."
+  ],
+  "psychic": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of it lets Deku breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He rushes openly toward anyone in danger; even Smokescreen is used to cover allies in a fight, not to sneak in."
+  ],
+  "teleport": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Deku is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Deku is a man in every depiction: All Might's successor and the ninth holder of One For All."
+  ],
+  "red": [
+   "no",
+   "A green hero costume and green hair; red is only on his sneakers."
+  ],
+  "mortal": [
+   "no",
+   "Holds One For All and six other quirks, far beyond ordinary humans."
+  ]
+ },
+ "anime:Izuku Midoriya (Deku)|One For All 100%": {
+  "magic": [
+   "no",
+   "His power is One For All, a passed-down quirk; quirks are biological powers in this world, not spells."
+  ],
+  "psychic": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of it lets Deku breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He rushes openly toward anyone in danger; even Smokescreen is used to cover allies in a fight, not to sneak in."
+  ],
+  "teleport": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Deku fights with One For All's Smash attacks, Full Cowling and the earlier holders' quirks; Deku has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Deku is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Deku is a man in every depiction: All Might's successor and the ninth holder of One For All."
+  ],
+  "red": [
+   "no",
+   "A green hero costume and green hair; red is only on his sneakers."
+  ],
+  "mortal": [
+   "no",
+   "Holds One For All and six other quirks, far beyond ordinary humans."
+  ]
+ },
  "anime:Jinbe": {
   "flight": [
    "no",
@@ -8449,6 +9213,292 @@ const notes={
    "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
   ]
  },
+ "anime:Jotaro Kujo": {
+  "flight": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; Jotaro runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "A Stand is the visible form of his own fighting spirit in this world, not a spell; he casts nothing."
+  ],
+  "psychic": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; Jotaro neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; none of it lets Jotaro breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; Jotaro brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into each fight in his school uniform and taunts his foe; none of his Part 3 fights turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; Jotaro has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Jotaro fights through his Stand Star Platinum, with precise rapid punches and a few seconds of stopped time; Jotaro has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Jotaro is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Jotaro is a man in every depiction: a Japanese high school delinquent and grandson of Joseph Joestar."
+  ],
+  "red": [
+   "no",
+   "A long black school uniform and cap with a gold chain; black leads his look."
+  ],
+  "mortal": [
+   "no",
+   "A Stand user whose Star Platinum punches through walls and stops time, beyond an ordinary human."
+  ]
+ },
+ "anime:Kaido": {
+  "flight": [
+   "no",
+   "In his human-shaped form he fights on foot with his club; flying belongs to the Azure Dragon form, which is cataloged as its own form."
+  ],
+  "magic": [
+   "no",
+   "His powers come from a Devil Fruit and Haki, the series' fighting spirit, rather than any spell."
+  ],
+  "psychic": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "A Devil Fruit user, so sea water drains him like any other; he tried to drown himself yet survived it, and he never fights under water."
+  ],
+  "fire": [
+   "no",
+   "In human form he swings a club; his fire breath comes only from the Azure Dragon form, which is cataloged apart."
+  ],
+  "ice": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Thunder Bagua is only the name of his Haki-coated club swing; he throws no lightning in his human form."
+  ],
+  "tech": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A 7.1 m warlord who stays at the top of Onigashima and fights in plain view of his whole crew."
+  ],
+  "teleport": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "women": [
+   "no",
+   "Kaido is a man in every depiction: Governor-General of the Beasts Pirates and a former Emperor of the Sea."
+  ],
+  "red": [
+   "no",
+   "Long black hair, horns and a pale purple-and-white robe with a pink sash; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "An adult pirate emperor, 59 at the time of Wano (One Piece Wiki: Kaido)."
+  ],
+  "mortal": [
+   "no",
+   "A Mythical Zoan user with Haki, strength and durability far beyond any ordinary human."
+  ]
+ },
+ "anime:Kaido|Azure Dragon": {
+  "magic": [
+   "no",
+   "His powers come from a Devil Fruit and Haki, the series' fighting spirit, rather than any spell."
+  ],
+  "psychic": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "A Devil Fruit user, so sea water drains him like any other; he tried to drown himself yet survived it, and he never fights under water."
+  ],
+  "ice": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Thunder Bagua is only the name of his Haki-coated club swing; he throws no lightning in his human form."
+  ],
+  "tech": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A 7.1 m warlord who stays at the top of Onigashima and fights in plain view of his whole crew."
+  ],
+  "teleport": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Kaido fights with his kanabō club, Conqueror's Haki and a nearly unbreakable body; Kaido has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "women": [
+   "no",
+   "Kaido is a man in every depiction: Governor-General of the Beasts Pirates and a former Emperor of the Sea."
+  ],
+  "red": [
+   "no",
+   "A long blue Eastern dragon with a pale mane and horns; azure blue leads the whole look."
+  ],
+  "kids": [
+   "no",
+   "An adult pirate emperor, 59 at the time of Wano (One Piece Wiki: Kaido)."
+  ],
+  "mortal": [
+   "no",
+   "A Mythical Zoan user with Haki, strength and durability far beyond any ordinary human."
+  ]
+ },
+ "anime:Killua Zoldyck": {
+  "flight": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Nen, life energy he transmutes into electricity as a technique; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; none of it lets Killua breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Killua is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Killua is a man in every depiction: the heir of the Zoldyck family of assassins and Gon's best friend."
+  ],
+  "red": [
+   "no",
+   "White hair and white, blue and purple clothes; red is not his look."
+  ],
+  "mortal": [
+   "no",
+   "An assassin with electric Nen and body hardened by poison and torture, beyond an ordinary boy."
+  ]
+ },
+ "anime:Killua Zoldyck|Godspeed": {
+  "flight": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Nen, life energy he transmutes into electricity as a technique; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; none of it lets Killua breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Killua fights with assassin techniques, electric Nen and Godspeed; Killua has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Killua is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Killua is a man in every depiction: the heir of the Zoldyck family of assassins and Gon's best friend."
+  ],
+  "red": [
+   "no",
+   "White hair and white, blue and purple clothes; red is not his look."
+  ],
+  "mortal": [
+   "no",
+   "An assassin with electric Nen and body hardened by poison and torture, beyond an ordinary boy."
+  ]
+ },
  "anime:Koro-sensei": {
   "magic": [
    "no",
@@ -8567,6 +9617,68 @@ const notes={
   "mortal": [
    "no",
    "A human, but one with ki blasts, flight and strength far beyond an ordinary person."
+  ]
+ },
+ "anime:Levi Ackerman": {
+  "flight": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; Levi runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "A soldier whose edge is Ackerman blood and training; he casts no spells and has no Titan power."
+  ],
+  "psychic": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; Levi neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; none of it lets Levi breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He leads open charges against Titans and soldiers; none of his cited fights turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; Levi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Levi fights with ODM gear, twin blades and thunder spears; Levi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Levi is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Levi is a man in every depiction: captain of the Survey Corps Special Operations Squad, called humanity's strongest soldier."
+  ],
+  "red": [
+   "no",
+   "Black hair, white cravat and the green Survey Corps cloak; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "An adult captain in his thirties (Attack on Titan Wiki: Levi Ackerman)."
+  ],
+  "mortal": [
+   "no",
+   "Ackerman blood gives him strength, speed and reflexes beyond any ordinary soldier."
   ]
  },
  "anime:Majin Buu": {
@@ -8859,6 +9971,582 @@ const notes={
    "A human, but one whose Kamehameha destroyed the moon, far beyond an ordinary person."
   ]
  },
+ "anime:Mikasa Ackerman": {
+  "flight": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; Mikasa runs, leaps and fights on the ground and never flies under her own power."
+  ],
+  "magic": [
+   "no",
+   "A soldier whose edge is Ackerman blood and training; she casts no spells and has no Titan power."
+  ],
+  "psychic": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; Mikasa neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; none of it lets Mikasa breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; none of her attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "She fights in the open at Eren's side; none of her cited fights turn on hiding or sneaking in."
+  ],
+  "teleport": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; Mikasa has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Mikasa fights with ODM gear, twin blades and thunder spears; Mikasa has no power to heal her own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Mikasa is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "mortal": [
+   "no",
+   "Ackerman blood gives her strength, speed and reflexes beyond any ordinary soldier."
+  ]
+ },
+ "anime:Monkey D. Luffy": {
+  "flight": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His stretching body comes from eating a Devil Fruit and his extra power from Haki, the series' fighting spirit; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Like every Devil Fruit user he sinks and goes limp in sea water, and his crew has to fish him out (One Piece Wiki: Gomu Gomu no Mi, weaknesses)."
+  ],
+  "ice": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He charges in shouting his attack names, from Arlong Park to Onigashima, and gives up every attempt at sneaking in the first minute."
+  ],
+  "teleport": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Luffy is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Luffy is a man in every depiction: the captain of the Straw Hat Pirates and Garp's grandson."
+  ],
+  "mortal": [
+   "no",
+   "A Devil Fruit user with a rubber body and all three kinds of Haki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Monkey D. Luffy|Gear 4 (Boundman)": {
+  "flight": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His stretching body comes from eating a Devil Fruit and his extra power from Haki, the series' fighting spirit; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Like every Devil Fruit user he sinks and goes limp in sea water, and his crew has to fish him out (One Piece Wiki: Gomu Gomu no Mi, weaknesses)."
+  ],
+  "ice": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He charges in shouting his attack names, from Arlong Park to Onigashima, and gives up every attempt at sneaking in the first minute."
+  ],
+  "teleport": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Luffy is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Luffy is a man in every depiction: the captain of the Straw Hat Pirates and Garp's grandson."
+  ],
+  "mortal": [
+   "no",
+   "A Devil Fruit user with a rubber body and all three kinds of Haki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Monkey D. Luffy|Gear 5 (Sun God Nika)": {
+  "flight": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His stretching body comes from eating a Devil Fruit and his extra power from Haki, the series' fighting spirit; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Like every Devil Fruit user he sinks and goes limp in sea water, and his crew has to fish him out (One Piece Wiki: Gomu Gomu no Mi, weaknesses)."
+  ],
+  "fire": [
+   "no",
+   "In Gear Fifth he fights with rubber physics, lightning and giant size; no flaming punches appear in the form."
+  ],
+  "ice": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He charges in shouting his attack names, from Arlong Park to Onigashima, and gives up every attempt at sneaking in the first minute."
+  ],
+  "teleport": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Luffy fights with a stretching rubber body, Haki and the Gear power-ups; Luffy has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "women": [
+   "no",
+   "Luffy is a man in every depiction: the captain of the Straw Hat Pirates and Garp's grandson."
+  ],
+  "red": [
+   "no",
+   "Gear Fifth turns his hair, vest and trousers white with a cloud-like scarf, so white leads the whole look."
+  ],
+  "mortal": [
+   "no",
+   "A Devil Fruit user with a rubber body and all three kinds of Haki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Muzan Kibutsuji": {
+  "flight": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; Muzan runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers come from the demon blood a Heian-era medicine gave him; unlike some demons he uses no named Blood Demon Art or spell."
+  ],
+  "aquatic": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; none of it lets Muzan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; Muzan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Muzan fights with whip-like flesh tendrils, claws and a body that regrows from any wound; Muzan has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Muzan is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Muzan is a man in every depiction: the first demon and the progenitor of every demon in Demon Slayer."
+  ],
+  "red": [
+   "no",
+   "Black hair and a dark suit or white hat in Asakusa, with red eyes only; black leads his look."
+  ],
+  "kids": [
+   "no",
+   "A demon over a thousand years old; he sometimes poses as a child, but the identity is the adult first demon."
+  ],
+  "mortal": [
+   "no",
+   "The first demon, with regeneration and strength no human has."
+  ]
+ },
+ "anime:Naruto Uzumaki": {
+  "flight": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu built from chakra, which the series presents as ninja technique rather than spellcasting, the same ruling as Tobi."
+  ],
+  "psychic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of it lets Naruto breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loud, orange-clad ninja who announces himself in every major fight; his victories come from clones and stamina, not hiding."
+  ],
+  "teleport": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Naruto is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Naruto is a man in every depiction: the Seventh Hokage of Konoha and Kurama's jinchūriki."
+  ],
+  "red": [
+   "no",
+   "Orange and black jumpsuit, later the Hokage cloak, with spiky blond hair; orange leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Naruto is the adult Seventh Hokage of Boruto, a married father of two."
+  ],
+  "mortal": [
+   "no",
+   "A jinchūriki with vast chakra and Kurama sealed inside him, far beyond an ordinary human."
+  ]
+ },
+ "anime:Naruto Uzumaki|Baryon Mode": {
+  "flight": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu built from chakra, which the series presents as ninja technique rather than spellcasting, the same ruling as Tobi."
+  ],
+  "psychic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of it lets Naruto breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loud, orange-clad ninja who announces himself in every major fight; his victories come from clones and stamina, not hiding."
+  ],
+  "teleport": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Baryon Mode spends life force instead of restoring it, and it ended Kurama, the source of his healing (Naruto Wiki: Kurama)."
+  ],
+  "giants": [
+   "no",
+   "Naruto is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Naruto is a man in every depiction: the Seventh Hokage of Konoha and Kurama's jinchūriki."
+  ],
+  "red": [
+   "no",
+   "Orange and black jumpsuit, later the Hokage cloak, with spiky blond hair; orange leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Hokage of the Fourth War and Boruto, not to the boy of the early Naruto story."
+  ],
+  "mortal": [
+   "no",
+   "A jinchūriki with vast chakra and Kurama sealed inside him, far beyond an ordinary human."
+  ]
+ },
+ "anime:Naruto Uzumaki|Kurama Chakra Mode": {
+  "flight": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu built from chakra, which the series presents as ninja technique rather than spellcasting, the same ruling as Tobi."
+  ],
+  "psychic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of it lets Naruto breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loud, orange-clad ninja who announces himself in every major fight; his victories come from clones and stamina, not hiding."
+  ],
+  "teleport": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "The giant fox is a chakra avatar around him; Naruto himself stays human-sized inside it."
+  ],
+  "women": [
+   "no",
+   "Naruto is a man in every depiction: the Seventh Hokage of Konoha and Kurama's jinchūriki."
+  ],
+  "red": [
+   "no",
+   "A golden-yellow chakra cloak with black markings; yellow leads the look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Hokage of the Fourth War and Boruto, not to the boy of the early Naruto story."
+  ],
+  "mortal": [
+   "no",
+   "A jinchūriki with vast chakra and Kurama sealed inside him, far beyond an ordinary human."
+  ]
+ },
+ "anime:Naruto Uzumaki|Sage Mode": {
+  "flight": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu built from chakra, which the series presents as ninja technique rather than spellcasting, the same ruling as Tobi."
+  ],
+  "psychic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of it lets Naruto breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loud, orange-clad ninja who announces himself in every major fight; his victories come from clones and stamina, not hiding."
+  ],
+  "teleport": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Naruto is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Naruto is a man in every depiction: the Seventh Hokage of Konoha and Kurama's jinchūriki."
+  ],
+  "red": [
+   "no",
+   "Orange and black jumpsuit, later the Hokage cloak, with spiky blond hair; orange leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Hokage of the Fourth War and Boruto, not to the boy of the early Naruto story."
+  ],
+  "mortal": [
+   "no",
+   "A jinchūriki with vast chakra and Kurama sealed inside him, far beyond an ordinary human."
+  ]
+ },
+ "anime:Naruto Uzumaki|Six Paths Sage Mode": {
+  "magic": [
+   "no",
+   "His powers are ninjutsu built from chakra, which the series presents as ninja technique rather than spellcasting, the same ruling as Tobi."
+  ],
+  "psychic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of it lets Naruto breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loud, orange-clad ninja who announces himself in every major fight; his victories come from clones and stamina, not hiding."
+  ],
+  "teleport": [
+   "no",
+   "Naruto fights with shadow clones, wind-natured Rasengan techniques, taijutsu and Kurama's chakra; Naruto has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Naruto is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Naruto is a man in every depiction: the Seventh Hokage of Konoha and Kurama's jinchūriki."
+  ],
+  "red": [
+   "no",
+   "A golden-yellow cloak with black Six Paths markings; yellow leads the look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Hokage of the Fourth War and Boruto, not to the boy of the early Naruto story."
+  ],
+  "mortal": [
+   "no",
+   "A jinchūriki with vast chakra and Kurama sealed inside him, far beyond an ordinary human."
+  ]
+ },
  "anime:Piccolo": {
   "aquatic": [
    "no",
@@ -8951,6 +10639,302 @@ const notes={
    "A Namekian alien with ki, regeneration and giant form, nothing like an ordinary human."
   ]
  },
+ "anime:Roronoa Zoro": {
+  "flight": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; Zoro runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is swordsmanship and Haki, the series' fighting spirit; he has no Devil Fruit and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; Zoro neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; none of it lets Zoro breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; Zoro brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks straight into fights and is famous for getting lost; none of his battles turn on sneaking or hiding."
+  ],
+  "teleport": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; Zoro has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Zoro fights with Three Sword Style, flying slashes and Haki; Zoro has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Zoro is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Zoro is a man in every depiction: the Straw Hats' swordsman and Luffy's first crewmate."
+  ],
+  "red": [
+   "no",
+   "Green hair, a green haramaki sash and a dark green kimono after the timeskip; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Zoro is 21 after the timeskip, an adult swordsman (One Piece Wiki: Roronoa Zoro)."
+  ],
+  "mortal": [
+   "no",
+   "A Haki user with superhuman strength who cuts steel and buildings, beyond an ordinary human."
+  ]
+ },
+ "anime:Ryomen Sukuna": {
+  "flight": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "psychic": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; none of it lets Sukuna breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and fights openly from Shibuya to Shinjuku; none of his fights turn on hiding or sneaking in."
+  ],
+  "teleport": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Sukuna is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Sukuna is a man in every depiction: the King of Curses, a Heian-era sorcerer who returns through his twenty fingers."
+  ],
+  "red": [
+   "no",
+   "Pink hair and black markings in Yuji's body, black hair and white robes in Megumi's; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "A sorcerer more than a thousand years old; Megumi's teenage body is only his vessel, and the identity is the ancient King of Curses."
+  ],
+  "mortal": [
+   "no",
+   "The King of Curses wields cursed energy and a domain expansion, far beyond any ordinary human."
+  ]
+ },
+ "anime:Ryomen Sukuna|Heian-era True Form": {
+  "flight": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "psychic": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; none of it lets Sukuna breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and fights openly from Shibuya to Shinjuku; none of his fights turn on hiding or sneaking in."
+  ],
+  "teleport": [
+   "no",
+   "Sukuna fights with the Dismantle and Cleave cutting techniques, his Malevolent Shrine domain and Fuga; Sukuna has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Sukuna is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Sukuna is a man in every depiction: the King of Curses, a Heian-era sorcerer who returns through his twenty fingers."
+  ],
+  "red": [
+   "no",
+   "Pink hair and black markings in Yuji's body, black hair and white robes in Megumi's; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "The true form is the adult body of the Heian-era sorcerer himself, more than a thousand years old."
+  ],
+  "mortal": [
+   "no",
+   "The King of Curses wields cursed energy and a domain expansion, far beyond any ordinary human."
+  ]
+ },
+ "anime:Sailor Moon (Usagi Tsukino)": {
+  "flight": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon runs, leaps and fights on the ground and never flies under her own power."
+  ],
+  "psychic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of it lets Sailor Moon breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Her brooch, tiara, wands and Luna Pen are magic items from the Moon Kingdom, not machines; she brings no technology into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Sailor Moon is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "mortal": [
+   "no",
+   "A Sailor Guardian with the Silver Crystal, far beyond an ordinary girl."
+  ]
+ },
+ "anime:Sailor Moon (Usagi Tsukino)|Eternal Sailor Moon": {
+  "psychic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of it lets Sailor Moon breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Her brooch, tiara, wands and Luna Pen are magic items from the Moon Kingdom, not machines; she brings no technology into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Sailor Moon is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "mortal": [
+   "no",
+   "A Sailor Guardian with the Silver Crystal, far beyond an ordinary girl."
+  ]
+ },
+ "anime:Sailor Moon (Usagi Tsukino)|Super Sailor Moon": {
+  "flight": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon runs, leaps and fights on the ground and never flies under her own power."
+  ],
+  "psychic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of it lets Sailor Moon breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; none of her attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Her brooch, tiara, wands and Luna Pen are magic items from the Moon Kingdom, not machines; she brings no technology into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Sailor Moon fights with the Moon Tiara, moon wands and the power of the Silver Crystal; Sailor Moon has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Sailor Moon is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "mortal": [
+   "no",
+   "A Sailor Guardian with the Silver Crystal, far beyond an ordinary girl."
+  ]
+ },
  "anime:Saitama": {
   "flight": [
    "no",
@@ -9015,6 +10999,102 @@ const notes={
   "mortal": [
    "no",
    "His strength exceeds any normal human; he punches through planets' skies."
+  ]
+ },
+ "anime:Sasuke Uchiha": {
+  "flight": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; Sasuke runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, the same ruling as Tobi."
+  ],
+  "aquatic": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; none of it lets Sasuke breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; Sasuke brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into his duels with Itachi, Danzō and Naruto openly; none of his signature fights turn on sneaking."
+  ],
+  "healing": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; Sasuke has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Sasuke is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Sasuke is a man in every depiction: Naruto's rival, the last loyal Uchiha and Konoha's wandering protector."
+  ],
+  "red": [
+   "no",
+   "Dark hair and dark or white clothing with a purple rope belt and a cloak in later years; red shows only in his Sharingan eye."
+  ],
+  "kids": [
+   "no",
+   "The roster Sasuke is the adult of the Fourth War's end and Boruto, Sarada's father."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan and Rinnegan ninja with Indra's chakra, far beyond an ordinary human."
+  ]
+ },
+ "anime:Sasuke Uchiha|Perfect Susanoo": {
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, the same ruling as Tobi."
+  ],
+  "aquatic": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; none of it lets Sasuke breathe under water or fight better in the sea."
+  ],
+  "ice": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "tech": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; Sasuke brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into his duels with Itachi, Danzō and Naruto openly; none of his signature fights turn on sneaking."
+  ],
+  "healing": [
+   "no",
+   "Sasuke fights with the Kusanagi sword, lightning and fire ninjutsu and his Sharingan and Rinnegan; Sasuke has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The giant is a chakra avatar around him; Sasuke himself stays human-sized inside it."
+  ],
+  "women": [
+   "no",
+   "Sasuke is a man in every depiction: Naruto's rival, the last loyal Uchiha and Konoha's wandering protector."
+  ],
+  "red": [
+   "no",
+   "A purple chakra warrior around a dark-clad man; purple leads the look."
+  ],
+  "kids": [
+   "no",
+   "The roster Sasuke is the adult of the Fourth War's end and Boruto, Sarada's father."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan and Rinnegan ninja with Indra's chakra, far beyond an ordinary human."
   ]
  },
  "anime:Satoru Gojo": {
@@ -9115,6 +11195,342 @@ const notes={
   "mortal": [
    "no",
    "A magical wish-granting dragon who only exists while summoned, not a human being at all."
+  ]
+ },
+ "anime:Spike Spiegel": {
+  "magic": [
+   "no",
+   "An ordinary man with a gun and martial arts; nothing in his story involves spells or magic."
+  ],
+  "psychic": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; Spike neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; none of it lets Spike breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "His edge is a pistol and his martial art; the Swordfish II counts as piloting, and he carries no gadgets or devices into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into syndicate buildings through the front door; none of his cited fights turn on sneaking in."
+  ],
+  "teleport": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; Spike has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Spike fights with his Jericho 941 pistol, Jeet Kune Do and his Swordfish II; Spike has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Spike is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Spike is a man in every depiction: a bounty hunter on the spaceship Bebop and a former Red Dragon syndicate hitman."
+  ],
+  "red": [
+   "no",
+   "A blue suit over a yellow shirt with green hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "An adult bounty hunter, 27 years old (Cowboy Bebop Wiki: Spike Spiegel)."
+  ]
+ },
+ "anime:Sōsuke Aizen": {
+  "aquatic": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of it lets Aizen breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; Aizen brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; Aizen has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; Aizen has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Aizen is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Aizen is a man in every depiction: the former captain of the Fifth Division who betrayed Soul Society."
+  ],
+  "red": [
+   "no",
+   "Brown hair, a white captain's haori and later the white Hueco Mundo coat; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "An adult former captain who has led the Fifth Division for decades (Bleach Wiki: Sōsuke Aizen)."
+  ],
+  "mortal": [
+   "no",
+   "A Soul Reaper captain with Kidō and a hypnosis zanpakutō, far beyond any human."
+  ]
+ },
+ "anime:Sōsuke Aizen|Hōgyoku Fusion": {
+  "aquatic": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of it lets Aizen breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; Aizen brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "In this form he stands in the open over Fake Karakura Town and fights Ichigo head-on; the century of hiding is over."
+  ],
+  "teleport": [
+   "no",
+   "Aizen fights with Kyōka Suigetsu's illusions, master-level swordsmanship and incantation-free Kidō; Aizen has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Aizen is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Aizen is a man in every depiction: the former captain of the Fifth Division who betrayed Soul Society."
+  ],
+  "red": [
+   "no",
+   "Brown hair, a white captain's haori and later the white Hueco Mundo coat; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "An adult former captain who has led the Fifth Division for decades (Bleach Wiki: Sōsuke Aizen)."
+  ],
+  "mortal": [
+   "no",
+   "A Soul Reaper captain with Kidō and a hypnosis zanpakutō, far beyond any human."
+  ]
+ },
+ "anime:Tanjiro Kamado": {
+  "flight": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Total Concentration Breathing, a trained swordsman's breathing technique; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; none of it lets Tanjiro breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Hinokami Kagura is drawn as a trail of flame around his sword, but it is a breathing-style sword form rather than fire he creates or throws."
+  ],
+  "ice": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into each fight in his checkered haori and charges demons head-on; none of his battles turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tanjiro is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Tanjiro is a man in every depiction: a charcoal seller's son who joined the Demon Slayer Corps to cure his sister Nezuko."
+  ],
+  "red": [
+   "no",
+   "His look is a green-and-black checkered haori over the corps uniform; green leads it, with only a red-tinged scar and hair."
+  ],
+  "mortal": [
+   "no",
+   "Total Concentration Breathing lets him run, leap and cut demon necks well beyond ordinary human limits."
+  ]
+ },
+ "anime:Tanjiro Kamado|Demon Slayer Mark": {
+  "flight": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro runs, leaps and fights on the ground and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "His power is Total Concentration Breathing, a trained swordsman's breathing technique; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; none of it lets Tanjiro breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Hinokami Kagura is drawn as a trail of flame around his sword, but it is a breathing-style sword form rather than fire he creates or throws."
+  ],
+  "ice": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He walks into each fight in his checkered haori and charges demons head-on; none of his battles turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Tanjiro fights with a nichirin sword, Water Breathing and Hinokami Kagura; Tanjiro has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tanjiro is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Tanjiro is a man in every depiction: a charcoal seller's son who joined the Demon Slayer Corps to cure his sister Nezuko."
+  ],
+  "red": [
+   "no",
+   "His look is a green-and-black checkered haori over the corps uniform; green leads it, with only a red-tinged scar and hair."
+  ],
+  "mortal": [
+   "no",
+   "Total Concentration Breathing lets him run, leap and cut demon necks well beyond ordinary human limits."
+  ]
+ },
+ "anime:Tatsumaki": {
+  "magic": [
+   "no",
+   "She is an esper whose power is psychic, not spellcasting; she uses no spells, rituals or magic items."
+  ],
+  "aquatic": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; none of it lets Tatsumaki breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; none of her attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; Tatsumaki brings no gadgets, machines or devices of her own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A tiny hero who announces herself and floats above the battle in full view; none of her fights turn on hiding."
+  ],
+  "teleport": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; Tatsumaki has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Tatsumaki fights with telekinesis strong enough to lift and crush whole city blocks; Tatsumaki has no power to heal her own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tatsumaki is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "red": [
+   "no",
+   "Curly green hair and a fitted black dress with high slits; green hair leads her look."
+  ],
+  "kids": [
+   "no",
+   "An adult hero and Fubuki's older sister, often mistaken for a child because of her small size (One-Punch Man Wiki: Tatsumaki)."
+  ],
+  "mortal": [
+   "no",
+   "An esper with telekinesis on a city-wide scale, far beyond any ordinary human."
   ]
  },
  "anime:Tobi (Obito Uchiha)": {
