@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 246 |
-| Reviewed form decisions | 586 |
-| Forms with no reviewed decision (follow-up) | 54 |
+| Forms with at least one reviewed decision | 251 |
+| Reviewed form decisions | 596 |
+| Forms with no reviewed decision (follow-up) | 49 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -237,13 +237,18 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Alakazam → Mega Alakazam | psychic | — |
 | pokemon:Beedrill → Mega Beedrill | flight | — |
 | pokemon:Blastoise → Gigantamax Blastoise | giants | — |
+| pokemon:Blastoise → Mega Blastoise | aquatic | giants |
 | pokemon:Butterfree → Gigantamax Butterfree | giants, flight | — |
 | pokemon:Charizard → Gigantamax Charizard | fire, flight, giants | — |
 | pokemon:Charizard → Mega Charizard X | fire, flight | — |
 | pokemon:Charizard → Mega Charizard Y | fire, flight | — |
 | pokemon:Eevee → Gigantamax Eevee | giants | — |
 | pokemon:Exeggutor → Alolan Exeggutor | giants | — |
+| pokemon:Farfetch'd → Galarian Farfetch'd | flight | red |
 | pokemon:Gengar → Gigantamax Gengar | giants | — |
+| pokemon:Gengar → Mega Gengar | teleport | giants |
+| pokemon:Gyarados → Mega Gyarados | aquatic, giants | — |
+| pokemon:Kangaskhan → Mega Kangaskhan | fire | giants |
 | pokemon:Kingler → Gigantamax Kingler | giants, aquatic | — |
 | pokemon:Lapras → Gigantamax Lapras | giants, aquatic | — |
 | pokemon:Machamp → Gigantamax Machamp | giants | — |
@@ -281,7 +286,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
 | toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (54)
+## Forms with no reviewed decision (49)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -311,11 +316,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Tails | Super Tails |
 | games:Winston | Primal Rage Winston |
 | games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
-| pokemon:Blastoise | Mega Blastoise |
-| pokemon:Farfetch'd | Galarian Farfetch'd |
-| pokemon:Gengar | Mega Gengar |
-| pokemon:Gyarados | Mega Gyarados |
-| pokemon:Kangaskhan | Mega Kangaskhan |
 | starwars:Ahsoka Tano | Ahsoka the White |
 | starwars:Darth Vader | Vader of Mustafar (Fully Restored) |
 | starwars:Emperor Palpatine | Clone Emperor Palpatine; Sith Eternal Palpatine |

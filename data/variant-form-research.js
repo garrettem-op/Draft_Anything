@@ -83,6 +83,18 @@ yes('pokemon:Exeggutor','Alolan Exeggutor','giants','Alolan Exeggutor stands mor
 yes('pokemon:Alakazam','Mega Alakazam','psychic','Mega Alakazam retains potent psychic abilities.',poke+'alakazam');
 yes('pokemon:Slowbro','Mega Slowbro','psychic','Mega Slowbro remains Water/Psychic and possesses Psychic-type powers.',poke+'slowbro');
 yes('pokemon:Slowbro','Galarian Slowbro','psychic','Galarian Slowbro retains the Psychic type alongside Poison.',poke+'slowbro');
+// Catch-up batch 8 (2026-12-17): reviewed decisions for the five part-1 Pokémon forms that had none.
+const bulba=n=>'https://bulbapedia.bulbagarden.net/wiki/'+n+'_(Pok%C3%A9mon)';
+yes('pokemon:Blastoise','Mega Blastoise','aquatic','Mega Blastoise stays a Water-type turtle and fires water from the giant back cannon of its Mega Launcher ability (Pokémon X and Y, 2013).',bulba('Blastoise'));
+no('pokemon:Blastoise','Mega Blastoise','giants','Bulbapedia lists Mega Blastoise at 1.6 m (5 ft 3 in), the same as base Blastoise and well under the eight-foot giants bar.',bulba('Blastoise'));
+yes('pokemon:Farfetch\'d',"Galarian Farfetch'd",'flight',"Galarian Farfetch'd loses the Flying type but still flies on its wings, as shown in the anime episode 'Searching for Chivalry!' (Pokémon Journeys).",bulba('Farfetch%27d'));
+no('pokemon:Farfetch\'d',"Galarian Farfetch'd",'red',"Galarian Farfetch'd has dark brown plumage with a white brow and carries a green-and-white leek; its official artwork shows no red in the design.",bulba('Farfetch%27d'));
+yes('pokemon:Gengar','Mega Gengar','teleport','The Let\'s Go Pikachu and Eevee Pokédex says Mega Gengar can pass through other dimensions and appear anywhere; Pokémon Moon says it sinks into another dimension to wait.',bulba('Gengar'));
+no('pokemon:Gengar','Mega Gengar','giants','Bulbapedia lists Mega Gengar at 1.4 m (4 ft 7 in), far below the eight-foot giants bar.',bulba('Gengar'));
+yes('pokemon:Gyarados','Mega Gyarados','aquatic','Mega Gyarados is Water/Dark type and keeps the sea-serpent body of base Gyarados (Pokémon X and Y, 2013).',bulba('Gyarados'));
+yes('pokemon:Gyarados','Mega Gyarados','giants','Bulbapedia lists Mega Gyarados at 6.5 m (21 ft 4 in), far above the eight-foot giants bar.',bulba('Gyarados'));
+no('pokemon:Kangaskhan','Mega Kangaskhan','giants','Bulbapedia lists Mega Kangaskhan at 2.2 m (7 ft 3 in), the same as base Kangaskhan and just under the eight-foot giants bar.',bulba('Kangaskhan'));
+yes('pokemon:Kangaskhan','Mega Kangaskhan','fire','Mega Evolution keeps base Kangaskhan\'s learnset, which includes Flamethrower and Fire Blast by TM, so the move-based ruling (owner, 2026-11-09) that makes base Kangaskhan fire-eligible carries over.',bulba('Kangaskhan'));
 // Catch-up batch 9 (2026-12-17): reviewed decisions for the remaining Pokémon part 2 forms. Heights are Pokédex heights.
 no('pokemon:Meowth','Alolan Meowth','giants','Alolan Meowth is 1 ft 4 in (0.4 m) tall, the same small cat as the Kantonian form, far below the eight-foot bar.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Alolan_Meowth');
 no('pokemon:Meowth','Alolan Meowth','flight','Alolan Meowth is a wingless, four-legged Dark-type cat; it walks and pounces and has no means of flying or gliding.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Alolan_Meowth');

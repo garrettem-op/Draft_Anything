@@ -123,7 +123,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18208 -> 18093 on 2026-12-17: catch-up batch 2 reviewed 115 form decisions for 77 grandfathered MCU and DC Variant Surge forms.
  // 18093 -> 18081 on 2026-12-17: Pokémon catch-up batch 9 reviewed 12 form tags (Alolan/Galarian Meowth, Alolan Muk,
  // Partner Pikachu, Mega Venusaur): Partner Pikachu electric, aquatic and flight yes; nine giants/flight no.
- assert.equal(load().summary.needsReview,18081);
+ // 18081 -> 18071 on 2026-12-17: Pokémon catch-up part 1 reviewed 10 tags across Mega Blastoise, Galarian Farfetch'd, Mega Gengar,
+ // Mega Gyarados and Mega Kangaskhan (2 each).
+ assert.equal(load().summary.needsReview,18071);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
