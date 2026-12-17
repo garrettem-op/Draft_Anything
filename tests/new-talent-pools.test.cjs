@@ -284,3 +284,22 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
 });
+
+test('Dojo Masters is fully audited, live, and keeps untrained brawlers out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/martial-arts.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'martial-arts')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='martial-arts');
+    return {ok,missing:campaignAuditMissing('martial-arts'),live:campaignAuditLive('martial-arts'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','martial-arts')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' martial artists for a limit of '+r.limit);
+  for(const id of ['mcu:Shang-Chi','dc:Batman','toons:Po','games:Ryu','games:Chun-Li','actionmovies:John Wick'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Hulk','mcu:Luke Cage','toons:Shrek','games:Blanka','games:Mario'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
