@@ -212,6 +212,12 @@ no("games:Spawn","Angel Form (Armageddon)","women","Spawn is Al Simmons, a man, 
 no("games:Spawn","Angel Form (Armageddon)","red","The Angel Form replaces his red cape and chains with shining white wings, so red no longer marks his look (Spawn Wiki: Spawn).","https://spawn.fandom.com/wiki/Spawn");
 no("games:Spawn","Angel Form (Armageddon)","kids","He is an adult, a former Marine lieutenant colonel and CIA assassin when he died.","https://mortalkombat.fandom.com/wiki/Spawn");
 no("games:Spawn","Angel Form (Armageddon)","mortal","He is an undead soldier of Hell who returned five years after his death and survives wounds no ordinary human could.","https://tvtropes.org/pmwiki/pmwiki.php/Comicbook/Spawn");
+// Invincible pool form Emperor Mark (2026-12-17). Each line restates the matching entry in data/campaign-dispositions/invincible.cjs.
+yes("invincible:Invincible","Emperor Mark","flight","His powers arrive in #1 with Viltrumite flight; he flies to space, to Thraxa (#25) and through the Viltrumite War (#60-75).","https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)");
+no("invincible:Invincible","Emperor Mark","women","Invincible is a man, written as he and him throughout the comic and the Prime Video series.","https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)");
+no("invincible:Invincible","Emperor Mark","red","His costume is blue, yellow and black (Art Rosenbaum's design, #1; boots added #24), with no red in it.","https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)");
+no("invincible:Invincible","Emperor Mark","kids","As emperor in #144 Mark is an adult who has ruled for years, not a teenager.","https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)");
+no("invincible:Invincible","Emperor Mark","mortal","Invincible has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal.","https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)");
 // Marvel top-45 forms (2026-12-14). Each line restates the matching entry in data/campaign-dispositions/mcu-top45.cjs.
 yes("mcu:Venom","King in Black","flight","He flew Knull into the core of the Sun after his revival by the God of Light (King in Black #5, Marvel Database: Edward Brock).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
 yes("mcu:Venom","King in Black","psychic","As King in Black he senses and talks to symbiotes and their hosts through the hive mind and pilots them remotely (Marvel Database).","https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)");
