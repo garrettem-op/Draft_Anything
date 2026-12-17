@@ -563,6 +563,7 @@
       'leonidas': 'hair=dkbrown hg=helmetopen helm=bronze crest=dkbrown bare out=dkbrown cape=red back=cape face=beard prop=spear bulk=1.3',
     },
     games: {
+      'spawn': 'skin=#1c1c24 hg=mask helm=black face=mask mask=black out=black chest=white gloves=white cape=red back=cape boots=black prop=whip propCol=steel aura=dark bulk=1.25 h=1.1',
       'wario': 'hair=brown face=mustache hg=cap helm=yellow out=yellow legs=purple gloves=white boots=green bulk=1.35 h=0.9',
       'mario': 'hair=dkbrown hg=cap helm=red out=royal sleeves=red gloves=white boots=brown face=moustache bulk=1.15 h=0.85',
       'luigi': 'hair=dkbrown hg=cap helm=green out=royal sleeves=green gloves=white boots=brown face=moustache h=0.95',

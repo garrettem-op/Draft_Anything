@@ -5289,9 +5289,104 @@ const CHARACTER_ABILITY_RECORDS_BLACKORDER = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_SPAWN = {
+  "games:Spawn": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "His living cape lets him glide and fly; Wikipedia lists flight via the cape and Mortal Kombat 11 gives him the Air Leetha Glide.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "His powers are Hell's necroplasm granted by Malebolgia, used for blasts, hellfire, conjuring and resurrection; the Mortal Kombat Wiki says the Leetha suit grants magic.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "CBR lists manipulating the minds and souls of others among his necroplasm powers, beyond the suit's own link to his mind (judgement call).",
+      "source": "https://www.cbr.com/spawn-overpowered-90s-icon/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He summons Hellfire in Mortal Kombat 11 (Soul Shattering War Club, Raising Hell) and CBR notes he can breathe fire.",
+      "source": "https://mortalkombat.fandom.com/wiki/Spawn",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "The K7-Leetha suit shapeshifts for camouflage and blends him into his surroundings (CBR), and an amplified Hell Chain turns him invisible in Mortal Kombat 11.",
+      "source": "https://www.cbr.com/spawns-cape-powers/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Wikipedia lists teleportation, and in Mortal Kombat 11 he teleports behind his opponent for the Severed Spine brutality.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Demonic healing restores severe and internal wounds (CBR; Wikipedia), and he cured Terry Fitzgerald's cancer (TV Tropes).",
+      "source": "https://www.cbr.com/spawn-overpowered-90s-icon/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -6139,6 +6234,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Motaro": ["teleport", "self-teleport"],
     "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
+    "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],
@@ -6797,7 +6893,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'catalog.afi.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
+  'catalog.afi.com':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',

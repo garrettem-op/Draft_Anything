@@ -84,6 +84,8 @@
  "mcu:Ebony Maw": ["no", "He keeps one fixed body and never takes another shape."],
  "mcu:Proxima Midnight": ["no", "She keeps one fixed body and never takes another shape."],
  "mcu:Corvus Glaive": ["no", "He keeps one fixed body and never takes another shape."],
- "mcu:Cull Obsidian": ["no", "He keeps one fixed body and never takes another shape."]
+ "mcu:Cull Obsidian": ["no", "He keeps one fixed body and never takes another shape."],
+ "games:Spawn": ["yes", "Shapeshifting is among his necroplasm powers, and the K7-Leetha suit reshapes itself for camouflage (Wikipedia: Spawn; CBR).", "https://en.wikipedia.org/wiki/Spawn_(character)"],
+ "games:Spawn|Angel Form (Armageddon)": ["yes", "Shapeshifting is among his necroplasm powers, and the K7-Leetha suit reshapes itself for camouflage (Wikipedia: Spawn; CBR).", "https://en.wikipedia.org/wiki/Spawn_(character)"]
 };
 })(typeof window!=='undefined'?window:globalThis);

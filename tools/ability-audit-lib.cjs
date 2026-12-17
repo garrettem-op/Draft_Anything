@@ -19,7 +19,7 @@ const EXTRA_POOL_FILES = { actionmovies: 'data/pools-action-movies.js' };
 const POWER_TAGS = ['flight', 'magic', 'psychic', 'aquatic', 'fire', 'ice', 'electric',
   'tech', 'stealth', 'teleport', 'healing', 'giants'];
 // Same order as the <script> tags in index.html.
-const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/mcu-top45-profiles.js', 'data/mcu-black-order-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/toons-top45-profiles.js', 'data/games-profiles.js', 'data/mixed-top45-profiles.js', 'data/starwars-profiles.js',
+const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/mcu-top45-profiles.js', 'data/mcu-black-order-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/toons-top45-profiles.js', 'data/games-profiles.js', 'data/mixed-top45-profiles.js', 'data/games-spawn-profiles.js', 'data/starwars-profiles.js',
   'data/new-pool-core.js', 'data/pools-dc.js', 'data/pools-middle-earth.js', 'data/pools-harry-potter.js', 'data/pools-anime.js',
   'data/new-pool-traits.js', 'data/new-pool-powers.js',
   'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js', 'data/pool-lore-anime.js',

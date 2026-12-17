@@ -84,6 +84,8 @@
  "mcu:Ebony Maw": ["no", "He is a humanoid alien, not an animal."],
  "mcu:Proxima Midnight": ["no", "She is a humanoid alien, not an animal."],
  "mcu:Corvus Glaive": ["no", "He is a humanoid alien, not an animal."],
- "mcu:Cull Obsidian": ["no", "He is a humanoid alien, not an animal."]
+ "mcu:Cull Obsidian": ["no", "He is a humanoid alien, not an animal."],
+ "games:Spawn": ["no", "He can speak with animals he draws power from, but is a man in a Hellspawn body, not an animal."],
+ "games:Spawn|Angel Form (Armageddon)": ["no", "He can speak with animals he draws power from, but is a man in a Hellspawn body, not an animal."]
 };
 })(typeof window!=='undefined'?window:globalThis);
