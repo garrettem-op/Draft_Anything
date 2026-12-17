@@ -1,21 +1,21 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "d974a20e152244be471d3f0aec9dccce00ffbdee0f722a7390c24b2ccf9689fd",
- "grants": 1599,
+ "indexDigest": "bdd8d90c6368d9b54cf2a500112defed2a0e3cab1d23b031d655bc418d03701a",
+ "grants": 1627,
  "totals": {
-  "owner-ruling": 24,
+  "owner-ruling": 25,
   "corroborated": 10,
-  "credible": 1176,
+  "credible": 1211,
   "needs-review": 126,
   "investigate": 0,
-  "unsourced": 263
+  "unsourced": 255
  },
  "checkedBy": {
-  "owner": 24,
-  "review": 363,
-  "automated": 949,
-  "none": 263
+  "owner": 25,
+  "review": 348,
+  "automated": 999,
+  "none": 255
  },
  "byPool": {
   "nba": {
@@ -53,10 +53,10 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 178,
+   "credible": 216,
    "needs-review": 27,
    "investigate": 0,
-   "unsourced": 25
+   "unsourced": 17
   },
   "pokemon": {
    "owner-ruling": 0,
@@ -115,9 +115,9 @@
    "unsourced": 0
   },
   "actionmovies": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 13,
+   "credible": 63,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -127,23 +127,23 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 178,
+   "credible": 177,
    "needs-review": 38,
    "investigate": 0,
-   "unsourced": 76
+   "unsourced": 73
   },
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 160,
+   "credible": 168,
    "needs-review": 8,
    "investigate": 0,
-   "unsourced": 15
+   "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 112,
+   "credible": 111,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -159,15 +159,15 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 89,
+   "credible": 97,
    "needs-review": 5,
    "investigate": 0,
-   "unsourced": 17
+   "unsourced": 15
   },
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 72,
+   "credible": 76,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 82,
+   "credible": 84,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -183,21 +183,21 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 86,
+   "credible": 90,
    "needs-review": 16,
    "investigate": 0,
-   "unsourced": 33
+   "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 102,
+   "credible": 117,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
-   "owner-ruling": 5,
+   "owner-ruling": 6,
    "corroborated": 0,
    "credible": 124,
    "needs-review": 9,
@@ -207,7 +207,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 83,
+   "credible": 81,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -215,41 +215,41 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 59,
+   "credible": 62,
    "needs-review": 2,
    "investigate": 0,
-   "unsourced": 8
+   "unsourced": 7
   }
  },
  "communityOnly": {
-  "owner-ruling": 23,
+  "owner-ruling": 24,
   "corroborated": 0,
-  "credible": 900,
+  "credible": 925,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 261,
-  "community\t*.fandom.com": 664,
+  "community\ten.wikipedia.org": 309,
+  "community\t*.fandom.com": 625,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
   "official\tprimagames.com": 2,
-  "community\ten.uesp.net": 2,
+  "community\ten.uesp.net": 4,
   "dialogue\timsdb.com": 1,
-  "dialogue\tsellingyourscreenplay.com": 1,
-  "game-data\tpokemondb.net": 223,
-  "community\tzeldawiki.wiki": 11,
+  "dialogue\tsellingyourscreenplay.com": 2,
+  "game-data\tpokemondb.net": 224,
+  "community\tzeldawiki.wiki": 12,
   "official\td23.com": 7,
   "official\tpixar.com": 1,
   "editorial\tsyfy.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 6,
+  "community\ttvtropes.org": 7,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
@@ -257,12 +257,16 @@
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
   "community\thalopedia.org": 3,
-  "community\twarcraft.wiki.gg": 2,
-  "community\tmariowiki.com": 15,
+  "community\twarcraft.wiki.gg": 3,
+  "community\tmariowiki.com": 19,
+  "community\tzeldadungeon.net": 3,
   "community\ttheportalwiki.com": 3,
+  "community\tmasseffect3.wiki.fextralife.com": 2,
   "community\tbkbrent.com": 1,
-  "community\tdoomwiki.org": 1,
+  "community\tdoomwiki.org": 2,
   "community\tstrategywiki.org": 9,
+  "editorial\tgiantbomb.com": 1,
+  "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
   "community\tssbwiki.com": 4,
   "community\tthewitcher3.wiki.fextralife.com": 2,
@@ -272,7 +276,7 @@
   "community\twikibound.info": 2,
   "community\traymanpc.com": 1,
   "community\tkhwiki.com": 1,
-  "game-data\tbulbapedia.bulbagarden.net": 1,
+  "game-data\tbulbapedia.bulbagarden.net": 2,
   "community\tstarwars.archivum.wiki": 1,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
@@ -296,7 +300,9 @@
   "community\tuncannyxmen.net": 4,
   "editorial\tgamesradar.com": 2,
   "community\tcomicbookrealm.com": 1,
-  "editorial\tcbr.com": 3
+  "editorial\tcbr.com": 3,
+  "community\tmasseffect2.wiki.fextralife.com": 1,
+  "editorial\tfilmsite.org": 6
  },
  "conditions": [
   {
@@ -7016,14 +7022,40 @@
    "id": "games:Bowser",
    "pool": "games",
    "character": "Bowser",
-   "tag": "fire",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Breathes fire at Mario across the Super Mario series"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bowser_(character)"
+  },
+  {
+   "id": "games:Bowser",
+   "pool": "games",
+   "character": "Bowser",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
+  },
+  {
+   "id": "games:Bowser",
+   "pool": "games",
+   "character": "Bowser",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
   },
   {
    "id": "games:Bowser",
@@ -7043,13 +7075,13 @@
    "pool": "games",
    "character": "Bowser",
    "tag": "giants",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 1,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Towers over Mario; grows giant in many games"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
   },
   {
    "id": "games:Yoshi",
@@ -7101,13 +7133,13 @@
    "pool": "games",
    "character": "Diddy Kong",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Agile jetpack sidekick"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mariowiki.com/Rocketbarrel_Boost"
   },
   {
    "id": "games:Link",
@@ -7474,26 +7506,26 @@
    "pool": "games",
    "character": "Charizard",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Winged Fire/Flying Pokémon"
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)"
   },
   {
    "id": "games:Charizard",
    "pool": "games",
    "character": "Charizard",
    "tag": "fire",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Breathes fire (Flamethrower)"
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/charizard"
   },
   {
    "id": "games:Mewtwo",
@@ -7578,13 +7610,26 @@
    "pool": "games",
    "character": "Falco Lombardi",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Cocky ace pilot"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Fox_64"
+  },
+  {
+   "id": "games:Falco Lombardi",
+   "pool": "games",
+   "character": "Falco Lombardi",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Fox_64"
   },
   {
    "id": "games:Ness",
@@ -7808,6 +7853,19 @@
    "id": "games:Arbiter",
    "pool": "games",
    "character": "Arbiter",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Arbiter_(Halo)"
+  },
+  {
+   "id": "games:Arbiter",
+   "pool": "games",
+   "character": "Arbiter",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -7913,12 +7971,77 @@
    "source": "https://godofwar.fandom.com/wiki/Atreus"
   },
   {
+   "id": "games:Joel Miller",
+   "pool": "games",
+   "character": "Joel Miller",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)"
+  },
+  {
+   "id": "games:Ellie",
+   "pool": "games",
+   "character": "Ellie",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLastOfUs2"
+  },
+  {
    "id": "games:Aloy",
    "pool": "games",
    "character": "Aloy",
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -7983,14 +8106,40 @@
    "id": "games:Clank",
    "pool": "games",
    "character": "Clank",
-   "tag": "tech",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Tiny robot partner"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Heli-Pack"
+  },
+  {
+   "id": "games:Clank",
+   "pool": "games",
+   "character": "Clank",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Warbot_(Drek_Industries)"
+  },
+  {
+   "id": "games:Clank",
+   "pool": "games",
+   "character": "Clank",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Alonzo_Drek"
   },
   {
    "id": "games:Sly Cooper",
@@ -8005,6 +8154,19 @@
     "community"
    ],
    "source": "https://slycooper.fandom.com/wiki/Sly_Cooper"
+  },
+  {
+   "id": "games:Crash Bandicoot",
+   "pool": "games",
+   "character": "Crash Bandicoot",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped"
   },
   {
    "id": "games:Dr. Neo Cortex",
@@ -8169,6 +8331,19 @@
    "id": "games:Ezio Auditore",
    "pool": "games",
    "character": "Ezio Auditore",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinscreedwiki.accesstheanimus.com/wiki/Ezio"
+  },
+  {
+   "id": "games:Ezio Auditore",
+   "pool": "games",
+   "character": "Ezio Auditore",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -8286,6 +8461,19 @@
    "id": "games:Dovahkiin",
    "pool": "games",
    "character": "Dovahkiin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Dragonborn_(Skyrim)"
+  },
+  {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
@@ -8335,6 +8523,32 @@
    "source": "https://strategywiki.org/wiki/The_Elder_Scrolls_V:_Skyrim/Shouts"
   },
   {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.uesp.net/wiki/Skyrim:Sneak"
+  },
+  {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.uesp.net/wiki/Skyrim:Restoration"
+  },
+  {
    "id": "games:Alduin",
    "pool": "games",
    "character": "Alduin",
@@ -8346,6 +8560,19 @@
     "official"
    ],
    "source": "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/main-quest-act-ii/alduins-bane"
+  },
+  {
+   "id": "games:Alduin",
+   "pool": "games",
+   "character": "Alduin",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Alduin"
   },
   {
    "id": "games:Alduin",
@@ -8374,6 +8601,19 @@
    "source": "https://en.uesp.net/wiki/Skyrim:Alduin"
   },
   {
+   "id": "games:Alduin",
+   "pool": "games",
+   "character": "Alduin",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Alduin_(Skyrim)"
+  },
+  {
    "id": "games:Commander Shepard",
    "pool": "games",
    "character": "Commander Shepard",
@@ -8390,6 +8630,19 @@
    "id": "games:Commander Shepard",
    "pool": "games",
    "character": "Commander Shepard",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect3.wiki.fextralife.com/Classes"
+  },
+  {
+   "id": "games:Commander Shepard",
+   "pool": "games",
+   "character": "Commander Shepard",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -8398,6 +8651,32 @@
     "community"
    ],
    "source": "https://masseffect.fandom.com/wiki/Commander_Shepard"
+  },
+  {
+   "id": "games:Commander Shepard",
+   "pool": "games",
+   "character": "Commander Shepard",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect3.wiki.fextralife.com/Classes"
+  },
+  {
+   "id": "games:Garrus Vakarian",
+   "pool": "games",
+   "character": "Garrus Vakarian",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian"
   },
   {
    "id": "games:GLaDOS",
@@ -8468,6 +8747,19 @@
    "id": "games:Doomguy",
    "pool": "games",
    "character": "Doomguy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://doomwiki.org/wiki/Flame_Belch"
+  },
+  {
+   "id": "games:Doomguy",
+   "pool": "games",
+   "character": "Doomguy",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -8491,6 +8783,19 @@
    "source": "https://strategywiki.org/wiki/Duke_Nukem_3D/Items",
    "gate": "candidate",
    "gateNote": "Requires Jetpack item"
+  },
+  {
+   "id": "games:Duke Nukem",
+   "pool": "games",
+   "character": "Duke Nukem",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://giantbomb.com/wiki/Games/Duke_Nukem_3D"
   },
   {
    "id": "games:Mega Man",
@@ -8980,6 +9285,19 @@
    "source": "https://chrono.fandom.com/wiki/Crono"
   },
   {
+   "id": "games:Chrono",
+   "pool": "games",
+   "character": "Chrono",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://squareenix.fandom.com/wiki/Crono"
+  },
+  {
    "id": "games:Dante",
    "pool": "games",
    "character": "Dante",
@@ -9093,6 +9411,58 @@
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldawiki.wiki/wiki/Calamity_Ganon"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -9287,6 +9657,19 @@
    "source": "https://wowpedia.fandom.com/wiki/Illidan_Stormrage"
   },
   {
+   "id": "games:Illidan Stormrage",
+   "pool": "games",
+   "character": "Illidan Stormrage",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://warcraft.wiki.gg/wiki/Demon_Hunter"
+  },
+  {
    "id": "games:Arthas Menethil",
    "pool": "games",
    "character": "Arthas Menethil",
@@ -9435,14 +9818,27 @@
    "id": "games:Bayonetta",
    "pool": "games",
    "character": "Bayonetta",
-   "tag": "magic",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Umbra Witch"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)"
+  },
+  {
+   "id": "games:Bayonetta",
+   "pool": "games",
+   "character": "Bayonetta",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)"
   },
   {
    "id": "games:Ken Masters",
@@ -21543,693 +21939,667 @@
    "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
   },
   {
-   "id": "invincible:Invincible",
-   "pool": "invincible",
-   "character": "Invincible",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)"
-  },
-  {
-   "id": "invincible:Omni-Man",
-   "pool": "invincible",
-   "character": "Omni-Man",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Nolan_Grayson"
-  },
-  {
-   "id": "invincible:Thragg",
-   "pool": "invincible",
-   "character": "Thragg",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Thragg"
-  },
-  {
-   "id": "invincible:Conquest",
-   "pool": "invincible",
-   "character": "Conquest",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Conquest"
-  },
-  {
-   "id": "invincible:Anissa",
-   "pool": "invincible",
-   "character": "Anissa",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Anissa"
-  },
-  {
-   "id": "invincible:Thaedus",
-   "pool": "invincible",
-   "character": "Thaedus",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Thaedus"
-  },
-  {
-   "id": "invincible:Kregg",
-   "pool": "invincible",
-   "character": "Kregg",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Kregg"
-  },
-  {
-   "id": "invincible:Kid Omni-Man",
-   "pool": "invincible",
-   "character": "Kid Omni-Man",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Oliver_Grayson_II"
-  },
-  {
-   "id": "invincible:Atom Eve",
-   "pool": "invincible",
-   "character": "Atom Eve",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
-  },
-  {
-   "id": "invincible:Atom Eve",
-   "pool": "invincible",
-   "character": "Atom Eve",
-   "tag": "psychic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
-  },
-  {
-   "id": "invincible:Atom Eve",
-   "pool": "invincible",
-   "character": "Atom Eve",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins"
-  },
-  {
-   "id": "invincible:Allen the Alien",
-   "pool": "invincible",
-   "character": "Allen the Alien",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
-  },
-  {
-   "id": "invincible:Allen the Alien",
-   "pool": "invincible",
-   "character": "Allen the Alien",
-   "tag": "psychic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
-  },
-  {
-   "id": "invincible:Allen the Alien",
-   "pool": "invincible",
-   "character": "Allen the Alien",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Allen_the_Alien"
-  },
-  {
-   "id": "invincible:Battle Beast",
-   "pool": "invincible",
-   "character": "Battle Beast",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Thokk"
-  },
-  {
-   "id": "invincible:The Immortal",
-   "pool": "invincible",
-   "character": "The Immortal",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/The_Immortal"
-  },
-  {
-   "id": "invincible:The Immortal",
-   "pool": "invincible",
-   "character": "The Immortal",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/The_Immortal"
-  },
-  {
-   "id": "invincible:Robot",
-   "pool": "invincible",
-   "character": "Robot",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Rudolph_Conners"
-  },
-  {
-   "id": "invincible:Rex Splode",
-   "pool": "invincible",
-   "character": "Rex Splode",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan"
-  },
-  {
-   "id": "invincible:Rex Splode",
-   "pool": "invincible",
-   "character": "Rex Splode",
-   "tag": "stealth",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Rex_Sloan"
-  },
-  {
-   "id": "invincible:Dupli-Kate",
-   "pool": "invincible",
-   "character": "Dupli-Kate",
-   "tag": "magic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Kate_Cha"
-  },
-  {
-   "id": "invincible:Dupli-Kate",
-   "pool": "invincible",
-   "character": "Dupli-Kate",
-   "tag": "psychic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Kate_Cha"
-  },
-  {
-   "id": "invincible:Monster Girl",
-   "pool": "invincible",
-   "character": "Monster Girl",
-   "tag": "magic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Amanda"
-  },
-  {
-   "id": "invincible:Monster Girl",
-   "pool": "invincible",
-   "character": "Monster Girl",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Amanda"
-  },
-  {
-   "id": "invincible:Monster Girl",
-   "pool": "invincible",
-   "character": "Monster Girl",
+   "id": "actionmovies:Xerxes",
+   "pool": "actionmovies",
+   "character": "Xerxes",
    "tag": "giants",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Amanda"
+   "source": "https://en.wikipedia.org/wiki/300_(film)"
   },
   {
-   "id": "invincible:Shrinking Ray",
-   "pool": "invincible",
-   "character": "Shrinking Ray",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray"
-  },
-  {
-   "id": "invincible:Shrinking Ray",
-   "pool": "invincible",
-   "character": "Shrinking Ray",
+   "id": "actionmovies:Conan",
+   "pool": "actionmovies",
+   "character": "Conan",
    "tag": "stealth",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Shrinking_Ray"
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
   },
   {
-   "id": "invincible:Black Samson",
-   "pool": "invincible",
-   "character": "Black Samson",
-   "tag": "healing",
+   "id": "actionmovies:Thulsa Doom",
+   "pool": "actionmovies",
+   "character": "Thulsa Doom",
+   "tag": "magic",
    "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Markus_Grimshaw"
-  },
-  {
-   "id": "invincible:Bulletproof",
-   "pool": "invincible",
-   "character": "Bulletproof",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 2,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph"
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
   },
   {
-   "id": "invincible:Bulletproof",
-   "pool": "invincible",
-   "character": "Bulletproof",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Zandale_Randolph"
-  },
-  {
-   "id": "invincible:Darkwing",
-   "pool": "invincible",
-   "character": "Darkwing",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Darkwing"
-  },
-  {
-   "id": "invincible:Darkwing",
-   "pool": "invincible",
-   "character": "Darkwing",
-   "tag": "stealth",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Darkwing"
-  },
-  {
-   "id": "invincible:War Woman",
-   "pool": "invincible",
-   "character": "War Woman",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/War_Woman"
-  },
-  {
-   "id": "invincible:Cecil Stedman",
-   "pool": "invincible",
-   "character": "Cecil Stedman",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman"
-  },
-  {
-   "id": "invincible:Cecil Stedman",
-   "pool": "invincible",
-   "character": "Cecil Stedman",
-   "tag": "teleport",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Cecil_Stedman"
-  },
-  {
-   "id": "invincible:Angstrom Levy",
-   "pool": "invincible",
-   "character": "Angstrom Levy",
-   "tag": "teleport",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Angstrom_Levy"
-  },
-  {
-   "id": "invincible:Dinosaurus",
-   "pool": "invincible",
-   "character": "Dinosaurus",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
-  },
-  {
-   "id": "invincible:Dinosaurus",
-   "pool": "invincible",
-   "character": "Dinosaurus",
-   "tag": "teleport",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
-  },
-  {
-   "id": "invincible:Dinosaurus",
-   "pool": "invincible",
-   "character": "Dinosaurus",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
-  },
-  {
-   "id": "invincible:Dinosaurus",
-   "pool": "invincible",
-   "character": "Dinosaurus",
-   "tag": "giants",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/David_Anders"
-  },
-  {
-   "id": "invincible:Powerplex",
-   "pool": "invincible",
-   "character": "Powerplex",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
-  },
-  {
-   "id": "invincible:Powerplex",
-   "pool": "invincible",
-   "character": "Powerplex",
-   "tag": "electric",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
-  },
-  {
-   "id": "invincible:Powerplex",
-   "pool": "invincible",
-   "character": "Powerplex",
-   "tag": "tech",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Scott_Duvall"
-  },
-  {
-   "id": "invincible:Aquarus",
-   "pool": "invincible",
-   "character": "Aquarus",
-   "tag": "aquatic",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Aquarus"
-  },
-  {
-   "id": "invincible:Martian Man",
-   "pool": "invincible",
-   "character": "Martian Man",
-   "tag": "flight",
-   "status": "credible",
-   "checkedBy": "review",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
-  },
-  {
-   "id": "invincible:Martian Man",
-   "pool": "invincible",
-   "character": "Martian Man",
+   "id": "actionmovies:Thulsa Doom",
+   "pool": "actionmovies",
+   "character": "Thulsa Doom",
    "tag": "psychic",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
   },
   {
-   "id": "invincible:Martian Man",
-   "pool": "invincible",
-   "character": "Martian Man",
+   "id": "actionmovies:Valeria",
+   "pool": "actionmovies",
+   "character": "Valeria",
    "tag": "stealth",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
   },
   {
-   "id": "invincible:Martian Man",
-   "pool": "invincible",
-   "character": "Martian Man",
+   "id": "actionmovies:Subotai",
+   "pool": "actionmovies",
+   "character": "Subotai",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+  },
+  {
+   "id": "actionmovies:Aslan",
+   "pool": "actionmovies",
+   "character": "Aslan",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:Aslan",
+   "pool": "actionmovies",
+   "character": "Aslan",
    "tag": "healing",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Martian_Man"
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
   },
   {
-   "id": "invincible:Green Ghost",
-   "pool": "invincible",
-   "character": "Green Ghost",
-   "tag": "flight",
+   "id": "actionmovies:White Witch (Jadis)",
+   "pool": "actionmovies",
+   "character": "White Witch (Jadis)",
+   "tag": "magic",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 2,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Green_Ghost_II"
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
   },
   {
-   "id": "invincible:Darkwing II",
-   "pool": "invincible",
-   "character": "Darkwing II",
-   "tag": "tech",
+   "id": "actionmovies:White Witch (Jadis)",
+   "pool": "actionmovies",
+   "character": "White Witch (Jadis)",
+   "tag": "ice",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 2,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
   },
   {
-   "id": "invincible:Darkwing II",
-   "pool": "invincible",
-   "character": "Darkwing II",
+   "id": "actionmovies:Lucy Pevensie",
+   "pool": "actionmovies",
+   "character": "Lucy Pevensie",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:Lucy Pevensie",
+   "pool": "actionmovies",
+   "character": "Lucy Pevensie",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+  },
+  {
+   "id": "actionmovies:John Rambo",
+   "pool": "actionmovies",
+   "character": "John Rambo",
    "tag": "stealth",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+   "source": "https://en.wikipedia.org/wiki/First_Blood"
   },
   {
-   "id": "invincible:Darkwing II",
-   "pool": "invincible",
-   "character": "Darkwing II",
-   "tag": "teleport",
+   "id": "actionmovies:Dutch Schaefer",
+   "pool": "actionmovies",
+   "character": "Dutch Schaefer",
+   "tag": "stealth",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Darkwing_II"
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
   },
   {
-   "id": "invincible:Mauler Twins",
-   "pool": "invincible",
-   "character": "Mauler Twins",
+   "id": "actionmovies:Jungle Hunter Predator",
+   "pool": "actionmovies",
+   "character": "Jungle Hunter Predator",
    "tag": "tech",
    "status": "credible",
-   "checkedBy": "review",
+   "checkedBy": "automated",
    "priority": 2,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://imagecomics.fandom.com/wiki/Mauler"
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
+  },
+  {
+   "id": "actionmovies:Jungle Hunter Predator",
+   "pool": "actionmovies",
+   "character": "Jungle Hunter Predator",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Predator_(film)"
+  },
+  {
+   "id": "actionmovies:Ellen Ripley",
+   "pool": "actionmovies",
+   "character": "Ellen Ripley",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Ellen Ripley",
+   "pool": "actionmovies",
+   "character": "Ellen Ripley",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Xenomorph Queen",
+   "pool": "actionmovies",
+   "character": "Xenomorph Queen",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Bishop",
+   "pool": "actionmovies",
+   "character": "Bishop",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:Bishop",
+   "pool": "actionmovies",
+   "character": "Bishop",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aliens_(film)"
+  },
+  {
+   "id": "actionmovies:T-800 (Terminator 2)",
+   "pool": "actionmovies",
+   "character": "T-800 (Terminator 2)",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-terminator2.html"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+  },
+  {
+   "id": "actionmovies:T-1000",
+   "pool": "actionmovies",
+   "character": "T-1000",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-terminator2.html"
+  },
+  {
+   "id": "actionmovies:Hans Gruber",
+   "pool": "actionmovies",
+   "character": "Hans Gruber",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Die_Hard"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
+  },
+  {
+   "id": "actionmovies:Neo",
+   "pool": "actionmovies",
+   "character": "Neo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
+  },
+  {
+   "id": "actionmovies:Trinity",
+   "pool": "actionmovies",
+   "character": "Trinity",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trinity_(The_Matrix)"
+  },
+  {
+   "id": "actionmovies:Agent Smith",
+   "pool": "actionmovies",
+   "character": "Agent Smith",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Agent_Smith"
+  },
+  {
+   "id": "actionmovies:Agent Smith",
+   "pool": "actionmovies",
+   "character": "Agent Smith",
+   "tag": "teleport",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://matrix.fandom.com/wiki/Agent"
+  },
+  {
+   "id": "actionmovies:Yu Shu Lien",
+   "pool": "actionmovies",
+   "character": "Yu Shu Lien",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Li Mu Bai",
+   "pool": "actionmovies",
+   "character": "Li Mu Bai",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Jen Yu",
+   "pool": "actionmovies",
+   "character": "Jen Yu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://filmsite.org/crouchingtiger.html"
+  },
+  {
+   "id": "actionmovies:Jen Yu",
+   "pool": "actionmovies",
+   "character": "Jen Yu",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon"
+  },
+  {
+   "id": "actionmovies:Jade Fox",
+   "pool": "actionmovies",
+   "character": "Jade Fox",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon"
+  },
+  {
+   "id": "actionmovies:Lee",
+   "pool": "actionmovies",
+   "character": "Lee",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon"
+  },
+  {
+   "id": "actionmovies:Han",
+   "pool": "actionmovies",
+   "character": "Han",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Enter_the_Dragon"
+  },
+  {
+   "id": "actionmovies:Bryan Mills",
+   "pool": "actionmovies",
+   "character": "Bryan Mills",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taken_(film)"
+  },
+  {
+   "id": "actionmovies:Jason Bourne",
+   "pool": "actionmovies",
+   "character": "Jason Bourne",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "dialogue"
+   ],
+   "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80"
+  },
+  {
+   "id": "actionmovies:The Professor",
+   "pool": "actionmovies",
+   "character": "The Professor",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.filmsite.org/series-bourne.html"
+  },
+  {
+   "id": "actionmovies:Ethan Hunt",
+   "pool": "actionmovies",
+   "character": "Ethan Hunt",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:Ethan Hunt",
+   "pool": "actionmovies",
+   "character": "Ethan Hunt",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:August Walker",
+   "pool": "actionmovies",
+   "character": "August Walker",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout"
+  },
+  {
+   "id": "actionmovies:Evelyn Carnahan",
+   "pool": "actionmovies",
+   "character": "Evelyn Carnahan",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Imhotep",
+   "pool": "actionmovies",
+   "character": "Imhotep",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+  },
+  {
+   "id": "actionmovies:Jack Sparrow",
+   "pool": "actionmovies",
+   "character": "Jack Sparrow",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://pirates.fandom.com/wiki/Jack_Sparrow%27s_compass"
   },
   {
    "id": "actionmovies:Connor MacLeod",

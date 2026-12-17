@@ -41,6 +41,10 @@
         {
           "title": "Harry Potter novels and films",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -55,6 +59,10 @@
         {
           "url": "https://harry-potter-compendium.fandom.com/wiki/Pansy_Parkinson?oldid=6344",
           "supports": "Slytherin student and Inquisitorial Squad member."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pansy_Parkinson",
+          "supports": "Slytherin student, prefect, Inquisitorial Squad member."
         }
       ],
       "unknowns": [
@@ -69,7 +77,21 @@
       "earlierSummary": "Pansy Parkinson is a Slytherin student in Harry's year. The cited sources document no combat ability; she is known for urging the school to hand Harry over.",
       "mobility": [],
       "limitations": [],
-      "campaignTags": []
+      "campaignTags": [],
+      "feats": [
+        {
+          "claim": "Serves in Umbridge's Inquisitorial Squad and helps corner Harry and Dumbledore's Army.",
+          "citation": "Harry Potter and the Order of the Phoenix, ch. 28-35",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        },
+        {
+          "claim": "Calls on Slytherin to hand Harry over to Voldemort before the final battle.",
+          "citation": "Harry Potter and the Deathly Hallows, ch. 31 \"The Battle of Hogwarts\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        }
+      ]
     },
     {
       "id": "harrypotter:Parvati Patil",
@@ -308,6 +330,10 @@
         {
           "title": "Harry Potter novels and films",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -326,6 +352,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/List_of_supporting_Harry_Potter_characters",
           "supports": "Prefect and Head Boy who fights alongside his family in the Battle of Hogwarts."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Percy_Weasley",
+          "supports": "Percy: prefect, Head Boy, 12 O.W.L.s, Ministry employee, rejoins the family and duels Thicknesse at Hogwarts."
         }
       ],
       "campaignTags": [
@@ -345,7 +375,20 @@
       "earlierSummary": "Percy Weasley is a Ministry of Hogwarts alumnus and official who utilizes standard administrative magic and wand combat when pressed into battle.",
       "mobility": [],
       "limitations": [],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Returns to fight at Hogwarts and duels Minister Pius Thicknesse, who is under the Imperius Curse, joking that he is resigning.",
+          "citation": "Harry Potter and the Deathly Hallows, ch. 31 \"The Battle of Hogwarts\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 4
+        },
+        {
+          "claim": "Earns twelve O.W.L.s and is made Head Boy.",
+          "citation": "Harry Potter and the Chamber of Secrets and Harry Potter and the Goblet of Fire",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 4
+        }
+      ],
       "notableResults": []
     },
     {
@@ -387,6 +430,10 @@
         {
           "title": "Harry Potter novels and films",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -401,6 +448,10 @@
         {
           "url": "https://www.hp-lexicon.org/character/peter-pettigrew/",
           "supports": "Rat Animagus; always hopeless at duelling; killed Cedric and twelve Muggles; killed by his silver hand."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+          "supports": "Peter Pettigrew: Animagus rat, betrays the Potters, escapes Sirius, resurrects Voldemort."
         }
       ],
       "unknowns": [
@@ -413,7 +464,20 @@
       "earlierSummary": "Peter Pettigrew is an opportunistic wizard who relies on stealth, deception, and dark magical artifacts or transformations rather than direct fair duels.",
       "mobility": [],
       "limitations": [],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Blasts a street with a single curse to kill twelve Muggles, cuts off his own finger and escapes as a rat.",
+          "citation": "Harry Potter and the Prisoner of Azkaban, ch. 17 \"Cat, Rat and Dog\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        },
+        {
+          "claim": "Cuts off his own hand to restore Voldemort to a body and is given a silver hand.",
+          "citation": "Harry Potter and the Goblet of Fire, ch. 32 \"Flesh, Blood, and Bone\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        }
+      ],
       "notableResults": [],
       "conditional": [],
       "campaignTags": []
@@ -614,6 +678,10 @@
         {
           "title": "Harry Potter novels and films",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -628,6 +696,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Hogwarts_staff",
           "supports": "Herbology professor and Head of Hufflepuff House."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Pomona_Sprout",
+          "supports": "Herbology professor and Hufflepuff Head of House."
         }
       ],
       "campaignTags": [
@@ -647,7 +719,14 @@
       "earlierSummary": "Pomona Sprout is the Head of Hufflepuff House and Professor of Herbology at Hogwarts, using specialized magical plants, poisonous fungi, and botanical combat tactics in battle.",
       "mobility": [],
       "limitations": [],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Grows the Mandrakes whose juice revives every Petrified victim of the Basilisk.",
+          "citation": "Harry Potter and the Chamber of Secrets, ch. 14 \"Cornelius Fudge\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        }
+      ],
       "notableResults": []
     },
     {
@@ -701,6 +780,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Fantastic_Beasts_characters",
           "supports": "Skilled Legilimens who joined and later renounced Grindelwald."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Queenie_Goldstein",
+          "supports": "Queenie Goldstein: Legilimens, Auror's sister, Jacob Kowalski's love interest."
         }
       ],
       "campaignTags": [
@@ -725,7 +808,14 @@
       "earlierSummary": "Queenie Goldstein is a powerful American witch possessing innate, highly developed natural Legilimency, allowing her to read and influence thoughts without verbal spells.",
       "mobility": [],
       "limitations": [],
-      "feats": []
+      "feats": [
+        {
+          "claim": "Reads Jacob Kowalski's mind on first meeting and cooks a whole meal by magic in the Goldstein apartment.",
+          "citation": "Fantastic Beasts and Where to Find Them (2016)",
+          "depiction": "Fantastic Beasts film series (2016-2022)",
+          "source": 3
+        }
+      ]
     },
     {
       "id": "harrypotter:Quirinus Quirrell",
@@ -766,6 +856,10 @@
         {
           "title": "Harry Potter novels and films",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Harry Potter novels (1997-2007)",
+          "kind": "sequel"
         }
       ],
       "sources": [
@@ -780,6 +874,10 @@
         {
           "url": "https://www.hp-lexicon.org/character/quirinus-quirrell/",
           "supports": "Adept with trolls; blistered on contact with Harry; died when Voldemort's soul left him."
+        },
+        {
+          "url": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+          "supports": "Defence Against the Dark Arts professor possessed by Voldemort."
         }
       ],
       "campaignTags": [
@@ -799,7 +897,20 @@
       "earlierSummary": "Quirinus Quirrell is a Hogwarts professor harboring Lord Voldemort on the back of his head, granting him access to dark arts and powerful parasitic magic at the cost of physical vulnerability.",
       "mobility": [],
       "limitations": [],
-      "feats": [],
+      "feats": [
+        {
+          "claim": "Lets a mountain troll into Hogwarts on Halloween as a distraction so he can reach the Stone.",
+          "citation": "Harry Potter and the Philosopher's Stone, ch. 10 \"Hallowe'en\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        },
+        {
+          "claim": "Defeats the protective enchantments on the Philosopher's Stone, but burns on contact with Harry's skin.",
+          "citation": "Harry Potter and the Philosopher's Stone, ch. 17 \"The Man with Two Faces\"",
+          "depiction": "Harry Potter novels (1997-2007)",
+          "source": 3
+        }
+      ],
       "notableResults": [],
       "conditional": []
     }

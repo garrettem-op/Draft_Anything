@@ -1358,7 +1358,20 @@
         }
       ],
       "earlierSummary": "Mari Jiwe McCabe wears the Tantu Totem, created by the trickster god Anansi, which links her to the Red (Earth's morphogenetic field) so she can take on the attributes of animals, one at a time. She is also a skilled hand-to-hand fighter.",
-      "feats": []
+      "feats": [
+        {
+          "claim": "After she and several teammates were beaten by Amazo and left bound in a walled-off pit, she shattered her bonds and dug them all out.",
+          "citation": "Justice League of America #242 (1985)",
+          "depiction": "DC Comics main continuity (post-Crisis New Earth through Rebirth/Prime Earth)",
+          "source": 0
+        },
+        {
+          "claim": "Broke a cult leader’s mind control by channeling a mule’s stubbornness, then rescued the brainwashed heroes with the Huntress.",
+          "citation": "Birds of Prey #69-72 (2004)",
+          "depiction": "DC Comics main continuity (post-Crisis New Earth through Rebirth/Prime Earth)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "dc:Wonder Woman",
