@@ -24,14 +24,14 @@
     "base": 1313,
     "forms": 300,
     "cells": 25808,
-    "yes": 2637,
-    "no": 5100,
-    "needsReview": 18071,
+    "yes": 2651,
+    "no": 5102,
+    "needsReview": 18055,
     "existingSourceYes": 1283,
     "existingCarryoverYes": 263,
     "existingTraitYes": 571,
-    "individualFormYes": 317,
-    "individualFormNo": 311,
+    "individualFormYes": 331,
+    "individualFormNo": 313,
     "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
@@ -89,9 +89,9 @@
       "starwars": {
         "characters": 108,
         "forms": 8,
-        "yes": 219,
-        "no": 236,
-        "needsReview": 1401
+        "yes": 233,
+        "no": 238,
+        "needsReview": 1385
       },
       "dc": {
         "characters": 105,

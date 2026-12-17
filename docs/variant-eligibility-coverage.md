@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 251 |
-| Reviewed form decisions | 596 |
-| Forms with no reviewed decision (follow-up) | 49 |
+| Forms with at least one reviewed decision | 259 |
+| Reviewed form decisions | 612 |
+| Forms with no reviewed decision (follow-up) | 41 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -273,6 +273,14 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
 | pokemon:Venusaur → Mega Venusaur | — | giants, flight |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
+| starwars:Ahsoka Tano → Ahsoka the White | psychic, flight | — |
+| starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic | — |
+| starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | — |
+| starwars:Emperor Palpatine → Sith Eternal Palpatine | electric, psychic, healing | — |
+| starwars:Luke Skywalker → Dark Empire Luke | psychic | — |
+| starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight | — |
+| starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech |
+| starwars:Rey → Rey with Dyad Empowerment | psychic, healing | — |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
@@ -286,7 +294,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
 | toons:Zuko → Blue Spirit Zuko | stealth | fire |
 
-## Forms with no reviewed decision (49)
+## Forms with no reviewed decision (41)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -316,9 +324,3 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Tails | Super Tails |
 | games:Winston | Primal Rage Winston |
 | games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
-| starwars:Ahsoka Tano | Ahsoka the White |
-| starwars:Darth Vader | Vader of Mustafar (Fully Restored) |
-| starwars:Emperor Palpatine | Clone Emperor Palpatine; Sith Eternal Palpatine |
-| starwars:Luke Skywalker | Dark Empire Luke; Grand Master Luke Skywalker |
-| starwars:Obi-Wan Kenobi | Force Spirit Obi-Wan |
-| starwars:Rey | Rey with Dyad Empowerment |

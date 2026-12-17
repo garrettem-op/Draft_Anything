@@ -125,7 +125,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // Partner Pikachu, Mega Venusaur): Partner Pikachu electric, aquatic and flight yes; nine giants/flight no.
  // 18081 -> 18071 on 2026-12-17: Pokémon catch-up part 1 reviewed 10 tags across Mega Blastoise, Galarian Farfetch'd, Mega Gengar,
  // Mega Gyarados and Mega Kangaskhan (2 each).
- assert.equal(load().summary.needsReview,18071);
+ // 18071 -> 18055 on 2026-12-17: Star Wars catch-up batch 5 reviewed the eight Star Wars forms (14 yes, 2 no).
+ assert.equal(load().summary.needsReview,18055);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
