@@ -65,6 +65,14 @@
         {
           "url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(1989_film)",
           "supports": "Basic character identity and role as court composer."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(1989_film)",
+          "supports": "Plot: Sebastian is sent by King Triton to watch over Ariel, conducts \"Under the Sea\", and is chased by Chef Louis in the kitchen."
+        },
+        {
+          "url": "https://disney.fandom.com/wiki/Sebastian",
+          "supports": "Character page for the court composer crab across the film, sequels and series."
         }
       ],
       "unknowns": [
@@ -73,7 +81,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Sebastian is a diminutive crustacean who relies primarily on stealth, hiding, and his high social status rather than direct combat. When forced to fight, he is easily overpowered due to his tiny size, though he is surprisingly nimble."
+      "earlierSummary": "Sebastian is a diminutive crustacean who relies primarily on stealth, hiding, and his high social status rather than direct combat. When forced to fight, he is easily overpowered due to his tiny size, though he is surprisingly nimble.",
+      "feats": [
+        {
+          "claim": "Leads the sea creatures in the \"Under the Sea\" number to talk Ariel out of leaving the ocean.",
+          "citation": "\"Under the Sea\" (The Little Mermaid, 1989)",
+          "depiction": "The Little Mermaid (1989 film)",
+          "source": 1
+        },
+        {
+          "claim": "Follows Ariel to the surface on Triton's orders and repeatedly tries to bring her back, including trying to warn her off Ursula's bargain.",
+          "citation": "The Little Mermaid (1989), Ursula and surface sequences",
+          "depiction": "The Little Mermaid (1989 film)",
+          "source": 2
+        }
+      ]
     },
     {
       "id": "toons:Shaggy",

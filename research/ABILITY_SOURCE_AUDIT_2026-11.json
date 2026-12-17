@@ -1,21 +1,21 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "996f1b14bf4ea171409751c8d7897b0203077eec761bd7818957272011830f06",
- "grants": 1597,
+ "indexDigest": "bdd8d90c6368d9b54cf2a500112defed2a0e3cab1d23b031d655bc418d03701a",
+ "grants": 1627,
  "totals": {
   "owner-ruling": 25,
   "corroborated": 10,
-  "credible": 1173,
+  "credible": 1211,
   "needs-review": 126,
   "investigate": 0,
-  "unsourced": 263
+  "unsourced": 255
  },
  "checkedBy": {
   "owner": 25,
-  "review": 310,
+  "review": 348,
   "automated": 999,
-  "none": 263
+  "none": 255
  },
  "byPool": {
   "nba": {
@@ -53,10 +53,10 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 178,
+   "credible": 216,
    "needs-review": 27,
    "investigate": 0,
-   "unsourced": 25
+   "unsourced": 17
   },
   "pokemon": {
    "owner-ruling": 0,
@@ -119,18 +119,18 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 169,
+   "credible": 177,
    "needs-review": 38,
    "investigate": 0,
-   "unsourced": 76
+   "unsourced": 73
   },
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 165,
+   "credible": 168,
    "needs-review": 8,
    "investigate": 0,
-   "unsourced": 15
+   "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
@@ -151,15 +151,15 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 90,
+   "credible": 97,
    "needs-review": 5,
    "investigate": 0,
-   "unsourced": 17
+   "unsourced": 15
   },
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 73,
+   "credible": 76,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -167,7 +167,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 84,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,15 +175,15 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 85,
+   "credible": 90,
    "needs-review": 16,
    "investigate": 0,
-   "unsourced": 33
+   "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 113,
+   "credible": 117,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 79,
+   "credible": 81,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,41 +207,41 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 59,
+   "credible": 62,
    "needs-review": 2,
    "investigate": 0,
-   "unsourced": 8
+   "unsourced": 7
   }
  },
  "communityOnly": {
   "owner-ruling": 24,
   "corroborated": 0,
-  "credible": 890,
+  "credible": 925,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 303,
-  "community\t*.fandom.com": 613,
+  "community\ten.wikipedia.org": 309,
+  "community\t*.fandom.com": 625,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
   "official\tprimagames.com": 2,
-  "community\ten.uesp.net": 2,
+  "community\ten.uesp.net": 4,
   "dialogue\timsdb.com": 1,
   "dialogue\tsellingyourscreenplay.com": 2,
-  "game-data\tpokemondb.net": 223,
-  "community\tzeldawiki.wiki": 11,
+  "game-data\tpokemondb.net": 224,
+  "community\tzeldawiki.wiki": 12,
   "official\td23.com": 7,
   "official\tpixar.com": 1,
   "editorial\tsyfy.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 6,
+  "community\ttvtropes.org": 7,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
@@ -249,12 +249,16 @@
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
   "community\thalopedia.org": 3,
-  "community\twarcraft.wiki.gg": 2,
-  "community\tmariowiki.com": 15,
+  "community\twarcraft.wiki.gg": 3,
+  "community\tmariowiki.com": 19,
+  "community\tzeldadungeon.net": 3,
   "community\ttheportalwiki.com": 3,
+  "community\tmasseffect3.wiki.fextralife.com": 2,
   "community\tbkbrent.com": 1,
-  "community\tdoomwiki.org": 1,
+  "community\tdoomwiki.org": 2,
   "community\tstrategywiki.org": 9,
+  "editorial\tgiantbomb.com": 1,
+  "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
   "community\tssbwiki.com": 4,
   "community\tthewitcher3.wiki.fextralife.com": 2,
@@ -264,7 +268,7 @@
   "community\twikibound.info": 2,
   "community\traymanpc.com": 1,
   "community\tkhwiki.com": 1,
-  "game-data\tbulbapedia.bulbagarden.net": 1,
+  "game-data\tbulbapedia.bulbagarden.net": 2,
   "community\tstarwars.archivum.wiki": 1,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
@@ -289,6 +293,7 @@
   "editorial\tgamesradar.com": 2,
   "community\tcomicbookrealm.com": 1,
   "editorial\tcbr.com": 3,
+  "community\tmasseffect2.wiki.fextralife.com": 1,
   "editorial\tfilmsite.org": 6
  },
  "conditions": [
@@ -7009,14 +7014,40 @@
    "id": "games:Bowser",
    "pool": "games",
    "character": "Bowser",
-   "tag": "fire",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Breathes fire at Mario across the Super Mario series"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bowser_(character)"
+  },
+  {
+   "id": "games:Bowser",
+   "pool": "games",
+   "character": "Bowser",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
+  },
+  {
+   "id": "games:Bowser",
+   "pool": "games",
+   "character": "Bowser",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
   },
   {
    "id": "games:Bowser",
@@ -7036,13 +7067,13 @@
    "pool": "games",
    "character": "Bowser",
    "tag": "giants",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 1,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Towers over Mario; grows giant in many games"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Bowser"
   },
   {
    "id": "games:Yoshi",
@@ -7094,13 +7125,13 @@
    "pool": "games",
    "character": "Diddy Kong",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Agile jetpack sidekick"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mariowiki.com/Rocketbarrel_Boost"
   },
   {
    "id": "games:Link",
@@ -7467,26 +7498,26 @@
    "pool": "games",
    "character": "Charizard",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Winged Fire/Flying Pokémon"
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)"
   },
   {
    "id": "games:Charizard",
    "pool": "games",
    "character": "Charizard",
    "tag": "fire",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Breathes fire (Flamethrower)"
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/charizard"
   },
   {
    "id": "games:Mewtwo",
@@ -7571,13 +7602,26 @@
    "pool": "games",
    "character": "Falco Lombardi",
    "tag": "flight",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Cocky ace pilot"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Fox_64"
+  },
+  {
+   "id": "games:Falco Lombardi",
+   "pool": "games",
+   "character": "Falco Lombardi",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Fox_64"
   },
   {
    "id": "games:Ness",
@@ -7801,6 +7845,19 @@
    "id": "games:Arbiter",
    "pool": "games",
    "character": "Arbiter",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Arbiter_(Halo)"
+  },
+  {
+   "id": "games:Arbiter",
+   "pool": "games",
+   "character": "Arbiter",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -7906,12 +7963,77 @@
    "source": "https://godofwar.fandom.com/wiki/Atreus"
   },
   {
+   "id": "games:Joel Miller",
+   "pool": "games",
+   "character": "Joel Miller",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)"
+  },
+  {
+   "id": "games:Ellie",
+   "pool": "games",
+   "character": "Ellie",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLastOfUs2"
+  },
+  {
    "id": "games:Aloy",
    "pool": "games",
    "character": "Aloy",
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  {
+   "id": "games:Aloy",
+   "pool": "games",
+   "character": "Aloy",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -7976,14 +8098,40 @@
    "id": "games:Clank",
    "pool": "games",
    "character": "Clank",
-   "tag": "tech",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Tiny robot partner"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Heli-Pack"
+  },
+  {
+   "id": "games:Clank",
+   "pool": "games",
+   "character": "Clank",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Warbot_(Drek_Industries)"
+  },
+  {
+   "id": "games:Clank",
+   "pool": "games",
+   "character": "Clank",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Alonzo_Drek"
   },
   {
    "id": "games:Sly Cooper",
@@ -7998,6 +8146,19 @@
     "community"
    ],
    "source": "https://slycooper.fandom.com/wiki/Sly_Cooper"
+  },
+  {
+   "id": "games:Crash Bandicoot",
+   "pool": "games",
+   "character": "Crash Bandicoot",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped"
   },
   {
    "id": "games:Dr. Neo Cortex",
@@ -8162,6 +8323,19 @@
    "id": "games:Ezio Auditore",
    "pool": "games",
    "character": "Ezio Auditore",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinscreedwiki.accesstheanimus.com/wiki/Ezio"
+  },
+  {
+   "id": "games:Ezio Auditore",
+   "pool": "games",
+   "character": "Ezio Auditore",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -8279,6 +8453,19 @@
    "id": "games:Dovahkiin",
    "pool": "games",
    "character": "Dovahkiin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Dragonborn_(Skyrim)"
+  },
+  {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
@@ -8328,6 +8515,32 @@
    "source": "https://strategywiki.org/wiki/The_Elder_Scrolls_V:_Skyrim/Shouts"
   },
   {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.uesp.net/wiki/Skyrim:Sneak"
+  },
+  {
+   "id": "games:Dovahkiin",
+   "pool": "games",
+   "character": "Dovahkiin",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.uesp.net/wiki/Skyrim:Restoration"
+  },
+  {
    "id": "games:Alduin",
    "pool": "games",
    "character": "Alduin",
@@ -8339,6 +8552,19 @@
     "official"
    ],
    "source": "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/main-quest-act-ii/alduins-bane"
+  },
+  {
+   "id": "games:Alduin",
+   "pool": "games",
+   "character": "Alduin",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Alduin"
   },
   {
    "id": "games:Alduin",
@@ -8367,6 +8593,19 @@
    "source": "https://en.uesp.net/wiki/Skyrim:Alduin"
   },
   {
+   "id": "games:Alduin",
+   "pool": "games",
+   "character": "Alduin",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://elderscrolls.fandom.com/wiki/Alduin_(Skyrim)"
+  },
+  {
    "id": "games:Commander Shepard",
    "pool": "games",
    "character": "Commander Shepard",
@@ -8383,6 +8622,19 @@
    "id": "games:Commander Shepard",
    "pool": "games",
    "character": "Commander Shepard",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect3.wiki.fextralife.com/Classes"
+  },
+  {
+   "id": "games:Commander Shepard",
+   "pool": "games",
+   "character": "Commander Shepard",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -8391,6 +8643,32 @@
     "community"
    ],
    "source": "https://masseffect.fandom.com/wiki/Commander_Shepard"
+  },
+  {
+   "id": "games:Commander Shepard",
+   "pool": "games",
+   "character": "Commander Shepard",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect3.wiki.fextralife.com/Classes"
+  },
+  {
+   "id": "games:Garrus Vakarian",
+   "pool": "games",
+   "character": "Garrus Vakarian",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian"
   },
   {
    "id": "games:GLaDOS",
@@ -8461,6 +8739,19 @@
    "id": "games:Doomguy",
    "pool": "games",
    "character": "Doomguy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://doomwiki.org/wiki/Flame_Belch"
+  },
+  {
+   "id": "games:Doomguy",
+   "pool": "games",
+   "character": "Doomguy",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -8484,6 +8775,19 @@
    "source": "https://strategywiki.org/wiki/Duke_Nukem_3D/Items",
    "gate": "candidate",
    "gateNote": "Requires Jetpack item"
+  },
+  {
+   "id": "games:Duke Nukem",
+   "pool": "games",
+   "character": "Duke Nukem",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://giantbomb.com/wiki/Games/Duke_Nukem_3D"
   },
   {
    "id": "games:Mega Man",
@@ -8973,6 +9277,19 @@
    "source": "https://chrono.fandom.com/wiki/Crono"
   },
   {
+   "id": "games:Chrono",
+   "pool": "games",
+   "character": "Chrono",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://squareenix.fandom.com/wiki/Crono"
+  },
+  {
    "id": "games:Dante",
    "pool": "games",
    "character": "Dante",
@@ -9086,6 +9403,58 @@
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldawiki.wiki/wiki/Calamity_Ganon"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)"
+  },
+  {
+   "id": "games:Calamity Ganon",
+   "pool": "games",
+   "character": "Calamity Ganon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -9280,6 +9649,19 @@
    "source": "https://wowpedia.fandom.com/wiki/Illidan_Stormrage"
   },
   {
+   "id": "games:Illidan Stormrage",
+   "pool": "games",
+   "character": "Illidan Stormrage",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://warcraft.wiki.gg/wiki/Demon_Hunter"
+  },
+  {
    "id": "games:Arthas Menethil",
    "pool": "games",
    "character": "Arthas Menethil",
@@ -9428,14 +9810,27 @@
    "id": "games:Bayonetta",
    "pool": "games",
    "character": "Bayonetta",
-   "tag": "magic",
-   "status": "unsourced",
-   "checkedBy": "none",
-   "reviewReason": "missing-source",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 2,
-   "sourceTypes": [],
-   "source": null,
-   "basis": "Umbra Witch"
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)"
+  },
+  {
+   "id": "games:Bayonetta",
+   "pool": "games",
+   "character": "Bayonetta",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)"
   },
   {
    "id": "games:Ken Masters",

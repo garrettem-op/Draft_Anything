@@ -1626,6 +1626,7 @@ module.exports = { records: {
     continuity: "Conan the Barbarian (1982 film) and sequels",
     sources: {
       b0: S("https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)", "Plot (Wikipedia: Conan the Barbarian (1982 film))"),
+      b1: S("https://en.wikipedia.org/wiki/Conan_the_Barbarian", "Biography: reign as king of Aquilonia (Wikipedia: Conan the Barbarian)"),
     },
     tags: {
       "flight": d("no", "Conan fights on the ground in Conan the Barbarian (1982), relying on his father's sword and great strength; he has no wings, flight power or piloting feat.", ["b0"]),

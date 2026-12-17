@@ -2693,7 +2693,8 @@ window.DA_CHARACTER_GUIDES.actionmovies=Object.assign(window.DA_CHARACTER_GUIDES
 "ldr": 78
 },
 "sources": [
-"https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+"https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)",
+"https://en.wikipedia.org/wiki/Conan_the_Barbarian"
 ],
 "disclaimer": "",
 "status": "Guide from the film plot pages and references cited in the research record (catch-up batch 2026-12-17)"

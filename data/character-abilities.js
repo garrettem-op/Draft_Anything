@@ -2241,22 +2241,15 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
   Object.freeze({"id": "toons:Rick Sanchez", "tag": "teleport", "tags": ["portals", "teleports-others"], "origin": "research-guide", "basis": "Portal gun", "source": "https://www.adultswim.com/videos/rick-and-morty/rick-and-morty-prop-process"}),
   Object.freeze({"id": "muppets:Thog", "tag": "giants", "tags": ["giant-sized"], "origin": "roster-description", "basis": "Huge blue monster"}),
   Object.freeze({"id": "muppets:Junior Gorg", "tag": "giants", "tags": ["giant-sized"], "origin": "roster-description", "basis": "Giant who chases Fraggles"}),
-  Object.freeze({"id": "games:Bowser", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Breathes fire at Mario across the Super Mario series"}),
-  Object.freeze({"id": "games:Bowser", "tag": "giants", "tags": ["giant-sized"], "origin": "name-list", "basis": "Towers over Mario; grows giant in many games"}),
-  Object.freeze({"id": "games:Diddy Kong", "tag": "flight", "tags": ["powered-flight"], "origin": "roster-description", "basis": "Agile jetpack sidekick"}),
   Object.freeze({"id": "games:Zelda", "tag": "magic", "tags": ["spellcaster"], "origin": "name-list", "basis": "Uses magic such as Din's Fire and Nayru's Love (Super Smash Bros.)"}),
   Object.freeze({"id": "games:Samus Aran", "tag": "tech", "tags": ["powered-armor"], "origin": "name-list", "basis": "Fights in the Chozo Power Suit"}),
   Object.freeze({"id": "games:Pikachu", "tag": "electric", "tags": ["electric-control"], "origin": "name-list", "basis": "Electric-type Pokémon using Thunderbolt"}),
-  Object.freeze({"id": "games:Charizard", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Winged Fire/Flying Pokémon"}),
-  Object.freeze({"id": "games:Charizard", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Breathes fire (Flamethrower)"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Levitates and flies by psychic power"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "psychic", "tags": ["telekinesis", "telepathy"], "origin": "name-list", "basis": "Psychic-type that speaks telepathically and moves objects with its mind"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "teleport", "tags": ["self-teleport"], "origin": "name-list", "basis": "Uses Teleport (Super Smash Bros.)"}),
   Object.freeze({"id": "games:Mewtwo", "tag": "healing", "tags": ["self-regeneration"], "origin": "name-list", "basis": "Learns Recover in Generation I"}),
-  Object.freeze({"id": "games:Falco Lombardi", "tag": "flight", "tags": ["pilot"], "origin": "roster-description", "basis": "Cocky ace pilot"}),
   Object.freeze({"id": "games:Ness", "tag": "psychic", "tags": ["telekinesis", "telepathy"], "origin": "roster-description", "basis": "Psychic kid from EarthBound"}),
   Object.freeze({"id": "games:Master Chief", "tag": "tech", "tags": ["powered-armor"], "origin": "name-list", "basis": "Spartan-II in MJOLNIR powered armor (Halo)"}),
-  Object.freeze({"id": "games:Clank", "tag": "tech", "tags": ["robot-or-ai"], "origin": "roster-description", "basis": "Tiny robot partner"}),
   Object.freeze({"id": "games:Spyro", "tag": "fire", "tags": ["fire-control"], "origin": "roster-description", "basis": "Purple fire-breathing dragon"}),
   Object.freeze({"id": "games:Solid Snake", "tag": "stealth", "tags": ["infiltration"], "origin": "name-list", "basis": "Infiltrates Shadow Moses alone and undetected (Metal Gear Solid, 1998)"}),
   Object.freeze({"id": "games:Raiden", "tag": "tech", "tags": ["cyborg"], "origin": "roster-description", "basis": "Cyborg ninja swordsman"}),
@@ -2265,7 +2258,6 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
   Object.freeze({"id": "games:Mega Man", "tag": "tech", "tags": ["robot-or-ai"], "origin": "name-list", "basis": "Robot built by Dr. Light"}),
   Object.freeze({"id": "games:Sub-Zero", "tag": "ice", "tags": ["ice-control"], "origin": "name-list", "basis": "Lin Kuei cryomancer who freezes opponents (Mortal Kombat)"}),
   Object.freeze({"id": "games:Raiden (MK)", "tag": "electric", "tags": ["electric-control"], "origin": "roster-description", "basis": "Thunder god, Earthrealm protector"}),
-  Object.freeze({"id": "games:Bayonetta", "tag": "magic", "tags": ["spellcaster"], "origin": "roster-description", "basis": "Umbra Witch"}),
   Object.freeze({"id": "pokemon:Charmander", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Fire-type; learns Ember in Generation I"}),
   Object.freeze({"id": "pokemon:Charmeleon", "tag": "fire", "tags": ["fire-control"], "origin": "name-list", "basis": "Fire-type; learns Ember and Flamethrower in Generation I"}),
   Object.freeze({"id": "pokemon:Charizard", "tag": "flight", "tags": ["natural-flight"], "origin": "name-list", "basis": "Winged Fire/Flying-type that learns Fly"}),
@@ -5384,6 +5376,507 @@ const CHARACTER_ABILITY_RECORDS_SPAWN = {
     }
   ]
 };
+/* Catch-up batch 3 (Games part 1, 2026-12-17): grants the 16-tag review found sourced but missing. */
+const CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1 = {
+  "games:Alduin": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "He raises dead dragons from their burial mounds with a shout (A Blade in the Dark) and calls a meteor storm over Helgen (Unbound), using the Thu'um's power.",
+      "source": "https://elderscrolls.fandom.com/wiki/Alduin",
+      "continuity": "The Elder Scrolls V: Skyrim and official lore materials",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a colossal dragon, larger than the other dragons of Skyrim, many times the height of a man when he lands at the Throat of the World.",
+      "source": "https://elderscrolls.fandom.com/wiki/Alduin_(Skyrim)",
+      "continuity": "The Elder Scrolls V: Skyrim and official lore materials",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Aloy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "She fires fire arrows that set machines and humans ablaze from her bows (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "She fires freeze arrows that make machines brittle (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "She fires shock arrows that stun machines with electricity (Horizon Zero Dawn and Forbidden West).",
+      "source": "https://horizon.fandom.com/wiki/Aloy",
+      "continuity": "Horizon Zero Dawn, Horizon Forbidden West, and associated comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Arbiter": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His ceremonial combat harness carries personal energy shields and rechargeable active camouflage, and he fights with energy swords and plasma weapons (Halo 2).",
+      "source": "https://en.wikipedia.org/wiki/Arbiter_(Halo)",
+      "continuity": "Halo series (Halo 2, Halo 3, Halo 5: Guardians, and Halo Escalation comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Bayonetta": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "An Umbra Witch who summons demons with Wicked Weaves and Enochian chants and slows time with Witch Time (Bayonetta, 2009).",
+      "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)",
+      "continuity": "Bayonetta series (Bayonetta, Bayonetta 2, Bayonetta 3) and associated tie-in media and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "With Beast Within she turns into a crow and flies (Crow Within, Bayonetta), and Madama Butterfly's wings carry her in flight.",
+      "source": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)",
+      "continuity": "Bayonetta series (Bayonetta, Bayonetta 2, Bayonetta 3) and associated tie-in media and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Bowser": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Breathes continuous flame streams, fireball flurries and blue homing flames at Mario throughout the Super Mario series.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "He grows into Giant Bowser after inhaling the Vacuum Mushroom energy in Mario & Luigi: Bowser's Inside Story and towers over castles.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He used dark magic to turn the people of the Mushroom Kingdom into blocks and other objects (Super Mario Bros. manual).",
+      "source": "https://en.wikipedia.org/wiki/Bowser_(character)",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He calls down lightning in Hotel Mario and in the Super Mario Galaxy opening.",
+      "source": "https://www.mariowiki.com/Bowser",
+      "continuity": "Super Mario main video game series, animated films, and official Nintendo comic series (e.g., Nintendo Adventure Books, Valiant comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Calamity Ganon": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "In the Hyrule Castle battle he fires a fireball that sets the arena ablaze and swings a flaming sword (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He creates ice blocks like Waterblight Ganon during the Hyrule Castle battle (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He summons fields of thunder spikes like Thunderblight Ganon during the Hyrule Castle battle (Breath of the Wild).",
+      "source": "https://zeldadungeon.net/wiki/Calamity_Ganon_(Boss)",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "His body is built from stolen Guardian parts and he fires Guardian lasers; his Malice corrupted the whole Guardian army (Breath of the Wild).",
+      "source": "https://zeldawiki.wiki/wiki/Calamity_Ganon",
+      "continuity": "The Legend of Zelda: Breath of the Wild and related titles",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Charizard": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Charizard flies with its wings and can learn Fly; the Pokédex says it soars into the sky (Pokémon Red and Blue onward).",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)",
+      "continuity": "Pokémon core video game series and animated adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Spits fire hot enough to melt boulders (Red and Blue Pokédex) and can melt 10,000-ton glaciers (Pokémon Stadium).",
+      "source": "https://pokemondb.net/pokedex/charizard",
+      "continuity": "Pokémon core video game series and animated adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Chrono": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Crono learns the Life tech, which revives a fallen ally, alongside his Lightning magic (Chrono Trigger).",
+      "source": "https://squareenix.fandom.com/wiki/Crono",
+      "continuity": "Chrono Series (Chrono Trigger, Chrono Cross, and related comic/manga tie-ins)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Clank": [
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "Clank is a robot, a defective warbot from Drek's factory on Quartu (Ratchet & Clank, 2002).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Warbot_(Drek_Industries)",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "The Gadgetron Heli-Pack gives Clank propellers so he glides on his own and lets Ratchet glide and hover (Ratchet & Clank).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Heli-Pack",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "He grows into Giant Clank and fights Drek's giant mech (Ratchet & Clank, 2002).",
+      "source": "https://ratchetandclank.fandom.com/wiki/Alonzo_Drek",
+      "continuity": "Ratchet & Clank (2002) and its sequels, plus tie-in comic series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Commander Shepard": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Engineer and Infiltrator Shepard casts the Incinerate tech power, a burst of fire that burns armor (Mass Effect 2 and 3).",
+      "source": "https://masseffect3.wiki.fextralife.com/Classes",
+      "continuity": "Mass Effect trilogy (Mass Effect, Mass Effect 2, Mass Effect 3) and associated comic book series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Infiltrator Shepard uses the Tactical Cloak to turn invisible before striking (Mass Effect 2 and 3).",
+      "source": "https://masseffect3.wiki.fextralife.com/Classes",
+      "continuity": "Mass Effect trilogy (Mass Effect, Mass Effect 2, Mass Effect 3) and associated comic book series",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Crash Bandicoot": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies a biplane in the dogfight levels of Crash Bandicoot: Warped (Mad Bombers, Hang'em High).",
+      "source": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
+      "continuity": "Crash Bandicoot series (starting from Crash Bandicoot: Warped) and comic book tie-ins",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Diddy Kong": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "His Rocketbarrel Boost (Barrel Jet) lets him fly in Donkey Kong 64, Super Smash Bros. and Tropical Freeze.",
+      "source": "https://mariowiki.com/Rocketbarrel_Boost",
+      "continuity": "Donkey Kong Country series, Donkey Kong 64, Super Smash Bros. series, and related comic media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Doomguy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Doom Eternal gives him the Flame Belch, a shoulder flamethrower that sets demons on fire so they drop armor.",
+      "source": "https://doomwiki.org/wiki/Flame_Belch",
+      "continuity": "Doom series (1993 original through Doom Eternal) and official Doom comic miniseries",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Dovahkiin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "With the Bend Will shout he rides and steers dragons through the skies of Solstheim (Skyrim: Dragonborn).",
+      "source": "https://elderscrolls.fandom.com/wiki/Dragonborn_(Skyrim)",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The Dragonborn can sneak with the Sneak skill and Invisibility spells through the Thieves Guild and Dark Brotherhood questlines (Skyrim).",
+      "source": "https://en.uesp.net/wiki/Skyrim:Sneak",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "The Dragonborn can learn Restoration spells such as Healing and Healing Hands to heal self and allies (Skyrim).",
+      "source": "https://en.uesp.net/wiki/Skyrim:Restoration",
+      "continuity": "The Elder Scrolls V: Skyrim, official add-ons (Dawnguard, Dragonborn), and related media",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Duke Nukem": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "His Freezethrower freezes aliens solid so he can shatter them (Duke Nukem 3D).",
+      "source": "https://giantbomb.com/wiki/Games/Duke_Nukem_3D",
+      "continuity": "Duke Nukem video game series (Duke Nukem 3D, Duke Nukem Forever, and tie-in comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Ellie": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She relies on stealth, hiding prone in tall grass to ambush enemies and slipping past patrols (The Last of Us Part II).",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLastOfUs2",
+      "continuity": "The Last of Us video game series and comic adaptations",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Ezio Auditore": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies Leonardo da Vinci's flying machine over Venice to reach the Palazzo Ducale (Assassin's Creed II).",
+      "source": "https://assassinscreedwiki.accesstheanimus.com/wiki/Ezio",
+      "continuity": "Assassin's Creed franchise (Assassin's Creed II, Brotherhood, Revelations, and tie-in comics)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Falco Lombardi": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "An ace pilot who flies his Arwing for air support and dogfights in Star Fox 64 and Star Fox: Assault.",
+      "source": "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "continuity": "Star Fox video game series and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His Arwing has a force field and shields and he deflects fire with barrel rolls and the Reflector (Star Fox 64; Super Smash Bros.).",
+      "source": "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "continuity": "Star Fox video game series and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Garrus Vakarian": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "His tech powers Overload and Concussive Shot fire electromagnetic pulses and concussive rounds from his omni-tool and gear (Mass Effect 2).",
+      "source": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian",
+      "continuity": "Mass Effect trilogy and tie-in comics",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Illidan Stormrage": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "As a demon hunter hero in Warcraft III he burns nearby enemies with Immolation, a fel fire aura, and demon hunters wield fel fire.",
+      "source": "https://warcraft.wiki.gg/wiki/Demon_Hunter",
+      "continuity": "Warcraft video game series (Warcraft III: Reign of Chaos, Warcraft III: The Frozen Throne, World of Warcraft: The Burning Crusade, World of Warcraft: Legion) an",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ],
+  "games:Joel Miller": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The Last of Us is built around stealth: Joel sneaks past and strangles enemies and listens through walls with Listen Mode.",
+      "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+      "continuity": "The Last of Us (video game series, 2013-2020) and television adaptation (HBO, 2023)",
+      "verification": "credible",
+      "audit": "2026-12-catchup-games1"
+    }
+  ]
+};
 /* Founding Action Movies roster (catch-up batch 7, 2026-12-17): sourced Campaign power records. Rulings in data/campaign-dispositions/action-movies-catchup.cjs. */
 const CHARACTER_ABILITY_RECORDS_ACTIONMOVIES = {
   "actionmovies:The Professor": [
@@ -6078,7 +6571,7 @@ const CHARACTER_ABILITY_RECORDS_ACTIONMOVIES = {
 };
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -6793,7 +7286,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mario": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
     "Luigi": ["fire", "fire-control", "tech", "gadgets"],
     "Princess Peach": ["flight", "natural-flight", "healing", "heals-others"],
-    "Bowser": ["flight", "natural-flight", "fire", "fire-control", "teleport", "self-teleport", "giants", "giant-sized"],
+    "Bowser": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "giants", "size-change"],
     "Yoshi": ["flight", "natural-flight", "fire", "fire-control"],
     "Toad": ["fire", "fire-control"],
     "Donkey Kong": [],
@@ -6812,7 +7305,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Professor Oak": [],
     "Jigglypuff": [],
     "Fox McCloud": ["flight", "pilot", "tech", "gadgets"],
-    "Falco Lombardi": ["flight", "pilot"],
+    "Falco Lombardi": ["flight", "pilot", "tech", "gadgets"],
     "Captain Falcon": [],
     "Ness": ["psychic", "telepathy", "telekinesis", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
     "Marth": [],
@@ -6824,19 +7317,19 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Amy Rose": [],
     "Master Chief": ["flight", "pilot", "tech", "powered-armor"],
     "Cortana": ["tech", "robot-or-ai"],
-    "Arbiter": ["stealth", "invisibility"],
+    "Arbiter": ["tech", "gadgets", "stealth", "invisibility"],
     "Marcus Fenix": [],
     "Kratos": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Atreus": ["magic", "spellcaster", "electric", "electric-control"],
     "Nathan Drake": [],
     "Sully": [],
-    "Joel Miller": [],
-    "Ellie": [],
-    "Aloy": ["flight", "mount", "tech", "gadgets", "stealth", "infiltration"],
+    "Joel Miller": ["stealth", "infiltration"],
+    "Ellie": ["stealth", "infiltration"],
+    "Aloy": ["flight", "mount", "fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Ratchet": ["flight", "pilot", "tech", "gadgets", "inventor"],
-    "Clank": ["tech", "robot-or-ai"],
+    "Clank": ["flight", "glide", "tech", "robot-or-ai", "giants", "size-change"],
     "Sly Cooper": ["stealth", "invisibility", "infiltration"],
-    "Crash Bandicoot": [],
+    "Crash Bandicoot": ["flight", "pilot"],
     "Dr. Neo Cortex": ["flight", "powered-flight", "tech", "gadgets", "inventor"],
     "Spyro": ["flight", "glide", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Lara Croft": ["stealth", "infiltration"],
@@ -6844,22 +7337,22 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Big Boss": ["stealth", "infiltration"],
     "Raiden": ["tech", "cyborg", "stealth", "infiltration"],
     "Sam Fisher": ["stealth", "infiltration"],
-    "Ezio Auditore": ["stealth", "infiltration"],
+    "Ezio Auditore": ["flight", "pilot", "stealth", "infiltration"],
     "Altaïr": ["stealth", "infiltration"],
     "Geralt of Rivia": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control"],
     "Yennefer": ["magic", "spellcaster", "teleport", "portals"],
     "Ciri": ["magic", "spellcaster", "teleport", "self-teleport"],
-    "Dovahkiin": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Alduin": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control"],
-    "Commander Shepard": ["psychic", "telekinesis", "tech", "cyborg"],
-    "Garrus Vakarian": [],
+    "Dovahkiin": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "stealth", "infiltration", "healing", "heals-others"],
+    "Alduin": ["flight", "natural-flight", "magic", "innate-magic", "fire", "fire-control", "ice", "ice-control", "giants", "giant-sized"],
+    "Commander Shepard": ["psychic", "telekinesis", "fire", "fire-weapon", "tech", "cyborg", "stealth", "invisibility"],
+    "Garrus Vakarian": ["tech", "gadgets"],
     "Mordin Solus": [],
     "GLaDOS": ["tech", "robot-or-ai"],
     "Chell": ["tech", "gadgets", "teleport", "portals"],
     "Gordon Freeman": ["tech", "powered-armor", "gadgets"],
     "Alyx Vance": ["tech", "gadgets"],
-    "Doomguy": ["tech", "powered-armor"],
-    "Duke Nukem": ["flight", "powered-flight"],
+    "Doomguy": ["fire", "fire-weapon", "tech", "powered-armor"],
+    "Duke Nukem": ["flight", "powered-flight", "ice", "ice-weapon"],
     "Pac-Man": [],
     "Blinky": [],
     "Ms. Pac-Man": [],
@@ -6883,7 +7376,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tifa Lockhart": [],
     "Aerith Gainsborough": ["magic", "spellcaster", "healing", "heals-others"],
     "Sora": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "magical-teleport", "healing", "self-regeneration", "heals-others"],
-    "Chrono": ["magic", "spellcaster", "electric", "electric-control"],
+    "Chrono": ["magic", "spellcaster", "electric", "electric-control", "healing", "heals-others"],
     "Dante": ["flight", "natural-flight", "fire", "fire-weapon", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Leon S. Kennedy": [],
     "Jill Valentine": [],
@@ -6891,7 +7384,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pyramid Head": [],
     "Steve": ["flight", "glide"],
     "Creeper": ["stealth", "infiltration"],
-    "Calamity Ganon": ["magic", "spellcaster", "giants", "giant-sized"],
+    "Calamity Ganon": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "tech", "robot-or-ai", "giants", "giant-sized"],
     "Isabelle": [],
     "Tom Nook": [],
     "Rayman": ["flight", "glide"],
@@ -6900,14 +7393,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tracer": ["tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Winston": ["electric", "electric-weapon", "tech", "inventor"],
     "Reinhardt": ["fire", "fire-control", "tech", "powered-armor"],
-    "Illidan Stormrage": ["flight", "natural-flight", "magic", "spellcaster"],
+    "Illidan Stormrage": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control"],
     "Arthas Menethil": ["magic", "spellcaster", "ice", "ice-control", "healing", "heals-others"],
     "Thrall": ["magic", "spellcaster", "electric", "electric-control", "healing", "self-regeneration"],
     "Jim Raynor": ["tech", "powered-armor"],
     "Sarah Kerrigan": ["psychic", "telepathy", "telekinesis", "stealth", "invisibility", "healing", "self-regeneration"],
     "Widowmaker": [],
     "Agent 47": ["stealth", "infiltration"],
-    "Bayonetta": ["magic", "spellcaster"],
+    "Bayonetta": ["flight", "natural-flight", "magic", "spellcaster"],
     "Ken Masters": ["fire", "fire-control"],
     "Akuma": ["aquatic", "swimmer", "fire", "fire-control", "teleport", "self-teleport"],
     "Cammy": ["tech", "gadgets", "stealth", "infiltration"],
@@ -7683,7 +8176,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'ssbwiki.com':'community', 'halopedia.org':'community', 'theportalwiki.com':'community',
   'wiki.leagueoflegends.com':'community', 'en.uesp.net':'community', 'warcraft.wiki.gg':'community',
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
-  'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
+  'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
