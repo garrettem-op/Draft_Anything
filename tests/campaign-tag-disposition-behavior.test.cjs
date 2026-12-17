@@ -126,7 +126,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Invincible pool (31 bases, 1 form), Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, Spawn and Anime batch 2A (12 Dragon Ball characters, 15 forms) added 2026-12-17, and catch-up batch 3 (59 Games characters, 17 forms) added 2026-12-17, and the 100 founding Action Movies characters (catch-up 2026-12-17)) is what the evaluator does',()=>{
+test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Invincible pool (31 bases, 1 form), Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, Spawn and Anime batch 2A (12 Dragon Ball characters, 15 forms) added 2026-12-17, and catch-up batch 3 (59 Games characters, 17 forms) added 2026-12-17, the 100 founding Action Movies characters (catch-up 2026-12-17), and the 98 grandfathered Star Wars characters and 8 forms (catch-up 2026-12-17)) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -144,7 +144,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal(bases,298);assert.equal(forms,80);assert.equal(cells,378*16);
+  assert.equal(bases,396);assert.equal(forms,88);assert.equal(cells,484*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{
