@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "1d835930e225672b625ec702ee1284a9ef76760e5597ba152fc4ba28af668d54",
- "grants": 1546,
+ "indexDigest": "03216b16030c554a2c00954604b38e6065ed55b69bf1a94fc08cfeaa6bad9783",
+ "grants": 1563,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1123,
+  "credible": 1140,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 310,
+  "review": 327,
   "automated": 949,
   "none": 263
  },
@@ -101,7 +101,7 @@
   "anime": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 32,
+   "credible": 49,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 161,
+   "credible": 172,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -127,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 158,
+   "credible": 159,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 80,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 98,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 74,
+   "credible": 76,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -216,15 +216,15 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 847,
+  "credible": 864,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 261,
-  "community\t*.fandom.com": 611,
+  "community\ten.wikipedia.org": 264,
+  "community\t*.fandom.com": 625,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -21533,6 +21533,227 @@
     "community"
    ],
    "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
+  },
+  {
+   "id": "anime:Vegeta",
+   "pool": "anime",
+   "character": "Vegeta",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Vegeta"
+  },
+  {
+   "id": "anime:Vegeta",
+   "pool": "anime",
+   "character": "Vegeta",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Vegeta"
+  },
+  {
+   "id": "anime:Gohan",
+   "pool": "anime",
+   "character": "Gohan",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Gohan"
+  },
+  {
+   "id": "anime:Cell",
+   "pool": "anime",
+   "character": "Cell",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Cell"
+  },
+  {
+   "id": "anime:Cell",
+   "pool": "anime",
+   "character": "Cell",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Cell"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Majin Buu",
+   "pool": "anime",
+   "character": "Majin Buu",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Majin_Buu"
+  },
+  {
+   "id": "anime:Beerus",
+   "pool": "anime",
+   "character": "Beerus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Beerus"
+  },
+  {
+   "id": "anime:Broly",
+   "pool": "anime",
+   "character": "Broly",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly"
+  },
+  {
+   "id": "anime:Jiren",
+   "pool": "anime",
+   "character": "Jiren",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Jiren"
+  },
+  {
+   "id": "anime:Future Trunks",
+   "pool": "anime",
+   "character": "Future Trunks",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Future_Trunks"
+  },
+  {
+   "id": "anime:Future Trunks",
+   "pool": "anime",
+   "character": "Future Trunks",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)"
+  },
+  {
+   "id": "anime:Goku Black",
+   "pool": "anime",
+   "character": "Goku Black",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku_Black"
+  },
+  {
+   "id": "anime:Android 18",
+   "pool": "anime",
+   "character": "Android 18",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Android_18"
+  },
+  {
+   "id": "anime:Android 18",
+   "pool": "anime",
+   "character": "Android 18",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Android_18"
+  },
+  {
+   "id": "anime:Krillin",
+   "pool": "anime",
+   "character": "Krillin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Krillin"
   },
   {
    "id": "actionmovies:Connor MacLeod",

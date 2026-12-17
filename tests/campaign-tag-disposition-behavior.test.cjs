@@ -121,7 +121,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, and Spawn added 2026-12-17) is what the evaluator does',()=>{
+test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, Spawn and Anime batch 2A (Dragon Ball) added 2026-12-17) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -139,7 +139,7 @@ test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anim
       cells++;
     }
   }
-  assert.equal(bases,96);assert.equal(forms,47);assert.equal(cells,143*16);
+  assert.equal(bases,108);assert.equal(forms,62);assert.equal(cells,170*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

@@ -1,0 +1,1204 @@
+{
+ "batchId": "Claude manual-research batch anime-20261217-dragon-ball-2a-others (Anime batch 2A: 12 Dragon Ball characters and their forms)",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia and the Dragon Ball Wiki, plus Comicbook.com and Sportskeeda for Daima. Each feat names its chapter, episode or film.",
+ "characters": [
+  {
+   "id": "anime:Cell",
+   "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z; Perfect Cell as the roster default, with his earlier imperfect stages treated as growth rather than forms and Super Perfect Cell cataloged as a form",
+   "summary": "Cell is a bio-android made by Dr. Gero's computer from the cells of Goku, Vegeta, Piccolo, Frieza and King Cold. He absorbed Androids 17 and 18 to become perfect, held the Cell Games, killed Goku with a self-destruction and returned as Super Perfect Cell, before Gohan destroyed him.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Kamehameha and Solar Kamehameha",
+     "Special Beam Cannon",
+     "Perfect Barrier",
+     "Regeneration from Piccolo's cells",
+     "Absorption through his tail",
+     "Spawning Cell Juniors"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Namekian regeneration from his core",
+     "Perfect Barrier"
+    ]
+   },
+   "weaknesses": [
+    "Arrogance: held the Cell Games for fun",
+    "Losing Android 18 reverts him to an imperfect stage"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Regeneration needs his core to survive"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cell_(Dragon_Ball)",
+     "supports": "Wikipedia: Cell's creation, story and abilities."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Cell",
+     "supports": "Dragon Ball Wiki: techniques, regeneration, Cell Games and his forms."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Regrew his whole body after Vegeta blasted half of it away, using Piccolo's regeneration.",
+     "citation": "Cell saga (Dragon Ball Wiki: Cell)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Fought Goku to a stalemate at the Cell Games until Goku forfeited.",
+     "citation": "Cell Games (Wikipedia: Cell)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vegeta",
+     "result": "win",
+     "citation": "See source",
+     "note": "Cell saga, after Vegeta let him become perfect",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Goku",
+     "result": "win",
+     "citation": "See source",
+     "note": "Goku forfeits at the Cell Games",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Gohan",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Father-Son Kamehameha",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki at the Cell Games and in every fight of the Cell saga (Dragon Ball Wiki: Cell).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates lost limbs and half his body thanks to Piccolo's Namekian cells (Dragon Ball Wiki: Cell, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Imperfect and Semi-Perfect Cell are earlier growth stages, like Frieza's first three forms, and are not separate roster forms."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Cell|Super Perfect Cell",
+   "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z; form: Super Perfect Cell (Regeneration after his self-destruction, Cell Games)",
+   "summary": "After self-destructing on King Kai's planet, Cell regrew from a single surviving core, stronger thanks to his Saiyan cells, and returned with Instant Transmission to kill Trunks and fight Gohan.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Super Perfect Kamehameha",
+     "Instant Transmission"
+    ],
+    "range": "melee / ranged ki waves"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Gohan overpowered him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Regeneration needs his core to survive"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Cell",
+     "supports": "Dragon Ball Wiki: Super Perfect Cell, his return by Instant Transmission."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cell_(Dragon_Ball)",
+     "supports": "Wikipedia: Cell Games conclusion."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Returned from death by regenerating his core and teleported back to Earth with Instant Transmission.",
+     "citation": "Cell Games (Dragon Ball Wiki: Cell)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki at the Cell Games and in every fight of the Cell saga (Dragon Ball Wiki: Cell).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Came back from King Kai's planet to the Cell Games with Instant Transmission after regenerating (Dragon Ball Wiki: Cell).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates lost limbs and half his body thanks to Piccolo's Namekian cells (Dragon Ball Wiki: Cell, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Imperfect and Semi-Perfect Cell are earlier growth stages, like Frieza's first three forms, and are not separate roster forms."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "Sparking aura and a large power boost, and he now uses Instant Transmission; regeneration and flight carry over."
+  },
+  {
+   "id": "anime:Majin Buu",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima; Majin Buu (the good, fat Buu) as the roster default, with Super Buu and Kid Buu cataloged as forms",
+   "summary": "Majin Buu is a magical being created by the wizard Bibidi and released by his son Babidi. The innocent fat Buu destroyed cities and turned people into candy until Mr. Satan befriended him. His evil half became Super Buu, who reverted to the original Kid Buu. The good Buu later lives with Mr. Satan and fights for Universe 7.",
+   "offense": {
+    "domains": [
+     "energy",
+     "magic",
+     "physical"
+    ],
+    "techniques": [
+     "Candy Beam that turns people into sweets",
+     "Rubbery body that stretches and regenerates",
+     "Ki blasts",
+     "Healing others"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regenerates from almost any damage",
+     "Rubber body absorbs blows"
+    ]
+   },
+   "weaknesses": [
+    "Childlike and easily distracted",
+    "Falls asleep for long periods"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Separating his evil half creates Super Buu"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Majin_Buu",
+     "supports": "Wikipedia: Majin Buu's creation, forms and story."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Majin_Buu",
+     "supports": "Dragon Ball Wiki: Majin Buu, Candy Beam, regeneration, healing, Super Buu and Kid Buu."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Regenerated from Vegeta's Final Explosion, which blew him to pieces.",
+     "citation": "Buu saga (Dragon Ball Wiki: Majin Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Turned people into candy with his Candy Beam and healed Mr. Satan and his dog Bee after they were shot.",
+     "citation": "Buu saga (Wikipedia: Majin Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vegeta (Majin)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Vegeta's Final Explosion fails",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Dabura",
+     "result": "win",
+     "citation": "See source",
+     "note": "Turned into a cookie",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates from almost any damage and healed Mr. Satan and Bee after they were shot (Buu saga; Wikipedia: Majin Buu).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Buu's Daima role is minor; his Daima scenes are counted only where they agree with Super."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Majin Buu|Super Buu",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima; form: Super Buu (Evil Buu absorbing the good Buu, Buu saga)",
+   "summary": "When the good Buu split off his evil half, the evil Buu absorbed him and became Super Buu: cunning, tall and cruel. He wiped out Earth's population with Human Extinction Attack and absorbed Gotenks, Piccolo and Gohan, taking on their looks and power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "magic",
+     "physical"
+    ],
+    "techniques": [
+     "Human Extinction Attack",
+     "Absorption",
+     "Turning his body into darts, a gas or tiny copies"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Absorbed fighters can be pulled back out"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Separating his evil half creates Super Buu"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Super_Buu",
+     "supports": "Dragon Ball Wiki: Super Buu, Human Extinction Attack and absorptions."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Majin_Buu",
+     "supports": "Wikipedia: Super Buu."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Wiped out nearly all of Earth's population with the Human Extinction Attack.",
+     "citation": "Buu saga (Dragon Ball Wiki: Super Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Absorbed Gotenks and Piccolo, then Gohan, gaining their looks and power.",
+     "citation": "Buu saga (Wikipedia: Majin Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates from almost any damage and healed Mr. Satan and Bee after they were shot (Buu saga; Wikipedia: Majin Buu).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Buu's Daima role is minor; his Daima scenes are counted only where they agree with Super."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A tall, lean and cunning Buu who absorbs fighters and takes their looks and techniques; magic, flight and regeneration carry over."
+  },
+  {
+   "id": "anime:Majin Buu|Kid Buu",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima; form: Kid Buu (Buu's original form, released when Gohan and the others were pulled out, Buu saga)",
+   "summary": "Kid Buu is the original, purely destructive Buu. He blew up the Earth, chased Goku and Vegeta to the Supreme Kai's world and was destroyed by Goku's Spirit Bomb.",
+   "offense": {
+    "domains": [
+     "energy",
+     "magic",
+     "physical"
+    ],
+    "techniques": [
+     "Planet Burst",
+     "Vanishing teleport",
+     "Regeneration from small pieces"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Destroyed by the Spirit Bomb"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Separating his evil half creates Super Buu"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Kid_Buu",
+     "supports": "Dragon Ball Wiki: Kid Buu, Planet Burst, teleportation and the Spirit Bomb."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Majin_Buu",
+     "supports": "Wikipedia: Kid Buu."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed the Earth with Planet Burst.",
+     "citation": "Buu saga (Dragon Ball Wiki: Kid Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Teleported himself after Goku and the Supreme Kai to the Sacred World of the Kai.",
+     "citation": "Buu saga (Dragon Ball Wiki: Kid Buu)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleported himself to the Sacred World of the Kai in pursuit of Goku and Vegeta (Dragon Ball Wiki: Kid Buu).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates his whole body from small pieces, and only the Spirit Bomb finished him (Dragon Ball Wiki: Kid Buu).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Buu's Daima role is minor; his Daima scenes are counted only where they agree with Super."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A small, wordless, purely destructive Buu who teleports and blows up planets; magic, flight and regeneration carry over."
+  },
+  {
+   "id": "anime:Beerus",
+   "continuity": "Toyotarou and Akira Toriyama canon: Dragon Ball Super (manga and anime) from Battle of Gods on, and the Super films",
+   "summary": "Beerus is Universe 7's God of Destruction, a cat-like deity who sleeps for years and erases planets on a whim, attended by the angel Whis. Searching for the Super Saiyan God, he fought Goku in Battle of Gods and spared Earth, and later trained Vegeta in God of Destruction power.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Hakai, erasing a target from existence",
+     "Sphere of Destruction",
+     "God ki",
+     "Martial arts trained by Whis"
+    ],
+    "range": "melee / planetary"
+   },
+   "defense": {
+    "mechanisms": [
+     "God-level durability",
+     "Reads attacks with ease"
+    ]
+   },
+   "weaknesses": [
+    "Lazy, sleeps for years",
+    "Easily bribed with food",
+    "His life is linked to the Supreme Kai's"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super: Broly (2018) and Super Hero (2022) films",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Whis handles his space travel"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Beerus",
+     "supports": "Dragon Ball Wiki: Beerus, Hakai, fights with Goku and Champa, abilities."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+     "supports": "Wikipedia: Beerus entry in the list of Dragon Ball characters."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated Super Saiyan God Goku in Battle of Gods and spared Earth.",
+     "citation": "Dragon Ball Super ep. 13-14 (Dragon Ball Wiki: Beerus)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "Erased the Kai Gowasu's attacker, Zamasu, with Hakai in the present timeline.",
+     "citation": "Dragon Ball Super ep. 59 (Dragon Ball Wiki: Beerus)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku (Super Saiyan God)",
+     "result": "win",
+     "citation": "See source",
+     "note": "Battle of Gods",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "opponent": "Champa",
+     "result": "draw",
+     "citation": "See source",
+     "note": "Their brawls are stopped by the angels",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers in his battles with Goku and Champa (Dragon Ball Wiki: Beerus, abilities).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His full power has never been shown on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Jiren",
+   "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+   "summary": "Jiren of the Pride Troopers trained under Master Gicchin after his family was killed, and became stronger than Universe 11's God of Destruction. He dominated the Tournament of Power, beating Goku's Spirit Bomb, until Ultra Instinct Goku and Frieza forced him out together.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Power Impact",
+     "Invisible Eye Pressure",
+     "Meditation to build power",
+     "Martial arts from Master Gicchin"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-impenetrable body",
+     "Glare pressure that stops attacks"
+    ]
+   },
+   "weaknesses": [
+    "Trusts only strength and fights alone",
+    "Lost to Goku and Frieza working together"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Overstraining at full power leaves him exhausted"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Jiren",
+     "supports": "Dragon Ball Wiki: Jiren, Pride Troopers, Tournament of Power with episode references, abilities."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+     "supports": "Wikipedia: Jiren entry."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Broke through Goku's Spirit Bomb in the Tournament of Power.",
+     "citation": "Dragon Ball Super ep. 109-110 (Dragon Ball Wiki: Jiren)",
+     "depiction": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "source": 0
+    },
+    {
+     "claim": "Trained under Master Gicchin and outgrew Universe 11's God of Destruction, Belmod.",
+     "citation": "Dragon Ball Super ep. 123 (Dragon Ball Wiki: Jiren)",
+     "depiction": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku",
+     "result": "win",
+     "citation": "See source",
+     "note": "Spirit Bomb overpowered, ep. 109-110",
+     "depiction": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "source": 0
+    },
+    {
+     "opponent": "Goku and Frieza",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Eliminated together, ep. 131",
+     "depiction": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His life before the Pride Troopers is only shown in one flashback."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Jiren|Full Power",
+   "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power); form: Full Power (Full Power Jiren, Tournament of Power (Dragon Ball Super ep. 123-131))",
+   "summary": "Pushed by Goku, Jiren released his full power, a burning red aura and swollen muscles, and fought Ultra Instinct Goku before Goku and Frieza eliminated him together.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Full Power Energy Wave",
+     "Power Impact barrage"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Overwhelming durability"
+    ]
+   },
+   "weaknesses": [
+    "Overstraining exhausted him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Overstraining at full power leaves him exhausted"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Jiren",
+     "supports": "Dragon Ball Wiki: Full Power Jiren and the end of the Tournament of Power."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Mastered Ultra Instinct Goku at full power in the Tournament of Power finale.",
+     "citation": "Dragon Ball Super ep. 129-131 (Dragon Ball Wiki: Jiren)",
+     "depiction": "Dragon Ball Super anime and manga, Universe Survival arc (2017-2018)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His life before the Pride Troopers is only shown in one flashback."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A burning red aura and greater bulk; more power at the cost of stamina. Flight and martial arts carry over."
+  },
+  {
+   "id": "anime:Android 18",
+   "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super; the present-timeline Android 18 as the roster default",
+   "summary": "Android 18 was a human girl, Lazuli, turned into a cyborg with an infinite energy reactor by Dr. Gero. She and her twin Android 17 beat Vegeta, was absorbed by Cell, married Krillin, entered the 25th World Martial Arts Tournament and fought for Universe 7 in the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "tech"
+    ],
+    "techniques": [
+     "Power Blitz",
+     "Destructo Disc-style energy discs",
+     "Infinite-energy martial arts",
+     "Barrier"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Infinite stamina",
+     "Cyborg durability"
+    ]
+   },
+   "weaknesses": [
+    "Cell absorbed her",
+    "Gero's shutdown remote (later removed)"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "No ki signature, so allies cannot sense her"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Android_18",
+     "supports": "Wikipedia: Android 18, creation and story."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Android_18",
+     "supports": "Dragon Ball Wiki: Android 18, abilities, infinite energy, fights and the Tournament of Power."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Broke Super Saiyan Vegeta's arm in their first fight.",
+     "citation": "Android saga (Dragon Ball Wiki: Android 18)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Entered the 25th World Martial Arts Tournament and reached the final round before throwing it to Mr. Satan for prize money.",
+     "citation": "Buu saga (Wikipedia: Android 18)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Fought in the Tournament of Power for Universe 7 until she sacrificed herself to save Goku and Vegeta.",
+     "citation": "Dragon Ball Super ep. 125-126 (Dragon Ball Wiki: Android 18)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vegeta",
+     "result": "win",
+     "citation": "See source",
+     "note": "Android saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Cell",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Absorbed, Cell saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Shosa / Universe 2 fighters",
+     "result": "win",
+     "citation": "See source",
+     "note": "Tournament of Power",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies in every fight from the Android saga to the Tournament of Power (Dragon Ball Wiki: Android 18).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "A human-based cyborg built by Dr. Gero with an infinite energy reactor inside her body (Dragon Ball Wiki: Android 18).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Future timeline's Android 18 is a separate, villainous version and is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Krillin",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima; adult Krillin of Z and Super as the roster default",
+   "summary": "Krillin trained alongside Goku under Master Roshi and became his best friend. He fought in every World Martial Arts Tournament of their youth, faced the Saiyans and Frieza, married Android 18 and later became a police officer, fighting for Universe 7 in the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Destructo Disc (Kienzan)",
+     "Kamehameha",
+     "Solar Flare",
+     "Scattering Bullet",
+     "Turtle School martial arts"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Agility and tricks such as Solar Flare"
+    ]
+   },
+   "weaknesses": [
+    "Far weaker than the Saiyans",
+    "Has died several times"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Ki flight"
+   ],
+   "limitations": [
+    "Destructo Disc must be thrown and can miss"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Krillin",
+     "supports": "Wikipedia: Krillin's creation and story."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Krillin",
+     "supports": "Dragon Ball Wiki: Krillin, techniques, fights and Tournament of Power."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut off Frieza's tail with a Destructo Disc on Namek.",
+     "citation": "Namek saga (Dragon Ball Wiki: Krillin)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "claim": "Trained under Master Roshi alongside Goku and reached the semi-finals of the 21st World Martial Arts Tournament.",
+     "citation": "Dragon Ball ch. 35-43 (Wikipedia: Krillin)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Frieza",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed on Namek",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Nappa",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Saiyan saga",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    },
+    {
+     "opponent": "Universe 4 fighters",
+     "result": "win",
+     "citation": "See source",
+     "note": "Tournament of Power",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by ki from the Saiyan saga on, across Namek and in the Tournament of Power (Dragon Ball Wiki: Krillin).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Dragon Ball GT is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Master Roshi",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima; Master Roshi (Muten Roshi) as the roster default, with his MAX Power muscle form cataloged as a form",
+   "summary": "Master Roshi, the Turtle Hermit, is a centuries-old martial arts master who invented the Kamehameha and trained Goku, Krillin and earlier Ox-King and Grandpa Gohan. As Jackie Chun he fought Goku at the World Martial Arts Tournament, and in Dragon Ball Super he lasted deep into the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Kamehameha (inventor)",
+     "Evil Containment Wave (Mafuba)",
+     "Turtle School martial arts",
+     "Drunken Fist",
+     "Thunder Shock Surprise"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Masterful evasion and calm"
+    ]
+   },
+   "weaknesses": [
+    "Old and easily distracted by pretty women",
+    "Evil Containment Wave nearly kills him"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Turtle's back and on foot"
+   ],
+   "limitations": [
+    "MAX Power uses up his strength fast"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Master_Roshi",
+     "supports": "Wikipedia: Roshi, Jackie Chun disguise, Kamehameha, Mafuba and the Universe Survival arc."
+    },
+    {
+     "url": "https://dragonball.fandom.com/wiki/Master_Roshi",
+     "supports": "Dragon Ball Wiki: Master Roshi, techniques, MAX Power and fights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "As Jackie Chun, destroyed the moon with a MAX Power Kamehameha to stop Great Ape Goku at the 21st tournament.",
+     "citation": "Dragon Ball ch. 52 (Wikipedia: Master Roshi)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "claim": "Lasted deep into the Tournament of Power and passed on the calm that led Goku to Ultra Instinct.",
+     "citation": "Dragon Ball Super ep. 108 (Wikipedia: Master Roshi)",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    },
+    {
+     "claim": "Invented the Kamehameha after fifty years of practice and taught it to Goku.",
+     "citation": "Dragon Ball ch. 11 (Dragon Ball Wiki: Master Roshi)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Goku",
+     "result": "win",
+     "citation": "See source",
+     "note": "21st World Martial Arts Tournament final as Jackie Chun",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 0
+    },
+    {
+     "opponent": "Jiren",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Tournament of Power",
+     "depiction": "Dragon Ball Super (manga and anime, 2015-)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Dragon Ball GT is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs."
+  },
+  {
+   "id": "anime:Master Roshi|MAX Power",
+   "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima; form: MAX Power (MAX Power muscle form, first used to destroy the moon (Dragon Ball ch. 52))",
+   "summary": "Roshi swells his old body into a huge, muscled MAX Power form, which he used to destroy the moon with a Kamehameha and later to fight in the Tournament of Power.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "MAX Power Kamehameha",
+     "Muscle-powered strikes"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Muscle bulk"
+    ]
+   },
+   "weaknesses": [
+    "Burns through his strength fast"
+   ],
+   "depictions": [
+    {
+     "title": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "kind": "source"
+    },
+    {
+     "title": "Dragon Ball Super (manga and anime, 2015-)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Dragon Ball Daima (2024-2025 anime)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Turtle's back and on foot"
+   ],
+   "limitations": [
+    "MAX Power uses up his strength fast"
+   ],
+   "sources": [
+    {
+     "url": "https://dragonball.fandom.com/wiki/Master_Roshi",
+     "supports": "Dragon Ball Wiki: MAX Power and its uses."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Master_Roshi",
+     "supports": "Wikipedia: destroying the moon."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed the moon with a MAX Power Kamehameha.",
+     "citation": "Dragon Ball ch. 52 (Wikipedia: Master Roshi)",
+     "depiction": "Dragon Ball (manga 1984-1995) and Dragon Ball Z anime",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Dragon Ball GT is not counted."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/anime-dragon-ball-2a.cjs.",
+   "formDifferences": "A massively muscled body and far stronger Kamehameha, at the cost of agility and stamina; martial arts carry over."
+  }
+ ]
+}
