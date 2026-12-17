@@ -1,0 +1,1659 @@
+{
+ "batchId": "Claude manual-research batch invincible-20261217-guardians (Invincible pool)",
+ "schemaVersion": 1,
+ "pool": "invincible",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "The Image Comics Database (imagecomics.fandom.com) character pages, which cite each event by Invincible issue and cite The Official Handbook of the Invincible Universe for power levels, read in full on 2026-12-17, plus Wikipedia. The comic (#1-144) is the source; the Invincible Universe titles and the Prime Video series count as depictions. Each feat names its issue.",
+ "characters": [
+  {
+   "id": "invincible:Atom Eve",
+   "continuity": "Samantha Eve Wilkins (Atom Eve) of Kirkman's Invincible: the comic #2-144, Invincible Presents: Atom Eve and the Prime Video series",
+   "summary": "Samantha Eve Wilkins was engineered with the power to reshape matter at the subatomic level. A Teen Team member in high school, she turns barren land fertile in Africa, holds a force bubble in space against the Sequids (#39-40), regenerates after Conquest impales her and strips most of his skin away (#63-64), and becomes Mark's wife and partner.",
+   "offense": {
+    "domains": [
+     "energy",
+     "matter manipulation"
+    ],
+    "techniques": [
+     "Subatomic matter manipulation",
+     "Energy blasts and weapon constructs",
+     "Force fields and armour",
+     "Telekinesis (#113)",
+     "Flight on light constructs"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Force fields and energy armour",
+     "Regeneration from fatal wounds when her blocks break (#63-64)"
+    ]
+   },
+   "weaknesses": [
+    "Mental blocks stop her reshaping living matter",
+    "Her powers burn calories fast"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight at about 130 mph"
+   ],
+   "limitations": [
+    "Lost a leg to Robot's energy pulse (#111)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins",
+     "supports": "Image Comics Database: Samantha Eve Wilkins, 5'8\", red hair, first #2; matter manipulation, flight at 130 mph and force fields (OHIU #1), telekinesis (#113), energy blasts (#40, #113), regeneration (#63-64); Mars (#39-40); Conquest (#63-64); loses a leg to Robot (#111)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Atom Eve as Mark's ally and later partner."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Held a force bubble in open space and sealed a Martian ship during the Sequid war.",
+     "citation": "Invincible #39-40 (Image Comics Database: Samantha Eve Wilkins)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Regenerated after Conquest impaled her, then blasted most of his skin and muscle away.",
+     "citation": "Invincible #63-64 (Image Comics Database: Samantha Eve Wilkins)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Killed an alternate Mark during the Invincible War.",
+     "citation": "Invincible #60 (Image Comics Database: Samantha Eve Wilkins)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Conquest",
+     "result": "win",
+     "citation": "See source",
+     "note": "#64, after he impaled her in #63",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Flaxans",
+     "result": "win",
+     "citation": "See source",
+     "note": "With the Guardians, #14",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at about 130 mph on her own energy constructs (OHIU #1) and holds a force bubble in space during the Sequid war on Mars (#39-40).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Moves objects by thought: telekinesis is listed among her powers with an issue cite (#113, Image Comics Database: Samantha Eve Wilkins).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates from fatal wounds when trauma breaks her mental blocks: Conquest runs her through and she rebuilds her body (#63-64).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her top power level grows over the run; the drafted Eve is the early-run hero."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:The Immortal",
+   "continuity": "The Immortal of Kirkman's Invincible: the comic #7-144 and the Prime Video series",
+   "summary": "The Immortal has lived for more than three thousand years, from the Round Table to a stretch as U.S. president. Omni-Man beheads him with the original Guardians (#7); revived by the Mauler Twins (#9), he attacks Nolan and lands real blows before being torn in half (#10). Revived again (#13), he leads the new Guardians and survives decapitation in the Invincible War (#60).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength (about 50 tons)",
+     "Flight at escape velocity",
+     "Centuries of military tactics",
+     "Leadership"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Invulnerability: an anti-tank missile barely slows him",
+     "Regeneration and revival from a reattached head"
+    ]
+   },
+   "weaknesses": [
+    "Dismemberment leaves him catatonic until reassembled (#121)",
+    "Bouts of madness in an alternate future (#54)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight, including into space"
+   ],
+   "limitations": [
+    "Torn in half by Omni-Man (#10)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/The_Immortal",
+     "supports": "Image Comics Database: The Immortal, 6'4\", first #7; beheaded (#7); revived by the Mauler Twins (#9); torn in half by Nolan (#10); revived (#13); one-punches Magnattack (#19); decapitated and revived (#60); OHIU #1-2: Viltrumite-level power, flight, regeneration, revival, lifts 50 tons."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, the Immortal."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Landed real blows on Omni-Man before being torn in half.",
+     "citation": "Invincible #10 (Image Comics Database: The Immortal)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Revived after being decapitated, more than once.",
+     "citation": "Invincible #9, #60 (Image Comics Database: The Immortal)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Knocked out Magnattack with one punch.",
+     "citation": "Invincible #19 (Image Comics Database: The Immortal)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7 and #10",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Allen the Alien",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#43-44",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Mauler Twins",
+     "result": "win",
+     "citation": "See source",
+     "note": "Arrested them, #15",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at escape velocity within seconds and crosses from Switzerland to New Zealand in under four minutes (OHIU #1-2).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regrows organs and limbs in days and revives when his severed head is reattached (#9, #13; OHIU #1-2).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How strong he is next to an adult Viltrumite is told by the handbook rather than shown in a full fight."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Robot",
+   "continuity": "Rudolph \"Rudy\" Conners (Robot) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+   "summary": "Rudy Conners was born with a frail, deformed body and fought for years through a drone called Robot, leading the Teen Team and then the Guardians. With the Mauler Twins he moves his mind into a body cloned from Rex Splode (#35). He builds the Sequid link-breaker (#41), spends centuries ruling the Flaxans with Monster Girl (#92-94), and in the end seizes control of Earth.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "Remote-controlled combat drones",
+     "Engineering genius",
+     "Tactical leadership",
+     "Sonic and energy weapons he builds"
+    ],
+    "range": "melee / ranged drones"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armoured drone bodies take the hits for him"
+    ]
+   },
+   "weaknesses": [
+    "A frail human body behind the machines",
+    "Overconfidence in his own plans"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flying drones and aircraft"
+   ],
+   "limitations": [
+    "Without his machines he has an ordinary human body"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Rudolph_Conners",
+     "supports": "Image Comics Database: Rudolph Conners, first #2; Teen Team and Guardians leader; clone body (#35); remote drone control (#37); Sequid link-breaker (#41); Flaxan dimension (#92-94); Earth takeover."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Robot."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Built the device that broke the Sequid hive link.",
+     "citation": "Invincible #41 (Image Comics Database: Rudolph Conners)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Subdued the Mauler Twins with a giant drone.",
+     "citation": "Invincible #34 (Image Comics Database: Rudolph Conners)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mauler Twins",
+     "result": "win",
+     "citation": "See source",
+     "note": "#34",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Sequids",
+     "result": "win",
+     "citation": "See source",
+     "note": "#41",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fights through drones and robot bodies he builds and runs remotely, and built the device that broke the Sequid link (#37, #41).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His drone designs change through the run; the kit is the drone arsenal, not a single body."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Rex Splode",
+   "continuity": "Rex Sloan (Rex Splode) of Kirkman's Invincible: the comic #2-60, Invincible Presents: Atom Eve & Rex Splode and the Prime Video series",
+   "summary": "Rex Sloan was made into a living weapon as a child spy and became a cocky Teen Team hero. He kills three Lizard League members and loses a hand (#40), beats King Lizard though shot in the head (#41), and dies a hero in the Invincible War by detonating his own skeleton to kill an evil alternate Mark (#60).",
+   "offense": {
+    "domains": [
+     "explosive"
+    ],
+    "techniques": [
+     "Charges inorganic objects to explode",
+     "Precise throwing",
+     "Acrobatics and martial arts",
+     "Covert operations"
+    ],
+    "range": "melee / ranged projectile"
+   },
+   "defense": {
+    "mechanisms": [
+     "Durable for a human: survived Monster Girl's beating (#9) and a gunshot to the head (#41)"
+    ]
+   },
+   "weaknesses": [
+    "Can only charge inorganic matter"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running and acrobatics"
+   ],
+   "limitations": [
+    "Killed himself to stop an alternate Mark (#60)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Rex_Sloan",
+     "supports": "Image Comics Database: Rex Sloan, 5'11\", first #2, died #60; molecular acceleration of inorganic matter (OHIU #2); lifts 1,000 lb; martial arts and acrobatics; covert operative origin; cybernetic hand (#43); kills Lizard League members (#40); beats King Lizard (#41)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Rex Splode."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Salamander, Iguana and Komodo Dragon of the Lizard League.",
+     "citation": "Invincible #40 (Image Comics Database: Rex Sloan)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Detonated his own skeleton to kill an alternate Mark who had survived a nuke.",
+     "citation": "Invincible #60 (Image Comics Database: Rex Sloan)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Lizard League",
+     "result": "win",
+     "citation": "See source",
+     "note": "#40-41",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Monster Girl",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Guardians tryout, #9",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "His power came from chemical and cybernetic enhancement as a child spy, and he fights with a cybernetic left hand after #43 (Image Comics Database: Rex Sloan).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Raised and trained as a covert operative and assassin for Director Radcliffe (Invincible Presents: Atom Eve & Rex Splode #1-3; OHIU #2).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His cybernetic hand is a replacement limb; his power is in his body."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Dupli-Kate",
+   "continuity": "Katherine Cha (Dupli-Kate) of Kirkman's Invincible: the comic #2-144 and the Prime Video series",
+   "summary": "Kate Cha can make copies of herself whose minds are linked. She fights with the Teen Team and the Guardians, seems to die against the Lizard League but survives through a hidden copy (#40, #46), is captured by Doc Seismic (#48-49), and leaves the team to raise a family after losing her last copy in the Invincible War (#60-61).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Self-duplication",
+     "Telepathic link between duplicates",
+     "Mixed martial arts"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Any surviving duplicate keeps her alive (#46)"
+    ]
+   },
+   "weaknesses": [
+    "Each duplicate is only as tough as an ordinary woman"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running"
+   ],
+   "limitations": [
+    "Her duplicates can be killed one by one"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Kate_Cha",
+     "supports": "Image Comics Database: Kate Cha, 5'6\", first #2; curse origin (#25); duplication with telepathic link and mixed martial arts (OHIU #1); survives via a hidden copy (#40, #46); Doc Seismic (#48-49); Invincible War (#60)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Dupli-Kate."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Survived the Lizard League through a duplicate kept safe elsewhere.",
+     "citation": "Invincible #40, #46 (Image Comics Database: Kate Cha)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Fought the Flaxans and the Sequids with the Guardians.",
+     "citation": "Invincible #14, #39-40 (Image Comics Database: Kate Cha)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Komodo Dragon",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#40 (survived through a copy)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "Her power comes from an ancient emperor's curse on the Cha family line (#25). Judgement call: a magical origin, though she casts no spells.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Her duplicates are telepathically linked, sharing what each one sees and knows (OHIU #1, cited by the Image Comics Database: Kate Cha).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The upper limit on her number of copies is never fixed."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Monster Girl",
+   "continuity": "Amanda (Monster Girl) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+   "summary": "Amanda was cursed to turn into a huge green monster, and each change makes her younger. She beats Rex at the Guardians tryouts (#9), knocks out Tether Tyrant in one blow (#19), fights the Sequids in space (#39-40), and spends centuries in the Flaxan dimension with Robot, where she has a son (#92-94).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Monster-form strength (60+ tons)",
+     "Hand-to-hand fighting"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bulletproof monster hide that resists heat, cold, radiation and explosions"
+    ]
+   },
+   "weaknesses": [
+    "Every change reverses her aging",
+    "Cannot survive long in space (#116)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running and leaping"
+   ],
+   "limitations": [
+    "Thragg knocked her away and nearly killed her (#88)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Amanda",
+     "supports": "Image Comics Database: Amanda, monster form 12 ft and 2,800 lb, first #9; curse origin and reverse aging (#25); lifts 60+ tons and bulletproof (OHIU #2); KOs Tether Tyrant (#19); healing (IU #6, #116); Flaxan dimension (#92-94)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Monster Girl."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Knocked out Tether Tyrant with one blow.",
+     "citation": "Invincible #19 (Image Comics Database: Amanda)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Tore apart Robot's upgraded automatons.",
+     "citation": "Invincible #142 (Image Comics Database: Amanda)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Rex Splode",
+     "result": "win",
+     "citation": "See source",
+     "note": "Tryouts, #9",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Tether Tyrant",
+     "result": "win",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thragg",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#88",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic",
+     "claim": "Her monster form is the result of a curse laid on her by a practitioner's grandmother (#25). Judgement call: a magical origin, though she casts no spells.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals when she reverts from monster form (Invincible Universe #6) and regenerates (#116).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Her monster form stands 12 feet tall and weighs 2,800 lb (OHIU #2, cited by the Image Comics Database: Amanda).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her human form is drafted only as the source of the monster; fights use the monster form."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Shrinking Ray",
+   "continuity": "Raymond (Shrinking Ray) of Kirkman's Invincible: the comic #9-40. The Prime Video series has a woman, Shrinking Rae, in this role; the drafted hero is the comic's Ray.",
+   "summary": "Ray joins the Guardians at the tryouts (#9). At six inches he can keep his full weight and punch at normal strength, or shed mass and drift. He fights the Flaxans (#14, #16) and Omnipotus (#27), beats Magmaniac from inside his head (#19) and sneaks up on Mastermind (#31). The Komodo Dragon swallows him whole in the Lizard League attack (#40).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Shrinks to about six inches",
+     "Keeps his weight to hit at full strength",
+     "Escape artistry",
+     "Stealth"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hard to hit at six inches"
+    ]
+   },
+   "weaknesses": [
+    "Ordinary human toughness"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Slow drifting when he sheds mass"
+   ],
+   "limitations": [
+    "Swallowed whole by the Komodo Dragon (#40)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Shrinking_Ray",
+     "supports": "Image Comics Database: Shrinking Ray (Raymond), 5'11\", first #9, died #40; shrinks to six inches, keeps or sheds weight, drifts slowly (OHIU #2); Flaxans (#14, #16); beats Magmaniac from inside his head (#19); Omnipotus (#27); sneaks up on Mastermind (#31)."
+    },
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Shrinking_Rae",
+     "supports": "Image Comics Database: Shrinking Rae, the Prime Video series' woman in the same role."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Magmaniac by crawling into his head.",
+     "citation": "Invincible #19 (Image Comics Database: Shrinking Ray)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Snuck up on Mastermind unseen.",
+     "citation": "Invincible #31 (Image Comics Database: Shrinking Ray)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Magmaniac",
+     "result": "win",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Komodo Dragon",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Swallowed whole, #40",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Sheds mass to drift and fall slowly (OHIU #2). Judgement call: a slow glide counts for flight, as with other gliders.",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Crept up on Mastermind unseen at six inches tall (#31) and beat Magmaniac by crawling inside his head (#19).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The show's Shrinking Rae is a different character; this record is the comic's Ray only."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Black Samson",
+   "continuity": "Markus Grimshaw (Black Samson) of Kirkman's Invincible: the comic #6-112 and the Prime Video series",
+   "summary": "Markus Grimshaw is a Guardian from before Omni-Man's massacre. He loses his powers and fights in a power suit (#6-8), is mauled by Battle Beast (#19-22), and gets his powers back stronger in time to turn the fight against Omnipotus (#27). He fights in the Sequid war (#40) and is the first hero killed in Robot's takeover (#112).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength (45 tons)",
+     "Leaps of 150 ft up and 300 ft across",
+     "Hand-to-hand fighting"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstands high-calibre bullets and a terminal-velocity fall",
+     "Accelerated healing"
+    ]
+   },
+   "weaknesses": [
+    "No flight"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Great leaps"
+   ],
+   "limitations": [
+    "Nearly killed by Battle Beast (#19)",
+    "Killed by Robot's energy blast (#112)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Markus_Grimshaw",
+     "supports": "Image Comics Database: Markus Grimshaw, 6'2\", first #6, died #112; lifts 45 tons, leaps 300 ft, bullet-resistant, accelerated healing (OHIU #1-2); power suit (#6-8); Battle Beast (#19-22); powers return, Omnipotus (#27); Mastermind (#31); Sequids (#40)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Black Samson as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned the fight against Omnipotus when his powers came back.",
+     "citation": "Invincible #27 (Image Comics Database: Markus Grimshaw)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Survived a terminal-velocity fall and landed on his feet.",
+     "citation": "OHIU #1 (Image Comics Database: Markus Grimshaw)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Battle Beast",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Omnipotus",
+     "result": "win",
+     "citation": "See source",
+     "note": "With the Guardians, #27",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Has an accelerated healing factor (OHIU #1, cited by the Image Comics Database: Markus Grimshaw).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His power-suit period (#6-8) is not drafted; the record is the powered Samson."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Bulletproof",
+   "continuity": "Zandale Randolph (Bulletproof) of Kirkman's Invincible: the comic #9-144 and the Prime Video series",
+   "summary": "Zandale Randolph got his powers from his twin brother's experiment (#97). He joins the Guardians (#14), is nearly killed by Battle Beast (#19), loses a hand in the Invincible War (#60), and fills in as Invincible (#90). He accidentally kills his father and hides it (#97), then sides with Robot.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Kinetic energy absorption",
+     "Flight at 750 mph",
+     "Super strength",
+     "Super speed"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerability, \"almost as invulnerable as Omni-Man\" (#14)",
+     "Resists energy attacks"
+    ]
+   },
+   "weaknesses": [
+    "Drained after full exertion",
+    "Vulnerable to strangling and crushing (OHIU #1)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight at 750 mph, into space"
+   ],
+   "limitations": [
+    "Lost a hand in the Invincible War (#60)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Zandale_Randolph",
+     "supports": "Image Comics Database: Zandale Randolph, 6'0\", first #9; kinetic absorption, flight at 750 mph, near-invulnerability (OHIU #1; #14); Battle Beast (#19, #21); loses a hand (#60); fills in as Invincible (#90); kills his father (#97)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Bulletproof as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought on even terms with Dinosaurus and with Octoboss.",
+     "citation": "Invincible #91-92 (Image Comics Database: Zandale Randolph)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Smashed Atom Eve's constructs.",
+     "citation": "Invincible #142 (Image Comics Database: Zandale Randolph)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Battle Beast",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Walking Dread",
+     "result": "win",
+     "citation": "See source",
+     "note": "#90",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at about 750 mph and into space, though he still needs air (OHIU #1; #88).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Recovered within about two weeks from Battle Beast's beating (#21), an accelerated recovery for the injuries shown.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His speed claim (as fast as Red Rush, #14) is a teammate's comparison."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Darkwing",
+   "continuity": "Darkwing of Kirkman's Invincible: the comic #7 (with flashbacks, #11) and the Prime Video series",
+   "summary": "Darkwing is the wealthy vigilante of Midnight City, a place of endless night, and mentor to Night Boy, who becomes Darkwing II. A genius scientist, detective and master of disguise, he served with the original Guardians of the Globe until Omni-Man killed them all (#7).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Gadgets of his own design",
+     "Detective work",
+     "Master of disguise",
+     "Hand-to-hand combat"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armoured costume"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary human body"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Vehicles and grapples"
+   ],
+   "limitations": [
+    "Killed by Omni-Man with the original Guardians (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Darkwing",
+     "supports": "Image Comics Database: Darkwing, 6'2\", first #7, died #7; no powers; genius scientist, criminologist, tactician, master of disguise; peak condition and daily combat training (OHIU #1); mentor of Night Boy."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Darkwing as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Served as a founding-era Guardian beside superhumans with no powers of his own.",
+     "citation": "OHIU #1 (Image Comics Database: Darkwing)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Trained Night Boy, who became Darkwing II.",
+     "citation": "OHIU #1 (Image Comics Database: Darkwing)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "A genius scientist who fights with gadgets and equipment he builds himself (OHIU #1, cited by the Image Comics Database: Darkwing).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "A night vigilante and master of disguise in a city of endless night (OHIU #1, cited by the Image Comics Database: Darkwing).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His solo cases happen off-page; the record rests on the handbook."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:War Woman",
+   "continuity": "Holly Haven (War Woman) of Kirkman's Invincible: the comic #7 (and the later relaunch issues) and the Prime Video series",
+   "summary": "Holly Haven was born in Amazonia, daughter of the queen of the Other Realms, and lived on Earth as a Boston executive. Nearly impervious, she lifts 55 tons, flies by commanding gravitons and is trained in armed combat. She served with the original Guardians until Omni-Man killed them (#7).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength (55 tons)",
+     "Graviton-powered flight",
+     "Classical armed combat with a mace",
+     "Military strategy"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-impervious body"
+    ]
+   },
+   "weaknesses": [
+    "No match for a Viltrumite (#7)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Killed by Omni-Man with the original Guardians (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/War_Woman",
+     "supports": "Image Comics Database: War Woman (Holly Haven), 6'0\", first #7, died #7; princess of the Other Realms; near-impervious, lifts 55 tons, graviton flight, classical armed combat, military strategist (OHIU #2)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, War Woman as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought beside the original Guardians as one of their heaviest hitters.",
+     "citation": "OHIU #2 (Image Comics Database: War Woman)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Beat the Lizard League and the Flaxans in the relaunch issues.",
+     "citation": "Invincible #126 (Image Comics Database: War Woman)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Lizard League",
+     "result": "win",
+     "citation": "See source",
+     "note": "#126",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: War Woman).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Most of her career predates the comic's start and is told by the handbook."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Red Rush",
+   "continuity": "Josef (Red Rush) of Kirkman's Invincible: the comic #7 and the Prime Video series",
+   "summary": "Josef is Russia's top hero, named Red Rush by the American press. He runs well over 400 mph, can do several rescues in the time it takes to finish a conversation, and his body withstands the effects of his speed. Omni-Man kills him with the other original Guardians (#7).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super speed over 400 mph",
+     "Reflexes ten times an Olympic athlete's",
+     "Runs for hours"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Speed: hard to catch"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary human's toughness"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running at over 400 mph"
+   ],
+   "limitations": [
+    "Killed by Omni-Man (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Red_Rush",
+     "supports": "Image Comics Database: Red Rush (Josef), 5'11\", Russian, first #7, died #7; speed over 400 mph, reflexes, stamina, resistance to speed effects (OHIU #2)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Red Rush as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Made several rescues in the middle of a conversation.",
+     "citation": "Invincible #7 (Image Comics Database: Red Rush)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "His top speed is given only as well over 400 mph."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Aquarus",
+   "continuity": "Aquarus of Kirkman's Invincible: the comic #7 and the Prime Video series",
+   "summary": "Aquarus is the fish-like King of Atlantis and a member of the original Guardians. He lifts about 12 tons when wet, swims at up to 500 mph and throws spheres of water that hit like 150 lb of TNT. Omni-Man kills him with the other Guardians (#7), and Mark is later named heir to his killer's claim (#15).",
+   "offense": {
+    "domains": [
+     "water"
+    ],
+    "techniques": [
+     "Hydrokinesis: water spheres",
+     "Atlantean strength (about 12 tons wet)",
+     "Supercavitating swim"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Withstands ocean pressure and cold"
+    ]
+   },
+   "weaknesses": [
+    "Weakens out of water: about 4 tons after an hour dry"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Swimming at up to 500 mph"
+   ],
+   "limitations": [
+    "Killed by Omni-Man (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Aquarus",
+     "supports": "Image Comics Database: Aquarus, 6'3\", Atlantean, King of Atlantis, first #7, died #7; amphibious, strength 12 tons wet and 4 tons dry, swims 63-500 mph, hydrokinesis (OHIU #1)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Aquarus as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Rules Atlantis as its king.",
+     "citation": "OHIU #1 (Image Comics Database: Aquarus)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "Amphibious without limit; swims at 63 mph, or 500 mph by supercavitation, and withstands ocean depths (OHIU #1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His fights before #7 are told only by the handbook."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Martian Man",
+   "continuity": "Martian Man of Kirkman's Invincible: the comic #7 and the Prime Video series",
+   "summary": "Martian Man came to Earth from Mars in the 1970s and joined the original Guardians. He can become other people, animals or composites, grow to ten times his mass and stretch, flies by commanding gravitons, regenerates and survives the vacuum of space. Omni-Man kills him with the other Guardians (#7).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Shape-shifting into people, animals and composite forms",
+     "Telepathic communication",
+     "Graviton flight",
+     "Elasticity"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survives vacuum and re-entry heat",
+     "Regeneration"
+    ]
+   },
+   "weaknesses": [
+    "Strength only about 2 tons even as a gorilla"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Graviton flight"
+   ],
+   "limitations": [
+    "Killed by Omni-Man (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Martian_Man",
+     "supports": "Image Comics Database: Martian Man, 6'6\", Martian, first #7, died #7; shape-shifting into people and animals, telepathy, graviton flight, regeneration, survives vacuum (OHIU #2)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Martian Man as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Copies people well enough to beat retina and fingerprint scans.",
+     "citation": "OHIU #2 (Image Comics Database: Martian Man)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by manipulating gravitons (OHIU #2, cited by the Image Comics Database: Martian Man).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Talks telepathically with anyone in his line of sight (OHIU #2, cited by the Image Comics Database: Martian Man).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Can copy people well enough to fool retina and fingerprint scans (OHIU #2), a power for infiltration.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates from injuries (OHIU #2, cited by the Image Comics Database: Martian Man).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His career before #7 is told only by the handbook."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Green Ghost",
+   "continuity": "Green Ghost of Kirkman's Invincible: the comic #7. In the comic he is the second Green Ghost, a man; the Prime Video series has a woman in the role. The drafted hero is the comic's.",
+   "summary": "The Green Ghost of #7 is a newer hero who replaced the original and had been active about a month. He reduces his atomic mass to near zero to fly and pass through matter, makes green clouds solid enough to carry a man, and can scramble a body by phasing through it. Omni-Man kills him with the other Guardians (#7).",
+   "offense": {
+    "domains": [
+     "phasing"
+    ],
+    "techniques": [
+     "Intangibility at will",
+     "High-speed flight",
+     "Solid green cloud constructs",
+     "Phasing through a body to scramble it"
+    ],
+    "range": "melee / short range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Intangibility: attacks pass through him"
+    ]
+   },
+   "weaknesses": [
+    "Only a month of experience"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "High-speed flight, space survival"
+   ],
+   "limitations": [
+    "Killed by Omni-Man (#7)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Green_Ghost_II",
+     "supports": "Image Comics Database: Green Ghost II, 6'0\", male, first #7, died #7; replaced the original Green Ghost; near-zero mass, green cloud constructs, high-speed flight, intangibility, phasing through living beings scrambles them, space survival (OHIU #1)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Green Ghost as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Phasing through synthetic beings makes them explode.",
+     "citation": "Invincible #7 (Image Comics Database: Green Ghost II)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#7",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at high speed in his near-massless state and survives in space (OHIU #1, cited by the Image Comics Database: Green Ghost II).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The show's Green Ghost is a woman; this record is the comic's man."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Darkwing II",
+   "continuity": "Benjamin Taylor (Darkwing II) of Kirkman's Invincible: the comic #21-144 and the Prime Video series",
+   "summary": "Benjamin Taylor was Night Boy, sidekick to the original Darkwing. As the new Darkwing he kills criminals in Midnight City until Mark stops him (#21). He beats Doc Seismic by dragging him into the Shadowverse (#49), joins the Guardians (#51), and drags an evil Mark into the Shadowverse in the Invincible War, where he is lost until #144.",
+   "offense": {
+    "domains": [
+     "shadow",
+     "gadgets"
+    ],
+    "techniques": [
+     "Shadowverse travel",
+     "Gadgets: explosives, smoke bombs, bolarangs, grapple gun",
+     "Acrobatics and martial arts",
+     "Strength exoskeleton"
+    ],
+    "range": "melee / ranged projectile"
+   },
+   "defense": {
+    "mechanisms": [
+     "Thin strength exoskeleton",
+     "Escape into the Shadowverse"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary human body"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Shadowverse jumps across long distances"
+   ],
+   "limitations": [
+    "Mark felt his blows but was not hurt (#21)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Darkwing_II",
+     "supports": "Image Comics Database: Darkwing II (Benjamin Taylor), 5'11\", first #21; Shadowverse travel, acrobatics, martial arts, gadgets (OHIU #1); exoskeleton (#21); beats Doc Seismic (#49); joins the Guardians (#51); lost in the Shadowverse (#60), rescued (#144)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Globe",
+     "supports": "Wikipedia: Guardians of the Globe, Darkwing II as a member."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Doc Seismic by pulling him into the Shadowverse.",
+     "citation": "Invincible #49 (Image Comics Database: Darkwing II)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Dragged an evil alternate Mark into the Shadowverse.",
+     "citation": "Invincible #60 (Image Comics Database: Darkwing II)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Surrendered, #21",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Doc Seismic",
+     "result": "win",
+     "citation": "See source",
+     "note": "#49",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Fights with gadgets: explosives, nerve toxins, smoke bombs, bolarangs, a grapple gun and a thin strength exoskeleton (OHIU #1; #21).",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Strikes from shadows and smoke and slips away through the Shadowverse (#21, #49).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Steps into the Shadowverse through shadows, where a short trip crosses a long distance on Earth (OHIU #1, cited by the Image Comics Database: Darkwing II).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How the Shadowverse works is never fully explained."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  }
+ ]
+}

@@ -13927,6 +13927,1834 @@ const notes={
    "He is a full-grown adult wrestler in every depiction on the page."
   ]
  },
+ "invincible:Allen the Alien": {
+  "magic": [
+   "no",
+   "Allen the Alien's abilities come from his bred Unopan physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Allen the Alien has no water-breathing or swimming power; water is only terrain for his Unopan strength, toughness and combat training."
+  ],
+  "fire": [
+   "no",
+   "Allen the Alien never projects or commands flame; his attacks are Unopan strength, toughness and combat training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Allen the Alien's arsenal of Unopan strength, toughness and combat training."
+  ],
+  "electric": [
+   "no",
+   "Allen the Alien does not generate or channel electricity; his power set is Unopan strength, toughness and combat training."
+  ],
+  "tech": [
+   "no",
+   "Allen the Alien's power comes from his bred Unopan physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Allen the Alien fights in the open with Unopan strength, toughness and combat training; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Allen the Alien travels by space flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", Allen the Alien stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Allen the Alien is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Allen the Alien is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Allen the Alien is an adult (Champion Evaluation Officer and later leader of the Coalition of Planets) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Allen the Alien has superhuman powers (Unopan strength, toughness and combat training), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Angstrom Levy": {
+  "flight": [
+   "no",
+   "Angstrom Levy gets around by portals and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Angstrom Levy's abilities come from a mind holding the memories of countless versions of himself; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Angstrom Levy reads no minds and moves nothing by thought; he fights with portals to other realities and energy orbs."
+  ],
+  "aquatic": [
+   "no",
+   "Angstrom Levy has no water-breathing or swimming power; water is only terrain for his portals to other realities and energy orbs."
+  ],
+  "fire": [
+   "no",
+   "Angstrom Levy never projects or commands flame; his attacks are portals to other realities and energy orbs."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Angstrom Levy's arsenal of portals to other realities and energy orbs."
+  ],
+  "electric": [
+   "no",
+   "Angstrom Levy does not generate or channel electricity; his power set is portals to other realities and energy orbs."
+  ],
+  "tech": [
+   "no",
+   "The memory machine that changed him was the Mauler Twins' (#24); his portals are his own power, not a device."
+  ],
+  "stealth": [
+   "no",
+   "Angstrom Levy fights in the open with portals to other realities and energy orbs; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "healing": [
+   "no",
+   "Angstrom Levy neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'10\", Angstrom Levy stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Angstrom Levy is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Angstrom Levy is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Angstrom Levy is an adult (a scientist turned Mark's nemesis) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Angstrom Levy has superhuman powers (portals to other realities and energy orbs), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Anissa": {
+  "magic": [
+   "no",
+   "Anissa's abilities come from her Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Anissa reads no minds and moves nothing by thought; she fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Anissa has no water-breathing or swimming power; water is only terrain for her Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Anissa never projects or commands flame; her attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Anissa's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Anissa does not generate or channel electricity; her power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Anissa's power comes from her Viltrumite physiology, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Anissa fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Anissa travels by Viltrumite flight; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Anissa neither regenerates nor heals others; wounds keep her out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Anissa stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "She wears the Viltrumite uniform with black hair; red is not part of her look."
+  ],
+  "kids": [
+   "no",
+   "Anissa is an adult (a Viltrumite soldier thousands of years old) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Anissa has superhuman powers (Viltrumite strength, speed, flight and toughness), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Aquarus": {
+  "flight": [
+   "no",
+   "Aquarus gets around by swimming at up to 500 mph and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Aquarus's abilities come from his Atlantean physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Aquarus reads no minds and moves nothing by thought; he fights with hydrokinesis and Atlantean strength."
+  ],
+  "fire": [
+   "no",
+   "Aquarus never projects or commands flame; his attacks are hydrokinesis and Atlantean strength."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Aquarus's arsenal of hydrokinesis and Atlantean strength."
+  ],
+  "electric": [
+   "no",
+   "Aquarus does not generate or channel electricity; his power set is hydrokinesis and Atlantean strength."
+  ],
+  "tech": [
+   "no",
+   "Aquarus's power comes from his Atlantean physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Aquarus fights in the open with hydrokinesis and Atlantean strength; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Aquarus travels by swimming at up to 500 mph; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Aquarus neither regenerates nor heals others; wounds keep him out of action like any Atlantean."
+  ],
+  "giants": [
+   "no",
+   "At 6'3\", Aquarus stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Aquarus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Aquarus is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Aquarus is an adult (King of Atlantis and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Aquarus has superhuman powers (hydrokinesis and Atlantean strength), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Atom Eve": {
+  "magic": [
+   "no",
+   "Atom Eve's abilities come from powers built into her by a government program; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Atom Eve has no water-breathing or swimming power; water is only terrain for her matter-reshaping energy, force fields and constructs."
+  ],
+  "fire": [
+   "no",
+   "She reshapes matter and throws pink energy blasts; she is never shown fighting with flame as her weapon."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Atom Eve's arsenal of matter-reshaping energy, force fields and constructs."
+  ],
+  "electric": [
+   "no",
+   "Atom Eve does not generate or channel electricity; her power set is matter-reshaping energy, force fields and constructs."
+  ],
+  "tech": [
+   "no",
+   "Her power is subatomic matter manipulation built into her body, not a suit or gadget she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Atom Eve fights in the open with matter-reshaping energy, force fields and constructs; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Atom Eve travels by flight on light constructs; she never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 5'8\", Atom Eve stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Red hair, but her costume and energy are pink and white (judgement call: hair colour alone is not a red design)."
+  ],
+  "mortal": [
+   "no",
+   "Atom Eve has superhuman powers (matter-reshaping energy, force fields and constructs), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Battle Beast": {
+  "flight": [
+   "no",
+   "Battle Beast gets around by leaping and space travel by ship or portal and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Battle Beast's abilities come from his Dornian physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Battle Beast reads no minds and moves nothing by thought; he fights with a mace, fangs, claws and endless battle rage."
+  ],
+  "aquatic": [
+   "no",
+   "Battle Beast has no water-breathing or swimming power; water is only terrain for his a mace, fangs, claws and endless battle rage."
+  ],
+  "fire": [
+   "no",
+   "Battle Beast never projects or commands flame; his attacks are a mace, fangs, claws and endless battle rage."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Battle Beast's arsenal of a mace, fangs, claws and endless battle rage."
+  ],
+  "electric": [
+   "no",
+   "Battle Beast does not generate or channel electricity; his power set is a mace, fangs, claws and endless battle rage."
+  ],
+  "tech": [
+   "no",
+   "Battle Beast's power comes from his Dornian physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Battle Beast fights in the open with a mace, fangs, claws and endless battle rage; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Battle Beast travels by leaping and space travel by ship or portal; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 7'2\", Battle Beast stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Battle Beast is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "White lion-like mane and dark armour; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Battle Beast is an adult (a wandering Dornian warrior who lives for a worthy fight) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Battle Beast has superhuman powers (a mace, fangs, claws and endless battle rage), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Black Samson": {
+  "flight": [
+   "no",
+   "Black Samson gets around by leaps of up to 300 feet and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Black Samson's abilities come from his own superhuman body; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Black Samson reads no minds and moves nothing by thought; he fights with super strength and great leaps."
+  ],
+  "aquatic": [
+   "no",
+   "Black Samson has no water-breathing or swimming power; water is only terrain for his super strength and great leaps."
+  ],
+  "fire": [
+   "no",
+   "Black Samson never projects or commands flame; his attacks are super strength and great leaps."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Black Samson's arsenal of super strength and great leaps."
+  ],
+  "electric": [
+   "no",
+   "Black Samson does not generate or channel electricity; his power set is super strength and great leaps."
+  ],
+  "tech": [
+   "no",
+   "He wore a power suit only while his powers were gone (#6-8); his returning strength is his own body."
+  ],
+  "stealth": [
+   "no",
+   "Black Samson fights in the open with super strength and great leaps; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Black Samson travels by leaps of up to 300 feet; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Black Samson stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Black Samson is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Black Samson is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Black Samson is an adult (an original Guardian of the Globe) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Black Samson has superhuman powers (super strength and great leaps), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Bulletproof": {
+  "magic": [
+   "no",
+   "Bulletproof's abilities come from an experiment by his brother; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Bulletproof reads no minds and moves nothing by thought; he fights with near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "aquatic": [
+   "no",
+   "Bulletproof has no water-breathing or swimming power; water is only terrain for his near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "fire": [
+   "no",
+   "Bulletproof never projects or commands flame; his attacks are near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Bulletproof's arsenal of near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "electric": [
+   "no",
+   "Bulletproof does not generate or channel electricity; his power set is near-invulnerability, flight and strength fed by absorbed energy."
+  ],
+  "tech": [
+   "no",
+   "Bulletproof's power comes from an experiment by his brother, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Bulletproof fights in the open with near-invulnerability, flight and strength fed by absorbed energy; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Bulletproof travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", Bulletproof stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Bulletproof is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Bulletproof is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Bulletproof is an adult (a Guardians of the Globe hero) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Bulletproof has superhuman powers (near-invulnerability, flight and strength fed by absorbed energy), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Cecil Stedman": {
+  "flight": [
+   "no",
+   "Cecil Stedman gets around by GDA teleportation and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Cecil Stedman's abilities come from training and the Global Defense Agency; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Cecil Stedman reads no minds and moves nothing by thought; he fights with firearms, agents and a teleporter."
+  ],
+  "aquatic": [
+   "no",
+   "Cecil Stedman has no water-breathing or swimming power; water is only terrain for his firearms, agents and a teleporter."
+  ],
+  "fire": [
+   "no",
+   "Cecil Stedman never projects or commands flame; his attacks are firearms, agents and a teleporter."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Cecil Stedman's arsenal of firearms, agents and a teleporter."
+  ],
+  "electric": [
+   "no",
+   "Cecil Stedman does not generate or channel electricity; his power set is firearms, agents and a teleporter."
+  ],
+  "stealth": [
+   "no",
+   "Cecil Stedman fights in the open with firearms, agents and a teleporter; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "healing": [
+   "no",
+   "Cecil Stedman neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Cecil Stedman stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Cecil Stedman is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Cecil Stedman is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Cecil Stedman is an adult (director of the Global Defense Agency) in every era of the story."
+  ]
+ },
+ "invincible:Conquest": {
+  "magic": [
+   "no",
+   "Conquest's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Conquest reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "aquatic": [
+   "no",
+   "Conquest has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "fire": [
+   "no",
+   "Conquest never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Conquest's arsenal of Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "electric": [
+   "no",
+   "Conquest does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a cybernetic arm."
+  ],
+  "tech": [
+   "no",
+   "His cybernetic right arm is a prosthetic limb; his power is his Viltrumite body, not the machine."
+  ],
+  "stealth": [
+   "no",
+   "Conquest fights in the open with Viltrumite strength, speed, flight and toughness and a cybernetic arm; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Conquest travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Conquest neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At about 6'4\", Conquest stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Conquest is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "An old, scarred Viltrumite in the empire's dark uniform with a metal arm; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Conquest is an adult (a veteran Viltrumite soldier sent to bring Earth into the empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Conquest has superhuman powers (Viltrumite strength, speed, flight and toughness and a cybernetic arm), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Darkwing": {
+  "flight": [
+   "no",
+   "Darkwing gets around by vehicles and grapples and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Darkwing's abilities come from training and wealth; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Darkwing reads no minds and moves nothing by thought; he fights with gadgets, detective skill and hand-to-hand training."
+  ],
+  "aquatic": [
+   "no",
+   "Darkwing has no water-breathing or swimming power; water is only terrain for his gadgets, detective skill and hand-to-hand training."
+  ],
+  "fire": [
+   "no",
+   "Darkwing never projects or commands flame; his attacks are gadgets, detective skill and hand-to-hand training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Darkwing's arsenal of gadgets, detective skill and hand-to-hand training."
+  ],
+  "electric": [
+   "no",
+   "Darkwing does not generate or channel electricity; his power set is gadgets, detective skill and hand-to-hand training."
+  ],
+  "teleport": [
+   "no",
+   "Darkwing travels by vehicles and grapples; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Darkwing neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Darkwing stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Darkwing is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Darkwing is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Darkwing is an adult (the vigilante of Midnight City and an original Guardian) in every era of the story."
+  ]
+ },
+ "invincible:Darkwing II": {
+  "flight": [
+   "no",
+   "Darkwing II gets around by travel through the Shadowverse and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Darkwing II's abilities come from training and the Shadowverse; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Darkwing II reads no minds and moves nothing by thought; he fights with shadow-world travel, gadgets and martial arts."
+  ],
+  "aquatic": [
+   "no",
+   "Darkwing II has no water-breathing or swimming power; water is only terrain for his shadow-world travel, gadgets and martial arts."
+  ],
+  "fire": [
+   "no",
+   "Darkwing II never projects or commands flame; his attacks are shadow-world travel, gadgets and martial arts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Darkwing II's arsenal of shadow-world travel, gadgets and martial arts."
+  ],
+  "electric": [
+   "no",
+   "Darkwing II does not generate or channel electricity; his power set is shadow-world travel, gadgets and martial arts."
+  ],
+  "healing": [
+   "no",
+   "Darkwing II neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Darkwing II stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Darkwing II is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Darkwing II is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Darkwing II is an adult (Darkwing's former sidekick Night Boy, later a Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "His passage through the Shadowverse is beyond any ordinary human, so he is not counted as a plain mortal (judgement call)."
+  ]
+ },
+ "invincible:Dinosaurus": {
+  "flight": [
+   "no",
+   "Dinosaurus gets around by running, and GDA-style teleport tech and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Dinosaurus's abilities come from his transformation; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Dinosaurus reads no minds and moves nothing by thought; he fights with a giant dinosaur form with fangs and claws."
+  ],
+  "aquatic": [
+   "no",
+   "Dinosaurus has no water-breathing or swimming power; water is only terrain for his a giant dinosaur form with fangs and claws."
+  ],
+  "fire": [
+   "no",
+   "Dinosaurus never projects or commands flame; his attacks are a giant dinosaur form with fangs and claws."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Dinosaurus's arsenal of a giant dinosaur form with fangs and claws."
+  ],
+  "electric": [
+   "no",
+   "Dinosaurus does not generate or channel electricity; his power set is a giant dinosaur form with fangs and claws."
+  ],
+  "stealth": [
+   "no",
+   "Dinosaurus fights in the open with a giant dinosaur form with fangs and claws; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "women": [
+   "no",
+   "Dinosaurus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Dinosaurus is an adult (an eco-terrorist who works with Mark for a time) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Dinosaurus has superhuman powers (a giant dinosaur form with fangs and claws), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Dupli-Kate": {
+  "flight": [
+   "no",
+   "Dupli-Kate gets around by running and cannot fly under her own power."
+  ],
+  "aquatic": [
+   "no",
+   "Dupli-Kate has no water-breathing or swimming power; water is only terrain for her duplicates of herself and mixed martial arts."
+  ],
+  "fire": [
+   "no",
+   "Dupli-Kate never projects or commands flame; her attacks are duplicates of herself and mixed martial arts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Dupli-Kate's arsenal of duplicates of herself and mixed martial arts."
+  ],
+  "electric": [
+   "no",
+   "Dupli-Kate does not generate or channel electricity; her power set is duplicates of herself and mixed martial arts."
+  ],
+  "tech": [
+   "no",
+   "Dupli-Kate's power comes from a family curse, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Dupli-Kate fights in the open with duplicates of herself and mixed martial arts; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Dupli-Kate travels by running; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Dupli-Kate neither regenerates nor heals others; wounds keep her out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'6\", Dupli-Kate stands well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Dupli-Kate is not drawn with a signature red design; red plays no part in how readers picture her."
+  ],
+  "kids": [
+   "no",
+   "An adult hero who marries during the run (#38); she is not written as a teenager (judgement call)."
+  ],
+  "mortal": [
+   "no",
+   "Dupli-Kate has superhuman powers (duplicates of herself and mixed martial arts), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Green Ghost": {
+  "magic": [
+   "no",
+   "Green Ghost's abilities come from reducing his own atomic mass; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Green Ghost reads no minds and moves nothing by thought; he fights with intangibility, flight and green cloud constructs."
+  ],
+  "aquatic": [
+   "no",
+   "Green Ghost has no water-breathing or swimming power; water is only terrain for his intangibility, flight and green cloud constructs."
+  ],
+  "fire": [
+   "no",
+   "Green Ghost never projects or commands flame; his attacks are intangibility, flight and green cloud constructs."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Green Ghost's arsenal of intangibility, flight and green cloud constructs."
+  ],
+  "electric": [
+   "no",
+   "Green Ghost does not generate or channel electricity; his power set is intangibility, flight and green cloud constructs."
+  ],
+  "tech": [
+   "no",
+   "Green Ghost's power comes from reducing his own atomic mass, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Green Ghost fights in the open with intangibility, flight and green cloud constructs; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Green Ghost travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Green Ghost neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", Green Ghost stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Green Ghost is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Green Ghost is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Green Ghost is an adult (a new member of the original Guardians) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Green Ghost has superhuman powers (intangibility, flight and green cloud constructs), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Invincible": {
+  "magic": [
+   "no",
+   "Invincible's abilities come from his half-Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Invincible reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Invincible has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Invincible never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Invincible's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Invincible does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Invincible's power comes from his half-Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Invincible fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Invincible travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "After Omni-Man's beating he lies in a coma for about two weeks (#13); Viltrumite bodies take damage and mend slowly rather than regenerate."
+  ],
+  "giants": [
+   "no",
+   "At 6'1\", Invincible stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Invincible is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "His costume is blue, yellow and black (Art Rosenbaum's design, #1; boots added #24), with no red in it."
+  ],
+  "mortal": [
+   "no",
+   "Invincible has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Invincible|Emperor Mark": {
+  "magic": [
+   "no",
+   "Invincible's abilities come from his half-Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Invincible reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Invincible has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Invincible never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Invincible's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Invincible does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Invincible's power comes from his half-Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Invincible fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Invincible travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Even as emperor he wins by strength and endurance; he does not regenerate or heal others."
+  ],
+  "giants": [
+   "no",
+   "At 6'1\", Invincible stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Invincible is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "His costume is blue, yellow and black (Art Rosenbaum's design, #1; boots added #24), with no red in it."
+  ],
+  "kids": [
+   "no",
+   "As emperor in #144 Mark is an adult who has ruled for years, not a teenager."
+  ],
+  "mortal": [
+   "no",
+   "Invincible has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Kid Omni-Man": {
+  "magic": [
+   "no",
+   "Kid Omni-Man's abilities come from his Thraxan and Viltrumite blood; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kid Omni-Man reads no minds and moves nothing by thought; he fights with half-Viltrumite strength, speed and flight."
+  ],
+  "aquatic": [
+   "no",
+   "Kid Omni-Man has no water-breathing or swimming power; water is only terrain for his half-Viltrumite strength, speed and flight."
+  ],
+  "fire": [
+   "no",
+   "Kid Omni-Man never projects or commands flame; his attacks are half-Viltrumite strength, speed and flight."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Kid Omni-Man's arsenal of half-Viltrumite strength, speed and flight."
+  ],
+  "electric": [
+   "no",
+   "Kid Omni-Man does not generate or channel electricity; his power set is half-Viltrumite strength, speed and flight."
+  ],
+  "tech": [
+   "no",
+   "Kid Omni-Man's power comes from his Thraxan and Viltrumite blood, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Kid Omni-Man fights in the open with half-Viltrumite strength, speed and flight; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Kid Omni-Man travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Conquest breaks his arm (#63) and the break keeps him out of the fight; he does not regenerate."
+  ],
+  "giants": [
+   "no",
+   "At child-sized, Kid Omni-Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Kid Omni-Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "mortal": [
+   "no",
+   "Kid Omni-Man has superhuman powers (half-Viltrumite strength, speed and flight), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Kregg": {
+  "magic": [
+   "no",
+   "Kregg's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kregg reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Kregg has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Kregg never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Kregg's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Kregg does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "His cybernetic eye replaces the one the Scourge Virus took (#66); his power is his Viltrumite body."
+  ],
+  "stealth": [
+   "no",
+   "He hides on Earth as an eyepatched biker after the truce (#77), which is lying low, not a combat feat of stealth."
+  ],
+  "teleport": [
+   "no",
+   "Kregg travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Kregg neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", Kregg stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Kregg is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "He wears the Viltrumite uniform with a metal eye; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "Kregg is an adult (a general of the Viltrum Empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Kregg has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Martian Man": {
+  "magic": [
+   "no",
+   "Martian Man's abilities come from his Martian physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Martian Man has no water-breathing or swimming power; water is only terrain for his shape-shifting, telepathy and graviton flight."
+  ],
+  "fire": [
+   "no",
+   "Martian Man never projects or commands flame; his attacks are shape-shifting, telepathy and graviton flight."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Martian Man's arsenal of shape-shifting, telepathy and graviton flight."
+  ],
+  "electric": [
+   "no",
+   "Martian Man does not generate or channel electricity; his power set is shape-shifting, telepathy and graviton flight."
+  ],
+  "tech": [
+   "no",
+   "Martian Man's power comes from his Martian physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "teleport": [
+   "no",
+   "Martian Man travels by graviton flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'6\", Martian Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Martian Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Martian Man is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Martian Man is an adult (an original Guardian from Mars) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Martian Man has superhuman powers (shape-shifting, telepathy and graviton flight), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Mauler Twins": {
+  "flight": [
+   "no",
+   "Mauler Twins gets around by walking and their own vehicles and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Mauler Twins's abilities come from their cloned, enlarged bodies; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Mauler Twins reads no minds and moves nothing by thought; he fights with great strength, energy weapons and their scientific genius."
+  ],
+  "aquatic": [
+   "no",
+   "Mauler Twins has no water-breathing or swimming power; water is only terrain for his great strength, energy weapons and their scientific genius."
+  ],
+  "fire": [
+   "no",
+   "Mauler Twins never projects or commands flame; his attacks are great strength, energy weapons and their scientific genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Mauler Twins's arsenal of great strength, energy weapons and their scientific genius."
+  ],
+  "electric": [
+   "no",
+   "Mauler Twins does not generate or channel electricity; his power set is great strength, energy weapons and their scientific genius."
+  ],
+  "stealth": [
+   "no",
+   "Mauler Twins fights in the open with great strength, energy weapons and their scientific genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Mauler Twins travels by walking and their own vehicles; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Mauler Twins neither regenerates nor heals others; wounds keep him out of action like any cloned human."
+  ],
+  "giants": [
+   "no",
+   "At 7'6\", Mauler Twins stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Mauler Twins is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Mauler Twins is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Mauler Twins is an adult (twin genius villains, each claiming to be the original) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Mauler Twins has superhuman powers (great strength, energy weapons and their scientific genius), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Monster Girl": {
+  "flight": [
+   "no",
+   "Monster Girl gets around by running and leaping and cannot fly under her own power."
+  ],
+  "psychic": [
+   "no",
+   "Monster Girl reads no minds and moves nothing by thought; she fights with a giant monster form."
+  ],
+  "aquatic": [
+   "no",
+   "Monster Girl has no water-breathing or swimming power; water is only terrain for her a giant monster form."
+  ],
+  "fire": [
+   "no",
+   "Monster Girl never projects or commands flame; her attacks are a giant monster form."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Monster Girl's arsenal of a giant monster form."
+  ],
+  "electric": [
+   "no",
+   "Monster Girl does not generate or channel electricity; her power set is a giant monster form."
+  ],
+  "tech": [
+   "no",
+   "Monster Girl's power comes from a curse, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "Monster Girl fights in the open with a giant monster form; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Monster Girl travels by running and leaping; she never vanishes from one place and appears in another."
+  ],
+  "red": [
+   "no",
+   "Monster Girl is not drawn with a signature red design; red plays no part in how readers picture her."
+  ],
+  "kids": [
+   "no",
+   "She is 29 though she looks like a child, because each change reverses her aging (#25); the drafted hero is an adult (judgement call)."
+  ],
+  "mortal": [
+   "no",
+   "Monster Girl has superhuman powers (a giant monster form), so she is no ordinary mortal."
+  ]
+ },
+ "invincible:Omni-Man": {
+  "magic": [
+   "no",
+   "Omni-Man's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Omni-Man reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness."
+  ],
+  "aquatic": [
+   "no",
+   "Omni-Man has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness."
+  ],
+  "fire": [
+   "no",
+   "Omni-Man never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Omni-Man's arsenal of Viltrumite strength, speed, flight and toughness."
+  ],
+  "electric": [
+   "no",
+   "Omni-Man does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness."
+  ],
+  "tech": [
+   "no",
+   "Omni-Man's power comes from his Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Omni-Man fights in the open with Viltrumite strength, speed, flight and toughness; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Omni-Man travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Viltrumite toughness, not regeneration: he needs Thraxan care after Lucan breaks his back (#25-29)."
+  ],
+  "giants": [
+   "no",
+   "At 6'2\", Omni-Man stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Omni-Man is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Omni-Man is an adult (a Viltrumite soldier and conqueror) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Omni-Man has superhuman powers (Viltrumite strength, speed, flight and toughness), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Powerplex": {
+  "magic": [
+   "no",
+   "Powerplex's abilities come from energy absorption and his bio-therm suit; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Powerplex reads no minds and moves nothing by thought; he fights with absorbed energy released as electric blasts."
+  ],
+  "aquatic": [
+   "no",
+   "Powerplex has no water-breathing or swimming power; water is only terrain for his absorbed energy released as electric blasts."
+  ],
+  "fire": [
+   "no",
+   "Powerplex never projects or commands flame; his attacks are absorbed energy released as electric blasts."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Powerplex's arsenal of absorbed energy released as electric blasts."
+  ],
+  "stealth": [
+   "no",
+   "Powerplex fights in the open with absorbed energy released as electric blasts; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Powerplex travels by flight on propelling bolts; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Powerplex neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At about 6 feet, Powerplex stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Powerplex is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Powerplex is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Powerplex is an adult (a former GDA scientist bent on revenge against Mark) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Powerplex has superhuman powers (absorbed energy released as electric blasts), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Red Rush": {
+  "flight": [
+   "no",
+   "Red Rush gets around by running at over 400 mph and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Red Rush's abilities come from his speed power; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Red Rush reads no minds and moves nothing by thought; he fights with super speed."
+  ],
+  "aquatic": [
+   "no",
+   "Red Rush has no water-breathing or swimming power; water is only terrain for his super speed."
+  ],
+  "fire": [
+   "no",
+   "Red Rush never projects or commands flame; his attacks are super speed."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Red Rush's arsenal of super speed."
+  ],
+  "electric": [
+   "no",
+   "Red Rush does not generate or channel electricity; his power set is super speed."
+  ],
+  "tech": [
+   "no",
+   "Red Rush's power comes from his speed power, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Red Rush fights in the open with super speed; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Red Rush travels by running at over 400 mph; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Red Rush neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Red Rush stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Red Rush is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "kids": [
+   "no",
+   "Red Rush is an adult (Russia's top hero and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Red Rush has superhuman powers (super speed), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Rex Splode": {
+  "flight": [
+   "no",
+   "Rex Splode gets around by running and leaping and cannot fly under his own power."
+  ],
+  "magic": [
+   "no",
+   "Rex Splode's abilities come from childhood chemical and cybernetic enhancement; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Rex Splode reads no minds and moves nothing by thought; he fights with explosive charges he puts into objects."
+  ],
+  "aquatic": [
+   "no",
+   "Rex Splode has no water-breathing or swimming power; water is only terrain for his explosive charges he puts into objects."
+  ],
+  "fire": [
+   "no",
+   "He charges objects until they explode; the blasts are kinetic explosions, not flame he projects or controls."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Rex Splode's arsenal of explosive charges he puts into objects."
+  ],
+  "electric": [
+   "no",
+   "Rex Splode does not generate or channel electricity; his power set is explosive charges he puts into objects."
+  ],
+  "teleport": [
+   "no",
+   "Rex Splode travels by running and leaping; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Rex Splode neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\", Rex Splode stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Rex Splode is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Rex Splode is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "mortal": [
+   "no",
+   "Rex Splode has superhuman powers (explosive charges he puts into objects), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Robot": {
+  "flight": [
+   "no",
+   "His drone bodies fly, but Rudy himself has no flight; the flying is done by a machine he steers."
+  ],
+  "magic": [
+   "no",
+   "Robot's abilities come from his genius and the machines he builds; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Robot reads no minds and moves nothing by thought; he fights with combat drones, cloned bodies and his engineering genius."
+  ],
+  "aquatic": [
+   "no",
+   "Robot has no water-breathing or swimming power; water is only terrain for his combat drones, cloned bodies and his engineering genius."
+  ],
+  "fire": [
+   "no",
+   "Robot never projects or commands flame; his attacks are combat drones, cloned bodies and his engineering genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Robot's arsenal of combat drones, cloned bodies and his engineering genius."
+  ],
+  "electric": [
+   "no",
+   "Robot does not generate or channel electricity; his power set is combat drones, cloned bodies and his engineering genius."
+  ],
+  "stealth": [
+   "no",
+   "Robot fights in the open with combat drones, cloned bodies and his engineering genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Robot travels by remote drones and aircraft; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Robot neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'1\" (clone body), Robot stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Robot is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Robot is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Robot is an adult (Teen Team and Guardians leader, later ruler of the Flaxans and of Earth) in every era of the story."
+  ]
+ },
+ "invincible:Shrinking Ray": {
+  "magic": [
+   "no",
+   "Shrinking Ray's abilities come from his shrinking power; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Shrinking Ray reads no minds and moves nothing by thought; he fights with shrinking to six inches while keeping his punch."
+  ],
+  "aquatic": [
+   "no",
+   "Shrinking Ray has no water-breathing or swimming power; water is only terrain for his shrinking to six inches while keeping his punch."
+  ],
+  "fire": [
+   "no",
+   "Shrinking Ray never projects or commands flame; his attacks are shrinking to six inches while keeping his punch."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Shrinking Ray's arsenal of shrinking to six inches while keeping his punch."
+  ],
+  "electric": [
+   "no",
+   "Shrinking Ray does not generate or channel electricity; his power set is shrinking to six inches while keeping his punch."
+  ],
+  "tech": [
+   "no",
+   "Shrinking Ray's power comes from his shrinking power, not from a suit, gadget or machine he depends on."
+  ],
+  "teleport": [
+   "no",
+   "Shrinking Ray travels by running, and drifting slowly when he sheds mass; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Shrinking Ray neither regenerates nor heals others; wounds keep him out of action like any human."
+  ],
+  "giants": [
+   "no",
+   "At 5'11\" (six inches when shrunk), Shrinking Ray stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Shrinking Ray is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "Shrinking Ray is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "Shrinking Ray is an adult (a Guardians of the Globe hero) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Shrinking Ray has superhuman powers (shrinking to six inches while keeping his punch), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Thaedus": {
+  "magic": [
+   "no",
+   "Thaedus's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Thaedus reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "aquatic": [
+   "no",
+   "Thaedus has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "fire": [
+   "no",
+   "Thaedus never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Thaedus's arsenal of Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "electric": [
+   "no",
+   "Thaedus does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a scientist's genius."
+  ],
+  "tech": [
+   "no",
+   "His Scourge Virus is a weapon he engineered from his own DNA (#67), but he fights with his Viltrumite body, not a device."
+  ],
+  "stealth": [
+   "no",
+   "Thaedus fights in the open with Viltrumite strength, speed, flight and toughness and a scientist's genius; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Thaedus travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Thaedus neither regenerates nor heals others; wounds keep him out of action like any Viltrumite."
+  ],
+  "giants": [
+   "no",
+   "At 6'3\", Thaedus stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Thaedus is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "An old Viltrumite with white hair and a long beard; red is not part of his look."
+  ],
+  "kids": [
+   "no",
+   "Thaedus is an adult (the founder and leader of the Coalition of Planets) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Thaedus has superhuman powers (Viltrumite strength, speed, flight and toughness and a scientist's genius), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:The Immortal": {
+  "magic": [
+   "no",
+   "The Immortal's abilities come from a body that cannot die; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "The Immortal reads no minds and moves nothing by thought; he fights with strength, flight and an unkillable body."
+  ],
+  "aquatic": [
+   "no",
+   "The Immortal has no water-breathing or swimming power; water is only terrain for his strength, flight and an unkillable body."
+  ],
+  "fire": [
+   "no",
+   "The Immortal never projects or commands flame; his attacks are strength, flight and an unkillable body."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in The Immortal's arsenal of strength, flight and an unkillable body."
+  ],
+  "electric": [
+   "no",
+   "The Immortal does not generate or channel electricity; his power set is strength, flight and an unkillable body."
+  ],
+  "tech": [
+   "no",
+   "The Immortal's power comes from a body that cannot die, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "The Immortal fights in the open with strength, flight and an unkillable body; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "The Immortal travels by flight; he never vanishes from one place and appears in another."
+  ],
+  "giants": [
+   "no",
+   "At 6'4\", The Immortal stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "The Immortal is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "The Immortal is not drawn with a signature red design; red plays no part in how readers picture him."
+  ],
+  "kids": [
+   "no",
+   "The Immortal is an adult (founder and leader of the Guardians of the Globe) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "The Immortal has superhuman powers (strength, flight and an unkillable body), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:Thragg": {
+  "magic": [
+   "no",
+   "Thragg's abilities come from his Viltrumite physiology; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Thragg reads no minds and moves nothing by thought; he fights with Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "aquatic": [
+   "no",
+   "Thragg has no water-breathing or swimming power; water is only terrain for his Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "fire": [
+   "no",
+   "Thragg never projects or commands flame; his attacks are Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in Thragg's arsenal of Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "electric": [
+   "no",
+   "Thragg does not generate or channel electricity; his power set is Viltrumite strength, speed, flight and toughness and a lifetime of combat training."
+  ],
+  "tech": [
+   "no",
+   "Thragg's power comes from his Viltrumite physiology, not from a suit, gadget or machine he depends on."
+  ],
+  "stealth": [
+   "no",
+   "Thragg fights in the open with Viltrumite strength, speed, flight and toughness and a lifetime of combat training; hiding, disguise and invisibility are not part of how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Thragg travels by Viltrumite flight; he never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "Battle Beast takes his left eye in their days-long fight (#115-120) and the eye never grows back; he endures wounds rather than regenerate them."
+  ],
+  "giants": [
+   "no",
+   "At 6'6\", Thragg stands well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Thragg is a man, written as he and him throughout the comic and the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "He wears the Viltrum Empire's dark uniform, with Battle Beast's hide as a cape after #120; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "Thragg is an adult (Grand Regent and supreme commander of the Viltrum Empire) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "Thragg has superhuman powers (Viltrumite strength, speed, flight and toughness and a lifetime of combat training), so he is no ordinary mortal."
+  ]
+ },
+ "invincible:War Woman": {
+  "magic": [
+   "no",
+   "War Woman's abilities come from her birth in the Other Realms; none of them is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "War Woman reads no minds and moves nothing by thought; she fights with super strength, gravity-powered flight and a mace."
+  ],
+  "aquatic": [
+   "no",
+   "War Woman has no water-breathing or swimming power; water is only terrain for her super strength, gravity-powered flight and a mace."
+  ],
+  "fire": [
+   "no",
+   "War Woman never projects or commands flame; her attacks are super strength, gravity-powered flight and a mace."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in War Woman's arsenal of super strength, gravity-powered flight and a mace."
+  ],
+  "electric": [
+   "no",
+   "War Woman does not generate or channel electricity; her power set is super strength, gravity-powered flight and a mace."
+  ],
+  "tech": [
+   "no",
+   "War Woman's power comes from her birth in the Other Realms, not from a suit, gadget or machine she depends on."
+  ],
+  "stealth": [
+   "no",
+   "War Woman fights in the open with super strength, gravity-powered flight and a mace; hiding, disguise and invisibility are not part of how she wins."
+  ],
+  "teleport": [
+   "no",
+   "War Woman travels by flight; she never vanishes from one place and appears in another."
+  ],
+  "healing": [
+   "no",
+   "War Woman neither regenerates nor heals others; wounds keep her out of action like any woman of the Other Realms."
+  ],
+  "giants": [
+   "no",
+   "At 6'0\", War Woman stands well under the eight-foot line used for the giants challenge."
+  ],
+  "kids": [
+   "no",
+   "War Woman is an adult (a princess of the Other Realms and an original Guardian) in every era of the story."
+  ],
+  "mortal": [
+   "no",
+   "War Woman has superhuman powers (super strength, gravity-powered flight and a mace), so she is no ordinary mortal."
+  ]
+ },
  "mcu:Arishem the Judge": {
   "flight": [
    "unresolved",
