@@ -120,7 +120,16 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
  // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
  // 18257 -> 18208 on 2026-12-17: catch-up batch 1 reviewed 16 Toons, LOTR and Harry Potter forms (49 decisions).
- assert.equal(load().summary.needsReview,18208);
+ // 18208 -> 18093 on 2026-12-17: catch-up batch 2 reviewed 115 form decisions for 77 grandfathered MCU and DC Variant Surge forms.
+ // 18093 -> 18081 on 2026-12-17: Pokémon catch-up batch 9 reviewed 12 form tags (Alolan/Galarian Meowth, Alolan Muk,
+ // Partner Pikachu, Mega Venusaur): Partner Pikachu electric, aquatic and flight yes; nine giants/flight no.
+ // 18081 -> 18071 on 2026-12-17: Pokémon catch-up part 1 reviewed 10 tags across Mega Blastoise, Galarian Farfetch'd, Mega Gengar,
+ // Mega Gyarados and Mega Kangaskhan (2 each).
+ // 18071 -> 18055 on 2026-12-17: Star Wars catch-up batch 5 reviewed the eight Star Wars forms (14 yes, 2 no).
+ // 18055 -> 18019 on 2026-12-17: catch-up batch 4 (Games part 2) reviewed 36 form tags (19 yes, 17 no) for 29 forms that had none.
+ // 18019 -> 16989 on 2026-12-17: catch-up batch 3 (Games part 1) gave all 16 tags of 59 grandfathered Games characters and
+ // 17 forms a reviewed disposition, replacing their needs-review placeholders.
+ assert.equal(load().summary.needsReview,16989);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

@@ -212,6 +212,10 @@
         {
           "url": "https://muppet.fandom.com/wiki/Forgetful_Jones",
           "supports": "Character background, traits, and relationship with Buster."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Sesame_Street_Muppets",
+          "supports": "Wikipedia: List of Sesame Street Muppets: Courted Clementine."
         }
       ],
       "campaignTags": [
@@ -225,10 +229,25 @@
         "Whether his memory loss is supernatural or simply extreme forgetfulness",
         "Outcome of his 'High 12' showdown with Sinister Sam is not stated in the source.",
         "Unsupported by cited source (term check, 1/4 key terms found): Forgot how to open a door and crashed through it.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Forgetful Jones is a Sesame Street cowboy with a severe short-term memory problem who forgets names, instructions and even who he is; his horse is Buster."
+      "earlierSummary": "Forgetful Jones is a Sesame Street cowboy with a severe short-term memory problem who forgets names, instructions and even who he is; his horse is Buster.",
+      "feats": [
+        {
+          "claim": "Forgot his name and plans despite Buster's help.",
+          "citation": "Sesame Street (1980s) (Muppet Wiki: Forgetful Jones)",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 0
+        },
+        {
+          "claim": "Courted Clementine.",
+          "citation": "Sesame Street (1980s) (Wikipedia: List of Sesame Street Muppets)",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 1
+        }
+      ]
     },
     {
       "id": "muppets:Fozzie Bear",
@@ -270,6 +289,14 @@
         {
           "title": "The Muppet Show",
           "kind": "earlier-record"
+        },
+        {
+          "title": "The Muppet Movie (1979)",
+          "kind": "sequel"
+        },
+        {
+          "title": "The Muppet Christmas Carol (1992)",
+          "kind": "sequel"
         }
       ],
       "mobility": [
@@ -284,15 +311,44 @@
         {
           "url": "https://en.wikipedia.org/wiki/Fozzie_Bear",
           "supports": "Character history, comedy routines, and traits."
+        },
+        {
+          "url": "https://muppet.fandom.com/wiki/Fozzie_Bear",
+          "supports": "Muppet Wiki: Fozzie Bear: Drove Kermit across the country in his late uncle's Studebaker."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppet_Christmas_Carol",
+          "supports": "Wikipedia: The Muppet Christmas Carol: Played Fozziwig, Scrooge's old employer."
         }
       ],
       "unknowns": [
         "Whether any of his jokes have ever genuinely landed without pity",
         "No physical feats or fights in the source; the earlier rubber-chicken and tomato-durability claims were unsourced and removed.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Fozzie Bear is The Muppet Show's insecure stand-up comic who ends jokes with \"Wocka wocka!\" and is the favorite victim of hecklers Statler and Waldorf."
+      "earlierSummary": "Fozzie Bear is The Muppet Show's insecure stand-up comic who ends jokes with \"Wocka wocka!\" and is the favorite victim of hecklers Statler and Waldorf.",
+      "feats": [
+        {
+          "claim": "Drove Kermit across the country in his late uncle's Studebaker.",
+          "citation": "The Muppet Movie (1979) (Muppet Wiki: Fozzie Bear)",
+          "depiction": "The Muppet Movie (1979)",
+          "source": 1
+        },
+        {
+          "claim": "Performed his comedy act every week on The Muppet Show despite Statler and Waldorf's heckling.",
+          "citation": "The Muppet Show (1976-1981) (Wikipedia: Fozzie Bear)",
+          "depiction": "The Muppet Show (1976-1981)",
+          "source": 0
+        },
+        {
+          "claim": "Played Fozziwig, Scrooge's old employer.",
+          "citation": "The Muppet Christmas Carol (1992) (Wikipedia: The Muppet Christmas Carol)",
+          "depiction": "The Muppet Christmas Carol (1992)",
+          "source": 2
+        }
+      ]
     },
     {
       "id": "muppets:Frazzle",
@@ -660,15 +716,34 @@
         {
           "url": "https://muppet.fandom.com/wiki/Grundgetta",
           "supports": "Character background and relationship with Oscar."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Sesame_Street_Muppets",
+          "supports": "Wikipedia: List of Sesame Street Muppets: Joined Grouch events with Oscar."
         }
       ],
       "unknowns": [
         "The exact duration she can tolerate acting nice before reverting to total grouchiness",
         "No combat feats documented.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Feats added by the Muppets catch-up (batch 6, 2026-12-17) from the Muppet Wiki and Wikipedia pages cited."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Grundgetta is Oscar the Grouch's girlfriend and best friend; she sometimes acts sweetly just to make Oscar angry."
+      "earlierSummary": "Grundgetta is Oscar the Grouch's girlfriend and best friend; she sometimes acts sweetly just to make Oscar angry.",
+      "feats": [
+        {
+          "claim": "Became Oscar's girlfriend.",
+          "citation": "Sesame Street (1980-present) (Muppet Wiki: Grundgetta)",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 0
+        },
+        {
+          "claim": "Joined Grouch events with Oscar.",
+          "citation": "Sesame Street (1980-present) (Wikipedia: List of Sesame Street Muppets)",
+          "depiction": "Sesame Street (1969-present)",
+          "source": 1
+        }
+      ]
     }
   ]
 }

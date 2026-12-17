@@ -47,6 +47,10 @@
         {
           "title": "Marvel Cinematic Universe",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Fantastic Four #209-217 (1979-1980) and Fantastic Four vol. 7 #33 (2025)",
+          "kind": "comic"
         }
       ],
       "mobility": [
@@ -89,7 +93,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "H.E.R.B.I.E. is an artificially intelligent robot developed by the Time Variance Authority or technological creators, acting primarily as an assistant, navigator, and scanner with limited physical combat utility."
+      "earlierSummary": "H.E.R.B.I.E. is an artificially intelligent robot developed by the Time Variance Authority or technological creators, acting primarily as an assistant, navigator, and scanner with limited physical combat utility.",
+      "feats": [
+        {
+          "claim": "Threw himself into the Baxter Building main computer, destroying Doctor Sun and himself to free the trapped Invisible Woman and Human Torch.",
+          "citation": "Fantastic Four #217 (Apr. 1980)",
+          "depiction": "Fantastic Four #209-217 (1979-1980) and Fantastic Four vol. 7 #33 (2025)",
+          "source": 0
+        },
+        {
+          "claim": "Upgraded by Reed Richards to pilot a time machine to the Big Bang to restore the team’s powers, then sacrificed himself to bring the team back to the present.",
+          "citation": "Fantastic Four vol. 7 #33 (Aug. 2025)",
+          "depiction": "Fantastic Four #209-217 (1979-1980) and Fantastic Four vol. 7 #33 (2025)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "mcu:Hank Pym",
