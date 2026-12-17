@@ -10,10 +10,10 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1257);
- assert.equal(r.summary.forms,274);
- assert.equal(r.summary.cells,(1257+274)*16);
- assert.equal(Object.keys(r.pools).length,10);
+ assert.equal(r.summary.base,1313);
+ assert.equal(r.summary.forms,300);
+ assert.equal(r.summary.cells,(1313+300)*16);
+ assert.equal(Object.keys(r.pools).length,12);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))
      assert.deepEqual(Object.keys(c.decisions).sort(),r.rules.slice().sort(),pool+':'+name);
@@ -114,7 +114,12 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // pilot role is another continuity) and Son teleport yes -> open (the cited page does not name teleportation). 153 stay open.
  // 18294 -> 18293 on 2026-12-12: Black Panther stealth (Sambisa ambush, Civil War) reviewed to yes.
  // 18293 -> 18267 the same day: stealth sweep batch 1 reviewed 26 legacy-pool characters to yes (Action Movies is outside phase 1).
- assert.equal(load().summary.needsReview,18267);
+ // 18267 -> 18266 the same day: verified Odin in Destroyer Armor for Shock Troopers.
+ // 18266 -> 18262 on 2026-12-13: Arcane Assembly resolved the two base grants, a derived DC classification and the Void form ruling.
+ // 18262 -> 18260 the same day: verified Apocalypse and the Kuurth form for Giant Problems.
+ // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
+ // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
+ assert.equal(load().summary.needsReview,18257);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

@@ -36,7 +36,8 @@ const server=http.createServer((req,res)=>{
   });
   await page.locator('[data-act="army-preview"]').first().click();
   await page.locator('[data-act="army-select"]').click();
-  await page.locator('.da-results-screen').waitFor();
+  await page.locator('.da-results-screen').waitFor({state:'attached'});
+  assert.equal(await page.locator('.da-results-screen').isVisible(),false);
   // The battle opens on its own and plays.
   await page.locator('.da-theater canvas').waitFor({timeout:10000});
   const shown=await page.evaluate(()=>{
@@ -94,8 +95,19 @@ const server=http.createServer((req,res)=>{
   await page.click('.da-theater [data-speed="4"]');
   await page.evaluate(()=>{const r=document.querySelector('.da-theater input');r.value=990;r.dispatchEvent(new Event('input'));r.dispatchEvent(new Event('change'));});
   await page.locator('.da-theater.leaving').waitFor({timeout:15000});
+  assert.equal(await page.locator('.da-results-screen').isVisible(),false);
   await page.locator('.da-theater').waitFor({state:'detached',timeout:5000});
-  assert.equal(await page.locator('.da-results-screen').count(),1);
+  await page.locator('.da-results-screen').waitFor();
+  // If the animation cannot initialize, the report stays usable.
+  await page.locator('[data-battle-watch]').first().evaluate(button=>{
+   const create=DA_BATTLE_VIEWER.create;
+   try {
+    DA_BATTLE_VIEWER.create=()=>{throw Error('Playback unavailable');};
+    button.click();
+   } finally {DA_BATTLE_VIEWER.create=create;}
+  });
+  assert.equal(await page.locator('.da-results-screen').isVisible(),true);
+  assert.equal(await page.locator('.da-theater').count(),0);
   // Another sport never opens it.
   await page.evaluate(()=>{
    Object.assign(S.champ,{sport:'basketball',poolId:'nba',opps:3,format:'quick',stage:'draft',roster:randomRosters('basketball',getCands('nba'),1,rngFrom(3))[0]});

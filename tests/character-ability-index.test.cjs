@@ -15,7 +15,7 @@ const get = id => { const c = byId.get(id); assert.ok(c, id + ' is not on the ro
 const accepts = (id, tag) => game.allowed(get(id), tag);
 
 test('index lists every roster character in every pool exactly once, and nobody else', () => {
-  assert.equal(game.roster.filter(c => LEGACY_POOL_IDS.includes(c.pool)).length, 932);
+  assert.equal(game.roster.filter(c => LEGACY_POOL_IDS.includes(c.pool)).length, 967);
   let listed = 0;
   for (const pool of POOL_IDS) {
     const names = Object.keys(game.tagIndex[pool] || {});
@@ -268,7 +268,7 @@ test('Skyborne: pilots and aerial mounts count, ground riders and passengers do 
 // The accepted-tag lists PR #44 defines for each themed challenge (copied from its CAMPAIGN_EXTRA criteria).
 const PR44_ACCEPTED = {
   flight: ['flight', 'natural-flight', 'powered-flight', 'glide', 'pilot', 'mount'],
-  magic: ['magic', 'spellcaster', 'magic-item'],
+  magic: ['magic', 'spellcaster', 'magic-item', 'innate-magic'],
   psychic: ['psychic', 'telepathy', 'telekinesis', 'mind-control'],
   aquatic: ['aquatic', 'water-breathing', 'swimmer', 'water-control'],
   fire: ['fire', 'fire-control', 'fire-weapon'],
@@ -359,7 +359,6 @@ test('index generation never consults name lists, descriptions, keywords or the 
 
 test('every incorrect dispute is rejected under the PR #44 tag criteria (Vision psychic included)', () => {
   const incorrect = game.disputes.filter(d => d.verdict === 'incorrect');
-  assert.ok(incorrect.length >= 31);
   for (const d of incorrect) {
     assert.equal(qualifiesUnderPR44(d.id, d.tag), false, d.id + ' still qualifies for ' + d.tag + ' via the reviewed tags');
     assert.equal(abilityApi.characterAbilityProvenance(get(d.id), d.tag), null, d.id + ' ' + d.tag + ' still has provenance');

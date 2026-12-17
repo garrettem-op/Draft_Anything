@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1257,
-    "forms": 274,
-    "cells": 24496,
-    "yes": 2288,
-    "no": 3941,
-    "needsReview": 18267,
-    "existingSourceYes": 1142,
+    "base": 1313,
+    "forms": 300,
+    "cells": 25808,
+    "yes": 2523,
+    "no": 5028,
+    "needsReview": 18257,
+    "existingSourceYes": 1283,
     "existingCarryoverYes": 263,
-    "existingTraitYes": 543,
-    "individualFormYes": 137,
-    "individualFormNo": 115,
-    "explicitDisputeNo": 31,
+    "existingTraitYes": 571,
+    "individualFormYes": 203,
+    "individualFormNo": 239,
+    "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 299,
+    "positiveEvidenceDerivedNo": 320,
     "formHolds": 6,
-    "ledgerYes": 193,
-    "ledgerNo": 630,
+    "ledgerYes": 422,
+    "ledgerNo": 1713,
     "ledgerUnresolved": 153,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -52,18 +52,18 @@
         "needsReview": 134
       },
       "mcu": {
-        "characters": 169,
-        "forms": 84,
-        "yes": 392,
-        "no": 553,
-        "needsReview": 3103
+        "characters": 184,
+        "forms": 93,
+        "yes": 465,
+        "no": 869,
+        "needsReview": 3098
       },
       "toons": {
-        "characters": 134,
+        "characters": 152,
         "forms": 12,
-        "yes": 200,
-        "no": 127,
-        "needsReview": 2009
+        "yes": 252,
+        "no": 364,
+        "needsReview": 2008
       },
       "muppets": {
         "characters": 101,
@@ -73,10 +73,10 @@
         "needsReview": 1482
       },
       "games": {
-        "characters": 135,
-        "forms": 70,
-        "yes": 332,
-        "no": 477,
+        "characters": 137,
+        "forms": 71,
+        "yes": 348,
+        "no": 509,
         "needsReview": 2471
       },
       "pokemon": {
@@ -94,18 +94,18 @@
         "needsReview": 1401
       },
       "dc": {
-        "characters": 104,
-        "forms": 40,
-        "yes": 225,
-        "no": 244,
-        "needsReview": 1835
+        "characters": 105,
+        "forms": 41,
+        "yes": 232,
+        "no": 271,
+        "needsReview": 1833
       },
       "lotr": {
         "characters": 115,
         "forms": 8,
-        "yes": 128,
-        "no": 132,
-        "needsReview": 1708
+        "yes": 129,
+        "no": 133,
+        "needsReview": 1706
       },
       "harrypotter": {
         "characters": 106,
@@ -113,6 +113,20 @@
         "yes": 225,
         "no": 147,
         "needsReview": 1516
+      },
+      "anime": {
+        "characters": 12,
+        "forms": 12,
+        "yes": 65,
+        "no": 319,
+        "needsReview": 0
+      },
+      "actionmovies": {
+        "characters": 8,
+        "forms": 3,
+        "yes": 21,
+        "no": 155,
+        "needsReview": 0
       }
     }
   },

@@ -1593,6 +1593,9 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
   "dc:Dream of the Endless": [
     {"tag": "magic", "tags": ["magic-item"], "kind": "magic-item", "feat": "Wields his helm, pouch of sand and ruby; won back his helm by out-thinking Choronzon in The Sandman #4 (1989).", "source": "https://en.wikipedia.org/wiki/Dream_(character)", "continuity": "The Sandman (Vertigo)", "limitation": "Weakened after his imprisonment", "audit": "2026-11-r2"},
   ],
+  "dc:Death of the Endless": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "At Dream's request, Death deliberately lets Hob Gadling live indefinitely. Hob still meets Dream centuries after their first encounter.", "scene": "The Sandman season 1, episode 6, The Sound of Her Wings: the 1389 tavern encounter and later reunions", "source": "https://www.netflix.com/tudum/articles/the-sandman-season-2-cast", "continuity": "Netflix's The Sandman (2022), adapting The Sandman #13", "limitation": "A discretionary reprieve from death. The scene establishes no combat attack.", "verification": "credible", "audit": "2026-12-arcane-assembly"},
+  ],
   "dc:Static": [
     {"tag": "electric", "tags": ["electric-control"], "kind": "electric-control", "feat": "Generates and controls electricity and magnetism; debuted in Static #1 (Milestone, 1993).", "source": "https://en.wikipedia.org/wiki/Static_(DC_Comics)", "continuity": "Milestone / DC", "limitation": "Water can short his powers", "audit": "2026-11-r2"},
     {"tag": "flight", "tags": ["powered-flight"], "kind": "powered-flight", "feat": "Flies by riding a magnetized metal disc.", "source": "https://en.wikipedia.org/wiki/Static_(DC_Comics)", "continuity": "Milestone / DC", "limitation": "Needs a metal disc", "audit": "2026-11-r2"},
@@ -1698,6 +1701,9 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
   "lotr:Ungoliant": [
     {"tag": "stealth", "tags": ["infiltration"], "kind": "concealing darkness", "feat": "In The Silmarillion she shrouds herself and Melkor in impenetrable darkness so they evade the Valar as they come to the Two Trees, which she then drains.", "scene": "The Silmarillion, ch. 8 'Of the Darkening of Valinor'", "source": "https://en.wikipedia.org/wiki/Ungoliant", "continuity": "The Silmarillion (1977)", "audit": "2026-12"},
     {"tag": "giants", "tags": ["size-change"], "kind": "size-change", "feat": "Swells to a vast shape after draining the Two Trees (Silm. ch. 9).", "source": "https://lotr.fandom.com/wiki/Ungoliant", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
+  ],
+  "lotr:Oromë": [
+    {"tag": "magic", "tags": ["magic-item"], "kind": "magic-item", "feat": "Oromë sounds Valaróma while riding through the unlit lands of Arda. The mountains echo and the shadows of evil flee.", "scene": "The Silmarillion, Quenta Silmarillion chapter 1, Of the Beginning of Days: Oromë's ride across Arda", "source": "https://martijn.coppoolse.com/books/paragraph/55380", "continuity": "Tolkien's The Silmarillion (1977)", "limitation": "The feat uses Valaróma. Melkor's servants regroup after Oromë passes.", "verification": "credible", "audit": "2026-12-arcane-assembly"},
   ],
   "lotr:Finrod Felagund": [
     {"tag": "magic", "tags": ["spellcaster"], "kind": "spellcaster", "feat": "Contested Sauron in a duel of songs of power (Silm. ch. 19).", "source": "https://en.wikipedia.org/wiki/Finrod_Felagund", "continuity": "The Silmarillion", "audit": "2026-11-r2"},
@@ -2393,6 +2399,7 @@ const CHARACTER_ABILITY_CARRYOVER = Object.freeze([
    owned item, a stolen item, a wish-granted form or a self-transformation (docs/disney-additions.md). */
 const CHARACTER_ABILITY_RECORDS_DISNEY = {
   "toons:Aladdin": [
+    {"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Aladdin slips through the throne-room window with Abu while Jasmine distracts Jafar, then moves toward the lamp before Jafar notices him.", "scene": "Aladdin (1992): the throne-room infiltration during the climax", "source": "https://movies.fandom.com/wiki/Aladdin_(1992)/Transcript", "continuity": "Disney's Aladdin (1992)", "limitation": "Jasmine provides the distraction; Jafar eventually spots Aladdin in the reflection of her crown.", "verification": "credible", "audit": "2026-12"},
     {"tag": "flight", "tags": ["mount"], "kind": "mount", "feat": "Rides the Magic Carpet out of the collapsing, lava-filled Cave of Wonders, flies Jasmine around the world, and after Jafar exiles him to a frozen wasteland rides it back to Agrabah to fight Jafar for the lamp.", "source": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)", "scene": "Aladdin (1992): the Cave of Wonders escape; the 'A Whole New World' flight; the return from the frozen wasteland.", "continuity": "Disney's Aladdin (1992)", "limitation": "Needs Carpet; no flight of his own", "verification": "credible", "audit": "2026-11-disney"},
   ],
   "toons:Genie": [
@@ -3296,6 +3303,16 @@ const CHARACTER_ABILITY_RECORDS_XMEN = {
   ],
   "mcu:Apocalypse": [
     {
+      "tag": "giants",
+      "tags": ["size-change"],
+      "kind": "size-change",
+      "feat": "Apocalypse appears at giant size, towering over X-Factor when they reach his lunar chamber.",
+      "scene": "X-Factor #67 (1991), Endgame Part 3: Lunar Opposition, final scene",
+      "source": "https://comicvine.gamespot.com/x-factor-67-endgame-part-3-lunar-opposition/4000-34316/",
+      "continuity": "Marvel Comics, Earth-616",
+      "audit": "2026-12"
+    },
+    {
       "tag": "healing",
       "tags": [
         "self-regeneration"
@@ -3534,9 +3551,1842 @@ const CHARACTER_ABILITY_RECORDS_GHOST_RIDER = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER = {
+  "mcu:Blade": [
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "Uses a bionic hand after losing his own, alongside specialized vampire-hunting equipment.",
+      "source": "https://www.mightyavengers.net/glossary/characters/blade",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    },
+    {
+      "tag": "stealth",
+      "kind": "infiltration",
+      "feat": "Operates under the Ronin disguise during his undercover inquiry into the Deathwalkers in Mighty Avengers.",
+      "source": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    },
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "Dhampir physiology gives him documented recuperative powers beyond ordinary human healing.",
+      "source": "https://www.mightyavengers.net/glossary/characters/blade",
+      "continuity": "Marvel Comics Earth-616 Eric Brooks, the adult Daywalker",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "His dhampir recovery is finite. The base profile uses his katana and regular equipment."
+    }
+  ],
+  "actionmovies:Connor MacLeod": [
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "His first fatal battlefield wound closes and he revives, establishing the Immortals’ supernatural recovery.",
+      "source": "https://catalog.afi.com/Film/57357-",
+      "continuity": "Highlander (1986), Christopher Lambert’s adult Immortal before the Prize",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."
+    }
+  ],
+  "mcu:Vulcan": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Controls electromagnetic and gravity fields to propel himself through air and space.",
+      "source": "https://uncannyxmen.net/characters/vulcan",
+      "continuity": "Marvel Comics Earth-616 Gabriel Summers after Deadly Genesis, including his tenure as Shi’ar Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."
+    },
+    {
+      "tag": "electric",
+      "kind": "electric-control",
+      "feat": "Amplifies electrical fields into controlled discharges as part of his documented energy spectrum.",
+      "source": "https://uncannyxmen.net/characters/vulcan",
+      "continuity": "Marvel Comics Earth-616 Gabriel Summers after Deadly Genesis, including his tenure as Shi’ar Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."
+    }
+  ],
+  "mcu:Surtur": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Earth-616 Powers explicitly gives him levitation and high-speed aerial movement.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "magic",
+      "kind": "spellcaster",
+      "feat": "Uses arcane powers to summon his enchanted blade and open passages within the Nine Worlds.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "fire",
+      "kind": "fire-control",
+      "feat": "Creates and controls intense heat and flames through his living flame physiology.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "teleport",
+      "kind": "portals",
+      "feat": "Opens interdimensional portals connecting locations in the Nine Worlds.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    },
+    {
+      "tag": "giants",
+      "kind": "size-change",
+      "feat": "Earth-616 depicts him at enormous scale and explicitly gives him the power to alter his size.",
+      "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)",
+      "continuity": "Marvel Comics Earth-616 fire giant; the rekindled Thor: Ragnarok depiction is a separate form",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."
+    }
+  ],
+  "dc:Kilowog": [
+    {
+      "tag": "flight",
+      "kind": "powered-flight",
+      "feat": "A Green Lantern power ring provides powered flight through atmosphere and space.",
+      "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "psychic",
+      "kind": "telepathy",
+      "feat": "Bolovaxian physiology lets him communally link minds with his own people; it does not control opponents.",
+      "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "The Guardians’ rechargeable power ring makes his combat constructs and protective field.",
+      "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    },
+    {
+      "tag": "giants",
+      "kind": "natural-giant",
+      "feat": "The New Earth physical profile lists Kilowog at 8 ft 3 in, above the Giants threshold.",
+      "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+      "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+    }
+  ],
+  "mcu:Gladiator (Marvel)": [
+    {
+      "tag": "flight",
+      "kind": "natural-flight",
+      "feat": "Strontian augmentation gives him self-powered flight and survival in vacuum.",
+      "source": "https://uncannyxmen.net/characters/gladiator",
+      "continuity": "Marvel Comics Earth-616 Kallark of the Shi’ar, including his tenure as Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."
+    },
+    {
+      "tag": "ice",
+      "kind": "ice-control",
+      "feat": "His augmented lung capacity produces freezing breath, expressly listed in his powers.",
+      "source": "https://uncannyxmen.net/characters/gladiator",
+      "continuity": "Marvel Comics Earth-616 Kallark of the Shi’ar, including his tenure as Majestor",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."
+    }
+  ],
+  "mcu:Wonder Man": [
+    {
+      "tag": "flight",
+      "kind": "powered-flight",
+      "feat": "Early comics show him flying on a jet harness, while later ionic control lets him fly under his own power.",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    },
+    {
+      "tag": "tech",
+      "kind": "gadgets",
+      "feat": "His original combat flight depends on Stark’s shoulder-mounted jet equipment.",
+      "source": "https://comicbookrealm.com/report/character/905/wonder%2Bman",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    },
+    {
+      "tag": "healing",
+      "kind": "self-regeneration",
+      "feat": "Simon can recover or reconstitute through his ionic physiology, as in the post-death Avengers return.",
+      "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/",
+      "continuity": "Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state",
+      "verification": "credible",
+      "audit": "2026-12-roster",
+      "limitation": "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_ANIME = {
+  "anime:Goku": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by Bukūjutsu ki flight, learned while training under Kami before the 23rd tournament, and fights in the air from the Saiyan saga on (Dragon Ball Wiki: Goku, techniques).",
+      "source": "https://dragonball.fandom.com/wiki/Goku",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Read Krillin's memories by touching his head when he reached Namek, and he locks on to people by sensing their ki (Dragon Ball ch. 285; Dragon Ball Wiki: Goku, Namek saga).",
+      "source": "https://dragonball.fandom.com/wiki/Goku",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Instant Transmission, learned on Yardrat, moves him instantly to any ki he senses; he used it to carry Cell to King Kai's planet (Dragon Ball ch. 412).",
+      "source": "https://dragonball.fandom.com/wiki/Instant_Transmission",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Dragon Ball Z, Dragon Ball Super (manga and anime), the Battle of Gods to Super Hero films and Dragon Ball Daim",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Frieza": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers in every battle on Namek and Earth, and he crossed space under his own power (Dragon Ball Wiki: Frieza, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Frieza",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "Uses telekinesis to hurl Goku and lift and throw boulders on Namek, listed as one of his powers (Dragon Ball ch. 320-325; Dragon Ball Wiki: Frieza).",
+      "source": "https://dragonball.fandom.com/wiki/Frieza",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Namek and Trunks arcs), Resurrection 'F', Dragon Ball Super (Tournament of Power, Granolah arc) and the Super",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Piccolo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in every battle from the Saiyan saga on, and he taught Gohan to fly (Dragon Ball Wiki: Piccolo, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Uses Magic Materialization to create clothes, weighted training gear and Gohan's first gi out of nothing (Dragon Ball ch. 205-207; Dragon Ball Wiki: Piccolo).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Speaks telepathically to Gohan and others and read Kami's and Goku's plans by telepathy (Dragon Ball Wiki: Piccolo, Telepathy).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Namekian regeneration lets him regrow lost arms, as he did after Nappa's attack and against Frieza (Dragon Ball ch. 220, ch. 297).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "His Giant Form makes him tower over the arena against Goku in the 23rd tournament (Dragon Ball ch. 186-188).",
+      "source": "https://dragonball.fandom.com/wiki/Piccolo",
+      "continuity": "Akira Toriyama canon: Piccolo Jr. from the 23rd tournament through Dragon Ball Z, Dragon Ball Super and Dragon Ball Super: Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Hit": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies to meet Goku and fights in the air during their contract duel (Dragon Ball Super ep. 72; Dragon Ball Wiki: Hit, Abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Hit",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Super, Universe 6 vs 7 tournament, the hit on Goku and the Tournament of Power (anime and manga)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A legendary assassin who strikes unseen: his invisible blows and hidden approach let him kill Goku on contract (Dragon Ball Super ep. 71-72).",
+      "source": "https://dragonball.fandom.com/wiki/Hit",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Super, Universe 6 vs 7 tournament, the hit on Goku and the Tournament of Power (anime and manga)",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Shenron": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A serpentine dragon who rises into the sky when summoned and coils in the air above the Dragon Balls (Dragon Ball Wiki: Shenron).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A magical wish-granting dragon created by Kami's Dragon Balls, who restores life and grants wishes by magic (Dragon Ball Wiki: Shenron).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Restores the dead to life and health, as he did for Goku and for everyone Cell killed (Dragon Ball ch. 216-217, ch. 418).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "An enormous serpent dragon who fills the sky above Goku and his friends (Dragon Ball Wiki: Shenron, Appearance).",
+      "source": "https://dragonball.fandom.com/wiki/Shenron",
+      "continuity": "Akira Toriyama canon: Earth's Eternal Dragon from Dragon Ball through Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Satoru Gojo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Uses Limitless to float and fly, hovering over Shibuya and fighting Sukuna in mid-air (Jujutsu Kaisen ch. 89, ch. 225; Jujutsu Kaisen Wiki).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A jujutsu sorcerer who casts cursed techniques and a Domain Expansion, Unlimited Void, the series' form of sorcery (Wikipedia: Satoru Gojo, Abilities).",
+      "source": "https://en.wikipedia.org/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Uses Blue's attraction to move instantly across Shibuya and between floors, which the wiki calls teleportation (Jujutsu Kaisen ch. 84-89; Jujutsu Kaisen Wiki).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Mastered Reverse Cursed Technique to heal a slit throat and pierced skull against Toji (Jujutsu Kaisen ch. 75).",
+      "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo",
+      "continuity": "Gege Akutami's Jujutsu Kaisen manga (2018-2024), Jujutsu Kaisen 0 and the MAPPA anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Ichigo Kurosaki": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Soul Reapers stand on spirit particles, and Ichigo runs and fights in mid-air over fake Karakura Town against Aizen (Bleach ch. 391-422; Bleach Wiki).",
+      "source": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki",
+      "continuity": "Tite Kubo's Bleach manga (2001-2016), anime including Thousand-Year Blood War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Tobi (Obito Uchiha)": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Used his Sharingan to put the Fourth Mizukage under his control and to control the Nine-Tails (Naruto ch. 503, ch. 600).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "An Uchiha who uses Fire Release: Great Fireball and other fire techniques in the Fourth Shinobi War (Naruto Wiki: Obito, Nature Transformation).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Slipped into Konoha unseen on the night of Naruto's birth and hid his identity behind the Tobi mask for years (Naruto ch. 500-503).",
+      "source": "https://naruto.fandom.com/wiki/Obito_Uchiha",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "Kamui warps him and others instantly to and from its own dimension (Naruto Wiki: Kamui).",
+      "source": "https://naruto.fandom.com/wiki/Kamui",
+      "continuity": "Masashi Kishimoto's Naruto and Naruto Shippuden (manga 1999-2014, anime), from Obito's Kakashi Gaiden childhood to his death in the Fourth Shinobi World War",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Jinbe": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "A whale shark Fish-Man who breathes under water and controls currents with Fish-Man Jujutsu (One Piece Wiki: Jinbe).",
+      "source": "https://onepiece.fandom.com/wiki/Jinbe",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Impel Down and Marineford through Wano and Egghead, as helmsman of the Straw Hat Pirates",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He stands 301 cm (about 9 ft 10 in) tall, towering over the Straw Hats (One Piece Wiki: Jinbe).",
+      "source": "https://onepiece.fandom.com/wiki/Jinbe",
+      "continuity": "Eiichiro Oda's One Piece manga and anime, from Impel Down and Marineford through Wano and Egghead, as helmsman of the Straw Hat Pirates",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Koro-sensei": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at Mach 20, crossing the world in minutes, as on his trips to Hawaii between classes (Assassination Classroom ch. 1-3).",
+      "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei",
+      "continuity": "Yūsei Matsui's Assassination Classroom manga (2012-2016) and anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates tentacles and wounds almost instantly, a named ability on his wiki page (Assassination Classroom Wiki: Koro-sensei).",
+      "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei",
+      "continuity": "Yūsei Matsui's Assassination Classroom manga (2012-2016) and anime",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ],
+  "anime:Doraemon": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "Flies with the Take-copter, a propeller gadget from his pocket, throughout the manga and films (Wikipedia: Doraemon).",
+      "source": "https://en.wikipedia.org/wiki/Doraemon_(character)",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "A 22nd-century robot whose four-dimensional pocket holds futuristic gadgets (Wikipedia: Doraemon).",
+      "source": "https://en.wikipedia.org/wiki/Doraemon_(character)",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "The Anywhere Door moves him instantly to any place he names (Doraemon Wiki: Anywhere Door).",
+      "source": "https://doraemon.fandom.com/wiki/Anywhere_Door",
+      "continuity": "Fujiko F. Fujio's Doraemon manga (1969-1996), anime series and films",
+      "verification": "credible",
+      "audit": "2026-12-anime",
+      "limitation": "Reviewed for the Anime pool add; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_MARVEL45 = {
+  "mcu:Venom": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "The symbiote filters air so Eddie can survive underwater and in toxic environments (Wikipedia: Eddie Brock, powers).",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The symbiote camouflages him and morphs disguises, and he slips past Spider-Man's spider-sense to ambush him (Wikipedia: Eddie Brock).",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Brock",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His regenerative healing factor repairs damage seemingly without limit; he reformed from charred bones (Marvel Database: Edward Brock).",
+      "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)",
+      "continuity": "Eddie Brock as Venom: Marvel Comics Earth-616 from The Amazing Spider-Man #299-300 (1988) through King in Black (2021) and later Venom series, the comics being ",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Carnage": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He used dark magic from the Darkhold to banish Flash Thompson to the Darkhold Dimension (Carnage, 2023, #4; Marvel.com).",
+      "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "From inside the symbiote hive mind he telepathically controlled several symbiotes and corrupted Phage and Agony (Extreme Carnage Alpha #1).",
+      "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The symbiote camouflages him and slips past Spider-Man's spider-sense, letting him strike unseen (Wikipedia: Cletus Kasady).",
+      "source": "https://en.wikipedia.org/wiki/Cletus_Kasady",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "The symbiote kept him alive after the Sentry tore him in half and has rebuilt him after repeated deaths (Wikipedia: Cletus Kasady).",
+      "source": "https://en.wikipedia.org/wiki/Cletus_Kasady",
+      "continuity": "Cletus Kasady as Carnage: Marvel Comics Earth-616 from The Amazing Spider-Man #361 (1992) through Absolute Carnage (2019), Extreme Carnage (2021) and Carnage (2",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Red Hulk": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Anger makes him radiate rising heat; he melted desert sand into a glass disc dozens of feet across (Hulk vol. 2 #6).",
+      "source": "https://en.wikipedia.org/wiki/Red_Hulk",
+      "continuity": "General Thaddeus \"Thunderbolt\" Ross as the Red Hulk: Marvel Comics Earth-616 from Hulk (2008) #1, plus Captain America: Brave New World (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Marvel.com lists a rapid healing factor among the Red Hulk's powers, alongside his gamma durability.",
+      "source": "https://www.marvel.com/articles/comics/how-thaddeus-thunderbolt-ross-became-red-hulk-explained",
+      "continuity": "General Thaddeus \"Thunderbolt\" Ross as the Red Hulk: Marvel Comics Earth-616 from Hulk (2008) #1, plus Captain America: Brave New World (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Mephisto": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He levitates and rises through the air in his clashes with the Silver Surfer, moving freely without wings.",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He wields vast magic, alters time and reality and rewrote Spider-Man's marriage out of history (One More Day; Wikipedia: Mephisto).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "His powers include illusions and memory manipulation; he tricked the Silver Surfer into believing he was dead (Silver Surfer #133-137).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Hellfire is his signature weapon as lord of a fiery Hell, the same infernal fire he bound into Ghost Rider (Marvel.com).",
+      "source": "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He appears and vanishes at will, crossing between his Hell and Earth to strike deals with his victims (Wikipedia: Mephisto).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He healed the dying May Parker in One More Day and regenerates his own body in his domain (Infinity Gauntlet #5).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "His powers include size-shifting, and he looms to enormous size over heroes in his own realm (Wikipedia: Mephisto, powers).",
+      "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+      "continuity": "Mephisto: Marvel Comics Earth-616 from Silver Surfer #3 (1968) through the Council of Reds (Avengers, 2022-2023), plus Ironheart (2025)",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ],
+  "mcu:Miles Morales": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "His venom strike channels bioelectric energy through his gloves and webbing to paralyze foes, and the mega venom blast bursts outward (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He fights with web-shooters, first Peter Parker's from May Parker and later a S.H.I.E.L.D. set (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "His camouflage matches his surroundings, clothes included, making him effectively invisible (Wikipedia: Miles Morales).",
+      "source": "https://en.wikipedia.org/wiki/Miles_Morales",
+      "continuity": "Miles Morales as Spider-Man: Marvel Comics from Ultimate Fallout #4 (2011), on Earth-616 since Secret Wars (2015); the Spider-Verse films and Insomniac games ar",
+      "verification": "credible",
+      "audit": "2026-12-marvel-top45",
+      "limitation": "Reviewed for the Marvel top-45 add; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_TOONS45 = {
+  "toons:Twilight Sparkle": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "As an alicorn since Magical Mystery Cure she flies on her own wings, and flew against Tirek in Twilight's Kingdom (My Little Pony Wiki).",
+      "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "The most powerful unicorn spellcaster in Equestria and the Element of Magic, casting levitation, shields and transformation spells (Wikipedia).",
+      "source": "https://en.wikipedia.org/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Her teleportation spell blinks her across rooms and towns, a signature spell from the first season on (My Little Pony Wiki).",
+      "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle",
+      "continuity": "Twilight Sparkle in My Little Pony: Friendship Is Magic (2010-2019), My Little Pony: The Movie (2017) and the IDW comics; the alicorn princess of seasons 4 to 9",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Rainbow Dash": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A pegasus who flies at supersonic speed and broke the sound barrier with a Sonic Rainboom (Sonic Rainboom, S1E16).",
+      "source": "https://en.wikipedia.org/wiki/Rainbow_Dash",
+      "continuity": "Rainbow Dash in My Little Pony: Friendship Is Magic (2010-2019), its film and IDW comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Flame Princess": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies by propelling herself on her own flames in her fights across Ooo (Adventure Time Wiki: Flame Princess).",
+      "source": "https://adventuretime.fandom.com/wiki/Flame_Princess",
+      "continuity": "Flame Princess (Phoebe) in Adventure Time (2010-2018) and its continuations",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "A fire elemental whose body is living flame and who throws fireballs; she burned through the Ice Kingdom in Incendium (Adventure Time Wiki).",
+      "source": "https://adventuretime.fandom.com/wiki/Flame_Princess",
+      "continuity": "Flame Princess (Phoebe) in Adventure Time (2010-2018) and its continuations",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Megamind": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He fights with his own inventions: the de-gun, brainbots, a holographic disguise watch and an invisible car (Megamind, 2010).",
+      "source": "https://en.wikipedia.org/wiki/Megamind",
+      "continuity": "Megamind in Megamind (2010), Megamind: The Button of Doom (2011) and Megamind vs. the Doom Syndicate (2024)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "His holographic watch disguised him as Bernard and as Metro Man, fooling Roxanne and the city (Megamind, 2010).",
+      "source": "https://en.wikipedia.org/wiki/Megamind",
+      "continuity": "Megamind in Megamind (2010), Megamind: The Button of Doom (2011) and Megamind vs. the Doom Syndicate (2024)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Ice King": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He flies by flapping his beard in many episodes (Adventure Time Wiki: Ice King).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His power comes from a magic crown, an enchanted artifact, and he casts ice spells with it (Wikipedia: Ice King).",
+      "source": "https://en.wikipedia.org/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He throws ice bolts and builds ice constructs with the crown's magic (Adventure Time Wiki: Ice King).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Besides ice, he shoots lightning from his hands with the crown's power in several episodes (Adventure Time Wiki: Ice King, abilities).",
+      "source": "https://adventuretime.fandom.com/wiki/Ice_King",
+      "continuity": "Ice King (Simon Petrikov) in Adventure Time (2010-2018) and Adventure Time: Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Light Fury": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "A Fury-class dragon who flies at great speed, out-flying Toothless in The Hidden World (HTTYD Wiki).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She fires plasma blasts, the Fury species' fire, to attack and to cloak herself (HTTYD Wiki: Light Fury).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "She turns invisible by heating her scales in her own plasma blast and stalks Toothless unseen (The Hidden World, HTTYD Wiki).",
+      "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury",
+      "continuity": "The Light Fury in How to Train Your Dragon: The Hidden World (2019) and the Homecoming special (2019)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Dragon (Shrek)": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies with Shrek and Donkey on her back to crash Fiona's wedding (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She breathes fire to guard Fiona's castle and chase Shrek and Donkey (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A huge dragon who swallows Farquaad whole and carries Shrek and Donkey on her back (Shrek, 2001).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)",
+      "continuity": "Dragon in Shrek (2001), Shrek 2 (2004), Shrek the Third (2007) and Shrek Forever After (2010)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Shere Khan": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He stalks his prey silently through the grass before pouncing, as when he hunts Mowgli (Disney Wiki: Shere Khan).",
+      "source": "https://disney.fandom.com/wiki/Shere_Khan",
+      "continuity": "Shere Khan in Disney's The Jungle Book (1967), The Jungle Book 2 (2003) and TaleSpin (1990-1991)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Princess Bubblegum": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "The Candy Kingdom's chief scientist, she builds robots, the Gumball Guardians and weapons (Adventure Time Wiki).",
+      "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum",
+      "continuity": "Princess Bonnibel Bubblegum in Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Her gum body regenerates, and she rebuilt herself after losing much of her mass (Adventure Time Wiki: Princess Bubblegum).",
+      "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum",
+      "continuity": "Princess Bonnibel Bubblegum in Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Manny (Ice Age)": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A woolly mammoth well over eight feet tall who towers over Sid and Diego (Ice Age Wiki: Manny).",
+      "source": "https://iceage.fandom.com/wiki/Manny",
+      "continuity": "Manny in the Ice Age films (2002-2016) and The Ice Age Adventures of Buck Wild (2022)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:The Mask": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His powers come from the Mask of Loki, a magical artifact of the Norse trickster god (The Mask franchise, Wikipedia).",
+      "source": "https://en.wikipedia.org/wiki/The_Mask_(franchise)",
+      "continuity": "The Mask (Stanley Ipkiss) in The Mask: Animated Series (1995-1997), continuing the 1994 film, and the Dark Horse Mask comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "He recovers instantly from being flattened, shot or blown up, with cartoon invulnerability (The Mask: Animated Series).",
+      "source": "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series",
+      "continuity": "The Mask (Stanley Ipkiss) in The Mask: Animated Series (1995-1997), continuing the 1994 film, and the Dark Horse Mask comics",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:White Diamond": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "She drains a Gem's color with a ray from her eyes and controls it so it mimics her moves and speech (Change Your Mind; Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "She can reverse the corruption of Gems, healing them alongside the other Diamonds (Steven Universe Wiki: White Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "The tallest of the Diamonds, towering over ordinary Gems many times their size (Steven Universe Wiki: White Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/White_Diamond",
+      "continuity": "White Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Pink Diamond": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She hid her identity for thousands of years as Rose Quartz, posing as a Quartz soldier even to most Crystal Gems (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Her tears heal injuries, which Pearl says she used even in Diamond form (Steven Universe Wiki: Pink Diamond).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Smaller than the other Diamonds, she still towered over standard Gems in her Diamond form (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond",
+      "continuity": "Pink Diamond in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020); the Diamond form as the roster default, w",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Lapis Lazuli": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies on wings made of water and carried Steven through the sky (Steven Universe Wiki: Lapis Lazuli).",
+      "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli",
+      "continuity": "Lapis Lazuli in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "She controls water at will, raised the entire ocean and held Jasper at the bottom of the sea as Malachite (Steven Universe Wiki).",
+      "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli",
+      "continuity": "Lapis Lazuli in Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:The Iron Giant": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies on rocket jets from his feet and flew up to intercept the nuclear missile (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "robot-or-ai"
+      ],
+      "kind": "robot-or-ai",
+      "feat": "He is an alien war robot with built-in ray weapons and rocket flight (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His scattered parts find each other and reassemble him after the explosion (The Iron Giant, 1999).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A robot about 50 feet tall (The Iron Giant, 1999) (The Iron Giant, The Iron Giant (1999)).",
+      "source": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "continuity": "The Iron Giant in The Iron Giant (1999)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ],
+  "toons:Captain Planet": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He flies at great speed to every disaster (Captain Planet and the Planeteers).",
+      "source": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "He commands water among the combined powers of the five rings and fights in the sea (Captain Planet Wiki).",
+      "source": "https://captainplanet.fandom.com/wiki/Captain_Planet",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He wields the fire ring's power and turns into the elements, fire included (Captain Planet Wiki).",
+      "source": "https://captainplanet.fandom.com/wiki/Captain_Planet",
+      "continuity": "Captain Planet in Captain Planet and the Planeteers (1990-1992) and The New Adventures of Captain Planet (1993-1996)",
+      "verification": "credible",
+      "audit": "2026-12-toons-top45",
+      "limitation": "Reviewed for the Toons top-45 add; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_MIXED45 = {
+  "games:Wario": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "The Jet pot lets him fly across stages in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+      "source": "https://www.mariowiki.com/Wario",
+      "continuity": "Wario across Super Mario Land 2 (1992), the Wario Land series (1994-2008), Wario World (2003), WarioWare (2003-) and Super Smash Bros. (2008-)",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "The Dragon pot lets him breathe fire at enemies in Wario Land: Super Mario Land 3 (Super Mario Wiki: Wario).",
+      "source": "https://www.mariowiki.com/Wario",
+      "continuity": "Wario across Super Mario Land 2 (1992), the Wario Land series (1994-2008), Wario World (2003), WarioWare (2003-) and Super Smash Bros. (2008-)",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Hellboy": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He fights with holy relics and charms and wields Excalibur in The Wild Hunt; his Right Hand of Doom is a mystic artifact (Wikipedia: Hellboy).",
+      "source": "https://en.wikipedia.org/wiki/Hellboy",
+      "continuity": "Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics; the 2019 reboot is not counted; the roster",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "A healing factor lets him recover quickly from nearly all injuries and makes him immune to disease (Wikipedia: Hellboy).",
+      "source": "https://en.wikipedia.org/wiki/Hellboy",
+      "continuity": "Hellboy (2004 film, Ron Perlman), its sequel Hellboy II: The Golden Army (2008) and Mike Mignola's Dark Horse comics; the 2019 reboot is not counted; the roster",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Pennywise": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Its deadlights hypnotise anyone who looks into them, and it casts fear illusions on the Losers (Wikipedia: It (character)).",
+      "source": "https://en.wikipedia.org/wiki/It_(character)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It recovers from a bolt gun shot to the head and an impaling in It (2017) and returns whole in Chapter Two (Stephen King Wiki).",
+      "source": "https://stephenking.fandom.com/wiki/It_(Creature)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "It grows into a towering clown-spider hybrid in It Chapter Two (Wikipedia: It (character)).",
+      "source": "https://en.wikipedia.org/wiki/It_(character)",
+      "continuity": "Pennywise the Dancing Clown in It: Chapter One (2017 film, released as It) and It Chapter Two (2019), with the prequel series It: Welcome to Derry (2025); the 1",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:RoboCop": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "A jetpack lets him fly into battle against the Rehab in RoboCop 3 (Wikipedia: RoboCop 3).",
+      "source": "https://en.wikipedia.org/wiki/RoboCop_3",
+      "continuity": "RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus ",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "A cyborg in titanium armor with a targeting system, data spike and Auto-9 built by OCP (Wikipedia: RoboCop (character)).",
+      "source": "https://en.wikipedia.org/wiki/RoboCop_(character)",
+      "continuity": "RoboCop (Alex Murphy) in RoboCop (1987), RoboCop 2 (1990) and RoboCop 3 (1993), with the comics that continue them (Marvel 1990-1992, Dark Horse RoboCop Versus ",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Neytiri": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "Rides her ikran Seze through the skies and into the Battle of the Tree of Souls (Avatar Wiki).",
+      "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A hunter who stalks Jake unseen through the night forest before saving him from the viperwolves (Avatar Wiki).",
+      "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Na'vi like Neytiri stand about three meters tall, well over the eight-foot giants line (Wikipedia: Neytiri).",
+      "source": "https://en.wikipedia.org/wiki/Neytiri",
+      "continuity": "Neytiri in Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025), with the Dark Horse Avatar comics; the roster version is the Avatar (",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Snake Eyes": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Moves silently as a ninja infiltrator; his creed is move with the wind and you will never be heard (Wikipedia: Snake Eyes).",
+      "source": "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)",
+      "continuity": "Snake Eyes (Ray Park) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eyes reboo",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ],
+  "actionmovies:Storm Shadow": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A ninja assassin trained by the Arashikage clan to strike unseen for Cobra (Wikipedia: Storm Shadow).",
+      "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)",
+      "continuity": "Storm Shadow (Lee Byung-hun) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe: Retaliation (2013), with the Marvel and IDW G.I. Joe comics; the 2021 Snake Eye",
+      "verification": "credible",
+      "audit": "2026-12-mixed-top45",
+      "limitation": "Reviewed for the top-45 add; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_BLACKORDER = {
+  "mcu:Ebony Maw": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "His telekinesis lets him levitate and in effect fly; he hovers through the Greenwich Village fight in Avengers: Infinity War (Marvel.com: Ebony Maw).",
+      "source": "https://www.marvel.com/characters/ebony-maw/on-screen",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "His persuasion takes hold of a person's thoughts; he controlled Doctor Strange into summoning Shuma-Gorath (New Avengers vol. 3 #8; Wikipedia: Ebony Maw).",
+      "source": "https://en.wikipedia.org/wiki/Ebony_Maw",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "The Marvel Database lists fire manipulation among his comics powers, throwing fireballs.",
+      "source": "https://marvel.fandom.com/wiki/Ebony_Maw_(Earth-616)",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "teleports-others"
+      ],
+      "kind": "teleports-others",
+      "feat": "In the comics he teleports the Black Order between locations, across interstellar distances (Marvel.com Black Order; Marvel Database).",
+      "source": "https://www.marvel.com/teams-and-groups/black-order/in-comics",
+      "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    }
+  ],
+  "mcu:Corvus Glaive": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He hid near Shuri's lab in Wakanda, took down the guards unseen and ambushed Vision from behind, as he prefers (Marvel.com: Corvus Glaive).",
+      "source": "https://www.marvel.com/characters/corvus-glaive/on-screen",
+      "continuity": "Corvus Glaive of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infi",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His glaive grants him immortality: it revived him after Hyperion obliterated him (New Avengers vol. 3 #15; Wikipedia: Corvus Glaive).",
+      "source": "https://en.wikipedia.org/wiki/Corvus_Glaive",
+      "continuity": "Corvus Glaive of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infi",
+      "verification": "credible",
+      "audit": "2026-12-black-order",
+      "limitation": "Reviewed for the Black Order add; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_SPAWN = {
+  "games:Spawn": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "His living cape lets him glide and fly; Wikipedia lists flight via the cape and Mortal Kombat 11 gives him the Air Leetha Glide.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "His powers are Hell's necroplasm granted by Malebolgia, used for blasts, hellfire, conjuring and resurrection; the Mortal Kombat Wiki says the Leetha suit grants magic.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "CBR lists manipulating the minds and souls of others among his necroplasm powers, beyond the suit's own link to his mind (judgement call).",
+      "source": "https://www.cbr.com/spawn-overpowered-90s-icon/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He summons Hellfire in Mortal Kombat 11 (Soul Shattering War Club, Raising Hell) and CBR notes he can breathe fire.",
+      "source": "https://mortalkombat.fandom.com/wiki/Spawn",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "The K7-Leetha suit shapeshifts for camouflage and blends him into his surroundings (CBR), and an amplified Hell Chain turns him invisible in Mortal Kombat 11.",
+      "source": "https://www.cbr.com/spawns-cape-powers/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Wikipedia lists teleportation, and in Mortal Kombat 11 he teleports behind his opponent for the Severed Spine brutality.",
+      "source": "https://en.wikipedia.org/wiki/Spawn_(character)",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Demonic healing restores severe and internal wounds (CBR; Wikipedia), and he cured Terry Fitzgerald's cancer (TV Tropes).",
+      "source": "https://www.cbr.com/spawn-overpowered-90s-icon/",
+      "continuity": "Spawn (Al Simmons) of Image Comics: the Spawn comic (1992-) and King Spawn (2021-), plus his guest appearances in Mortal Kombat 11 (2019) and Soulcalibur II (20",
+      "verification": "credible",
+      "audit": "2026-12-spawn",
+      "limitation": "Necroplasm powers draw on a limited supply; see the research record."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -3577,7 +5427,6 @@ const CHARACTER_ABILITY_DISPUTES = Object.freeze([
   {id:"dc:Doctor Manhattan", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Doctor Manhattan's powers are quantum and physical (Watchmen); nothing in the source is magic or sorcery.", source:"https://en.wikipedia.org/wiki/Doctor_Manhattan", audit:"2026-11-r2"},
   {id:"lotr:Galadriel", tag:"healing", verdict:"incorrect", reason:"Seed-list grant. Tolkien gives Galadriel no healing feat; her powers are Nenya, foresight and mind-speech.", source:"https://lotr.fandom.com/wiki/Galadriel", audit:"2026-11-r2"},
   {id:"lotr:Tulkas", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tulkas's power is overwhelming physical strength; the Valaquenta says he uses no weapon and gives him no sorcery.", source:"https://lotr.fandom.com/wiki/Tulkas", audit:"2026-11-r2"},
-  {id:"lotr:Oromë", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Oromë is a hunter and horseman; his horn Valaróma is not described as sorcery.", source:"https://lotr.fandom.com/wiki/Orom\u00eb", audit:"2026-11-r2"},
   {id:"lotr:Nessa", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Nessa is known only for speed and dance.", source:"https://lotr.fandom.com/wiki/Nessa", audit:"2026-11-r2"},
   {id:"lotr:Tilion", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tilion is a hunter who steers the Moon; no sorcery is described.", source:"https://lotr.fandom.com/wiki/Tilion", audit:"2026-11-r2"},
   {id:"lotr:Arien", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Arien is a spirit of fire who guides the Sun; she qualifies for fire and Skyborne, but no sorcery is described.", source:"https://en.wikipedia.org/wiki/Maiar", audit:"2026-11-r2"},
@@ -3629,7 +5478,6 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
   {id:"dc:Trigon", tag:"flight", note:"Round 3, re-queued after PR #56 review: Wikipedia lists flight only in a power summary ('can fly, generate energy blasts, teleport') and names no issue, story or episode. Needs a scene where Trigon himself flies or levitates.", source:"https://en.wikipedia.org/wiki/Trigon_(comics)"},
   {id:"dc:Trigon", tag:"psychic", note:"Seed-list grant removed pending a documented telepathy scene.", source:"https://en.wikipedia.org/wiki/Trigon", audit:"2026-11-r2"},
   {id:"dc:The Spectre", tag:"healing", note:"Seed-list grant removed pending a documented healing scene.", source:"https://en.wikipedia.org/wiki/Spectre_(DC_Comics)", audit:"2026-11-r2"},
-  {id:"dc:Death of the Endless", tag:"magic", note:"Needs an owner ruling: Death is a personification, not a spellcaster.", source:"https://en.wikipedia.org/wiki/Death_(DC_Comics)", audit:"2026-11-r2"},
   {id:"dc:Doctor Fate", tag:"psychic", note:"Telepathy appears in some eras; a specific scene is needed.", source:"https://en.wikipedia.org/wiki/Doctor_Fate", audit:"2026-11-r2"},
   {id:"lotr:Quickbeam", tag:"giants", note:"Round 3: Tolkien Gateway gives only 'Tall'; no page states a height or size comparison for Quickbeam. Treebeard's 14 ft does not carry over.", source:"https://tolkiengateway.net/wiki/Quickbeam"},
 
@@ -3650,7 +5498,7 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
    tag from its own family. Elemental families are separate, so an ice feat can never prove fire. */
 const CHARACTER_ABILITY_TAG_FAMILIES = Object.freeze({
   flight: Object.freeze(['natural-flight', 'powered-flight', 'glide', 'pilot', 'mount']),
-  magic: Object.freeze(['spellcaster', 'magic-item']),
+  magic: Object.freeze(['spellcaster', 'magic-item', 'innate-magic']),
   psychic: Object.freeze(['telepathy', 'telekinesis', 'mind-control']),
   aquatic: Object.freeze(['water-breathing', 'swimmer', 'water-control']),
   fire: Object.freeze(['fire-control', 'fire-weapon']),
@@ -3968,14 +5816,29 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Magneto": ["flight", "natural-flight", "electric", "electric-control"],
     "Mystique": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Sabretooth": ["healing", "self-regeneration"],
-    "Apocalypse": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Apocalypse": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "size-change"],
     "Juggernaut": ["magic", "magic-item"],
     "Mister Sinister": ["psychic", "telepathy", "telekinesis", "healing", "self-regeneration"],
     "Captain Carter": [],
     "Erik Selvig": [],
     "Bullseye": [],
+    "Blade": ["tech", "cyborg", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Vulcan": ["flight", "natural-flight", "electric", "electric-control"],
+    "Surtur": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "teleport", "portals", "giants", "giant-sized", "size-change"],
+    "Gladiator (Marvel)": ["flight", "natural-flight", "ice", "ice-control"],
+    "Wonder Man": ["flight", "natural-flight", "tech", "gadgets", "healing", "self-regeneration"],
     "Knull": ["flight", "natural-flight", "mount", "psychic", "mind-control", "healing", "self-regeneration"],
     "Ghost Rider (Johnny Blaze)": ["flight", "pilot", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
+    "Venom": ["aquatic", "water-breathing", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Carnage": ["magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Red Hulk": ["fire", "fire-control", "healing", "self-regeneration"],
+    "Mephisto": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "teleport", "self-teleport", "healing", "heals-others", "giants", "size-change"],
+    "Colossus": [],
+    "Miles Morales": ["electric", "electric-control", "tech", "gadgets", "stealth", "invisibility"],
+    "Ebony Maw": ["flight", "natural-flight", "psychic", "mind-control", "fire", "fire-control", "teleport", "teleports-others"],
+    "Proxima Midnight": [],
+    "Corvus Glaive": ["stealth", "infiltration", "healing", "self-regeneration"],
+    "Cull Obsidian": [],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],
@@ -4009,7 +5872,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Maui": ["flight", "natural-flight", "magic", "magic-item"],
     "Elsa": ["magic", "spellcaster", "ice", "ice-control"],
     "Stitch": ["flight", "pilot", "tech", "gadgets"],
-    "Aladdin": ["flight", "mount"],
+    "Aladdin": ["flight", "mount", "stealth", "infiltration"],
     "Jasmine": [],
     "Genie": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "giants", "size-change"],
     "Jafar": ["magic", "spellcaster", "magic-item", "psychic", "mind-control", "fire", "fire-control", "giants", "size-change"],
@@ -4112,6 +5975,24 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bob Belcher": [],
     "Rick Sanchez": ["flight", "pilot", "tech", "gadgets", "inventor", "teleport", "portals", "teleports-others"],
     "Morty": ["teleport", "portals"],
+    "Twilight Sparkle": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
+    "Rainbow Dash": ["flight", "natural-flight"],
+    "Pinkie Pie": [],
+    "Flame Princess": ["flight", "natural-flight", "fire", "fire-control"],
+    "Megamind": ["tech", "inventor", "stealth", "infiltration"],
+    "Ice King": ["flight", "natural-flight", "magic", "magic-item", "ice", "ice-control", "electric", "electric-control"],
+    "Light Fury": ["flight", "natural-flight", "fire", "fire-control", "stealth", "invisibility"],
+    "Dragon (Shrek)": ["flight", "natural-flight", "fire", "fire-control", "giants", "giant-sized"],
+    "Shere Khan": ["stealth", "infiltration"],
+    "Princess Bubblegum": ["tech", "inventor", "healing", "self-regeneration"],
+    "Manny (Ice Age)": ["giants", "giant-sized"],
+    "The Mask": ["magic", "magic-item", "healing", "self-regeneration"],
+    "White Diamond": ["psychic", "mind-control", "healing", "heals-others", "giants", "giant-sized"],
+    "Pink Diamond": ["stealth", "infiltration", "healing", "heals-others", "giants", "giant-sized"],
+    "Lapis Lazuli": ["flight", "natural-flight", "aquatic", "water-control"],
+    "Amethyst": [],
+    "The Iron Giant": ["flight", "powered-flight", "tech", "robot-or-ai", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Captain Planet": ["flight", "natural-flight", "aquatic", "water-control", "fire", "fire-control"],
   }),
   muppets: Object.freeze({
     "Kermit the Frog": [],
@@ -4352,6 +6233,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Goro": ["fire", "fire-control", "giants", "giant-sized"],
     "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Motaro": ["teleport", "self-teleport"],
+    "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
+    "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": [],
@@ -4713,7 +6596,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Doctor Manhattan": ["flight", "natural-flight", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
     "Lucifer Morningstar": ["magic", "spellcaster", "teleport", "self-teleport"],
     "Dream of the Endless": ["magic", "magic-item", "teleport", "self-teleport"],
-    "Death of the Endless": [],
+    "Death of the Endless": ["magic", "innate-magic"],
     "Perpetua": ["teleport", "self-teleport", "teleports-others", "dimensional-transport"],
     "Static": ["flight", "powered-flight", "electric", "electric-control"],
     "Black Lightning": ["electric", "electric-control"],
@@ -4721,6 +6604,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Killer Frost": ["ice", "ice-control"],
     "Captain Cold": ["ice", "ice-weapon", "tech", "gadgets"],
     "Gorilla Grodd": ["psychic", "telepathy", "mind-control"],
+    "Kilowog": ["flight", "natural-flight", "psychic", "telepathy", "tech", "gadgets", "giants", "giant-sized"],
   }),
   lotr: Object.freeze({
     "Frodo Baggins": ["stealth", "invisibility"],
@@ -4830,7 +6714,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Irmo (Lórien)": ["magic", "spellcaster"],
     "Estë": ["magic", "spellcaster", "healing", "heals-others"],
     "Nienna": ["magic", "spellcaster", "healing", "heals-others"],
-    "Oromë": [],
+    "Oromë": ["magic", "magic-item"],
     "Vána": ["magic", "spellcaster"],
     "Tulkas": [],
     "Nessa": [],
@@ -4947,11 +6831,37 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Obscurus": [],
     "Fluffy": ["giants", "giant-sized"],
   }),
+  anime: Object.freeze({
+    "Goku": ["flight", "natural-flight", "psychic", "telepathy", "teleport", "self-teleport"],
+    "Saitama": [],
+    "Satoru Gojo": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Frieza": ["flight", "natural-flight", "psychic", "telekinesis"],
+    "Ichigo Kurosaki": ["flight", "natural-flight"],
+    "Piccolo": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telepathy", "healing", "self-regeneration", "giants", "size-change"],
+    "Tobi (Obito Uchiha)": ["psychic", "mind-control", "fire", "fire-control", "stealth", "infiltration", "teleport", "dimensional-transport"],
+    "Hit": ["flight", "natural-flight", "stealth", "infiltration"],
+    "Jinbe": ["aquatic", "water-breathing", "giants", "giant-sized"],
+    "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
+    "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
+  }),
+  actionmovies: Object.freeze({
+    "Connor MacLeod": ["healing", "self-regeneration", "heals-others"],
+    "Hellboy": ["magic", "magic-item", "healing", "self-regeneration"],
+    "Pennywise": ["psychic", "mind-control", "healing", "self-regeneration", "giants", "size-change"],
+    "Frankenstein's Monster": [],
+    "RoboCop": ["flight", "powered-flight", "tech", "cyborg"],
+    "Neytiri": ["flight", "mount", "stealth", "infiltration", "giants", "giant-sized"],
+    "Snake Eyes": ["stealth", "infiltration"],
+    "Storm Shadow": ["stealth", "infiltration"],
+  }),
 });
 /* END GENERATED ABILITY INDEX */
 // Source-linked records for Action Movies, which is not yet in the legacy generated audit index.
 // This narrow supplemental grant must not imply that the entire pool has been audited.
 const CHARACTER_ABILITY_SUPPLEMENTAL = Object.freeze({
+  'actionmovies:The Professor': Object.freeze([Object.freeze({"tag": "stealth", "tags": [], "kind": "field concealment", "feat": "The Professor hides among the tall crops near Eamon's farmhouse, where Bourne initially cannot see him.", "scene": "The Bourne Identity (2002): Eamon's farmhouse and the field confrontation", "source": "https://www.filmsite.org/series-bourne.html", "continuity": "The Bourne Identity (2002), Clive Owen's Treadstone operative", "audit": "2026-12"})]),
+  'actionmovies:Jason Bourne': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "covert entry", "feat": "Bourne gets into Noah Vosen's office without alerting him and leaves with the Blackbriar files.", "scene": "The Bourne Ultimatum (2007): the theft of the Blackbriar files from Vosen's office", "source": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Bourne-Ultimatum.pdf#page=80", "continuity": "Matt Damon's Bourne film continuity, The Bourne Ultimatum (2007)", "audit": "2026-12"})]),
   'actionmovies:Agent Smith': Object.freeze([Object.freeze({"tag":"teleport","tags":["digital-manifestation"],"kind":"host-transfer","feat":"In The Matrix (1999), Smith abandons a damaged host and manifests in another connected human body; Morpheus explains that Agents can move into and out of connected software.","source":"https://matrix.fandom.com/wiki/Agent","continuity":"The Matrix (1999), base Agent Smith","limitation":"Requires a compatible human host wired into the Matrix. Does not grant physical-world teleportation or automatically transfer to rogue/viral forms.","verification":"owner-ruling","ruling":"owner-ruled 2026-11-26: approved scoped Blink and Miss eligibility; limitations remain in force","audit":"2026-11-26"})]),
   'actionmovies:Jungle Hunter Predator': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["invisibility"], "kind": "active camouflage", "feat": "In Predator (1987) it stalks Dutch's team from the treetops while staying invisible behind its cloaking device. Mac only glimpses its cloaked form, and the cloak stays active until Dutch disables it in the final fight.", "scene": "Predator (1987): stalks the rescue team in the jungle while cloaked", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Worn cloaking device, not innate; Dutch wounds the Predator and disables the cloak in the final fight.", "audit": "2026-12"})]),
   'actionmovies:Dutch Schaefer': Object.freeze([Object.freeze({"tag": "stealth", "tags": ["infiltration"], "kind": "thermal camouflage", "feat": "In Predator (1987) he works out that the mud coating his body hides his body heat, which makes him invisible to the Predator. While it pursues him without seeing him, he uses that invisibility to wound it and knock out its cloaking device.", "scene": "Predator (1987): the mud-camouflage ambush", "source": "https://en.wikipedia.org/wiki/Predator_(film)", "continuity": "Predator (1987)", "limitation": "Mud only hides his heat signature from thermal vision", "audit": "2026-12"})]),
@@ -4975,7 +6885,7 @@ function characterAbilityEvidence(candidate, tag) {
 const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // official: the rights holder or its licensed publications
   'starwars.com':'official', 'marvel.com':'official', 'd23.com':'official', 'disneyplus.com':'official',
-  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'primagames.com':'official',
+  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'primagames.com':'official', 'netflix.com':'official',
   // game-data: values reproduced mechanically from the games (learnsets, Pokédex text)
   'pokemondb.net':'game-data',
   // dialogue: screenplays and transcribed dialogue of the work itself
@@ -4983,6 +6893,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
+  'catalog.afi.com':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',
@@ -4992,9 +6903,10 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
+  'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
-  'silmarillionwritersguild.org':'community', 'vimeo.com':'community',
+  'silmarillionwritersguild.org':'community', 'vimeo.com':'community', 'martijn.coppoolse.com':'community',
 });
 const CHARACTER_ABILITY_SOURCE_TYPES = Object.freeze(['official', 'game-data', 'dialogue', 'editorial', 'community']);
 /* Source type for one URL: a listed host, any *.fandom.com wiki ('community'), or null when unclassified. */

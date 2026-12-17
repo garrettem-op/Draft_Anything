@@ -41,7 +41,14 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // (data/character-abilities.js CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS) and removed two (Cammy flight, Son teleport).
 // Moved 2026-12-12: Knull added (flight, psychic, healing grants in CHARACTER_ABILITY_RECORDS_KNULL).
 // Moved 2026-12-12: Ghost Rider (Johnny Blaze) added (flight, magic, psychic, fire, teleport, healing, giants grants in CHARACTER_ABILITY_RECORDS_GHOST_RIDER).
-const PINNED_INDEX_DIGEST = '6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820';
+// Moved 2026-12-13: added the sourced Apocalypse giant-size transformation.
+// Moved 2026-12-14: sourced grants for the seven new fighters.
+// Moved 2026-12-14: the Anime pool added (12 characters; grants in CHARACTER_ABILITY_RECORDS_ANIME).
+// Moved 2026-12-14: Marvel top-45 batch added (Venom, Carnage, Red Hulk, Mephisto, Colossus, Miles Morales; CHARACTER_ABILITY_RECORDS_MARVEL45).
+// Moved 2026-12-14: Wario and the Action Movies seven added (CHARACTER_ABILITY_RECORDS_MIXED45).
+// Moved 2026-12-14: added Aladdin's sourced throne-room infiltration.
+// Moved 2026-12-16: Thanos's Black Order added (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian; CHARACTER_ABILITY_RECORDS_BLACKORDER).
+const PINNED_INDEX_DIGEST = '1d835930e225672b625ec702ee1284a9ef76760e5597ba152fc4ba28af668d54';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

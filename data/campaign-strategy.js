@@ -113,7 +113,7 @@ function campaignBoardWitnesses(v,stage,all){
   return rosters;
 }
 function campaignBoardPool(v,stage){
-  const full=getCands('mashup');
+  const full=typeof campaignTierPool==='function'?campaignTierPool(getCands('mashup'),v):getCands('mashup');
   if(!v.rotatingBoard)return full;
   if(v.board?.step===v.step&&Array.isArray(v.board.ids)){
     const ids=new Set(v.board.ids);
@@ -336,7 +336,9 @@ function campaignTacticalMatch(sport,yourRoster,rivalRoster,tacticKey){
 }
 // Shared character-power engine. Draft formats determine availability; effects are universal.
 function variantOptions(candidate){
-  return candidate?CAMPAIGN_VARIANTS[candidate.pool+':'+(candidate.variantBase||candidate.n)]||[]:[];
+  const forms=candidate?CAMPAIGN_VARIANTS[candidate.pool+':'+(candidate.variantBase||candidate.n)]||[]:[];
+  // Forms in a power tier switched off at setup are not available (data/power-tier-filter.js; the page sets the active tiers).
+  return typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filterForms(candidate,forms):forms;
 }
 // Legacy single records remain readable; new saves retain every spent identity.
 function variantSurgeRecords(v){

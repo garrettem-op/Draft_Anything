@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "6aa4ba736d4210520291c2408f62a7fd905a07e9b35c67e12b6365083073e820",
- "grants": 1405,
+ "indexDigest": "1d835930e225672b625ec702ee1284a9ef76760e5597ba152fc4ba28af668d54",
+ "grants": 1546,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 982,
+  "credible": 1123,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 170,
-  "automated": 948,
+  "review": 310,
+  "automated": 949,
   "none": 263
  },
  "byPool": {
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 126,
+   "credible": 167,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 91
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 8,
    "corroborated": 10,
-   "credible": 46,
+   "credible": 86,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 25
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 169,
+   "credible": 178,
    "needs-review": 27,
    "investigate": 0,
    "unsourced": 25
@@ -77,7 +77,7 @@
   "dc": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 64,
+   "credible": 69,
    "needs-review": 70,
    "investigate": 0,
    "unsourced": 0
@@ -85,7 +85,7 @@
   "lotr": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 71,
+   "credible": 72,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -97,13 +97,29 @@
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 0
+  },
+  "anime": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 32,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
+  },
+  "actionmovies": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 13,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
   }
  },
  "byTag": {
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 132,
+   "credible": 161,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -111,7 +127,7 @@
   "magic": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 145,
+   "credible": 158,
    "needs-review": 8,
    "investigate": 0,
    "unsourced": 15
@@ -119,7 +135,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 108,
    "needs-review": 6,
    "investigate": 0,
    "unsourced": 21
@@ -127,7 +143,7 @@
   "aquatic": {
    "owner-ruling": 0,
    "corroborated": 4,
-   "credible": 24,
+   "credible": 28,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -135,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 78,
+   "credible": 89,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -143,7 +159,7 @@
   "ice": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 70,
+   "credible": 72,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 9
@@ -151,7 +167,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 81,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -159,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 69,
+   "credible": 78,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -167,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 97,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -175,7 +191,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 111,
+   "credible": 120,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -183,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 54,
+   "credible": 74,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -191,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 43,
+   "credible": 57,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -200,17 +216,17 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 720,
+  "credible": 847,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 215,
-  "community\t*.fandom.com": 543,
+  "community\ten.wikipedia.org": 261,
+  "community\t*.fandom.com": 611,
   "official\tstarwars.com": 32,
-  "official\tmarvel.com": 4,
+  "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -234,7 +250,7 @@
   "community\tlooneytuneswiki.com": 1,
   "community\thalopedia.org": 3,
   "community\twarcraft.wiki.gg": 2,
-  "community\tmariowiki.com": 13,
+  "community\tmariowiki.com": 15,
   "community\ttheportalwiki.com": 3,
   "community\tbkbrent.com": 1,
   "community\tdoomwiki.org": 1,
@@ -251,6 +267,8 @@
   "game-data\tbulbapedia.bulbagarden.net": 1,
   "community\tstarwars.archivum.wiki": 1,
   "community\tcomics.org": 1,
+  "official\tnetflix.com": 1,
+  "community\tmartijn.coppoolse.com": 1,
   "community\thp-lexicon.org": 1,
   "editorial\tsparknotes.com": 3,
   "community\tharrypotterstats.com": 1,
@@ -259,12 +277,18 @@
   "dialogue\tmoviemistakes.com": 1,
   "editorial\tnbclosangeles.com": 1,
   "editorial\ttcm.com": 5,
-  "community\tdcuguide.com": 1,
+  "community\tdcuguide.com": 3,
   "community\tmultiversus.wiki.gg": 1,
-  "community\tcomicvine.gamespot.com": 12,
+  "community\tcomicvine.gamespot.com": 13,
   "editorial\tcomicbook.com": 1,
   "community\tcomicvine.com": 1,
-  "community\tvengeanceunbound.blogspot.com": 2
+  "community\tvengeanceunbound.blogspot.com": 2,
+  "community\tmightyavengers.net": 2,
+  "editorial\tcatalog.afi.com": 1,
+  "community\tuncannyxmen.net": 4,
+  "editorial\tgamesradar.com": 2,
+  "community\tcomicbookrealm.com": 1,
+  "editorial\tcbr.com": 3
  },
  "conditions": [
   {
@@ -1190,6 +1214,51 @@
    "continuity": "Milestone / DC",
    "dependencyType": "equipment",
    "dependency": "Needs a metal disc",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:flight",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "flight",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:psychic",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "psychic",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:dc:Kilowog:giants",
+   "id": "dc:Kilowog",
+   "character": "Kilowog",
+   "tag": "giants",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "dependencyType": "equipment",
+   "dependency": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach.",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -4049,6 +4118,19 @@
    "source": "https://en.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
   },
   {
+   "id": "mcu:Apocalypse",
+   "pool": "mcu",
+   "character": "Apocalypse",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/x-factor-67-endgame-part-3-lunar-opposition/4000-34316/"
+  },
+  {
    "id": "mcu:Juggernaut",
    "pool": "mcu",
    "character": "Juggernaut",
@@ -4086,6 +4168,201 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mightyavengers.net/glossary/characters/blade"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)"
+  },
+  {
+   "id": "mcu:Blade",
+   "pool": "mcu",
+   "character": "Blade",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mightyavengers.net/glossary/characters/blade"
+  },
+  {
+   "id": "mcu:Vulcan",
+   "pool": "mcu",
+   "character": "Vulcan",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/vulcan"
+  },
+  {
+   "id": "mcu:Vulcan",
+   "pool": "mcu",
+   "character": "Vulcan",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/vulcan"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Surtur",
+   "pool": "mcu",
+   "character": "Surtur",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)",
+   "pool": "mcu",
+   "character": "Gladiator (Marvel)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/gladiator"
+  },
+  {
+   "id": "mcu:Gladiator (Marvel)",
+   "pool": "mcu",
+   "character": "Gladiator (Marvel)",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/characters/gladiator"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicbookrealm.com/report/character/905/wonder%2Bman"
+  },
+  {
+   "id": "mcu:Wonder Man",
+   "pool": "mcu",
+   "character": "Wonder Man",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
   },
   {
    "id": "mcu:Knull",
@@ -4218,6 +4495,331 @@
     "community"
    ],
    "source": "https://vengeanceunbound.blogspot.com/2026/02/ghost-rider-vs-galactus-2025-1.html"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eddie_Brock"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eddie_Brock"
+  },
+  {
+   "id": "mcu:Venom",
+   "pool": "mcu",
+   "character": "Venom",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/carnage-symbiote-god-explained"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cletus_Kasady"
+  },
+  {
+   "id": "mcu:Carnage",
+   "pool": "mcu",
+   "character": "Carnage",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cletus_Kasady"
+  },
+  {
+   "id": "mcu:Red Hulk",
+   "pool": "mcu",
+   "character": "Red Hulk",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Red_Hulk"
+  },
+  {
+   "id": "mcu:Red Hulk",
+   "pool": "mcu",
+   "character": "Red Hulk",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/how-thaddeus-thunderbolt-ross-became-red-hulk-explained"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/mephisto-marvel-king-hell-lord-explainer"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mephisto",
+   "pool": "mcu",
+   "character": "Mephisto",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+   "id": "mcu:Miles Morales",
+   "pool": "mcu",
+   "character": "Miles Morales",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+   "id": "mcu:Ebony Maw",
+   "pool": "mcu",
+   "character": "Ebony Maw",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/characters/ebony-maw/on-screen"
+  },
+  {
+   "id": "mcu:Ebony Maw",
+   "pool": "mcu",
+   "character": "Ebony Maw",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ebony_Maw"
+  },
+  {
+   "id": "mcu:Ebony Maw",
+   "pool": "mcu",
+   "character": "Ebony Maw",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Ebony_Maw_(Earth-616)"
+  },
+  {
+   "id": "mcu:Ebony Maw",
+   "pool": "mcu",
+   "character": "Ebony Maw",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/teams-and-groups/black-order/in-comics"
+  },
+  {
+   "id": "mcu:Corvus Glaive",
+   "pool": "mcu",
+   "character": "Corvus Glaive",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/characters/corvus-glaive/on-screen"
+  },
+  {
+   "id": "mcu:Corvus Glaive",
+   "pool": "mcu",
+   "character": "Corvus Glaive",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Corvus_Glaive"
   },
   {
    "id": "toons:Bugs Bunny",
@@ -4441,6 +5043,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)"
+  },
+  {
+   "id": "toons:Aladdin",
+   "pool": "toons",
+   "character": "Aladdin",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://movies.fandom.com/wiki/Aladdin_(1992)/Transcript"
   },
   {
    "id": "toons:Genie",
@@ -5475,6 +6090,513 @@
     "community"
    ],
    "source": "https://rickandmorty.fandom.com/wiki/Morty_Smith"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Twilight Sparkle",
+   "pool": "toons",
+   "character": "Twilight Sparkle",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mlp.fandom.com/wiki/Twilight_Sparkle"
+  },
+  {
+   "id": "toons:Rainbow Dash",
+   "pool": "toons",
+   "character": "Rainbow Dash",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rainbow_Dash"
+  },
+  {
+   "id": "toons:Flame Princess",
+   "pool": "toons",
+   "character": "Flame Princess",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Flame_Princess"
+  },
+  {
+   "id": "toons:Flame Princess",
+   "pool": "toons",
+   "character": "Flame Princess",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Flame_Princess"
+  },
+  {
+   "id": "toons:Megamind",
+   "pool": "toons",
+   "character": "Megamind",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Megamind"
+  },
+  {
+   "id": "toons:Megamind",
+   "pool": "toons",
+   "character": "Megamind",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Megamind"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Ice King",
+   "pool": "toons",
+   "character": "Ice King",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Ice_King"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Light Fury",
+   "pool": "toons",
+   "character": "Light Fury",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Dragon (Shrek)",
+   "pool": "toons",
+   "character": "Dragon (Shrek)",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dragon_(Shrek)"
+  },
+  {
+   "id": "toons:Shere Khan",
+   "pool": "toons",
+   "character": "Shere Khan",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Shere_Khan"
+  },
+  {
+   "id": "toons:Princess Bubblegum",
+   "pool": "toons",
+   "character": "Princess Bubblegum",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum"
+  },
+  {
+   "id": "toons:Princess Bubblegum",
+   "pool": "toons",
+   "character": "Princess Bubblegum",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://adventuretime.fandom.com/wiki/Princess_Bubblegum"
+  },
+  {
+   "id": "toons:Manny (Ice Age)",
+   "pool": "toons",
+   "character": "Manny (Ice Age)",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://iceage.fandom.com/wiki/Manny"
+  },
+  {
+   "id": "toons:The Mask",
+   "pool": "toons",
+   "character": "The Mask",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mask_(franchise)"
+  },
+  {
+   "id": "toons:The Mask",
+   "pool": "toons",
+   "character": "The Mask",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:White Diamond",
+   "pool": "toons",
+   "character": "White Diamond",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/White_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Pink Diamond",
+   "pool": "toons",
+   "character": "Pink Diamond",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Pink_Diamond"
+  },
+  {
+   "id": "toons:Lapis Lazuli",
+   "pool": "toons",
+   "character": "Lapis Lazuli",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli"
+  },
+  {
+   "id": "toons:Lapis Lazuli",
+   "pool": "toons",
+   "character": "Lapis Lazuli",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://steven-universe.fandom.com/wiki/Lapis_Lazuli"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:The Iron Giant",
+   "pool": "toons",
+   "character": "The Iron Giant",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://captainplanet.fandom.com/wiki/Captain_Planet"
+  },
+  {
+   "id": "toons:Captain Planet",
+   "pool": "toons",
+   "character": "Captain Planet",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://captainplanet.fandom.com/wiki/Captain_Planet"
   },
   {
    "id": "muppets:Animal",
@@ -8716,6 +9838,123 @@
     "community"
    ],
    "source": "https://neoencyclopedia.fandom.com/wiki/Motaro"
+  },
+  {
+   "id": "games:Wario",
+   "pool": "games",
+   "character": "Wario",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Wario"
+  },
+  {
+   "id": "games:Wario",
+   "pool": "games",
+   "character": "Wario",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Wario"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spawn_(character)"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spawn_(character)"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Spawn"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/spawns-cape-powers/"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spawn_(character)"
+  },
+  {
+   "id": "games:Spawn",
+   "pool": "games",
+   "character": "Spawn",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
   },
   {
    "id": "pokemon:Charmander",
@@ -16622,6 +17861,19 @@
    "source": "https://dc.fandom.com/wiki/Dream_(New_Earth)"
   },
   {
+   "id": "dc:Death of the Endless",
+   "pool": "dc",
+   "character": "Death of the Endless",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.netflix.com/tudum/articles/the-sandman-season-2-cast"
+  },
+  {
    "id": "dc:Perpetua",
    "pool": "dc",
    "character": "Perpetua",
@@ -16755,6 +18007,64 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Gorilla_Grodd"
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dcuguide.com/Green_Lantern_Power_Rings",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dcuguide.com/Green_Lantern_Power_Rings"
+  },
+  {
+   "id": "dc:Kilowog",
+   "pool": "dc",
+   "character": "Kilowog",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+   "gate": "candidate",
+   "gateNote": "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
   },
   {
    "id": "lotr:Frodo Baggins",
@@ -17634,6 +18944,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Nienna"
+  },
+  {
+   "id": "lotr:Oromë",
+   "pool": "lotr",
+   "character": "Oromë",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://martijn.coppoolse.com/books/paragraph/55380"
   },
   {
    "id": "lotr:Vána",
@@ -19794,6 +21117,591 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Magical_creatures_in_Harry_Potter"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Goku"
+  },
+  {
+   "id": "anime:Goku",
+   "pool": "anime",
+   "character": "Goku",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Instant_Transmission"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Satoru Gojo",
+   "pool": "anime",
+   "character": "Satoru Gojo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo"
+  },
+  {
+   "id": "anime:Frieza",
+   "pool": "anime",
+   "character": "Frieza",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Frieza"
+  },
+  {
+   "id": "anime:Frieza",
+   "pool": "anime",
+   "character": "Frieza",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Frieza"
+  },
+  {
+   "id": "anime:Ichigo Kurosaki",
+   "pool": "anime",
+   "character": "Ichigo Kurosaki",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://bleach.fandom.com/wiki/Ichigo_Kurosaki"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Piccolo",
+   "pool": "anime",
+   "character": "Piccolo",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Piccolo"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Obito_Uchiha"
+  },
+  {
+   "id": "anime:Tobi (Obito Uchiha)",
+   "pool": "anime",
+   "character": "Tobi (Obito Uchiha)",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kamui"
+  },
+  {
+   "id": "anime:Hit",
+   "pool": "anime",
+   "character": "Hit",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Hit"
+  },
+  {
+   "id": "anime:Hit",
+   "pool": "anime",
+   "character": "Hit",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Hit"
+  },
+  {
+   "id": "anime:Jinbe",
+   "pool": "anime",
+   "character": "Jinbe",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Jinbe"
+  },
+  {
+   "id": "anime:Jinbe",
+   "pool": "anime",
+   "character": "Jinbe",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://onepiece.fandom.com/wiki/Jinbe"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Shenron",
+   "pool": "anime",
+   "character": "Shenron",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dragonball.fandom.com/wiki/Shenron"
+  },
+  {
+   "id": "anime:Koro-sensei",
+   "pool": "anime",
+   "character": "Koro-sensei",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei"
+  },
+  {
+   "id": "anime:Koro-sensei",
+   "pool": "anime",
+   "character": "Koro-sensei",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://assassinationclassroom.fandom.com/wiki/Koro-sensei"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doraemon_(character)"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doraemon_(character)"
+  },
+  {
+   "id": "anime:Doraemon",
+   "pool": "anime",
+   "character": "Doraemon",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://doraemon.fandom.com/wiki/Anywhere_Door"
+  },
+  {
+   "id": "actionmovies:Connor MacLeod",
+   "pool": "actionmovies",
+   "character": "Connor MacLeod",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://catalog.afi.com/Film/57357-"
+  },
+  {
+   "id": "actionmovies:Hellboy",
+   "pool": "actionmovies",
+   "character": "Hellboy",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hellboy"
+  },
+  {
+   "id": "actionmovies:Hellboy",
+   "pool": "actionmovies",
+   "character": "Hellboy",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hellboy"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/It_(character)"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://stephenking.fandom.com/wiki/It_(Creature)"
+  },
+  {
+   "id": "actionmovies:Pennywise",
+   "pool": "actionmovies",
+   "character": "Pennywise",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/It_(character)"
+  },
+  {
+   "id": "actionmovies:RoboCop",
+   "pool": "actionmovies",
+   "character": "RoboCop",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/RoboCop_3"
+  },
+  {
+   "id": "actionmovies:RoboCop",
+   "pool": "actionmovies",
+   "character": "RoboCop",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/RoboCop_(character)"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://james-camerons-avatar.fandom.com/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Neytiri",
+   "pool": "actionmovies",
+   "character": "Neytiri",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neytiri"
+  },
+  {
+   "id": "actionmovies:Snake Eyes",
+   "pool": "actionmovies",
+   "character": "Snake Eyes",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)"
+  },
+  {
+   "id": "actionmovies:Storm Shadow",
+   "pool": "actionmovies",
+   "character": "Storm Shadow",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"
   }
  ]
 }

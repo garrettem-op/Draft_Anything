@@ -358,39 +358,109 @@ function daPointsFor(game,teamIndex) {
   if(!game||!Array.isArray(game.line))return 0;
   return Number(game.line[game.w===-1?(teamIndex===game.a?0:1):(game.w===teamIndex?0:1)])||0;
 }
+// The story of a fight, told like a page from a novel: no round numbers and no figures, only who did what
+// to whom, in the order it happened. Every sentence comes from a recorded blow; nothing is invented.
 function daBattleStory(combat,leftName,rightName,seed=''){
   const sides=combat.sides||[], winner=combat.winner===0?0:1;
   const winning=sides[winner],losing=sides[1-winner],names=[leftName,rightName];
   if(!winning||!losing)return '';
   const team=esc(names[winner]),rival=esc(names[1-winner]);
   const beats=combat.storyEvents||[];
-  const pick=(choices,key)=>choices[Math.floor(daHash(seed+':'+key)*choices.length)%choices.length];
+  // The same seed always tells the same story; a turn of phrase is never used twice in a row.
+  const last=new Map();
+  const pick=(choices,key)=>{
+    const kind=String(key).replace(/[0-9:]+$/,'')+choices.length;
+    let i=Math.floor(daHash(seed+':'+key)*choices.length)%choices.length;
+    if(choices.length>1&&last.get(kind)===i)i=(i+1)%choices.length;
+    last.set(kind,i);return choices[i];
+  };
   const opening=beats.length?pick([
-    `The battle erupts as ${esc(names[0])} and ${esc(names[1])} clash.`,
-    `Neither side has room for error as ${esc(names[0])} faces ${esc(names[1])}.`,
-    `The fight is on: ${esc(names[0])} against ${esc(names[1])}.`
-  ],'opening'):`${esc(names[0])} faced ${esc(names[1])}.`;
+    `For a moment nobody moves. Then ${esc(names[0])} and ${esc(names[1])} crash together, and the quiet is gone for good.`,
+    `There is no signal and no warning. ${esc(names[0])} and ${esc(names[1])} simply break toward each other, and the field disappears under the noise.`,
+    `${esc(names[0])} on one side, ${esc(names[1])} on the other, and a strip of open ground between them that nobody expects to stay empty for long.`
+  ],'opening'):`${esc(names[0])} met ${esc(names[1])}, and only one side walked away.`;
+  // How hard a blow lands is told in words, measured against the other recorded blows of this fight.
+  const sizes=beats.map(e=>Number(e.incoming)||0).sort((x,y)=>x-y),mid=sizes[Math.floor(sizes.length/2)]||0;
   const lines=beats.map((e,i)=>{
-    const a=esc(e.attacker),t=esc(e.target),move=esc(e.move),named=e.move&&e.move!=='Standard attack';
-    const attack=named?pick([`${a} unleashes ${move} against ${t}`,`${t} comes under fire from ${a}'s ${move}`,`${a} strikes ${t} with ${move}`],e.seq):
-      pick([`${a} lands a punishing blow on ${t}`,`${a} presses the attack against ${t}`,`${t} takes a hit from ${a}`],e.seq);
-    const guard=e.targeting==='intercept'?`${t} steps in to protect an ally. `:i>0&&beats[i-1].side!==e.side?'The other side answers. ':'';
-    const finish=e.ko?pick([` ${t} falls out of the fight.`,` ${t} is eliminated.`,` That is the finishing blow: ${t} is down.`],`ko:${e.seq}`):
-      e.hp>0&&e.prevented>e.absorbed?` ${t} withstands the assault, blocking ${e.prevented} damage.`:'';
-    return {round:e.round,text:`${guard}${attack}, dealing ${e.incoming} damage.${finish}`};
+    const a=esc(e.attacker),t=esc(e.target),move=esc(e.move),named=e.move&&e.move!=='Standard attack',key=e.seq;
+    const heavy=(Number(e.incoming)||0)>mid*1.35,light=(Number(e.incoming)||0)<mid*.6;
+    const turn=i>0&&beats[i-1].side!==e.side;
+    const lead=e.targeting==='intercept'?pick([`${t} steps into a blow meant for someone else. `,`The strike is aimed at a teammate, and ${t} gets there first. `],'g'+key):
+      turn?pick(['The answer comes at once. ','It does not go unanswered. ','Across the field, someone has been waiting for exactly that. ','','',''],'t'+key):
+      i>0&&beats[i-1].attacker===e.attacker&&e.seq-beats[i-1].seq<4?pick(['There is no pause. ','',''],'r'+key):'';
+    let text;
+    if(e.ko)text=named?pick([
+        `${a} calls on ${move}, and ${t} has nothing left to meet it with. ${t} goes down and stays down.`,
+        `${move} finds ${t} at last. When the light clears, ${a} is the only one of the two still standing.`,
+        `${a} puts everything into ${move}. ${t} folds beneath it and does not get up.`,
+        `${t} sees ${move} coming and can do nothing about it. ${a} does not look back to check.`,
+        `It is ${move} that settles it. ${a} lowers a hand, and ${t} is no longer part of this.`],'k'+key):
+      pick([
+        `${a} sees the opening and takes it, and ${t} crumples.`,
+        `One more blow from ${a} is one more than ${t} can carry. ${t} is out of the fight.`,
+        `${a} closes the distance and finishes it; ${t} sinks to the ground and is still.`,
+        `${t} tries to rise, and ${a} is already there. It ends quickly.`,
+        `${a} does not hurry. One clean strike, and ${t} is finished.`,
+        `Whatever ${t} had left, ${a} takes the last of it. ${t} falls.`,
+        `${t} is a half step slow, and ${a} needs no more than that.`],'k'+key);
+    else if(named)text=heavy?pick([
+        `${a} lets ${move} loose, and it hits ${t} like a falling wall.`,
+        `${move} tears across the gap from ${a}, and ${t} is thrown back hard.`,
+        `${a} commits fully to ${move}, and ${t} pays for standing too close.`],'h'+key):
+      light?pick([
+        `${a} tries ${move}, but ${t} is already moving and it only grazes.`,
+        `${move} clips ${t} on its way past, more warning than wound.`],'l'+key):
+      pick([
+        `${a} answers with ${move}, and ${t} staggers under it.`,
+        `${a} drives ${move} straight at ${t}, who cannot get clear in time.`,
+        `${t} looks up to find ${a}'s ${move} already on the way.`],'n'+key);
+    else text=heavy?pick([
+        `${a} catches ${t} flush, a blow that can be heard from the far side of the field.`,
+        `${a} hits ${t} so hard the ground takes some of it.`],'h'+key):
+      light?pick([
+        `${a} swings for ${t} and finds only an edge of the target.`,
+        `${a} tags ${t} in passing, nothing more.`],'l'+key):
+      pick([
+        `${a} wades in and lands clean on ${t}.`,
+        `${a} presses forward, and ${t} gives ground with every step.`,
+        `${t} turns too late and takes ${a}'s strike on the shoulder.`],'n'+key);
+    if(!e.ko&&e.hp>0&&e.prevented>e.absorbed)text+=pick([` ${t} turns most of it aside and holds.`,` Somehow ${t} is still upright when it passes.`,` ${t} braces, takes it, and does not move.`],'w'+key);
+    return lead+text;
   });
-  const groups=new Map();
-  for(const line of lines){if(!groups.has(line.round))groups.set(line.round,[]);groups.get(line.round).push(line.text);}
-  const prose=[...groups].map(([round,parts])=>`<p><b>Round ${round}.</b> ${parts.join(' ')}</p>`);
+  // A paragraph breaks after someone falls, or when it has run long enough.
+  const prose=[];let para=[];
+  lines.forEach((text,i)=>{para.push(text);if(beats[i].ko||para.length>=4){prose.push(`<p>${para.join(' ')}</p>`);para=[];}});
+  if(para.length)prose.push(`<p>${para.join(' ')}</p>`);
   if(!beats.length){
-    // Earlier saves include KO round and finisher but no ordered individual hits.
+    // Earlier saves include who fell and to whom, but no ordered individual hits.
     const falls=sides.flatMap(s=>s.fighters||[]).filter(x=>x.koRound>0).sort((a,b)=>a.koRound-b.koRound);
-    for(const x of falls)prose.push(`<p><b>Round ${x.koRound}.</b> ${x.koBy?`${esc(x.koBy)} knocks ${esc(x.name)} out of the fight.`:`${esc(x.name)} is eliminated.`}</p>`);
+    if(falls.length)prose.push(`<p>${falls.map((x,i)=>x.koBy?`${i?'Then ':''}${esc(x.koBy)} puts ${esc(x.name)} down.`:`${esc(x.name)} falls.`).join(' ')}</p>`);
   }
   const survivors=(winning.fighters||[]).filter(x=>x.hp>0&&x.name).map(x=>esc(x.name));
   const mvp=[...(winning.fighters||[])].filter(x=>x.name).sort((a,b)=>b.dmg-a.dmg)[0];
-  const ending=`${team} stands victorious after ${combat.rounds} rounds, eliminating ${rival}'s remaining fighters. ${survivors.length===1?`${survivors[0]} is the last fighter standing.`:survivors.length?`${survivors.join(', ')} survive the battle.`:''}${mvp?` ${esc(mvp.name)} led the winning offense with ${mvp.dmg} damage.`:''}`;
-  return `<div class="da-story"><p>${opening}</p>${!beats.length?'<p class="note">Archived fight: only knockout records are available; individual attacks were not saved.</p>':''}${prose.join('')}<p><b>${ending}</b></p></div>`;
+  const list=survivors.length>1?survivors.slice(0,-1).join(', ')+' and '+survivors[survivors.length-1]:survivors[0];
+  const ending=`When it is finally quiet, ${team} stands victorious and there is no one left of ${rival} to argue the point.`+
+    (survivors.length===1?` ${list} is the last one standing.`:survivors.length?` ${list} are still on their feet.`:'')+
+    (mvp&&mvp.dmg>0?` If one name gets told afterward, it will be ${esc(mvp.name)}, who did more than anyone to break them.`:'');
+  return `<div class="da-story da-novel"><p>${opening}</p>${!beats.length?'<p class="note">Archived fight: only knockout records are available; individual attacks were not saved.</p>':''}${prose.join('')}<p>${ending}</p></div>`;
+}
+// The one picture of a fight: a bar per character for the damage they dealt, on one scale for both teams.
+function daDamageBars(combat,leftScore,rightScore,leftName,rightName){
+  const sides=combat.sides||[];
+  if(sides.length!==2)return '';
+  const all=sides.flatMap(s=>s.fighters||[]);
+  const hasHealth=all.length>0&&all.every(f=>Number.isFinite(f.hp)&&Number.isFinite(f.maxHp));
+  const cands=[leftScore,rightScore].map(s=>new Map((s?.rows||[]).filter(r=>r.cand).map(r=>[r.cand.id,r.cand])));
+  const max=Math.max(1,...all.map(f=>Math.max(0,Number(f.dmg)||0))),teamNames=[leftName,rightName];
+  const teams=sides.map((side,i)=>{
+    const fs=[...(side.fighters||[])].sort((a,b)=>(Number(b.dmg)||0)-(Number(a.dmg)||0)),alive=fs.filter(f=>f.hp>0).length;
+    const rows=fs.map(f=>{
+      const c=cands[i].get(f.id),name=f.name||c?.n||f.id,dmg=Math.max(0,Number(f.dmg)||0),out=hasHealth&&!(f.hp>0);
+      return `<div class="da-damage-row ${out?'is-out':''}" data-fighter="${esc(f.id)}">${c&&typeof avatar==='function'?avatar(c):''}<div class="da-damage-main"><span class="da-damage-name">${esc(name)}${out?' <small>fell</small>':''}</span><div class="da-damage-track" role="img" aria-label="${esc(name)}: ${dmg} damage dealt${out?', fell in the fight':''}"><span style="width:${Math.min(100,100*dmg/max)}%"></span></div></div><b class="num">${dmg}</b></div>`;
+    }).join('');
+    return `<div class="da-damage-team ${i?'is-opponent':'is-your-team'}"><h4>${esc(teamNames[i])}${hasHealth?` <small>${alive} of ${fs.length} standing</small>`:''}</h4>${rows}</div>`;
+  }).join('');
+  return `<div class="da-damage" role="group" aria-label="Damage dealt by each character">${teams}</div>`;
 }
 function daBattleStatistics(combat,leftScore,rightScore,leftName,rightName){
   const sides=combat.sides||[];
@@ -495,19 +565,35 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
     (sport==='brawl'&&options.combat?' These gameplay contributions came from the simulated combat exchanges, not canonical fight footage.':' Player contributions are simulated estimates, not recorded play-by-play.');
   const extra=options.breakdown?`<details class="da-inner-details"><summary>How the match was calculated</summary>${options.breakdown}</details>`:'';
   const story=options.summaryHTML||'';
-  return `<section class="panel da-result" aria-label="Match statistics comparison">
-    <div class="da-totals" role="group" aria-label="Team comparison">
+  const totals=`<div class="da-totals" role="group" aria-label="Team comparison">
       <div><span class="da-team-name">${esc(leftName)}</span><strong class="num">${leftPoints}</strong><small>${esc(primary)}: <b class="num">${leftTotal}</b></small></div>
       <div><span class="da-team-name">${esc(rightName)}</span><strong class="num">${rightPoints}</strong><small>${esc(primary)}: <b class="num">${rightTotal}</b></small></div>
     </div>
     <div class="da-sharebar" role="img" aria-label="${esc(primary)} estimate: ${leftTotal} for ${esc(leftName)} and ${rightTotal} for ${esc(rightName)}"><span style="width:${lPct}%"></span></div>
-    <p class="da-estimate">${sport==='brawl'?(options.combat?'Damage, absorption, mitigation and KOs come from simulated combat exchanges; DMG includes any excess on a finishing blow. These are gameplay values, not canonical feats.':'Legacy match: no combat exchange log was recorded. KOs are estimated; damage statistics are unavailable.'):'Player contributions are simulated estimates.'}</p>
-    ${sport==='brawl'&&options.combat&&typeof DA_BATTLE_THEATER!=='undefined'?DA_BATTLE_THEATER.button(options.combat,leftName,rightName,seed):''}
-    ${sport==='brawl'&&options.combat?`<details class="da-toggle da-summary-toggle" open><summary>Battle Story</summary>${daBattleStory(options.combat,leftName,rightName,seed)}</details><details class="da-toggle" open><summary>Battle Statistics</summary>${daBattleStatistics(options.combat,leftScore,rightScore,leftName,rightName)}</details>${story?`<details class="da-toggle"><summary>Match Context &amp; Variant Surges</summary><div class="da-battle-stats">${story}</div></details>`:''}`:`<details class="da-toggle da-summary-toggle"><summary>Read Summary</summary><div class="da-story"><p>${narrative}</p>${story}</div></details>`}
+    <p class="da-estimate">${sport==='brawl'?(options.combat?'Damage, absorption, mitigation and KOs come from simulated combat exchanges; DMG includes any excess on a finishing blow. These are gameplay values, not canonical feats.':'Legacy match: no combat exchange log was recorded. KOs are estimated; damage statistics are unavailable.'):'Player contributions are simulated estimates.'}</p>`;
+  const table=`<div class="tbl-wrap"><table class="t da-player-table"><thead><tr><th scope="col">${esc(leftName)}</th><th scope="col">Role</th><th scope="col">${esc(rightName)}</th></tr></thead><tbody>${pairs}</tbody></table></div>
+      ${extra}`;
+  // A fight's after-action page is two things: the damage bars and the story. Everything else is one fold away.
+  if(sport==='brawl'&&options.combat)return `<section class="panel da-result da-simple" aria-label="After-action report">
+    ${typeof DA_BATTLE_THEATER!=='undefined'?DA_BATTLE_THEATER.button(options.combat,leftName,rightName,seed):''}
+    ${daDamageBars(options.combat,leftScore,rightScore,leftName,rightName)}
+    <h4 class="da-simple-h">Battle Story</h4>
+    ${daBattleStory(options.combat,leftName,rightName,seed)}
+    <details class="da-toggle da-detail-toggle da-full">
+      <summary>Full breakdown</summary>
+      ${options.contextHTML||''}
+      ${totals}
+      <details class="da-toggle"><summary>Battle Statistics</summary>${daBattleStatistics(options.combat,leftScore,rightScore,leftName,rightName)}</details>
+      ${story?`<details class="da-toggle"><summary>Match Context &amp; Variant Surges</summary><div class="da-battle-stats">${story}</div></details>`:''}
+      <details class="da-toggle"><summary>Combat Analysis &amp; Fighter Breakdown</summary>${table}</details>
+    </details>
+  </section>`;
+  return `${options.contextHTML||''}<section class="panel da-result" aria-label="Match statistics comparison">
+    ${totals}
+    <details class="da-toggle da-summary-toggle"><summary>Read Summary</summary><div class="da-story"><p>${narrative}</p>${story}</div></details>
     <details class="da-toggle da-detail-toggle">
-      <summary>${sport==='brawl'&&options.combat?'Combat Analysis &amp; Fighter Breakdown':'View Detailed Stats'}</summary>
-      <div class="tbl-wrap"><table class="t da-player-table"><thead><tr><th scope="col">${esc(leftName)}</th><th scope="col">Role</th><th scope="col">${esc(rightName)}</th></tr></thead><tbody>${pairs}</tbody></table></div>
-      ${extra}
+      <summary>View Detailed Stats</summary>
+      ${table}
     </details>
   </section>`;
 }
@@ -526,10 +612,9 @@ function daMatchBrowser(sport,sim,teams,selected,summaryHTML='') {
   return `<section class="da-match-browser">
     <label class="field-label"><span>Match</span><select data-input="report-match" id="report-match">${matches.map((g,i)=>`<option value="${i}" ${i===ix?'selected':''}>${esc(g.label)} · ${esc(teams[g.a===0?g.b:g.a].name)}</option>`).join('')}</select></label>
     <p class="da-match-outcome"><b>${game.w===-1?'Draw':game.w===0?'Win':'Loss'}</b> vs ${esc(right.name)} · <span class="num">${aPts}–${bPts}</span></p>
-    ${typeof armyReportHTML==="function"?armyReportHTML(game.combat,[teams[game.a].name,teams[game.b].name]):""}
-    ${daComparison(sport,left.score,right.score,aPts,bPts,left.name,right.name,game.key,{note:game.line[2],leftSide:sideA,rightSide:sideB,breakdown:factors,combat:orderedCombat,summaryHTML:recap})}
+    ${daComparison(sport,left.score,right.score,aPts,bPts,left.name,right.name,game.key,{note:game.line[2],leftSide:sideA,rightSide:sideB,breakdown:factors,combat:orderedCombat,summaryHTML:recap,contextHTML:typeof armyReportHTML==="function"?armyReportHTML(game.combat,[teams[game.a].name,teams[game.b].name]):""})}
   </section>`;
 }
 
 
-if(typeof module!=='undefined'&&module.exports)module.exports={daSupportImpact,daAllocate,daHash,daFootballBreakdown,daVolleyballPoints,daBoxScore,daReport,daGameReport,daUserMatches,daMatchBreakdown,daComparison,daMetricKey,daLineupMetric,daPointsFor,daMatchBrowser,daBattleStory,daBattleStatistics};
+if(typeof module!=='undefined'&&module.exports)module.exports={daSupportImpact,daAllocate,daHash,daFootballBreakdown,daVolleyballPoints,daBoxScore,daReport,daGameReport,daUserMatches,daMatchBreakdown,daComparison,daMetricKey,daLineupMetric,daPointsFor,daMatchBrowser,daBattleStory,daBattleStatistics,daDamageBars};

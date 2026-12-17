@@ -10,6 +10,7 @@
     harrypotter:'Hermione Granger|Minerva McGonagall|Lily Potter|Luna Lovegood|Ginny Weasley|Molly Weasley|Narcissa Malfoy|Bellatrix Lestrange|Dolores Umbridge|Nymphadora Tonks|Tina Goldstein|Queenie Goldstein|Leta Lestrange|Seraphina Picquery|Nagini|Winky|Pomona Sprout|Sybill Trelawney|Madam Poppy Pomfrey|Madam Hooch|Rita Skeeter|Amelia Bones|Cho Chang|Fleur Delacour|Madame Maxime|Lavender Brown|Parvati Patil|Padma Patil|Pansy Parkinson|Rowena Ravenclaw|Helga Hufflepuff|The Grey Lady (Helena Ravenclaw)|Moaning Myrtle'
   },
   kids:{
+    anime:'Ichigo Kurosaki',
     dc:'Shazam|Robin (Damian Wayne)|Red Robin (Tim Drake)|Blue Beetle (Jaime Reyes)|Superboy (Conner Kent)|Jon Kent|Static|Beast Boy|Raven|Supergirl (Kara Zor-El)',
     harrypotter:'Harry Potter|Hermione Granger|Ron Weasley|Neville Longbottom|Luna Lovegood|Ginny Weasley|Fred Weasley|George Weasley|Draco Malfoy|Regulus Black|Cho Chang|Cedric Diggory|Seamus Finnigan|Dean Thomas|Lavender Brown|Parvati Patil|Padma Patil|Lee Jordan|Pansy Parkinson|Vincent Crabbe|Gregory Goyle|Oliver Wood'
   },
@@ -29,19 +30,20 @@
  // Universe-scoped keys prevent characters with the same name inheriting each other's traits.
  const expanded={
  women:{
-   mcu:"Cosmo the Spacedog",
+   mcu:"Cosmo the Spacedog|Proxima Midnight",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
    games:"Princess Peach|Zelda|Samus Aran|Amy Rose|Cortana|Ellie|Aloy|Lara Croft|Yennefer|Ciri|Jill Valentine|Tifa Lockhart|Aerith Gainsborough|Chun-Li|Cammy|Sakura Kasugano|Kitana|Sonya Blade|Ms. Pac-Man|Bayonetta|Isabelle|Jinx|Tracer|Widowmaker|Sarah Kerrigan|Chell|Alyx Vance|GLaDOS",
-   toons:"Lola Bunny|Minnie Mouse|Mulan|Moana|Elsa|Anna|Ariel|Ursula|Belle|Esmeralda|Lilo|Snow White|Cinderella|Maleficent|Jasmine|Violet|Elastigirl|Edna Mode|Tigress|Sandy Cheeks|Marge Simpson|Lisa Simpson|Velma|Katara|Toph Beifong|Blossom|Bubbles|Buttercup|Lucy van Pelt|Peppermint Patty|Bluey",
+   toons:"Lola Bunny|Minnie Mouse|Mulan|Moana|Elsa|Anna|Ariel|Ursula|Belle|Esmeralda|Lilo|Snow White|Cinderella|Maleficent|Jasmine|Violet|Elastigirl|Edna Mode|Tigress|Sandy Cheeks|Marge Simpson|Lisa Simpson|Velma|Katara|Toph Beifong|Blossom|Bubbles|Buttercup|Lucy van Pelt|Peppermint Patty|Bluey|Twilight Sparkle|Rainbow Dash|Pinkie Pie|Flame Princess|Light Fury|Dragon (Shrek)|Princess Bubblegum|White Diamond|Pink Diamond|Lapis Lazuli|Amethyst",
    pokemon:"Nidoran♀|Nidorina|Nidoqueen|Kangaskhan|Jynx|Chansey",
    starwars:"Leia Organa|Padmé Amidala|Rey|Ahsoka Tano|Aayla Secura|Asajj Ventress|Reva|Jyn Erso|Mon Mothma|Hera Syndulla|Sabine Wren|Rose Tico|Admiral Holdo|Maz Kanata|Bo-Katan Kryze|Fennec Shand|Aurra Sing|Cara Dune|Captain Phasma|Omega|Qi'ra|Enfys Nest|Abeloth|The Daughter"
  },
  kids:{
+   mcu:"Miles Morales",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link",
-   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter",
+   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
    starwars:"Grogu|Omega|Ezra Bridger"
  },
  mortal:{
@@ -50,10 +52,10 @@
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
-   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief",
+   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn",
    pokemon:"Charmeleon|Krabby|Kingler|Magmar|Voltorb|Electrode|Paras|Parasect|Vileplume|Jynx|Flareon",
    starwars:"Darth Maul",
    dc:"Red Robin (Tim Drake)|Batwoman"
@@ -64,9 +66,10 @@
  // feats in that film is left out (Matrix cast, wuxia leads, cursed pirates, Thulsa Doom, Xerxes, Narnia's
  // Aslan and Jadis, Terminators, Bishop, Predator, Xenomorph Queen, Imhotep) pending the #71 power research.
  const actionMovies={
-  women:"Gorgo|Valeria|White Witch (Jadis)|Lucy Pevensie|Ms. Perkins|Ellen Ripley|Xenomorph Queen|Lucilla|Murron MacClannough|Imperator Furiosa|Sarah Connor|Trinity|The Bride (Beatrix Kiddo)|O-Ren Ishii|Gogo Yubari|Vernita Green|Yu Shu Lien|Jen Yu|Jade Fox|Kim Mills|Lenore Mills|Marie Kreutz|Ilsa Faust|Evelyn Carnahan|Elizabeth Swann",
+  women:"Gorgo|Valeria|White Witch (Jadis)|Lucy Pevensie|Ms. Perkins|Ellen Ripley|Xenomorph Queen|Lucilla|Murron MacClannough|Imperator Furiosa|Sarah Connor|Trinity|The Bride (Beatrix Kiddo)|O-Ren Ishii|Gogo Yubari|Vernita Green|Yu Shu Lien|Jen Yu|Jade Fox|Kim Mills|Lenore Mills|Marie Kreutz|Ilsa Faust|Evelyn Carnahan|Elizabeth Swann|Neytiri",
   kids:"Peter Pevensie|Lucy Pevensie|John Connor (1991)|Kim Mills|Gogo Yubari",
-  mortal:"Achilles|Hector|Paris|Agamemnon|Leonidas|Gorgo|Stelios|Conan|Valeria|Subotai|Peter Pevensie|Lucy Pevensie|John Wick|Viggo Tarasov|Iosef Tarasov|Ms. Perkins|John Rambo|Sheriff Will Teasle|Colonel Sam Trautman|Deputy Art Galt|Dutch Schaefer|Dillon|Billy Sole|Ellen Ripley|Dwayne Hicks|Robin of Locksley|Sheriff of Nottingham|Azeem|Guy of Gisborne|Maximus Decimus Meridius|Commodus|Proximo|Lucilla|William Wallace|Robert the Bruce|King Edward I|Murron MacClannough|Nathan Algren|Katsumoto|Ujio|Colonel Bagley|Max Rockatansky|Imperator Furiosa|Immortan Joe|Nux|Sarah Connor|John Connor (1991)|John McClane|Hans Gruber|Karl Vreski|Al Powell|The Bride (Beatrix Kiddo)|O-Ren Ishii|Gogo Yubari|Vernita Green|Lee|Han|Roper|Williams|Bryan Mills|Kim Mills|Marko Hoxha|Lenore Mills|Jason Bourne|Marie Kreutz|Alexander Conklin|The Professor|Ethan Hunt|August Walker|Ilsa Faust|Solomon Lane|Rick O'Connell|Evelyn Carnahan|Ardeth Bay|Will Turner|Elizabeth Swann|Rama|Mad Dog|Andi|Tama Riyadi"
+  mortal:"Achilles|Hector|Paris|Agamemnon|Leonidas|Gorgo|Stelios|Conan|Valeria|Subotai|Peter Pevensie|Lucy Pevensie|John Wick|Viggo Tarasov|Iosef Tarasov|Ms. Perkins|John Rambo|Sheriff Will Teasle|Colonel Sam Trautman|Deputy Art Galt|Dutch Schaefer|Dillon|Billy Sole|Ellen Ripley|Dwayne Hicks|Robin of Locksley|Sheriff of Nottingham|Azeem|Guy of Gisborne|Maximus Decimus Meridius|Commodus|Proximo|Lucilla|William Wallace|Robert the Bruce|King Edward I|Murron MacClannough|Nathan Algren|Katsumoto|Ujio|Colonel Bagley|Max Rockatansky|Imperator Furiosa|Immortan Joe|Nux|Sarah Connor|John Connor (1991)|John McClane|Hans Gruber|Karl Vreski|Al Powell|The Bride (Beatrix Kiddo)|O-Ren Ishii|Gogo Yubari|Vernita Green|Lee|Han|Roper|Williams|Bryan Mills|Kim Mills|Marko Hoxha|Lenore Mills|Jason Bourne|Marie Kreutz|Alexander Conklin|The Professor|Ethan Hunt|August Walker|Ilsa Faust|Solomon Lane|Rick O'Connell|Evelyn Carnahan|Ardeth Bay|Will Turner|Elizabeth Swann|Rama|Mad Dog|Andi|Tama Riyadi|Snake Eyes|Storm Shadow",
+  red:"Hellboy"
  };
  for(const [trait,names] of Object.entries(actionMovies))(expanded[trait]||={}).actionmovies=names;
 
@@ -81,6 +84,13 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   'mortal:lotr:Troll Chieftain':{reason:'At the Black Gate in The Return of the King, the Mordor Troll Chieftain who duels Aragorn has strength and toughness beyond human limits.',url:'https://assets.warhammer-community.com/eng_17-r8unyf5oeb-ahddbuvldc.pdf#page=6',excluded:true},
+   'mortal:mcu:Daredevil':{reason:'In the Daredevil series, Matt Murdock uses superhuman senses gained after his childhood accident to detect people and track their movements.',url:'https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a',excluded:true},
+   "red:mcu:Vulcan":{"reason": "The adult Shi’ar portrayal uses a prominent red section in the red-and-black Vulcan costume.", "url": "https://uncannyxmen.net/characters/vulcan"},
+   "red:mcu:Surtur":{"reason": "The fire giant’s body and horned silhouette are dominated by red and orange living flame.", "url": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"},
+   "red:mcu:Gladiator (Marvel)":{"reason": "Kallark’s Imperial Guard uniform features an expansive red torso and red cape.", "url": "https://uncannyxmen.net/characters/gladiator"},
+   "red:mcu:Wonder Man":{"reason": "His classic Avengers look has memorable red upper-body details and eyewear, and the red-jacket costume makes red a dominant design color.", "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"},
+
    'kids:games:Link':{reason:'Nintendo documents teenage Link in Ocarina of Time. Owner ruling 2026-12-03 accepts the standard roster Link and his armor-only Ancient Hero form for Young Guns; this is a game classification, not an exact age claim for every incarnation.',url:'https://www.nintendo.com/us/amiibo/detail/link-ocarina-of-time-amiibo-30th-anniversary-series/'},
    'kids:dc:Power Girl':{reason:'The standard Earth-2 Kara Zor-L is depicted as an adult Justice Society veteran, not a teenage incarnation.',url:'https://comicvine.gamespot.com/power-girl/4005-4915/',excluded:true},
    "kids:dc:Supergirl (Kara Zor-El)":{reason:"DC's 2016 main-continuity Supergirl writer identifies Kara Zor-El as sixteen years old in the DC Universe.",url:"https://www.dc.com/blog/2016/08/11/karas-back-steve-orlando-takes-supergirl-to-new-heights"},

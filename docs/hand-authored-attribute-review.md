@@ -57,3 +57,195 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `96,88,92,62,84,97,86,88
 - **The Punisher, Cosmic Ghost Rider** (Thanos vol. 2 #13, 2018): `spd +15, str +13, end +5, lep +12`. A Spirit of Vengeance host with the Power Cosmic: Rider strength, durability and an interstellar Hell Cycle. Source: https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666).
 - **Phil Coulson, Ghost Rider (Phil Coulson)** (Agents of S.H.I.E.L.D. 4x22): `str +15, end +15, spd +10, agi +8`. Hosting the Spirit gives an ordinary agent the Rider's superhuman strength, invulnerable body and speed for one fight. Source: https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance.
 - **Damnation Ghost Rider** for Doctor Strange, Captain Marvel, Black Panther, Hawkeye and Falcon (Doctor Strange: Damnation, 2018): `str +10, end +10` each. The Spirit adds the Rider's strength and durability on top of each hero's own kit; a smaller boost than Coulson's because these heroes already start far higher. Source: https://marvel.fandom.com/wiki/Damnation.
+
+## New character: Venom (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `88,90,95,80,95,94,82,84,94,72,80,64`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 88 | Spider-Man's speed through the symbiote, a step behind Peter in open chases. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Agility | 90 | Spider-Man's agility in a bulkier body. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Strength | 95 | Stronger than Spider-Man; overpowered him in their early fights (Amazing Spider-Man #300). | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Size | 80 | A hulking frame well above a normal man, short of giant size. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Leap | 95 | Spider-Man's leaping and wall-crawling. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Endurance | 94 | Regenerative healing that rebuilt him from charred bones. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Touch | 82 | Tendrils, claws and webbing used with years of practice. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Accuracy | 84 | Webbing and tendrils at short range. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Reflexes | 94 | Spider-sense immunity lets him ambush Spider-Man; quick reactions from the symbiote. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Game IQ | 72 | A reporter's mind, but rage and the symbiote's hunger cloud his plans. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Clutch | 80 | Came back to kill Knull in King in Black #5. | https://en.wikipedia.org/wiki/Eddie_Brock |
+| Leadership | 64 | A loner who briefly led the symbiote hive; rarely leads a team. | https://en.wikipedia.org/wiki/Eddie_Brock |
+
+## New character: Carnage (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `93,95,95,66,96,93,86,82,95,60,80,58`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 93 | Faster than Venom in most clashes; the symbiote spawn is quicker. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Agility | 95 | Acrobatic, unpredictable killer. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Strength | 95 | Stronger than Spider-Man and Venom in many comics fights. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Size | 66 | Lean man's build. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Leap | 96 | Spider-Man-level leaps and swinging. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Endurance | 93 | Survived being torn in half by the Sentry. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Touch | 86 | Blades and axes shaped from his body. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Accuracy | 82 | Thrown blades and tendrils, wild rather than precise. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Reflexes | 95 | Spider-sense immunity; ambushes from hiding. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Game IQ | 60 | A serial killer with cunning but no long plans. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Clutch | 80 | Keeps coming back after death; Absolute Carnage plan nearly succeeded. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+| Leadership | 58 | Led a small "family" in Maximum Carnage, held together by fear. | https://en.wikipedia.org/wiki/Cletus_Kasady |
+
+## New character: Red Hulk (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `82,70,99,90,96,97,70,72,86,88,86,90`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 82 | Fast for a Hulk; runs down jets in early stories. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Agility | 70 | Heavy brawler, more agile than the savage Hulk. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Strength | 99 | About 100 tons and Hulk-level blows (Marvel.com). | https://en.wikipedia.org/wiki/Red_Hulk |
+| Size | 90 | Hulk-sized body, about seven feet. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Leap | 96 | Hulk-style leaps. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Endurance | 97 | Hulk-class durability plus a rapid healing factor. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Touch | 70 | Military combat training carried into the Hulk body. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Accuracy | 72 | Throws and blasts aimed with a soldier's eye. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Reflexes | 86 | Trained soldier's reactions. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Game IQ | 88 | Keeps Ross's strategic mind (Marvel.com). | https://en.wikipedia.org/wiki/Red_Hulk |
+| Clutch | 86 | Killed the Abomination and stole the Power Cosmic. | https://en.wikipedia.org/wiki/Red_Hulk |
+| Leadership | 90 | A career general who joined the Avengers and formed the Thunderbolts. | https://en.wikipedia.org/wiki/Red_Hulk |
+
+## New character: Mephisto (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `85,75,90,70,90,99,86,90,85,98,90,92`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 85 | Moves at will within and outside Hell. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Agility | 75 | A sorcerer more than an acrobat. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Strength | 90 | Superhuman strength (Wikipedia: Mephisto, powers). | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Size | 70 | Shown at man size by default; size-shifting is tagged under giants. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Leap | 90 | Levitates rather than leaps. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Endurance | 99 | Immortal; regenerates in his domain. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Touch | 86 | Precise magic and illusions. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Accuracy | 90 | Hellfire and spells land on target. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Reflexes | 85 | Precognition helps him react. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Game IQ | 98 | Master schemer behind One More Day and the Council of Reds. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Clutch | 90 | Usually wins bargains, but lost his throne to Johnny Blaze. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+| Leadership | 92 | Rules Hell and gathered the multiversal Council of Reds. | https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics) |
+
+## New character: Colossus (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `70,66,98,80,74,98,84,64,78,74,88,70`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 70 | Heavy steel body; strong runner but not fast. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Agility | 66 | Trained X-Man, limited by his steel bulk. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Strength | 98 | Superhuman strength; pushed back Cain Marko as Juggernaut. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Size | 80 | 7 ft 7 in in steel form (Wikipedia: Colossus). | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Leap | 74 | Powerful but heavy jumps. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Endurance | 98 | Organic steel resists bullets, impacts and falls. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Touch | 84 | Danger Room hand-to-hand training. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Accuracy | 64 | Not a ranged fighter. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Reflexes | 78 | Trained team reactions. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Game IQ | 74 | Thoughtful artist and X-Man, not a strategist. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Clutch | 88 | Sacrificed himself to deliver the Legacy Virus cure. | https://en.wikipedia.org/wiki/Colossus_(character) |
+| Leadership | 70 | Field leader at times among the X-Men. | https://en.wikipedia.org/wiki/Colossus_(character) |
+
+## New character: Miles Morales (MCU pool, added 2026-12-14)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `94,97,85,58,96,86,88,86,96,82,84,70`. Research record: `research/option-c/batches/claude-mcu-20261214-top45.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 94 | Spider speed, close to Peter Parker. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Agility | 97 | Spider agility and acrobatics. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Strength | 85 | Spider strength, a bit below Peter's. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Size | 58 | A slim teenager. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Leap | 96 | Spider-Man leaps and swinging. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Endurance | 86 | Durable but recovers like a teen. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Touch | 88 | Venom strike and Venom-Saber in close fights. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Accuracy | 86 | Web-shooters and venom strikes at short range. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Reflexes | 96 | Spider-sense, weaker than Peter's. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Game IQ | 82 | Smart student who plans with the Champions. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Clutch | 84 | Fought on through Secret Wars and Blood Hunt. | https://en.wikipedia.org/wiki/Miles_Morales |
+| Leadership | 70 | Co-founded the Champions. | https://en.wikipedia.org/wiki/Miles_Morales |
+
+**King in Black** (Venom form, King in Black #5 2021 onward): `ldr +12, iq +5, end +3`. He rules the symbiote hive and pilots avatars through it (Leadership, Game IQ), and returns from death through his bond with the hive (Endurance). Sources: https://en.wikipedia.org/wiki/King_in_Black, https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616).
+
+## New character: Ebony Maw (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `72,74,45,60,82,70,95,90,86,97,86,80`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 72 | Levitates rather than runs; quick to reposition but no sprinter. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Agility | 74 | Not a fighter; slight and nimble but untrained. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Strength | 45 | Physically weak; his force is telekinetic. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Size | 60 | Slight, man-sized alien. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Leap | 82 | Levitation and flight give vertical reach. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Endurance | 70 | No healing factor; died outright when blown into space. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Touch | 95 | Telekinesis reshapes metal and concrete with fine control. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Accuracy | 90 | Pins targets precisely with debris and restraints. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Reflexes | 86 | Reacts well at range, struggles up close. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Game IQ | 97 | Super-genius strategist who speaks 97 languages (Marvel Database). | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Clutch | 86 | Captured Doctor Strange under fire in Infinity War. | https://en.wikipedia.org/wiki/Ebony_Maw |
+| Leadership | 80 | The Black Order's voice and planner, not its field commander. | https://en.wikipedia.org/wiki/Ebony_Maw |
+
+## New character: Proxima Midnight (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `86,92,86,66,84,90,88,95,92,80,86,78`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 86 | Superhuman speed (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Agility | 92 | Acrobatic spear fighter; master combatant (MCU Wiki). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Strength | 86 | Superhuman strength (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Size | 66 | Tall woman's build. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Leap | 84 | Superhuman leaps in the Wakanda battle. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Endurance | 90 | Superhuman endurance and durability (Wikipedia). | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Touch | 88 | Spear handling and parrying. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Accuracy | 95 | Star-forged spear homes in on its target (Wikipedia); recalled from Steve Rogers's grip. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Reflexes | 92 | Held off Black Widow and Okoye at once. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Game IQ | 80 | Trained soldier, follows Thanos's plans. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Clutch | 86 | Kept the upper hand in Wakanda until Wanda intervened. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+| Leadership | 78 | Leads Outriders in the Wakanda assault. | https://en.wikipedia.org/wiki/Proxima_Midnight |
+
+## New character: Corvus Glaive (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `88,90,88,70,84,94,86,88,92,84,84,86`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 88 | Superhuman speed; keeps up with fast flyers (Marvel.com). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Agility | 90 | Expert hand-to-hand combatant (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Strength | 88 | Overpowered Captain America (Marvel.com). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Size | 70 | Lean, man-sized alien. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Leap | 84 | Superhuman agility and leaps. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Endurance | 94 | Immortality via his glaive; revived after Hyperion (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Touch | 86 | Glaive mastery; blocks energy with it. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Accuracy | 88 | Pinpoint strikes, stabbed Vision twice. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Reflexes | 92 | Superhuman senses (Wikipedia). | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Game IQ | 84 | Plans ambushes; leads the Order in the comics. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Clutch | 84 | Kept fighting after Black Widow wounded him. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+| Leadership | 86 | Leader of the Black Order in the comics. | https://en.wikipedia.org/wiki/Corvus_Glaive |
+
+## New character: Cull Obsidian (MCU pool, added 2026-12-16)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,58,97,94,70,97,55,62,66,45,70,50`. Research record: `research/option-c/batches/claude-mcu-20261216-black-order.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 66 | Slower than agile foes; struggled against Iron Man and Spider-Man (Marvel.com). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Agility | 58 | Reckless, heavy brute. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Strength | 97 | Strength matching the Hulk's; tore off a Hulkbuster arm (MCU Wiki). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Size | 94 | Huge frame; 6 ft 6 in and 2,645 lb in the comics (Comic Vine). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Leap | 70 | Ground-bound heavy. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Endurance | 97 | Unbreakable skin and near-unlimited endurance (Marvel.com: Black Dwarf). | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Touch | 55 | Crude hammer handling. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Accuracy | 62 | Throws the chain hammer but misses agile targets. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Reflexes | 66 | Slow reactions against fast foes. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Game IQ | 45 | The Order's blunt instrument. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Clutch | 70 | Fights on after losing a hand. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+| Leadership | 50 | A follower, never a leader. | https://www.marvel.com/characters/cull-obsidian/on-screen |

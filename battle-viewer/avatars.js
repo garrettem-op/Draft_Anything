@@ -64,7 +64,7 @@
     'mcu:iron-man': { headgear: 'helmet', helm: '#b3262b', visor: '#f2c81e', outfit: '#b3262b', accent: '#f2c81e', emblem: 'circle', back: 'jet' },
     'mcu:captain-america': { headgear: 'cowl', helm: '#2f55a8', outfit: '#2f55a8', accent: '#f4f4f4', prop: 'shield' },
     'mcu:spider-man': { headgear: 'fullmask', helm: '#c9282d', outfit: '#c9282d', accent: '#2f55a8' },
-    'mcu:black-panther': { headgear: 'cowl', helm: '#1c1c24', cowlEars: 1, outfit: '#1c1c24', accent: '#8e8ea8' },
+    'mcu:black-panther': { headgear: 'fullmask', skin: '#5a3a28', helm: '#1c1c24', cowlEars: 1, outfit: '#1c1c24', accent: '#8e8ea8' },
     'mcu:black-widow': { hair: '#a8492b', hairStyle: 'long', outfit: '#1c1c24' },
     'mcu:hawkeye': { hair: '#5a3a22', outfit: '#3a2f4a', prop: 'bow' },
     'mcu:doctor-strange': { hair: '#2a2018', outfit: '#2f4f9a', back: 'cape', cape: '#b3262b', face: 'beard', aura: 'fire' },
@@ -318,6 +318,8 @@
     if (hg === 'wizard') { poly([[-17, HY - 22], [4, HY - 66], [17, HY - 22]]); fs(helm); c.beginPath(); c.ellipse(0, HY - 21, 34, 7, 0, 0, 7); fs(helm); }
     if (hg === 'cap') { c.beginPath(); c.moveTo(-27, HY - 8); c.quadraticCurveTo(-28, HY - 32, 0, HY - 31); c.quadraticCurveTo(28, HY - 32, 27, HY - 8); c.closePath(); fs(helm); rr(-4, HY - 12, 34, 6, 3); fs(shade(helm, .8)); }
     if (hg === 'cowl') { c.beginPath(); c.moveTo(-27, HY + 6); c.quadraticCurveTo(-29, HY - 30, 0, HY - 29); c.quadraticCurveTo(29, HY - 30, 27, HY + 6); c.lineTo(14, HY + 6); c.quadraticCurveTo(0, HY - 2, -14, HY + 6); c.closePath(); fs(helm); if (s.cowlEars) for (const d of [-1, 1]) { poly([[d * 12, HY - 24], [d * 21, HY - 42], [d * 25, HY - 18]]); fs(helm); } }
+    // Short cat ears on a full mask (Black Panther, Killmonger): the whole face stays covered.
+    if (hg === 'fullmask' && s.cowlEars) for (const d of [-1, 1]) { poly([[d * 9, HY - 23], [d * 17, HY - 35], [d * 23, HY - 17]]); fs(helm); }
     if (hg === 'helmetopen') { c.beginPath(); c.moveTo(-28, HY + 2); c.quadraticCurveTo(-30, HY - 31, 0, HY - 30); c.quadraticCurveTo(30, HY - 31, 28, HY + 2); c.lineTo(18, HY - 8); c.lineTo(3, HY - 8); c.lineTo(0, HY + 4); c.lineTo(-3, HY - 8); c.lineTo(-18, HY - 8); c.closePath(); fs(helm); if (s.crest) { c.beginPath(); c.moveTo(-6, HY - 28); c.quadraticCurveTo(0, HY - 50, 22, HY - 34); c.quadraticCurveTo(6, HY - 34, 6, HY - 28); c.closePath(); fs(s.crest); } }
     if (hg === 'crown') { poly([[-18, HY - 22], [-18, HY - 38], [-9, HY - 30], [0, HY - 41], [9, HY - 30], [18, HY - 38], [18, HY - 22]]); fs('#e0b82e'); }
     if (hg === 'tiara') { poly([[-24, HY - 14], [0, HY - 26], [24, HY - 14], [22, HY - 9], [0, HY - 17], [-22, HY - 9]]); fs(helm); }

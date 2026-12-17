@@ -44,18 +44,20 @@ function harness(){
   return {evaluate,allowed,paid:()=>paid,html};
 }
 
-test('Action Movies roster: 100 unique characters, 25 films, four per film, all 12 attributes', ()=>{
+test('Action Movies roster: 108 unique characters, 32 films, original four per film, all 12 attributes', ()=>{
   const h=harness();
   const roster=h.evaluate("getCands('actionmovies')");
-  assert.equal(roster.length,100);
-  assert.equal(new Set(roster.map(c=>c.id)).size,100,'unique slugs');
-  assert.equal(new Set(roster.map(c=>c.n)).size,100,'unique names');
+  assert.equal(roster.length,108);
+  assert.equal(new Set(roster.map(c=>c.id)).size,108,'unique slugs');
+  assert.equal(new Set(roster.map(c=>c.n)).size,108,'unique names');
   let raw;
   vm.runInNewContext(read('data/pools-action-movies.js'),{window:{DA_REGISTER_POOL:(i,l,s,d,r)=>{raw=r;}}});
   const films={};
   for(const row of raw.split('\n'))(films[row.split('|')[3]]||=0),films[row.split('|')[3]]++;
-  assert.equal(Object.keys(films).length,25);
-  for(const [film,n] of Object.entries(films))assert.equal(n,4,film);
+  assert.equal(Object.keys(films).length,32);
+  // Individually researched additions stand alone (or in a pair from one film); the founding films keep four each.
+  const ADDED={'Highlander (1986)':1,'Hellboy (2004)':1,'It: Chapter One (2017)':1,'Frankenstein (1931)':1,'RoboCop (1987)':1,'Avatar (2009)':1,'G.I. Joe: The Rise of Cobra (2009)':2};
+  for(const [film,n] of Object.entries(films))assert.equal(n,ADDED[film]||4,film);
   for(const c of roster){
     assert.equal(c.pool,'actionmovies');
     assert.equal(c.a.length,12,c.n);
@@ -66,18 +68,18 @@ test('Action Movies roster: 100 unique characters, 25 films, four per film, all 
 test('Action Movies is wired into every game mode, Mashup, labels and kits', ()=>{
   const {html}=harness();
   { const {scriptTagPattern}=require('./lib/html-scripts.cjs');
-    assert.match(html,new RegExp(scriptTagPattern('data/pools-action-movies.js').source+'\\s*<script src="data/new-pool-traits\\.js'));}
-  assert.match(html,/const BUILTIN = \[[^\]]*'harrypotter', 'actionmovies', 'mashup'\]/);
+    assert.match(html,new RegExp(scriptTagPattern('data/pools-action-movies.js').source+'\\s*(?:<script src="data/pools-anime\\.js[^"]*"></script>\\s*)?<script src="data/new-pool-traits\\.js'));}
+  assert.match(html,/const BUILTIN = \[[^\]]*'harrypotter', 'actionmovies', (?:'anime', )?'mashup'\]/);
   assert.match(html,/actionmovies: 'Action Movies'/);
   assert.match(html,/actionmovies: \['#772B23', '#F5B96B'\]/);
   assert.match(html,/\.uchip\.u-actionmovies/);
   assert.match(html,/tc-art\[data-pool="actionmovies"\]/);
 });
 
-test('All-Star Mashup includes all 100 Action Movies characters', ()=>{
+test('All-Star Mashup includes all 108 Action Movies characters', ()=>{
   const h=harness();
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.filter(c=>c.pool==='actionmovies').length,100);
+  assert.equal(mashup.filter(c=>c.pool==='actionmovies').length,108);
   // No Action Movies id collides with any other Mashup entry. (Pre-existing, unrelated: pokemon:nidoran is shared
   // by Nidoran♀ and Nidoran♂.)
   const others=new Set(mashup.filter(c=>c.pool!=='actionmovies').map(c=>c.id));
@@ -108,6 +110,6 @@ test('Ghost Protocol: the Jungle Hunter Predator\'s cloaking device is a sourced
 
 test('the server research roster lists the Action Movies pool', ()=>{
   const roster=JSON.parse(read('supabase/functions/character-knowledge/roster.json'));
-  assert.equal(roster.actionmovies.length,100);
+  assert.equal(roster.actionmovies.length,108);
   assert.ok(roster.actionmovies.includes('John Wick'));
 });

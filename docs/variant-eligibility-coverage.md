@@ -12,10 +12,10 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 274 |
-| Forms with at least one reviewed decision | 115 |
-| Reviewed form decisions | 246 |
-| Forms with no reviewed decision (follow-up) | 159 |
+| Catalog forms | 300 |
+| Forms with at least one reviewed decision | 142 |
+| Reviewed form decisions | 410 |
+| Forms with no reviewed decision (follow-up) | 158 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -34,6 +34,21 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 
 | Form | Qualifies | Does not qualify |
 | --- | --- | --- |
+| actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
+| actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
+| actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
+| anime:Frieza → Golden Frieza | flight, psychic | red, kids, mortal |
+| anime:Goku → Great Ape | giants, kids | flight, psychic, teleport, red, mortal |
+| anime:Goku → Super Saiyan | flight, psychic, teleport | red, kids, mortal |
+| anime:Goku → Super Saiyan 4 | flight, psychic, teleport, red | kids, mortal |
+| anime:Goku → Super Saiyan Blue | flight, psychic, teleport | red, kids, mortal |
+| anime:Goku → Ultra Instinct | flight, psychic, teleport | red, kids, mortal |
+| anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
+| anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
+| anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
+| anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
+| anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |
 | dc:Batman → Hellbat Armor Batman | tech | — |
@@ -41,6 +56,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Batman → Red Death Batman | red | mortal |
 | dc:Batman → The Darkest Knight | flight, teleport | mortal |
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
+| dc:Kilowog → Dark Lantern | magic, giants | red, kids, mortal, flight, psychic, tech |
 | dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
 | dc:Superman → Superman Blue | electric | red |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
@@ -72,6 +88,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Shao Kahn → General Shao | red | mortal, teleport, healing |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
+| games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
 | harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
 | harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |
@@ -80,6 +97,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
 | mcu:Beast → Cat-Beast | — | mortal |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
+| mcu:Blade → Blade Knight | magic, healing | red, kids, mortal, tech, stealth |
+| mcu:Blade → Switchblade | magic, healing | red, kids, mortal, tech, stealth |
+| mcu:Blade → Varnae-Possessed Blade | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
 | mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
 | mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
@@ -90,6 +110,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Gambit → Horseman Death | — | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
+| mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |
 | mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
 | mcu:Hulk → Immortal Hulk | healing | — |
 | mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
@@ -98,23 +119,29 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Iron Man → Nanotech Mark L | tech | — |
 | mcu:Iron Man → Superior Iron Man | tech | — |
 | mcu:Juggernaut → Captain Universe | — | mortal |
-| mcu:Juggernaut → Kuurth, Breaker of Stone | magic | — |
+| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants | — |
 | mcu:Juggernaut → Trion Juggernaut | magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |
 | mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |
-| mcu:Odin → Odin in Destroyer Armor | giants | — |
+| mcu:Odin → Odin in Destroyer Armor | electric, giants | — |
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
 | mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
+| mcu:Sentry → The Void (Sentry) | — | magic |
 | mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
 | mcu:Spider-Man → Iron Spider | tech | — |
+| mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Thor → Rune King Thor | magic | — |
 | mcu:Ultron → Infinity Ultron | tech | — |
+| mcu:Venom → King in Black | flight, psychic, aquatic, stealth, healing | red, kids, mortal |
+| mcu:Vulcan → Kid Vulcan | kids, flight | red, mortal, electric |
 | mcu:Wolverine → Hellverine (Logan) | fire | — |
+| mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |
+| mcu:Wonder Man → Zombie Wonder Man | — | red, kids, mortal, flight, tech, healing |
 | pokemon:Aerodactyl → Mega Aerodactyl | flight | — |
 | pokemon:Alakazam → Mega Alakazam | psychic | — |
 | pokemon:Beedrill → Mega Beedrill | flight | — |
@@ -150,7 +177,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (159)
+## Forms with no reviewed decision (158)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -226,7 +253,7 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | mcu:Namor | Phoenix Five Namor |
 | mcu:Odin | Young Odin (Prehistoric Avengers) |
 | mcu:Scarlet Witch | Darkhold Scarlet Witch; Scarlet Witch of Wundagore |
-| mcu:Sentry | Death Seed Sentry; The Void (Sentry) |
+| mcu:Sentry | Death Seed Sentry |
 | mcu:Silver Surfer | Silver Surfer Black |
 | mcu:Spider-Man | Symbiote Spider-Man |
 | mcu:Thanos | Heart of the Universe Thanos; King Thanos |

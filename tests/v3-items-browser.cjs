@@ -86,8 +86,13 @@ async function flow(browser,name,context){
  await shot('2c-item-commander');
  await page.locator('.v3-lobby [data-act="item-slot"]',{hasText:'SpongeBob'}).click();
  await shot('2b-item-hero-chosen');
- await page.locator('.hero-lock[data-act="item-select"][data-hero="toons:spongebob-squarepants"]').click();
- await page.locator('.da-results-screen').first().waitFor({timeout:30000});
+ const result=await page.locator('.hero-lock[data-act="item-select"][data-hero="toons:spongebob-squarepants"]').evaluate(button=>{
+  button.click();
+  const heading=document.querySelector('.da-results-screen .result-hero .big');
+  return {status:S.campaign.status,hidden:heading&&getComputedStyle(heading).visibility==='hidden',
+    replay:DA_BATTLE_THEATER.isOpen()};
+ });
+ assert.deepEqual(result,{status:'results',hidden:true,replay:true},'Campaign must cover the outcome before painting');
  // The in-game battle opens and plays the fight with the item in it.
  const theater=page.locator('.da-theater canvas');
  await theater.waitFor({state:'attached',timeout:10000});
@@ -101,10 +106,11 @@ async function flow(browser,name,context){
  await page.evaluate(()=>document.fullscreenElement?document.exitFullscreen():null);
  await page.locator('.da-theater-bar [data-t="close"]').click({force:true});
  await page.locator('.da-theater').waitFor({state:'detached',timeout:8000});
+ await page.locator('.da-results-screen .result-hero .big').waitFor();
  const report=page.locator('.item-report').first();
  await report.waitFor({state:'attached'});
  // The two-fight finale folds each fight's report away; open the first.
- await page.evaluate(()=>{const fold=document.querySelector('.item-report').closest('details');if(fold)fold.open=true;});
+ await page.evaluate(()=>{for(let fold=document.querySelector('.item-report').closest('details');fold;fold=fold.parentElement.closest('details'))fold.open=true;}); // the item report sits in the report's Full breakdown fold
  await report.waitFor();
  const text=await report.textContent();
  assert.ok(text.includes(first),'the report names the item');

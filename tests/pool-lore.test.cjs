@@ -67,7 +67,7 @@ test('lore entries follow the documented schema and stay readable on trading car
     assert.ok(e.feats.length>=1,id+' needs at least one feat');
     if(NO_SOURCE_YET.has(id))assert.equal(e.sources.length,0,id+' is listed as unsourced');
     else assert.ok(e.sources.length>=1,id+' needs a source');
-    for(const u of e.sources)assert.match(u,/^https:\/\/(en\.wikipedia\.org|lotr\.fandom\.com|harrypotter\.fandom\.com)\/wiki\/\S+$/,id+' source '+u);
+    for(const u of e.sources)assert.match(u,/^https:\/\/(?:(?:en\.wikipedia\.org|dc\.fandom\.com|lotr\.fandom\.com|harrypotter\.fandom\.com)\/wiki|www\.dc\.com\/blog)\/\S+$/,id+' source '+u);
   }
 });
 

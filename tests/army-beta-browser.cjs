@@ -21,7 +21,14 @@ async function run() {
         });
         assert.equal(await page.locator('[data-act="army-preview"]').count(),23);
         await page.locator('[data-act="army-preview"]').first().click();
-        await page.locator('[data-act="army-select"]').click();
+        const firstRender=await page.locator('[data-act="army-select"]').evaluate(button=>{
+          button.click();
+          const report=document.querySelector('.da-results-screen');
+          return {covered:report&&getComputedStyle(report).visibility==='hidden',
+            inert:document.getElementById('app').inert, theater:DA_BATTLE_THEATER.isOpen()};
+        });
+        assert.deepEqual(firstRender,{covered:true,inert:true,theater:true},
+          'The first result render must hide the report and open the battle in the same turn');
         const result=await page.evaluate(()=>({
           stage:S.champ.stage,
           army:S.champ.result?.teams[0].score.armyId,
@@ -29,7 +36,16 @@ async function run() {
         }));
         assert.equal(result.stage,'results');
         assert.ok(result.army&&result.games.every(g=>g.length===2));
-        await page.locator('.da-results-screen').waitFor();
+        const report=page.locator('.da-results-screen');
+        const turn=page.locator('.da-theater-turn');
+        await turn.waitFor();
+        assert.equal(await report.isVisible(),false,'The rotation prompt must not reveal the result');
+        await turn.locator('[data-t="close"]').click();
+        await page.locator('.da-theater.leaving').waitFor();
+        assert.equal(await report.isVisible(),false,'The result must stay hidden during the fade');
+        await page.locator('.da-theater').waitFor({state:'detached'});
+        await report.waitFor();
+        assert.equal(await page.locator('#app').evaluate(app=>app.inert),false);
       } finally {await browser.close();}
     }
   } finally {server.kill();}

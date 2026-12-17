@@ -7,7 +7,7 @@ const code=html.slice(html.indexOf('function h2hDealtHand('),html.indexOf('funct
 const rngFrom=seed=>{let n=2166136261;for(const c of String(seed))n=Math.imul(n^c.charCodeAt(0),16777619);return()=>((n=(Math.imul(n,1664525)+1013904223)>>>0)/4294967296)};
 const all=Array.from({length:75},(_,i)=>({id:'test:'+i,n:'Contestant '+i}));
 const c={rules:{style:'hand'},code:'ABCDE',poolId:'test',picks:[]};
-const ctx={rngFrom,getCands:()=>all,HAND_SIZE:3};
+const ctx={rngFrom,getCands:()=>all,contestCands:()=>all,HAND_SIZE:3};
 vm.runInNewContext(code+'; this.hand=h2hDealtHand',ctx);
 const hand=ctx.hand;
 test('three-card hands are stable across refreshes and both players',()=>{
@@ -47,5 +47,5 @@ test('Head-to-Head requires valid selected card in both client and lease-guarded
  assert.match(html,/case 'h-hand-reselect':/);
  assert.match(html,/makePick\(slot,h\.handPick,false,k\)/);
  assert.match(html,/h2hDealtHand\(d,k\)\.some\(c=>c\.id===t\.dataset\.cid\)/);
- assert.match(html,/renderH2HHandPopup\(d,me,k\)/);
+ assert.match(html,/renderH2HHandPopup\(d,me,k[,)]/);
 });

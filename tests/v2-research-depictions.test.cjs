@@ -54,7 +54,7 @@ test('snapshot carries roster context and record scope; the privileged side vali
   assert.equal(s.context['nba:Michael Jordan'].source, 'NBA career');
   const back = pipe.fromSnapshot(s);
   assert.equal(Object.keys(back.context).length, audit.ids.length);
-  assert.deepEqual([...pipe.filmAnchorsFromContext(back.context)].length, 100);
+  assert.deepEqual([...pipe.filmAnchorsFromContext(back.context)].length, 108);
   // Older snapshots without context still load.
   const old = { ...s }; delete old.context;
   assert.deepEqual(pipe.fromSnapshot(old).context, {});

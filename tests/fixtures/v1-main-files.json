@@ -43,6 +43,7 @@
   "index.html": "f50a523101dcd4224749bc19a2a25b4a0a14703986a4955c5a9bf4a08605e640"
  },
  "diverged": {
+  "data/toon-force.js": "ToonForce profiles for The Mask and Pinkie Pie, added with the Toons batch of the top-45 characters on 2026-12-14 (GMAN request).",
   "data/games-profiles.js": "Character Guides for the eight Street Fighter characters added on 2026-12-08 (owner request).",
   "data/phase1-form-identity.cjs": "Form identity entries for the Ken, Akuma, Cammy and Sakura Street Fighter forms added 2026-12-08.",
   "data/after-action.js": "Battle report states Version 2 research proficiency and documented weaknesses (#695).",
@@ -56,12 +57,15 @@
   "data/campaign.js": "Optional Campaign rotating board setup, persistence, player availability and legal roster witnesses (#726).",
   "data/character-abilities.js": "Captain Rex has a sourced advanced-equipment grant for the Tech Titans campaign challenge.",
   "data/new-pool-traits.js": "Owner-approved Young Guns standard Link classification and explicit Power Girl exclusion.",
+  "data/pool-lore-dc.js": "Adds Kilowog’s sourced profile to the DC draft-card lore.",
+  "data/pools-action-movies.js": "December 14 roster expansion adds Christopher Lambert’s Connor MacLeod from Highlander, then the top-45 adds Hellboy, Pennywise, Frankenstein’s Monster, RoboCop, Neytiri, Snake Eyes and Storm Shadow (GMAN request).",
   "data/pools-dc.js": "Version 2 DC attribute review (docs/dc-attribute-review.md).",
   "data/pools-harry-potter.js": "Version 2 Harry Potter attribute review (docs/harry-potter-attribute-review.md).",
   "data/pools-middle-earth.js": "Version 2 Middle-earth attribute review (docs/middle-earth-attribute-review.md).",
   "data/variant-abilities.js": "Resolve documented Ranger incarnation signatures through the shared ability evaluator.",
   "data/variant-form-research.js": "Owner-approved Ancient Hero Aspect armor eligibility with exact form identity and sources.",
-  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md)."
+  "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md).",
+  "data/tap-one.js": "Power tier filter (2026-12-14, owner request): new Tap One runs draw only from the power tiers the player allows at setup."
  },
  "tests": [
   "tests/ability-source-audit.test.cjs",

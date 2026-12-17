@@ -24,6 +24,8 @@ function seeded(s){let n=2166136261;for(const x of String(s))n=Math.imul(n^x.cha
   return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296;};}
 const STARTERS=Array.from({length:5},(_,i)=>({id:'p'+i}));
 Object.assign(ctx,{
+  esc:value=>String(value),
+  URLSearchParams,
   SPORTS:{brawl:{pos:[...STARTERS,{id:'bn',bench:true,side:true},{id:'cmd',coach:true,side:true}]}},
   fitIn:(sport,c)=>c.a.reduce((s,x)=>s+x,0)/c.a.length,
   teamScore:()=>({rating:0}),rngFrom:seeded,saveCampaign:()=>{},
@@ -60,6 +62,122 @@ test('Legends & Monsters accepts Pokémon kept under their Games identities in A
   }finally{
     ctx.S.campaign=previous;
     ctx.getCands=getCands;
+  }
+});
+
+test('Ghost Protocol accepts Aladdin, the Professor and Jason Bourne without an appeal',()=>{
+  const rule='stealth';
+  const actionRoster=loadGame({extraPools:['actionmovies']}).roster;
+  const picks=[get('toons','Aladdin'),...['The Professor','Jason Bourne'].map(name=>
+    actionRoster.find(c=>c.id==='actionmovies:'+name))];
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:picks[0],p1:picks[1],p2:picks[2]},validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    for(const c of picks){
+      assert.ok(run('characterAbilityEvidence(__c,"stealth").source',{__c:c}),c.id);
+      for(const side of ['player','cpu']) assert.equal(base(c,rule,v,side).allowed,true,c.id+' '+side);
+    }
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+    assert.equal(run('renderCampaignRejected()'),'');
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
+test('No Powers Allowed explains the reviewed exclusions for Troll Chieftain and Daredevil',()=>{
+  const rule='mortal';
+  const troll=get('lotr','Troll Chieftain');
+  const daredevil=get('mcu','Daredevil');
+  const batman=get('dc','Batman');
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:troll,p1:daredevil,p2:batman},validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    for(const side of ['player','cpu']){
+      assert.equal(base(troll,rule,v,side).allowed,false);
+      assert.match(base(troll,rule,v,side).reason,/strength and toughness beyond human limits/);
+      assert.equal(base(daredevil,rule,v,side).allowed,false);
+      assert.match(base(daredevil,rule,v,side).reason,/superhuman senses/);
+      assert.equal(base(batman,rule,v,side).allowed,true);
+    }
+    assert.deepEqual([...run('campaignInvalidSlots()')],['p0','p1']);
+    const notice=run('renderCampaignRejected()');
+    assert.match(notice,/2 ineligible · 0 unverified/);
+    assert.match(notice,/Report incorrect classification/);
+    assert.doesNotMatch(notice,/Report missing evidence/);
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
+test('Shock Troopers clears Odin in Destroyer Armor through reviewed form evidence',()=>{
+  const odin=get('mcu','Odin');
+  const form='Odin in Destroyer Armor';
+  const rule='electric';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{[pos.id]:odin},surge:[{id:odin.id,name:form}]});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    const result=surged(odin,form,rule,v);
+    assert.equal(result.allowed,true);
+    assert.equal(result.source,'campaign-variant-evidence');
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
+test('Giant Problems accepts Apocalypse and the active Kuurth form',()=>{
+  const apocalypse=get('mcu','Apocalypse');
+  const juggernaut=get('mcu','Juggernaut');
+  const form='Kuurth, Breaker of Stone';
+  const rule='giants';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:juggernaut,p1:apocalypse},
+    surge:[{id:juggernaut.id,name:form}],validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    assert.equal(base(apocalypse,rule,v).allowed,true);
+    assert.equal(run('characterAbilityTags(__c).includes("size-change")',{__c:apocalypse}),true);
+    assert.equal(surged(juggernaut,form,rule,v).source,'campaign-variant-evidence');
+    assert.equal(inForm(juggernaut,form,rule,v,'cpu').allowed,true);
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+    assert.equal(run('renderCampaignRejected()'),'');
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
+test('Arcane Assembly accepts Death and Oromë and explains why the Void is ineligible',()=>{
+  const death=get('dc','Death of the Endless');
+  const orome=get('lotr','Oromë');
+  const sentry=get('mcu','Sentry');
+  const form='The Void (Sentry)';
+  const rule='magic';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:death,p1:orome,p2:sentry},
+    surge:[{id:sentry.id,name:form}],validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    assert.equal(base(death,rule,v).allowed,true);
+    assert.equal(base(orome,rule,v).allowed,true);
+    assert.equal(run('characterAbilityTags(__c).includes("spellcaster")',{__c:death}),false);
+    assert.deepEqual([...run('campaignInvalidSlots()')],['p2']);
+    const active=surged(sentry,form,rule,v);
+    assert.equal(active.allowed,false);
+    assert.equal(active.source,'campaign-variant-evidence');
+    assert.match(active.reason,/serum/);
+    const notice=run('renderCampaignRejected()');
+    assert.match(notice,/1 ineligible · 0 unverified/);
+    assert.match(notice,/The Void \(Sentry\)/);
+  }finally{
+    ctx.S.campaign=previous;
   }
 });
 

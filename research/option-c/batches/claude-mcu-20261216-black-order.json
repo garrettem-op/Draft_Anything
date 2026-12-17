@@ -1,0 +1,519 @@
+{
+ "batchId": "Claude manual-research batch mcu-20261216-black-order (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-16",
+ "method": "Wikipedia, Marvel.com, the Marvel Database, the MCU Wiki and Comic Vine, covering the MCU films and the comics. Each feat names its film or issue.",
+ "characters": [
+  {
+   "id": "mcu:Ebony Maw",
+   "continuity": "Ebony Maw of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity (2013) on, all counted equally under the 2026-11-20 scope ruling",
+   "summary": "Ebony Maw is the Black Order's voice and strategist, 'not a fighter, but a dangerous thinker'. In the comics his words take hold of a person's mind: he made Doctor Strange summon Shuma-Gorath and spent years manipulating Thanos's son Thane. In Infinity War he is a telekinetic who levitates, binds Thor in scrap metal, pins Doctor Strange and tortures him with needles until Iron Man blows a hole in his ship and he is sucked into space.",
+   "offense": {
+    "domains": [
+     "psychic",
+     "telekinetic"
+    ],
+    "techniques": [
+     "Telekinesis that reshapes debris, metal and concrete",
+     "Levitation",
+     "Mind-controlling persuasion",
+     "Teleporting himself and others (comics)",
+     "Fireballs (comics)"
+    ],
+    "range": "short to long range telekinesis"
+   },
+   "defense": {
+    "mechanisms": [
+     "Telekinetic shields of debris"
+    ]
+   },
+   "weaknesses": [
+    "Not a fighter; frail in a body-to-body fight",
+    "Has to see and focus on what he moves"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Tom Vaughan-Lawlor",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616: Infinity (2013), New Avengers vol. 3 #8 (2013), Thanos vol. 3 (2016-2018) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Levitation and flight",
+    "Teleportation (comics)"
+   ],
+   "limitations": [
+    "His persuasion needs time and conversation; it is not an instant attack"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ebony_Maw",
+     "supports": "Ebony Maw: 'not a fighter, but a dangerous thinker' with powers of persuasion and mind control; controlled Doctor Strange into summoning Shuma-Gorath; MCU telekinesis; killed by Tony Stark and Peter Parker in Infinity War."
+    },
+    {
+     "url": "https://www.marvel.com/characters/ebony-maw/on-screen",
+     "supports": "Marvel.com: telekinesis that reshapes objects, levitation and flight, bound Thor with scrap-metal restraints, helped destroy Xandar, torturer and interrogator."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Ebony_Maw_(Earth-616)",
+     "supports": "Marvel Database: persuasion, psychic link, telekinesis, fire manipulation, teleportation across interstellar distances, super-genius, New Avengers vol. 3 #8 and Thanos vol. 3 #1-6."
+    },
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Ebony_Maw",
+     "supports": "MCU Wiki: telekinesis pinned Doctor Strange, levitation, needle torture of Strange aboard the Q-Ship, Iron Man blasted the hull and Maw froze in space."
+    },
+    {
+     "url": "https://www.marvel.com/teams-and-groups/black-order/in-comics",
+     "supports": "Marvel.com Black Order: Maw forcefully persuaded Doctor Strange, teleports the team between locations and is its master strategist."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took control of Doctor Strange and made him summon Shuma-Gorath.",
+     "citation": "New Avengers vol. 3 #8 (2013) (Marvel Database: Ebony Maw)",
+     "depiction": "Marvel Comics Earth-616: Infinity (2013), New Avengers vol. 3 #8 (2013), Thanos vol. 3 (2016-2018) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    },
+    {
+     "claim": "Manipulated Thane into believing he lived inside Maw's imagination.",
+     "citation": "Thanos vol. 3 #1-6 (Marvel Database: Ebony Maw)",
+     "depiction": "Marvel Comics Earth-616: Infinity (2013), New Avengers vol. 3 #8 (2013), Thanos vol. 3 (2016-2018) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    },
+    {
+     "claim": "Bound Thor with restraints molded telekinetically from scrap metal.",
+     "citation": "Avengers: Infinity War (2018) (Marvel.com: Ebony Maw)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Tom Vaughan-Lawlor",
+     "source": 1
+    },
+    {
+     "claim": "Pinned and captured Doctor Strange in Greenwich Village and tortured him with needles aboard his ship.",
+     "citation": "Avengers: Infinity War (2018) (MCU Wiki: Ebony Maw)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Tom Vaughan-Lawlor",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Doctor Strange",
+     "result": "win",
+     "citation": "See source",
+     "note": "Captured him in New York, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Tom Vaughan-Lawlor",
+     "source": 3
+    },
+    {
+     "opponent": "Iron Man and Spider-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Blown out of the Q-Ship hull, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Tom Vaughan-Lawlor",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "His telekinesis lets him levitate and in effect fly; he hovers through the Greenwich Village fight in Avengers: Infinity War (Marvel.com: Ebony Maw).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "His persuasion takes hold of a person's thoughts; he controlled Doctor Strange into summoning Shuma-Gorath (New Avengers vol. 3 #8; Wikipedia: Ebony Maw).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "The Marvel Database lists fire manipulation among his comics powers, throwing fireballs.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "In the comics he teleports the Black Order between locations, across interstellar distances (Marvel.com Black Order; Marvel Database).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The What If...? (2021) versions are alternate realities and add no feats here."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-16",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-16. Campaign rulings are in data/campaign-dispositions/mcu-black-order.cjs."
+  },
+  {
+   "id": "mcu:Proxima Midnight",
+   "continuity": "Proxima Midnight of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus her Marvel Comics Earth-616 depiction from New Avengers vol. 3 #8 (2013) on, counted equally",
+   "summary": "Proxima Midnight is Thanos's adopted daughter and the Black Order's fiercest fighter, married to Corvus Glaive. In the comics she has superhuman strength, speed, endurance and durability and a spear forged from a star that homes in on its target and releases fatal toxins. In Infinity War she fights without superpowers of her own, relying on training and her three-pronged spear, which fires energy bursts and returns to her hand; Scarlet Witch kills her by throwing her into a thresher in Wakanda.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Three-pronged spear, thrown or used to impale",
+     "Energy bursts from the spear",
+     "Recalling the spear to her hand",
+     "Star-forged homing spear with toxins (comics)"
+    ],
+    "range": "melee / thrown spear and energy bursts"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability (comics)",
+     "Parrying with her spear"
+    ]
+   },
+   "weaknesses": [
+    "Telekinesis threw her aside; Scarlet Witch overwhelmed her in Wakanda"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616: New Avengers vol. 3 #8 (2013), Infinity (2013), The Unworthy Thor (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman speed and agility"
+   ],
+   "limitations": [
+    "Without the spear she is a hand-to-hand fighter only"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Proxima_Midnight",
+     "supports": "Proxima Midnight: superhuman strength, speed, endurance and durability; spear forged from a star with homing properties and fatal toxins; married to Corvus Glaive; killed by Hela; MCU death by Scarlet Witch."
+    },
+    {
+     "url": "https://www.marvel.com/characters/proxima-midnight/on-screen",
+     "supports": "Marvel.com: fights with combat training and a three-pronged spear that impales at close or long range, fires energy blasts and returns to her hand even from Steve Rogers's grip."
+    },
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Proxima_Midnight",
+     "supports": "MCU Wiki: superhuman strength, durability, speed and agility, master combatant; Edinburgh fight with Scarlet Witch and Vision; gaining the upper hand on Black Widow and Okoye in Wakanda; thrown into a thresher by Scarlet Witch."
+    },
+    {
+     "url": "https://www.marvel.com/teams-and-groups/black-order/in-comics",
+     "supports": "Marvel.com Black Order: Proxima forced Namor to choose between the Reality Stone and Atlantis; with Corvus annihilated the X-Men at the Jean Grey School; killed by Hela."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "With Corvus Glaive overwhelmed the X-Men at the Jean Grey School.",
+     "citation": "Infinity (2013) / New Avengers vol. 3 (Marvel.com: Black Order)",
+     "depiction": "Marvel Comics Earth-616: New Avengers vol. 3 #8 (2013), Infinity (2013), The Unworthy Thor (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 3
+    },
+    {
+     "claim": "Cornered Scarlet Witch and Vision in Edinburgh until three Avengers arrived.",
+     "citation": "Avengers: Infinity War (2018) (MCU Wiki: Proxima Midnight)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "source": 2
+    },
+    {
+     "claim": "Was gaining the upper hand on Black Widow and Okoye together in Wakanda.",
+     "citation": "Avengers: Infinity War (2018) (MCU Wiki: Proxima Midnight)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "source": 2
+    },
+    {
+     "claim": "Recalled her spear to her hand while Steve Rogers was holding it.",
+     "citation": "Avengers: Infinity War (2018) (Marvel.com: Proxima Midnight)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Scarlet Witch",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Thrown into a thresher, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "source": 2
+    },
+    {
+     "opponent": "Black Widow and Okoye",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gaining the upper hand before Wanda intervened, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Carrie Coon (voice and face) and Monique Ganderton (motion capture)",
+     "source": 2
+    },
+    {
+     "opponent": "Hela",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed by Hela in front of Thanos (Wikipedia: Proxima Midnight)",
+     "depiction": "Marvel Comics Earth-616: New Avengers vol. 3 #8 (2013), Infinity (2013), The Unworthy Thor (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "The page sources give her spear's star form only in outline; no single fight with it is described."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-16",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-16. Campaign rulings are in data/campaign-dispositions/mcu-black-order.cjs."
+  },
+  {
+   "id": "mcu:Corvus Glaive",
+   "continuity": "Corvus Glaive of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction from Infinity Free Comic Book Day (2013) on, counted equally",
+   "summary": "Corvus Glaive is the Black Order's leader in the comics and Proxima Midnight's husband. He has superhuman strength, speed, stamina, durability and senses and is an expert hand-to-hand combatant, and his glaive makes him immortal: it revived him after Hyperion obliterated him. In Infinity War his glaive pierces vibranium and blocks energy blasts; he ambushes Vision twice, stripping his ability to phase, and overpowers Captain America before Vision kills him with his own weapon.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Glaive that pierces vibranium and blocks energy",
+     "Ambushes from behind",
+     "Expert hand-to-hand combat",
+     "Summoning the glaive to his hand (comics)"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Glaive blocks and absorbs energy attacks",
+     "Revived by his glaive (comics)"
+    ]
+   },
+   "weaknesses": [
+    "Lose the glaive and he loses his immortality; Vision killed him with it",
+    "Black Widow badly wounded him in Edinburgh"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Michael James Shaw",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616: Infinity Free Comic Book Day (2013), Infinity (2013), New Avengers vol. 3 (2013-2015), Thanos vol. 2 #1 (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman speed; keeps up with fast flyers"
+   ],
+   "limitations": [
+    "His immortality is tied to the glaive staying whole"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Corvus_Glaive",
+     "supports": "Corvus Glaive: superhuman strength, speed, stamina, durability, endurance and senses, expert hand-to-hand combatant, immortality via his glaive; revived in New Avengers vol. 3 #15 after Hyperion obliterated him (Infinity #6); married to Proxima Midnight; MCU role."
+    },
+    {
+     "url": "https://www.marvel.com/characters/corvus-glaive/on-screen",
+     "supports": "Marvel.com: sneaks up behind foes; holds his own against Vision, Scarlet Witch and Captain America; glaive pierces vibranium and absorbs energy; stabbed Vision twice; hid near Shuri's lab before ambushing; killed by Vision with his own weapon."
+    },
+    {
+     "url": "https://www.marvel.com/teams-and-groups/black-order/in-comics",
+     "supports": "Marvel.com Black Order: with Proxima annihilated the X-Men at the Jean Grey School; killed by Hyperion and regenerated."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Was obliterated by Hyperion and revived by his glaive.",
+     "citation": "Infinity #6 (2014) and New Avengers vol. 3 #15 (2014) (Wikipedia: Corvus Glaive)",
+     "depiction": "Marvel Comics Earth-616: Infinity Free Comic Book Day (2013), Infinity (2013), New Avengers vol. 3 (2013-2015), Thanos vol. 2 #1 (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 0
+    },
+    {
+     "claim": "With Proxima Midnight overwhelmed the X-Men at the Jean Grey School.",
+     "citation": "New Avengers vol. 3 #8-9 (2013) (Marvel.com: Black Order)",
+     "depiction": "Marvel Comics Earth-616: Infinity Free Comic Book Day (2013), Infinity (2013), New Avengers vol. 3 (2013-2015), Thanos vol. 2 #1 (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    },
+    {
+     "claim": "Stabbed Vision through from behind in Edinburgh, leaving him unable to phase.",
+     "citation": "Avengers: Infinity War (2018) (Marvel.com: Corvus Glaive)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Michael James Shaw",
+     "source": 1
+    },
+    {
+     "claim": "Hid near Shuri's lab, took down her guards and Shuri, and overpowered Captain America.",
+     "citation": "Avengers: Infinity War (2018) (Marvel.com: Corvus Glaive)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Michael James Shaw",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vision",
+     "result": "mixed",
+     "citation": "See source",
+     "note": "Wounded him twice, then was killed by him, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Michael James Shaw",
+     "source": 1
+    },
+    {
+     "opponent": "Captain America",
+     "result": "win",
+     "citation": "See source",
+     "note": "Overpowered him in Wakanda, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Michael James Shaw",
+     "source": 1
+    },
+    {
+     "opponent": "Hyperion",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Obliterated, Infinity #6 (2014)",
+     "depiction": "Marvel Comics Earth-616: Infinity Free Comic Book Day (2013), Infinity (2013), New Avengers vol. 3 (2013-2015), Thanos vol. 2 #1 (2017) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He hid near Shuri's lab in Wakanda, took down the guards unseen and ambushed Vision from behind, as he prefers (Marvel.com: Corvus Glaive).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "His glaive grants him immortality: it revived him after Hyperion obliterated him (New Avengers vol. 3 #15; Wikipedia: Corvus Glaive).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How fast the glaive revives him in a single fight is not stated; it is treated as a return between fights."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-16",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-16. Campaign rulings are in data/campaign-dispositions/mcu-black-order.cjs."
+  },
+  {
+   "id": "mcu:Cull Obsidian",
+   "continuity": "Cull Obsidian of the Black Order: the MCU films Avengers: Infinity War (2018) and Avengers: Endgame (2019), plus his Marvel Comics Earth-616 depiction as Black Dwarf from Infinity (2013) on, counted equally (the MCU renamed him)",
+   "summary": "Cull Obsidian, Black Dwarf in the comics, is the Black Order's muscle. The comics give him superhuman strength, near-unlimited endurance and super-dense, unbreakable skin; Black Panther beat him when he attacked Wakanda and Ronan the Accuser killed him. In Infinity War he swings a chain hammer that also works as a shield, snare and blade, shrugs off Iron Man, Black Panther and the Hulkbuster, loses a hand to Wong's portal, and dies when Bruce Banner rockets him into Wakanda's force field with the Hulkbuster's own arm.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Chain hammer thrown and yanked back",
+     "Hammer reshaped into shield, snare or blade",
+     "Bladed prosthetic arm",
+     "Overwhelming strength"
+    ],
+    "range": "melee / chain reach"
+   },
+   "defense": {
+    "mechanisms": [
+     "Super-dense, unbreakable skin (comics)",
+     "Shrugged off Iron Man's nanotech weapons and Black Panther's kinetic blast"
+    ]
+   },
+   "weaknesses": [
+    "Reckless; slower than agile foes like Iron Man and Spider-Man",
+    "Portals and force fields beat him where blows do not"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Terry Notary",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616 as Black Dwarf: Infinity (2013), New Avengers vol. 3 (2013) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "None beyond running"
+   ],
+   "limitations": [
+    "Struggled against faster opponents in New York"
+   ],
+   "sources": [
+    {
+     "url": "https://www.marvel.com/characters/cull-obsidian/on-screen",
+     "supports": "Marvel.com: extraordinary strength and durability against Iron Man, Black Panther and the Hulkbuster; chain war hammer; lost his left hand to Wong's portal; robotic hand; killed by Banner launching him into the Wakanda dome."
+    },
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Cull_Obsidian",
+     "supports": "MCU Wiki: strength matching the Hulk's, ripped off the Hulkbuster's arm, chain hammer as shield, snare and blades, bladed prosthetic; fights in New York and Wakanda."
+    },
+    {
+     "url": "https://www.marvel.com/characters/black-dwarf/in-comics",
+     "supports": "Marvel.com Black Dwarf: superhuman strength and durability, unbreakable skin, near-unlimited endurance; lost to Black Panther in Wakanda; killed by Ronan the Accuser; revived by the Challenger."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/black-dwarf/4005-90284",
+     "supports": "Comic Vine: Black Dwarf is 6 ft 6 in and 2,645 lb with super-dense, unbreakable skin."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Absorbed Iron Man's nanotech weapons, Black Panther's kinetic blast and the Hulkbuster's punches.",
+     "citation": "Avengers: Infinity War (2018) (Marvel.com: Cull Obsidian)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Terry Notary",
+     "source": 0
+    },
+    {
+     "claim": "Tore an arm off Bruce Banner's Hulkbuster armor.",
+     "citation": "Avengers: Infinity War (2018) (MCU Wiki: Cull Obsidian)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Terry Notary",
+     "source": 1
+    },
+    {
+     "claim": "Knocked down War Machine and cut through Wakandan warriors.",
+     "citation": "Avengers: Infinity War (2018) (MCU Wiki: Cull Obsidian)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Terry Notary",
+     "source": 1
+    },
+    {
+     "claim": "Led an army against Wakanda before Black Panther defeated him.",
+     "citation": "Infinity (2013) (Marvel.com: Black Dwarf)",
+     "depiction": "Marvel Comics Earth-616 as Black Dwarf: Infinity (2013), New Avengers vol. 3 (2013) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Black Panther",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Lost a one-on-one fight in Wakanda (Marvel.com: Black Dwarf)",
+     "depiction": "Marvel Comics Earth-616 as Black Dwarf: Infinity (2013), New Avengers vol. 3 (2013) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    },
+    {
+     "opponent": "Hulkbuster (Bruce Banner)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Launched into the Wakanda force field, Avengers: Infinity War (2018)",
+     "depiction": "Avengers: Infinity War (2018) and Avengers: Endgame (2019), Terry Notary",
+     "source": 0
+    },
+    {
+     "opponent": "Ronan the Accuser",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed by the Universal Weapon (Marvel.com: Black Dwarf)",
+     "depiction": "Marvel Comics Earth-616 as Black Dwarf: Infinity (2013), New Avengers vol. 3 (2013) and The Avengers #675-690 \"No Surrender\" (2018)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "No source gives his on-screen height; the comics give 6 ft 6 in, so giants is judged on that."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-16",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-16. Campaign rulings are in data/campaign-dispositions/mcu-black-order.cjs."
+  }
+ ]
+}

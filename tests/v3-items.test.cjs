@@ -78,7 +78,7 @@ const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-arm
     moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
 }`;
 test('seeded fight: Mulan with the Power Stone turns a loss into a win, and the report says how',()=>{
-  const seed='v3-item-flip-17';
+  const seed='v3-item-flip-555'; // re-picked 2026-12-14: the Toons top-45 adds reshuffle seeded toons rosters
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
   const hero='toons:mulan';
   assert.ok(base.ids[0].includes(hero));
@@ -302,6 +302,17 @@ test('who holds it matters: a blade wielder uses a lightsaber better than Luigi,
   assert.ok(out.bugsGuard[0]<=60&&out.bugsGuard[1]<=60&&out.bugsGuard[2]===100,JSON.stringify(out.bugsGuard));
   assert.ok(out.hulkGuard[0]>=80&&out.hulkGuard[0]<100,JSON.stringify(out.hulkGuard));
   assert.ok(out.buckets[0].includes('blade')&&!out.buckets[1].includes('blade')&&out.buckets[2].includes('armoured')&&out.buckets[3].includes('unarmoured'));
+});
+test('"no powers of their own" never covers a hero the power tier filter or speed marks as powered (Makkari)',()=>{
+  const out=JSON.parse(app.run(`(()=>{const U=DA_ITEM_USERS,T=DA_TIER_FILTER;U.reset();
+    const all=getCands('mashup'),c=id=>all.find(x=>x.id===id);
+    return JSON.stringify({wrong:all.filter(x=>U.inBucket(x,'powerless')&&(T.tierOf(x)!=='normal'||U.inBucket(x,'speedster'))).map(x=>x.id),
+      makkari:U.bucketsOf(c('mcu:makkari')),cyclops:U.inBucket(c('mcu:cyclops'),'powerless'),
+      count:all.filter(x=>U.inBucket(x,'powerless')).length});})()`));
+  assert.deepEqual(out.wrong,[]);
+  assert.ok(!out.makkari.includes('powerless')&&out.makkari.includes('speedster'),JSON.stringify(out.makkari));
+  assert.equal(out.cyclops,false);
+  assert.ok(out.count>300,String(out.count));
 });
 test('the same item does a different job by position: the Green Lantern ring shields both tanks on a Tank and strikes on a Damage dealer',()=>{
   const out=app.run(`(()=>{

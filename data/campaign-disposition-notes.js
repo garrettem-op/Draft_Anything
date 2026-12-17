@@ -3,6 +3,2080 @@
 (function(root){
 'use strict';
 const notes={
+ "actionmovies:Connor MacLeod": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through close-range swordsmanship and immortal recovery, with the quickening transferring after a duel, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "Connor experiences the supernatural Quickening as part of his Immortal physiology and duels with a sword. Active illusion sorcery belongs to his post-Kane form."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ramírez’s katana; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "Electrical-looking arcs accompany power transferring to Connor after an Immortal duel. His repeatable attacks in the Gathering are sword cuts and parries."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through close-range swordsmanship and immortal recovery, with the quickening transferring after a duel. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Close-range swordsmanship and immortal recovery, with the quickening transferring after a duel is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Dark Quickening": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dark quickening sword frenzy, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on dark quickening sword frenzy. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dark quickening sword frenzy. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dark quickening sword frenzy. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is dark quickening sword frenzy; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dark quickening sword frenzy. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature dark quickening sword frenzy works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is dark quickening sword frenzy. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through dark quickening sword frenzy. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Dark quickening sword frenzy is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "The same Highlander in modern civilian clothing, overtaken by the Kurgan’s influence. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Sorcerer’s Quickening": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through inherited illusion sorcery paired with centuries of sword dueling, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on inherited illusion sorcery paired with centuries of sword dueling. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with inherited illusion sorcery paired with centuries of sword dueling. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is nakano’s illusion feint; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on inherited illusion sorcery paired with centuries of sword dueling. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature nakano’s illusion feint works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is inherited illusion sorcery paired with centuries of sword dueling. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through inherited illusion sorcery paired with centuries of sword dueling. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Inherited illusion sorcery paired with centuries of sword dueling is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale Immortal who revives from fatal wounds short of decapitation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "actionmovies:Connor MacLeod|Winner of the Prize": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through swordsmanship with prize awareness, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on swordsmanship with prize awareness. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with swordsmanship with prize awareness. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is swordsmanship with prize awareness; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on swordsmanship with prize awareness. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature swordsmanship with prize awareness works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is swordsmanship with prize awareness. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through swordsmanship with prize awareness. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Swordsmanship with prize awareness is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The film finale gives him the Prize and a mortal life. The unnatural wound recovery belongs to Connor’s pre-Prize Immortal body."
+  ],
+  "giants": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A swordsman in a muted coat in modern New York and Highland dress in flashbacks. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male at human scale whose Prize grants psychic awareness after his Immortality ends. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "Connor can age after the Gathering but acquires worldwide thought awareness. The No Powers Allowed challenge excludes people with that ability."
+  ]
+ },
+ "actionmovies:Frankenstein's Monster": {
+  "flight": [
+   "no",
+   "A lumbering creature that walks everywhere and never flies (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "magic": [
+   "no",
+   "It was made by science and electricity in Frankenstein's laboratory, not by sorcery."
+  ],
+  "psychic": [
+   "no",
+   "It has a slow, childlike mind and no mental powers (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "aquatic": [
+   "no",
+   "It survives the flooded mill pit but has no swimming or water powers."
+  ],
+  "fire": [
+   "no",
+   "It fears fire and is driven back by the villagers' torches (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "ice": [
+   "no",
+   "It is found frozen in ice in Frankenstein Meets the Wolf Man, but has no cold powers."
+  ],
+  "electric": [
+   "no",
+   "Lightning gives it life and strength, but it never wields electricity against foes."
+  ],
+  "tech": [
+   "no",
+   "A creature of the laboratory who uses no machines himself (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "stealth": [
+   "no",
+   "A huge, stomping figure who cannot hide from the villagers (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "teleport": [
+   "no",
+   "It travels on foot through the countryside (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "healing": [
+   "no",
+   "It survives burning and drowning by toughness, and needs recharging rather than healing itself."
+  ],
+  "giants": [
+   "no",
+   "Over six feet with heavy boots, tall but short of the roughly eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "The Monster is male; its intended mate is the Bride (Wikipedia: Frankenstein's monster)."
+  ],
+  "red": [
+   "no",
+   "Green-gray skin and a dark suit; red plays no part in its look."
+  ],
+  "kids": [
+   "no",
+   "An adult-sized creature built from adult corpses (Frankenstein's Monster, Frankenstein (1931))."
+  ],
+  "mortal": [
+   "no",
+   "A reanimated creature built from corpses with superhuman strength, not an ordinary human."
+  ]
+ },
+ "actionmovies:Hellboy": {
+  "flight": [
+   "no",
+   "He leaps and climbs but never flies under his own power in the films or comics."
+  ],
+  "psychic": [
+   "no",
+   "He has no telepathy or mind control; psychic work falls to his B.P.R.D. colleagues."
+  ],
+  "aquatic": [
+   "no",
+   "He relies on Abe Sapien for underwater work and has no water powers himself."
+  ],
+  "fire": [
+   "no",
+   "He is immune to fire and survives Liz Sherman's flames, but he does not project or wield fire as a weapon."
+  ],
+  "ice": [
+   "no",
+   "Nothing in his films or comics gives him freezing or cold powers."
+  ],
+  "electric": [
+   "no",
+   "He is immune to electrocution but never wields electricity as an attack."
+  ],
+  "tech": [
+   "no",
+   "His Samaritan revolver is a handgun; he uses no armor, gadgets or machines beyond it."
+  ],
+  "stealth": [
+   "no",
+   "A seven-foot red demon who announces himself and fights head-on."
+  ],
+  "teleport": [
+   "no",
+   "He travels by plane, car and on foot; he never teleports himself."
+  ],
+  "giants": [
+   "no",
+   "A large, heavily built demon but well short of the roughly eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Hellboy is male, the son of the demon Azzael and the witch Sarah Hughes (Wikipedia: Hellboy)."
+  ],
+  "kids": [
+   "no",
+   "An adult B.P.R.D. agent; the infant Hellboy is only shown in the 1944 prologue."
+  ],
+  "mortal": [
+   "no",
+   "A demon with a healing factor, fire immunity and superhuman strength, not an ordinary human."
+  ]
+ },
+ "actionmovies:Neytiri": {
+  "magic": [
+   "no",
+   "Eywa's link is a biological network in the films; Neytiri casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Her tsaheylu link with animals is a physical neural bond, not telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "She swims with the Metkayina but has no water powers of her own."
+  ],
+  "fire": [
+   "no",
+   "She fights with bow and knife; fire belongs to the Mangkwan clan in Fire and Ash."
+  ],
+  "ice": [
+   "no",
+   "Nothing in the films gives her cold or freezing powers (Neytiri, Avatar (2009))."
+  ],
+  "electric": [
+   "no",
+   "She fights with bow, knife and ikran; no electric weapon or power appears in any film."
+  ],
+  "tech": [
+   "no",
+   "She distrusts and avoids human technology (Neytiri, Avatar (2009))."
+  ],
+  "teleport": [
+   "no",
+   "She runs, climbs and rides; she never teleports (Neytiri, Avatar (2009))."
+  ],
+  "healing": [
+   "no",
+   "Healing belongs to her mother Mo'at and Eywa, not to Neytiri."
+  ],
+  "red": [
+   "no",
+   "Her skin is blue with darker stripes; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "An adult huntress and later a mother (Neytiri, Avatar (2009))."
+  ],
+  "mortal": [
+   "no",
+   "A three-meter Na'vi with strength and agility beyond human physiology."
+  ]
+ },
+ "actionmovies:Pennywise": {
+  "flight": [
+   "no",
+   "It makes its victims float, but in the films it moves by walking, crawling and appearing through the sewers rather than flying."
+  ],
+  "magic": [
+   "no",
+   "It is an ancient cosmic entity; its powers come from its own nature, and the Ritual of Chüd is magic used against it."
+  ],
+  "aquatic": [
+   "no",
+   "It lives in Derry's sewers but shows no water powers or swimming feats in the films."
+  ],
+  "fire": [
+   "no",
+   "It conjures nothing like fire in either film; its attacks are bites, illusions and terror."
+  ],
+  "ice": [
+   "no",
+   "Nothing in the films or the series gives it cold or freezing powers."
+  ],
+  "electric": [
+   "no",
+   "It flickers the lights in its lair but never attacks with electricity."
+  ],
+  "tech": [
+   "no",
+   "An ancient creature that uses no machines or devices (Pennywise, It: Chapter One (2017))."
+  ],
+  "stealth": [
+   "no",
+   "It hides in sewers and drains, but it hunts by appearing openly in a victim's fear."
+  ],
+  "teleport": [
+   "no",
+   "It appears all over Derry through illusions and the sewers; the films never establish true teleportation."
+  ],
+  "women": [
+   "no",
+   "It is generally referred to as he and appears as a male clown in the films (Wikipedia: It (character))."
+  ],
+  "red": [
+   "no",
+   "Its clown suit and face are white with orange-red hair; white is the defining look."
+  ],
+  "kids": [
+   "no",
+   "An ancient entity that preys on children, not a child itself."
+  ],
+  "mortal": [
+   "no",
+   "An ancient shapeshifting entity, nothing like an ordinary human."
+  ]
+ },
+ "actionmovies:RoboCop": {
+  "magic": [
+   "no",
+   "A cyborg built by OCP engineers; nothing magical in any film or comic."
+  ],
+  "psychic": [
+   "no",
+   "He links into computers with his data spike but has no mind powers."
+  ],
+  "aquatic": [
+   "no",
+   "Too heavy to swim; he has no water feats in the films (RoboCop, RoboCop (1987))."
+  ],
+  "fire": [
+   "no",
+   "His weapons are guns and the Cobra cannon; he wields no flames of his own."
+  ],
+  "ice": [
+   "no",
+   "No freezing or cold weapon appears in his arsenal (RoboCop, RoboCop (1987))."
+  ],
+  "electric": [
+   "no",
+   "He is vulnerable to electric shocks and does not attack with electricity."
+  ],
+  "stealth": [
+   "no",
+   "A clanking armored cop who walks straight into gunfire (RoboCop, RoboCop (1987))."
+  ],
+  "teleport": [
+   "no",
+   "He drives a police cruiser and flies a jetpack; he never teleports."
+  ],
+  "healing": [
+   "no",
+   "Damage must be repaired by OCP technicians; he does not regenerate."
+  ],
+  "giants": [
+   "no",
+   "About human height inside his armor, well short of the giants line."
+  ],
+  "women": [
+   "no",
+   "Alex Murphy is a man, a husband and father before his death (Wikipedia: RoboCop (character))."
+  ],
+  "red": [
+   "no",
+   "Silver-gray titanium armor; red plays no part in his look (RoboCop, RoboCop (1987))."
+  ],
+  "kids": [
+   "no",
+   "An adult Detroit police officer, a husband and father before his death."
+  ],
+  "mortal": [
+   "no",
+   "A cyborg with armor and computer targeting, beyond an ordinary human body."
+  ]
+ },
+ "actionmovies:Snake Eyes": {
+  "flight": [
+   "no",
+   "He jumps from aircraft but never flies or pilots in his fights."
+  ],
+  "magic": [
+   "no",
+   "A trained human commando with no magic (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "psychic": [
+   "no",
+   "His senses are trained, not psychic (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "aquatic": [
+   "no",
+   "He fights under the polar ice in diving gear but has no water powers."
+  ],
+  "fire": [
+   "no",
+   "He uses guns and explosives, not fire powers (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "ice": [
+   "no",
+   "No cold powers in any depiction (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "electric": [
+   "no",
+   "He uses no electric weapons (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "tech": [
+   "no",
+   "He relies on blades and guns, not armor or gadgets (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot and by aircraft, never by teleporting (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "healing": [
+   "no",
+   "An ordinary human who recovers only with rest and medical care."
+  ],
+  "giants": [
+   "no",
+   "A man of ordinary human size (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "women": [
+   "no",
+   "Snake Eyes is a man (Wikipedia: Snake Eyes) (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "red": [
+   "no",
+   "He wears an all-black suit and mask (Snake Eyes, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "kids": [
+   "no",
+   "An adult soldier; his childhood training is a flashback only."
+  ]
+ },
+ "actionmovies:Storm Shadow": {
+  "flight": [
+   "no",
+   "He climbs and leaps across rooftops but never flies (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "magic": [
+   "no",
+   "A trained ninja with no magic (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "aquatic": [
+   "no",
+   "No water powers in any depiction (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "fire": [
+   "no",
+   "He fights with blades and arrows, not fire (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "ice": [
+   "no",
+   "No cold powers in any depiction (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "electric": [
+   "no",
+   "He uses no electric weapons (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "tech": [
+   "no",
+   "He relies on blades, bow and shuriken, not armor or gadgets."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot, never by teleporting (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "healing": [
+   "no",
+   "An ordinary human who heals slowly (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "giants": [
+   "no",
+   "A man of ordinary human size (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ],
+  "women": [
+   "no",
+   "Storm Shadow is a man, Thomas Arashikage (Wikipedia: Storm Shadow)."
+  ],
+  "red": [
+   "no",
+   "He wears an all-white uniform and mask (Wikipedia: Storm Shadow)."
+  ],
+  "kids": [
+   "no",
+   "An adult ninja; his childhood rivalry is a flashback only (Storm Shadow, G.I. Joe: The Rise of Cobra (2009))."
+  ]
+ },
+ "anime:Doraemon": {
+  "magic": [
+   "no",
+   "His wonders are 22nd-century science gadgets from his pocket, not magic or spells."
+  ],
+  "psychic": [
+   "no",
+   "His gadgets do the work; he has no telepathy or telekinesis of his own."
+  ],
+  "aquatic": [
+   "no",
+   "A robot cat who needs a gadget to breathe or move freely under water."
+  ],
+  "fire": [
+   "no",
+   "His kit is gadgets from the future, and he produces no fire of his own."
+  ],
+  "ice": [
+   "no",
+   "His kit is gadgets from the future, and he has no freezing power of his own."
+  ],
+  "electric": [
+   "no",
+   "A robot, but he fires no electricity or lightning in his stories."
+  ],
+  "stealth": [
+   "no",
+   "He is a bright blue robot cat who uses his gadgets openly in front of everyone."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability of his own; any cure comes from a gadget."
+  ],
+  "giants": [
+   "no",
+   "He is 129.3 cm tall, about the height of the children he looks after."
+  ],
+  "women": [
+   "no",
+   "Doraemon is referred to as he, Nobita's robot companion; Dorami is his sister."
+  ],
+  "red": [
+   "no",
+   "He is blue and white with a red nose and red collar as small accents on the blue."
+  ],
+  "kids": [
+   "no",
+   "A robot built in the 22nd century to look after Nobita, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A robot built in a 22nd-century factory to care for Nobita, not a human being of any kind."
+  ]
+ },
+ "anime:Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "His final form is white with purple plates; nothing about his look is red."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Frieza|Black Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "The form turns his whole body black with purple plates, a black look rather than a red one."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Frieza|Golden Frieza": {
+  "magic": [
+   "no",
+   "His attacks are ki beams, Death Balls and telekinesis; nothing in his kit is spellcasting, and his revival used the Dragon Balls, not his own magic."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in the air and in space; he has no water powers and nothing lets him swim or breathe under water better than anyone else."
+  ],
+  "fire": [
+   "no",
+   "His Death Beams and Death Balls are ki energy drawn as purple and red light, not flame or burning attacks."
+  ],
+  "ice": [
+   "no",
+   "The cold-themed names of his family are a pun; his powers are ki, telekinesis and durability, with no freezing ability."
+  ],
+  "electric": [
+   "no",
+   "His beams are ki; he uses no lightning or electrical attack in any fight from Namek to the Granolah arc."
+  ],
+  "tech": [
+   "no",
+   "He relies on his own body and ki; scouters and ships belong to his army, and his cyborg rebuild is a separate, short-lived state."
+  ],
+  "stealth": [
+   "no",
+   "A boastful emperor who attacks openly and announces himself, from Namek to his return to Earth with his army."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets by flying and by spaceship; he has no instant teleport of his own."
+  ],
+  "healing": [
+   "no",
+   "He needed a medical machine after Namek and asked Goku for energy; he has no power to regenerate or heal."
+  ],
+  "giants": [
+   "no",
+   "His final form is shorter than Goku; only his second form grows tall, and it is not cataloged."
+  ],
+  "women": [
+   "no",
+   "Frieza is referred to as he throughout Dragon Ball, the son of King Cold."
+  ],
+  "red": [
+   "no",
+   "The form turns his whole body gold with purple plates, a golden look rather than a red one."
+  ],
+  "kids": [
+   "no",
+   "He is the adult emperor of an interstellar empire in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "His look is an orange gi with a blue undershirt and belt and spiky black hair; red appears only on the Super Saiyan 4 form, which is cataloged apart."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Great Ape": {
+  "flight": [
+   "no",
+   "The Great Ape is a heavy ape that leaps and smashes on the ground; Goku never flies in this form, and his flight came years after his tail was gone."
+  ],
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "psychic": [
+   "no",
+   "The form has no self-control and recognizes no one, so it shows none of the mind-reading or ki-sensing Goku learned later."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "teleport": [
+   "no",
+   "Instant Transmission came years later on Yardrat, long after his tail was removed; the ape only leaps and stomps."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The Great Ape has brown fur and red eyes; the red eyes are a detail on a brown animal."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "Lightning sparks crackle in the Super Saiyan 2 aura as a visual effect; Goku throws ki waves in the form and never fires electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The form gives him golden hair and a golden aura over the same orange and blue gi."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan 4": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "kids": [
+   "no",
+   "He is still adult Goku inside Daima's child-sized body, and the Super Saiyan 4 body is drawn as a grown man."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Super Saiyan Blue": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "The form gives him blue hair and a blue aura; Blue Kaio-ken adds a red outline only for a burst."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku|Ultra Instinct": {
+  "magic": [
+   "no",
+   "His power is trained ki, life energy built through martial arts; the series treats it as martial technique, separate from the magic of Babidi or the Supreme Kai."
+  ],
+  "aquatic": [
+   "no",
+   "He is an air and land fighter whose techniques are ki waves and martial arts; none of them lets him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His Kamehameha and Spirit Bomb are blasts of ki energy, which the series draws as light and force rather than flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His listed techniques are ki waves, martial arts, Kaio-ken and teleportation, and none freezes or chills an opponent."
+  ],
+  "electric": [
+   "no",
+   "The sparks around later Super Saiyan grades are an aura effect of the form; base Goku throws ki, not lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with his own body, ki and the Power Pole staff; Capsule Corp machines belong to Bulma and he is shown as hopeless with them."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself and lets foes power up; his fights are open duels and tournament bouts, never sneak attacks or infiltration."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his own recovery is the Saiyan zenkai boost after he has been healed, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Adult Goku is drawn at ordinary human height beside Krillin and Vegeta; his giant Great Ape body is a separate catalog form."
+  ],
+  "women": [
+   "no",
+   "Goku is a man, the husband of Chi-Chi and father of Gohan and Goten in every depiction."
+  ],
+  "red": [
+   "no",
+   "Ultra Instinct turns his hair and eyes silver over the orange and blue gi."
+  ],
+  "kids": [
+   "no",
+   "The roster pick is adult Goku of Z and Super; Daima shrinks him for one adventure, but he is still a grown father of two in that story."
+  ],
+  "mortal": [
+   "no",
+   "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Hit": {
+  "magic": [
+   "no",
+   "His Time-Skip is a trained assassin's technique described as stopping time, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "He reads opponents through combat experience; nothing in his kit is telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on the tournament stage and in the city; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "His attacks are invisible punches and pressure-point strikes, never flame."
+  ],
+  "ice": [
+   "no",
+   "Time-Skip and Time Cage stop time or trap foes in a dimension; they freeze nothing with cold."
+  ],
+  "electric": [
+   "no",
+   "He uses no lightning; his strikes are physical and ki-backed."
+  ],
+  "tech": [
+   "no",
+   "He fights with his body and his time technique and uses no weapons or gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Time-Skip makes him seem to vanish because time stops for everyone else; he moves through that time rather than teleporting."
+  ],
+  "healing": [
+   "no",
+   "He recovers between fights but has no healing power of his own."
+  ],
+  "giants": [
+   "no",
+   "He is tall, but drawn at human scale beside Goku and Frieza."
+  ],
+  "women": [
+   "no",
+   "Hit is referred to as he throughout Dragon Ball Super, and is voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "He is purple-skinned with a long purple-brown coat and a hat, so purple leads his whole look."
+  ],
+  "kids": [
+   "no",
+   "An assassin with about a thousand years of experience, adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "An alien assassin who stops time, nothing like an ordinary human."
+  ]
+ },
+ "anime:Ichigo Kurosaki": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Orange hair and black Soul Reaper robes; nothing red defines his look."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu)": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Tensa Zangetsu dresses him in a long black coat with red trim on the inside, a black look overall."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō)": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "healing": [
+   "no",
+   "Orihime Inoue heals him; in his base Soul Reaper state he has no regeneration of his own."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "Long black hair, black robes and red chains around his arm; black dominates."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": {
+  "magic": [
+   "no",
+   "Ichigo cannot use Kidō, the Soul Reaper spellcasting; his power is spiritual pressure released through his sword."
+  ],
+  "psychic": [
+   "no",
+   "He speaks with Zangetsu inside his own soul, but he reads and controls no one else's mind."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in the air; no water ability is part of his kit."
+  ],
+  "fire": [
+   "no",
+   "Getsuga Tenshō is a crescent of spiritual energy fired from his sword, not fire or heat."
+  ],
+  "ice": [
+   "no",
+   "Ice belongs to Hitsugaya and Rukia; Ichigo's sword releases spiritual energy."
+  ],
+  "electric": [
+   "no",
+   "His attacks are sword slashes and spiritual energy waves, never lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A swordsman with a blade born from his own soul; he uses no machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "His overwhelming spiritual pressure announces him; he charges in openly."
+  ],
+  "teleport": [
+   "no",
+   "Flash Step is extreme speed that crosses ground very fast, not instant teleportation."
+  ],
+  "giants": [
+   "no",
+   "A teenager of ordinary height who stands no taller than his classmates."
+  ],
+  "women": [
+   "no",
+   "Ichigo is a teenage boy, the son of Isshin and brother of Karin and Yuzu."
+  ],
+  "red": [
+   "no",
+   "A white Hollow body with red markings on the mask; white is the defining look."
+  ],
+  "mortal": [
+   "no",
+   "A human with Soul Reaper, Hollow and Quincy powers, far from ordinary."
+  ]
+ },
+ "anime:Jinbe": {
+  "flight": [
+   "no",
+   "He swims and leaps but never flies; he travels by sea and on the Thousand Sunny."
+  ],
+  "magic": [
+   "no",
+   "Fish-Man Karate is a martial art; he has no spells or Devil Fruit."
+  ],
+  "psychic": [
+   "no",
+   "Observation Haki lets him sense presences, but he reads and controls no minds."
+  ],
+  "fire": [
+   "no",
+   "He fights with water currents and karate shock waves and never uses flame."
+  ],
+  "ice": [
+   "no",
+   "His Fish-Man Jujutsu moves currents of water and never freezes them into ice."
+  ],
+  "electric": [
+   "no",
+   "His karate and jujutsu use water and shock waves, with no lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "A martial artist who fights bare-handed, with no machines or gadgets in his fights."
+  ],
+  "stealth": [
+   "no",
+   "A huge, honourable warrior who fights openly at Marineford and Wano."
+  ],
+  "teleport": [
+   "no",
+   "He moves by swimming and running and has no teleport or instant movement."
+  ],
+  "healing": [
+   "no",
+   "He donated his blood to save Luffy after Marineford, but he has no healing power of his own."
+  ],
+  "women": [
+   "no",
+   "Jinbe is a man, the former captain of the Sun Pirates and now helmsman of the Straw Hat Pirates."
+  ],
+  "red": [
+   "no",
+   "Blue skin in a kimono that changes outfit; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "An adult former Warlord of the Sea, 46 years old during the Wano arc."
+  ],
+  "mortal": [
+   "no",
+   "A Fish-Man with superhuman strength and Haki, not an ordinary human."
+  ]
+ },
+ "anime:Koro-sensei": {
+  "magic": [
+   "no",
+   "His body comes from an antimatter science experiment, not magic."
+  ],
+  "psychic": [
+   "no",
+   "He reads his students through close observation and teaching, not telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "Water is his weakness: it makes his cells swell and slows him down."
+  ],
+  "fire": [
+   "no",
+   "He fights with tentacles and speed and has no flame or heat powers."
+  ],
+  "ice": [
+   "no",
+   "His kit is speed, tentacles and regeneration, with no freezing power."
+  ],
+  "electric": [
+   "no",
+   "His kit is speed, tentacles and regeneration, with no lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "His power is biological, from antimatter tentacle cells, not machinery."
+  ],
+  "stealth": [
+   "no",
+   "His disguises fool no one and he is loud and flamboyant in class."
+  ],
+  "teleport": [
+   "no",
+   "He moves so fast he leaves afterimages, but it is speed, not teleportation."
+  ],
+  "giants": [
+   "no",
+   "Tall beside his students, but around adult height for a teacher; he does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Koro-sensei is referred to as he, and was the male assassin known as the Reaper."
+  ],
+  "red": [
+   "no",
+   "His default face is bright yellow; he turns red only briefly when angry."
+  ],
+  "kids": [
+   "no",
+   "An adult teacher and former professional assassin, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A Mach 20 tentacled being who regenerates instantly, not an ordinary human."
+  ]
+ },
+ "anime:Piccolo": {
+  "aquatic": [
+   "no",
+   "A Namekian who needs only water to drink; he has no swimming or underwater fighting ability and fights on land and in the air."
+  ],
+  "fire": [
+   "no",
+   "His Special Beam Cannon and Hellzone Grenade are ki beams and spheres, not flames."
+  ],
+  "ice": [
+   "no",
+   "His powers are ki, regeneration, size change, telepathy and materialization; none freezes an opponent."
+  ],
+  "electric": [
+   "no",
+   "He throws ki beams and blasts and uses no lightning or electrical attack in any of his fights."
+  ],
+  "tech": [
+   "no",
+   "A Namekian warrior who fights with his own body and ki; he uses no machines or gadgets in battle."
+  ],
+  "stealth": [
+   "no",
+   "He watches from cliffs and fights openly; his feats are duels and team battles, not infiltration."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying; Instant Transmission belongs to Goku and the Kais, and Piccolo never uses it."
+  ],
+  "women": [
+   "no",
+   "Namekians reproduce asexually, but Piccolo is consistently referred to as he and voiced by men."
+  ],
+  "red": [
+   "no",
+   "He is a green Namekian with a white cape and turban over a purple gi, with no red in his design."
+  ],
+  "kids": [
+   "no",
+   "The roster Piccolo is the adult Z Fighter and Gohan's mentor, grown within a few years of his birth."
+  ],
+  "mortal": [
+   "no",
+   "A Namekian alien with ki, regeneration and giant form, nothing like an ordinary human."
+  ]
+ },
+ "anime:Piccolo|Orange Piccolo": {
+  "aquatic": [
+   "no",
+   "A Namekian who needs only water to drink; he has no swimming or underwater fighting ability and fights on land and in the air."
+  ],
+  "fire": [
+   "no",
+   "His Special Beam Cannon and Hellzone Grenade are ki beams and spheres, not flames."
+  ],
+  "ice": [
+   "no",
+   "His powers are ki, regeneration, size change, telepathy and materialization; none freezes an opponent."
+  ],
+  "electric": [
+   "no",
+   "He throws ki beams and blasts and uses no lightning or electrical attack in any of his fights."
+  ],
+  "tech": [
+   "no",
+   "A Namekian warrior who fights with his own body and ki; he uses no machines or gadgets in battle."
+  ],
+  "stealth": [
+   "no",
+   "He watches from cliffs and fights openly; his feats are duels and team battles, not infiltration."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying; Instant Transmission belongs to Goku and the Kais, and Piccolo never uses it."
+  ],
+  "women": [
+   "no",
+   "Namekians reproduce asexually, but Piccolo is consistently referred to as he and voiced by men."
+  ],
+  "red": [
+   "no",
+   "The form turns his green skin orange under the same purple gi."
+  ],
+  "kids": [
+   "no",
+   "The roster Piccolo is the adult Z Fighter and Gohan's mentor, grown within a few years of his birth."
+  ],
+  "mortal": [
+   "no",
+   "A Namekian alien with ki, regeneration and giant form, nothing like an ordinary human."
+  ]
+ },
+ "anime:Saitama": {
+  "flight": [
+   "no",
+   "He leaps rather than flies: he jumped from the Moon back to Earth in the Boros fight, and he cannot steer in the air."
+  ],
+  "magic": [
+   "no",
+   "His power comes from his training routine, push-ups, sit-ups, squats and running, with no spells or magic involved."
+  ],
+  "psychic": [
+   "no",
+   "He has no telepathy or telekinesis; every one of his fights is won with punches and kicks."
+  ],
+  "aquatic": [
+   "no",
+   "He fought the Deep Sea King on land in the rain; he has no water ability."
+  ],
+  "fire": [
+   "no",
+   "His attacks are punches and the shockwaves they create, and none of them produces flames."
+  ],
+  "ice": [
+   "no",
+   "He has no freezing power; his kit is strength, speed and durability."
+  ],
+  "electric": [
+   "no",
+   "He throws no electricity; his Serious Series moves are punches, a sneeze and a table flip."
+  ],
+  "tech": [
+   "no",
+   "He uses no gadgets or machines of his own; Genos is the cyborg of the pair, not Saitama."
+  ],
+  "stealth": [
+   "no",
+   "He fights openly and is regularly overlooked rather than hidden; he has no stealth feats."
+  ],
+  "teleport": [
+   "no",
+   "His Zero Punch time travel against Garou is a copied cosmic technique used once; he moves by running and leaping."
+  ],
+  "healing": [
+   "no",
+   "He is almost never hurt, but he has no power that heals himself or others."
+  ],
+  "giants": [
+   "no",
+   "An ordinary-sized man in a yellow suit beside his fellow heroes."
+  ],
+  "women": [
+   "no",
+   "Saitama is a man in every depiction, drawn as a bald young man in a yellow suit."
+  ],
+  "red": [
+   "no",
+   "His look is a yellow suit with a white cape and red gloves; the gloves and boots are accents on yellow."
+  ],
+  "kids": [
+   "no",
+   "He is a 25-year-old adult hero who lives alone in an apartment in City Z."
+  ],
+  "mortal": [
+   "no",
+   "His strength exceeds any normal human; he punches through planets' skies."
+  ]
+ },
+ "anime:Satoru Gojo": {
+  "psychic": [
+   "no",
+   "His Six Eyes perceive cursed energy in detail but read no minds, and Unlimited Void floods the senses rather than controlling thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "He fights in cities and inside his domain; he has no water power."
+  ],
+  "fire": [
+   "no",
+   "Red and Purple are repulsion and erasure techniques, not flames."
+  ],
+  "ice": [
+   "no",
+   "Infinity slows things to a stop through space, not cold; nothing he does freezes."
+  ],
+  "electric": [
+   "no",
+   "His techniques are attraction, repulsion and erasure of space; none is lightning."
+  ],
+  "tech": [
+   "no",
+   "He fights with cursed energy and his own body alone and carries no devices or weapons."
+  ],
+  "stealth": [
+   "no",
+   "A famous, flamboyant sorcerer who walks into fights openly; even his blindfold is to rest his Six Eyes."
+  ],
+  "giants": [
+   "no",
+   "A tall man at about 190 cm, but drawn at human scale beside his students."
+  ],
+  "women": [
+   "no",
+   "Gojo is a man, the teacher of Yuji Itadori, Megumi Fushiguro and Nobara Kugisaki."
+  ],
+  "red": [
+   "no",
+   "White hair, black uniform and blindfold; Red is the name of a technique, not his look."
+  ],
+  "kids": [
+   "no",
+   "He is a 28-year-old teacher at Tokyo Jujutsu High in the main story, an adult throughout."
+  ],
+  "mortal": [
+   "no",
+   "The strongest sorcerer of his era with Limitless and the Six Eyes, nothing like an ordinary human."
+  ]
+ },
+ "anime:Shenron": {
+  "psychic": [
+   "no",
+   "He grants wishes spoken to him; he reads no minds and controls none."
+  ],
+  "aquatic": [
+   "no",
+   "He appears in the sky over the Dragon Balls, never in water."
+  ],
+  "fire": [
+   "no",
+   "He breathes no fire and makes no flames; his only acts are wishes."
+  ],
+  "ice": [
+   "no",
+   "He has no cold or freezing ability; his acts are wishes and resurrections."
+  ],
+  "electric": [
+   "no",
+   "The sky darkens when he appears, but he throws no lightning."
+  ],
+  "tech": [
+   "no",
+   "A magical dragon, not a machine; the Dragon Balls are magic stones."
+  ],
+  "stealth": [
+   "no",
+   "A sky-filling dragon who appears with darkness and thunder, the opposite of hidden."
+  ],
+  "teleport": [
+   "no",
+   "He brings people back to life rather than moving them; the wishes that moved fighters between worlds were Porunga's on Namek."
+  ],
+  "women": [
+   "no",
+   "Shenron is referred to as he and speaks in a deep male voice."
+  ],
+  "red": [
+   "no",
+   "He is green with red eyes; the eyes are a detail on a green dragon."
+  ],
+  "kids": [
+   "no",
+   "An ancient magical dragon created by Kami long before the story begins, not a child in any sense."
+  ],
+  "mortal": [
+   "no",
+   "A magical wish-granting dragon who only exists while summoned, not a human being at all."
+  ]
+ },
+ "anime:Tobi (Obito Uchiha)": {
+  "flight": [
+   "no",
+   "He moves through Kamui and on foot; he flies only as the Ten-Tails jinchūriki, which is a separate catalog form."
+  ],
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, not spellcasting."
+  ],
+  "aquatic": [
+   "no",
+   "Water Release belongs to others; Obito fights on land and through Kamui."
+  ],
+  "ice": [
+   "no",
+   "His nature transformations are fire and wood, neither of them ice."
+  ],
+  "electric": [
+   "no",
+   "Kakashi's lightning is not his; Obito uses fire, wood and space-time ninjutsu."
+  ],
+  "tech": [
+   "no",
+   "A ninja who uses chakra, a gunbai fan and chains, not machines."
+  ],
+  "healing": [
+   "no",
+   "Hashirama's cells kept him alive after the rock fall, but he has no technique that heals himself in battle."
+  ],
+  "giants": [
+   "no",
+   "An adult man of ordinary height, drawn at the same scale as Kakashi and Minato."
+  ],
+  "women": [
+   "no",
+   "Obito Uchiha is a man, Kakashi Hatake's former teammate on Team Minato and later the masked Tobi."
+  ],
+  "red": [
+   "no",
+   "An orange spiral mask and a black Akatsuki cloak with red clouds; orange and black lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Tobi is the adult masked man of Akatsuki, not child Obito of Kakashi Gaiden."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
+ "anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito": {
+  "magic": [
+   "no",
+   "His powers are ninjutsu and dōjutsu built from chakra, which the series presents as ninja technique, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "In this form he fights directly with tailed-beast power and controls no one's mind."
+  ],
+  "aquatic": [
+   "no",
+   "Water Release belongs to others; Obito fights on land and through Kamui."
+  ],
+  "fire": [
+   "no",
+   "The form fights with Truth-Seeking Balls and Six Paths power, not fire techniques."
+  ],
+  "ice": [
+   "no",
+   "His nature transformations are fire and wood, neither of them ice."
+  ],
+  "electric": [
+   "no",
+   "Kakashi's lightning is not his; Obito uses fire, wood and space-time ninjutsu."
+  ],
+  "tech": [
+   "no",
+   "A ninja who uses chakra, a gunbai fan and chains, not machines."
+  ],
+  "stealth": [
+   "no",
+   "As the jinchūriki he fights in plain sight of the whole allied army, without the mask or hiding."
+  ],
+  "teleport": [
+   "no",
+   "In this form he fights with Truth-Seeking Balls and flight on the open battlefield rather than warping through Kamui."
+  ],
+  "healing": [
+   "no",
+   "Hashirama's cells kept him alive after the rock fall, but he has no technique that heals himself in battle."
+  ],
+  "giants": [
+   "no",
+   "An adult man of ordinary height, drawn at the same scale as Kakashi and Minato."
+  ],
+  "women": [
+   "no",
+   "Obito Uchiha is a man, Kakashi Hatake's former teammate on Team Minato and later the masked Tobi."
+  ],
+  "red": [
+   "no",
+   "A white body with black markings and red Sharingan eye; white leads the look."
+  ],
+  "kids": [
+   "no",
+   "The roster Tobi is the adult masked man of Akatsuki, not child Obito of Kakashi Gaiden."
+  ],
+  "mortal": [
+   "no",
+   "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
+ "dc:Kilowog": {
+  "magic": [
+   "no",
+   "The featured offense is based on will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is green lantern construct barrage; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "His ring projects will-shaped visible light such as constructs and shields. The power source and charge do not turn them into electrical attacks."
+  ],
+  "stealth": [
+   "no",
+   "Kilowog openly uses visible green constructs against Hal. Light refraction in the generic ring manual is an equipment capability without a Kilowog-specific stealth feat."
+  ],
+  "teleport": [
+   "no",
+   "Will-shaped hard-light offense and shields driven by a corps ring and backed by bolovaxian strength is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is ring force fields. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Green-and-black Corps uniform over a pinkish Bolovaxian body. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Bolovaxian, 8 ft 3 in, with innate strength and stamina. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "dc:Kilowog|Dark Lantern": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dark lantern’s revenge, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dark lantern’s revenge. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dark lantern’s revenge. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is dark lantern’s revenge; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dark lantern’s revenge. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature dark lantern’s revenge works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is dark lantern’s revenge. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through dark lantern’s revenge. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Dark lantern’s revenge is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is supernatural revenant form raised by the brotherhood. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Dark spectral Lantern presentation with the living Green Lantern uniform displaced. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "games:Akuma": {
   "flight": [
    "unresolved",
@@ -1541,6 +3615,140 @@ const notes={
    "Same fact as her magic ruling: the origin of the Energy Rings in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
   ]
  },
+ "games:Spawn": {
+  "aquatic": [
+   "no",
+   "He is a street-level Hellspawn of New York alleys; no comic or game gives him underwater breathing or water powers."
+  ],
+  "ice": [
+   "no",
+   "His attacks are necroplasm, hellfire, chains and guns; none of them freezes a foe in the comics or games."
+  ],
+  "electric": [
+   "no",
+   "He projects necroplasm and hellfire, never electricity or lightning, in any comic or game."
+  ],
+  "tech": [
+   "no",
+   "His powers come from Hell and a living symbiote suit; guns are plain weapons, not a tech power or armor."
+  ],
+  "giants": [
+   "no",
+   "He is a heavy man-sized figure of over 400 pounds, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Spawn is Al Simmons, a man, referred to as he throughout the comics and Mortal Kombat 11."
+  ],
+  "kids": [
+   "no",
+   "He is an adult, a former Marine lieutenant colonel and CIA assassin when he died."
+  ],
+  "mortal": [
+   "no",
+   "He is an undead soldier of Hell who returned five years after his death and survives wounds no ordinary human could."
+  ]
+ },
+ "games:Spawn|Angel Form (Armageddon)": {
+  "aquatic": [
+   "no",
+   "He is a street-level Hellspawn of New York alleys; no comic or game gives him underwater breathing or water powers."
+  ],
+  "ice": [
+   "no",
+   "His attacks are necroplasm, hellfire, chains and guns; none of them freezes a foe in the comics or games."
+  ],
+  "electric": [
+   "no",
+   "He projects necroplasm and hellfire, never electricity or lightning, in any comic or game."
+  ],
+  "tech": [
+   "no",
+   "His powers come from Hell and a living symbiote suit; guns are plain weapons, not a tech power or armor."
+  ],
+  "stealth": [
+   "no",
+   "In the Angel Form he wages open war on the armies of Heaven and Hell at world scale; his cloak is gone and he never hides or strikes unseen."
+  ],
+  "giants": [
+   "no",
+   "He is a heavy man-sized figure of over 400 pounds, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Spawn is Al Simmons, a man, referred to as he throughout the comics and Mortal Kombat 11."
+  ],
+  "red": [
+   "no",
+   "The Angel Form replaces his red cape and chains with shining white wings, so red no longer marks his look (Spawn Wiki: Spawn)."
+  ],
+  "kids": [
+   "no",
+   "He is an adult, a former Marine lieutenant colonel and CIA assassin when he died."
+  ],
+  "mortal": [
+   "no",
+   "He is an undead soldier of Hell who returned five years after his death and survives wounds no ordinary human could."
+  ]
+ },
+ "games:Wario": {
+  "magic": [
+   "no",
+   "His powers are brute strength, garlic and item pots; he casts no spells of his own."
+  ],
+  "psychic": [
+   "no",
+   "A brawler with no mind powers in any game; he solves everything with his shoulder."
+  ],
+  "aquatic": [
+   "no",
+   "He swims in Wario Land stages but has no water powers or underwater breathing of his own."
+  ],
+  "ice": [
+   "no",
+   "Ice Wario in Wario Land II is a hazard that freezes him, not a power he wields."
+  ],
+  "electric": [
+   "no",
+   "Electric Wario is a hazard state that zaps him, not an attack he controls."
+  ],
+  "tech": [
+   "no",
+   "He rides a motorcycle in Smash, but builds and wields no gadgets or armor in his fights."
+  ],
+  "stealth": [
+   "no",
+   "A loud, greedy brawler who barges in rather than hides (Wario, Wario Land series (1994-2008))."
+  ],
+  "teleport": [
+   "no",
+   "He dashes, bounces and flies with pots, but never teleports."
+  ],
+  "healing": [
+   "no",
+   "Garlic restores his strength between fights; he does not regenerate in battle."
+  ],
+  "giants": [
+   "no",
+   "A stocky man the size of Mario, broader but not giant (Wario, Wario Land series (1994-2008))."
+  ],
+  "women": [
+   "no",
+   "Wario is a man, Mario's male rival, referred to as he throughout (Wikipedia: Wario)."
+  ],
+  "red": [
+   "no",
+   "He wears yellow and purple with a yellow cap; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "An adult treasure hunter and business owner in WarioWare (Wario, Wario Land series (1994-2008))."
+  ],
+  "mortal": [
+   "no",
+   "In Wario Land II and 3 he cannot be killed and survives being burned, frozen, flattened and turned into a zombie, beyond any ordinary human."
+  ]
+ },
  "games:Zangief": {
   "flight": [
    "no",
@@ -1699,6 +3907,234 @@ const notes={
    "Bonded to a Spirit of Vengeance Black Panther has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
+ "mcu:Blade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through dhampir senses and recovery, close-range blade skill, firearms and the bionic hand, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The Daywalker’s recuperation and senses come from dhampir physiology. Invoking the Darkhold creates the separately rated Switchblade transformation."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is daywalker katana; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on dhampir senses and recovery, close-range blade skill, firearms and the bionic hand. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature daywalker katana works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "teleport": [
+   "no",
+   "Dhampir senses and recovery, close-range blade skill, firearms and the bionic hand is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A hunter in primarily dark tactical clothing with tinted eyewear. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Blade Knight": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through sword and crescent weapons backed by khonshu’s avatar mantle, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on sword and crescent weapons backed by khonshu’s avatar mantle. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with sword and crescent weapons backed by khonshu’s avatar mantle. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is khonshu’s crescent blade; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on sword and crescent weapons backed by khonshu’s avatar mantle. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature khonshu’s crescent blade works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is sword and crescent weapons backed by khonshu’s avatar mantle. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through sword and crescent weapons backed by khonshu’s avatar mantle. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Sword and crescent weapons backed by khonshu’s avatar mantle is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "White Moon Knight mantle and mask with crescent insignia. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Switchblade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through darkhold-enabled absorption and physical attacks against the supernatural, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on darkhold-enabled absorption and physical attacks against the supernatural. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with darkhold-enabled absorption and physical attacks against the supernatural. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is darkhold power harvest; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on darkhold-enabled absorption and physical attacks against the supernatural. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature darkhold power harvest works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is darkhold-enabled absorption and physical attacks against the supernatural. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through darkhold-enabled absorption and physical attacks against the supernatural. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Darkhold-enabled absorption and physical attacks against the supernatural is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A supernatural hunter transformed by the Darkhold instead of the modern red-jacket or tactical look. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Blade|Varnae-Possessed Blade": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive, with the action staying at ground or sword range."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is first vampire’s ritual assault; the source identifies the delivery as magic rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature first vampire’s ritual assault works through magic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through vampiric sorcery, a ritual with the living darkhold, and the bloodcoven offensive. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "The Darkforce incursions are opened through Blackout, Cloak and other Darkforce users. Varnae uses those conduits and a temple ritual."
+  ],
+  "giants": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A black-clad Daywalker vessel visibly transformed by the First Vampire. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male living dhampir with enhanced physiology at human scale. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "mcu:Captain Marvel|Damnation Ghost Rider": {
   "magic": [
    "no",
@@ -1741,6 +4177,242 @@ const notes={
    "Bonded to a Spirit of Vengeance Captain Marvel has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
   ]
  },
+ "mcu:Carnage": {
+  "flight": [
+   "no",
+   "Carnage web-swings and climbs; he moves by tendrils and webbing, keeping to walls and rooftops rather than the air."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land and rooftop killer; his symbiote kit is blades, tendrils and webbing for street fights, not underwater combat."
+  ],
+  "fire": [
+   "no",
+   "Fire is one of the things that breaks his bond; he cuts and slashes with symbiote blades and throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His weapons are blades and tendrils grown from the symbiote, and none of them freezes or chills a target."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers and shapeshifting; it produces no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "He grows every weapon from the symbiote itself and scorns gadgets and machines."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging, climbing and running; he crosses distance only on foot or by webs."
+  ],
+  "giants": [
+   "no",
+   "Carnage stays at a lean man's height, well below the eight-foot giants line, even at his most monstrous."
+  ],
+  "women": [
+   "no",
+   "Cletus Kasady is a man in every comic since The Amazing Spider-Man #361 (1992)."
+  ],
+  "kids": [
+   "no",
+   "Kasady is an adult serial killer serving life sentences when he bonds with the symbiote."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he is superhumanly strong and heals from wounds that would kill a human."
+  ]
+ },
+ "mcu:Colossus": {
+  "flight": [
+   "no",
+   "A heavy steel bruiser who runs and leaps; he is carried or thrown by teammates rather than flying."
+  ],
+  "magic": [
+   "no",
+   "His steel form is a mutant power; his time as Cyttorak's Juggernaut was a temporary avatar role, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "His mutation changes his body into steel; he reads and controls no minds."
+  ],
+  "aquatic": [
+   "no",
+   "He needs no air while armored, but he is a land fighter with no swimming or underwater combat skill of note."
+  ],
+  "fire": [
+   "no",
+   "Heat is a danger to him when followed by rapid cooling; he throws no flame of his own."
+  ],
+  "ice": [
+   "no",
+   "Freezing after extreme heat is one of his weaknesses, and he generates no cold of his own."
+  ],
+  "electric": [
+   "no",
+   "His steel body resists electricity, which is protection rather than a power to generate it."
+  ],
+  "tech": [
+   "no",
+   "He fights bare-handed with his steel body and relies on no gadgets or armor suits."
+  ],
+  "stealth": [
+   "no",
+   "A gleaming steel giant who charges into battle in full view of the enemy."
+  ],
+  "teleport": [
+   "no",
+   "He crosses distance by running or by being thrown by Wolverine and his teammates."
+  ],
+  "healing": [
+   "no",
+   "His steel form resists harm, but injuries such as the forearms the Hulk broke must heal like a man's."
+  ],
+  "giants": [
+   "no",
+   "In steel form he is 7 ft 7 in, just under the eight-foot giants line, and he cannot grow larger."
+  ],
+  "women": [
+   "no",
+   "Piotr Rasputin is a man, Illyana's older brother, in every depiction."
+  ],
+  "red": [
+   "no",
+   "His look is the silver of organic steel; his classic suit is red and yellow, but the steel skin dominates the figure."
+  ],
+  "kids": [
+   "no",
+   "He is an adult X-Man in the comics and in Deadpool & Wolverine, though young when he first joined."
+  ],
+  "mortal": [
+   "no",
+   "A mutant whose steel body shrugs off bullets and falls, beyond ordinary human limits."
+  ]
+ },
+ "mcu:Corvus Glaive": {
+  "flight": [
+   "no",
+   "He runs and leaps; Marvel.com says he keeps up with fast-flying heroes, but he never flies himself."
+  ],
+  "magic": [
+   "no",
+   "His glaive is a weapon of power, but he casts no spells and studies no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He reads and controls no minds; his edge is superhuman senses, speed and glaive skill."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and aboard ships; nothing has him breathe or fight under water."
+  ],
+  "fire": [
+   "no",
+   "His attacks are cuts and thrusts of the glaive; he throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His glaive cuts and blocks energy; nothing in his kit freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "His glaive absorbs energy attacks but projects no electricity."
+  ],
+  "tech": [
+   "no",
+   "He fights with a single glaive and his own body, never with gadgets, armor tech or machines."
+  ],
+  "teleport": [
+   "no",
+   "His ship's beam carried him from Edinburgh; he has no teleport power of his own."
+  ],
+  "giants": [
+   "no",
+   "He is a lean, man-sized alien, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Corvus Glaive is male, Proxima Midnight's husband in both the comics and the films."
+  ],
+  "red": [
+   "no",
+   "He is a gray-skinned alien in black and dark armor; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown general and husband who leads the Black Order, an adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "He has superhuman strength, speed, stamina and durability, and his glaive makes him immortal (Wikipedia: Corvus Glaive)."
+  ]
+ },
+ "mcu:Cull Obsidian": {
+  "flight": [
+   "no",
+   "He runs and swings his hammer; nothing lifts him off the ground."
+  ],
+  "magic": [
+   "no",
+   "He wins with raw strength, a dense body and a chain hammer; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He reads and controls no minds; he is the Black Order's blunt instrument of strength."
+  ],
+  "aquatic": [
+   "no",
+   "He guarded the Atlantean colony of the Peak, but never fights or breathes under water himself."
+  ],
+  "fire": [
+   "no",
+   "His attacks are hammer blows and blades; he throws no flame."
+  ],
+  "ice": [
+   "no",
+   "His hammer, blades and fists strike by force; nothing in his kit freezes or chills."
+  ],
+  "electric": [
+   "no",
+   "His hammer can deflect energy but he projects no electricity."
+  ],
+  "tech": [
+   "no",
+   "The bladed prosthetic replaces his lost hand as a weapon; it is a replacement limb, not a gadget arsenal, and he fights by strength."
+  ],
+  "stealth": [
+   "no",
+   "A hulking brute who charges openly into New York and Wakanda."
+  ],
+  "teleport": [
+   "no",
+   "Wong's portal moved him against his will; he has no teleport power of his own."
+  ],
+  "healing": [
+   "no",
+   "His defense is dense skin, not regeneration; he lost his hand for good to the portal."
+  ],
+  "giants": [
+   "no",
+   "Comic Vine gives Black Dwarf as 6 ft 6 in and 2,645 lb: huge and heavy, but under the eight-foot giants line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "Cull Obsidian is male, as Black Dwarf in the comics and as Cull in Infinity War."
+  ],
+  "red": [
+   "no",
+   "He is a gray, stone-skinned alien in dark armor; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown warrior who led Thanos's army into Wakanda, an adult in every depiction."
+  ],
+  "mortal": [
+   "no",
+   "His strength matches the Hulk's and his skin is unbreakable, far beyond human (MCU Wiki; Marvel.com: Black Dwarf)."
+  ]
+ },
  "mcu:Doctor Strange|Damnation Ghost Rider": {
   "aquatic": [
    "no",
@@ -1777,6 +4449,56 @@ const notes={
   "mortal": [
    "no",
    "Bonded to a Spirit of Vengeance Doctor Strange has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Ebony Maw": {
+  "magic": [
+   "no",
+   "His powers are telekinesis and persuasion, not sorcery; he forced Doctor Strange to cast the summoning rather than casting it himself."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land and starship schemer; nothing in the films or comics has him breathe or fight under water."
+  ],
+  "ice": [
+   "no",
+   "His attacks are telekinesis, persuasion and, in the comics, fire; none of them freezes a foe."
+  ],
+  "electric": [
+   "no",
+   "He moves matter and minds; he projects no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "He fights with his mind, not gadgets; flying the Q-Ship is piloting, not a tech power."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself with speeches; Marvel.com calls him the Children's most vocal member, and he never strikes unseen."
+  ],
+  "healing": [
+   "no",
+   "He has no healing factor; Iron Man's hull breach killed him outright in Infinity War."
+  ],
+  "giants": [
+   "no",
+   "He is a slight, man-sized alien, far below the eight-foot giants line."
+  ],
+  "women": [
+   "no",
+   "Ebony Maw is male, referred to as he throughout Infinity War, Endgame and the Infinity comics."
+  ],
+  "red": [
+   "no",
+   "He is a pale gray alien in black robes; red plays no part in his look."
+  ],
+  "kids": [
+   "no",
+   "He is a grown herald who served Thanos long before Earth, an adult in every film and comic."
+  ],
+  "mortal": [
+   "no",
+   "Telekinesis, levitation and mind control put him far beyond an ordinary human."
   ]
  },
  "mcu:Eson the Searcher": {
@@ -2109,6 +4831,118 @@ const notes={
    "A zombie bonded to a Spirit of Vengeance who survives decapitation is the opposite of an ordinary human."
   ]
  },
+ "mcu:Gladiator (Marvel)": {
+  "magic": [
+   "no",
+   "The featured offense is based on confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "His hot ocular attack is a focused beam from Strontian vision, with no separately wielded flame in his Powers profile."
+  ],
+  "electric": [
+   "no",
+   "The signature strontian heat vision works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is confidence-sensitive strontian force, flight, focused heat vision and freezing breath. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through confidence-sensitive strontian force, flight, focused heat vision and freezing breath. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Confidence-sensitive strontian force, flight, focused heat vision and freezing breath is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is extreme strontian durability. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Gladiator (Marvel)|Captain Universe Gladiator": {
+  "magic": [
+   "no",
+   "The featured offense is based on temporary uni-power augmentation and high-speed interception. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on temporary uni-power augmentation and high-speed interception. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with temporary uni-power augmentation and high-speed interception. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is uni-power intercept; the source identifies the delivery as cosmic rather than wielded flame."
+  ],
+  "electric": [
+   "no",
+   "The signature uni-power intercept works through cosmic damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is temporary uni-power augmentation and high-speed interception. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through temporary uni-power augmentation and high-speed interception. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Temporary uni-power augmentation and high-speed interception is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is strontian durability reinforced by the temporary uni-power. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "The brief Uni-Power form is identified by the cosmic Captain Universe treatment. Seeing Red is assigned to the normal red Imperial Guard design."
+  ],
+  "kids": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male Strontian who stands 6 ft 6 in and has extraordinarily dense musculature. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "mcu:Hargen the Measurer": {
   "flight": [
    "unresolved",
@@ -2375,6 +5209,86 @@ const notes={
    "The King in All is a primordial god holding both the God of Light's power and the living abyss, the opposite of an ordinary human."
   ]
  },
+ "mcu:Mephisto": {
+  "aquatic": [
+   "no",
+   "He is a demon of hellfire and sorcery whose battles take place in Hell and on land, never under the sea."
+  ],
+  "ice": [
+   "no",
+   "His elemental weapon is hellfire; cold and frost play no part in his arsenal of magic and illusion."
+  ],
+  "electric": [
+   "no",
+   "His attacks are hellfire, magic and illusion; lightning and electricity belong to other gods and demons."
+  ],
+  "tech": [
+   "no",
+   "He works through magic and soul contracts and has no use for machines or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "He works in the open through bargains and disguises rather than sneaking; his disguises are counted under shapeshifting."
+  ],
+  "women": [
+   "no",
+   "Mephisto takes a male form and is referred to as he throughout Marvel Comics."
+  ],
+  "kids": [
+   "no",
+   "An ancient demon lord, shown as an adult since his first appearance in 1968."
+  ],
+  "mortal": [
+   "no",
+   "An immortal demon who regenerates when destroyed, nothing like an ordinary human."
+  ]
+ },
+ "mcu:Miles Morales": {
+  "flight": [
+   "no",
+   "He web-swings and clings to walls; he travels the city by webs, not by flying or gliding."
+  ],
+  "magic": [
+   "no",
+   "His powers come from a genetically engineered spider bite, which is science rather than magic."
+  ],
+  "psychic": [
+   "no",
+   "His spider-sense warns him of danger, a reflex warning like Peter Parker's, which reads no other minds."
+  ],
+  "aquatic": [
+   "no",
+   "He is a city web-slinger whose kit offers no way to breathe or fight underwater."
+  ],
+  "fire": [
+   "no",
+   "His venom strike is bioelectric energy, and none of his powers produces flame or heat."
+  ],
+  "ice": [
+   "no",
+   "His powers are spider abilities, bioelectric venom and camouflage, none of which freezes anything."
+  ],
+  "teleport": [
+   "no",
+   "He swings and climbs across the city and has no power to vanish and reappear elsewhere."
+  ],
+  "healing": [
+   "no",
+   "He is tough and agile, but he recovers from injuries at a normal pace and relies on others for care."
+  ],
+  "giants": [
+   "no",
+   "Miles is a slim teenager of ordinary height, far below the eight-foot giants line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "Miles Morales is a teenage boy in every depiction, from Ultimate Fallout #4 (2011) to his Earth-616 series."
+  ],
+  "mortal": [
+   "no",
+   "His spider powers give him superhuman strength, agility and a venom strike, beyond any ordinary teen."
+  ]
+ },
  "mcu:Nezarr the Calculator": {
   "flight": [
    "unresolved",
@@ -2537,6 +5451,218 @@ const notes={
    "While the Spirit holds him he has its invulnerable body and hellfire, so the form is not an ordinary human even though base Coulson is."
   ]
  },
+ "mcu:Proxima Midnight": {
+  "flight": [
+   "no",
+   "She runs, leaps and throws her spear; she is beamed to her ship by its systems, but never flies under her own power."
+  ],
+  "magic": [
+   "no",
+   "Her spear is a forged weapon and her strength is physical; she casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds and controls none; she wins by combat training and her spear."
+  ],
+  "aquatic": [
+   "no",
+   "She threatened Atlantis from outside but never fights or breathes under water."
+  ],
+  "fire": [
+   "no",
+   "Her spear fires energy bursts, not flame, and its star form entangles foes in energy rather than burning them."
+  ],
+  "ice": [
+   "no",
+   "Nothing in her kit freezes or chills; her spear works by impact, energy and toxins."
+  ],
+  "electric": [
+   "no",
+   "The spear's bursts are energy blasts, never shown as lightning or electricity."
+  ],
+  "tech": [
+   "no",
+   "She fights with a single forged spear, not gadgets or machines."
+  ],
+  "stealth": [
+   "no",
+   "She attacks openly at the head of Thanos's forces in Edinburgh and Wakanda."
+  ],
+  "teleport": [
+   "no",
+   "Her ship's beam carried her away from Edinburgh; she has no teleport power of her own."
+  ],
+  "healing": [
+   "no",
+   "She has superhuman durability but no healing factor; she died to Hela and to the thresher."
+  ],
+  "giants": [
+   "no",
+   "She is about the height of a tall woman, far below the eight-foot giants line."
+  ],
+  "red": [
+   "no",
+   "She wears dark armor over gray-blue skin; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "She is a grown warrior married to Corvus Glaive, an adult in every film and comic depiction."
+  ],
+  "mortal": [
+   "no",
+   "The comics give her superhuman strength, speed, endurance and durability (Wikipedia: Proxima Midnight)."
+  ]
+ },
+ "mcu:Red Hulk": {
+  "flight": [
+   "no",
+   "He covers ground with Hulk-style leaps; his body is heavy and earthbound between jumps."
+  ],
+  "magic": [
+   "no",
+   "His power is gamma radiation and science; he casts no spells and uses no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "He keeps Ross's military intellect, which is tactical skill rather than telepathy or mind control."
+  ],
+  "aquatic": [
+   "no",
+   "He is a land brawler and soldier; his powers give him no way to breathe or fight under water."
+  ],
+  "ice": [
+   "no",
+   "He generates heat, the opposite of cold, and none of his powers freezes anything."
+  ],
+  "electric": [
+   "no",
+   "He absorbs radiation and energy but projects no electricity or lightning."
+  ],
+  "tech": [
+   "no",
+   "As Red Hulk he fights with his body; his military hardware stays with the human general."
+  ],
+  "stealth": [
+   "no",
+   "A towering red brute who smashes through Helicarriers and city streets in full view."
+  ],
+  "teleport": [
+   "no",
+   "He travels by running and leaping and has no way to cross space instantly."
+  ],
+  "giants": [
+   "no",
+   "He is Hulk-sized, about seven feet in the comics, under the eight-foot giants line, and he does not grow."
+  ],
+  "women": [
+   "no",
+   "Thaddeus Ross is a man, Betty Ross's father, in comics and film."
+  ],
+  "kids": [
+   "no",
+   "Ross is a veteran general, a grandfather-aged man when he becomes the Red Hulk."
+  ],
+  "mortal": [
+   "no",
+   "As Red Hulk he lifts about 100 tons and survives Hulk-level punishment, far beyond human limits."
+  ]
+ },
+ "mcu:Surtur": {
+  "psychic": [
+   "no",
+   "The featured act relies on living flame, arcane travel, physical might and the forged twilight sword. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with living flame, arcane travel, physical might and the forged twilight sword. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "ice": [
+   "no",
+   "Doctor Strange pits Ymir’s ice against Surtur’s flame, showing the ice half of the Spell of Fire and Ice comes from Ymir."
+  ],
+  "electric": [
+   "no",
+   "The signature twilight sword conflagration works through elemental damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is living flame, arcane travel, physical might and the forged twilight sword. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through living flame, arcane travel, physical might and the forged twilight sword. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "healing": [
+   "no",
+   "Surtur’s living flame is highly resistant to damage, while resurrection in the screen scene depends on Loki placing the crown into an external Eternal Flame."
+  ],
+  "women": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An ancient male Fire Giant whose ordinary depiction far exceeds the Giants threshold. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Surtur|Eternal Flame Surtur": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through ragnarok sword slam, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "Loki triggers the magical restoration from outside. The restored Surtur attacks with his flaming sword and gigantic physical reach."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ragnarok sword slam. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ragnarok sword slam. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ragnarok sword slam. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature ragnarok sword slam works through elemental damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is ragnarok sword slam. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ragnarok sword slam. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ragnarok sword slam is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is extreme durability against hela’s giant blades. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "women": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "The male fire demon restored to enormous size by Loki’s use of the Eternal Flame. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
  "mcu:Tefral the Surveyor": {
   "flight": [
    "unresolved",
@@ -2681,6 +5807,392 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Tiamut is not an ordinary mortal."
+  ]
+ },
+ "mcu:Venom": {
+  "flight": [
+   "no",
+   "Base Venom web-swings and crawls up walls; the draconic wings came only after contact with Knull, and his flight belongs to the King in Black form."
+  ],
+  "magic": [
+   "no",
+   "His powers come from an alien symbiote from Klyntar, a biological bond; he casts no spells and studies no sorcery."
+  ],
+  "psychic": [
+   "no",
+   "His only telepathic link is with his own symbiote; reading or controlling other minds came with the King in Black hive mind, cataloged as a form."
+  ],
+  "fire": [
+   "no",
+   "Fire and heat are among the symbiote's dangers; Venom fights with claws, tendrils and webbing, never with flame."
+  ],
+  "ice": [
+   "no",
+   "His arsenal is strength, tendrils, webbing and camouflage, and none of it freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers plus shapeshifting; it throws no lightning and channels no electricity."
+  ],
+  "tech": [
+   "no",
+   "Everything he uses is grown by the symbiote, including the organic webbing that replaces Spider-Man's web-shooters."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging and wall-crawling; he moves through space only by those physical means."
+  ],
+  "giants": [
+   "no",
+   "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale."
+  ],
+  "women": [
+   "no",
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
+  ],
+  "red": [
+   "no",
+   "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure."
+  ],
+  "kids": [
+   "no",
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human."
+  ]
+ },
+ "mcu:Venom|King in Black": {
+  "magic": [
+   "no",
+   "His powers come from an alien symbiote from Klyntar, a biological bond; he casts no spells and studies no sorcery."
+  ],
+  "fire": [
+   "no",
+   "Fire and heat are among the symbiote's dangers; Venom fights with claws, tendrils and webbing, never with flame."
+  ],
+  "ice": [
+   "no",
+   "His arsenal is strength, tendrils, webbing and camouflage, and none of it freezes or chills a foe."
+  ],
+  "electric": [
+   "no",
+   "The symbiote gives him Spider-Man's powers plus shapeshifting; it throws no lightning and channels no electricity."
+  ],
+  "tech": [
+   "no",
+   "Everything he uses is grown by the symbiote, including the organic webbing that replaces Spider-Man's web-shooters."
+  ],
+  "teleport": [
+   "no",
+   "He travels by web-swinging and wall-crawling; he moves through space only by those physical means."
+  ],
+  "giants": [
+   "no",
+   "Venom is a hulking figure but stays at a big man's size, short of the eight-foot giants line; he never grows to giant scale."
+  ],
+  "women": [
+   "no",
+   "Eddie Brock is a man in every depiction, from his 1988 debut through King in Black and after."
+  ],
+  "red": [
+   "no",
+   "Venom is black with a white spider emblem, white eyes and a red tongue; red is a small detail on a black figure."
+  ],
+  "kids": [
+   "no",
+   "Eddie is a grown reporter, an adult in every comic since his 1988 debut."
+  ],
+  "mortal": [
+   "no",
+   "Bonded to the symbiote he has superhuman strength and healing, far beyond an ordinary human."
+  ]
+ },
+ "mcu:Vulcan": {
+  "magic": [
+   "no",
+   "The featured offense is based on concussive energy, discharges of light, heat and electricity, shielding and absorption. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on concussive energy, discharges of light, heat and electricity, shielding and absorption. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with concussive energy, discharges of light, heat and electricity, shielding and absorption. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "Vulcan can produce intense heat and light as outputs of energy manipulation. The cited attack profile describes a thermal or concussive discharge without assigning a flame technique."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on concussive energy, discharges of light, heat and electricity, shielding and absorption. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is concussive energy, discharges of light, heat and electricity, shielding and absorption. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through concussive energy, discharges of light, heat and electricity, shielding and absorption. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Concussive energy, discharges of light, heat and electricity, shielding and absorption is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is energy absorption and redirection. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male, human-scale mutant with an Omega energy-manipulation mutation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Vulcan|Kid Vulcan": {
+  "magic": [
+   "no",
+   "The featured offense is based on trainee energy burst. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on trainee energy burst. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with trainee energy burst. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is trainee energy burst; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on trainee energy burst. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature trainee energy burst works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is trainee energy burst. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through trainee energy burst. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Trainee energy burst is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is energy absorption and redirection. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Early trainee uniform from Xavier’s improvised Krakoa team. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "mortal": [
+   "no",
+   "A male teenage mutant with young, human-scale physiology and developing energy output. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man": {
+  "magic": [
+   "no",
+   "The featured offense is based on ionic augmentation and super-strength with early jet-assisted flight. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ionic augmentation and super-strength with early jet-assisted flight. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ionic augmentation and super-strength with early jet-assisted flight. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ionic-powered haymaker; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ionic augmentation and super-strength with early jet-assisted flight. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The Zemo experiment and later embodiment run on Marvel’s ionic energy. His documented attack is an ionic-powered blow, with no distinct electrical discharge."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ionic augmentation and super-strength with early jet-assisted flight. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ionic augmentation and super-strength with early jet-assisted flight is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale ionic mutate with superhuman strength and durability. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man|Pure Ionic Wonder Man": {
+  "magic": [
+   "no",
+   "The featured offense is based on ionic energy discharge. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on ionic energy discharge. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with ionic energy discharge. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is ionic energy discharge; the source identifies the delivery as energy rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on ionic energy discharge. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature ionic energy discharge works through energy damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "Simon manifests and flies through direct control of his ionic energy. His earlier Stark flight harness is unnecessary in this form."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through ionic energy discharge. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Ionic energy discharge is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "giants": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "A glowing purple ionic-energy silhouette in place of Simon’s red outfit. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male appearing as a human-sized ionic-energy manifestation. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "mcu:Wonder Man|Zombie Wonder Man": {
+  "flight": [
+   "no",
+   "The movement depicted in the featured fight is delivered through undead ionic rush, with the action staying at ground or sword range."
+  ],
+  "magic": [
+   "no",
+   "The featured offense is based on undead ionic rush. Its mechanics originate in the fighter’s physiology or equipment outside a spellcasting tradition."
+  ],
+  "psychic": [
+   "no",
+   "The featured act relies on undead ionic rush. Its influence works through the target’s body or surroundings, outside thought-reading or mental control."
+  ],
+  "aquatic": [
+   "no",
+   "This portrayal fights with undead ionic rush. Its mobility and attack method are used in ordinary air, on land or in space, outside aquatic combat."
+  ],
+  "fire": [
+   "no",
+   "The attack in this depiction is undead ionic rush; the source identifies the delivery as melee rather than wielded flame."
+  ],
+  "ice": [
+   "no",
+   "Combat depends on undead ionic rush. The documented effects center on impact, energy or sorcery without a freezing action in the fight."
+  ],
+  "electric": [
+   "no",
+   "The signature undead ionic rush works through melee damage. This differs from a lightning strike or an electrical discharge."
+  ],
+  "tech": [
+   "no",
+   "The defining combat source is undead ionic rush. The visible weapon or effect is an ordinary tool, magic or physiology outside a powered-tech kit."
+  ],
+  "stealth": [
+   "no",
+   "The cited sequence depicts a direct confrontation through undead ionic rush. Its tactics use engagement at visible range, outside a concealment or infiltration feat."
+  ],
+  "teleport": [
+   "no",
+   "Undead ionic rush is the basis of the depicted fight. Position changes rely on approach and movement through the intervening space."
+  ],
+  "healing": [
+   "no",
+   "The featured defense is undead body that keeps moving despite trauma. It sustains or protects the fighter during the clash without an active repair feat in this portrayal."
+  ],
+  "giants": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The physical portrayal stays below the eight-foot Giants threshold."
+  ],
+  "women": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. This depiction identifies the fighter as male throughout the cited storyline."
+  ],
+  "red": [
+   "no",
+   "Decayed, pale-eyed zombie portraying Simon after the outbreak. The defining design in this depiction is outside the predominantly red or distinctly red criterion."
+  ],
+  "kids": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The roster portrayal is the adult phase of this character’s story."
+  ],
+  "mortal": [
+   "no",
+   "An adult male human-scale ionic mutate reanimated by the Marvel Zombies infection. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
   ]
  },
  "mcu:Ziran the Tester": {
@@ -3255,6 +6767,990 @@ const notes={
   "mortal": [
    "no",
    "He was immortal on Mortis and loses that only when the Father uses the Dagger; he also flies and wields lightning."
+  ]
+ },
+ "toons:Amethyst": {
+  "flight": [
+   "no",
+   "She leaps and spins but cannot fly (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "magic": [
+   "no",
+   "Her powers are Gem biology, not spells (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "She has no mind powers (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her whip, not gadgets (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "stealth": [
+   "no",
+   "A loud brawler who charges in (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "Warp pads move all Gems; she has no personal teleport (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "healing": [
+   "no",
+   "Gems regenerate their forms, but she shows no healing power for others."
+  ],
+  "giants": [
+   "no",
+   "The shortest of the Crystal Gems (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "red": [
+   "no",
+   "She is purple with lavender hair (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "kids": [
+   "no",
+   "Youngest of the Crystal Gems but over five thousand years old."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem who shapeshifts, not a human (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
+ },
+ "toons:Captain Planet": {
+  "magic": [
+   "no",
+   "He is born from the Planeteers' elemental rings given by Gaia; the series frames it as nature's power, not spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "The heart ring is about empathy; he shows no mind control (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "ice": [
+   "no",
+   "His elements are earth, fire, wind and water; ice is not one of them."
+  ],
+  "electric": [
+   "no",
+   "His powers are the five ring elements, not lightning (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "tech": [
+   "no",
+   "He relies on elemental powers, not machines (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "stealth": [
+   "no",
+   "A shining blue hero who arrives in a blaze (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "teleport": [
+   "no",
+   "He flies everywhere (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "healing": [
+   "no",
+   "He heals only by being cleaned of pollution, not by his own power."
+  ],
+  "giants": [
+   "no",
+   "About man-sized, though he can transform into elements (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "women": [
+   "no",
+   "Captain Planet is male (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "red": [
+   "no",
+   "His skin is blue, his hair green and his costume red-trimmed; blue dominates."
+  ],
+  "kids": [
+   "no",
+   "An adult hero (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ],
+  "mortal": [
+   "no",
+   "An elemental superhero created from the rings, not a human (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
+  ]
+ },
+ "toons:Dragon (Shrek)": {
+  "magic": [
+   "no",
+   "A natural dragon with no spells (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "psychic": [
+   "no",
+   "She shows no mind powers (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "aquatic": [
+   "no",
+   "A castle dragon with no water ability (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "ice": [
+   "no",
+   "Her breath is fire, not ice (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "electric": [
+   "no",
+   "She has no lightning (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "tech": [
+   "no",
+   "She uses no tools or machines (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "stealth": [
+   "no",
+   "A huge dragon impossible to miss (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "teleport": [
+   "no",
+   "She flies everywhere she goes (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "healing": [
+   "no",
+   "She shows no healing power (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "red": [
+   "no",
+   "Her scales are a pinkish red and the chart reads her as pink; the game files her under pink."
+  ],
+  "kids": [
+   "no",
+   "An adult dragon who marries and becomes a mother (Dragon (Shrek), Shrek films (2001-2010))."
+  ],
+  "mortal": [
+   "no",
+   "A huge fire-breathing dragon, not a human (Dragon (Shrek), Shrek films (2001-2010))."
+  ]
+ },
+ "toons:Flame Princess": {
+  "magic": [
+   "no",
+   "Her fire is her elemental nature, not spellcasting (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "psychic": [
+   "no",
+   "A fire elemental with no mind reading or telekinesis (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "Water douses her; she cannot fight underwater (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "ice": [
+   "no",
+   "Fire is her element and ice is her opposite; she never freezes anything."
+  ],
+  "electric": [
+   "no",
+   "Her power is flame and heat, not lightning or electricity (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her own fire and uses no gadgets (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "A blazing figure who lights up everything around her (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "She travels by flying on flames, never by teleporting (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "healing": [
+   "no",
+   "She shows no power to heal herself or others (Flame Princess, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "She can flare to a larger burning size in rage, but she is a teenager of ordinary height in daily life."
+  ],
+  "red": [
+   "no",
+   "Her signature look is orange and yellow flames; the chart and the series art read her as orange."
+  ],
+  "mortal": [
+   "no",
+   "A fire elemental made of living flame, not an ordinary human."
+  ]
+ },
+ "toons:Ice King": {
+  "psychic": [
+   "no",
+   "His crown gives ice magic, not mind reading (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "He lives in ice mountains and does not fight underwater (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "fire": [
+   "no",
+   "Ice is his element; he throws no fire (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "tech": [
+   "no",
+   "He uses magic and no gadgets (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself loudly and is easily seen (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "He travels by flying, never teleporting (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "healing": [
+   "no",
+   "He has no healing power (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "A tall old man, not giant-sized (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "women": [
+   "no",
+   "Simon Petrikov is a man (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "red": [
+   "no",
+   "He has blue skin, a white beard and a blue robe; a few red gems sit on his gold crown."
+  ],
+  "kids": [
+   "no",
+   "An elderly man, more than a thousand years old (Ice King, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "mortal": [
+   "no",
+   "The crown makes him an immortal ice wizard, not an ordinary human."
+  ]
+ },
+ "toons:Lapis Lazuli": {
+  "magic": [
+   "no",
+   "Her powers are Gem biology, not spells (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "She has no mind powers (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "Water is her element, the opposite of fire (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "Her hydrokinesis shapes liquid water; ice constructs are rare and not her signature power."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with water, not gadgets (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "stealth": [
+   "no",
+   "She fights openly with towering water (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "She flies; she does not teleport (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "healing": [
+   "no",
+   "She has no healing power (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "giants": [
+   "no",
+   "A Gem of ordinary Gem size; her water constructs can be huge but she is not."
+  ],
+  "red": [
+   "no",
+   "She is blue from skin to dress (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "kids": [
+   "no",
+   "A Gem thousands of years old (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem who controls water, not a human (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
+ },
+ "toons:Light Fury": {
+  "magic": [
+   "no",
+   "A natural dragon whose abilities are biology, not magic (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "psychic": [
+   "no",
+   "She communicates by body language with other dragons, not telepathy."
+  ],
+  "aquatic": [
+   "no",
+   "A sky dragon with no underwater ability (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "ice": [
+   "no",
+   "Her fire is plasma; she has no ice breath (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "electric": [
+   "no",
+   "Her blasts are plasma fire, not lightning (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "tech": [
+   "no",
+   "A wild animal that uses no tools (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "teleport": [
+   "no",
+   "She vanishes by cloaking, not by teleporting (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "healing": [
+   "no",
+   "She has no healing ability (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "giants": [
+   "no",
+   "About the size of Toothless, a horse-sized dragon (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "red": [
+   "no",
+   "She is white with blue-tinged eyes; red is absent (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "kids": [
+   "no",
+   "A fully grown dragon who becomes a mother (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ],
+  "mortal": [
+   "no",
+   "A fire-breathing dragon, not a human (Light Fury, How to Train Your Dragon: The Hidden World (2019) and Homecoming (2019))."
+  ]
+ },
+ "toons:Manny (Ice Age)": {
+  "flight": [
+   "no",
+   "A heavy mammoth who walks everywhere (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "magic": [
+   "no",
+   "A natural mammoth without magic (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "aquatic": [
+   "no",
+   "He swims across the sea in Continental Drift but cannot breathe underwater."
+  ],
+  "fire": [
+   "no",
+   "He has no fire power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "ice": [
+   "no",
+   "He lives in the ice age but has no power over ice (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "electric": [
+   "no",
+   "He has no electric power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "tech": [
+   "no",
+   "He uses no tools (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "stealth": [
+   "no",
+   "A huge mammoth who cannot hide (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "teleport": [
+   "no",
+   "He walks everywhere (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "healing": [
+   "no",
+   "He has no healing power (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "women": [
+   "no",
+   "Manny is male, Ellie's husband and Peaches's father (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "red": [
+   "no",
+   "He has brown fur (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "kids": [
+   "no",
+   "A grown mammoth and father (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ],
+  "mortal": [
+   "no",
+   "A talking mammoth, not a human (Manny (Ice Age), Ice Age films (2002-2016) and Buck Wild (2022))."
+  ]
+ },
+ "toons:Megamind": {
+  "flight": [
+   "no",
+   "He flies only in his hover car or with a jetpack; he has no flight of his own."
+  ],
+  "magic": [
+   "no",
+   "An alien scientist whose every trick is technology (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "psychic": [
+   "no",
+   "A brilliant mind, but he reads and controls no other minds (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "aquatic": [
+   "no",
+   "He has no way to breathe or fight underwater (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "fire": [
+   "no",
+   "His weapons dehydrate, zap and disguise; he throws no fire (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "ice": [
+   "no",
+   "None of his inventions freezes targets (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "electric": [
+   "no",
+   "His de-gun dehydrates rather than electrocutes, and he has no electric power of his own."
+  ],
+  "teleport": [
+   "no",
+   "He travels by hover car and jetpack, never by teleporting (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "giants": [
+   "no",
+   "A slim alien of about human height with a huge head (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "women": [
+   "no",
+   "Megamind is male, referred to as he throughout the films (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "red": [
+   "no",
+   "His skin is blue and his costume black; red is absent from his look."
+  ],
+  "kids": [
+   "no",
+   "An adult supervillain in his films (Megamind, Megamind (2010) and its sequels)."
+  ],
+  "mortal": [
+   "no",
+   "A blue-skinned alien, not a human (Megamind, Megamind (2010) and its sequels)."
+  ]
+ },
+ "toons:Pink Diamond": {
+  "flight": [
+   "no",
+   "She has no flight of her own; Rose Quartz rode Lion and ships."
+  ],
+  "magic": [
+   "no",
+   "Her powers are Gem biology rather than spellcasting (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "psychic": [
+   "no",
+   "Her scream and healing tears are physical Gem powers, not mind control."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She fights with her own powers and, as Rose, a sword and shield."
+  ],
+  "teleport": [
+   "no",
+   "Warp pads move all Gems; she has no personal teleport (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "red": [
+   "no",
+   "She is pink from hair to dress; the chart reads her as pink."
+  ],
+  "kids": [
+   "no",
+   "Youngest of the Diamonds, but thousands of years old (Pink Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem with healing and shapeshifting powers, not a human."
+  ]
+ },
+ "toons:Pinkie Pie": {
+  "flight": [
+   "no",
+   "An earth pony who bounces and bounds; she flies only by balloon or a borrowed spell, never on her own."
+  ],
+  "magic": [
+   "no",
+   "Earth ponies cast no spells; her impossible gags are cartoon physics, which the game handles as ToonForce."
+  ],
+  "psychic": [
+   "no",
+   "Her Pinkie Sense is a twitchy hunch about what is coming, not reading or controlling minds."
+  ],
+  "aquatic": [
+   "no",
+   "A land pony with no way to breathe or fight underwater (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "fire": [
+   "no",
+   "Her party cannon fires confetti and streamers, not flame (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "ice": [
+   "no",
+   "She has no cold powers; her tricks are party gags and bouncing."
+  ],
+  "electric": [
+   "no",
+   "None of her gags produces lightning or electricity (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "tech": [
+   "no",
+   "Her party cannon is a comedy prop that appears from nowhere, not a built gadget."
+  ],
+  "stealth": [
+   "no",
+   "She is loud, pink and constantly announcing herself (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "teleport": [
+   "no",
+   "Her popping up in impossible places is a running visual gag, which the game counts as ToonForce rather than a teleport power."
+  ],
+  "healing": [
+   "no",
+   "She shrugs off slapstick but has no healing power (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "red": [
+   "no",
+   "Her coat and curly mane are both pink, a lighter shade than red."
+  ],
+  "kids": [
+   "no",
+   "A young adult mare working at Sugarcube Corner (Pinkie Pie, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "mortal": [
+   "no",
+   "A talking cartoon pony who breaks physics at will, beyond an ordinary human."
+  ]
+ },
+ "toons:Princess Bubblegum": {
+  "flight": [
+   "no",
+   "She travels on foot or by vehicle; she has no flight of her own."
+  ],
+  "magic": [
+   "no",
+   "A scientist who distrusts magic and uses science (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds; her edge is scientific genius (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "aquatic": [
+   "no",
+   "She has no underwater ability (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "fire": [
+   "no",
+   "She has no fire power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "electric": [
+   "no",
+   "She has no electric power (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "stealth": [
+   "no",
+   "A monarch who leads openly (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "teleport": [
+   "no",
+   "She has no teleportation (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "giants": [
+   "no",
+   "A young woman of ordinary height (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "red": [
+   "no",
+   "She is pink from hair to dress (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ],
+  "kids": [
+   "no",
+   "Her normal form is an adult woman; a younger form appears only when she loses gum mass."
+  ],
+  "mortal": [
+   "no",
+   "An immortal candy being made of gum, not a human (Princess Bubblegum, Adventure Time (2010-2018), Distant Lands (2020-2021) and Fionna and Cake (2023-))."
+  ]
+ },
+ "toons:Rainbow Dash": {
+  "magic": [
+   "no",
+   "A pegasus athlete; her speed and weather work are physical skills, and she casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "She reads no minds and moves nothing with her thoughts; her talents are speed and flying."
+  ],
+  "aquatic": [
+   "no",
+   "A sky pony who flies and races; she has no way to breathe or fight underwater."
+  ],
+  "fire": [
+   "no",
+   "Her Sonic Rainboom is a rainbow shockwave of speed, not flame or heat."
+  ],
+  "ice": [
+   "no",
+   "Weather duty has her push snow clouds, but she creates no ice of her own as a weapon."
+  ],
+  "electric": [
+   "no",
+   "She bucks storm clouds into place for weather teams rather than throwing lightning herself."
+  ],
+  "tech": [
+   "no",
+   "She flies on her own wings and uses no gadgets or machines (Rainbow Dash, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "stealth": [
+   "no",
+   "A show-off who flies in loud and fast, the opposite of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "She crosses distance by flying very fast, never by vanishing and reappearing."
+  ],
+  "healing": [
+   "no",
+   "She recovers from crashes like any pony; she has no healing power."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size (Rainbow Dash, My Little Pony: Friendship Is Magic (2010-2019) and its films and IDW comics)."
+  ],
+  "red": [
+   "no",
+   "Her coat is sky blue with a rainbow mane; red is one stripe among six in her mane."
+  ],
+  "kids": [
+   "no",
+   "A young adult mare with a weather job who later joins the Wonderbolts."
+  ],
+  "mortal": [
+   "no",
+   "A flying pegasus who breaks the sound barrier, beyond any ordinary human."
+  ]
+ },
+ "toons:Shere Khan": {
+  "flight": [
+   "no",
+   "A tiger that runs and pounces, never flies (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "magic": [
+   "no",
+   "A natural tiger without magic (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "psychic": [
+   "no",
+   "He shows no mind powers; Kaa is the hypnotist (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "aquatic": [
+   "no",
+   "A land predator who hunts in the jungle (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "fire": [
+   "no",
+   "Fire is what he fears most, the thing that drives him off (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "ice": [
+   "no",
+   "He has no cold powers (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "electric": [
+   "no",
+   "He has no electric powers (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "tech": [
+   "no",
+   "A tiger that uses no tools; in TaleSpin he owns a company but does not fight with machines."
+  ],
+  "teleport": [
+   "no",
+   "He moves on foot (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "healing": [
+   "no",
+   "He has no healing ability (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "giants": [
+   "no",
+   "A large tiger, far below giant size (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "women": [
+   "no",
+   "Shere Khan is male (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "red": [
+   "no",
+   "He is orange with black stripes (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "kids": [
+   "no",
+   "A grown tiger (Shere Khan, Disney's The Jungle Book (1967) and its continuations)."
+  ],
+  "mortal": [
+   "no",
+   "A talking tiger, not a human; the challenge is for ordinary humans."
+  ]
+ },
+ "toons:The Iron Giant": {
+  "magic": [
+   "no",
+   "An alien machine whose powers are technology (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "psychic": [
+   "no",
+   "He has no mind powers (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "aquatic": [
+   "no",
+   "He falls into the sea once but has no underwater ability (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "fire": [
+   "no",
+   "His weapons are energy rays, not flame (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "ice": [
+   "no",
+   "He has no ice power (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "electric": [
+   "no",
+   "He absorbs a power station's shock but does not throw electricity."
+  ],
+  "stealth": [
+   "no",
+   "A 50-foot robot that cannot hide (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "teleport": [
+   "no",
+   "He flies; he does not teleport (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "women": [
+   "no",
+   "The Giant is referred to as he (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "red": [
+   "no",
+   "He is gray-blue metal with no red (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "kids": [
+   "no",
+   "A war machine with a child's innocence but no child (The Iron Giant, The Iron Giant (1999))."
+  ],
+  "mortal": [
+   "no",
+   "A giant alien robot, not a human (The Iron Giant, The Iron Giant (1999))."
+  ]
+ },
+ "toons:The Mask": {
+  "flight": [
+   "no",
+   "He spins as a tornado and leaps, but he does not fly as a power in his own fights."
+  ],
+  "psychic": [
+   "no",
+   "His gags warp reality physically; he reads no minds (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "aquatic": [
+   "no",
+   "He has no underwater ability of his own (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "fire": [
+   "no",
+   "His gags produce props and weapons, not his own flame power."
+  ],
+  "ice": [
+   "no",
+   "He has no ice power (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "electric": [
+   "no",
+   "He has no electric power (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "tech": [
+   "no",
+   "His props come from magic pockets, not built gadgets (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "stealth": [
+   "no",
+   "A loud green showman who hogs attention (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "teleport": [
+   "no",
+   "His impossible speed and pop-ups are cartoon physics, which the game counts as ToonForce."
+  ],
+  "giants": [
+   "no",
+   "Normally man-sized; size gags are momentary (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "women": [
+   "no",
+   "Stanley Ipkiss is a man (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "red": [
+   "no",
+   "His face is green and his signature suit is yellow (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "kids": [
+   "no",
+   "Stanley is an adult bank clerk (The Mask, The Mask: Animated Series (1995-1997))."
+  ],
+  "mortal": [
+   "no",
+   "Wearing the Mask of Loki gives him reality-warping magic, beyond a human."
+  ]
+ },
+ "toons:Twilight Sparkle": {
+  "psychic": [
+   "no",
+   "Her levitation is unicorn magic channelled through her horn, which the series treats as spellcasting rather than a mental power."
+  ],
+  "aquatic": [
+   "no",
+   "A land and sky pony whose spells do not let her breathe or fight underwater in her own adventures."
+  ],
+  "fire": [
+   "no",
+   "Her signature magic is levitation, teleportation and shields; fire spells are not part of her repertoire in battle."
+  ],
+  "ice": [
+   "no",
+   "None of her listed spells freezes or chills; ice and winter belong to other ponies' weather work."
+  ],
+  "electric": [
+   "no",
+   "She casts magic beams and shields; lightning comes from pegasus weather teams, not her spells."
+  ],
+  "tech": [
+   "no",
+   "She solves problems with magic and books, using no gadgets or machines in her fights."
+  ],
+  "stealth": [
+   "no",
+   "A scholar who confronts threats openly with her friends rather than sneaking or hiding."
+  ],
+  "healing": [
+   "no",
+   "Her spells shield and move things; healing magic is shown from other ponies and the princesses."
+  ],
+  "giants": [
+   "no",
+   "A pony of ordinary pony size, small beside the humans of the films."
+  ],
+  "red": [
+   "no",
+   "Her coat is lavender purple with a dark blue mane streaked with purple and pink; red plays no part in her look."
+  ],
+  "kids": [
+   "no",
+   "She is a young adult mare, a scholar living on her own in Ponyville and later a ruling princess."
+  ],
+  "mortal": [
+   "no",
+   "An alicorn princess with powerful magic and flight, nothing like an ordinary human."
+  ]
+ },
+ "toons:White Diamond": {
+  "flight": [
+   "no",
+   "She floats inside white capsules, which may be her ship's technology; she does not fly in her own fights."
+  ],
+  "magic": [
+   "no",
+   "Gem powers are alien light-based biology rather than spellcasting in Steven Universe."
+  ],
+  "aquatic": [
+   "no",
+   "She has no water power; that belongs to Lapis Lazuli and Blue Diamond's court."
+  ],
+  "fire": [
+   "no",
+   "Her power is light and control, not flame (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "ice": [
+   "no",
+   "She has no ice power (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "electric": [
+   "no",
+   "Her rays are light, not lightning (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "tech": [
+   "no",
+   "She commands the empire's technology but fights with her own powers."
+  ],
+  "stealth": [
+   "no",
+   "A towering glowing ruler impossible to miss (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "teleport": [
+   "no",
+   "She travels by ship and capsule, not by teleporting herself."
+  ],
+  "red": [
+   "no",
+   "She is white from skin to dress with black accents; red is absent."
+  ],
+  "kids": [
+   "no",
+   "An ancient ruler over thousands of years old (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ],
+  "mortal": [
+   "no",
+   "An alien Gem with immense powers, not a human (White Diamond, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
   ]
  }
 };

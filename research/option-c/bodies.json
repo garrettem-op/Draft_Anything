@@ -345,6 +345,42 @@
   "toons:Sulley": {
    "grade": "hardy",
    "mechanism": "Thick furry hide absorbing minor blows"
+  },
+  "mcu:Colossus": {
+   "grade": "superhuman",
+   "mechanism": "Organic steel resists bullets, impacts, electricity and some magic"
+  },
+  "mcu:Red Hulk": {
+   "grade": "extreme",
+   "mechanism": "Hulk-class durability"
+  },
+  "mcu:Carnage": {
+   "grade": "superhuman",
+   "mechanism": "Symbiote healing kept him alive after the Sentry tore him in half"
+  },
+  "toons:Manny (Ice Age)": {
+   "grade": "hardy",
+   "mechanism": "Thick hide and fur"
+  },
+  "actionmovies:Hellboy": {
+   "grade": "superhuman",
+   "mechanism": "Rapid healing from nearly all injuries"
+  },
+  "actionmovies:Pennywise": {
+   "grade": "superhuman",
+   "mechanism": "Recovers from a bolt gun shot to the head and impalement"
+  },
+  "actionmovies:Frankenstein's Monster": {
+   "grade": "superhuman",
+   "mechanism": "Survives the burning windmill and the flooded dungeon"
+  },
+  "actionmovies:RoboCop": {
+   "grade": "superhuman",
+   "mechanism": "Titanium-laminated Kevlar armor"
+  },
+  "games:Spawn": {
+   "grade": "superhuman",
+   "mechanism": "Demonic healing of severe and internal wounds"
   }
  },
  "noDurability": {

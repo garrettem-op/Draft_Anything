@@ -1,0 +1,203 @@
+{
+ "batchId": "chatgpt-dc-20261214-roster",
+ "schemaVersion": 1,
+ "pool": "dc",
+ "researchedBy": "ChatGPT",
+ "method": "Source-linked continuity research, with gameplay implications recorded separately from canonical feats.",
+ "characters": [
+  {
+   "id": "dc:Kilowog",
+   "continuity": "DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps",
+   "summary": "Bolovaxian Green Lantern and the Corps’ drill instructor. Stands against Hal Jordan during Emerald Twilight until Hal’s Parallax-enhanced ring overpowers him.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Green Lantern construct barrage",
+     "Will-shaped hard-light offense and shields driven by a Corps ring and backed by Bolovaxian strength"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Ring force fields",
+     "Superhuman Bolovaxian durability"
+    ]
+   },
+   "weaknesses": [
+    "Parallax-enhanced Hal overpowers him. Depleted charge limits the ring and drops his construct advantage.",
+    "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."
+   ],
+   "sources": [
+    {
+     "url": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+     "supports": "Physical Characteristics; Emerald Twilight; Powers and Abilities; Blackest Night: Lists 8 ft 3 in stature, strength, a communal Bolovaxian mind link and ring use; Hal kills him before his later return."
+    },
+    {
+     "url": "https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns",
+     "supports": "Kilowog section; Green Lantern Corps #201: Identifies the Bolovaxian scientist and drill instructor responsible for training Lantern recruits."
+    },
+    {
+     "url": "https://dcuguide.com/Green_Lantern_Power_Rings",
+     "supports": "Function: energy constructs, space travel, force fields and charge: Documents the Green Lantern Corps’ ring technology, will-driven constructs, flight and barriers."
+    },
+    {
+     "url": "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame",
+     "supports": "History: Green Lantern: Legacy: The Last Will & Testament of Hal Jordan: The Brotherhood brings Kilowog back as the Dark Lantern and sets him against Hal Jordan."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Green Lantern Corps #201",
+     "kind": "source"
+    },
+    {
+     "title": "Green Lantern vol. 3 #50",
+     "kind": "comic"
+    },
+    {
+     "title": "Green Lantern: Legacy (2002)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Green Lantern: Rebirth (2004–2005)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blackest Night: Green Lantern Corps",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Stands against Hal Jordan during Emerald Twilight until Hal’s Parallax-enhanced ring overpowers him.",
+     "citation": "Physical Characteristics; Emerald Twilight; Powers and Abilities; Blackest Night",
+     "depiction": "Green Lantern vol. 3 #50",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "A Green Lantern power ring provides powered flight through atmosphere and space.",
+     "source": 2
+    },
+    {
+     "tag": "psychic",
+     "claim": "Bolovaxian physiology lets him communally link minds with his own people; it does not control opponents.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "The Guardians’ rechargeable power ring makes his combat constructs and protective field.",
+     "source": 2
+    },
+    {
+     "tag": "giants",
+     "claim": "The New Earth physical profile lists Kilowog at 8 ft 3 in, above the Giants threshold.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional"
+  },
+  {
+   "id": "dc:Kilowog|Dark Lantern",
+   "continuity": "DC Comics New Earth, Kilowog’s spirit serving the Brotherhood of the Cold Flame",
+   "summary": "Dark Lantern’s revenge. Is called back through black magic and turned against Hal by the Brotherhood of the Cold Flame.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Dark Lantern’s revenge",
+     "Dark Lantern’s revenge"
+    ]
+   },
+   "defense": {
+    "mechanisms": [
+     "Supernatural revenant form raised by the Brotherhood"
+    ]
+   },
+   "weaknesses": [
+    "Parallax-enhanced Hal overpowers him. Depleted charge limits the ring and drops his construct advantage.",
+    "The Brotherhood raises and directs him. His feats as a Green Lantern with a charged ring belong to his living Corps portrayal."
+   ],
+   "sources": [
+    {
+     "url": "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame",
+     "supports": "History: Green Lantern: Legacy: The Last Will & Testament of Hal Jordan: The Brotherhood brings Kilowog back as the Dark Lantern and sets him against Hal Jordan."
+    },
+    {
+     "url": "https://lanternology.com/explained/green-lantern-legacy-last-will.html",
+     "supports": "Marty, the Dark Lantern, and the work Hal left behind: The Brotherhood uses Kilowog’s spirit as an instrument of revenge in Legacy."
+    },
+    {
+     "url": "https://dc.fandom.com/wiki/Kilowog_(New_Earth)",
+     "supports": "Physical Characteristics; Emerald Twilight; Powers and Abilities; Blackest Night: Lists 8 ft 3 in stature, strength, a communal Bolovaxian mind link and ring use; Hal kills him before his later return."
+    },
+    {
+     "url": "https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns",
+     "supports": "Kilowog section; Green Lantern Corps #201: Identifies the Bolovaxian scientist and drill instructor responsible for training Lantern recruits."
+    },
+    {
+     "url": "https://dcuguide.com/Green_Lantern_Power_Rings",
+     "supports": "Function: energy constructs, space travel, force fields and charge: Documents the Green Lantern Corps’ ring technology, will-driven constructs, flight and barriers."
+    },
+    {
+     "url": "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame",
+     "supports": "History: Green Lantern: Legacy: The Last Will & Testament of Hal Jordan: The Brotherhood brings Kilowog back as the Dark Lantern and sets him against Hal Jordan."
+    }
+   ],
+   "depictions": [
+    {
+     "title": "Green Lantern: Legacy: The Last Will & Testament of Hal Jordan (2002)",
+     "kind": "source"
+    },
+    {
+     "title": "Green Lantern Corps #201",
+     "kind": "comic"
+    },
+    {
+     "title": "Green Lantern vol. 3 #50",
+     "kind": "comic"
+    },
+    {
+     "title": "Green Lantern: Legacy (2002)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Green Lantern: Rebirth (2004–2005)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Blackest Night: Green Lantern Corps",
+     "kind": "comic"
+    }
+   ],
+   "depictionScope": "all",
+   "feats": [
+    {
+     "claim": "Is called back through black magic and turned against Hal by the Brotherhood of the Cold Flame.",
+     "citation": "History: Green Lantern: Legacy: The Last Will & Testament of Hal Jordan",
+     "depiction": "Green Lantern: Legacy: The Last Will & Testament of Hal Jordan (2002)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "The New Earth physical profile lists Kilowog at 8 ft 3 in, above the Giants threshold.",
+     "source": 2
+    },
+    {
+     "tag": "magic",
+     "claim": "The Brotherhood raises the Dark Lantern through black magic and sends the spirit to exact revenge on Hal.",
+     "source": 0
+    }
+   ],
+   "researchStatus": "provisional",
+   "formDifferences": "Dark Lantern’s revenge. The Brotherhood raises and directs him. His feats as a Green Lantern with a charged ring belong to his living Corps portrayal."
+  }
+ ]
+}

@@ -1700,6 +1700,106 @@
       "comics": "Original Spirit of Vengeance since 1972: hellfire, Penance Stare, King of Hell (2018-2021), grew to Galactus's size (2025)",
       "suggestedPrimary": "comics",
       "primary": null
+    },
+    {
+      "id": "mcu:venom",
+      "name": "Venom",
+      "gap": 1,
+      "direction": "side",
+      "film": "Tom Hardy's Sony Venom films (2018-2024)",
+      "comics": "Lethal Protector and King in Black, killer of Knull (2021)",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:carnage",
+      "name": "Carnage",
+      "gap": 1,
+      "direction": "up",
+      "film": "Woody Harrelson in Venom: Let There Be Carnage (2021)",
+      "comics": "Maximum Carnage, Absolute Carnage, hive-mind control and Darkhold magic",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:red-hulk",
+      "name": "Red Hulk",
+      "gap": 1,
+      "direction": "up",
+      "film": "Harrison Ford in Captain America: Brave New World (2025)",
+      "comics": "Killed the Abomination, stole the Power Cosmic, Avengers and Thunderbolts member",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:mephisto",
+      "name": "Mephisto",
+      "gap": 3,
+      "direction": "up",
+      "film": "Sacha Baron Cohen in Ironheart (2025)",
+      "comics": "Demon lord of Hell behind One More Day, Ghost Rider and the Council of Reds",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:colossus",
+      "name": "Colossus",
+      "gap": 1,
+      "direction": "up",
+      "film": "The X-Men films and the Deadpool films (2000-2024)",
+      "comics": "X-Man of organic steel, Phoenix Five member and one-time Juggernaut",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:miles-morales",
+      "name": "Miles Morales",
+      "gap": 1,
+      "direction": "side",
+      "film": "Spider-Verse films (2018-2023) and Insomniac games; no live-action MCU film yet",
+      "comics": "Spider-Man of Earth-1610 and Earth-616 since 2011",
+      "suggestedPrimary": "comics",
+      "primary": null
+    },
+    {
+      "id": "mcu:ebony-maw",
+      "name": "Ebony Maw",
+      "gap": 1,
+      "direction": "up",
+      "film": "Telekinetic herald who levitates, binds Thor and tortures Doctor Strange (Infinity War, 2018)",
+      "comics": "Mind-controlling persuader who also teleports and throws fire; controlled Doctor Strange (New Avengers, 2013)",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:proxima-midnight",
+      "name": "Proxima Midnight",
+      "gap": 1,
+      "direction": "side",
+      "film": "Spear fighter with energy bursts, killed by Scarlet Witch (Infinity War, 2018)",
+      "comics": "Superhuman warrior with a star-forged homing spear; killed by Hela",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:corvus-glaive",
+      "name": "Corvus Glaive",
+      "gap": 1,
+      "direction": "up",
+      "film": "Glaive ambusher who wounds Vision, killed by him (Infinity War, 2018)",
+      "comics": "Black Order leader made immortal by his glaive; revived after Hyperion obliterated him",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:cull-obsidian",
+      "name": "Cull Obsidian",
+      "gap": 1,
+      "direction": "side",
+      "film": "Chain-hammer brute killed by the Hulkbuster (Infinity War, 2018)",
+      "comics": "Black Dwarf, unbreakable-skinned strongman beaten by Black Panther and killed by Ronan",
+      "suggestedPrimary": "film",
+      "primary": null
     }
   ],
   "ownerDecision": {

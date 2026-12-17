@@ -87,3 +87,28 @@ Version 1 is not changed. The nine cosmic entities (Trigon, Anti-Monitor, the Sp
 | Killer Frost | `str=56,siz=52,end=80,iq=88,ldr=60` | A scientist turned heat-absorbing ice villain with an ordinary body. | https://en.wikipedia.org/wiki/Killer_Frost |
 | Captain Cold | `spd=66,agi=68,str=64,siz=68,lep=60,end=76,tch=76,iq=84,ldr=88` | An ordinary man with a cold gun and no armor, who leads the Rogues by a strict code. | https://en.wikipedia.org/wiki/Captain_Cold |
 | Gorilla Grodd | `siz=90,end=92,tch=80,acc=70,ldr=88` | A gorilla with a gorilla's mass, a telepath's mind and ambitions to rule Gorilla City. | https://en.wikipedia.org/wiki/Gorilla_Grodd |
+
+## December 14 roster ratings
+
+Scores use the game’s 1–99 scale. Each row pairs the rating with the evidence that informed it.
+
+### Kilowog
+
+DC Comics mainstream Kilowog, primarily New Earth Green Lantern Corps.
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 95 | Fast ring flight |
+| agi | 85 | Maneuvers with ring-assisted thrust |
+| str | 92 | Heavy bolovaxian strikes |
+| siz | 91 | 8 ft 3 in and 720 pounds |
+| lep | 98 | Sustained ring lift |
+| end | 95 | Protective fields and native stamina |
+| tch | 92 | Fine construct control |
+| acc | 94 | Instructor-grade construct targeting |
+| ref | 91 | Reacts to high-speed ring attacks |
+| iq | 92 | Trained scientist and combat instructor |
+| clu | 93 | Stands against parallax |
+| ldr | 97 | Runs recruit combat training for the corps |
+
+[Physical Characteristics; Emerald Twilight; Powers and Abilities; Blackest Night](https://dc.fandom.com/wiki/Kilowog_(New_Earth)) · [Kilowog section; Green Lantern Corps #201](https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns)

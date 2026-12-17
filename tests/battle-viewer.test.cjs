@@ -222,7 +222,11 @@ test('Version 3 items reach the battle: each item floats by its holder, every ef
   const seen = new Set();
   let grew = 0, shrank = 0;
   catalog.forEach((item, n) => {
-    const r = rosters(n + 40), other = catalog[(n + 11) % catalog.length];
+    // Skip seeds where a drafted hero already carries the item (e.g. Frodo with the One Ring): roster adds reshuffle the seeds.
+    const other = catalog[(n + 11) % catalog.length];
+    let seed = n + 40, r = rosters(seed);
+    const taken = rr => [item, other].some(it => app.run(`DA_ITEMS.illegal({id:${JSON.stringify(it.id)}},null,${JSON.stringify(rr)})`));
+    while (taken(r)) r = rosters(seed += 1000);
     const hero = (side, it) => Object.values(r[it.enemy ? 1 - side : side]).find(c => c && c.id).id;
     const replay = record(env, { rosters: r, seed: n * 7 + 1, items: [{ id: item.id, hero: hero(0, item) }, { id: other.id, hero: hero(1, other) }] });
     const tl = viewer.build(replay);

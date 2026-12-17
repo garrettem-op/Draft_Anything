@@ -402,7 +402,7 @@ details.st-row .roster-mini { padding-top: 10px; }
 
 /* Championship: perfect season */
 .uchip { display: inline-block; vertical-align: 1px; margin-left: 4px; font-family: var(--f-mono); font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 1px 5px; border-radius: 4px; color: #fff; background: #5B6670; white-space: nowrap; }
-.uchip.u-nba { background: #1D4E9E; } .uchip.u-mcu { background: #B4232A; } .uchip.u-toons { background: #6A3BB8; } .uchip.u-muppets { background: #2E8B45; } .uchip.u-games { background: #3A3F8F; } .uchip.u-pokemon { background: #C9561F; } .uchip.u-starwars { background: #1C1C1C; } .uchip.u-dc { background: #2157A5; } .uchip.u-lotr { background: #3C6540; } .uchip.u-harrypotter { background: #604A7C; } .uchip.u-actionmovies { background: #772B23; } .uchip.u-mashup { background: #8A5A00; } .uchip.u-custom { background: #0F7C8C; }
+.uchip.u-nba { background: #1D4E9E; } .uchip.u-mcu { background: #B4232A; } .uchip.u-toons { background: #6A3BB8; } .uchip.u-muppets { background: #2E8B45; } .uchip.u-games { background: #3A3F8F; } .uchip.u-pokemon { background: #C9561F; } .uchip.u-starwars { background: #1C1C1C; } .uchip.u-dc { background: #2157A5; } .uchip.u-lotr { background: #3C6540; } .uchip.u-harrypotter { background: #604A7C; } .uchip.u-actionmovies { background: #772B23; } .uchip.u-anime { background: #D9442B; } .uchip.u-mashup { background: #8A5A00; } .uchip.u-custom { background: #0F7C8C; }
 .game .w .uchip, .game .l .uchip { font-size: 9px; }
 .result-hero .meter { height: 8px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; max-width: 520px; margin: 4px 0 8px; }
 .result-hero .meter i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
@@ -715,6 +715,7 @@ html.draft-active .clock .who, html.draft-active .clock .time { font-size: 17px;
 .trading-card .tc-art[data-pool="lotr"] { background: radial-gradient(ellipse at 50% 28%, #d0c49a, #385f47); }
 .trading-card .tc-art[data-pool="harrypotter"] { background: radial-gradient(ellipse at 50% 28%, #d6bea3, #51406a); }
 .trading-card .tc-art[data-pool="actionmovies"] { background: radial-gradient(ellipse at 50% 28%, #f0bd79, #67241e); }
+.trading-card .tc-art[data-pool="anime"] { background: radial-gradient(ellipse at 50% 28%, #ffd0a8, #a8321f); }
 
 
 /* Individually recognizable pool emblems instead of the generic DA logo. */
@@ -737,6 +738,7 @@ html.draft-active .clock .who, html.draft-active .clock .time { font-size: 17px;
 .trading-card .tc-name > .tc-pool-lotr { background: #315e49; color: #e5d4a2; }
 .trading-card .tc-name > .tc-pool-harrypotter { background: #604a78; color: #e5c879; }
 .trading-card .tc-name > .tc-pool-actionmovies { background: #772b23; color: #f5b96b; }
+.trading-card .tc-name > .tc-pool-anime { background: #d9442b; color: #fff1d6; }
 .trading-card .tc-name > .tc-pool-mashup { background: #9056a4; color: #fff1c3; }
 @media (max-width:899px) {
   .trading-card .tc-name > .tc-pool-mark { flex:0 0 18px; width:18px; height:18px; min-width:18px; }
@@ -1086,6 +1088,28 @@ html.draft-active .board.hand .hand-reselect-btn { white-space: nowrap; }
 .da-match-browser { display:grid; gap:6px; }
 .da-match-browser .field-label { margin:2px 0 0; }
 .da-match-outcome { margin:3px 0; font-size:14px; }
+.da-simple .da-damage { display:grid; gap:16px; margin:4px 0 6px; }
+.da-damage-team { display:grid; gap:7px; min-width:0; }
+.da-damage-team h4 { margin:0 0 2px; font-size:15px; color:var(--you); display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+.da-damage-team.is-opponent h4 { color:var(--opp); }
+.da-damage-team h4 small { color:var(--muted); font-size:11.5px; font-weight:600; }
+.da-damage-row { display:flex; align-items:center; gap:9px; min-width:0; }
+.da-damage-row .av { flex:none; width:34px; height:34px; }
+.da-damage-main { flex:1 1 auto; min-width:0; display:grid; gap:4px; }
+.da-damage-name { font-size:13.5px; font-weight:650; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.da-damage-name small { color:var(--muted); font-weight:600; font-size:11px; text-transform:uppercase; letter-spacing:.06em; margin-left:4px; }
+.da-damage-track { height:11px; border-radius:6px; overflow:hidden; background:rgba(128,128,128,.2); }
+.da-damage-track>span { display:block; height:100%; min-width:2px; border-radius:6px; background:var(--you); }
+.da-damage-team.is-opponent .da-damage-track>span { background:var(--opp); }
+.da-damage-row>b { flex:none; min-width:3ch; text-align:right; font-size:13px; }
+.da-damage-row.is-out .av, .da-damage-row.is-out .da-damage-name, .da-damage-row.is-out .da-damage-track { opacity:.5; }
+.da-simple-h { margin:18px 0 8px; padding-top:14px; border-top:1px solid var(--line); font-size:15px; }
+.da-story.da-novel { padding:0 2px 12px; font-family:Georgia,"Iowan Old Style","Times New Roman",serif; font-size:16px; line-height:1.62; }
+.da-story.da-novel p { margin:0 0 .85em; text-indent:1.3em; }
+.da-story.da-novel p:first-child, .da-story.da-novel p.note { text-indent:0; }
+.da-full > summary { font-weight:600; color:var(--muted); }
+.camp-fine { margin:14px 0; } html.lobby-page .board { margin-bottom:14px; }
+@media (min-width:700px){ .da-simple .da-damage { grid-template-columns:1fr 1fr; } }
 .da-aux { padding:11px 14px; }
 .da-aux-content { display:grid; gap:12px; padding:3px 0 12px; }
 .da-aux-content .panel { margin:0; }
@@ -1293,6 +1317,29 @@ canvas.lobby-lineup.strip { display: none; }
 .lobby-team .lobby-slots { flex: 0 1 auto; }
 .lobby-team.live .lobby-hex { width: 44px; height: 49px; } .lobby-team.live .lobby-hex .lobby-fig, .lobby-team.live .lobby-hex > i { width: 39px; height: 44px; font-size: 13px; } .lobby-team.live .lobby-hex .lobby-fig .hero-fig { width: 38px; height: 38px; } .lobby-team.live .lobby-slot { padding: 2px 8px; }
 .lobby-team.live .lobby-slots { gap: 3px; }
+.lobby-slot.target { border-color: var(--accent); background: rgba(242,200,30,.10); box-shadow: 0 0 12px rgba(242,200,30,.35); }
+.lobby-slot.target .lobby-who b { color: var(--accent-strong); }
+.deal-lobby .lobby-team.mine .lobby-slot[disabled] { opacity: 1; }
+.deal-lobby .hero-preview-actions { flex: 0 1 170px; min-width: 0; } .deal-lobby .hero-preview-actions .note { white-space: normal; color: var(--accent-strong); font-weight: 700; }
+/* A dealt hand inside the lobby: three big tiles instead of the full roster grid. */
+.picker.lobby .picker-list-shell .plist.hero-grid.deal-grid { grid-template-columns: repeat(3, minmax(0, 200px)); justify-content: center; gap: 14px; padding: 18px 12px; }
+.picker.lobby .hero-grid.deal-grid .cand { min-height: 0; gap: 6px; padding: 10px 6px; border: 1px solid var(--line); border-radius: 14px; background: rgba(27,32,70,.6); }
+.picker.lobby .hero-grid.deal-grid .cand .av { width: 112px; height: 124px; }
+.picker.lobby .hero-grid.deal-grid .cand .av .hero-fig { width: 104px; height: 104px; }
+.picker.lobby .hero-grid.deal-grid .cand .who b { font-size: 14px; white-space: normal; color: var(--ink); }
+.picker.lobby .hero-grid.deal-grid .cand .meta { font-size: 11px; color: var(--muted); white-space: normal; }
+.picker.lobby .hero-grid.deal-grid .cand.sel { border-color: var(--accent); box-shadow: 0 0 16px rgba(242,200,30,.3); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen { opacity: 1; border-color: var(--accent); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen .av { background: linear-gradient(#fff, var(--accent)); }
+.picker.lobby .hero-grid.deal-grid .cand.chosen .meta { color: var(--accent-strong); font-weight: 700; }
+/* Head-to-Head's pick clock at the top of the lobby. */
+.picker.lobby .lobby-main > .clock { margin: 0; border-radius: 0; border: 0; border-bottom: 1px solid var(--line); background: rgba(11,12,28,.6); color: var(--ink); }
+@media (max-width: 760px) {
+  .picker.lobby .picker-list-shell .plist.hero-grid.deal-grid { gap: 6px; padding: 8px 4px; }
+  .picker.lobby .hero-grid.deal-grid .cand .av { width: 76px; height: 84px; }
+  .picker.lobby .hero-grid.deal-grid .cand .av .hero-fig { width: 70px; height: 70px; }
+  .picker.lobby .hero-grid.deal-grid .cand .who b { font-size: 12px; }
+}
 @media (max-width: 899px) {
   /* Phone: the teams become two rows of portraits across the top. */
   .picker.open.lobby, .picker.open.lobby:not(:has(.lobby-team.theirs)) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); gap: 6px; padding: max(8px, env(safe-area-inset-top)) 8px max(6px, env(safe-area-inset-bottom)); }
@@ -1326,6 +1373,74 @@ canvas.lobby-lineup.strip { display: none; }
   .picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 15px; padding: 10px 14px; }
   .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
 }
+
+/* ---- Hero-select look for the whole Campaign page and for the field in every mode ---- */
+html.lobby-page { --bg: #0b0c1c; --panel: #141834; --panel2: #1b2046; --ink: #ffffff; --muted: #9aa3c7; --line: #2b3163; --accent: #f2c81e; --accent-strong: #ffd84a; --accent-ink: #1b1b24;
+  --you: #4da3ff; --opp: #ff5a4d; --good: #4cc27f; --warn: #e7b13e; --bad: #ff6b5e; --focus: #8fb0ff; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35); color-scheme: dark; }
+html.lobby-page body { background: #0b0c1c radial-gradient(ellipse at 50% -10%, #252a66 0, #0b0c1c 62%) fixed; }
+html.lobby-page .panel { background: rgba(20, 24, 52, .82); border-color: var(--line); border-radius: 16px; }
+html.lobby-page .seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+html.lobby-page .seg button[disabled] { opacity: .5; }
+html.lobby-page .btn { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+html.lobby-page .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+html.lobby-page .btn.primary[disabled] { opacity: .45; }
+html.lobby-page .chip { background: var(--panel2); border-color: var(--line); color: var(--ink); }
+html.lobby-page .eyebrow { color: #7f8cff; }
+html.lobby-page input[type="text"], html.lobby-page input:not([type]) { background: var(--panel2); color: var(--ink); border-color: var(--line); }
+.camp-lobby { display: grid; gap: 14px; }
+.camp-lobby > .panel { margin: 0 !important; }
+.camp-hero, .camp-block { padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: rgba(20, 24, 52, .82); }
+.camp-hero { display: grid; gap: 10px; }
+.camp-hero .note, .camp-block .note { margin: 0; }
+html.lobby-page .camp-hero input.camp-team-input { width: 100%; min-width: 0; padding: 2px 0 6px; border: 0; border-bottom: 2px solid var(--line); border-radius: 0; background: none; color: #4da3ff; font: 800 32px/1.05 var(--f-display, system-ui); letter-spacing: .02em; }
+html.lobby-page .camp-hero input.camp-team-input:focus { outline: none; border-bottom-color: #7f8cff; }
+.camp-h { margin: 0 0 12px; font: 700 12px var(--f-body, system-ui); letter-spacing: .08em; text-transform: uppercase; color: #7f8cff; }
+.camp-sports { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 12px 4px; margin-bottom: 12px; }
+.camp-sports .sport, .camp-sports .sport[aria-pressed="true"] { justify-items: center; text-align: center; gap: 6px; padding: 4px 0; border: 0; border-radius: 12px; background: none; box-shadow: none; outline: 0; overflow: visible; color: var(--ink); }
+.camp-sports .sport .glyph { width: 66px; height: 73px; display: grid; place-items: center; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(#5a63b8, #2a2f70); color: #fff; }
+.camp-sports .sport[aria-pressed="true"] .glyph { background: linear-gradient(#fff, var(--accent)); color: var(--accent-ink); }
+.camp-sports .sport b { font: 600 12.5px/1.15 var(--f-body, system-ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.camp-sports .sport[aria-pressed="true"] b { color: #fff; font-weight: 800; }
+.camp-sports .sport span:not(.glyph) { font-size: 10px; }
+.camp-sports .sport[disabled] { opacity: .38; }
+.camp-sports .sport:focus-visible .glyph { outline: 0; filter: drop-shadow(0 0 6px #7f8cff); }
+.camp-rule + .camp-rule { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.camp-rule-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.camp-rule-head b { font-size: 16px; }
+.camp-rule .note { margin-top: 8px; }
+.camp-rule .seg button { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+.camp-locked { margin-top: 12px !important; color: var(--accent-strong) !important; }
+.camp-how p { margin: 10px 0 0; color: var(--muted); }
+.camp-cta { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 3; }
+.camp-cta .hero-lock { flex: 1 1 220px; padding: 15px 20px; font-size: 19px; font-weight: 800; box-shadow: 0 6px 22px rgba(0,0,0,.5); }
+
+.field-wrap.hero-field { --panel: #141834; --panel2: #1b2046; --ink: #ffffff; --muted: #9aa3c7; --line: #2b3163; --accent: #f2c81e; --bad: #ff6b5e; --hex-a: #3f7fe0; --hex-b: #12406e; --glow: 77,163,255;
+  --chalk: rgba(160,178,255,.5); --wood: #141a3d; --wood2: #171e45; --paint: #222a68; --hoop: #f2c81e; --turf: #13183a; --turf2: #171d45; --los: #4da3ff; --first: #f2c81e; --dirt: #1d2452; --wall: #333c80;
+  --ice: #141a3e; --boards: #3a4390; --rink-red: #ff5a4d; --rink-blue: #4da3ff; --crease: #1f2760; --vb: #171d48; --vb-free: #0e1130; --net: #333c80; --post: #9aa3c7; --pit: #171c44; --pit-out: #0b0c1c; --pit-ring: #3a4390;
+  color: var(--ink); }
+.field-wrap.hero-field.theirs { --hex-a: #e0594a; --hex-b: #661a12; --glow: 255,90,77; }
+.hero-field .field { background: #0b0c1c; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 0 26px rgba(110,124,255,.22); }
+.hero-field .field::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 100%, rgba(var(--glow),.24), rgba(var(--glow),0) 68%); }
+.hero-field .node { --d: clamp(40px, 15cqw, 84px); }
+.hero-field.dense .node { --d: clamp(30px, 10.5cqw, 60px); }
+.hero-field .node.empty .disc, .hero-field .node.empty.forced .disc, .hero-field .node.empty.active .disc { width: calc(var(--d) * .8); height: calc(var(--d) * .88); border: 0; border-radius: 0; box-shadow: none; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(var(--hex-a), var(--hex-b)); color: #8f9aff; text-shadow: none; font-size: calc(var(--d) * .26); opacity: .9; }
+.hero-field .node.empty.active .disc, .hero-field .node.empty.forced .disc { background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(#fff, var(--accent)); color: #fff; opacity: 1; }
+.hero-field .node.filled::before { content: ""; position: absolute; left: 50%; top: calc(var(--d) * .9); width: calc(var(--d) * .7); height: calc(var(--d) * .18); transform: translate(-50%, -50%); border-radius: 50%; background: rgba(var(--glow), .38); filter: blur(3px); pointer-events: none; }
+.hero-field .node.filled .disc.disc-fig { filter: drop-shadow(0 3px 3px rgba(0,0,0,.5)); }
+.hero-field .node .disc-fig .hero-fig { width: 150%; height: 150%; left: -25%; top: -42%; }
+.hero-field .node.filled.active .disc.disc-fig { filter: drop-shadow(0 0 3px #7f8cff) drop-shadow(0 0 7px #7f8cff); }
+.hero-field .node .tag { background: rgba(11,12,28,.82); border: 1px solid var(--line); border-radius: 6px; color: #fff; }
+.hero-field .node .tag b { color: #8f9aff; }
+.hero-field .sideline .side-node { background: #141834; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); }
+.hero-field .side-node .disc { width: 40px; height: 44px; border: 0; border-radius: 0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: radial-gradient(closest-side, #20254f 80%, rgba(32,37,79,0) 83%), linear-gradient(var(--hex-a), var(--hex-b)); color: #8f9aff; font-size: 13px; filter: none; overflow: hidden; }
+.hero-field .side-node.filled .disc.side-hex { background: linear-gradient(var(--hex-a), var(--hex-b)); display: grid; place-items: center; }
+.hero-field .side-node .side-hex .hero-fig { width: 36px; height: 36px; }
+.hero-field .side-node.active { border-color: #7f8cff; background: rgba(120,132,255,.16); box-shadow: 0 0 14px rgba(110,124,255,.35); }
+.hero-field .side-node .lbl b { color: var(--ink); }
+.hero-field .side-node:not(.filled) .lbl b { color: var(--muted); font-weight: 600; }
+html.draft-active .hero-field .side-node .disc { width: 28px; height: 31px; font-size: 11px; }
+html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; height: 25px; }
 
 /* Version 3 army and item screens: the hero-select lobby's frame, colours and Lock in. */
 .picker.lobby.v3-lobby .lobby-main { overflow: hidden; }
@@ -1381,79 +1496,88 @@ canvas.lobby-lineup.strip { display: none; }
 <script>window.DA_SUPA = { url: "https://pbwpyzfgqdcmchfciqeu.supabase.co", key: "sb_publishable_9ArvtVXd4slgJZY67NQe5A_aw0DMhyz" };</script>
 <script src="data/mcu-profiles.js"></script>
 <script src="data/mcu-celestials-profiles.js"></script>
-<script src="data/mcu-xmen-profiles.js"></script>
+<script src="data/mcu-xmen-profiles.js?v=20261214-apoc-gambit"></script>
 <script src="data/mcu-knull-profiles.js"></script>
 <script src="data/mcu-ghost-rider-profiles.js"></script>
+<script src="data/mcu-top45-profiles.js"></script>
+<script src="data/mcu-black-order-profiles.js"></script>
+<script src="data/roster-december-profiles.js"></script>
 <script src="data/toons-profiles.js"></script>
+<script src="data/toons-top45-profiles.js"></script>
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
+<script src="data/mixed-top45-profiles.js"></script>
+<script src="data/games-spawn-profiles.js"></script>
 <script src="data/starwars-profiles.js"></script>
 <script src="data/new-pool-core.js"></script>
-<script src="data/pools-dc.js?v=20261130-v2"></script>
+<script src="data/pools-dc.js?v=20261214-roster"></script>
 <script src="data/pools-middle-earth.js?v=20261130-v2"></script>
 <script src="data/pools-harry-potter.js?v=20261130-v2"></script>
-<script src="data/pools-action-movies.js?v=20261127-combat-audit"></script>
-<script src="data/new-pool-traits.js?v=20261210-dispositions"></script>
+<script src="data/pools-action-movies.js?v=20261214-roster"></script>
+<script src="data/pools-anime.js?v=20261214-anime"></script>
+<script src="data/new-pool-traits.js?v=20261215-no-powers"></script>
 <script src="data/new-pool-powers.js"></script>
-<script src="data/pool-lore-dc.js"></script>
+<script src="data/pool-lore-dc.js?v=20261214-roster"></script>
 <script src="data/pool-lore-middle-earth.js"></script>
 <script src="data/pool-lore-harry-potter.js"></script>
+<script src="data/pool-lore-anime.js?v=20261214-anime"></script>
 <script src="data/character-images.js"></script>
-<script src="data/character-abilities.js?v=20261209-motaro"></script>
+<script src="data/character-abilities.js?v=20261214-ghost-protocol"></script>
 <script src="data/campaign-eligibility.js"></script>
 <script src="data/muppet-force.js"></script>
 <script src="data/toon-force.js?v=20261127-combat-audit"></script>
 <script src="data/bench-chemistry.js?v=20261130-v2"></script>
 <script src="data/brawl-exceptional-power.js?v=20261208-celestials"></script>
-<script src="data/brawl-attack-profiles.js?v=20261130-v2"></script>
+<script src="data/brawl-attack-profiles.js?v=20261214-roster"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
 <script src="army-beta/command.js?v=20261211-v3b"></script>
 <script src="army-beta/battle.js?v=20261212-terrains"></script>
 <script src="army-beta/catalog.js?v=20261203-expansion"></script>
-<script src="data/item-users.js?v=20261211-v3f"></script>
+<script src="data/item-users.js?v=20261215-powerless"></script>
 <script src="data/items.js?v=20261211-v3g"></script>
 <script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
-<script src="data/brawl-combat.js?v=20261211-v3h"></script>
+<script src="data/brawl-combat.js?v=20261214-roster-tiers"></script>
+<script src="data/power-tier-filter.js?v=20261215-unsigned"></script>
 <script src="data/knowledge-engine.js"></script>
-<script src="data/variant-form-research.js?v=20261211-dispositions"></script>
-<script src="data/campaign-disposition-notes.js?v=20261211-dispositions"></script>
-<script src="data/campaign-audits/sword.js?v=20261212-audited"></script>
+<script src="data/variant-form-research.js?v=20261214-roster"></script>
+<script src="data/campaign-disposition-notes.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/sword.js?v=20261214-roster"></script>
 <script src="data/character-colors.js?v=20261213-main-colors"></script>
-<script src="data/campaign-audits/dragon.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/archer.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/gunslinger.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/martial-arts.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/shapeshifter.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/royalty.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/undead.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/earth.js?v=20261212-audited"></script>
-<script src="data/campaign-audits/animal.js?v=20261212-audited"></script>
-<script src="data/campaign.js?v=20261213-audited-terrains"></script>
+<script src="data/campaign-audits/dragon.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/archer.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/gunslinger.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/martial-arts.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/shapeshifter.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/royalty.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/undead.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/earth.js?v=20261214-roster"></script>
+<script src="data/campaign-audits/animal.js?v=20261214-roster"></script>
+<script src="data/campaign.js?v=20261214-tiers"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
-<script src="battle-viewer/looks.js?v=20261211c"></script>
-<script src="battle-viewer/avatars.js?v=20261211c"></script>
+<script src="battle-viewer/looks.js?v=20261215a"></script>
+<script src="battle-viewer/avatars.js?v=20261215a"></script>
 <script src="battle-viewer/effects.js?v=20261211c"></script>
 <script src="battle-viewer/viewer.js?v=20261212-terrains"></script>
 <script src="battle-viewer/record.js?v=20261212-terrains"></script>
-<script src="battle-viewer/lobby.js?v=20261211-live"></script>
+<script src="battle-viewer/lobby.js?v=20261214-all-modes"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
-<script src="data/tap-one.js"></script>
+<script src="data/tap-one.js?v=20261214-tiers"></script>
 <script src="data/gauntlet.js"></script>
 <script src="data/gauntlet-feed.js"></script>
 <script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/ranger-mantles.js?v=20261204"></script>
-<script src="data/campaign-variant-expansion.js?v=20261209-motaro"></script>
+<script src="data/campaign-variant-expansion.js?v=20261214-roster"></script>
 <script src="data/variant-abilities.js?v=20261203-rangers"></script>
-<script src="data/campaign-strategy.js?v=20261203-rangers"></script>
-<script src="data/after-action.js?v=20261211-battle-viewer"></script>
+<script src="data/campaign-strategy.js?v=20261214-tiers"></script>
+<script src="data/after-action.js?v=20261212-simple-story"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
 <script src="data/option-c/mcu-research-batch-01.js?v=20261130-v2"></script>
 <script src="data/option-c/research-ledger.js?v=20261130-v2"></script>
 <script src="data/option-c/research-profile.js?v=20261130-v2"></script>
-<script src="data/option-c/research-moves-data.js?v=20261209-motaro"></script>
+<script src="data/option-c/research-moves-data.js?v=20261214-roster"></script>
 <script src="data/option-c/research-moves.js?v=20261130-v2"></script>
 <script src="data/option-c/profile-adapter.js?v=20261130-v2"></script>
 <script src="data/option-c/interaction-engine.js?v=20261130-v2"></script>
@@ -1915,7 +2039,7 @@ POOLS.nba = { id: 'nba', name: 'All-Time NBA Legends', short: 'NBA Legends', blu
 const NBA_STATS = {"Michael Jordan":[33.4,6.1,5.9,2.9,1.1,0.533,0.273,31.5,0.305,12.1,1988,1991],"LeBron James":[28.3,7.6,7.7,1.7,1.0,0.519,0.361,31.5,0.313,12.2,2009,2013],"Kareem Abdul-Jabbar":[30.8,15.2,4.1,1.7,3.0,0.567,null,29.4,0.308,9.3,1971,1978],"Magic Johnson":[22.9,6.9,12.2,1.7,0.4,0.504,0.301,26.8,0.267,9.4,1987,1990],"Bill Russell":[16.0,21.8,2.6,null,null,0.442,null,21.5,0.197,null,1957,1959],"Wilt Chamberlain":[44.0,24.1,3.6,null,null,0.519,null,31.8,0.292,null,1962,1964],"Larry Bird":[28.9,9.7,6.8,1.7,1.0,0.525,0.414,26.9,0.241,9.0,1985,1988],"Tim Duncan":[22.7,12.1,3.2,0.8,2.6,0.502,0.2,27.0,0.25,7.9,2002,2005],"Shaquille O'Neal":[28.2,12.3,3.3,0.6,2.5,0.574,0.0,30.5,0.261,8.0,1999,2001],"Kobe Bryant":[32.3,6.0,5.3,1.8,0.6,0.455,0.358,26.8,0.211,6.9,2003,2007],"Stephen Curry":[26.8,4.9,6.8,1.9,0.2,0.495,0.44,29.2,0.291,9.8,2015,2018],"Kevin Durant":[29.4,7.8,5.0,1.2,1.1,0.506,0.398,28.8,0.285,9.8,2013,2016],"Hakeem Olajuwon":[26.9,11.6,3.5,1.7,3.5,0.52,0.134,26.3,0.194,5.9,1993,1996],"Giannis Antetokounmpo":[29.0,12.6,5.8,1.1,1.3,0.561,0.284,31.6,0.284,11.0,2019,2022],"Nikola Jokić":[28.1,13.1,9.6,1.6,0.8,0.576,0.378,32.4,0.306,13.7,2022,2026],"Oscar Robertson":[30.9,10.5,11.3,null,null,0.48,null,26.8,0.243,null,1962,1965],"Jerry West":[31.2,5.9,6.2,null,null,0.489,null,24.7,0.25,null,1965,1970],"Moses Malone":[27.8,14.9,1.6,1.0,1.8,0.514,0.111,25.7,0.223,3.8,1981,1983],"Dirk Nowitzki":[25.8,9.2,3.1,0.9,1.1,0.48,0.407,27.3,0.267,7.9,2005,2007],"Kevin Garnett":[22.7,13.4,4.9,1.5,1.7,0.509,0.254,28.1,0.254,9.2,2004,2006],"Charles Barkley":[27.0,11.2,3.8,1.6,0.8,0.586,0.26,27.9,0.26,8.3,1988,1991],"Karl Malone":[28.5,10.4,3.7,1.4,0.7,0.547,0.235,28.0,0.257,7.3,1990,1998],"Julius Erving":[29.7,11.4,4.9,2.4,1.9,0.503,0.29,27.3,0.222,9.6,1973,1976],"Elgin Baylor":[35.7,17.6,4.8,null,null,0.437,null,27.2,0.204,null,1961,1963],"Allen Iverson":[31.6,3.7,6.6,2.3,0.2,0.43,0.317,24.4,0.164,5.0,2001,2006],"Dwyane Wade":[28.1,4.8,7.2,2.0,1.2,0.486,0.294,29.1,0.225,9.3,2007,2010],"Steve Nash":[18.4,3.5,9.8,0.9,0.1,0.503,0.436,23.2,0.214,5.2,2003,2007],"Chris Paul":[21.2,4.4,10.6,2.7,0.1,0.49,0.368,28.4,0.285,10.2,2008,2012],"Isiah Thomas":[21.1,4.0,11.9,2.3,0.3,0.469,0.302,21.4,0.156,5.4,1984,1986],"John Stockton":[16.4,2.9,13.7,2.7,0.2,0.521,0.403,23.5,0.229,8.7,1990,1995],"Scottie Pippen":[21.5,8.2,5.9,2.6,1.0,0.492,0.288,22.4,0.191,7.1,1992,1995],"David Robinson":[27.5,11.2,3.6,1.6,3.3,0.518,0.326,29.7,0.286,10.0,1994,1996],"Patrick Ewing":[26.6,11.1,2.5,1.0,3.3,0.52,0.179,24.1,0.19,5.0,1990,1994],"Kawhi Leonard":[26.8,6.4,4.0,1.8,0.6,0.487,0.382,27.5,0.234,8.8,2017,2026],"James Harden":[33.6,6.2,7.9,1.9,0.8,0.445,0.363,29.8,0.266,10.2,2018,2020],"Russell Westbrook":[27.7,8.6,9.8,1.9,0.3,0.435,0.313,29.1,0.23,9.0,2015,2017],"Kevin McHale":[23.2,8.9,2.5,0.4,1.8,0.586,0.167,22.6,0.211,4.0,1987,1990],"George Mikan":[28.0,14.1,3.2,null,null,0.417,null,null,null,null,1949,1951],"Bob Pettit":[26.5,15.7,2.5,null,null,0.427,null,28.0,0.235,null,1956,1959],"John Havlicek":[26.9,8.3,7.3,null,null,0.457,null,20.3,0.159,null,1970,1972],"Rick Barry":[31.3,7.3,4.4,2.9,0.4,0.471,0.205,24.2,0.203,4.9,1967,1975],"Dominique Wilkins":[29.1,6.6,2.9,1.3,0.5,0.472,0.332,24.2,0.178,5.0,1988,1993],"Clyde Drexler":[26.4,7.0,6.1,2.3,0.7,0.491,0.27,23.8,0.209,7.4,1988,1992],"Gary Payton":[22.7,5.4,8.9,1.9,0.2,0.45,0.316,23.2,0.183,5.5,1999,2002],"Jason Kidd":[17.0,6.5,9.6,2.1,0.3,0.414,0.343,21.5,0.17,5.6,1999,2004],"Ray Allen":[23.4,4.9,4.4,1.4,0.2,0.458,0.412,22.3,0.171,4.6,2001,2006],"Reggie Miller":[22.4,3.2,3.6,1.4,0.2,0.51,0.394,20.7,0.199,4.3,1990,1994],"Paul Pierce":[26.0,6.8,4.1,1.6,0.7,0.447,0.346,22.9,0.165,4.7,2001,2006],"Dwight Howard":[21.4,14.1,1.6,1.3,2.5,0.579,0.0,25.2,0.216,4.7,2009,2012],"Yao Ming":[21.9,9.3,1.4,0.4,1.9,0.529,0.0,25.1,0.214,3.9,2005,2007],"Dennis Rodman":[9.5,14.7,1.9,0.8,0.6,0.557,0.204,17.0,0.171,2.1,1988,1995],"Ben Wallace":[8.2,12.2,1.7,1.6,2.7,0.498,0.037,17.8,0.17,3.6,2002,2006],"Dikembe Mutombo":[12.7,12.4,1.2,0.4,3.3,0.542,null,19.4,0.173,2.5,1997,2000],"Manute Bol":[3.0,4.7,0.2,0.2,3.8,0.454,0.0,11.0,0.083,0.8,1986,1988],"Spud Webb":[11.8,2.5,6.0,1.4,0.2,0.461,0.236,15.7,0.104,0.7,1990,1994],"Muggsy Bogues":[10.4,3.3,9.8,1.7,0.0,0.48,0.186,16.7,0.129,1.6,1990,1995],"Tony Parker":[20.2,3.0,7.4,0.9,0.1,0.503,0.292,22.8,0.184,3.3,2009,2013],"Manu Ginóbili":[17.2,4.6,3.9,1.5,0.4,0.459,0.376,23.8,0.227,7.4,2007,2009],"Vince Carter":[25.9,5.5,4.0,1.4,0.9,0.459,0.406,23.8,0.183,6.4,2000,2005],"Tracy McGrady":[28.6,6.8,5.4,1.6,0.8,0.442,0.363,26.9,0.201,7.9,2002,2004],"Carmelo Anthony":[28.1,7.2,3.0,1.1,0.5,0.453,0.366,23.8,0.167,3.9,2010,2014],"Chris Bosh":[22.9,9.6,2.5,0.7,1.0,0.506,0.255,24.0,0.184,3.6,2006,2010],"Pau Gasol":[19.3,10.4,3.4,0.6,1.8,0.534,0.202,23.4,0.202,4.4,2007,2011],"Anthony Davis":[26.1,11.1,2.8,1.5,2.6,0.529,0.251,30.0,0.254,8.3,2015,2019],"Joel Embiid":[30.7,10.8,3.7,1.0,1.5,0.52,0.359,31.0,0.259,8.6,2021,2023],"Luka Dončić":[33.3,8.5,8.7,1.5,0.5,0.486,0.363,28.2,0.208,9.4,2023,2026],"Damian Lillard":[30.3,4.4,7.6,1.0,0.3,0.459,0.388,26.4,0.213,7.0,2020,2023],"Kyrie Irving":[25.0,4.5,6.0,1.3,0.5,0.495,0.404,24.6,0.203,6.7,2018,2021],"Jayson Tatum":[28.0,8.3,4.6,1.0,0.6,0.463,0.36,22.6,0.181,5.2,2022,2024],"Klay Thompson":[22.0,3.6,2.4,0.9,0.6,0.467,0.426,18.9,0.148,2.3,2015,2017],"Draymond Green":[12.0,8.5,6.0,1.7,1.4,0.45,0.344,17.4,0.171,4.6,2015,2017],"Jimmy Butler":[22.8,6.3,6.0,1.9,0.3,0.497,0.321,26.4,0.256,7.9,2017,2023],"Paul George":[24.2,7.0,4.0,1.8,0.4,0.432,0.39,21.8,0.173,5.7,2016,2020],"Bill Walton":[17.9,13.7,4.4,1.0,2.4,0.507,null,22.4,0.178,6.0,1976,1978],"Wes Unseld":[13.5,17.0,3.7,null,null,0.49,null,18.0,0.169,null,1969,1973],"Willis Reed":[21.2,14.3,2.0,null,null,0.506,null,20.5,0.196,null,1967,1970],"Dave Cowens":[19.3,14.9,4.5,1.3,1.0,0.478,null,18.9,0.167,3.5,1975,1978],"Bob Cousy":[18.9,6.4,6.8,null,null,0.367,null,21.7,0.127,null,1951,1955],"Pete Maravich":[28.2,4.9,5.3,1.4,0.3,0.45,null,20.2,0.123,1.6,1974,1977],"Walt Frazier":[20.5,6.3,7.3,null,null,0.512,null,21.0,0.222,null,1969,1972],"Earl Monroe":[23.3,4.0,4.7,1.2,0.3,0.47,null,18.6,0.142,1.7,1968,1977],"George Gervin":[30.9,5.1,2.9,1.4,1.0,0.521,0.296,24.3,0.185,4.2,1978,1982],"Bernard King":[27.0,5.2,2.9,1.2,0.2,0.543,0.033,22.7,0.182,4.4,1983,1985],"Adrian Dantley":[29.5,6.2,3.4,1.0,0.1,0.566,0.114,24.5,0.216,4.3,1980,1986],"Alex English":[26.7,6.6,5.0,1.2,1.4,0.532,0.103,22.8,0.151,3.9,1982,1984],"James Worthy":[20.5,5.7,3.3,1.2,0.8,0.558,0.131,19.7,0.172,3.6,1986,1990],"Robert Parish":[19.4,10.3,1.8,1.0,2.3,0.546,0.0,23.6,0.21,4.5,1981,1983],"Alonzo Mourning":[21.7,10.3,1.8,0.7,3.4,0.528,0.1,24.4,0.207,4.7,1996,2000],"Shawn Kemp":[19.4,10.5,2.4,1.4,1.6,0.527,0.389,23.0,0.209,3.8,1994,1999],"Blake Griffin":[22.2,9.3,4.1,1.0,0.6,0.526,0.266,23.4,0.191,4.1,2012,2015],"Amar'e Stoudemire":[23.9,9.2,1.4,0.9,1.7,0.575,0.116,25.8,0.235,3.7,2005,2008],"Chris Webber":[25.4,10.6,4.5,1.5,1.6,0.486,0.206,24.2,0.188,5.5,2000,2002],"Kevin Love":[24.1,13.7,3.0,0.8,0.5,0.458,0.388,25.5,0.226,6.2,2011,2014],"Ja Morant":[25.6,5.2,7.4,1.2,0.3,0.471,0.32,22.3,0.144,4.7,2022,2025],"Zion Williamson":[23.6,6.2,4.0,1.0,0.6,0.594,0.292,24.2,0.176,4.2,2021,2026],"Shai Gilgeous-Alexander":[31.3,4.9,6.4,1.7,0.9,0.536,0.371,30.3,0.302,10.7,2024,2026],"Victor Wembanyama":[23.6,11.0,3.6,1.1,3.5,0.484,0.342,25.7,0.153,7.5,2024,2026],"Rudy Gobert":[15.3,13.7,1.5,0.7,2.4,0.686,0.0,24.3,0.26,5.0,2019,2022],"Kyle Lowry":[20.5,4.7,6.9,1.7,0.3,0.438,0.393,21.7,0.203,5.5,2014,2017],"Rasheed Wallace":[18.9,7.8,2.3,1.1,1.4,0.48,0.346,19.6,0.163,3.3,2001,2003],"Derrick Rose":[20.4,3.1,5.9,0.8,0.4,0.472,0.336,21.3,0.134,3.5,2011,2020],"Robert Horry":[6.6,6.1,2.3,1.2,1.2,0.437,0.296,14.4,0.153,3.0,1998,2002],"Dennis Johnson":[15.8,4.5,3.3,1.5,0.7,0.47,0.203,16.8,0.139,1.9,1977,1982],"Sam Jones":[23.0,5.2,3.1,null,null,0.466,null,20.5,0.211,null,1963,1966],"Hal Greer":[21.9,6.4,4.2,null,null,0.452,null,17.5,0.141,null,1962,1964],"Nate Archibald":[29.6,2.8,9.1,1.5,0.1,0.477,null,23.3,0.18,2.4,1972,1975],"Dave Bing":[25.7,4.5,5.8,null,null,0.451,null,20.8,0.128,null,1968,1971],"Lenny Wilkens":[19.5,4.7,8.8,2.3,0.2,0.451,null,19.5,0.154,null,1968,1973],"Tim Hardaway":[20.7,3.7,8.9,2.1,0.1,0.441,0.36,20.8,0.177,5.3,1991,1998],"Penny Hardaway":[21.0,4.4,6.6,1.8,0.5,0.491,0.327,22.3,0.194,5.4,1995,1997],"Grant Hill":[22.8,7.6,6.2,1.6,0.6,0.488,0.217,24.6,0.199,6.6,1997,2000],"Rajon Rondo":[12.5,4.8,9.9,2.0,0.1,0.487,0.255,18.5,0.152,3.3,2009,2012],"Andre Iguodala":[19.0,5.6,5.3,1.9,0.5,0.459,0.315,18.5,0.132,3.2,2007,2009],"Bill Laimbeer":[17.1,12.6,1.8,0.7,0.9,0.509,0.169,18.3,0.165,1.2,1984,1986],"Devin Booker":[27.2,4.7,5.7,1.0,0.4,0.484,0.366,21.7,0.165,3.8,2022,2024],"Anthony Edwards":[27.4,5.4,4.4,1.3,0.6,0.466,0.384,20.5,0.139,4.0,2024,2026],"Elvin Hayes":[25.9,14.6,2.5,1.1,2.7,0.454,null,19.5,0.125,2.8,1971,1977],"Bob McAdoo":[32.1,13.9,2.8,1.2,2.5,0.515,null,24.6,0.217,4.5,1974,1976],"Nate Thurmond":[20.6,17.3,3.4,null,null,0.429,null,18.7,0.114,null,1968,1972]};
 
 // Marvel Cinematic Universe characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
-POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb: '167 heroes, villains, cosmic beings and sidekicks from the films and series', entries: [
+POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb: 'Marvel heroes, villains, cosmic beings and sidekicks from comics, films and series', entries: [
 ["Iron Man","🦾","Genius in a flying suit",[95,83,96,76,96,91,90,97,93,99,88,87]],
 ["Captain America","🛡️","Super-soldier, shield thrower",[90,95,88,70,89,95,96,97,98,96,98,99]],
 ["Thor","⚡","God of Thunder",[97,83,99,85,99,99,87,92,88,84,89,88]],
@@ -2083,12 +2207,27 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ["Captain Carter","","Super-soldier Peggy from What If...?",[82,88,86,58,84,94,88,94,92,90,95,97]],
 ["Erik Selvig","","Astrophysicist and Thor's old friend",[35,38,38,55,25,45,70,55,50,95,40,60]],
 ["Bullseye","","Assassin who never misses",[80,90,72,58,78,85,92,99,96,80,88,45]],
+["Blade", "", "Dhampir vampire hunter with a katana and a bionic hand", [91, 94, 88, 65, 87, 95, 94, 92, 96, 86, 94, 77], ["Midnight Sons", "Avengers"], "assassin"],
+["Vulcan", "", "Gabriel Summers, Omega-level energy manipulator and Shi’ar emperor", [97, 89, 80, 64, 97, 94, 85, 96, 92, 87, 78, 90], ["Shi’ar Empire", "Summers Family"], "cosmic"],
+["Surtur", "", "Ruler of Muspelheim wielding the Twilight Sword", [87, 76, 99, 99, 96, 99, 83, 91, 87, 89, 93, 92], ["Muspelheim", "Cosmic Beings"], "titan"],
+["Gladiator (Marvel)", "", "Kallark, the Strontian champion of the Shi’ar Imperial Guard", [99, 92, 99, 77, 99, 98, 86, 94, 97, 88, 89, 97], ["Shi’ar Empire", "Imperial Guard", "Annihilators"], "cosmic"],
+["Wonder Man", "", "Simon Williams, ionic-powered Avenger and actor", [93, 83, 98, 74, 96, 98, 78, 81, 87, 79, 87, 75], ["Avengers", "West Coast Avengers"], "powerhouse"],
 ["Knull","","God of the symbiotes, the King in Black",[95,88,99,70,92,99,94,90,90,92,80,88]],
 ["Ghost Rider (Johnny Blaze)","","Spirit of Vengeance with a hellfire chain",[96,88,92,62,84,97,86,88,92,68,86,62]],
+["Venom","","Eddie Brock and his symbiote, the Lethal Protector",[88,90,95,80,95,94,82,84,94,72,80,64]],
+["Carnage","","Serial killer Cletus Kasady bonded to a red symbiote",[93,95,95,66,96,93,86,82,95,60,80,58]],
+["Red Hulk","","General Thaddeus Ross as a heat-radiating Hulk",[82,70,99,90,96,97,70,72,86,88,86,90]],
+["Mephisto","","Demon lord of Hell who deals in souls",[85,75,90,70,90,99,86,90,85,98,90,92]],
+["Colossus","","Piotr Rasputin, the X-Man of organic steel",[70,66,98,80,74,98,84,64,78,74,88,70]],
+["Miles Morales","","Brooklyn teen Spider-Man with venom blasts",[94,97,85,58,96,86,88,86,96,82,84,70]],
+["Ebony Maw","","Thanos's silver-tongued telekinetic herald",[72,74,45,60,82,70,95,90,86,97,86,80]],
+["Proxima Midnight","","Thanos's spear-wielding warrior daughter",[86,92,86,66,84,90,88,95,92,80,86,78]],
+["Corvus Glaive","","Thanos's immortal glaive-wielding general",[88,90,88,70,84,94,86,88,92,84,84,86]],
+["Cull Obsidian","","Black Order chain-hammer brute, Black Dwarf in the comics",[66,58,97,94,70,97,55,62,66,45,70,50]],
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
-POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '134 animated legends, from Looney Tunes to Disney classics', entries: [
+POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '152 animated legends, from Looney Tunes to Disney classics', entries: [
 ["Bugs Bunny","🐰","Wisecracking trickster",[90,97,50,35,88,84,95,88,96,97,97,82]],
 ["Daffy Duck","🦆","Perpetually despicable",[74,85,40,30,70,95,66,60,72,52,24,40]],
 ["Road Runner","💨","Beep beep",[99,98,30,30,80,99,40,40,98,72,90,40]],
@@ -2223,6 +2362,24 @@ POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '134 an
 ["Bob Belcher","🍔","Burger chef",[44,50,50,54,40,87,97,60,60,78,74,74]],
 ["Rick Sanchez","","Smartest man in the universe",[99,85,85,56,99,78,99,99,92,99,66,30]],
 ["Morty","","Aw geez",[66,66,36,44,50,69,50,50,67,64,45,30]],
+["Twilight Sparkle","","Alicorn princess of friendship and master of magic",[80,72,40,40,70,70,92,90,82,95,88,92]],
+["Rainbow Dash","","Fastest flier in Equestria, Element of Loyalty",[99,92,60,38,85,80,70,72,92,62,90,70]],
+["Pinkie Pie","","Party pony who bends cartoon physics",[85,92,55,38,92,90,72,70,85,60,80,70]],
+["Flame Princess","","Fire elemental ruler of the Fire Kingdom",[80,80,60,48,80,80,72,82,84,62,74,70]],
+["Megamind","","Blue alien supervillain genius turned hero",[60,62,40,46,50,60,84,80,72,99,80,85]],
+["Ice King","","Crown-powered ice wizard of the Ice Kingdom",[65,55,40,52,60,75,70,78,60,45,50,40]],
+["Light Fury","","White dragon who vanishes behind her own plasma",[97,95,70,75,90,82,80,88,95,70,80,60]],
+["Dragon (Shrek)","","Fire-breathing dragon who guarded Fiona's castle",[80,60,95,95,80,95,60,80,70,55,72,50]],
+["Shere Khan","","Man-hating tiger of The Jungle Book",[85,85,85,75,85,85,78,60,85,82,70,70]],
+["Princess Bubblegum","","Candy Kingdom scientist and monarch",[60,62,55,48,60,80,85,82,70,99,85,95]],
+["Manny (Ice Age)","","Woolly mammoth leader of the herd",[50,40,95,95,40,90,55,50,55,70,80,85]],
+["The Mask","","Stanley Ipkiss transformed by Loki's mask into a living cartoon",[95,99,80,55,95,99,90,90,99,80,85,60]],
+["White Diamond","","Supreme ruler of the Gem empire",[75,60,99,99,70,99,85,95,85,96,90,99]],
+["Pink Diamond","","Youngest Diamond, secretly Rose Quartz",[78,75,90,85,78,90,80,78,80,85,85,90]],
+["Lapis Lazuli","","Water-controlling Gem with water wings",[85,80,70,50,80,85,80,85,82,75,80,55]],
+["Amethyst","","Shapeshifting Crystal Gem with a whip",[78,85,80,45,82,85,82,80,82,55,75,45]],
+["The Iron Giant","","Giant alien robot who chose to be Superman",[70,50,99,99,70,99,60,85,70,60,95,60]],
+["Captain Planet","","Eco-hero summoned by the Planeteers' rings",[95,85,95,62,95,95,80,85,90,75,90,85]],
 ]};
 
 // The Muppets: The Muppet Show and films, Muppets Tonight, Sesame Street, Fraggle Rock, Emmet Otter.
@@ -2333,7 +2490,7 @@ POOLS.muppets = { id: 'muppets', name: 'The Muppets', short: 'Muppets', blurb: '
 
 // Video game characters: Nintendo, PlayStation, Xbox, PC and arcade icons. Rated by Claude on the universal scale.
 // Order: spd agi str siz lep end tch acc ref iq clu ldr. The fifth field lists shared franchises and factions (chemistry links).
-POOLS.games = { id: 'games', name: 'Video Game Characters', short: 'Video Games', blurb: '135 icons from Mario and Link to Master Chief and Kratos', entries: [
+POOLS.games = { id: 'games', name: 'Video Game Characters', short: 'Video Games', blurb: '137 icons from Mario and Link to Master Chief and Kratos', entries: [
 ["Mario","","Mushroom Kingdom's plumber hero",[62,88,60,45,88,80,72,70,82,78,88,80],["Mario Franchise","Nintendo","Plumbers"]],
 ["Luigi","","Brave but nervous brother",[60,84,58,50,90,76,70,66,78,66,60,58],["Mario Franchise","Nintendo","Plumbers"]],
 ["Princess Peach","","Ruler of Mushroom Kingdom",[48,62,38,46,60,60,70,62,66,80,82,92],["Mario Franchise","Nintendo","Royalty"]],
@@ -2468,7 +2625,9 @@ POOLS.games = { id: 'games', name: 'Video Game Characters', short: 'Video Games'
 ["Shang Tsung","","Soul-stealing Outworld sorcerer",[58,72,60,56,64,66,88,72,74,95,90,84],["Mortal Kombat","Mages","Villains"]],
 ["Goro","","Four-armed Shokan prince, undefeated champion",[44,52,96,98,50,98,58,62,56,52,76,66],["Mortal Kombat","Villains","Fighters"]],
 ["Shao Kahn","","Emperor of Outworld",[60,66,97,86,66,97,60,74,74,80,86,98],["Mortal Kombat","Villains","Royalty"]],
-["Motaro","","Centaurian sub-boss of Shao Kahn's extermination squads",[84,60,92,90,56,92,50,66,68,64,70,76],["Mortal Kombat","Villains","Fighters"]]
+["Motaro","","Centaurian sub-boss of Shao Kahn's extermination squads",[84,60,92,90,56,92,50,66,68,64,70,76],["Mortal Kombat","Villains","Fighters"]],
+["Wario","","Greedy garlic-powered rival of Mario with a crushing shoulder bash",[55,60,84,62,70,84,62,55,62,60,72,55],["Mario Franchise", "Nintendo", "Villains"]],
+["Spawn","","Hellspawn antihero of chains, cape and necroplasm",[82,88,92,74,86,96,88,86,90,80,90,70],["Mortal Kombat", "Fighters", "Assassins"]]
 ]};
 // The original 151 Pokémon from Kanto. Rated by Claude on the universal scale.
 // Order: spd agi str siz lep end tch acc ref iq clu ldr. The fifth field lists types, evolution lines and teams (chemistry links).
@@ -2901,10 +3060,11 @@ const FIGHT_TAGS = {
     'Sersi': 'M', 'Sprite': 'M', 'Monica Rambeau': 'FR', 'America Chavez': 'C', 'Echo': 'C', 'Kingpin': 'C', 'Daredevil': 'C',
     'Jessica Jones': 'C', 'Luke Cage': 'C', 'Iron Fist': 'CM', 'The Punisher': 'RX', 'Deadpool': 'CRX', 'Wolverine': 'C', 'Professor X': 'M',
     'Cassandra Nova': 'M', 'Elektra': 'C', 'Miek': 'C', 'Sentry': 'FC', 'Bill Foster': 'C', 'Jean Grey': 'MF', 'Doctor Doom': 'TMF',
-    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM',
+    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Blade': 'RX', 'Vulcan': 'FRM', 'Surtur': 'CM', 'Gladiator (Marvel)': 'FC', 'Wonder Man': 'C', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM', 'Venom': 'CM', 'Carnage': 'CM', 'Red Hulk': 'C', 'Mephisto': 'MF', 'Colossus': 'C', 'Miles Morales': 'CTM', 'Ebony Maw': 'M', 'Proxima Midnight': 'CR', 'Corvus Glaive': 'C', 'Cull Obsidian': 'C',
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
+    'Twilight Sparkle': 'MF', 'Rainbow Dash': 'F', 'Pinkie Pie': 'C', 'Flame Princess': 'MF', 'Megamind': 'TR', 'Ice King': 'MF', 'Light Fury': 'FR', 'Dragon (Shrek)': 'FR', 'Shere Khan': 'C', 'Princess Bubblegum': 'TM', 'Manny (Ice Age)': 'C', 'The Mask': 'MC', 'White Diamond': 'MR', 'Pink Diamond': 'M', 'Lapis Lazuli': 'MF', 'Amethyst': 'C', 'The Iron Giant': 'FRT', 'Captain Planet': 'FM',
     'Bugs Bunny': 'XC', 'Wile E. Coyote': 'XT', 'Tasmanian Devil': 'C', 'Tweety': 'F', 'Yosemite Sam': 'RX', 'Marvin the Martian': 'RXT',
     'Elmer Fudd': 'R', 'Mickey Mouse': 'M', 'Hercules': 'C', 'Mulan': 'CX', 'Simba': 'C', 'Baloo': 'C', 'Tarzan': 'C', 'Maui': 'MCF',
     'Elsa': 'MR', 'Stitch': 'RTC', 'Buzz Lightyear': 'RF', 'Mr. Incredible': 'C', 'Elastigirl': 'C', 'Violet': 'M', 'Frozone': 'R',
@@ -2918,6 +3078,8 @@ const FIGHT_TAGS = {
   pokemon: { "Bulbasaur": 'CR', "Ivysaur": 'CR', "Venusaur": 'CR', "Charmander": 'R', "Charmeleon": 'R', "Charizard": 'FR', "Squirtle": 'R', "Wartortle": 'R', "Blastoise": 'R', "Caterpie": 'C', "Metapod": 'C', "Butterfree": 'CF', "Weedle": 'CR', "Kakuna": 'CR', "Beedrill": 'CR', "Pidgey": 'CF', "Pidgeotto": 'CF', "Pidgeot": 'CF', "Rattata": 'C', "Raticate": 'C', "Spearow": 'CF', "Fearow": 'CF', "Ekans": 'CR', "Arbok": 'CR', "Pikachu": 'R', "Raichu": 'R', "Sandshrew": 'C', "Sandslash": 'C', "Nidoran♀": 'R', "Nidorina": 'R', "Nidoqueen": 'CR', "Nidoran♂": 'R', "Nidorino": 'R', "Nidoking": 'CR', "Clefairy": 'CM', "Clefable": 'CM', "Vulpix": 'R', "Ninetales": 'R', "Jigglypuff": 'CM', "Wigglytuff": 'CM', "Zubat": 'FR', "Golbat": 'FR', "Oddish": 'CR', "Gloom": 'CR', "Vileplume": 'CR', "Paras": 'C', "Parasect": 'C', "Venonat": 'CR', "Venomoth": 'CR', "Diglett": 'C', "Dugtrio": 'C', "Meowth": 'C', "Persian": 'C', "Psyduck": 'R', "Golduck": 'R', "Mankey": 'C', "Primeape": 'C', "Growlithe": 'R', "Arcanine": 'R', "Poliwag": 'R', "Poliwhirl": 'R', "Poliwrath": 'CR', "Abra": 'M', "Kadabra": 'MT', "Alakazam": 'MT', "Machop": 'C', "Machoke": 'C', "Machamp": 'C', "Bellsprout": 'CR', "Weepinbell": 'CR', "Victreebel": 'CR', "Tentacool": 'R', "Tentacruel": 'R', "Geodude": 'CX', "Graveler": 'CX', "Golem": 'CX', "Ponyta": 'R', "Rapidash": 'R', "Slowpoke": 'MR', "Slowbro": 'MR', "Magnemite": 'RT', "Magneton": 'RT', "Farfetch'd": 'CF', "Doduo": 'CF', "Dodrio": 'CF', "Seel": 'R', "Dewgong": 'R', "Grimer": 'R', "Muk": 'CR', "Shellder": 'R', "Cloyster": 'R', "Gastly": 'FMR', "Haunter": 'FMR', "Gengar": 'MR', "Onix": 'C', "Drowzee": 'M', "Hypno": 'M', "Krabby": 'R', "Kingler": 'CR', "Voltorb": 'RX', "Electrode": 'RX', "Exeggcute": 'CM', "Exeggutor": 'CMX', "Cubone": 'C', "Marowak": 'C', "Hitmonlee": 'C', "Hitmonchan": 'C', "Lickitung": 'C', "Koffing": 'CRX', "Weezing": 'CRX', "Rhyhorn": 'C', "Rhydon": 'C', "Chansey": 'C', "Tangela": 'C', "Kangaskhan": 'C', "Horsea": 'R', "Seadra": 'R', "Goldeen": 'R', "Seaking": 'R', "Staryu": 'R', "Starmie": 'MR', "Mr. Mime": 'MT', "Scyther": 'CF', "Jynx": 'MR', "Electabuzz": 'R', "Magmar": 'R', "Pinsir": 'C', "Tauros": 'C', "Magikarp": 'R', "Gyarados": 'CFR', "Lapras": 'CR', "Ditto": 'CT', "Eevee": 'C', "Vaporeon": 'R', "Jolteon": 'R', "Flareon": 'R', "Porygon": 'CT', "Omanyte": 'CR', "Omastar": 'CR', "Kabuto": 'CR', "Kabutops": 'CR', "Aerodactyl": 'CF', "Snorlax": 'C', "Articuno": 'R', "Zapdos": 'R', "Moltres": 'CR', "Dratini": 'R', "Dragonair": 'R', "Dragonite": 'CFR', "Mewtwo": 'CM', "Mew": 'FM' },
   starwars: { "Luke Skywalker": 'CMF', "Yoda": 'CM', "Obi-Wan Kenobi": 'CM', "Anakin Skywalker": 'CMF', "Mace Windu": 'CM', "Qui-Gon Jinn": 'CM', "Ahsoka Tano": 'CM', "Plo Koon": 'CMF', "Kit Fisto": 'CM', "Aayla Secura": 'CM', "Kanan Jarrus": 'CM', "Ezra Bridger": 'CMR', "Cal Kestis": 'CM', "Grogu": 'M', "Rey": 'CM', "Kylo Ren": 'CM', "Leia Organa": 'RM', "Padmé Amidala": 'R', "Darth Vader": 'CM', "Emperor Palpatine": 'MR', "Darth Maul": 'CM', "Count Dooku": 'CM', "General Grievous": 'C', "Asajj Ventress": 'CM', "Savage Opress": 'CM', "Grand Inquisitor": 'CM', "Reva": 'CM', "Supreme Leader Snoke": 'M', "Han Solo": 'RF', "Chewbacca": 'RC', "Lando Calrissian": 'RF', "Wedge Antilles": 'FR', "Nien Nunb": 'F', "Admiral Ackbar": 'T', "Bail Organa": 'R', "Jyn Erso": 'RC', "Cassian Andor": 'R', "K-2SO": 'CT', "Chirrut Îmwe": 'C', "Baze Malbus": 'R', "Saw Gerrera": 'RX', "Hera Syndulla": 'F', "Sabine Wren": 'XRF', "Zeb Orrelios": 'C', "Chopper": 'T', "Poe Dameron": 'FR', "Finn": 'R', "Rose Tico": 'T', "Admiral Holdo": 'F', "R2-D2": 'T', "BB-8": 'T', "IG-11": 'RX', "Battle Droid": 'R', "Droideka": 'R', "Grand Admiral Thrawn": 'T', "Director Krennic": 'R', "Moff Gideon": 'RC', "Stormtrooper": 'R', "Death Trooper": 'R', "Captain Phasma": 'R', "General Hux": 'R', "Boba Fett": 'RFX', "Jango Fett": 'RFX', "The Mandalorian": 'RFC', "Bo-Katan Kryze": 'RFC', "Cad Bane": 'R', "Fennec Shand": 'R', "Aurra Sing": 'R', "Bossk": 'R', "IG-88": 'RX', "Greedo": 'R', "Cara Dune": 'RC', "Cobb Vanth": 'R', "Greef Karga": 'R', "Kuiil": 'T', "Migs Mayfeld": 'R', "Captain Rex": 'R', "Commander Cody": 'R', "Hunter": 'RC', "Wrecker": 'XC', "Tech": 'T', "Crosshair": 'R', "Omega": 'R', "Qi'ra": 'CR', "Tobias Beckett": 'R', "Dryden Vos": 'C', "Enfys Nest": 'CF', "Rancor": 'C', "Wampa": 'C', "Wicket": 'R', "Jar Jar Binks": 'C', "Watto": 'F', "Maz Kanata": 'T', "Grand Moff Tarkin": 'T', "Mon Mothma": 'T', "Abeloth": 'CM', "The Father": 'MF', "The Son": 'MFC', "The Daughter": 'MFC', "Darth Revan": 'CM', "Darth Bane": 'CM', "Darth Plagueis": 'M', "Darth Nihilus": 'M', "Exar Kun": 'CM', "Starkiller": 'CM' },
   games: {
+    'Spawn': 'CMRF',
+    'Wario': 'C',
     'Mario': 'CR', 'Luigi': 'CR', 'Princess Peach': 'F', 'Bowser': 'CR', 'Yoshi': 'C', 'Donkey Kong': 'CR', 'Wreck-It Ralph': 'C', 'Diddy Kong': 'FR', 'Link': 'CRX',
     'Zelda': 'M', 'Ganondorf': 'MC', 'Samus Aran': 'RXT', 'Kirby': 'CF', 'King Dedede': 'C', 'Meta Knight': 'CF', 'Pikachu': 'R', 'Charizard': 'FR',
     'Mewtwo': 'MF', 'Professor Oak': 'T', 'Jigglypuff': 'M', 'Fox McCloud': 'RTF', 'Falco Lombardi': 'RF', 'Captain Falcon': 'C', 'Ness': 'M',
@@ -3064,7 +3226,7 @@ const SYN_DEF = {
     ['devourer', 'Galactus and His Herald', 1, ['Galactus', 'Silver Surfer']],
     ['tbolts', 'Thunderbolts*', 1, ['Yelena Belova', 'Winter Soldier', 'Red Guardian', 'Ghost', 'John Walker', 'Taskmaster', 'Sentry', 'Valentina Allegra de Fontaine']],
     ['revengers', 'Revengers of Sakaar', 0.9, ['Thor', 'Hulk', 'Valkyrie', 'Loki', 'Korg', 'Miek', 'Grandmaster']],
-    ['cosmic', 'Cosmic Beings', 0.6, ['Galactus', 'Silver Surfer', 'Ego', 'The Watcher', 'Franklin Richards', 'Sentry', 'Knull']],
+    ['cosmic', 'Cosmic Beings', 0.6, ['Galactus', 'Silver Surfer', 'Ego', 'The Watcher', 'Franklin Richards', 'Sentry', 'Knull', 'Vulcan', 'Surtur', 'Gladiator (Marvel)']],
     ['celestials', 'Celestials', 0.8, ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor']],
     ['whatif', 'What If...?', 1, ['The Watcher', 'Captain Carter']],
   ],
@@ -3933,7 +4095,7 @@ function sportGlyph(sportKey) {
 // Player tokens: a designed jersey for every candidate. No photos or character art.
 // Pool sets the kit colors; on the field the jersey takes the team color.
 const JERSEY = 'M12 4 L16 4 Q20 8.5 24 4 L28 4 L36.5 10.5 L32.5 17.5 L29 15.5 L29 35.5 Q20 37.5 11 35.5 L11 15.5 L7.5 17.5 L3.5 10.5 Z';
-const POOL_KIT = { nba: ['#1D4E9E', '#F2B33A'], mcu: ['#B4232A', '#F5C64F'], toons: ['#6A3BB8', '#FF8C2A'], muppets: ['#2E8B45', '#F7D84A'], games: ['#3A3F8F', '#5BD2F0'], pokemon: ['#E0662A', '#1F3A68'], starwars: ['#1C1C1C', '#FFE81F'], dc: ['#2157A5', '#F9C53C'], lotr: ['#3C6540', '#D6B86E'], harrypotter: ['#604A7C', '#D8B777'], actionmovies: ['#772B23', '#F5B96B'] };
+const POOL_KIT = { nba: ['#1D4E9E', '#F2B33A'], mcu: ['#B4232A', '#F5C64F'], toons: ['#6A3BB8', '#FF8C2A'], muppets: ['#2E8B45', '#F7D84A'], games: ['#3A3F8F', '#5BD2F0'], pokemon: ['#E0662A', '#1F3A68'], starwars: ['#1C1C1C', '#FFE81F'], dc: ['#2157A5', '#F9C53C'], lotr: ['#3C6540', '#D6B86E'], harrypotter: ['#604A7C', '#D8B777'], actionmovies: ['#772B23', '#F5B96B'], anime: ['#D9442B', '#FFE08A'] };
 const CUSTOM_KIT = ['#0F7C8C', '#F4E9D8'];
 // Real jersey numbers for the NBA pool (the number each is best known for).
 const NBA_NUM = {
@@ -4390,6 +4552,7 @@ const S = {
   guideQuery: '',
   guideScores: false,
   gen: null,            // pool generation progress
+  tiers: DA_TIER_FILTER.load(localStorage), // power tier filter (setup option, every drafting mode)
 };
 function saveChamp() {
   if (S.mode === 'h2h' || S.mode === 'grid' || S.mode === 'gauntlet') return;
@@ -4403,7 +4566,7 @@ POOLS.mashup = { id: 'mashup', name: 'All-Star Mashup', short: 'Mashup', blurb: 
 function mashupOnly(id) { const seen = new Set(getCands('games').map(c => c.n)); return getCands(id).filter(c => !seen.has(c.n)); }
 // Mashup selections are encoded in the pool ID so saved drafts and multiplayer
 // contests preserve the exact same universe subset across devices.
-const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr', 'harrypotter', 'actionmovies', 'mashup'];
+const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr', 'harrypotter', 'actionmovies', 'anime', 'mashup'];
 if (POOLS.rangers) BUILTIN.splice(BUILTIN.indexOf('mashup'), 0, 'rangers');
 const MASHUP_SOURCES = BUILTIN.filter(id => id !== 'mashup');
 function isMashupId(id) { return id === 'mashup' || (typeof id === 'string' && id.startsWith('mashup:')); }
@@ -4446,6 +4609,17 @@ function getCands(id) {
   return (candCache[id] = poolCandidates(p));
 }
 function candById(poolId, cid) { return getCands(poolId).find(c => c.id === cid) || null; }
+// The characters that may be OFFERED: the pool minus any power tiers switched off at setup (data/power-tier-filter.js).
+// getCands stays the whole pool so saved drafts, ids and shared modes always resolve. tiers: an array, 'all', or the player's setting.
+function draftCands(id, tiers = S.tiers) { return DA_TIER_FILTER.filter(getCands(id), tiers); }
+function contestCands(d) { return draftCands(d.poolId, d.rules?.tiers || 'all'); }
+function tierFilterPanel(poolId, scope, sportKey) {
+  const tiers = scope === 'camp' ? S.campaign.tiers : S.tiers, n = poolId ? draftCands(poolId, tiers).length : null;
+  const need = sportKey && SPORTS[sportKey] ? SPORTS[sportKey].pos.length * 2 : 0;
+  return DA_TIER_FILTER.panelHTML({ tiers, scope, count: n ?? undefined, short: n != null && need && n < need,
+    disabled: scope === 'camp' && !campaignSettingsOpen(), note: scope === 'camp' ? 'Choose which kinds of characters can appear in this campaign, for you and the CPU.'
+      : scope === 'h' ? 'Choose which kinds of characters can appear in this contest. Your opponent drafts under the same rule.' : undefined });
+}
 function poolFaces(id) {
   const all = getCands(id), n = all.length, k = Math.min(6, n);
   if (!k) return '';
@@ -4532,7 +4706,7 @@ function renderField(sportKey, roster, o = {}) {
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
     const gr = '';
-    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig', full: true, px: 168 })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" style="left:${p.x}%;top:${p.y}%" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}${c ? `<span class="tag"><b>${p.ab}</b> <span class="nm">${esc(c.n)}</span></span>` : ''}${gr}</button>`;
   };
   const side = p => {
@@ -4540,13 +4714,14 @@ function renderField(sportKey, roster, o = {}) {
     const cls = ['side-node', c ? 'filled' : '', o.sel === p.id ? 'active' : '', o.invalidSlots?.has(p.id) ? 'invalid' : '', o.forced === p.id || (o.targets && !c) ? 'forced' : '', o.variantSlots?.has(p.id) ? 'variant-ready' : '', o.variantShakeSlot===p.id?'campaign-surge-shake':''].join(' ');
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
-    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
+    const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc side-hex' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
     return `<button class="${cls}" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c?': '+esc(c.n):' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}<span class="lbl"><small>${esc(p.nm)}${p.id === 'mb2' ? ' · subs for libero' : p.bench ? ' · lifts the whole squad' : ''}</small><b>${c ? esc(c.n) : 'Open'}</b></span></button>`;
   };
   const sides=sp.pos.filter(p=>p.side);
-  return `<div class="field-wrap ${dense ? 'dense' : ''}" style="--team:${team}">
+  // The field wears the hero-select lobby's look in every mode: a dark stage, the drafted figures standing on it.
+  return `<div class="field-wrap hero-field ${dense ? 'dense' : ''} ${o.team === 'opp' ? 'theirs' : ''}" style="--team:${team}">
     ${o.coachFirst?`<div class="sideline h2h-coach-first">${sides.filter(p=>p.coach).map(side).join('')}</div>`:''}
-    <div class="field ${sportKey === 'hockey' ? 'light' : ''}" style="aspect-ratio:${sp.aspect};--field-ratio:${sp.aspect}">${surfaceSVG(sportKey)}${sp.pos.filter(p => !p.side).map(node).join('')}</div>
+    <div class="field" style="aspect-ratio:${sp.aspect};--field-ratio:${sp.aspect}">${surfaceSVG(sportKey)}${sp.pos.filter(p => !p.side).map(node).join('')}</div>
     <div class="sideline">${sides.filter(p=>!o.coachFirst||!p.coach).map(side).join('')}</div>
   </div>`;
 }
@@ -4734,7 +4909,7 @@ function guideCollection(id) {
         effect:force?(profile.effect||'')+' ToonForce multiplies this character\'s normal role fit by ×'+toonForceMultiplier({pool:'toons',n:name},'basketball',{})+' in regulated sports and ×'+toonForceMultiplier({pool:'toons',n:name},'brawl',{})+' in Battle Royale; no team-wide aura.':profile.effect}];
     }));
   }
-  if (['dc','lotr','harrypotter'].includes(id)) {
+  if (['dc','lotr','harrypotter','anime'].includes(id)) {
     return Object.fromEntries(getCands(id).map(c => {
       const research = window.DA_POOL_LORE?.[id]?.[c.n] || {};
       return [c.n, {
@@ -4753,7 +4928,7 @@ function guideCollection(id) {
 }
 function renderGuideModal() {
   if (S.modal !== 'guide') return '';
-  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter'].filter(p => Object.keys(guideCollection(p)).length);
+  const enabled = ['mcu','toons','muppets','games','dc','lotr','harrypotter','anime'].filter(p => Object.keys(guideCollection(p)).length);
   if (!enabled.includes(S.guidePool)) S.guidePool = enabled[0] || 'mcu';
   const coll = guideCollection(S.guidePool);
   const names = Object.keys(coll);
@@ -4765,7 +4940,7 @@ function renderGuideModal() {
   const bullets = (items, empty) => list(items).length ? '<ul>' + list(items).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p class="muted">'+esc(empty)+'</p>';
   return `<div class="modal-back" data-act="close-modal"><div class="modal guide-modal" role="dialog" aria-modal="true" aria-label="Character research guide" data-stop="1">
     <div class="row" style="justify-content:space-between"><div><span class="eyebrow">Draft Anything research</span><h2 class="h">Character Guide</h2></div><button class="btn small" data-act="close-modal">Close</button></div>
-    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':'Cartoons'}</button>`).join('')}
+    <div class="guide-controls">${enabled.map(p=>`<button class="btn small" data-act="guide-pool" data-pool="${p}" aria-pressed="${S.guidePool===p}">${p==='mcu'?'Marvel':p==='muppets'?'Muppets':p==='games'?'Games':p==='dc'?'DC':p==='lotr'?'Middle-earth':p==='harrypotter'?'Harry Potter':p==='anime'?'Anime':'Cartoons'}</button>`).join('')}
       <input id="guide-q" aria-label="Find a character" type="search" data-input="guide-q" placeholder="Search ${names.length} characters" value="${esc(S.guideQuery)}">
       <button class="btn small" data-act="guide-reveal">${S.guideScores?'Hide scores':'Reveal scores'}</button>
     </div>
@@ -4801,7 +4976,7 @@ function poolPicker(cur, act, sportKey) {
   const ids = [...BUILTIN, ...Object.keys(S.custom).filter(k => !builtinNames.has(String(S.custom[k].name).toLowerCase()) || k === cur).sort((a, b) => (S.custom[b].createdAt || 0) - (S.custom[a].createdAt || 0))];
   const need = SPORTS[sportKey].pos.length;
   const cards = ids.map(id => {
-    const p = getPool(id), n = getCands(id).length;
+    const p = getPool(id), n = draftCands(id).length;
     const small = n < need * 2;
     return `<button class="pool" data-act="${act}" data-pool="${id}" aria-pressed="${id === 'mashup' ? isMashupId(cur) : cur === id}" ${small ? 'disabled title="Too few candidates for this sport"' : ''}>
       <b>${esc(p.name)}</b><span>${esc(p.blurb || '')}${p.topic ? '' : ''}</span><span class="num">${n} candidates${S.custom[id] ? ' · made with Claude' : ''}</span>${poolFaces(id) ? `<span class="faces" aria-hidden="true">${poolFaces(id)}</span>` : ''}</button>`;
@@ -4815,13 +4990,13 @@ function poolPicker(cur, act, sportKey) {
       <div class="mashup-tools"><button class="btn small" data-act="mashup-all" data-scope="${scope}">Select all</button>
         <button class="btn small" data-act="mashup-clear" data-scope="${scope}">Clear all</button></div>
       <div class="mashup-options">${MASHUP_SOURCES.map(id => `<button class="mashup-option" type="button" data-act="mashup-toggle" data-scope="${scope}" data-pool="${id}" aria-pressed="${selectedSet.has(id)}"><span class="mashup-check">${selectedSet.has(id) ? '✓' : '＋'}</span><span><b>${esc(POOLS[id].name)}</b><small>${getCands(id).length} characters</small></span></button>`).join('')}</div>
-      <div class="note mashup-status">${getCands(cur).length} characters available${!selected.length ? ' · Select at least one pool to continue' : ''}</div>
+      <div class="note mashup-status">${draftCands(cur).length} characters available${!selected.length ? ' · Select at least one pool to continue' : ''}</div>
     </div>`;
   })() : '';
-  return `<div class="pools">${cards}<button class="pool gen" data-act="gen-open" aria-pressed="false"><b>＋ Any topic you like</b><span>Type a topic (Harry Potter, dog breeds, your favorite show) and Claude builds a rated pool.</span></button></div>${mashupSelector}${renderGen()}`;
+  return `<div class="pools">${cards}<button class="pool gen" data-act="gen-open" aria-pressed="false"><b>＋ Any topic you like</b><span>Type a topic (Harry Potter, dog breeds, your favorite show) and Claude builds a rated pool.</span></button></div>${mashupSelector}${tierFilterPanel(cur, act === 'h-pool' ? 'h' : 'c', sportKey)}${renderGen()}`;
 }
 function champLimits() {
-  const c = S.champ, n = getCands(c.poolId).length;
+  const c = S.champ, n = draftCands(c.poolId).length;
   const maxOpp = Math.min(15, maxTeams(c.sport, n) - 1);
   return { n, maxOpp, ok: maxOpp >= 3 };
 }
@@ -4837,7 +5012,7 @@ function renderChampSetup() {
       <div class="panel rules"><label class="field-label" for="c-team"><span>Team name</span><input id="c-team" type="text" maxlength="32" placeholder="Chicago Originals" value="${esc(c.teamName)}" data-input="c-team"></label>
       <div class="field-label"><span>The season</span><small class="note" style="margin-top:4px">${esc(SEASONS[c.sport].league)}-style, ${LEAGUE_SIZE[c.sport]} teams: ${esc(SEASONS[c.sport].desc)}.</small></div></div>
     </div>
-    <div class="cta-row"><button class="btn primary big" data-act="c-start" ${getCands(c.poolId).length >= SPORTS[c.sport].pos.length ? '' : 'disabled'}>Start casting</button><span class="note">Pick anyone. No limits, no clock.</span></div>
+    <div class="cta-row"><button class="btn primary big" data-act="c-start" ${draftCands(c.poolId).length >= SPORTS[c.sport].pos.length ? '' : 'disabled'}>Start casting</button><span class="note">Pick anyone. No limits, no clock.</span></div>
   </section>`;
   return `<section class="setup">
     ${handMode() ? `<div class="mode-intro panel"><b>Dealt Hand</b><span>Everyone draws up to ${HAND_SIZE} cards from one shuffled deck. Choose one for any open spot; the rest go to a shared discard pile. Discards are reshuffled only when the deck runs out. Picks are final, with ${REDEALS} player redeals per draft. Rival teams draft alongside you, then everyone plays the season and playoffs.</span></div>` : ''}
@@ -4872,7 +5047,7 @@ function takenIds() {
   for (const r of c.ai || []) for (const x of Object.values(r)) t.add(x.id);
   return t;
 }
-function availCands() { const t = takenIds(); return getCands(S.champ.poolId).filter(x => !t.has(x.id)); }
+function availCands() { const t = takenIds(); return draftCands(S.champ.poolId).filter(x => !t.has(x.id)); }
 // All teams share a shuffled draw pile and discard pile. Persist IDs, not candidate objects.
 function shuffleDeck(cards, rng = Math.random) {
   const a = cards.slice();
@@ -4941,12 +5116,12 @@ function initHandDraft() {
   c.queue = []; for (let r = 0; r < P; r++) c.queue.push(...(r % 2 === 0 ? order : [...order].reverse()));
   c.ai = Array.from({ length: c.opps }, () => ({}));
   c.draftOpps = c.opps;
-  c.deck = shuffleDeck([...new Set(getCands(c.poolId).map(x => x.id))]);
+  c.deck = shuffleDeck([...new Set(draftCands(c.poolId).map(x => x.id))]);
   c.discard = [];
   advanceDraft();
 }
 function advanceDraft() {
-  const c = S.champ, hb = handBase(c.sport, c.poolId, getCands(c.poolId));
+  const c = S.champ, hb = handBase(c.sport, c.poolId, draftCands(c.poolId));
   ensureSharedDeck();
   while (c.pickIdx < c.queue.length && c.queue[c.pickIdx] !== 0) {
     const team = c.queue[c.pickIdx] - 1;
@@ -4968,6 +5143,7 @@ function placeFromHand(slot, cid) {
   c.roster[slot] = cand;
   c.hand = [];
   c.pickIdx++;
+  dealLobbyClosed = false; // the next hand opens in the hero-select screen
   advanceDraft();
 }
 // Random-roster rival: a random available candidate in a random open spot.
@@ -5028,6 +5204,7 @@ function handPoolMark(poolId) {
     dc: '<path d="M12 2.5 20 6v6c0 5-3.3 8.1-8 9.5C7.3 20.1 4 17 4 12V6z"/><path d="m14.2 6-5.7 7h4l-2 5 5.7-7h-4z"/>',
     lotr: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.7"/><path d="M8 5.1 12 2.2l4 2.9M7 18.9l5 2.7 5-2.7"/>',
     harrypotter: '<path d="m5 19 12-12m-2-2 4 4M4 20l2-2M7 4l.8 2.2L10 7l-2.2.8L7 10l-.8-2.2L4 7l2.2-.8zM19.5 14l.6 1.5 1.4.5-1.4.5-.6 1.5-.5-1.5-1.5-.5 1.5-.5z"/>',
+    anime: '<path d="M12 3.5c4.7 0 8.5 3.8 8.5 8.5s-3.8 8.5-8.5 8.5S3.5 16.7 3.5 12 7.3 3.5 12 3.5z"/><path d="m12 7 1.3 3.2 3.4.2-2.6 2.2.8 3.4-2.9-1.8-2.9 1.8.8-3.4-2.6-2.2 3.4-.2z"/>',
     mashup: '<path d="m12 2 2.1 7 7.4 3-7.4 2.9L12 22l-2.1-7.1L2.5 12l7.4-3zM19 3l.6 1.6L21 5l-1.4.6L19 7l-.5-1.4L17 5l1.5-.4z"/>'
   };
   const kind = Object.hasOwn(glyphs,poolId) ? poolId : 'custom';
@@ -5071,12 +5248,55 @@ function handPanelHTML() {
 
 
 /* A new hand opens as a three-card dialog; position placement stays on the field. */
+// A dealt hand in the Campaign's hero-select lobby: your team down one side, a rival down the other,
+// the dealt cards as the grid, a large preview and Lock in. Once a card is locked in, the open spots in
+// your team column are where it goes. o: {sport, roster, name, theirs, theirName, cards, chosen, pickAct,
+// infoAct, eyebrow, actions, key, headExtra, round}.
+function dealLobbyHTML(o) {
+  const chosen = o.chosen ? o.cards.find(x => x.id === o.chosen) : null;
+  const preview = chosen
+    ? DA_HERO_LOBBY.previewHTML({ pickAct: o.pickAct, slot: 'deal-placing', current: chosen, readOnly: true, label: 'Locked in', note: 'Tap an open spot in your team to place them' })
+    : DA_HERO_LOBBY.previewHTML({ pickAct: o.pickAct, infoAct: o.infoAct, slot: 'deal:' + o.round, current: null });
+  const grid = o.cards.map(x => {
+    const pool = getPool(x.pool), origin = pool ? pool.short || pool.name : '';
+    return `<button class="cand ${chosen && chosen.id === x.id ? 'chosen' : ''}" data-act="${esc(o.pickAct)}" data-cid="${esc(x.id)}" ${chosen ? 'disabled' : ''}>${avatar(x)}<span class="who"><b>${esc(x.n)}</b><small>${esc(x.t)}</small></span><span class="meta">${chosen && chosen.id === x.id ? 'Locked in' : esc(origin)}</span></button>`;
+  }).join('');
+  return `<div class="panel picker open lobby deal-lobby" role="dialog" aria-modal="true" aria-label="Choose a character from your three-card hand">
+    ${lobbyTeamHTML(o.sport, o.roster, { name: o.name, key: o.key, placing: !!chosen, readOnly: !chosen })}
+    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><div class="eyebrow">${esc(o.eyebrow)}</div><h3 class="h">${chosen ? 'Place ' + esc(chosen.n) : 'Choose your character'}</h3></div>
+      <div class="row" style="flex-wrap:nowrap">${o.actions || ''}</div></div></div>
+      ${preview}
+      <div class="picker-list-shell"><div class="plist hero-grid deal-grid">${grid}</div></div></div>
+    ${o.theirs ? lobbyTeamHTML(o.sport, o.theirs, { theirs: true, name: o.theirName, key: o.key }) : ''}
+  </div>`;
+}
+// The rival shown opposite you in a Dealt Hand draft: whoever picked just before you (or picks next).
+function dealRival(c) {
+  if (!Array.isArray(c.queue) || !Array.isArray(c.ai)) return null;
+  for (let j = c.pickIdx - 1; j >= 0; j--) if (c.queue[j] !== 0) return c.queue[j] - 1;
+  for (let j = c.pickIdx + 1; j < c.queue.length; j++) if (c.queue[j] !== 0) return c.queue[j] - 1;
+  return null;
+}
+let dealLobbyClosed = false; // the player closed the Dealt Hand lobby to use the field (until the next hand)
 function renderDealPopup() {
   const c = S.champ;
-  if (!handMode() || c.stage !== 'draft' || c.handSel || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
+  if (!handMode() || c.stage !== 'draft' || c.surgeDialog || c.surgeReveal || !c.hand?.length ||
       rosterFull(c.sport, c.roster)) return '';
   const sp = SPORTS[c.sport];
   const filled = sp.pos.filter(p => c.roster[p.id]).length;
+  if (window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready()) {
+    handDealPending = false;
+    if (dealLobbyClosed) return '';
+    const rival = dealRival(c);
+    return dealLobbyHTML({ sport: c.sport, roster: c.roster, name: c.teamName || suggestedTeamName(c.poolId), key: 'deal',
+      theirs: rival != null ? c.ai[rival] : null, theirName: rival != null ? 'Rival ' + (rival + 1) : '',
+      cards: c.hand, chosen: c.handSel, pickAct: 'hand-pick', infoAct: 'hand-info', round: c.pickIdx,
+      eyebrow: `Dealt Hand · Round ${filled + 1} of ${sp.pos.length}`,
+      actions: (c.handSel ? '<button class="btn small" data-act="hand-reselect">Change character</button>'
+        : `<button type="button" class="btn small" data-act="hand-redeal" ${canRedeal() ? '' : 'disabled'} title="${c.redeals > 0 && !canRedeal() ? 'Not enough other cards left to redeal' : ''}">Redeal · <span class="num">${c.redeals} left</span></button>`)
+        + '<button type="button" class="btn small" data-act="hand-lobby-close" aria-label="Close to see the field">Field</button>' });
+  }
+  if (c.handSel) return '';
   const animateDeal = handDealPending;
   handDealPending = false;
   return `<div class="modal-back deal-popup-back">
@@ -5109,7 +5329,7 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
     const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
     if (o.theirs && !o.act) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
     if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
-    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''} ${o.placing && !c ? 'target' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c || o.placing && c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
   }).join('');
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
@@ -5128,20 +5348,20 @@ function pickerHTML(o) {
   const sp = SPORTS[o.sportKey];
   if (!o.sel) return '';
   const pos = sp.pos.find(p => p.id === o.sel);
-  // Head-to-Head keeps the sheet (its pick clock must stay in view); everywhere else this is the full-screen lobby.
-  return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName, key: 'champ' }) : ''}
-    <div class="lobby-main"><div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
+  // Every draft uses the full-screen hero-select lobby (Head-to-Head shows its pick clock inside it).
+  return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName, key: o.key || 'champ' }) : ''}
+    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly})}
-    <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${getCands(o.poolId).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
+    <div class="picker-tools"><input type="text" id="pick-q" placeholder="Search ${(o.cands || draftCands(o.poolId)).length} candidates" value="${esc(o.query || '')}" data-input="pick-q" autocomplete="off"></div>
     <div class="picker-list-shell"><div class="plist hero-grid" id="plist">${plistHTML(o)}</div>${pickerIndexHTML('plist')}</div></div>
-    ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName, key: 'champ' }) : ''}`;
+    ${o.oppRoster ? lobbyTeamHTML(o.sportKey, o.oppRoster, { theirs: true, name: o.oppName, key: o.key || 'champ' }) : ''}`;
 }
 function plistHTML(o) {
   const sp = SPORTS[o.sportKey], pos = sp.pos.find(p => p.id === o.sel);
   const q = (o.query || '').trim().toLowerCase();
-  let list = getCands(o.poolId).filter(c => !q || c.n.toLowerCase().includes(q) || c.t.toLowerCase().includes(q));
+  let list = (o.cands || draftCands(o.poolId)).filter(c => !q || c.n.toLowerCase().includes(q) || c.t.toLowerCase().includes(q));
   list = [...list].sort((a, b) => a.n.localeCompare(b.n));
   if (!list.length) return `<div class="empty-state">No one matches “${esc(o.query)}”.</div>`;
   return list.map(c => {
@@ -5167,13 +5387,13 @@ function renderChampDraft() {
   const panel = handMode() ? `<div class="panel deal-placement-panel">
     <div class="eyebrow">Dealt Hand · Round ${filled + 1} of ${sp.pos.length}</div>
     <h3 class="h">${selectedHandCharacter ? 'Place ' + esc(selectedHandCharacter.n) : full ? 'Roster complete' : 'Choose your card'}</h3>
-    <p class="note">${selectedHandCharacter ? 'Tap any open position on the field. Your pick is only final once placed.' : full ? 'Ready to simulate your championship.' : 'Your three cards are ready in the selection popup.'}</p>
-    ${selectedHandCharacter ? '<button class="btn" data-act="hand-reselect">Change character</button>' : ''}
+    <p class="note">${selectedHandCharacter ? 'Tap any open position on the field. Your pick is only final once placed.' : full ? 'Ready to simulate your championship.' : 'Your three cards are waiting in the hero-select screen.'}</p>
+    <div class="row">${full ? '' : '<button class="btn primary" data-act="hand-lobby-open">' + (selectedHandCharacter ? 'Back to hero select' : 'Show my hand') + '</button>'}${selectedHandCharacter ? '<button class="btn" data-act="hand-reselect">Change character</button>' : ''}</div>
   </div>` : c.sel
     ? `<div class="panel picker open lobby">${pickerHTML({ lobby: true, sportKey: c.sport, poolId: c.poolId, sel: c.sel, roster: c.roster, teamName: c.teamName, taken: champTaken(), showRatings: c.showRatings, query: c.query, canRemove: !!c.roster[c.sel], closeAct: 'c-close', pickAct: 'c-pick' })}</div><div class="sheet-backdrop open" data-act="c-close"></div>`
     : `<div class="panel" style="padding:14px"><b>${full?'Roster ready':'Build your lineup on the field'}</b><p class="note" style="margin:7px 0">${filled}/${sp.pos.length} selected. Tap a field position to draft or replace; hold a filled position to drag and swap.</p>${full?'':`<button class="linkish" data-act="c-random">Fill the rest at random</button>`}</div>`;
   return `<div class="board-head"><div class="title"><span class="eyebrow">${handMode() ? 'Dealt Hand' : 'Championship · fan-cast'} · ${esc(sp.name)} · ${esc(pool ? pool.short || pool.name : '')}</span><h2 class="h">${esc(c.teamName || (handMode() ? suggestedTeamName(c.poolId) : 'Your team'))}</h2></div>
-      <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}` : ""}
+      <span class="chip"><span class="num">${filled}/${sp.pos.length}</span> ${handMode() ? 'filled' : 'cast'}</span>${handMode() ? `<span class="chip">${c.opps} rival teams</span>${selectedHandCharacter ? `<button class="btn primary hand-reselect-btn" data-act="hand-reselect">↶ Change character</button>` : ""}${dealLobbyClosed && !full && c.hand?.length ? `<button class="btn primary" data-act="hand-lobby-open">${selectedHandCharacter ? 'Hero select' : 'Show my hand'}</button>` : ''}` : ""}
       <button class="btn" data-act="c-setup">Change setup</button>
       ${handMode() ? `<button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Simulate championship</button>` : `<button class="btn" data-act="c-share" ${full ? '' : 'disabled'}>Share lineup</button><button class="btn primary" data-act="c-sim" ${full ? '' : 'disabled'}>Play the season</button>`}</div>
     ${boardSurgeSlots(c).size?'<p class="note campaign-surge-hint">Tap a glowing character to activate their secret Variant Surge.</p>':''}
@@ -5188,7 +5408,7 @@ function runChampionship(armyId) {
   const seed = Date.now() + ':' + Math.random();
   const rng = rngFrom(seed);
   const mine = new Set(Object.values(c.roster).map(x => x.id));
-  const remaining = getCands(c.poolId).filter(x => !mine.has(x.id));
+  const remaining = draftCands(c.poolId).filter(x => !mine.has(x.id));
   const ai = handMode() && handDraftReady() ? c.ai.map(r => ({ ...r }))
     : handMode() && c.rivals in RIVAL_NOISE ? aiHandDraft(c.sport, remaining, c.opps, rng, HAND_SIZE, RIVAL_NOISE[c.rivals])
     : handMode() ? randomRosters(c.sport, remaining, c.opps, rng)
@@ -5290,7 +5510,7 @@ function champResultText() {
 // Each opponent comes from ONE universe (NBA, Marvel, Cartoons, Muppets); mixed All-Star
 // teams only show up when you cast from the All-Star Mashup yourself.
 const LEAGUE_SIZE = { basketball: 30, football: 16, soccer: 20, baseball: 30, hockey: 32, volleyball: 14, brawl: 16 };
-const UNIVERSE_LABEL = { nba: 'NBA', mcu: 'Marvel', toons: 'Cartoons', muppets: 'Muppets', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', dc: 'DC Comics', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', mashup: 'All-Stars' };
+const UNIVERSE_LABEL = { nba: 'NBA', mcu: 'Marvel', toons: 'Cartoons', muppets: 'Muppets', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', dc: 'DC Comics', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', mashup: 'All-Stars' };
 function universeLabel(id) { return UNIVERSE_LABEL[id] || (S.custom[id] ? (S.custom[id].short || S.custom[id].name) : 'Custom'); }
 
 function shuffleWith(arr, rng) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -5315,7 +5535,7 @@ function buildCrossLeague(sportKey, userPoolId, userRoster, rng) {
   const U = isMashupId(userPoolId) ? mashupSources(userPoolId) : BUILTIN.filter(id => id !== 'mashup');
   if (isMashupId(userPoolId)) U.push(userPoolId);
   else if (!U.includes(userPoolId) && getPool(userPoolId)) U.push(userPoolId);
-  const avail = u => getCands(u).filter(c => !used.has(c.id));
+  const avail = u => draftCands(u).filter(c => !used.has(c.id));
   // A team from one universe aimed at a strength target: the best lineup that universe can make from
   // only its weakest slice of available talent. A bigger slice makes a stronger team, so the slice is
   // searched until the team lands near the target. Any universe can field a contender or a long shot.
@@ -5560,7 +5780,7 @@ function h2hDealtHand(d,k=d.picks.length) {
   // Each pick's offer is derived from the same shuffled, contest-seeded deck.
   // Both players see identical choices for that pick; refreshes cannot reroll.
   const taken=new Set((d.picks||[]).map(p=>p.cid));
-  const deck=getCands(d.poolId).slice(),rng=rngFrom('h2h-hand|'+d.code+'|'+d.poolId);
+  const deck=contestCands(d).slice(),rng=rngFrom('h2h-hand|'+d.code+'|'+d.poolId);
   for(let i=deck.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]];}
   const current=deck.slice(k*HAND_SIZE,(k+1)*HAND_SIZE).filter(c=>!taken.has(c.id));
   if(current.length===HAND_SIZE)return current;
@@ -5572,10 +5792,18 @@ function h2hDealtHand(d,k=d.picks.length) {
   for(let i=remaining.length-1;i>0;i--){const j=Math.floor(fallbackRng()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]];}
   return current.concat(remaining.slice(0,HAND_SIZE-current.length));
 }
-function renderH2HHandPopup(d,me,k){
-  if(d.rules?.style!=='hand'||sideForPick(k,d)!==me||S.h2h.handPick)return '';
+function renderH2HHandPopup(d,me,k,clock=''){
+  if(d.rules?.style!=='hand'||sideForPick(k,d)!==me)return '';
   const cards=h2hDealtHand(d,k);
   if(!cards.length)return '';
+  if(window.DA_HERO_LOBBY&&DA_HERO_LOBBY.ready()){
+    const opp=me==='guest'?'host':'guest';
+    return dealLobbyHTML({sport:d.sport,roster:rosterOf(d,me),name:contestName(d,me),theirs:rosterOf(d,opp),theirName:contestName(d,opp),key:'h2h',
+      cards,chosen:S.h2h.handPick,pickAct:'h-hand-select',infoAct:'h-hand-info',round:k,headExtra:clock,
+      eyebrow:`Head-to-Head · Dealt Hand · Pick ${k+1}`,
+      actions:S.h2h.handPick?'<button class="btn small" data-act="h-hand-reselect">Change character</button>':''});
+  }
+  if(S.h2h.handPick)return '';
   return `<div class="modal-back deal-popup-back h2h-deal-back">
     <div class="modal board hand deal-popup" role="dialog" aria-modal="true" aria-label="Head-to-Head three-card hand">
       <div class="deal-popup-heading"><div class="eyebrow">Head-to-Head · Dealt Hand · Pick ${k+1}</div>
@@ -5653,7 +5881,7 @@ async function createContest() {
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
@@ -5695,7 +5923,7 @@ async function cancelContest() {
 function autoChoice(d, side) {
   const k = d.picks.length, sp = SPORTS[d.sport], roster = rosterOf(d, side);
   const taken = new Set(d.picks.map(p => p.cid));
-  const avail = (d.rules.style === 'hand' ? h2hDealtHand(d,k) : getCands(d.poolId)).filter(c => !taken.has(c.id));
+  const avail = (d.rules.style === 'hand' ? h2hDealtHand(d,k) : contestCands(d)).filter(c => !taken.has(c.id));
   const forced = forcedSlot(k, d);
   const slots = forced ? [sp.pos.find(p => p.id === forced)] : sp.pos.filter(p => !roster[p.id]).sort((a, b) => slotImp(d.sport, b) - slotImp(d.sport, a)).slice(0, 1);
   const pos = slots[0]; let best = null;
@@ -5718,6 +5946,7 @@ async function makePick(slot, cid, auto = false, expectK = null) {
       const forced = forcedSlot(k, d);
       if (forced && slot !== forced) throw { code: 'forced' };
       if (d.rules.style==='hand' && !h2hDealtHand(d,k).some(c=>c.id===cid)) throw {code:'invalid_hand'};
+      if (d.rules.tiers && !contestCands(d).some(c=>c.id===cid)) throw {code:'invalid_hand'};
       if (!SPORTS[d.sport].pos.some(p=>p.id===slot)) throw {code:'filled'};
       if (d.picks.some(p => p.cid === cid)) throw { code: 'gone' };
       if (d.picks.some(p => p.s === side && p.slot === slot)) throw { code: 'filled' };
@@ -5841,8 +6070,8 @@ function renderLobby() {
   const live = S.h2h.contests.filter(c => c.status !== 'cancelled');
   const mine = live.filter(c => c.host === uid || c.guest === uid);
   const open = live.filter(c => c.status === 'waiting' && c.host !== uid && Date.now() - (c.createdAt || 0) < 7 * 864e5);
-  const enough = getCands(f.poolId).length >= SPORTS[f.sport].pos.length * 2;
-  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
+  const enough = draftCands(f.poolId).length >= SPORTS[f.sport].pos.length * 2;
+  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')}${c.rules?.tiers ? ' · ' + esc(DA_TIER_FILTER.summary(c.rules.tiers)) : ''} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
   return `<section class="lobby">
     <div class="stack">
       <div class="step-head"><span class="n">1</span><h2 class="h">Create a contest</h2></div>
@@ -5909,12 +6138,15 @@ function renderRoom() {
   const handCharacter=handMode&&myTurn?h2hDealtHand(d,k).find(c=>c.id===S.h2h.handPick):null;
   if(handMode&&!handCharacter)S.h2h.handPick=null;
   const sel = handMode?null:S.h2h.sel;
-  const picker = !handMode&&sel ? `<div class="panel picker open">${pickerHTML({ sportKey: d.sport, poolId: d.poolId, sel, roster: myR, taken, query: S.h2h.query, title: myTurn ? 'Your pick' : 'Scouting while you wait', closeAct: forced && myTurn ? null : 'h-close', pickAct: 'h-pick', readOnly: !myTurn })}</div><div class="sheet-backdrop open" data-act="h-close"></div>` : '';
+  // The pick clock moves into the hero-select lobby while it is open, so it stays in view.
+  const lobby = !!(window.DA_HERO_LOBBY && DA_HERO_LOBBY.ready());
+  const lobbyOpen = lobby && (!handMode ? !!sel : myTurn && h2hDealtHand(d,k).length > 0);
+  const picker = !handMode&&sel ? `<div class="panel picker open ${lobby ? 'lobby' : ''}">${pickerHTML({ lobby, key: 'h2h', cands: contestCands(d), headExtra: lobby ? clock : '', teamName: contestName(d, me || 'host'), oppRoster: lobby ? oppR : null, oppName: contestName(d, oppSide), sportKey: d.sport, poolId: d.poolId, sel, roster: myR, taken, query: S.h2h.query, title: myTurn ? 'Your pick' : 'Scouting while you wait', closeAct: forced && myTurn ? null : 'h-close', pickAct: 'h-pick', readOnly: !myTurn })}</div><div class="sheet-backdrop open" data-act="h-close"></div>` : '';
   const handBar=handMode ? `<div class="h2h-hand-selection">${handCharacter
     ? `<span><b>Selected:</b> ${esc(handCharacter.n)} · Tap an empty position to place</span><button class="btn small" data-act="h-hand-reselect">Reselect card</button>`
     : `<span>${myTurn?'Choose one of your three cards to continue':'Opponent is choosing from their hand'}</span>`}</div>` : '';
-  return head('') + clock + handBar + renderH2HCourt(d,me||'host',false,sel,myTurn?forced:null) + picker
-    + (handMode?renderH2HHandPopup(d,me,k):'');
+  return head('') + (lobbyOpen ? '' : clock) + handBar + renderH2HCourt(d,me||'host',false,sel,myTurn?forced:null) + picker
+    + (handMode?renderH2HHandPopup(d,me,k,lobbyOpen?clock:''):'');
 }
 function renderH2HCourt(d,side,powers=false,sel=null,forced=null){
   const sp=SPORTS[d.sport],opp=side==='host'?'guest':'host',showOpp=!!S.h2h.viewOpp;
@@ -6284,7 +6516,16 @@ document.addEventListener('toggle',e=>{
     if(el.matches(selector))S.h2h.resultAccordions[name]=el.open;
   }
 },true);
+// The power tiers in force for this screen: a Head-to-Head room's agreed rule, a Campaign's locked setting, the
+// shared daily modes unfiltered, otherwise the player's own setting. Power-surge forms read it (variantOptions).
+function activeTiers() {
+  if (S.mode === 'h2h') return S.h2h.stage === 'room' ? (S.h2h.contest?.rules?.tiers || 'all') : S.tiers;
+  if (S.mode === 'grid' || S.mode === 'gauntlet') return 'all';
+  if (S.mode === 'champ' && S.champ.campaignMode) return S.campaign.tiers || 'all';
+  return S.tiers;
+}
 function render() {
+  DA_TIER_FILTER.setActive(activeTiers());
   const accordionKey=h2hResultAccordionKey();
   if(accordionKey)captureH2HAccordions(accordionKey);
   else {S.h2h.resultAccordionKey=null;S.h2h.resultAccordions=null;}
@@ -6304,6 +6545,12 @@ function render() {
   else main = renderH2H();
   const draftActive = (armySelection || itemSelection || S.mode==='grid' || S.mode==='tapone' || S.mode==='gauntlet' || (S.mode==='champ' && S.champ.campaignMode)) ? false : S.mode !== 'h2h' ? S.champ.stage === 'draft' : S.h2h.stage === 'room' && S.h2h.contest?.status === 'drafting';
   document.documentElement.classList.toggle('draft-active', draftActive);
+  // The Campaign overview and its draft wear the hero-select lobby's colours across the whole page.
+  // Every other draft board wears the same colours: Championship, Dealt Hand and Head-to-Head drafts.
+  const campaignLobby = S.mode==='champ' && S.champ.campaignMode && !S.campaign.defeat && (S.campaign.status==='setup' || S.campaign.status==='draft');
+  const draftBoard = (S.mode==='champ' && !S.champ.campaignMode || S.mode==='deal') && S.champ.stage==='draft'
+    || S.mode==='h2h' && S.h2h.stage==='room' && (S.h2h.contest?.status==='drafting' || S.h2h.contest?.status==='powers');
+  document.documentElement.classList.toggle('lobby-page', !armySelection && !itemSelection && (campaignLobby || draftBoard));
   // Only Head-to-Head drafting unlocks document scrolling; other game modes
   // retain their existing fixed-viewport boards and scrollable picker lists.
   const h2hScrollable = S.mode==='h2h' && S.h2h.stage==='room' && S.h2h.contest?.status==='drafting';
@@ -6320,11 +6567,12 @@ function render() {
   if (lastFocus) { const el = document.getElementById(lastFocus.id); if (el && el.tagName === 'INPUT') { el.focus({preventScroll:true}); try { el.setSelectionRange(lastFocus.s, lastFocus.e); } catch { } } }
   if(window.scrollX!==scrollX||window.scrollY!==scrollY)window.scrollTo(scrollX,scrollY);
   if (S.mode === 'tapone' && typeof TapOne !== 'undefined') TapOne.afterRender();
+  window.DA_BATTLE_THEATER?.afterRender(app);
 }
 function refreshPlist() {
   const el = $('#plist'); if (!el) return;
   if (S.mode !== 'h2h') { const c = S.champ; el.innerHTML = plistHTML({ sportKey: c.sport, poolId: c.poolId, sel: c.sel, taken: champTaken(), showRatings: c.showRatings, query: c.query, pickAct: 'c-pick' }); }
-  else { const d = S.h2h.contest; if (!d) return; const me = mySide(d), sp = SPORTS[d.sport]; const taken = new Map(); for (const p of d.picks) taken.set(p.cid, p.s === me ? 'Your ' + sp.pos.find(x => x.id === p.slot).ab : contestName(d, p.s)); el.innerHTML = plistHTML({ sportKey: d.sport, poolId: d.poolId, sel: S.h2h.sel, taken, showRatings: d.rules.ratings === 'shown', query: S.h2h.query, pickAct: 'h-pick', readOnly: sideForPick(d.picks.length, d) !== me }); }
+  else { const d = S.h2h.contest; if (!d) return; const me = mySide(d), sp = SPORTS[d.sport]; const taken = new Map(); for (const p of d.picks) taken.set(p.cid, p.s === me ? 'Your ' + sp.pos.find(x => x.id === p.slot).ab : contestName(d, p.s)); el.innerHTML = plistHTML({ sportKey: d.sport, poolId: d.poolId, cands: contestCands(d), sel: S.h2h.sel, taken, showRatings: d.rules.ratings === 'shown', query: S.h2h.query, pickAct: 'h-pick', readOnly: sideForPick(d.picks.length, d) !== me }); }
 }
 
 
@@ -6583,10 +6831,20 @@ document.addEventListener('click', e => {
         S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
       }
       break;
-    case 'camp-board': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake&&!S.campaign.board)S.campaign.rotatingBoard=t.dataset.v==='1';break;
-    case 'camp-single-use': if(S.campaign.step===0&&S.campaign.status==='setup'&&!S.campaign.history.length&&!S.campaign.snake)S.campaign.singleUse=t.dataset.v==='1';break;
+    case 'camp-board': { const v=S.campaign,on=t.dataset.v==='1';
+      if(!campaignSettingsOpen(v)||v.rotatingBoard===on)break;
+      if(Object.keys(v.roster).length&&!window.confirm('Switch the draft board? Your challenge 1 picks will be cleared and the draft starts over.'))break;
+      campaignSetBoard(v,on);break; }
+    case 'camp-single-use': campaignSetSingleUse(S.campaign,t.dataset.v==='1');break;
     case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
-    case 'camp-start': if(S.campaign.defeat){S.campaign.status='defeated';break;} if(!S.campaign.stageOrder)S.campaign.stageOrder=campaignNewOrder(S.campaign.sport); S.campaign.status = S.campaign.result ? 'results' : S.campaign.step >= 10 ? 'complete' : 'draft'; break;
+    case 'camp-start': {
+      const v=S.campaign;
+      if(v.defeat){v.status='defeated';break;}
+      if(!v.stageOrder)v.stageOrder=campaignNewOrder(v.sport);
+      v.status=v.result?'results':v.step>=10?'complete':'draft';
+      if(v.status==='draft')window.scrollTo(0,0);
+      break;
+    }
     case 'camp-reset': campaignReset(); break;
     case 'camp-new': if(S.campaign.defeat){campaignReset();S.campaign.status='draft';saveCampaign();window.scrollTo(0,0);}break;
     case 'camp-concede': if(!S.campaign.defeat&&!S.campaign.result?.win&&window.confirm('End this campaign? All progress will be lost. You must start again at challenge 1.')){campaignEnd(S.campaign,'conceded');window.scrollTo(0,0);}break;
@@ -6600,7 +6858,7 @@ document.addEventListener('click', e => {
       }
       break;
     }
-    case 'camp-close': S.campaign.selected = null; campaignLobbyClosed = S.campaign.seed + ':' + S.campaign.step; break;
+    case 'camp-close': S.campaign.selected = null; break;
     case 'camp-reject-close': S.campaign.validationOpen=false; break;
     case 'camp-dispute-open': {
       const v=S.campaign,slot=t.dataset.slot;
@@ -6682,6 +6940,23 @@ document.addEventListener('click', e => {
     case 'camp-next': campaignAdvance(); window.scrollTo(0,0); break;
     // championship
     case 'c-sport': if (c.sport !== t.dataset.sport) { c.sport = t.dataset.sport; resetDraft(); } break;
+    case 'tier-toggle': case 'tier-all': {
+      // Power tier filter (data/power-tier-filter.js). Campaign keeps its own locked setting; every other mode shares the player's.
+      const scope=t.dataset.scope, F=DA_TIER_FILTER;
+      if (scope==='camp') {
+        const v=S.campaign, next=a==='tier-all'?F.ALL:F.toggle(v.tiers||F.ALL,t.dataset.tier);
+        if (!campaignSettingsOpen(v)) break;
+        if (Object.keys(v.roster||{}).length&&!window.confirm('Change the power tiers? Your challenge 1 picks will be cleared and the draft starts over.')) break;
+        if (campaignSetTiers(v,next)) saveCampaign();
+        break;
+      }
+      const next=a==='tier-all'?F.ALL.slice():F.toggle(S.tiers,t.dataset.tier);
+      if (F.signature(next)===F.signature(S.tiers)) break;
+      S.tiers=F.normalize(next); F.save(localStorage,S.tiers);
+      if (scope==='c' && c.stage==='setup') resetDraft();
+      if (scope==='tap' && typeof TapOne!=='undefined') { S.tapone=S.tapone||TapOne.newState(); TapOne.again(S.tapone); }
+      break;
+    }
     case 'mashup-toggle': case 'mashup-all': case 'mashup-clear': {
       const isH2H=t.dataset.scope==='h', current=isH2H?h.form.poolId:c.poolId;
       if (!isMashupId(current)) break;
@@ -6700,6 +6975,8 @@ document.addEventListener('click', e => {
     case 'c-pool': if (c.poolId !== t.dataset.pool) { c.poolId = t.dataset.pool; resetDraft(); } S.gen.open = false; break;
     case 'c-rivals': if (c.rivals !== t.dataset.v) { c.rivals = t.dataset.v; if (c.queue) resetDraft(); } break;
     case 'hand-info': S.handInfoId = t.dataset.cid; break;
+    case 'hand-lobby-close': dealLobbyClosed = true; break;
+    case 'hand-lobby-open': dealLobbyClosed = false; break;
     case 'hand-info-close': S.handInfoId=null; break;
     case 'hand-pick': {
       // The popup chooses a character only; the player places them on the field.
@@ -6735,6 +7012,7 @@ document.addEventListener('click', e => {
       if ((S.mode==='champ'||handMode())&&c.stage==='draft'&&boardSurgeSlots(c).has(t.dataset.slot)) {c.surgeDialog=t.dataset.slot;c.sel=null;break;}
       if (handMode()) {
         const slot = t.dataset.slot;
+        if (!c.roster[slot] && !c.handSel) { dealLobbyClosed = false; break; } // an open spot with no card chosen: back to the hand
         if (c.roster[slot] || !c.handSel) break;
         placeFromHand(slot, c.handSel);
       }
@@ -6749,7 +7027,7 @@ document.addEventListener('click', e => {
     case 'c-close': c.sel = null; champLobbyClosed = true; break;
     case 'c-pick': { const cand = candById(c.poolId, t.dataset.cid); if (!cand || !c.sel) break; c.roster[c.sel] = cand; c.query = ''; c.sel = nextEmpty(c.sport, c.roster, c.sel); break; }
     case 'c-remove': delete c.roster[c.sel]; break;
-    case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = getCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
+    case 'c-random': { const have = new Set(Object.values(c.roster).map(x => x.id)); const pool = draftCands(c.poolId).filter(x => !have.has(x.id)).sort(() => Math.random() - 0.5); for (const p of SPORTS[c.sport].pos) if (!c.roster[p.id]) c.roster[p.id] = pool.pop(); c.sel = null; break; }
     case 'c-surge-close': c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-surge-edit': if(!handMode()&&c.surgeDialog){c.sel=c.surgeDialog;c.query='';}c.surgeDialog=null;c.surgeReveal=null;break;
     case 'c-variant': {
@@ -6887,6 +7165,6 @@ function handleJoinLink() {
 
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
-<script src="battle-viewer/ingame.js?v=20261211c"></script>
+<script src="battle-viewer/ingame.js?v=20261213-battle-first"></script>
 </body>
 </html>

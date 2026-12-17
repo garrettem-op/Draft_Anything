@@ -5,6 +5,26 @@
 (function(root){
  'use strict';
  const entries=[
+ // December 14 roster additions and distinct forms.
+ ["mcu:Blade", "Daywalker katana", "melee", 2, 0.19, ["melee"], 3, "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)", "His dhampir recovery is finite. The base profile uses his katana and regular equipment."],
+ ["actionmovies:Connor MacLeod", "Ramírez’s katana", "melee", 1, 0.15, ["melee"], 3, "https://catalog.afi.com/Film/57357-", "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."],
+ ["mcu:Vulcan", "Omega energy reversal", "energy", 4, 0.29, ["energy"], 3, "https://uncannyxmen.net/glossary/characters/vulcan-iv", "Can manipulate an opponent’s energy. A direct physical rush can beat him, as Gladiator showed, and unstable emotions cost him composure."],
+ ["mcu:Surtur", "Twilight Sword conflagration", "elemental", 5, 0.35, ["elemental"], 4, "https://avengers.toys/encyclopedia/characters/surtur/", "Odin can oppose him and Twilight can be turned on him. Extreme cold can cancel his fire under the right conditions, as with Ymir."],
+ ["dc:Kilowog", "Green Lantern construct barrage", "energy", 3, 0.24, ["energy"], 3, "https://dc.fandom.com/wiki/Kilowog_(New_Earth)", "Power-ring constructs depend on concentration and charge. His natural strength survives ring loss but cannot replace its shields and ranged reach."],
+ ["mcu:Gladiator (Marvel)", "Strontian heat vision", "energy", 4, 0.26, ["energy"], 3, "https://uncannyxmen.net/characters/gladiator/biography/page/0/1", "Loss of confidence reduces Strontian output. Heat vision remains a targeted attack requiring a clear line."],
+ ["mcu:Wonder Man", "Ionic-powered haymaker", "melee", 3, 0.23, ["melee"], 3, "https://mightyavengers.net/comics/issue/avengers-3rd-series-3", "Energy disruption can destabilize Simon. His pacifist choices can limit willingness to attack, and his strength is the base offense."],
+ ["mcu:Blade|Switchblade", "Darkhold power harvest", "magic", 3, 0.26, ["magic"], 3, "https://www.keycollectorcomics.com/issue/nightstalkers-1-10,330511/", "Power theft requires defeating a supernatural victim. The arena attack does not grant the opponent’s full power set."],
+ ["mcu:Blade|Varnae-Possessed Blade", "First Vampire’s ritual assault", "magic", 4, 0.26, ["magic"], 4, "https://marvel.fandom.com/wiki/Blood_Hunt", "Bloodline and Miles interrupt the ritual. Darkforce light-blocking depends on separate conduits, and the living Darkhold is an external artifact."],
+ ["mcu:Blade|Blade Knight", "Khonshu’s crescent blade", "melee", 2, 0.22, ["melee"], 3, "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-ending-explained-scarlet-witch-blade-knight-cure/", "The divine mantle is conferred by Khonshu. Its presence does not confer every power shown by a different Moon Knight."],
+ ["actionmovies:Connor MacLeod|Dark Quickening", "Dark Quickening sword frenzy", "melee", 2, 0.16, ["melee"], 3, "https://highlander.fandom.com/wiki/Highlander_(comics)", "The Kurgan’s influence makes Connor dangerous to allies and undermines his self-control. Connor still needs to close to sword range."],
+ ["actionmovies:Connor MacLeod|Winner of the Prize", "Swordsmanship with Prize awareness", "melee", 1, 0.13, ["melee"], 3, "https://www.imdb.com/title/tt0091203/plotsummary/", "The Prize gives awareness and influence. The film establishes neither full battlefield mind control nor a ranged damage effect."],
+ ["actionmovies:Connor MacLeod|Sorcerer’s Quickening", "Nakano’s illusion feint", "magic", 2, 0.15, ["magic"], 3, "https://www.imdb.com/title/tt0110027/faq/", "The inherited power models misdirection. Kane’s illusions and Connor’s victory do not establish repeatable lightning damage."],
+ ["mcu:Vulcan|Kid Vulcan", "Trainee energy burst", "energy", 2, 0.18, ["energy"], 3, "https://www.mightyavengers.net/character-related-topics/death-chart-events", "His early projection lacks adult output and control. Darwin’s protection at Krakoa is an outside intervention."],
+ ["mcu:Surtur|Eternal Flame Surtur", "Ragnarok sword slam", "elemental", 5, 0.41, ["elemental"], 4, "https://avengers.toys/encyclopedia/characters/surtur/", "This is a post-restoration state. The Asgard destruction feat informs area pressure without granting an instant win."],
+ ["dc:Kilowog|Dark Lantern", "Dark Lantern’s revenge", "magic", 3, 0.24, ["magic"], 3, "https://www.dcuguide.com/Brotherhood_of_the_Cold_Flame", "The Brotherhood raises and directs him. His feats as a Green Lantern with a charged ring belong to his living Corps portrayal."],
+ ["mcu:Gladiator (Marvel)|Captain Universe Gladiator", "Uni-Power intercept", "cosmic", 4, 0.32, ["cosmic"], 3, "https://uncannyxmen.net/characters/gladiator/biography/page/0/1", "Krosakis captures Kallark and absorbs the Uni-Power. The flight feat is evidence for speed, with arena damage bounded."],
+ ["mcu:Wonder Man|Pure Ionic Wonder Man", "Ionic energy discharge", "energy", 3, 0.27, ["energy"], 3, "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/", "Ionic-energy disruption is a direct threat to this body, and reconstitution does not automatically reverse an arena loss."],
+ ["mcu:Wonder Man|Zombie Wonder Man", "Undead ionic rush", "melee", 3, 0.21, ["melee"], 3, "https://marvel.fandom.com/wiki/Simon_Williams_(Earth-2149)", "Undead hunger overrides restraint. The Doomstadt depiction documents group assault, with no independent energy-projectile feat."],
  // Full-roster baseline powers. No variant gear or future form is silently stacked.
  ['dc:Perpetua','Multiversal creation surge','reality',5,.40,['reality','cosmic'],4,'https://www.dcuniverseinfinite.com/comics/book/justice-league-2018-38/caabff58-ead0-460e-9572-46c7482745f4','Restored creator portrayal; power is bounded by the arena and can be depleted or opposed.'],
  ['games:Mewtwo','Psystrike','psychic',3,.24,['psychic'],3,'https://www.pokemon.com/us/pokedex/0150','Powerful psychic attacks, not unrestricted reality alteration.'],
@@ -94,9 +114,74 @@
 // Knull (2026-12-12): sourced from the research record claude-mcu-20261212-knull.json. Tier 5: he cut off a Celestial's head (Venom vol. 4 #4).
  ["mcu:Knull", "Living abyss and All-Black", "cosmic", 5, 0.38, ["cosmic", "melee"], 4, "https://marvel.fandom.com/wiki/Knull_(Earth-616)", "Light is his weakness: Eddie Brock with the Enigma Force destroyed him (King in Black #5), the Silver Surfer blasted him with a star, and Thor tore off his jaw; hubris makes him underestimate foes."],
  ["mcu:Knull|King in All", "Union of light and darkness", "cosmic", 5, 0.4, ["cosmic", "melee"], 4, "https://en.wikipedia.org/wiki/Queen_in_Black", "Held only at the end of Queen in Black (2026); consumed in an explosion inside Venomworld's mindscape soon after."],
+// Anime pool (2026-12-14): sourced from research/option-c/batches/claude-anime-20261214.json.
+ ["anime:Goku", "Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Goku", "Lets foes power up first; Kaio-ken and higher forms strain his body."],
+ ["anime:Goku|Great Ape", "Great Ape mouth energy wave", "energy", 3, 0.26, ["melee"], 3, "https://dragonball.fandom.com/wiki/Great_Ape", "Loses all control; cutting the tail ends the form."],
+ ["anime:Goku|Super Saiyan", "Super Saiyan Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan", "Super Saiyan 3 drains his energy quickly."],
+ ["anime:Goku|Super Saiyan 4", "Super Saiyan 4 Kamehameha", "energy", 4, 0.36, ["energy", "melee"], 3, "https://comicbook.com/anime/news/dragon-ball-daima-super-saiyan-4-explained", "Tail-dependent form shown only in Daima."],
+ ["anime:Goku|Super Saiyan Blue", "God Kamehameha", "energy", 5, 0.38, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue", "Drains his stamina; Kaio-ken stacking injures him."],
+ ["anime:Goku|Ultra Instinct", "Silver Dragon Flash", "melee", 5, 0.4, ["melee", "energy"], 3, "https://dragonball.fandom.com/wiki/Ultra_Instinct", "Cannot hold the form for long and collapses afterwards."],
+ ["anime:Frieza", "Death Ball", "energy", 4, 0.32, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Frieza", "Arrogant and toys with foes; untrained before Resurrection 'F'."],
+ ["anime:Frieza|Golden Frieza", "Golden Death Beam", "energy", 4, 0.36, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Golden_Frieza", "Early stamina drain in the form."],
+ ["anime:Frieza|Black Frieza", "Black Frieza strike", "energy", 5, 0.4, ["energy", "melee"], 3, "https://comicbook.com/anime/news/dragon-ball-super-chapter-87-spoilers-black-frieza-explained", "Shown only in a few manga chapters."],
+ ["anime:Piccolo", "Special Beam Cannon", "energy", 3, 0.38, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Piccolo_(Dragon_Ball)", "Needs time to charge; regeneration costs stamina."],
+ ["anime:Piccolo|Orange Piccolo", "Orange Special Beam Cannon", "energy", 4, 0.38, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Orange_Piccolo", "Cell Max overpowered him before Gohan arrived."],
+ ["anime:Hit", "Time-Skip strike", "reality", 4, 0.36, ["melee"], 3, "https://dragonball.fandom.com/wiki/Hit", "Time-Skip lasts well under a second; Goku learned to break it."],
+ ["anime:Saitama", "Serious Punch", "melee", 5, 0.45, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)", "Bored and careless; no ranged attack other than shockwaves."],
+ ["anime:Satoru Gojo", "Hollow Purple", "energy", 4, 0.36, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Satoru_Gojo", "Prison Realm sealing; Sukuna's world-cutting slash killed him."],
+ ["anime:Ichigo Kurosaki", "Getsuga Tenshō", "energy", 3, 0.3, ["melee"], 3, "https://en.wikipedia.org/wiki/Ichigo_Kurosaki", "Cannot use Kidō; reckless."],
+ ["anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu)", "Black Getsuga Tenshō", "energy", 4, 0.34, ["melee"], 3, "https://bleach.fandom.com/wiki/Zangetsu_(Ichigo%27s_Zanpakut%C5%8D)", "Draining on his body when held for a long fight."],
+ ["anime:Ichigo Kurosaki|Vasto Lorde Ichigo", "Vasto Lorde Cero", "energy", 4, 0.36, ["melee", "energy"], 3, "https://bleach.fandom.com/wiki/Ichigo_Kurosaki", "No self-control; attacked his own ally."],
+ ["anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō)", "Mugetsu", "energy", 4, 0.45, ["melee", "energy"], 4, "https://bleach.fandom.com/wiki/Mugetsu", "Costs him all his Soul Reaper powers."],
+ ["anime:Tobi (Obito Uchiha)", "Kamui", "reality", 4, 0.3, ["melee", "elemental"], 3, "https://en.wikipedia.org/wiki/Obito_Uchiha", "Must turn solid to attack."],
+ ["anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito", "Truth-Seeking Balls", "cosmic", 4, 0.38, ["melee", "elemental"], 3, "https://naruto.fandom.com/wiki/Ten-Tails", "Naruto pulled the tailed beasts out of him."],
+ ["anime:Jinbe", "Fish-Man Karate: Vagabond Drill", "elemental", 3, 0.28, ["melee", "elemental"], 3, "https://onepiece.fandom.com/wiki/Jinbe", "Strongest in or near water."],
+ ["anime:Koro-sensei", "Mach 20 tentacle strikes", "melee", 3, 0.24, ["melee"], 3, "https://en.wikipedia.org/wiki/Koro-sensei", "Anti-sensei weapons and water weaken him."],
+ ["anime:Doraemon", "Air Cannon", "tech", 2, 0.18, ["tech"], 3, "https://en.wikipedia.org/wiki/Doraemon_(character)", "Every power is a gadget that can break or be stolen."],
 // Ghost Rider (Johnny Blaze) (2026-12-12): sourced from research/option-c/batches/claude-mcu-20261212-ghost-rider.json.
  ["mcu:Ghost Rider (Johnny Blaze)", "Hellfire and the Penance Stare", "magic", 3, 0.26, ["magic", "elemental"], 3, "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)", "The Penance Stare fails on the remorseless (World War Hulk's Hulk, Galactus); Heaven-forged weapons can mutilate him."],
  ["mcu:Ghost Rider (Johnny Blaze)|King of Hell", "Damnation Stare", "magic", 4, 0.28, ["magic", "elemental"], 3, "https://www.gamesradar.com/the-war-for-hell-ends-in-ghost-rider-king-in-black-1-spoilers", "Held only during his reign (2018-2021); using the stare on demons corrupts him toward Mephisto (Ghost Rider vol. 9 #7)."],
+// Marvel top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-mcu-20261214-top45.json.
+ ["mcu:Venom", "Symbiote tendril barrage", "melee", 3, 0.3, ["melee", "physical"], 3, "https://en.wikipedia.org/wiki/Eddie_Brock", "High-pitched sound weakens the symbiote and can stun Eddie."],
+ ["mcu:Venom|King in Black", "Hive-king axe of light", "cosmic", 4, 0.32, ["cosmic", "melee"], 3, "https://en.wikipedia.org/wiki/King_in_Black", "The hive connection ages his human body rapidly."],
+ ["mcu:Carnage", "Symbiote blade frenzy", "melee", 3, 0.32, ["melee", "physical"], 3, "https://en.wikipedia.org/wiki/Cletus_Kasady", "Sonic attacks separate him from the symbiote."],
+ ["mcu:Red Hulk", "Overheating gamma blows", "melee", 3, 0.3, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Red_Hulk", "Rising heat weakens him; the Hulk knocked him out when he overheated."],
+ ["mcu:Mephisto", "Hellfire and soul-binding magic", "magic", 4, 0.32, ["magic", "elemental"], 4, "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)", "Cannot control a will without a pact; pure-hearted souls resist him."],
+ ["mcu:Colossus", "Organic steel haymaker", "melee", 3, 0.26, ["melee", "physical"], 3, "https://en.wikipedia.org/wiki/Colossus_(character)", "Extreme heat then supercooling can crack his steel."],
+ ["mcu:Miles Morales", "Venom strike", "energy", 3, 0.28, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Miles_Morales", "The mega venom blast leaves him dizzy and needing to recharge."],
+// Thanos's Black Order (2026-12-16): sourced from research/option-c/batches/claude-mcu-20261216-black-order.json.
+ ["mcu:Ebony Maw", "Telekinetic debris binding", "psychic", 3, 0.22, ["psychic"], 3, "https://en.wikipedia.org/wiki/Ebony_Maw", "Not a fighter: break his focus or reach him physically and his hold fails."],
+ ["mcu:Proxima Midnight", "Star-forged spear volley", "energy", 2, 0.18, ["energy"], 3, "https://en.wikipedia.org/wiki/Proxima_Midnight", "Telekinetic or stronger foes can throw her aside; Scarlet Witch killed her this way."],
+ ["mcu:Corvus Glaive", "Vibranium-piercing glaive", "melee", 2, 0.19, ["melee"], 3, "https://en.wikipedia.org/wiki/Corvus_Glaive", "Take the glaive and he loses his immortality; Vision killed him with it."],
+ ["mcu:Cull Obsidian", "Chain-hammer smash", "melee", 2, 0.18, ["melee"], 3, "https://www.marvel.com/characters/cull-obsidian/on-screen", "Slow against agile foes; portals and force fields beat him where blows do not."],
+// Toons top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-toons-20261214-top45-*.json.
+ ["toons:Twilight Sparkle", "Magic beam and teleport", "magic", 3, 0.26, ["magic"], 3, "https://en.wikipedia.org/wiki/Twilight_Sparkle", "Her strongest spells need preparation or her friends."],
+ ["toons:Rainbow Dash", "Sonic Rainboom dive", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Rainbow_Dash", "Overconfident; grounded without her wings."],
+ ["toons:Pinkie Pie", "Party cannon blast", "melee", 2, 0.2, ["melee"], 3, "https://en.wikipedia.org/wiki/Pinkie_Pie", "Gags serve comedy rather than combat."],
+ ["toons:Flame Princess", "Fireball barrage", "elemental", 3, 0.26, ["elemental"], 3, "https://adventuretime.fandom.com/wiki/Flame_Princess", "Water douses her flames and calms her power."],
+ ["toons:Megamind", "De-gun and brainbots", "tech", 2, 0.24, ["tech"], 3, "https://en.wikipedia.org/wiki/Megamind", "Physically frail without his gadgets."],
+ ["toons:Ice King", "Ice bolt", "elemental", 2, 0.22, ["elemental", "magic"], 3, "https://en.wikipedia.org/wiki/Ice_King", "Loses all power without the crown."],
+ ["toons:Light Fury", "Plasma blast", "elemental", 3, 0.28, ["elemental"], 3, "https://howtotrainyourdragon.fandom.com/wiki/Light_Fury", "Cloaking needs a plasma blast first."],
+ ["toons:Dragon (Shrek)", "Dragon fire", "elemental", 3, 0.26, ["elemental", "melee"], 3, "https://en.wikipedia.org/wiki/Dragon_(Shrek)", "Too big for tight spaces."],
+ ["toons:Shere Khan", "Tiger pounce", "melee", 2, 0.24, ["melee"], 3, "https://en.wikipedia.org/wiki/Shere_Khan", "Fire breaks his nerve and sends him running."],
+ ["toons:Princess Bubblegum", "Candy science arsenal", "tech", 2, 0.22, ["tech"], 3, "https://en.wikipedia.org/wiki/Princess_Bubblegum", "Relies on her inventions more than her own body."],
+ ["toons:Manny (Ice Age)", "Tusk charge", "melee", 3, 0.26, ["melee"], 3, "https://en.wikipedia.org/wiki/List_of_Ice_Age_characters", "Slow and heavy, easy to outrun and outmaneuver."],
+ ["toons:The Mask", "Pocket arsenal", "magic", 3, 0.26, ["magic", "melee"], 3, "https://en.wikipedia.org/wiki/The_Mask:_Animated_Series", "Loses everything if the mask comes off."],
+ ["toons:White Diamond", "Color-draining ray", "psychic", 4, 0.3, ["psychic", "energy"], 4, "https://steven-universe.fandom.com/wiki/White_Diamond", "Her control broke when Steven exposed her flaw."],
+ ["toons:Pink Diamond", "Shattering scream", "energy", 3, 0.26, ["energy", "psychic"], 3, "https://steven-universe.fandom.com/wiki/Pink_Diamond", "Smaller than the other Diamonds; impulsive."],
+ ["toons:Lapis Lazuli", "Water fist", "elemental", 4, 0.3, ["elemental"], 3, "https://steven-universe.fandom.com/wiki/Lapis_Lazuli", "Needs water to work with."],
+ ["toons:Amethyst", "Whip lash", "melee", 2, 0.24, ["melee"], 3, "https://steven-universe.fandom.com/wiki/Amethyst", "Smaller than other Quartzes."],
+ ["toons:The Iron Giant", "Defensive ray", "tech", 4, 0.3, ["tech", "energy"], 4, "https://en.wikipedia.org/wiki/The_Iron_Giant", "His weapons activate when he is attacked."],
+ ["toons:Captain Planet", "Elemental fist", "elemental", 3, 0.28, ["elemental", "melee"], 3, "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers", "Pollution weakens him until he is cleaned."],
+// Spawn (2026-12-17): sourced from research/option-c/batches/claude-games-20261217-spawn.json.
+ ["games:Spawn", "Necroplasm blast and Hell chains", "magic", 3, 0.26, ["magic", "elemental"], 3, "https://en.wikipedia.org/wiki/Spawn_(character)", "Every necroplasm blast spends a limited supply; running dry sends him back to Hell (Wikipedia: Spawn)."],
+ ["games:Spawn|Angel Form (Armageddon)", "Limitless necroplasm of the Mother", "cosmic", 4, 0.34, ["cosmic", "magic"], 3, "https://spawn.fandom.com/wiki/Spawn", "Held only for the Armageddon arc; God and Satan together killed him once, and his power level dropped afterward."],
+// Wario and Action Movies top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-*-20261214-top45.json.
+ ["actionmovies:Hellboy", "Right Hand of Doom", "melee", 3, 0.28, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Hellboy", "Poor aim; he can still be wounded by ordinary weapons."],
+ ["actionmovies:Pennywise", "Deadlights", "psychic", 3, 0.28, ["psychic"], 3, "https://en.wikipedia.org/wiki/It_(character)", "Loses power when its victims stop fearing it."],
+ ["actionmovies:Frankenstein's Monster", "Crushing grip", "melee", 2, 0.2, ["melee"], 4, "https://en.wikipedia.org/wiki/Frankenstein%27s_monster", "Slow and clumsy; driven off by fire."],
+ ["actionmovies:RoboCop", "Auto-9 burst", "tech", 2, 0.26, ["tech", "melee"], 3, "https://en.wikipedia.org/wiki/RoboCop_(character)", "Directive 4 and heavy weapons can stop him."],
+ ["actionmovies:Neytiri", "Na'vi longbow", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Neytiri", "Vulnerable to Earth gunfire and armor."],
  // Ghost Rider forms of existing characters (2026-12-12): sourced from research/option-c/batches/claude-mcu-20261212-ghost-rider-forms.json.
  ["mcu:The Punisher|Cosmic Ghost Rider", "Cosmic Penance and Power Cosmic hellfire", "cosmic", 4, 0.3, ["cosmic", "magic"], 3, "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666)", "Death deities can command him because he is technically dead (Hela, Guardians of the Galaxy vol. 6 #5); a big enough blow destroys him (the Fallen One with Mjolnir, Thanos vol. 2 #17)."],
  ["mcu:Phil Coulson|Ghost Rider (Phil Coulson)", "Hellfire incineration", "magic", 3, 0.24, ["magic", "elemental"], 3, "https://marvelcinematicuniverse.fandom.com/wiki/Spirit_of_Vengeance", "Held for one fight only; the possession burned out the GH.325 keeping him alive."],
@@ -146,7 +231,12 @@
        continuity:v.continuity||''
      };
    }
-   if(candidate.variantBase)return null;
+   if(candidate.variantBase){
+     // A form with a reviewed attack row (keyed 'pool:Base|Form') fights with it. Without this lookup the
+     // row was unreachable: a form with no variant-abilities entry got no signature attack at all.
+     const formRec=CORE[String(candidate.pool||'')+':'+String(candidate.variantBase)+'|'+String(candidate.n||'')];
+     return formRec?{...formRec,guard:formRec.guard.slice(),weakTo:[],wearStart:0,wearRate:0}:null;
+   }
    const rec=CORE[String(candidate.pool||'')+':'+String(candidate.n||'')];
    return rec?{...rec,guard:rec.guard.slice(),weakTo:[],wearStart:0,wearRate:0}:derivedAbilityOf(candidate);
  }
@@ -192,6 +282,8 @@
  // sourced shielding feat are listed; level 1-3 is editorial gameplay calibration, not a
  // published value. Forms are listed separately and never inherit a base shield.
  const SHIELD_ENTRIES=[
+  ["mcu:Vulcan", "energy", 2, "powers", "Shields himself against exposure to vacuum by controlling surrounding energy.", "https://uncannyxmen.net/characters/vulcan"],
+  ["dc:Kilowog", "energy", 2, "all", "His Green Lantern ring surrounds him with a protective force field.", "https://dcuguide.com/Green_Lantern_Power_Rings"],
   // [id, kind, level, blocks ('all' = any attack, 'powers' = signature powers only), feat, source]
   ['mcu:Jean Grey','telekinetic',2,'all','Uses telekinesis to create protective force fields.','https://www.marvel.com/characters/phoenix-jean-grey'],
   ['mcu:Doctor Strange','magical',3,'all','Shield of the Seraphim and other protective shield spells; absorbed a blast of Dormammu\'s magic.','https://www.cbr.com/doctor-stranges-greatest-powers-and-abilities/'],

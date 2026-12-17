@@ -59,3 +59,24 @@ test('archived fight reports do not reconstruct unrecorded blows',()=>{
   assert.match(story,/individual attacks were not saved/);
   assert.doesNotMatch(story,/dealing \d+ damage/);
 });
+test('a fight report leads with one damage bar per character and a story without rounds or figures',()=>{
+  const {daDamageBars}=require('../data/after-action.js');
+  const A=team('A'),B=team('B');
+  for(let seed=1;seed<=12;seed++){
+    const combat=resolveBrawlCombat(A,B,[85,85],rng(seed));
+    const story=daBattleStory(combat,'Left','Right','novel-'+seed);
+    assert.doesNotMatch(story,/\bround\b/i,'no mention of rounds');
+    assert.doesNotMatch(story.replace(/[AB] \d/g,''),/\d/,'no figures in the story');
+    assert.equal(story,daBattleStory(combat,'Left','Right','novel-'+seed),'same seed, same story');
+    for(const e of combat.storyEvents.filter(x=>x.ko))assert.ok(story.includes(e.target),'every fall is told');
+    const bars=daDamageBars(combat,A,B,'Left','Right'),fighters=combat.sides.flatMap(s=>s.fighters);
+    const rows=[...bars.matchAll(/<div class="da-damage-row[^"]*" data-fighter="([^"]+)">[\s\S]*?style="width:([^%]+)%"[\s\S]*?<b class="num">(\d+)<\/b>/g)];
+    assert.equal(rows.length,fighters.length);
+    const max=Math.max(1,...fighters.map(f=>f.dmg));
+    for(const f of fighters){const row=rows.find(r=>r[1]===f.id);assert.equal(Number(row[3]),f.dmg);assert.ok(Math.abs(Number(row[2])-100*f.dmg/max)<1e-9);}
+    const html=daComparison('brawl',A,B,combat.sides[0].kos,combat.sides[1].kos,'Left','Right','novel-'+seed,{combat,contextHTML:'<i id="ctx"></i>'});
+    const fold=html.indexOf('<summary>Full breakdown</summary>');
+    assert.ok(html.indexOf('da-damage"')>0&&html.indexOf('da-damage"')<html.indexOf('da-novel')&&html.indexOf('da-novel')<fold,'bars, then story, then the fold');
+    for(const inside of ['id="ctx"','da-sharebar','Battle Statistics','Combat Analysis'])assert.ok(html.indexOf(inside)>fold,inside+' is inside the fold');
+  }
+});

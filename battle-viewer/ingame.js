@@ -1,11 +1,10 @@
 /* Battle Viewer in the game: every Battle Royale result can be watched as an animated battle.
  *
  * Loaded by the game page after its main script. It asks the recorder to keep what a replay needs
- * for each Battle Royale the game resolves (record.js `install`), and gives the result screens one
- * call, button(), that returns a "Watch the battle" button and opens the battle by itself the
- * first time a result is shown. The battle is a full-screen overlay, played in landscape: a phone
- * held upright is first asked to turn sideways. When the battle ends (or is skipped) the overlay
- * fades out to the result screen underneath, which is the same report as before, in portrait.
+ * for each Battle Royale the game resolves (record.js `install`). Result screens add a replay
+ * button, and the game renderer calls afterRender() to present a fresh replay before the browser
+ * paints the result. The report stays hidden and inert through the rotation prompt, playback
+ * and exit transition. It is revealed once the overlay closes.
  *
  * Nothing here decides or changes a result, and no character numbers are shown.
  */
@@ -15,8 +14,8 @@
 
   const replays = root.DA_BATTLE_RECORDER.install(root);
   const doc = typeof document !== 'undefined' && document.body ? document : null;
-  const offers = new Map(), seen = new Set(), KEEP = 40;
-  let overlay = null, player = null;
+  const offers = new Map(), seen = new Set(), pending = new Set(), KEEP = 40;
+  let overlay = null, player = null, coveredApp = null;
   const FADE = 700, LINGER = 1600;
 
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -30,14 +29,18 @@
     const key = keyOf(combat, seed);
     offers.delete(key); offers.set(key, { combat, names: [leftName || 'Your team', rightName || 'Opponent'] });
     while (offers.size > KEEP) offers.delete(offers.keys().next().value);
-    if (doc && !seen.has(key)) {
-      // Open by itself once the result screen is really on the page.
-      root.setTimeout(() => {
-        if (seen.has(key) || overlay) return;
-        if ([...doc.querySelectorAll('[data-battle-watch]')].some(b => b.dataset.battleWatch === key)) open(key);
-      }, 60);
-    }
+    if (!seen.has(key)) pending.add(key);
     return '<p class="da-battle-watch"><button type="button" class="btn primary" data-battle-watch="' + esc(key) + '">&#9654; Watch the battle</button></p>';
+  }
+
+  function afterRender(app) {
+    const fresh = new Set(pending);
+    pending.clear();
+    if (overlay || !fresh.size) return;
+    for (const button of app.querySelectorAll('[data-battle-watch]')) {
+      const key = button.dataset.battleWatch;
+      if (fresh.has(key) && !seen.has(key) && open(key, app)) break;
+    }
   }
 
   const win = doc ? doc.defaultView : null;
@@ -73,8 +76,13 @@
     if (player) { player.destroy(); player = null; }
     if (overlay) { leaveFullScreen(); overlay.remove(); overlay = null; }
     if (doc) doc.removeEventListener('keydown', onKey, true);
+    if (coveredApp) {
+      coveredApp.classList.remove('da-battle-covered');
+      coveredApp.inert = false;
+      coveredApp = null;
+    }
   }
-  // The way out: fade to black, then show the result screen that has been underneath all along.
+  // Keep the report covered until the exit transition is complete.
   function fadeOut() {
     if (!overlay || fading) return;
     overlay.classList.add('leaving');
@@ -85,14 +93,30 @@
     else if (e.code === 'Space' && player) { e.preventDefault(); e.stopPropagation(); player.toggle(); }
   }
 
-  function open(key) {
+  function open(key, app = doc?.getElementById('app')) {
     const offer = offers.get(key);
-    if (!doc || !offer || !root.DA_BATTLE_VIEWER) return false;
-    let replay;
-    try { replay = replays.replayFor(offer.combat, offer.names); } catch (e) { replay = null; if (root.console) root.console.warn('Battle viewer could not build this replay:', e); }
-    if (!replay || !replay.events.length) return false;
-    seen.add(key); close();
+    if (!doc || !offer) return false;
+    seen.add(key);
+    if (!root.DA_BATTLE_VIEWER) return false;
+    try {
+      const replay = replays.replayFor(offer.combat, offer.names);
+      if (!replay?.events.length) return false;
+      close();
+      if (app) {
+        coveredApp = app;
+        app.classList.add('da-battle-covered');
+        app.inert = true;
+      }
+      show(offer, replay);
+      return true;
+    } catch (error) {
+      close();
+      root.console?.warn('Battle viewer could not open this replay:', error);
+      return false;
+    }
+  }
 
+  function show(offer, replay) {
     overlay = doc.createElement('div');
     overlay.className = 'da-theater';
     overlay.setAttribute('role', 'dialog'); overlay.setAttribute('aria-modal', 'true'); overlay.setAttribute('aria-label', 'Battle Royale: ' + offer.names.join(' against '));
@@ -138,11 +162,10 @@
     if (upright()) {
       // Wait for the player: turning the phone starts the battle, and so does the button.
       player.pause(); turn.hidden = false;
-      const turned = () => { if (!overlay || started) return; if (!upright()) start(false); else win.setTimeout(turned, 300); };
+      const turned = () => { if (!turn.isConnected || started) return; if (!upright()) start(false); else win.setTimeout(turned, 300); };
       win.setTimeout(turned, 300);
       turn.querySelector('[data-t=start]').focus();
     } else start(false);
-    return true;
   }
 
   if (doc) {
@@ -170,7 +193,7 @@
       '@keyframes da-theater-tilt-back{0%,25%{transform:rotate(-90deg)}60%,100%{transform:rotate(0)}}' +
       '@media (max-height:520px),(max-width:520px){.da-theater-frame{padding:4px;gap:4px}.da-theater canvas{width:min(100%,calc((var(--th) - 52px)*16/9));border-radius:6px}.da-theater-bar button{font-size:13px;padding:5px 10px;min-height:34px}.da-theater-bar{gap:5px;flex-wrap:nowrap}.da-theater-bar input{min-width:60px}}' +
       '@media (prefers-reduced-motion:reduce){.da-theater,.da-theater-phone{animation:none}}' +
-      '.da-battle-watch{margin:12px 0}';
+      '.da-battle-covered{visibility:hidden}.da-battle-watch{margin:12px 0}';
     doc.head.appendChild(css);
     doc.addEventListener('click', e => {
       const b = e.target && e.target.closest && e.target.closest('[data-battle-watch]');
@@ -178,5 +201,5 @@
     });
   }
 
-  root.DA_BATTLE_THEATER = { button, open, close, replays, isOpen: () => !!overlay };
+  root.DA_BATTLE_THEATER = { button, afterRender, open, close, replays, isOpen: () => !!overlay };
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

@@ -80,7 +80,8 @@ test('the Reinforcement replaces the first fallen hero at once and acts before a
       const bench=teams[side].rows.find(r=>r.pos.bench&&r.cand);
       const coach=teams[side].rows.find(r=>r.pos.coach&&r.cand);
       const heroes=new Map(teams[side].rows.filter(r=>r.cand&&!r.pos.bench&&!r.pos.coach).map(r=>[r.cand.id,r.pos.id]));
-      const firstKo=events.findIndex(e=>(e.type==='hit'&&e.ko&&e.side===1-side&&heroes.has(e.target))||(e.type==='rebound'&&e.ko&&e.side===1-side&&heroes.has(e.target)));
+      // A mind-controlled teammate's friendly-fire KO counts too (Cassandra Nova; surfaced by the 2026-12-14 roster adds).
+      const firstKo=events.findIndex(e=>(e.type==='hit'||e.type==='rebound')&&e.ko&&heroes.has(e.target)&&(e.side===1-side||(e.friendlyFire&&e.side===side)));
       const at=events.findIndex(e=>e.type==='reinforce'&&e.side===side);
       if(firstKo<0){assert.equal(at,-1);continue;}
       if(!bench){assert.equal(at,-1);continue;}
@@ -130,7 +131,16 @@ test('every army has a fighting style, and the style shows up in how its exchang
   assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')).name,'Snowspeeder');
   assert.equal(walkerFor(force('rebel-troopers'),field('Endor forest moon')),null);
   const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
-  const teams=app.run("randomRosters('brawl',getCands('mcu'),2,rngFrom(247)).map(r=>teamScore('brawl',r))");
+  // Hold the two hero lineups fixed so a roster addition cannot change
+  // the combatants in this comparison of army tactics.
+  const teams=app.run(`[
+    {tk1:'Bruce Banner',tk2:'Phastos',d1:'Echo',d2:'Katy',d3:'Jemiah the Analyzer',
+      bn:'Kaecilius',cmd:'Valentina Allegra de Fontaine'},
+    {tk1:'Korg',tk2:'Killmonger',d1:'Red Guardian',d2:'Drax',d3:'Kate Bishop',
+      bn:'Vulture',cmd:'Zemo'}
+  ].map(lineup=>ocTeam('brawl',Object.fromEntries(
+    Object.entries(lineup).map(([slot,name])=>[slot,['mcu',name]])
+  )))`);
   const seen=(a,b,fieldName)=>{
     const out={};
     for(const seed of [3,11,29]){

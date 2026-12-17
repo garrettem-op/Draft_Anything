@@ -2,7 +2,7 @@
    Two independent oracles:
    1. EXPECTED below is hand-written from the cited research and does not read the ledger, so a wrong ledger
       entry and a wrong evaluator cannot cancel each other out.
-   2. The sweep compares every ledger record (40 bases and 21 forms, 16 tags each; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
+   2. The sweep compares every ledger record (96 bases and 47 forms, 16 tags each; the Black Order (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian) added 2026-12-16; the Anime pool's 12 characters and 12 forms added 2026-12-14; the Marvel top-45 batch of 6 characters and 1 form the Toons top-45 batch of 18 characters, and Wario plus the Action Movies seven added 2026-12-14; Knull and the King in All added 2026-12-12, Ghost Rider and his King of Hell form added 2026-12-12, eight Ghost Rider forms of existing characters added 2026-12-12) with what the evaluator
       actually decides, for a base pick and for the form after a Variant Surge, on the player and CPU paths.
    Only fit, team scoring and persistence are stubbed. No network. */
 const test=require('node:test');
@@ -54,8 +54,30 @@ const EXPECTED_BASE=[
   ['mcu:Arishem the Judge','flight',false],
   ['mcu:Tiamut the Dreaming Celestial','red',false],['mcu:Tiamut the Dreaming Celestial','healing',true],
   ['starwars:Darth Plagueis','psychic',true],['starwars:Darth Plagueis','fire',false],
+  // Anime pool (2026-12-14): Instant Transmission, Reverse Cursed Technique, Ichigo's age, Kamui, Saitama's leaps.
+  ['anime:Goku','teleport',true],['anime:Goku','magic',false],['anime:Satoru Gojo','healing',true],['anime:Satoru Gojo','teleport',true],
+  ['anime:Ichigo Kurosaki','kids',true],['anime:Ichigo Kurosaki','magic',false],['anime:Tobi (Obito Uchiha)','teleport',true],
+  ['anime:Saitama','flight',false],['anime:Saitama','mortal',false],['anime:Jinbe','aquatic',true],['anime:Doraemon','tech',true],
+  // Spawn (2026-12-17)
+  ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
+  // Thanos's Black Order (2026-12-16)
+  ['mcu:Ebony Maw','psychic',true],['mcu:Ebony Maw','teleport',true],['mcu:Ebony Maw','magic',false],['mcu:Proxima Midnight','women',true],['mcu:Proxima Midnight','flight',false],['mcu:Corvus Glaive','stealth',true],['mcu:Corvus Glaive','healing',true],['mcu:Cull Obsidian','giants',false],['mcu:Cull Obsidian','mortal',false],
+  // Marvel top-45 batch (2026-12-14)
+  ['mcu:Venom','stealth',true],['mcu:Venom','flight',false],['mcu:Carnage','red',true],['mcu:Carnage','magic',true],['mcu:Red Hulk','fire',true],['mcu:Red Hulk','giants',false],
+  // Toons top-45 batch (2026-12-14)
+  ['toons:Twilight Sparkle','flight',true],['toons:Twilight Sparkle','teleport',true],['toons:Twilight Sparkle','women',true],['toons:Flame Princess','fire',true],['toons:Flame Princess','kids',true],
+  ['toons:Ice King','ice',true],['toons:Light Fury','stealth',true],['toons:Dragon (Shrek)','giants',true],['toons:White Diamond','psychic',true],['toons:Lapis Lazuli','aquatic',true],
+  ['toons:The Iron Giant','tech',true],['toons:Megamind','tech',true],['toons:Shere Khan','mortal',false],['toons:Pinkie Pie','teleport',false],
+  // Wario and the Action Movies seven (2026-12-14)
+  ['games:Wario','fire',true],['games:Wario','mortal',false],['actionmovies:Hellboy','red',true],['actionmovies:Hellboy','healing',true],['actionmovies:Pennywise','psychic',true],['actionmovies:Pennywise','women',false],
+  ['actionmovies:RoboCop','tech',true],['actionmovies:RoboCop','flight',true],['actionmovies:Neytiri','giants',true],['actionmovies:Neytiri','women',true],['actionmovies:Snake Eyes','mortal',true],['actionmovies:Storm Shadow','stealth',true],
+  ['mcu:Mephisto','teleport',true],['mcu:Mephisto','giants',true],['mcu:Colossus','giants',false],['mcu:Miles Morales','electric',true],['mcu:Miles Morales','kids',true],['mcu:Miles Morales','psychic',false],
 ];
 const EXPECTED_FORM=[
+  ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
+  ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
+  ['anime:Goku','Ultra Instinct','teleport',true],['anime:Ichigo Kurosaki','Vasto Lorde Ichigo','healing',true],
+  ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
   ['games:Shao Kahn','General Shao','red',true],['games:Shao Kahn','General Shao','magic',true],
   ['games:Shao Kahn','General Shao','teleport',false],['games:Shao Kahn','General Shao','healing',false],
   ['games:Ken Masters','Violent Ken','fire',true],['games:Ken Masters','Violent Ken','red',false],
@@ -99,7 +121,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
   assert.equal(surged(shao,'General Shao','red','cpu').allowed,true);
 });
 
-test('sweep: every ledger decision (40 bases x 16 tags, 21 forms x 16 tags) is what the evaluator does',()=>{
+test('sweep: every ledger decision (96 bases x 16 tags, 47 forms x 16 tags, Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, and Spawn added 2026-12-17) is what the evaluator does',()=>{
   const L=loadLedger().records;
   let bases=0,forms=0,cells=0;
   for(const [key,rec] of Object.entries(L)){
@@ -117,7 +139,7 @@ test('sweep: every ledger decision (40 bases x 16 tags, 21 forms x 16 tags) is w
       cells++;
     }
   }
-  assert.equal(bases,40);assert.equal(forms,21);assert.equal(cells,61*16);
+  assert.equal(bases,96);assert.equal(forms,47);assert.equal(cells,143*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{
