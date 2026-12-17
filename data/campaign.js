@@ -1221,9 +1221,19 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   campaignRecordUsage(v,v.result);
   v.status='results';saveCampaign();
 }
+// The specific work a character comes from (data/character-sources.js), e.g. Achilles -> "Troy (2004)".
+// A form shows its base's record.
+function characterSourceRecord(c){
+  const all=window.DA_CHARACTER_SOURCES;
+  if(!c||!all)return null;
+  // Keys are 'pool:Name' (the roster name); candidate ids are slugs, and a Variant Surge form keeps its base in variantBase.
+  return all[c.pool+':'+c.n]||(c.variantBase&&all[c.pool+':'+c.variantBase])||all[String(c.id||'').split('|')[0]]||null;
+}
 function campaignOrigin(c){
   if(!c)return {universe:'Unknown',work:'Unknown origin'};
   const universe=universeLabel(c.pool);
+  const rec=characterSourceRecord(c);
+  if(rec)return {universe,work:rec[0],about:rec[1],url:rec[2]||''};
   const guide=window.DA_CHARACTER_GUIDES?.[c.pool]?.[c.n];
   if(guide?.works?.length)return {universe,work:guide.works.slice(0,3).join(' · ')};
   const entry=POOLS[c.pool]?.entries?.find(x=>x[0]===c.n);
@@ -1233,6 +1243,21 @@ function campaignOrigin(c){
   const preferred=groupNames.find(n=>/Sesame Street|Fraggle Rock|The Muppet Show|The Simpsons|Looney Tunes|SpongeBob|Avatar|Kung Fu Panda|Tom and Jerry|Scooby|Peanuts|Mario|Zelda|Sonic|Disney|Pixar|Rick and Morty|Powerpuff|Transformers|Teenage Mutant|Mickey|Ralph|Incredibles|Shrek|Bluey/i.test(n));
   if(preferred)return {universe,work:preferred};
   return {universe,work:c.pool==='mcu'?'Marvel Cinematic Universe':c.pool==='nba'?'National Basketball Association':universe};
+}
+// The short "from" line shown in the hero-select preview (battle-viewer/lobby.js) instead of the pool name.
+function characterFromLabel(c){return characterSourceRecord(c)?.[0]||universeLabel(c?.pool);}
+// The character info card: who they are and where they are from. Shared by every draft screen.
+const workKey=w=>String(w).toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'');
+function characterInfoHTML(c,closeAct){
+  const o=campaignOrigin(c);
+  const works=(window.DA_CHARACTER_GUIDES?.[c.pool]?.[c.n]?.works||[]).filter(w=>w&&workKey(w)!==workKey(o.work)).slice(0,4);
+  return `<div class="modal-back hand-info-back" data-act="${esc(closeAct)}"><div class="modal character-info" role="dialog" aria-modal="true" aria-label="About ${esc(c.n)}" data-stop="1">
+    <div class="row" style="justify-content:space-between"><h2 class="h">${esc(c.n)}</h2><button class="btn small" data-act="${esc(closeAct)}">Close</button></div>
+    <p class="note">From</p><p class="character-from"><b>${esc(o.work)}</b></p>
+    ${o.about?`<p class="character-about">${esc(o.about)}</p>`:''}
+    ${works.length?`<p class="muted character-works">Also in: ${works.map(esc).join(' · ')}</p>`:''}
+    <p class="muted">Talent pool: ${esc(o.universe)}${o.url?` · <a href="${esc(o.url)}" target="_blank" rel="noopener">Source</a>`:''}</p>
+  </div></div>`;
 }
 function renderCampaignRejected(){
   const v=S.campaign;
@@ -1334,11 +1359,7 @@ function renderCampaignInfo(){
   if(!id||S.mode!=='champ'||!S.champ.campaignMode)return '';
   const c=candById('mashup',id);
   if(!c)return '';
-  const o=campaignOrigin(c);
-  return `<div class="modal-back" data-act="camp-info-close"><div class="modal" role="dialog" aria-modal="true" aria-label="Character origin" data-stop="1">
-    <div class="row" style="justify-content:space-between"><h2 class="h">${esc(c.n)}</h2><button class="btn small" data-act="camp-info-close">Close</button></div>
-    <p class="note">Where this character is from</p><p><b>${esc(o.work)}</b></p><p class="muted">Talent pool: ${esc(o.universe)}</p>
-  </div></div>`;
+  return characterInfoHTML(c,'camp-info-close');
 }
 
 function renderCampaignResults(){
