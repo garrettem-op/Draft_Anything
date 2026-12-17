@@ -735,7 +735,14 @@ function campaignActivePickResult(c,rule,pos,side,v,active){
 // roll uses. It looks only at the published odds, never at the outcome of a particular roll.
 function campaignFormQualifyChance(c,rule,pos,side,v){
   if(!c||pos?.coach||typeof variantOdds!=='function')return 0;
-  return variantOdds(c).reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  const odds=variantOdds(c);
+  if(!odds.length)return 0;
+  const landed=odds.reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  // A single-form surge can fizzle and leave the base in play (variantSurgeSuccessChance).
+  const success=typeof variantSurgeSuccessChance==='function'?variantSurgeSuccessChance(c,odds)/100:1;
+  if(success>=1)return landed;
+  const baseAllowed=campaignFormEligibility(c,c,rule,pos,side,v).allowed?1:0;
+  return success*landed+(1-success)*baseAllowed;
 }
 // The CPU rolls exactly like the player: one weighted, seeded roll per character per lineup.
 function campaignCpuSurgeSeed(v,index=0){return campaignStageSeed(v)+':cpu:'+index;}
@@ -1046,13 +1053,16 @@ function campaignSurgeSlots(v){
 }
 // One mystery-surge dialog for every roster-based mode. Only editability and lock scope differ.
 function renderBoardSurgeDialog({reveal,base,scope,closeAct,confirmAct,editAct,busy=false}){
+  if(reveal?.fizzled){
+    return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge fizzled"><h3>Surge fizzled!</h3><p>${esc(reveal.base)} could not reach their other form and stays as they are.</p><p class="note">The surge is spent for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
+  }
   if(reveal){
     const original=reveal.id?candById('mashup',reveal.id):null;
     const ability=original&&globalThis.DA_VARIANT_ABILITY_API?.variantAbilityProfile(original,{name:reveal.name});
     return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge revealed"><h3>Variant Surge!</h3><p>${esc(reveal.base)} has transformed into</p><h3>${esc(reveal.name)}</h3>${ability?.move?`<p class="note">Unique move: ${esc(ability.move)}</p>`:'' }<p class="note">Transformation locked for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
   }
   if(!base)return '';
-  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
+  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise, a character with only one other form may fizzle, and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
 }
 function renderCampaignSurgeDialog(v){
   const slot=v.surgeDialog;
