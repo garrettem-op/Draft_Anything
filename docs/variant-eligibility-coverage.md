@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 300 |
-| Forms with at least one reviewed decision | 300 |
-| Reviewed form decisions | 754 |
+| Catalog forms | 301 |
+| Forms with at least one reviewed decision | 301 |
+| Reviewed form decisions | 758 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -172,6 +172,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
 | harrypotter:Severus Snape → Snape as Half-Blood Prince | magic | giants |
 | harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | — |
+| invincible:Invincible → Emperor Mark | flight | red, kids, mortal |
 | lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
 | lotr:Gandalf → Gandalf the White | magic | — |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |

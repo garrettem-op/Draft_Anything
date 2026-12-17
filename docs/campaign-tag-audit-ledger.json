@@ -911,14 +911,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1413,
-    "forms": 300,
-    "abilityGranted": 1627,
-    "abilityMissing": 15329,
-    "traitGranted": 838,
+    "characters": 1444,
+    "forms": 301,
+    "abilityGranted": 1680,
+    "abilityMissing": 15648,
+    "traitGranted": 855,
     "traitRejected": 13,
-    "traitUnreviewed": 4801,
-    "formTagsPending": 4800
+    "traitUnreviewed": 4908,
+    "formTagsPending": 4816
   },
   "byPool": {
     "nba": {
