@@ -13,9 +13,9 @@ and need no record.
 | | Count |
 | --- | ---: |
 | Catalog forms | 300 |
-| Forms with at least one reviewed decision | 142 |
-| Reviewed form decisions | 410 |
-| Forms with no reviewed decision (follow-up) | 158 |
+| Forms with at least one reviewed decision | 171 |
+| Reviewed form decisions | 446 |
+| Forms with no reviewed decision (follow-up) | 129 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
 
@@ -69,26 +69,55 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Charizard → Mega Charizard Y | fire, flight | — |
 | games:Jax → Revenant Jax | tech | — |
 | games:Ken Masters → Violent Ken | teleport | — |
+| games:Kirby → Hypernova Kirby | flight | — |
+| games:Kirby → Star Rod Kirby | — | tech |
+| games:Kirby → Ultra Sword Kirby | — | giants |
 | games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
 | games:Kitana → Revenant Kitana | — | mortal |
+| games:Knuckles → Hyper Knuckles | flight | — |
 | games:Link → Ancient Hero's Aspect Link | kids | — |
+| games:Link → Fierce Deity Link | magic | kids |
+| games:Link → Wolf Link | — | tech, red |
+| games:Liu Kang → Fire God Liu Kang | fire | mortal |
 | games:Luigi → Ice Luigi | ice | — |
+| games:Luigi → Super Star Luigi | — | fire, red |
 | games:Mario → Cat Mario | — | red |
 | games:Mario → Fire Mario | fire | — |
 | games:Mario → Ice Mario | ice | red |
 | games:Mario → Mega Mario | giants | — |
+| games:Mario → Metal Mario | aquatic | red |
+| games:Mario → Starman Mario | — | fire |
 | games:Mario → Tanooki Mario | flight | — |
+| games:Mega Man → Super Adapter Mega Man | tech | — |
 | games:Mewtwo → Armored Mewtwo | tech | — |
 | games:Mewtwo → Mega Mewtwo X | psychic | — |
 | games:Mewtwo → Mega Mewtwo Y | psychic | — |
 | games:Motaro → Minotaur Motaro | — | mortal |
+| games:Princess Peach → Elephant Peach | — | giants |
+| games:Princess Peach → Radiant Peach | — | kids |
+| games:Princess Peach → Swordfighter Peach | — | kids |
+| games:Ryu → Evil Ryu | teleport | — |
+| games:Ryu → Power of Nothingness Ryu | — | psychic |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
+| games:Samus Aran → Gravity Suit Samus | aquatic | — |
+| games:Samus Aran → Metroid Suit Samus | tech | — |
+| games:Samus Aran → Phazon Suit Samus | tech | — |
+| games:Sephiroth → Bizarro Sephiroth | magic | — |
+| games:Sephiroth → Safer Sephiroth | flight, magic | — |
+| games:Shadow the Hedgehog → Doom Wings Shadow | flight | — |
 | games:Shadow the Hedgehog → Super Shadow | flight | — |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
 | games:Shao Kahn → General Shao | red | mortal, teleport, healing |
+| games:Sonic the Hedgehog → Darkspine Sonic | flight | — |
+| games:Sonic the Hedgehog → Excalibur Sonic | — | red |
 | games:Sonic the Hedgehog → Hyper Sonic | flight | — |
+| games:Sonic the Hedgehog → Sonic the Werehog | — | giants |
 | games:Sonic the Hedgehog → Super Sonic | flight | — |
 | games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
+| games:Tails → Super Tails | flight | — |
+| games:Winston → Primal Rage Winston | — | tech |
+| games:Zelda → Light Dragon Zelda | flight, giants | — |
+| games:Zelda → Sheik (Princess Zelda) | stealth | — |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
 | harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
 | harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |
@@ -177,7 +206,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Simba → Adult King Simba | — | kids |
 
-## Forms with no reviewed decision (158)
+## Forms with no reviewed decision (129)
 
 These inherit their base character’s eligibility for every form-dependent challenge until reviewed. Review each one for
 the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal).
@@ -209,22 +238,6 @@ the abilities or traits it gains or loses (flight, magic, psychic, aquatic, fire
 | games:Ganondorf | Demon Dragon Ganondorf; Demon King Ganondorf |
 | games:Illidan Stormrage | Metamorphosis Illidan |
 | games:Jin Kazama | Angel Jin; Devil Jin |
-| games:Kirby | Hypernova Kirby; Star Rod Kirby; Ultra Sword Kirby |
-| games:Knuckles | Hyper Knuckles |
-| games:Link | Fierce Deity Link; Wolf Link |
-| games:Liu Kang | Fire God Liu Kang |
-| games:Luigi | Super Star Luigi |
-| games:Mario | Metal Mario; Starman Mario |
-| games:Mega Man | Super Adapter Mega Man |
-| games:Princess Peach | Elephant Peach; Radiant Peach; Swordfighter Peach |
-| games:Ryu | Evil Ryu; Power of Nothingness Ryu |
-| games:Samus Aran | Gravity Suit Samus; Metroid Suit Samus; Phazon Suit Samus |
-| games:Sephiroth | Bizarro Sephiroth; Safer Sephiroth |
-| games:Shadow the Hedgehog | Doom Wings Shadow |
-| games:Sonic the Hedgehog | Darkspine Sonic; Excalibur Sonic; Sonic the Werehog |
-| games:Tails | Super Tails |
-| games:Winston | Primal Rage Winston |
-| games:Zelda | Light Dragon Zelda; Sheik (Princess Zelda) |
 | harrypotter:Credence Barebone | Obscurial Credence |
 | harrypotter:Gellert Grindelwald | Grindelwald with Elder Wand |
 | harrypotter:Harry Potter | Harry Potter with Elder Wand |

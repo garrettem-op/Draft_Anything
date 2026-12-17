@@ -24,14 +24,14 @@
     "base": 1313,
     "forms": 300,
     "cells": 25808,
-    "yes": 2523,
-    "no": 5028,
-    "needsReview": 18257,
+    "yes": 2542,
+    "no": 5045,
+    "needsReview": 18221,
     "existingSourceYes": 1283,
     "existingCarryoverYes": 263,
     "existingTraitYes": 571,
-    "individualFormYes": 203,
-    "individualFormNo": 239,
+    "individualFormYes": 222,
+    "individualFormNo": 256,
     "explicitDisputeNo": 30,
     "formIdentityYes": 35,
     "formIdentityNo": 184,
@@ -75,9 +75,9 @@
       "games": {
         "characters": 137,
         "forms": 71,
-        "yes": 348,
-        "no": 509,
-        "needsReview": 2471
+        "yes": 367,
+        "no": 526,
+        "needsReview": 2435
       },
       "pokemon": {
         "characters": 151,

@@ -49540,7 +49540,7 @@
       {
         "name": "Super Sonic",
         "origin": "Sonic · Chaos Emerald transformation",
-        "continuity": "",
+        "continuity": "Sega; Sonic the Hedgehog 2 (1992) onward, Sonic games and Archie/IDW comics",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
@@ -49837,7 +49837,7 @@
       {
         "name": "Super Shadow",
         "origin": "Sonic · Super transformation",
-        "continuity": "",
+        "continuity": "Sega; Sonic Adventure 2 (2001) onward and Sonic the Hedgehog (2006)",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
@@ -49957,7 +49957,7 @@
       {
         "name": "Fire Mario",
         "origin": "Super Mario · Fire Flower",
-        "continuity": "",
+        "continuity": "Nintendo; Super Mario Bros. (1985) onward",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {
@@ -50016,7 +50016,7 @@
       {
         "name": "Cat Mario",
         "origin": "Super Mario 3D World · Super Bell",
-        "continuity": "",
+        "continuity": "Nintendo; Super Mario 3D World (2013) and Bowser's Fury (2021)",
         "combatAbilityRegistered": false,
         "abilityTags": {
           "flight": {
@@ -50372,7 +50372,7 @@
       {
         "name": "Fierce Deity Link",
         "origin": "The Legend of Zelda · Majora's Mask",
-        "continuity": "",
+        "continuity": "Nintendo; Majora's Mask (2000), the Fierce Deity's Mask",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
@@ -50968,7 +50968,7 @@
       {
         "name": "Mega Mewtwo X",
         "origin": "Pokémon · Mega Evolution",
-        "continuity": "",
+        "continuity": "Pokémon X and Y (2013), Mewtwonite X",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
@@ -51027,7 +51027,7 @@
       {
         "name": "Mega Mewtwo Y",
         "origin": "Pokémon · Mega Evolution",
-        "continuity": "",
+        "continuity": "Pokémon X and Y (2013), Mewtwonite Y",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {

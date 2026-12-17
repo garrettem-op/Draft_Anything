@@ -61,17 +61,17 @@ const BASE_CAMPAIGN_VARIANTS=Object.freeze({
     {name:'Worthy Captain America',changes:{str:12,end:8,tch:10,ldr:7},origin:'Marvel Studios · Avengers: Endgame'}
   ],
   'games:Sonic the Hedgehog':[
-    {name:'Super Sonic',changes:{spd:12,agi:10,ref:11,end:10},origin:'Sonic · Chaos Emerald transformation'}
+    {name:'Super Sonic',changes:{spd:12,agi:10,ref:11,end:10},origin:'Sonic · Chaos Emerald transformation',continuity:'Sega; Sonic the Hedgehog 2 (1992) onward, Sonic games and Archie/IDW comics'}
   ],
   'games:Shadow the Hedgehog':[
-    {name:'Super Shadow',changes:{spd:11,agi:9,ref:10,tch:8},origin:'Sonic · Super transformation'}
+    {name:'Super Shadow',changes:{spd:11,agi:9,ref:10,tch:8},origin:'Sonic · Super transformation',continuity:'Sega; Sonic Adventure 2 (2001) onward and Sonic the Hedgehog (2006)'}
   ],
   'games:Mario':[
-    {name:'Fire Mario',changes:{tch:10,acc:12,ref:8},origin:'Super Mario · Fire Flower'},
-    {name:'Cat Mario',changes:{agi:12,lep:11,ref:9},origin:'Super Mario 3D World · Super Bell'}
+    {name:'Fire Mario',changes:{tch:10,acc:12,ref:8},origin:'Super Mario · Fire Flower',continuity:'Nintendo; Super Mario Bros. (1985) onward'},
+    {name:'Cat Mario',changes:{agi:12,lep:11,ref:9},origin:'Super Mario 3D World · Super Bell',continuity:'Nintendo; Super Mario 3D World (2013) and Bowser\'s Fury (2021)'}
   ],
   'games:Link':[
-    {name:'Fierce Deity Link',changes:{str:12,tch:12,ref:11,clu:9},origin:"The Legend of Zelda · Majora's Mask"}
+    {name:'Fierce Deity Link',changes:{str:12,tch:12,ref:11,clu:9},origin:"The Legend of Zelda · Majora's Mask",continuity:"Nintendo; Majora's Mask (2000), the Fierce Deity's Mask"}
   ],
   'games:Bowser':[
     {name:'Fury Bowser',changes:{str:12,siz:13,end:10,clu:-6},origin:"Super Mario 3D World + Bowser's Fury"}
@@ -81,8 +81,8 @@ const BASE_CAMPAIGN_VARIANTS=Object.freeze({
     {name:'Mega Charizard Y',changes:{acc:13,tch:11,spd:6,agi:8},origin:'Pokémon · Mega Evolution'}
   ],
   'games:Mewtwo':[
-    {name:'Mega Mewtwo X',changes:{str:13,tch:11,end:7,siz:8},origin:'Pokémon · Mega Evolution'},
-    {name:'Mega Mewtwo Y',changes:{tch:13,spd:11,iq:9,end:-10},origin:'Pokémon · Mega Evolution'}
+    {name:'Mega Mewtwo X',changes:{str:13,tch:11,end:7,siz:8},origin:'Pokémon · Mega Evolution',continuity:'Pokémon X and Y (2013), Mewtwonite X'},
+    {name:'Mega Mewtwo Y',changes:{tch:13,spd:11,iq:9,end:-10},origin:'Pokémon · Mega Evolution',continuity:'Pokémon X and Y (2013), Mewtwonite Y'}
   ]
 });
 // The large form catalog lives in its own evidence-labelled data module. Keep
