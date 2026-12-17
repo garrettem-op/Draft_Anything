@@ -4900,7 +4900,7 @@ function renderModal() {
     <p><b>Basketball knows the NBA:</b> NBA players playing basketball blend their real prime production (their three best seasons on Basketball-Reference) into how well they fit, and NBA coaches get a bump coaching basketball. In a Championship season everyone gets a stat line: NBA players start from their real prime numbers, and everyone else is projected from the NBA players who play most like them.</p>
     <p><b>Bench Spark:</b> every team carries one bench player who lives on intangibles: Stamina, Leadership and Clutch. Whoever sits there multiplies the whole squad, more when they mesh with the rest of your roster. Born sidekicks thrive in the role, especially next to the stars they're known for backing. The bench player also sees minutes every game and can catch fire.</p>
     <p><b>Signature moves:</b> the most iconic characters carry a named signature move. What it does stays hidden until after the game. Some lift the whole squad, some let a lopsided build play bigger than it is, some rise up in the playoffs, and some knock opponents off balance. The computer drafts don't know about them.</p>
-    <p><b>Variant Surge:</b> A documented alternate form replaces the character's signature move, retains their identity, changes attributes and may grant form-specific powers and resistances. Countering forms reduce the added combat impact; every power has a listed limitation. Unreviewed forms still only change stats. The same rules apply across Championship, Campaign, Dealt Hand and Head-to-Head.</p>
+    <p><b>Variant Surge:</b> A documented alternate form replaces the character's signature move, retains their identity, changes attributes and may grant form-specific powers and resistances. Countering forms reduce the added combat impact; every power has a listed limitation. Unreviewed forms still only change stats. A character with only one alternate form can fizzle. The form's power tier sets the range (God tier 10-30%, Super tier 30-55%, Powered 55-80%, No powers 80-95%), and the stronger the form ranks within its tier, the lower its chance. A fizzle spends the surge and keeps the base character. The same rules apply across Championship, Campaign, Dealt Hand and Head-to-Head.</p>
     <p><b>Playoff Boom:</b> some players are boom-or-bust. In any playoff game they can catch fire and take over, or go cold. They're a gamble, and that's the point.</p>
     <p><b>Full pro season:</b> instead of a quick round robin, play a real-length season (82 NBA games, 17 NFL games, 162 MLB games, 82 NHL games with overtime losses, 26 Serie A1 volleyball matches, or 38 soccer matches with draws), then that league's playoff format: series, byes and all. Soccer has no playoffs; the table decides the title.</p>
     <p><b>Daily Grid:</b> Each day features a shared 3×3 intersection puzzle. Every square combines a character pool on the left with an attribute threshold across the top. Search for a character, use them only once, and make one guess per square. Wrong answers lock their squares. Your progress is stored on this device, and older puzzles are available in the archive.</p>
@@ -6025,7 +6025,7 @@ async function useH2HVariant() {
       const surge=useVariantSurge(v,target,'h2h|'+id+'|'+side);
       if(!surge)throw {code:'no_variant'};
       await ref.update({surges:{...(d.surges||{}),[side]:v.surge},updatedAt:Date.now()});
-      reveal={slot:entry[0],id:entry[1].id,base:entry[1].n,name:surge.name};
+      reveal={slot:entry[0],id:entry[1].id,base:entry[1].n,name:surge.name,fizzled:!!surge.fizzled};
       if(S.h2h.cid===id&&S.h2h.contest?.status==='powers')S.h2h.contest={...S.h2h.contest,surges:{...S.h2h.contest.surges,[side]:v.surge}};
     });
   }catch(e){toast(e.code==='no_variant'?'Variant Surge already used or no eligible character selected.':dbErr(e));}
@@ -6987,7 +6987,7 @@ document.addEventListener('click', e => {
       if(v.status!=='draft'||!base||!campaignSurgeSlots(v).has(slot)) {v.surgeDialog=null;break;}
       const surge=campaignUseVariantSurge(v,base.id);
       v.surgeDialog=null;
-      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};saveCampaign();}
+      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name,fizzled:!!surge.fizzled};saveCampaign();}
       else toast('Variant Surge unavailable for this character.');
       break;
     }
@@ -7106,7 +7106,7 @@ document.addEventListener('click', e => {
       if(c.stage!=='draft'||!base||!boardSurgeSlots(c).has(slot)){c.surgeDialog=null;break;}
       const surge=useVariantSurge(c,base.id,'board|'+c.variantSeed);
       c.surgeDialog=null;
-      if(surge)c.surgeReveal={slot,id:base.id,base:base.n,name:surge.name};
+      if(surge)c.surgeReveal={slot,id:base.id,base:base.n,name:surge.name,fizzled:!!surge.fizzled};
       else toast('Variant Surge unavailable for the selected character.');
       break;
     }

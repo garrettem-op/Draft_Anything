@@ -398,6 +398,57 @@ function variantOdds(base,lineup=null){
   return ranked.map((entry,i)=>({...entry,percent:weights[i],
     classification:entry.power<-.5?'Depowered':entry.power<=.5?'Lateral':entry.power<4?'Enhanced':entry.power<9?'Ascended':'God-tier'}));
 }
+// Owner request 2026-12-17 (GMAN): a character with exactly one surge form (after the power tier
+// filter) no longer gets it every time. One rule for every character:
+//  1. The form's power tier (data/power-tier-filter.js, the battle engine's own tiers) picks a
+//     percentage range: the higher the tier, the lower the range.
+//  2. Inside that range, the form's strength is ranked against every character and form in the
+//     same tier (Battle Royale fit, the engine's strength measure); the stronger it ranks, the
+//     closer the chance sits to the bottom of the range.
+// Multi-form characters already risk a weaker form, so they always transform. A lone form that
+// is not an upgrade (variantPowerEstimate <= 0.5: Lateral or Depowered) always lands, because a
+// fizzle there would be a free escape from a downgrade.
+// Ranges are [weakest in tier, strongest in tier], in percent.
+const SINGLE_FORM_SURGE_RANGES=Object.freeze({god:[30,10],super:[55,30],powered:[80,55],normal:[95,80]});
+let SURGE_TIER_LADDER=null;
+function surgeStrength(c){
+  const pos=(SPORTS.brawl?.pos||[]).filter(p=>!p.coach&&!p.bench);
+  return pos.length?Math.max(...pos.map(p=>fitIn('brawl',c,p))):0;
+}
+function surgeFormCandidate(base,form){return variantRoster({roster:{x:base},surge:[{id:base.id,name:form.name}]}).x;}
+// Every identity in the full roster (all Mashup pools, every form), sorted by strength per tier.
+// Built once; independent of the player's pool and tier settings so odds never shift between modes.
+function surgeTierLadder(){
+  if(SURGE_TIER_LADDER)return SURGE_TIER_LADDER;
+  const ladder={god:[],super:[],powered:[],normal:[]};
+  const forms=c=>CAMPAIGN_VARIANTS[c.pool+':'+(c.variantBase||c.n)]||[];
+  for(const c of getCands('mashup')){
+    ladder[DA_TIER_FILTER.tierOf(c)]?.push(surgeStrength(c));
+    for(const f of forms(c)){const a=surgeFormCandidate(c,f);ladder[DA_TIER_FILTER.tierOf(a)]?.push(surgeStrength(a));}
+  }
+  for(const k in ladder)ladder[k].sort((a,b)=>a-b);
+  return SURGE_TIER_LADDER=ladder;
+}
+// Rank (0 = weakest, 1 = strongest) of a strength among the tier, ties sharing the middle.
+function surgeTierRank(list,strength){
+  if(!list.length)return 0.5;
+  let below=0,equal=0;
+  for(const x of list){if(x<strength-1e-9)below++;else if(Math.abs(x-strength)<=1e-9)equal++;}
+  return Math.max(0,Math.min(1,(below+equal/2)/list.length));
+}
+function singleFormSurgeDetail(base,entry){
+  if(!(entry.power>0.5))return {chance:100,tier:null,rank:null,reason:'not an upgrade'};
+  if(typeof DA_TIER_FILTER==='undefined'||typeof fitIn!=='function'||typeof getCands!=='function'||!SPORTS.brawl)
+    return {chance:100,tier:null,rank:null,reason:'engine unavailable'};
+  const form=surgeFormCandidate(base,entry.form);
+  const tier=DA_TIER_FILTER.tierOf(form),range=SINGLE_FORM_SURGE_RANGES[tier]||SINGLE_FORM_SURGE_RANGES.normal;
+  const rank=surgeTierRank(surgeTierLadder()[tier]||[],surgeStrength(form));
+  return {chance:Math.round(range[0]-rank*(range[0]-range[1])),tier,rank,reason:'tier range'};
+}
+function variantSurgeSuccessChance(base,odds=variantOdds(base)){
+  if(odds.length!==1)return odds.length?100:0;
+  return singleFormSurgeDetail(base,odds[0]).chance;
+}
 function useVariantSurge(v,targetId=null,seed='shared-variant'){
   if(v.status&&v.status!=='draft')return null;
   const options=variantSurgeCandidates(v);
@@ -406,6 +457,13 @@ function useVariantSurge(v,targetId=null,seed='shared-variant'){
   const target=targetId?options.find(c=>c.id===targetId):options[Math.floor(rng()*options.length)];
   if(!target)return null;
   const odds=variantOdds(target,variantRoster(v));
+  // Separate seeded stream, so multi-form rolls are unchanged by the fizzle check.
+  if(rngFrom(seed+':variant-fizzle:'+target.id)()*100>=variantSurgeSuccessChance(target,odds)){
+    // A fizzle spends the character's surge and leaves the base form in play.
+    const record={id:target.id,name:target.n,fizzled:true};
+    v.surge=[...variantSurgeRecords(v),record];
+    return record;
+  }
   const roll=rngFrom(seed+':variant-form:'+target.id)()*100;
   let sum=0;
   const chosen=odds.find(entry=>(sum+=entry.percent)>roll)||odds[odds.length-1];
@@ -417,6 +475,7 @@ function useVariantSurge(v,targetId=null,seed='shared-variant'){
 function variantForms(v){
   const byId=new Map(Object.values(v.roster).filter(Boolean).map(c=>[c.id,c]));
   return variantSurgeRecords(v).flatMap(record=>{
+    if(record.fizzled)return [];
     const base=byId.get(record.id),form=base&&variantOptions(base).find(f=>f.name===record.name);
     return form?[{base,form}]:[];
   });
@@ -460,5 +519,5 @@ function campaignVariantRoster(v){return variantRoster(v);}
 if(typeof module!=='undefined'&&module.exports){
   module.exports={CAMPAIGN_TACTICS,CAMPAIGN_VARIANTS,campaignStageSeed,campaignCombatSeed,campaignOpponentPool,campaignBuildOpponent,
     campaignChallengeCeiling,campaignFinalBossOpponent,campaignActiveAverage,campaignTeamVariety,campaignTacticalMatch,campaignVariantOptions,
-    campaignUseVariantSurge,campaignVariantForm,campaignVariantRoster,variantOptions,variantOdds,variantSurgeRecords,variantSurgeCandidates,useVariantSurge,variantForm,variantForms,variantRoster,cpuVariantRoster};
+    campaignUseVariantSurge,campaignVariantForm,campaignVariantRoster,variantOptions,variantOdds,variantSurgeSuccessChance,singleFormSurgeDetail,SINGLE_FORM_SURGE_RANGES,variantSurgeRecords,variantSurgeCandidates,useVariantSurge,variantForm,variantForms,variantRoster,cpuVariantRoster};
 }
