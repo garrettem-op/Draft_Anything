@@ -913,11 +913,11 @@
   "totals": {
     "characters": 1313,
     "forms": 300,
-    "abilityGranted": 1546,
-    "abilityMissing": 14210,
-    "traitGranted": 711,
+    "abilityGranted": 1569,
+    "abilityMissing": 14187,
+    "traitGranted": 716,
     "traitRejected": 13,
-    "traitUnreviewed": 4528,
+    "traitUnreviewed": 4523,
     "formTagsPending": 4800
   },
   "byPool": {
@@ -31523,7 +31523,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31532,7 +31533,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31593,7 +31593,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31602,7 +31603,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31628,7 +31628,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -31636,7 +31637,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -31733,7 +31733,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -31742,7 +31743,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31912,7 +31912,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "magic",
@@ -31921,8 +31923,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -32128,7 +32128,9 @@
       },
       "Padmé Amidala": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -32138,7 +32140,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -32525,7 +32526,8 @@
       "Han Solo": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -32535,7 +32537,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -32597,7 +32598,8 @@
       "Lando Calrissian": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -32607,7 +32609,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33219,7 +33220,9 @@
       },
       "Finn": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -33229,7 +33232,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33255,7 +33257,9 @@
       },
       "Rose Tico": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -33265,7 +33269,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -33293,9 +33296,10 @@
       },
       "Admiral Holdo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -33721,7 +33725,8 @@
       "Moff Gideon": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -33730,7 +33735,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34056,6 +34060,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "fire",
             "tech",
             "stealth"
           ],
@@ -34063,7 +34068,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "teleport",
@@ -34168,9 +34172,11 @@
       },
       "Bossk": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -34180,7 +34186,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -34311,16 +34316,17 @@
       },
       "Cobb Vanth": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34383,7 +34389,9 @@
       },
       "Kuiil": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34392,7 +34400,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -34419,7 +34426,9 @@
       },
       "Migs Mayfeld": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34429,7 +34438,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -34698,7 +34706,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Omega",
+            "reason": "Omega is a pure, unaltered clone of Jango Fett with none of Clone Force 99's mutations; she fights with an energy bow and her wits (The Bad Batch)."
           }
         }
       },
@@ -34806,14 +34816,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Dryden_Vos",
+            "reason": "Dryden Vos is a Near-Human crime lord whose only weapons are kinetite blades and his Crimson Dawn guards; he shows no superhuman ability in Solo."
           }
         }
       },
       "Enfys Nest": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "electric"
           ],
           "notGranted": [
             "magic",
@@ -34821,7 +34834,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -34851,7 +34863,9 @@
       },
       "Jabba the Hutt": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34863,8 +34877,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -34920,7 +34933,9 @@
       },
       "Wampa": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -34932,8 +34947,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -34979,10 +34993,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick",
+            "reason": "Wookieepedia calls Wicket 'still a young Ewok' in his story, and in Return of the Jedi and the Ewok films he is a youngster, played by an eleven-year-old Warwick Davis."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick",
+            "reason": "Wicket is an Ewok scout who fights with a spear and sling and has no superhuman ability, the same standard used for Kuiil and Nien Nunb."
           }
         }
       },
@@ -35017,7 +35035,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://starwars.fandom.com/wiki/Jar_Jar_Binks",
+            "reason": "Jar Jar is a Gungan whose only edges are swimming and luck; like Admiral Ackbar he has no superhuman ability, so he counts as a mortal."
           }
         }
       },

@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "1d835930e225672b625ec702ee1284a9ef76760e5597ba152fc4ba28af668d54",
- "grants": 1546,
+ "indexDigest": "9787536ffb637f8cba59ce469c4eb8024d09d466ee4fe52a4ac2dfd6806225bd",
+ "grants": 1569,
  "totals": {
   "owner-ruling": 24,
   "corroborated": 10,
-  "credible": 1123,
+  "credible": 1146,
   "needs-review": 126,
   "investigate": 0,
   "unsourced": 263
  },
  "checkedBy": {
   "owner": 24,
-  "review": 310,
+  "review": 333,
   "automated": 949,
   "none": 263
  },
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 114,
+   "credible": 137,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 22
@@ -119,7 +119,7 @@
   "flight": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 161,
+   "credible": 164,
    "needs-review": 38,
    "investigate": 0,
    "unsourced": 76
@@ -151,7 +151,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 2,
-   "credible": 89,
+   "credible": 90,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 17
@@ -167,7 +167,7 @@
   "electric": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 82,
    "needs-review": 3,
    "investigate": 0,
    "unsourced": 17
@@ -175,7 +175,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 78,
+   "credible": 82,
    "needs-review": 16,
    "investigate": 0,
    "unsourced": 33
@@ -183,7 +183,7 @@
   "stealth": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 107,
    "needs-review": 5,
    "investigate": 0,
    "unsourced": 4
@@ -191,7 +191,7 @@
   "teleport": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 120,
+   "credible": 121,
    "needs-review": 9,
    "investigate": 0,
    "unsourced": 13
@@ -199,7 +199,7 @@
   "healing": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 74,
+   "credible": 75,
    "needs-review": 22,
    "investigate": 0,
    "unsourced": 12
@@ -207,7 +207,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 57,
+   "credible": 59,
    "needs-review": 2,
    "investigate": 0,
    "unsourced": 8
@@ -216,7 +216,7 @@
  "communityOnly": {
   "owner-ruling": 23,
   "corroborated": 0,
-  "credible": 847,
+  "credible": 870,
   "needs-review": 108,
   "investigate": 0,
   "unsourced": 0
@@ -224,7 +224,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 261,
-  "community\t*.fandom.com": 611,
+  "community\t*.fandom.com": 634,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -14211,6 +14211,19 @@
    "source": "https://starwars.fandom.com/wiki/Mind_trick"
   },
   {
+   "id": "starwars:Luke Skywalker",
+   "pool": "starwars",
+   "character": "Luke Skywalker",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Luke_Skywalker"
+  },
+  {
    "id": "starwars:Yoda",
    "pool": "starwars",
    "character": "Yoda",
@@ -14250,6 +14263,19 @@
    "source": "https://starwars.fandom.com/wiki/Mind_trick"
   },
   {
+   "id": "starwars:Obi-Wan Kenobi",
+   "pool": "starwars",
+   "character": "Obi-Wan Kenobi",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi"
+  },
+  {
    "id": "starwars:Anakin Skywalker",
    "pool": "starwars",
    "character": "Anakin Skywalker",
@@ -14277,6 +14303,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Telekinesis"
+  },
+  {
+   "id": "starwars:Anakin Skywalker",
+   "pool": "starwars",
+   "character": "Anakin Skywalker",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Anakin_Skywalker"
   },
   {
    "id": "starwars:Mace Windu",
@@ -14324,6 +14363,19 @@
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Chapter_13:_The_Jedi"
+  },
+  {
+   "id": "starwars:Ahsoka Tano",
+   "pool": "starwars",
+   "character": "Ahsoka Tano",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -14446,6 +14498,32 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Ezra_Bridger"
+  },
+  {
+   "id": "starwars:Ezra Bridger",
+   "pool": "starwars",
+   "character": "Ezra Bridger",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Breaking_Ranks"
+  },
+  {
+   "id": "starwars:Ezra Bridger",
+   "pool": "starwars",
+   "character": "Ezra Bridger",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/A_World_Between_Worlds"
   },
   {
    "id": "starwars:Cal Kestis",
@@ -14619,6 +14697,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Leia_Organa"
+  },
+  {
+   "id": "starwars:Padmé Amidala",
+   "pool": "starwars",
+   "character": "Padmé Amidala",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Padm%C3%A9_Amidala"
   },
   {
    "id": "starwars:Darth Vader",
@@ -14933,6 +15024,19 @@
    "basis": "Curated aerial record: pilots starfighters and other spacecraft"
   },
   {
+   "id": "starwars:Han Solo",
+   "pool": "starwars",
+   "character": "Han Solo",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Han_Solo"
+  },
+  {
    "id": "starwars:Chewbacca",
    "pool": "starwars",
    "character": "Chewbacca",
@@ -14957,6 +15061,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Curated aerial record: pilots starfighters and other spacecraft"
+  },
+  {
+   "id": "starwars:Lando Calrissian",
+   "pool": "starwars",
+   "character": "Lando Calrissian",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Lando_Calrissian"
   },
   {
    "id": "starwars:Wedge Antilles",
@@ -15167,6 +15284,45 @@
    "basis": "Best pilot in the Resistance"
   },
   {
+   "id": "starwars:Finn",
+   "pool": "starwars",
+   "character": "Finn",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Finn"
+  },
+  {
+   "id": "starwars:Rose Tico",
+   "pool": "starwars",
+   "character": "Rose Tico",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Rose_Tico"
+  },
+  {
+   "id": "starwars:Admiral Holdo",
+   "pool": "starwars",
+   "character": "Admiral Holdo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Amilyn_Holdo"
+  },
+  {
    "id": "starwars:R2-D2",
    "pool": "starwars",
    "character": "R2-D2",
@@ -15297,6 +15453,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Gideon"
+  },
+  {
+   "id": "starwars:Moff Gideon",
+   "pool": "starwars",
+   "character": "Moff Gideon",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Chapter_24:_The_Return"
   },
   {
    "id": "starwars:Death Trooper",
@@ -15497,6 +15666,19 @@
    "id": "starwars:Cad Bane",
    "pool": "starwars",
    "character": "Cad Bane",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cad_Bane"
+  },
+  {
+   "id": "starwars:Cad Bane",
+   "pool": "starwars",
+   "character": "Cad Bane",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -15533,6 +15715,32 @@
    "source": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheBookOfBobaFettS1E7InTheNameOfHonor"
   },
   {
+   "id": "starwars:Bossk",
+   "pool": "starwars",
+   "character": "Bossk",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Bossk"
+  },
+  {
+   "id": "starwars:Bossk",
+   "pool": "starwars",
+   "character": "Bossk",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Trandoshan"
+  },
+  {
    "id": "starwars:IG-88",
    "pool": "starwars",
    "character": "IG-88",
@@ -15544,6 +15752,58 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/ig-88"
+  },
+  {
+   "id": "starwars:Cobb Vanth",
+   "pool": "starwars",
+   "character": "Cobb Vanth",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cobb_Vanth"
+  },
+  {
+   "id": "starwars:Cobb Vanth",
+   "pool": "starwars",
+   "character": "Cobb Vanth",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Cobb_Vanth"
+  },
+  {
+   "id": "starwars:Kuiil",
+   "pool": "starwars",
+   "character": "Kuiil",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Kuiil"
+  },
+  {
+   "id": "starwars:Migs Mayfeld",
+   "pool": "starwars",
+   "character": "Migs Mayfeld",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Migs_Mayfeld"
   },
   {
    "id": "starwars:Captain Rex",
@@ -15611,6 +15871,32 @@
    "source": "https://starwars.fandom.com/wiki/Enfys_Nest"
   },
   {
+   "id": "starwars:Enfys Nest",
+   "pool": "starwars",
+   "character": "Enfys Nest",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Enfys_Nest"
+  },
+  {
+   "id": "starwars:Jabba the Hutt",
+   "pool": "starwars",
+   "character": "Jabba the Hutt",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure/Legends"
+  },
+  {
    "id": "starwars:Rancor",
    "pool": "starwars",
    "character": "Rancor",
@@ -15622,6 +15908,19 @@
     "official"
    ],
    "source": "https://www.starwars.com/databank/rancor"
+  },
+  {
+   "id": "starwars:Wampa",
+   "pool": "starwars",
+   "character": "Wampa",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Wampa"
   },
   {
    "id": "starwars:Jar Jar Binks",

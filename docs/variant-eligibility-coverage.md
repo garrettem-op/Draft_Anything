@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 300 |
 | Forms with at least one reviewed decision | 288 |
-| Reviewed form decisions | 648 |
+| Reviewed form decisions | 682 |
 | Forms with no reviewed decision (follow-up) | 12 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -302,14 +302,14 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | pokemon:Venusaur → Gigantamax Venusaur | giants | — |
 | pokemon:Venusaur → Mega Venusaur | — | giants, flight |
 | pokemon:Vulpix → Alolan Vulpix | ice | fire |
-| starwars:Ahsoka Tano → Ahsoka the White | psychic, flight | — |
-| starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic | — |
-| starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | — |
-| starwars:Emperor Palpatine → Sith Eternal Palpatine | electric, psychic, healing | — |
-| starwars:Luke Skywalker → Dark Empire Luke | psychic | — |
-| starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight | — |
-| starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech |
-| starwars:Rey → Rey with Dyad Empowerment | psychic, healing | — |
+| starwars:Ahsoka Tano → Ahsoka the White | psychic, flight, stealth | red, kids, mortal |
+| starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic, flight, tech | red, kids, mortal |
+| starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | red, kids, mortal |
+| starwars:Emperor Palpatine → Sith Eternal Palpatine | electric, psychic, healing | red, kids, mortal |
+| starwars:Luke Skywalker → Dark Empire Luke | psychic, flight, stealth | red, kids, mortal |
+| starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight, stealth | red, kids, mortal |
+| starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech, stealth, healing, red, kids, mortal |
+| starwars:Rey → Rey with Dyad Empowerment | psychic, healing, flight, electric | red, kids, mortal |
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
