@@ -121,7 +121,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
  // 18257 -> 18208 on 2026-12-17: catch-up batch 1 reviewed 16 Toons, LOTR and Harry Potter forms (49 decisions).
  // 18208 -> 18093 on 2026-12-17: catch-up batch 2 reviewed 115 form decisions for 77 grandfathered MCU and DC Variant Surge forms.
- assert.equal(load().summary.needsReview,18093);
+ // 18093 -> 18081 on 2026-12-17: Pokémon catch-up batch 9 reviewed 12 form tags (Alolan/Galarian Meowth, Alolan Muk,
+ // Partner Pikachu, Mega Venusaur): Partner Pikachu electric, aquatic and flight yes; nine giants/flight no.
+ assert.equal(load().summary.needsReview,18081);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
