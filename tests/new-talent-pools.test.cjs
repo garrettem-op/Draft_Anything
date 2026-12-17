@@ -303,3 +303,22 @@ test('Bullseye is fully audited, live, and keeps thrown weapons and bowless arro
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });
+
+test('Quick Draw is fully audited, live, and keeps mounted and built-in guns out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/gunslinger.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'gunslinger')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='gunslinger');
+    return {ok,missing:campaignAuditMissing('gunslinger'),live:campaignAuditLive('gunslinger'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','gunslinger')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' gunslingers for a limit of '+r.limit);
+  for(const id of ['starwars:Han Solo','mcu:The Punisher','dc:Deadshot','toons:Yosemite Sam','games:Master Chief','actionmovies:John Wick'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:War Machine','games:Samus Aran','games:Mega Man','dc:Batman','dc:Cyborg'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
