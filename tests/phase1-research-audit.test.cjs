@@ -119,7 +119,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18262 -> 18260 the same day: verified Apocalypse and the Kuurth form for Giant Problems.
  // 18260 -> 18259 on 2026-12-14: verified Aladdin's stealth feat for Ghost Protocol.
  // 18259 -> 18257 on 2026-12-15: sourced physiology rulings for Troll Chieftain and Daredevil.
- assert.equal(load().summary.needsReview,18257);
+ // 18257 -> 18245 on 2026-12-17: Pokémon catch-up batch 9 reviewed 12 form tags (Alolan/Galarian Meowth, Alolan Muk,
+ // Partner Pikachu, Mega Venusaur): Partner Pikachu electric, aquatic and flight yes; nine giants/flight no.
+ assert.equal(load().summary.needsReview,18245);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

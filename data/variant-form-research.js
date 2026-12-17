@@ -83,6 +83,19 @@ yes('pokemon:Exeggutor','Alolan Exeggutor','giants','Alolan Exeggutor stands mor
 yes('pokemon:Alakazam','Mega Alakazam','psychic','Mega Alakazam retains potent psychic abilities.',poke+'alakazam');
 yes('pokemon:Slowbro','Mega Slowbro','psychic','Mega Slowbro remains Water/Psychic and possesses Psychic-type powers.',poke+'slowbro');
 yes('pokemon:Slowbro','Galarian Slowbro','psychic','Galarian Slowbro retains the Psychic type alongside Poison.',poke+'slowbro');
+// Catch-up batch 9 (2026-12-17): reviewed decisions for the remaining Pokémon part 2 forms. Heights are Pokédex heights.
+no('pokemon:Meowth','Alolan Meowth','giants','Alolan Meowth is 1 ft 4 in (0.4 m) tall, the same small cat as the Kantonian form, far below the eight-foot bar.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Alolan_Meowth');
+no('pokemon:Meowth','Alolan Meowth','flight','Alolan Meowth is a wingless, four-legged Dark-type cat; it walks and pounces and has no means of flying or gliding.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Alolan_Meowth');
+no('pokemon:Meowth','Galarian Meowth','giants','Galarian Meowth is 1 ft 4 in (0.4 m) tall; its Steel typing hardens its fur but does not change its size.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Galarian_Meowth');
+no('pokemon:Meowth','Galarian Meowth','flight','Galarian Meowth is a wingless, bipedal Steel-type cat that fights with its metal claws and head; it cannot fly or glide.','https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)#Galarian_Meowth');
+no('pokemon:Muk','Alolan Muk','giants','Alolan Muk is 3 ft 3 in (1.0 m) tall, below the eight-foot bar, despite its sprawling sludge body.','https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon)#Alolan_Muk');
+no('pokemon:Muk','Alolan Muk','flight','Alolan Muk is a ground-bound mass of Poison/Dark sludge that oozes along; it has no wings or levitation.','https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon)#Alolan_Muk');
+yes('pokemon:Pikachu','Partner Pikachu','electric','Partner Pikachu keeps its Electric type and gains the exclusive Zippy Zap, an electric dash that always lands a critical hit (Let\'s Go, Pikachu!).','https://bulbapedia.bulbagarden.net/wiki/Zippy_Zap_(move)');
+yes('pokemon:Pikachu','Partner Pikachu','aquatic','Partner Pikachu\'s exclusive Splishy Splash rides an electrified wave onto the foes, the same Water-move standard as Pokémon that learn Surf (Let\'s Go, Pikachu!).','https://bulbapedia.bulbagarden.net/wiki/Splishy_Splash_(move)');
+yes('pokemon:Pikachu','Partner Pikachu','flight','Partner Pikachu\'s exclusive Floaty Fall floats it into the air before it dives at the target, which counts as a glide for Skyborne (Let\'s Go, Pikachu!).','https://bulbapedia.bulbagarden.net/wiki/Floaty_Fall_(move)');
+no('pokemon:Pikachu','Partner Pikachu','giants','Partner Pikachu is an ordinary 1 ft 4 in (0.4 m) Pikachu with boosted stats; the partner bond does not enlarge it.','https://bulbapedia.bulbagarden.net/wiki/Partner_Pok%C3%A9mon');
+no('pokemon:Venusaur','Mega Venusaur','giants','Mega Venusaur is 7 ft 10 in (2.4 m) tall, just under the eight-foot bar for Giant Problems.','https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)#Mega_Venusaur');
+no('pokemon:Venusaur','Mega Venusaur','flight','Mega Venusaur is a heavy four-legged plant Pokémon of 342 lb; Mega Evolution thickens its flower and hide but gives it no flight.','https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)#Mega_Venusaur');
 
 for(const name of ['Bleeding Edge Iron Man','Model Prime Iron Man','Superior Iron Man','Godbuster Iron Man','Nanotech Mark L']){
  yes('mcu:Iron Man',name,'tech','This Iron Man form is built around advanced engineered armor and onboard weapon systems.','Marvel Comics · '+name);

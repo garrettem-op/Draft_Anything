@@ -22,7 +22,7 @@ const POWER_TAGS = ['flight', 'magic', 'psychic', 'aquatic', 'fire', 'ice', 'ele
 const DATA_FILES = ['data/mcu-profiles.js', 'data/mcu-celestials-profiles.js', 'data/mcu-xmen-profiles.js', 'data/mcu-knull-profiles.js', 'data/mcu-ghost-rider-profiles.js', 'data/mcu-top45-profiles.js', 'data/mcu-black-order-profiles.js', 'data/roster-december-profiles.js', 'data/toons-profiles.js', 'data/toons-top45-profiles.js', 'data/games-profiles.js', 'data/mixed-top45-profiles.js', 'data/games-spawn-profiles.js', 'data/starwars-profiles.js',
   'data/new-pool-core.js', 'data/pools-dc.js', 'data/pools-middle-earth.js', 'data/pools-harry-potter.js', 'data/pools-anime.js',
   'data/new-pool-traits.js', 'data/new-pool-powers.js',
-  'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js', 'data/pool-lore-anime.js',
+  'data/pool-lore-dc.js', 'data/pool-lore-middle-earth.js', 'data/pool-lore-harry-potter.js', 'data/pool-lore-anime.js', 'data/pool-lore-pokemon-part2.js',
   'data/character-abilities.js', 'data/campaign-eligibility.js', 'data/variant-form-research.js', 'data/campaign-disposition-notes.js', 'data/campaign.js'];
 
 function read(p) { return fs.readFileSync(path.join(ROOT, p), 'utf8'); }

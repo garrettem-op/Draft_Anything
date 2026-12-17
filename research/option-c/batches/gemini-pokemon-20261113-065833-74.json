@@ -279,6 +279,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/Metapod_(Pok%C3%A9mon)",
           "supports": "Metapod moveset, Harden ability, and defensive lifestyle."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Ash%27s_Butterfree",
+          "supports": "Ash's Caterpie evolves into Metapod, holds a Harden standoff with Samurai's Metapod and evolves into Butterfree in \"Challenge of the Samurai\"."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Harden_(move)",
+          "supports": "Harden raises the user's Defense by one stage; Metapod learns it on evolving."
         }
       ],
       "campaignTags": [
@@ -294,7 +302,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Metapod is a cocoon Pokémon that relies on hardening its outer shell to endure incoming attacks while waiting to evolve."
+      "earlierSummary": "Metapod is a cocoon Pokémon that relies on hardening its outer shell to endure incoming attacks while waiting to evolve.",
+      "feats": [
+        {
+          "claim": "Ash's Metapod held out in a Harden-versus-Harden standoff with Samurai's Metapod, then evolved into Butterfree while shielding Ash from a Beedrill swarm.",
+          "citation": "Anime episode \"Challenge of the Samurai\" (Bulbapedia, Ash's Butterfree)",
+          "depiction": "Pokémon games and anime",
+          "source": 1
+        },
+        {
+          "claim": "Learns Harden on evolving from Caterpie and uses it to raise its Defense, its only real defense while its body reshapes inside the shell.",
+          "citation": "Pokémon Red and Blue onward, Metapod learnset (Bulbapedia, Harden)",
+          "depiction": "Pokémon games and anime",
+          "source": 2
+        }
+      ]
     },
     {
       "id": "pokemon:Mew",
@@ -471,6 +493,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)",
           "supports": "Mewtwo base stats, psychic abilities, and signature moves."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mewtwo_Strikes_Back",
+          "supports": "Mewtwo awakens, destroys the New Island laboratory, controls Nurse Joy and fights Mew in Pokémon: The First Movie."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Psystrike_(move)",
+          "supports": "Psystrike is Mewtwo's signature special Psychic move that deals damage based on the target's Defense."
         }
       ],
       "campaignTags": [
@@ -492,7 +522,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Mewtwo is a genetically engineered psychic powerhouse capable of devastating energy blasts, telekinesis, and flight."
+      "earlierSummary": "Mewtwo is a genetically engineered psychic powerhouse capable of devastating energy blasts, telekinesis, and flight.",
+      "feats": [
+        {
+          "claim": "On awakening it destroyed the laboratory that created it, then controlled Nurse Joy and dueled Mew to a standstill on New Island.",
+          "citation": "Pokémon: The First Movie (Mewtwo Strikes Back), plot section",
+          "depiction": "Pokémon: The First Movie",
+          "source": 2
+        },
+        {
+          "claim": "Signature move Psystrike: a psychic wave that materializes to strike, calculated against the target's physical Defense (introduced in Black and White).",
+          "citation": "Core series games, Psystrike move page",
+          "depiction": "Pokémon games and anime",
+          "source": 3
+        }
+      ]
     },
     {
       "id": "pokemon:Mewtwo|Mega Mewtwo X",
@@ -732,6 +776,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/Moltres_(Pok%C3%A9mon)",
           "supports": "Moltres moveset, fire powers, and flying capabilities."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_the_Movie_2000",
+          "supports": "Lawrence III captures Moltres on Fire Island, destabilizing the Orange Islands weather in Pokémon the Movie 2000."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Moltres_(Pok%C3%A9mon)#Pok%C3%A9dex_entries",
+          "supports": "Red/Blue Pokédex: every flap of Moltres's wings creates a dazzling flash of flames."
         }
       ],
       "campaignTags": [
@@ -757,7 +809,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Moltres is a legendary bird Pokémon that commands intense fire abilities, bathing the battlefield in flames and soaring on fiery wings."
+      "earlierSummary": "Moltres is a legendary bird Pokémon that commands intense fire abilities, bathing the battlefield in flames and soaring on fiery wings.",
+      "feats": [
+        {
+          "claim": "Its capture by Lawrence III on Fire Island set off the Orange Islands weather crisis, showing that the legendary birds hold the region's climate in balance.",
+          "citation": "Pokémon the Movie 2000, plot section",
+          "depiction": "Pokémon The Movie 2000",
+          "source": 2
+        },
+        {
+          "claim": "Red/Blue Pokédex: known as the legendary bird of fire; every flap of its wings creates a dazzling flash of flames.",
+          "citation": "Pokémon Red and Blue Pokédex entry",
+          "depiction": "Pokémon Red and Blue",
+          "source": 3
+        }
+      ]
     },
     {
       "id": "pokemon:Mr. Mime",
@@ -830,6 +896,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)",
           "supports": "Mr. Mime moveset, barrier construction, and psychic abilities."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)#Pok%C3%A9dex_entries",
+          "supports": "Mr. Mime's Pokédex entries describe it solidifying air into invisible walls with its fingertips."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Barrier_(move)",
+          "supports": "Barrier sharply raises the user's Defense; Mr. Mime learns it by level up in Generation I."
         }
       ],
       "campaignTags": [
@@ -845,7 +919,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Mr. Mime is a psychic and fairy type Pokémon that creates invisible solid barriers through pantomime to block and trap opponents."
+      "earlierSummary": "Mr. Mime is a psychic and fairy type Pokémon that creates invisible solid barriers through pantomime to block and trap opponents.",
+      "feats": [
+        {
+          "claim": "Its Pokédex entries describe it vibrating its fingertips to solidify air into invisible walls that block attacks.",
+          "citation": "Pokémon Red and Blue / later Pokédex entries",
+          "depiction": "Pokémon Red and Blue",
+          "source": 2
+        },
+        {
+          "claim": "Learns Barrier by level up in Red and Blue, the move that matches its pantomime walls, sharply raising its Defense.",
+          "citation": "Pokémon Red and Blue learnset, Barrier move page",
+          "depiction": "Pokémon Red and Blue",
+          "source": 3
+        }
+      ]
     }
   ]
 }
