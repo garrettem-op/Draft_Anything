@@ -32,7 +32,7 @@ const STATUSES = [...CHARACTER_ABILITY_STATUSES, 'unsourced'];
 // Statuses that need someone to look at the grant again.
 const REVIEW = ['investigate', 'needs-review', 'unsourced'];
 const POOL_NAMES = { nba: 'NBA', mcu: 'MCU', toons: 'Cartoons', muppets: 'Muppets', games: 'Video games', pokemon: 'Pokémon',
-  starwars: 'Star Wars', dc: 'DC', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime' };
+  starwars: 'Star Wars', dc: 'DC', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', invincible: 'Invincible' };
 
 /* Digest of the reviewed tag index. Key order is normalised so only a real grant change moves it. */
 function indexDigest(tags = CHARACTER_ABILITY_TAGS) {
