@@ -849,7 +849,7 @@
     "starwars:Count Dooku": ["brown", "Dark brown cape over black suit"],
     "starwars:General Grievous": ["white", "White bone-like cyborg armor"],
     "starwars:Asajj Ventress": ["black", "Black outfit and pale skin"],
-    "starwars:Savage Opress": ["red", "Red-and-black tattooed Zabrak skin"],
+    "starwars:Savage Opress": ["yellow", "Yellow Zabrak skin with black tattoos in The Clone Wars (yellow and black markings, not red)", "https://www.starwars.com/databank/savage-opress"],
     "starwars:Grand Inquisitor": ["gray", "Gray-white skin and black-gray Inquisitor armor"],
     "starwars:Reva": ["black", "Black Inquisitor armor and suit"],
     "starwars:Supreme Leader Snoke": ["yellow", "Gold lamé robe"],

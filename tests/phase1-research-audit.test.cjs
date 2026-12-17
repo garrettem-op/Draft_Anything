@@ -97,13 +97,18 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  for(const [name,tag] of selected){
   const f=base('starwars',name,tag);
   assert.equal(f.decision,'no',name+' '+tag);
-  assert.equal(f.status,'individual-trait-review');
+  // Since 2026-12-17 the Star Wars 16-tag disposition ledger supersedes the #82 review; both cite a Star Wars source.
+  assert.ok(['individual-trait-review','disposition-ledger'].includes(f.status),name+' '+tag+' '+f.status);
   assert.ok(f.reason.length>45);
-  assert.match(f.source,/^https:\/\/www\.starwars\.com\/databank\//);
+  assert.match(f.source,/^https:\/\/(www\.starwars\.com\/databank\/|starwars\.fandom\.com\/wiki\/)/);
  }
- // Do not collapse continuity ambiguities into unresearched blanket negatives.
- assert.equal(base('starwars','Ahsoka Tano','kids').decision,'needs-review');
- assert.equal(base('starwars','Luke Skywalker','kids').decision,'needs-review');
+ // Do not collapse continuity ambiguities into unresearched blanket negatives: since 2026-12-17 the disposition ledger
+ // decides Ahsoka's and Luke's ages with a reason that names the teenage depiction and the adult one the roster uses.
+ for(const name of ['Ahsoka Tano','Luke Skywalker']){
+  const f=base('starwars',name,'kids');
+  assert.equal(f.status,'disposition-ledger',name);
+  assert.match(f.reason,/teenage|19 in A New Hope/,name);
+ }
  // 17840 -> 17838 on 2026-11-27: owner ruling PR #678 resolved Shelob and Carcharoth giants to yes.
  // 17838 -> 17820 the same day: PR #679 reviewed 18 form-specific Variant Surge decisions.
  // 17820 -> 17817 on 2026-11-29: V1 PR #707 (Skyborne for Jean Grey, Sam Eagle, Hoots the Owl) carried into V2.
@@ -129,7 +134,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 18055 -> 18019 on 2026-12-17: catch-up batch 4 (Games part 2) reviewed 36 form tags (19 yes, 17 no) for 29 forms that had none.
  // 18019 -> 16989 on 2026-12-17: catch-up batch 3 (Games part 1) gave all 16 tags of 59 grandfathered Games characters and
  // 17 forms a reviewed disposition, replacing their needs-review placeholders.
- assert.equal(load().summary.needsReview,16989);
+ // 16989 -> 15646 on 2026-12-17: the Star Wars 16-tag catch-up gave all 98 grandfathered Star Wars characters and their
+ // 8 forms a reviewed disposition, replacing their needs-review placeholders.
+ assert.equal(load().summary.needsReview,15646);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
