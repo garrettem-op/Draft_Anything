@@ -341,3 +341,22 @@ test('Dojo Masters is fully audited, live, and keeps untrained brawlers out',()=
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });
+
+test('Shifting Shapes is fully audited, live, and keeps single fixed transformations out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/shapeshifter.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'shapeshifter')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='shapeshifter');
+    return {ok,missing:campaignAuditMissing('shapeshifter'),live:campaignAuditLive('shapeshifter'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','shapeshifter')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' shapeshifters for a limit of '+r.limit);
+  for(const id of ['mcu:Mystique','mcu:Loki','dc:Martian Manhunter','dc:Beast Boy','toons:Genie','pokemon:Ditto'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Hulk','mcu:Ant-Man','harrypotter:Minerva McGonagall','lotr:Beorn','toons:Optimus Prime'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
