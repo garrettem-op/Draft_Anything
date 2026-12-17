@@ -28,7 +28,7 @@
   const STORE_KEY = 'da.tierFilter.v1';
   // Pools whose characters carry engine data. Anything else (a generated topic pool) passes every filter.
   const CLASSIFIED = new Set(['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars', 'dc', 'lotr',
-    'harrypotter', 'actionmovies', 'anime', 'rangers']);
+    'harrypotter', 'actionmovies', 'anime', 'invincible', 'rangers']);
 
   function normalize(tiers) {
     if (tiers === 'all' || !Array.isArray(tiers)) return ALL.slice();
