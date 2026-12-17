@@ -1,0 +1,802 @@
+{
+ "batchId": "Claude manual-research batch invincible-20261217-others (Invincible pool)",
+ "schemaVersion": 1,
+ "pool": "invincible",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "The Image Comics Database (imagecomics.fandom.com) character pages, which cite each event by Invincible issue and cite The Official Handbook of the Invincible Universe for power levels, read in full on 2026-12-17, plus Wikipedia. The comic (#1-144) is the source; the Invincible Universe titles and the Prime Video series count as depictions. Each feat names its issue.",
+ "characters": [
+  {
+   "id": "invincible:Allen the Alien",
+   "continuity": "Allen the Alien of Kirkman's Invincible: the comic #5-144 and the Prime Video series",
+   "summary": "Allen is a one-eyed Unopan bred to be his people's strongest fighter and sent to test planets' champions; he meets Mark that way (#5). Gutted by a Viltrumite scouting party (#23), he wakes far stronger (#38), breaks out of a Viltrumite prison with Nolan and Battle Beast (#55), fights through the Battle of Viltrum (#75), beats Nolan (#86) and leads the Coalition to the end.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Unopan super strength (100+ tons)",
+     "Space flight",
+     "Telepathy",
+     "Armed and unarmed combat training",
+     "Adaptive regeneration"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-Viltrumite durability after his upgrade (#38)",
+     "Regeneration of limbs and organs (#129)",
+     "Survives in space"
+    ]
+   },
+   "weaknesses": [
+    "A single, sensitive eye (#133)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Space flight near light speed"
+   ],
+   "limitations": [
+    "Eviscerated by the Viltrumite scouts before his upgrade (#23)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Allen_the_Alien",
+     "supports": "Image Comics Database: Allen the Alien, 6'4\", one eye, first #5; bred to be strongest (#23); telepathy (#5, OHIU #1); upgrade (#38); prison break (#55); Battle of Viltrum (#75); beats Nolan (#86); regenerates (#129); survives the sun's corona (#140); OHIU #1 lifts 100+ tons, flight near light speed."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Allen the Alien."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Omni-Man.",
+     "citation": "Invincible #86 (Image Comics Database: Allen the Alien)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Survived the sun's corona and carried Mark out.",
+     "citation": "Invincible #140 (Image Comics Database: Allen the Alien)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Took on the Immortal without a scratch after his upgrade.",
+     "citation": "Invincible #43-44 (Image Comics Database: Allen the Alien)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omni-Man",
+     "result": "win",
+     "citation": "See source",
+     "note": "#86",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "The Immortal",
+     "result": "win",
+     "citation": "See source",
+     "note": "#43-44",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Invincible",
+     "result": "draw",
+     "citation": "See source",
+     "note": "First meeting, #5",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies through space at close to light speed and at Mach 10 in an atmosphere (OHIU #1), and carried Mark out of the sun's corona (#140).",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Talks mind to mind and reads thoughts: telepathy is among his listed powers from his first fight with Mark (#5; OHIU #1).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regrew lost limbs and organs within days after an Elia bomb nearly killed him (#128-129).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His exact strength after the second upgrade (#133) is given only by comparison with Mark."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Battle Beast",
+   "continuity": "Thokk (Battle Beast) of Kirkman's Invincible: the comic #19-120, his Invincible Universe mini-series and the Prime Video series",
+   "summary": "Thokk is a Dornian warrior who ended every war on his planet by killing the warriors. He easily beats Mark and mauls Black Samson and Bulletproof (#19), escapes a Viltrumite prison with Allen and Nolan (#55), joins the Coalition (#73) and swings a Viltrumite as a weapon on Viltrum (#75). He fights Thragg for days on Thraxa, takes his eye and dies (#115-120).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Great mace and blade",
+     "Fangs and claws",
+     "Mastery of unarmed and armed combat",
+     "Tracking and keen senses"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerable Dornian hide: bullets have no effect (#19)",
+     "Accelerated healing"
+    ]
+   },
+   "weaknesses": [
+    "Endless battle rage (a curse, #67)",
+    "Seeks a worthy death"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Great leaps; travels space by ship or portal"
+   ],
+   "limitations": [
+    "Killed by Thragg (#120)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Thokk",
+     "supports": "Image Comics Database: Thokk, 7'2\", 776 lb, first #19, died #120; beats Invincible and mauls Black Samson and Bulletproof (#19); prison break (#55); Viltrum (#75); Thragg fight and death (#115-120); OHIU: lifts 50+ tons, master of unarmed combat, swords, axes and maces, does not age (#67), accelerated healing."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Battle Beast."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Invincible and nearly killed Black Samson and Bulletproof.",
+     "citation": "Invincible #19 (Image Comics Database: Thokk)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Fought Thragg for days and bit out his eye.",
+     "citation": "Invincible #115-120 (Image Comics Database: Thokk)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Swung a Viltrumite soldier as a club in the Battle of Viltrum.",
+     "citation": "Invincible #75 (Image Comics Database: Thokk)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "win",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Black Samson",
+     "result": "win",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Bulletproof",
+     "result": "win",
+     "citation": "See source",
+     "note": "#19",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thragg",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed after a days-long duel, #120",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Heals at an accelerated rate (Battle Beast #7, cited by OHIU) and does not age (#67).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Swords appear in handbook write-ups, but his cited fights use the mace, claws and teeth."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Cecil Stedman",
+   "continuity": "Cecil Stedman of Kirkman's Invincible: Brit: Cold Death #1, the comic to #111 and the Prime Video series",
+   "summary": "Cecil Stedman runs the Global Defense Agency and manages Earth's heroes from the Pentagon. He recruits the Reanimen (#37), sends a strike force against the Sequids (#39), and turns a Viltrumite-ear frequency on Mark (#50). Robot kills him during his takeover (#111).",
+   "offense": {
+    "domains": [
+     "firearms",
+     "command"
+    ],
+    "techniques": [
+     "Firearms",
+     "Command of the GDA and its agents",
+     "Teleportation device",
+     "Strategic planning"
+    ],
+    "range": "melee / ranged firearms / strategic"
+   },
+   "defense": {
+    "mechanisms": [
+     "GDA agents and teleport escapes"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary human body that needs chemical baths for its artificial skin"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "GDA teleportation"
+   ],
+   "limitations": [
+    "Killed by Robot (#111)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Cecil_Stedman",
+     "supports": "Image Comics Database: Cecil Stedman, 6'2\", director of the GDA; teleportation device; firearms and field training (#50); Reanimen (#37); Sequids (#39); frequency weapon on Mark (#50); killed by Robot (#111)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Cecil Stedman."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brought Mark down with a Viltrumite-ear frequency and Reanimen.",
+     "citation": "Invincible #50 (Image Comics Database: Cecil Stedman)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Shot two former terrorists on sight inside a prison.",
+     "citation": "Invincible #50 (Image Comics Database: Cecil Stedman)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "win",
+     "citation": "See source",
+     "note": "With GDA weapons, #50",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Robot",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed, #111",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Runs the GDA's arsenal: teleporters, Reanimen, and the Viltrumite-ear frequency weapon he turned on Mark (#50).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Moves about by the GDA's teleportation device, his preferred way to travel (Image Comics Database: Cecil Stedman). Judgement call: device teleport counts.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His age and early career are told only in passing."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Angstrom Levy",
+   "continuity": "Angstrom Levy of Kirkman's Invincible: the comic #16-108 and the Prime Video series",
+   "summary": "Angstrom Levy can open portals between realities. A memory-transfer accident with the Mauler Twins disfigures him (#24), and he blames Mark. He kidnaps Mark's family and loses to him across dimensions (#33), then gathers evil Marks from other worlds for the Invincible War (#60). Robot beheads him in another reality (#108).",
+   "offense": {
+    "domains": [
+     "dimensional",
+     "energy"
+    ],
+    "techniques": [
+     "Portals to other realities",
+     "Energy orbs (#60)",
+     "Genius intellect holding countless versions' memories"
+    ],
+    "range": "melee / ranged / space-time"
+   },
+   "defense": {
+    "mechanisms": [
+     "Surgically enhanced strength and toughness: survived Mark's beatings (#33, #51)"
+    ]
+   },
+   "weaknesses": [
+    "Blind hatred of Mark"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Portals between places and realities"
+   ],
+   "limitations": [
+    "Beaten by Mark (#33); beheaded by Robot (#108)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Angstrom_Levy",
+     "supports": "Image Comics Database: Angstrom Levy, 5'10\", first #16, died #108; portals (#17); memory accident (#24); loses to Mark across dimensions (#33); Invincible War (#60), energy orbs; surgical enhancement and genius (OHIU #1); beheaded by Robot (#108)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Angstrom Levy."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brought an army of evil alternate Marks to Earth.",
+     "citation": "Invincible #60 (Image Comics Database: Angstrom Levy)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Sent Mark through a series of dimensions during their fight.",
+     "citation": "Invincible #33 (Image Comics Database: Angstrom Levy)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#33 and #60",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "Opens portals to other realities and through them crosses from place to place, sending Mark through a chain of dimensions (#17, #33). Judgement call: portal travel counts.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His exact strength after the Technicians' surgery is given only loosely."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Dinosaurus",
+   "continuity": "David Anders (Dinosaurus) of Kirkman's Invincible: the comic #68-100 and the Prime Video series",
+   "summary": "David Anders becomes a red, tyrannosaur-like genius whenever he stops caring. He fights Mark (#68), bombs Las Vegas (#81), then works with Mark, biting Omnipotus's head off (#87) and helping him escape Thragg (#91). His Greenland bomb floods coastal cities (#99), and Mark kills him at his own request (#100).",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Dinosaur form with fangs, claws and great strength",
+     "Genius intellect in dinosaur form",
+     "Bombs and devices"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Durable dinosaur hide: survived Omnipotus's energy blast (#87)",
+     "Regenerates when he reverts (#91)"
+    ]
+   },
+   "weaknesses": [
+    "His teeth and claws break on Viltrumite skin (#68, #90-91)"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Running"
+   ],
+   "limitations": [
+    "Thragg broke his jaw (#90)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/David_Anders",
+     "supports": "Image Comics Database: David Anders, first #68, died #100; red tyrannosaur-like form; genius intellect (#68); Las Vegas (#81); kills Omnipotus (#87); regenerates (#91); Thragg (#90-91); Greenland bomb and teleport to Los Angeles (#99); killed by Mark (#100)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Dinosaurus."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Bit Omnipotus's head off and killed him.",
+     "citation": "Invincible #87 (Image Comics Database: David Anders)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Tackled Mark and made him bleed.",
+     "citation": "Invincible #68, #81 (Image Comics Database: David Anders)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Omnipotus",
+     "result": "win",
+     "citation": "See source",
+     "note": "#87",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Thragg",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#90-91",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#100",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "A genius in dinosaur form who builds bombs and devices, such as the Greenland bomb that floods the world's cities (#99).",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleports to Los Angeles by technology during his last plan (#99). Judgement call: device teleport counts.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regenerates his wounds when he reverts from the dinosaur to his human form (#91).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "His dinosaur form is a tyrannosaur-sized creature far above the eight-foot line (judgement call from the art; the wiki gives no height).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no height for the dinosaur form."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Powerplex",
+   "continuity": "Scott Duvall (Powerplex) of Kirkman's Invincible: the comic #59-94 and the Prime Video series",
+   "summary": "Scott Duvall's sister died in the fight between Mark and Omni-Man, and he hunts Mark for revenge. He absorbs every kind of energy, blows included, and fires it back as electric blasts (#59). His power runs away with him and kills his wife and son; Mark bear-hugs him until it drains (#59). He attacks Mark again (#61, #81) and helps against the Flaxans in London (#94).",
+   "offense": {
+    "domains": [
+     "energy",
+     "electric"
+    ],
+    "techniques": [
+     "Absorbs energy, explosions and blows",
+     "Electric blasts from bio-therm discs",
+     "Flight on propelling bolts"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Absorbs energy and impacts"
+    ]
+   },
+   "weaknesses": [
+    "Drains if held so he cannot release energy",
+    "Loses control when overloaded"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flight on energy bolts"
+   ],
+   "limitations": [
+    "Bear-hugged until drained (#59); beaten by Badrock (#61)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Scott_Duvall",
+     "supports": "Image Comics Database: Scott Duvall, first #59; absorbs energy including blows (#59); electric blasts from bio-therm discs; flight by propelling bolts; kills his family by accident and is drained by Mark (#59); Badrock (#61); London (#94)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, Powerplex."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Landed blow after blow on Mark by soaking up his punches.",
+     "citation": "Invincible #59 (Image Comics Database: Scott Duvall)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#59 and #81",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Badrock",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#61",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies by propelling himself on his own energy bolts (#59). Judgement call: propulsion flight counts.",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Releases the energy he absorbs as electric blasts through the bio-therm discs on his suit (#59; Image Comics Database: Scott Duvall).",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "His blasts run through the bio-therm discs of a suit he built as a GDA scientist (#59).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How much energy he can hold is never put as a number."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  },
+  {
+   "id": "invincible:Mauler Twins",
+   "continuity": "The Mauler Twins of Kirkman's Invincible: the comic #2-52 and later issues, Guarding the Globe and the Prime Video series",
+   "summary": "A genius scientist cloned himself, and each of the two enormous blue-skinned men insists he is the original. They backhand Mark into a wall (#2), steal and revive the Immortal (#8-9), build the memory machine that disfigures Angstrom Levy (#24), move Robot's mind into a clone (#35), and are killed again and again and re-cloned (#24, #29, #52).",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy weapons"
+    ],
+    "techniques": [
+     "Super strength (5+ tons)",
+     "Energy-weapon marksmanship",
+     "Cloning and robotics genius"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Tough, enlarged bodies",
+     "A spare clone if one dies"
+    ]
+   },
+   "weaknesses": [
+    "Each claims to be the original and they bicker"
+   ],
+   "depictions": [
+    {
+     "title": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "kind": "source"
+    },
+    {
+     "title": "Invincible Universe, Guarding the Globe, Invincible Presents and The Official Handbook of the Invincible Universe (Image Comics)",
+     "kind": "comic"
+    },
+    {
+     "title": "Invincible animated series (Prime Video, 2021-2026), seasons 1-4",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Walking and vehicles"
+   ],
+   "limitations": [
+    "Killed by Kid Omni-Man, one punch each (#52)"
+   ],
+   "sources": [
+    {
+     "url": "https://imagecomics.fandom.com/wiki/Mauler",
+     "supports": "Image Comics Database: Mauler Twins, 7'6\", 525 lb, first #2; lift 5+ tons (OHIU #2); backhand Mark (#2); revive the Immortal (#8-9); Levy's machine (#24); Robot's mind transfer (#31-35); energy weapons (GtG vol. 2 #2); killed by Kid Omni-Man (#52)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Invincible_characters",
+     "supports": "Wikipedia: List of Invincible characters, the Mauler Twins."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Revived the Immortal from his severed head.",
+     "citation": "Invincible #9 (Image Comics Database: Mauler)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "claim": "Backhanded Mark through a wall.",
+     "citation": "Invincible #2 (Image Comics Database: Mauler)",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Invincible",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#2",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Robot",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#34",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    },
+    {
+     "opponent": "Kid Omni-Man",
+     "result": "loss",
+     "citation": "See source",
+     "note": "#52",
+     "depiction": "Invincible (Image Comics, 2003-2018), issues #1-144",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Genius scientists who build cloning machines, robot armies and the memory machine that changed Angstrom Levy (#2, #24).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Which twin is the original is never settled."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited Image Comics Database page (which cites the issue and The Official Handbook of the Invincible Universe) on 2026-12-17. Campaign rulings are in data/campaign-dispositions/invincible.cjs."
+  }
+ ]
+}
