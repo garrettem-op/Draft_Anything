@@ -284,3 +284,22 @@ test('The Swordsmen is fully audited, live, and keeps knives, claws and spears o
   for(const id of ['mcu:Wolverine','mcu:Elektra','lotr:Legolas','toons:Raphael','games:Sonic the Hedgehog','dc:Aquaman'])
     assert.ok(!r.ok.includes(id),id);
 });
+
+test('Earthshakers is fully audited, live, and keeps diggers and ground pounds out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/earth.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'earth')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='earth');
+    return {ok,missing:campaignAuditMissing('earth'),live:campaignAuditLive('earth'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','earth')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' earthshakers for a limit of '+r.limit);
+  for(const id of ['mcu:The Thing','toons:Toph Beifong','pokemon:Onix','pokemon:Golem','mcu:Korg','toons:Captain Planet'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Hulk','games:Reinhardt','games:Knuckles','toons:Katara','mcu:Mole Man'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
