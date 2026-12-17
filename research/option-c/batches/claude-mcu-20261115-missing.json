@@ -448,7 +448,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Former Force Recon Marine waging a lethal one-man war on criminals."
+      "earlierSummary": "Former Force Recon Marine waging a lethal one-man war on criminals.",
+      "feats": [
+        {
+          "claim": "Hunted down and killed the leaders of the Irish mob in Hell’s Kitchen during his first war on the gangs tied to his family’s deaths.",
+          "citation": "Daredevil season 2 (2016)",
+          "depiction": "Marvel Cinematic Universe films and Disney+ series",
+          "source": 1
+        },
+        {
+          "claim": "Killed Billy Russo, his former Force Recon comrade, ending the Jigsaw arc, after also killing the corrupt Major Schoonover.",
+          "citation": "The Punisher season 1 (2017) and season 2 finale (2019)",
+          "depiction": "Marvel Cinematic Universe films and Disney+ series",
+          "source": 1
+        }
+      ]
     },
     {
       "id": "mcu:Wolverine",
@@ -549,7 +563,21 @@
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Mutant with a healing factor and an adamantium-laced skeleton and claws."
+      "earlierSummary": "Mutant with a healing factor and an adamantium-laced skeleton and claws.",
+      "feats": [
+        {
+          "claim": "Teamed with Deadpool to destroy the Time Ripper in the Void storyline, which killed Cassandra Nova.",
+          "citation": "Deadpool & Wolverine (2024), climax",
+          "depiction": "Deadpool & Wolverine (2024 film)",
+          "source": 3
+        },
+        {
+          "claim": "Healing factor and adamantium-laced claws let him keep fighting through wounds that would kill an ordinary man, in his first full appearance brawling with the Hulk and the Wendigo.",
+          "citation": "The Incredible Hulk #181 (Nov. 1974)",
+          "depiction": "Marvel Comics (Wolverine appearances)",
+          "source": 1
+        }
+      ]
     },
     {
       "id": "mcu:Zemo",
