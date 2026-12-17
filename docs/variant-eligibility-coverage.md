@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 301 |
-| Forms with at least one reviewed decision | 301 |
-| Reviewed form decisions | 758 |
+| Catalog forms | 316 |
+| Forms with at least one reviewed decision | 316 |
+| Reviewed form decisions | 829 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -36,8 +36,15 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| anime:Broly → Legendary Super Saiyan (Full Power) | flight | red, kids, mortal |
+| anime:Cell → Super Perfect Cell | flight, teleport, healing | red, kids, mortal |
 | anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
 | anime:Frieza → Golden Frieza | flight, psychic | red, kids, mortal |
+| anime:Future Trunks → Super Saiyan Rage | flight, tech | red, kids, mortal |
+| anime:Gohan → Beast Gohan | flight | red, kids, mortal |
+| anime:Gohan → Super Saiyan 2 | flight, kids | red, mortal |
+| anime:Gohan → Ultimate Gohan | flight | red, kids, mortal |
+| anime:Goku Black → Super Saiyan Rosé | flight | red, kids, mortal |
 | anime:Goku → Great Ape | giants, kids | flight, psychic, teleport, red, mortal |
 | anime:Goku → Super Saiyan | flight, psychic, teleport | red, kids, mortal |
 | anime:Goku → Super Saiyan 4 | flight, psychic, teleport, red | kids, mortal |
@@ -46,8 +53,16 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
+| anime:Jiren → Full Power | flight, red | kids, mortal |
+| anime:Majin Buu → Kid Buu | flight, magic, teleport, healing | red, kids, mortal |
+| anime:Majin Buu → Super Buu | flight, magic, healing | red, kids, mortal |
+| anime:Master Roshi → MAX Power | — | red, kids, mortal |
 | anime:Piccolo → Orange Piccolo | flight, magic, psychic, healing, giants | red, kids, mortal |
 | anime:Tobi (Obito Uchiha) → Ten-Tails Jinchūriki Obito | flight | psychic, fire, stealth, teleport, red, kids, mortal |
+| anime:Vegeta → Super Saiyan | flight, stealth | red, kids, mortal |
+| anime:Vegeta → Super Saiyan 3 | flight | stealth, red, kids, mortal |
+| anime:Vegeta → Super Saiyan Blue (Evolved) | flight, stealth | red, kids, mortal |
+| anime:Vegeta → Ultra Ego | flight | stealth, red, kids, mortal |
 | dc:Aquaman → Water-Hand Aquaman | aquatic, healing | — |
 | dc:Batman → Dawnbreaker Batman | flight | mortal, red |
 | dc:Batman → Devastator Batman | — | mortal |

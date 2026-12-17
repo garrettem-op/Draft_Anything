@@ -52,7 +52,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // carry-overs into evidence records (CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1).
 // Moved 2026-12-17: the 100 founding Action Movies characters joined the audited roster (catch-up batch 7; CHARACTER_ABILITY_RECORDS_ACTIONMOVIES).
 // Moved 2026-12-17: the Invincible pool added (31 characters; grants in CHARACTER_ABILITY_RECORDS_INVINCIBLE).
-const PINNED_INDEX_DIGEST = '62abba2f6be0b27c5f129b43ba9d9d76b6a557af22ef83b765aca04d667fd065';
+// Moved 2026-12-17: Anime batch 2A added (twelve Dragon Ball characters; CHARACTER_ABILITY_RECORDS_ANIME_2A).
+const PINNED_INDEX_DIGEST = '49001109994f97fc21c54657270e6657ebcc758a6e8ed47ec734757b517a42b5';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

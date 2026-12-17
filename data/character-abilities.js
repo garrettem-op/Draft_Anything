@@ -7320,9 +7320,254 @@ const CHARACTER_ABILITY_RECORDS_INVINCIBLE = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_ANIME_2A = {
+  "anime:Vegeta": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in every battle from the Saiyan saga on, crossing Namek and the Tournament of Power arena in the air (Dragon Ball Wiki: Vegeta).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Suppressed his ki to hide from Frieza's soldiers on Namek and hid the Dragon Balls he stole, one in a lake (Dragon Ball Wiki: Vegeta, Namek saga).",
+      "source": "https://dragonball.fandom.com/wiki/Vegeta",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Dragon Ball Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Gohan": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Namek saga on, and later teaches Videl to fly (Dragon Ball Wiki: Gohan, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Gohan",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z, Dragon Ball Super (manga and anime) and Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Cell": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki at the Cell Games and in every fight of the Cell saga (Dragon Ball Wiki: Cell).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regenerates lost limbs and half his body thanks to Piccolo's Namekian cells (Dragon Ball Wiki: Cell, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Cell",
+      "continuity": "Akira Toriyama canon: Dragon Ball (manga, Android and Cell sagas) and Dragon Ball Z",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Majin Buu": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies across the world destroying cities in the Buu saga and in every later appearance (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A magical being created by the wizard Bibidi, whose Candy Beam transforms people into sweets (Dragon Ball Wiki: Majin Buu).",
+      "source": "https://dragonball.fandom.com/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Regenerates from almost any damage and healed Mr. Satan and Bee after they were shot (Buu saga; Wikipedia: Majin Buu).",
+      "source": "https://en.wikipedia.org/wiki/Majin_Buu",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball Z (Buu saga), Dragon Ball Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Beerus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers in his battles with Goku and Champa (Dragon Ball Wiki: Beerus, abilities).",
+      "source": "https://dragonball.fandom.com/wiki/Beerus",
+      "continuity": "Toyotarou and Akira Toriyama canon: Dragon Ball Super (manga and anime) from Battle of Gods on, and the Super films",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Broly": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in his battle with Vegeta, Goku and Gogeta across the Arctic (Dragon Ball Super: Broly, 2018).",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly",
+      "continuity": "Dragon Ball Super: Broly (2018) and its Super manga adaptation, plus Super Hero (2022)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Jiren": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).",
+      "source": "https://dragonball.fandom.com/wiki/Jiren",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Future Trunks": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).",
+      "source": "https://dragonball.fandom.com/wiki/Future_Trunks",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).",
+      "source": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas (Dragon Ball manga and Z) and the Future Trunks arc of Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Goku Black": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight with Trunks, Goku and Vegeta (Dragon Ball Wiki: Goku Black).",
+      "source": "https://dragonball.fandom.com/wiki/Goku_Black",
+      "continuity": "Dragon Ball Super anime and Toyotarou manga, Future Trunks arc",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Android 18": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies in every fight from the Android saga to the Tournament of Power (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "A human-based cyborg built by Dr. Gero with an infinite energy reactor inside her body (Dragon Ball Wiki: Android 18).",
+      "source": "https://dragonball.fandom.com/wiki/Android_18",
+      "continuity": "Akira Toriyama and Toyotarou canon: the Android and Cell sagas, the Buu saga and Dragon Ball Super",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ],
+  "anime:Krillin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies by ki from the Saiyan saga on, across Namek and in the Tournament of Power (Dragon Ball Wiki: Krillin).",
+      "source": "https://dragonball.fandom.com/wiki/Krillin",
+      "continuity": "Akira Toriyama and Toyotarou canon: Dragon Ball, Z, Super and Daima",
+      "verification": "credible",
+      "audit": "2026-12-anime-2a",
+      "limitation": "Reviewed for the Anime batch 2A add; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -8780,6 +9025,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Shenron": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others", "giants", "giant-sized"],
     "Koro-sensei": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Doraemon": ["flight", "powered-flight", "tech", "robot-or-ai", "teleport", "portals"],
+    "Vegeta": ["flight", "natural-flight", "stealth", "infiltration"],
+    "Gohan": ["flight", "natural-flight"],
+    "Cell": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Majin Buu": ["flight", "natural-flight", "magic", "innate-magic", "healing", "heals-others"],
+    "Beerus": ["flight", "natural-flight"],
+    "Broly": ["flight", "natural-flight"],
+    "Jiren": ["flight", "natural-flight"],
+    "Future Trunks": ["flight", "natural-flight", "tech", "gadgets"],
+    "Goku Black": ["flight", "natural-flight"],
+    "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
+    "Krillin": ["flight", "natural-flight"],
+    "Master Roshi": [],
   }),
   invincible: Object.freeze({
     "Invincible": ["flight", "natural-flight"],

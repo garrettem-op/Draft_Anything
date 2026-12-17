@@ -6601,6 +6601,358 @@ const notes={
    "Shu Lien runs up walls and over rooftops with wuxia lightness skill beyond any ordinary human."
   ]
  },
+ "anime:Android 18": {
+  "magic": [
+   "no",
+   "A cyborg whose power comes from Dr. Gero's engineering and ki-like energy blasts, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of it lets Android 18 breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of her attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; nothing in her fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; none of her attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "Androids give off no ki to sense, but she fights her battles openly, from the Android saga to the Tournament of Power."
+  ],
+  "teleport": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Android 18 fights with ki blasts, flight and martial arts powered by an infinite energy core; Android 18 has no power to heal her own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Android 18 is drawn at an ordinary human height beside her allies and never grows to giant size."
+  ],
+  "red": [
+   "no",
+   "Blonde bob, blue denim and a black and white striped shirt in her first outfit; blue leads her look."
+  ],
+  "kids": [
+   "no",
+   "An adult woman, Krillin's wife and mother of Marron in the Buu saga and Super."
+  ],
+  "mortal": [
+   "no",
+   "A cyborg with infinite energy, flight and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Beerus": {
+  "magic": [
+   "no",
+   "Hakai and his destruction spheres are divine ki, the power of a God of Destruction, rather than spellcasting or wizardry."
+  ],
+  "psychic": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of it lets Beerus breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A god who announces himself and destroys openly; even his visits to Earth are loud demands for food."
+  ],
+  "teleport": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Beerus fights with god ki, the Hakai erasure technique and martial arts taught by Whis; Beerus has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Beerus is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Beerus is a man in every depiction: Universe 7's God of Destruction."
+  ],
+  "red": [
+   "no",
+   "Purple, hairless cat-like skin with gold Egyptian jewellery and a black and red sash; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "An ancient god who has served as Universe 7's God of Destruction for ages."
+  ],
+  "mortal": [
+   "no",
+   "A god whose Hakai erases things from existence, as far from an ordinary human as anyone in the roster."
+  ]
+ },
+ "anime:Broly": {
+  "magic": [
+   "no",
+   "His power is raw Saiyan ki, which the series treats as martial power rather than spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of it lets Broly breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wears a shock collar Paragus used to restrain him and a Frieza Force scouter is used on him; he fights with his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "A raging brawler who fights in the open across a whole glacier; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "A tall, heavily muscled Saiyan but still drawn at human scale beside Goku and Vegeta."
+  ],
+  "women": [
+   "no",
+   "Broly is a man in every depiction: a gentle Saiyan raised in exile on Vampa."
+  ],
+  "red": [
+   "no",
+   "Black hair, green-trimmed Saiyan gear and a fur cloak, then a green aura; green and black lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Broly is the grown man of the 2018 film, not the baby exiled from Planet Vegeta."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan with near-limitless ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Broly|Legendary Super Saiyan (Full Power)": {
+  "magic": [
+   "no",
+   "His power is raw Saiyan ki, which the series treats as martial power rather than spellcasting."
+  ],
+  "psychic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of it lets Broly breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wears a shock collar Paragus used to restrain him and a Frieza Force scouter is used on him; he fights with his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "A raging brawler who fights in the open across a whole glacier; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Broly fights with raw strength, ki blasts and powers that grow as he fights; Broly has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "A tall, heavily muscled Saiyan but still drawn at human scale beside Goku and Vegeta."
+  ],
+  "women": [
+   "no",
+   "Broly is a man in every depiction: a gentle Saiyan raised in exile on Vampa."
+  ],
+  "red": [
+   "no",
+   "Green-gold hair and a green aura on a hulking body; green leads the look."
+  ],
+  "kids": [
+   "no",
+   "The roster Broly is the grown man of the 2018 film, not the baby exiled from Planet Vegeta."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan with near-limitless ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Cell": {
+  "magic": [
+   "no",
+   "His powers are ki techniques and biology inherited from the fighters whose cells built him, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of it lets Cell breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "An organic bio-android grown from cells rather than a machine; he carries no devices into a fight."
+  ],
+  "stealth": [
+   "no",
+   "As Perfect Cell he announces the Cell Games on television and fights openly; his early hiding as a larva predates the perfect form."
+  ],
+  "teleport": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Cell is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Cell is a man in every depiction: Dr. Gero's ultimate bio-android."
+  ],
+  "red": [
+   "no",
+   "Green armoured body with black spots and a pale face; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "A fully grown bio-android whose perfect form looks like an adult man."
+  ],
+  "mortal": [
+   "no",
+   "A bio-android with every great fighter's power and regeneration, far beyond an ordinary human."
+  ]
+ },
+ "anime:Cell|Super Perfect Cell": {
+  "magic": [
+   "no",
+   "His powers are ki techniques and biology inherited from the fighters whose cells built him, with no spells."
+  ],
+  "psychic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; Cell neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of it lets Cell breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Cell fights with ki techniques copied from the cells of Goku, Vegeta, Piccolo and Frieza, flight and regeneration; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "An organic bio-android grown from cells rather than a machine; he carries no devices into a fight."
+  ],
+  "stealth": [
+   "no",
+   "As Perfect Cell he announces the Cell Games on television and fights openly; his early hiding as a larva predates the perfect form."
+  ],
+  "giants": [
+   "no",
+   "Cell is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Cell is a man in every depiction: Dr. Gero's ultimate bio-android."
+  ],
+  "red": [
+   "no",
+   "Green armoured body with black spots and a pale face; green leads his look."
+  ],
+  "kids": [
+   "no",
+   "A fully grown bio-android whose perfect form looks like an adult man."
+  ],
+  "mortal": [
+   "no",
+   "A bio-android with every great fighter's power and regeneration, far beyond an ordinary human."
+  ]
+ },
  "anime:Doraemon": {
   "magic": [
    "no",
@@ -6829,6 +7181,366 @@ const notes={
    "A space tyrant who survives planetary explosions in a vacuum, far beyond an ordinary human."
   ]
  },
+ "anime:Future Trunks": {
+  "magic": [
+   "no",
+   "His power is ki and swordsmanship; the Sword of Hope is Earth's people's energy channelled through his blade, not a spell."
+  ],
+  "psychic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of it lets Trunks breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself to Goku and faces Frieza, Cell and Goku Black openly."
+  ],
+  "teleport": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Trunks is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Trunks is a man in every depiction: Vegeta and Bulma's son from a ruined future, a resistance fighter."
+  ],
+  "red": [
+   "no",
+   "Lavender hair, a blue Capsule Corp jacket and dark clothes; lavender and blue lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Future Trunks is the grown resistance leader of the Cell saga and Super, not his present-day child self."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Future Trunks|Super Saiyan Rage": {
+  "magic": [
+   "no",
+   "His power is ki and swordsmanship; the Sword of Hope is Earth's people's energy channelled through his blade, not a spell."
+  ],
+  "psychic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of it lets Trunks breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself to Goku and faces Frieza, Cell and Goku Black openly."
+  ],
+  "teleport": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Future Trunks fights with his sword, ki blasts such as the Burning Attack, flight and martial arts; Trunks has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Trunks is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Trunks is a man in every depiction: Vegeta and Bulma's son from a ruined future, a resistance fighter."
+  ],
+  "red": [
+   "no",
+   "Lavender hair, a blue Capsule Corp jacket and dark clothes; lavender and blue lead his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Future Trunks is the grown resistance leader of the Cell saga and Super, not his present-day child self."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "In Super he wears Piccolo's purple gi with a red sash and white cloak; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Beast Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "Silver-white hair over a purple gi; his red eyes are a detail on a white-and-purple look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Super Saiyan 2": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "Golden hair over a purple Piccolo-style gi; gold leads the look."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Gohan|Ultimate Gohan": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique, the same ruling as Goku."
+  ],
+  "psychic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of it lets Gohan breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought crime in a costume as the Great Saiyaman, but in battle he faces his foes openly and never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Gohan fights with Masenko and Kamehameha ki waves, flight and the martial arts Piccolo taught him; Gohan has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "The roster Gohan is the tailless adult of Super, drawn at ordinary human height beside Videl and Piccolo."
+  ],
+  "women": [
+   "no",
+   "Gohan is a man in every depiction: Goku's elder son, a scholar and Piccolo's student."
+  ],
+  "red": [
+   "no",
+   "In Super he wears Piccolo's purple gi with a red sash and white cloak; purple leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Gohan is the adult scholar of Dragon Ball Super, Videl's husband and Pan's father."
+  ],
+  "mortal": [
+   "no",
+   "A half-Saiyan with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
  "anime:Goku": {
   "magic": [
    "no",
@@ -6881,6 +7593,130 @@ const notes={
   "mortal": [
    "no",
    "He is a Saiyan alien with superhuman strength, flight and ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku Black": {
+  "magic": [
+   "no",
+   "His power is ki in a stolen Saiyan body; the body swap came from the Super Dragon Balls, not his own spell."
+  ],
+  "psychic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of it lets Goku Black breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He hunts the last humans openly and taunts Trunks; nothing in his fights is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Goku Black is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Goku Black is a man in every depiction: the Supreme Kai apprentice Zamasu living in Goku's stolen body."
+  ],
+  "red": [
+   "no",
+   "A black gi with a gray undershirt and a green Potara earring; black and gray lead his look."
+  ],
+  "kids": [
+   "no",
+   "A grown Kai apprentice, Zamasu, living inside the adult Goku's stolen body."
+  ],
+  "mortal": [
+   "no",
+   "A Kai with a Saiyan body, ki and flight, far beyond an ordinary human."
+  ]
+ },
+ "anime:Goku Black|Super Saiyan Rosé": {
+  "magic": [
+   "no",
+   "His power is ki in a stolen Saiyan body; the body swap came from the Super Dragon Balls, not his own spell."
+  ],
+  "psychic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of it lets Goku Black breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He hunts the last humans openly and taunts Trunks; nothing in his fights is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Goku Black fights with Goku's stolen Saiyan body, ki blasts and blades of ki; Goku Black has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Goku Black is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Goku Black is a man in every depiction: the Supreme Kai apprentice Zamasu living in Goku's stolen body."
+  ],
+  "red": [
+   "no",
+   "A black gi with a gray undershirt and a green Potara earring; black and gray lead his look."
+  ],
+  "kids": [
+   "no",
+   "A grown Kai apprentice, Zamasu, living inside the adult Goku's stolen body."
+  ],
+  "mortal": [
+   "no",
+   "A Kai with a Saiyan body, ki and flight, far beyond an ordinary human."
   ]
  },
  "anime:Goku|Great Ape": {
@@ -7497,6 +8333,122 @@ const notes={
    "A Fish-Man with superhuman strength and Haki, not an ordinary human."
   ]
  },
+ "anime:Jiren": {
+  "magic": [
+   "no",
+   "His power is ki built by training and meditation, which the series treats as martial power rather than spells."
+  ],
+  "psychic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of it lets Jiren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A stoic warrior who stands in the open meditating and lets foes come to him; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tall and broad but drawn at human scale beside Goku and Toppo."
+  ],
+  "women": [
+   "no",
+   "Jiren is a man in every depiction: Universe 11's strongest Pride Trooper."
+  ],
+  "kids": [
+   "no",
+   "A grown warrior and Pride Trooper who has trained for many years."
+  ],
+  "mortal": [
+   "no",
+   "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
+  ]
+ },
+ "anime:Jiren|Full Power": {
+  "magic": [
+   "no",
+   "His power is ki built by training and meditation, which the series treats as martial power rather than spells."
+  ],
+  "psychic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of it lets Jiren breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A stoic warrior who stands in the open meditating and lets foes come to him; nothing about his fighting is hidden."
+  ],
+  "teleport": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Tall and broad but drawn at human scale beside Goku and Toppo."
+  ],
+  "women": [
+   "no",
+   "Jiren is a man in every depiction: Universe 11's strongest Pride Trooper."
+  ],
+  "kids": [
+   "no",
+   "A grown warrior and Pride Trooper who has trained for many years."
+  ],
+  "mortal": [
+   "no",
+   "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
+  ]
+ },
  "anime:Koro-sensei": {
   "magic": [
    "no",
@@ -7553,6 +8505,358 @@ const notes={
   "mortal": [
    "no",
    "A Mach 20 tentacled being who regenerates instantly, not an ordinary human."
+  ]
+ },
+ "anime:Krillin": {
+  "magic": [
+   "no",
+   "His power is trained ki, which the series treats as martial technique; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of it lets Krillin breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A loyal fighter who stands in the open beside Goku; he blinds foes with Solar Flare but never wins by hiding."
+  ],
+  "teleport": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Krillin is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Krillin is a man in every depiction: Goku's best friend, a Turtle School monk turned police officer."
+  ],
+  "red": [
+   "no",
+   "Bald with six incense dots and an orange Turtle School gi; orange leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Krillin is the adult of Z and Super, Android 18's husband and Marron's father."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one with ki blasts, flight and strength far beyond an ordinary person."
+  ]
+ },
+ "anime:Majin Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "He behaves like a child but is a millions-of-years-old magical being, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Majin Buu|Kid Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "Kid Buu is the primordial Buu, a millions-of-years-old magical being, small but not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Majin Buu|Super Buu": {
+  "psychic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of it lets Majin Buu breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A huge, cheerful destroyer who flies openly over cities; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu has no power to vanish from one place and reappear in another."
+  ],
+  "giants": [
+   "no",
+   "Tall and very round but still roughly human height beside Mr. Satan; he never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Majin Buu is referred to as he and voiced by men in Japanese and English."
+  ],
+  "red": [
+   "no",
+   "Pink skin with a purple vest, white trousers and gold trim; pink leads his look."
+  ],
+  "kids": [
+   "no",
+   "He behaves like a child but is a millions-of-years-old magical being, not a child."
+  ],
+  "mortal": [
+   "no",
+   "A regenerating magical being with ki, far beyond an ordinary human."
+  ]
+ },
+ "anime:Master Roshi": {
+  "flight": [
+   "no",
+   "Flight is not among his cited fighting techniques: he travels on Turtle's back and fights on the ground at the tournaments and the Tournament of Power."
+  ],
+  "magic": [
+   "no",
+   "The Evil Containment Wave is a sealing technique of the martial arts masters, built on ki, and he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of it lets Roshi breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought Goku in disguise as Jackie Chun, but on the tournament stage in full view; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Roshi is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Roshi is a man in every depiction: the Turtle Hermit, Goku and Krillin's first martial arts teacher."
+  ],
+  "red": [
+   "no",
+   "A Hawaiian shirt in orange and other colours, a turtle shell and sunglasses; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "A centuries-old martial arts master with a long white beard."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one whose Kamehameha destroyed the moon, far beyond an ordinary person."
+  ]
+ },
+ "anime:Master Roshi|MAX Power": {
+  "flight": [
+   "no",
+   "Flight is not among his cited fighting techniques: he travels on Turtle's back and fights on the ground at the tournaments and the Tournament of Power."
+  ],
+  "magic": [
+   "no",
+   "The Evil Containment Wave is a sealing technique of the martial arts masters, built on ki, and he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of it lets Roshi breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He fought Goku in disguise as Jackie Chun, but on the tournament stage in full view; he never fights by sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Master Roshi fights with the Kamehameha he invented, the Evil Containment Wave and Turtle School martial arts; Roshi has no power to heal his own wounds mid-battle or to heal others."
+  ],
+  "giants": [
+   "no",
+   "Roshi is drawn at an ordinary human height beside his allies and never grows to giant size."
+  ],
+  "women": [
+   "no",
+   "Roshi is a man in every depiction: the Turtle Hermit, Goku and Krillin's first martial arts teacher."
+  ],
+  "red": [
+   "no",
+   "A Hawaiian shirt in orange and other colours, a turtle shell and sunglasses; red is not his look."
+  ],
+  "kids": [
+   "no",
+   "A centuries-old martial arts master with a long white beard."
+  ],
+  "mortal": [
+   "no",
+   "A human, but one whose Kamehameha destroyed the moon, far beyond an ordinary person."
   ]
  },
  "anime:Piccolo": {
@@ -7923,6 +9227,304 @@ const notes={
   "mortal": [
    "no",
    "A Sharingan ninja with Kamui and Hashirama's cells, not an ordinary human."
+  ]
+ },
+ "anime:Vegeta": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The roster Vegeta is the adult of Z and Super, Bulma's husband and father of Trunks and Bulla."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan 3": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "In Daima he fights the Tamagami guardians head-on to earn the Dragon Balls, with no hiding in this form."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Super Saiyan Blue (Evolved)": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Blue bodysuit with white gloves and boots and black flame-shaped hair; blue leads his look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
+  ]
+ },
+ "anime:Vegeta|Ultra Ego": {
+  "magic": [
+   "no",
+   "His power is trained Saiyan ki, which the series treats as martial technique; only his Majin state came from Babidi's magic."
+  ],
+  "psychic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta neither reads nor controls minds and never moves things by thought alone."
+  ],
+  "aquatic": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of it lets Vegeta breathe under water or fight better in the sea."
+  ],
+  "fire": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks produces fire, flame or burning heat."
+  ],
+  "ice": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "He wore a scouter and Saiyan battle armour early on but smashed his scouter on Namek; he fights with ki and his own body, not machines."
+  ],
+  "stealth": [
+   "no",
+   "Ultra Ego is a berserker's god state that wants to be hit; he fights it in the open and never hides his power in this form."
+  ],
+  "teleport": [
+   "no",
+   "Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power to vanish from one place and reappear in another."
+  ],
+  "healing": [
+   "no",
+   "Senzu beans and Dende heal him; his Saiyan zenkai boost comes after he recovers, not a power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "The roster Vegeta lost his tail in the Saiyan saga and is drawn shorter than Goku; he never grows to giant size as an adult."
+  ],
+  "women": [
+   "no",
+   "Vegeta is a man in every depiction: the Prince of all Saiyans, Bulma's husband and Goku's rival."
+  ],
+  "red": [
+   "no",
+   "Purple hair and a purple destroyer aura over the blue bodysuit; purple leads the look."
+  ],
+  "kids": [
+   "no",
+   "The form belongs to the adult Vegeta of Z and Super; Daima shrinks him for one trip, but he is still Bulma's grown husband in that story."
+  ],
+  "mortal": [
+   "no",
+   "A Saiyan alien with flight, ki and superhuman strength, far beyond an ordinary human."
   ]
  },
  "dc:Kilowog": {

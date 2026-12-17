@@ -5,6 +5,7 @@
 (function(g){
  const raw={
   women:{
+    anime:'Android 18',
     invincible:'Anissa|Atom Eve|Dupli-Kate|Monster Girl|War Woman',
     dc:'Wonder Woman|Mera|Black Canary|Hawkgirl|Zatanna|Big Barda|Vixen|Supergirl (Kara Zor-El)|Power Girl|Starfire|Raven|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Amanda Waller|Cheetah|Circe|Giganta|Poison Ivy|Killer Frost|Death of the Endless|Perpetua',
     lotr:'Arwen Undómiel|Galadriel|Lúthien Tinúviel|Melian|Elwing|Idril Celebrindal|Aredhel|Nienor Níniel|Éowyn|Tar-Míriel|Ungoliant|Varda (Elbereth)|Vairë|Yavanna|Estë|Nienna|Vána|Nessa|Uinen|Arien',
@@ -23,6 +24,7 @@
     harrypotter:'Jacob Kowalski|Argus Filch'
   },
   red:{
+    anime:'Jiren',
     invincible:'Omni-Man|Kid Omni-Man|War Woman|Dinosaurus|Red Rush',
     dc:'Superman|Supergirl (Kara Zor-El)|The Flash (Barry Allen)|The Flash (Wally West)|Shazam|Robin (Damian Wayne)|Red Hood|Atrocitus|Harley Quinn',
     lotr:'Smaug',
