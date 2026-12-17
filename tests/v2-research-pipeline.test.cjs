@@ -40,9 +40,12 @@ test('Action Movies identities are in the research manifest and queue first',()=
  assert.ok(am.includes('actionmovies:Achilles'));
  const next=pipe.nextBatch(a,10);
  if(!am.every(id=>a.records.has(id)))assert.equal(next.pool,'actionmovies');
- // The Campaign audit adds new Action Movies picks while the founding roster stays grandfathered.
- const {loadGame}=require('../tools/ability-audit-lib.cjs');
- assert.deepEqual(loadGame().roster.filter(r=>r.pool==='actionmovies').map(r=>r.id),['actionmovies:Connor MacLeod','actionmovies:Hellboy','actionmovies:Pennywise','actionmovies:Frankenstein\'s Monster','actionmovies:RoboCop','actionmovies:Neytiri','actionmovies:Snake Eyes','actionmovies:Storm Shadow']);
+ // Catch-up batch 7 (2026-12-17) finished the founding roster, so no Action Movies pick is grandfathered any more:
+ // the Campaign audit roster and the research roster now hold the same Action Movies identities.
+ const {loadGame,RESEARCH_EXTRA_POOL_IDS}=require('../tools/ability-audit-lib.cjs');
+ const live=loadGame().roster.filter(r=>r.pool==='actionmovies').map(r=>r.id);
+ assert.deepEqual(live,loadGame({extraPools:RESEARCH_EXTRA_POOL_IDS}).roster.filter(r=>r.pool==='actionmovies').map(r=>r.id));
+ assert.ok(live.includes('actionmovies:Achilles')&&live.includes('actionmovies:Connor MacLeod'));
 });
 test('film-pool records must name the roster film, say it is the film, and give its year',()=>{
  const {loadGame,RESEARCH_EXTRA_POOL_IDS}=require('../tools/ability-audit-lib.cjs');
