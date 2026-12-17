@@ -437,7 +437,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 function loadCampaign(){
   const saved=lsGet('da.campaign.v1',{}),v={...campaignDefault(),...saved};
   if(!SPORTS[v.sport]||!Number.isInteger(v.step)||v.step<0||v.step>10||!Array.isArray(v.history)){return campaignDefault();}
@@ -452,6 +452,7 @@ function loadCampaign(){
   if(!v.attempts||typeof v.attempts!=='object')v.attempts={};
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
+  v.godCap=v.godCap!==false;
   v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignRecoverHistory(v);
@@ -465,7 +466,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -530,6 +531,7 @@ function campaignReservedIds(v=S.campaign){
 }
 function campaignPlayerPickBlocked(c,v=S.campaign,rule=campaignStage().rule){
   if(v.rotatingBoard&&v.board?.step===v.step&&!v.board.ids.includes(c.id))return 'Not on this draft board.';
+  if(campaignGodCapBlocks(c,v))return 'God-tier limit: '+DA_TIER_FILTER.GOD_CAP+' per lineup.';
   return campaignHistoryReason(c,rule,'player',v)|| (campaignReservedIds(v).has(c.id)?'Drafted by CPU':'');
 }
 // Identity/color/age classifications remain their own legacy trait source.
@@ -791,12 +793,22 @@ function campaignActivePickResult(c,rule,pos,side,v,active){
 // roll uses. It looks only at the published odds, never at the outcome of a particular roll.
 function campaignFormQualifyChance(c,rule,pos,side,v){
   if(!c||pos?.coach||typeof variantOdds!=='function')return 0;
-  return variantOdds(c).reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  const odds=variantOdds(c);
+  if(!odds.length)return 0;
+  const landed=odds.reduce((n,x)=>n+(campaignFormEligibility(c,campaignProjectForm(c,x.form),rule,pos,side,v).allowed?x.percent:0),0)/100;
+  // A single-form surge can fizzle and leave the base in play (variantSurgeSuccessChance).
+  const success=typeof variantSurgeSuccessChance==='function'?variantSurgeSuccessChance(c,odds)/100:1;
+  if(success>=1)return landed;
+  const baseAllowed=campaignFormEligibility(c,c,rule,pos,side,v).allowed?1:0;
+  return success*landed+(1-success)*baseAllowed;
 }
 // The CPU rolls exactly like the player: one weighted, seeded roll per character per lineup.
 function campaignCpuSurgeSeed(v,index=0){return campaignStageSeed(v)+':cpu:'+index;}
 function campaignCpuRoll(c,pos,v,index=0){
-  const roll={sport:v.sport,roster:{[pos.id]:c},surge:null,status:'draft'};
+  // The rest of the CPU's lineup rides along so the God-tier limit can keep God-tier forms out of a full roll.
+  const lineup=index===0&&v?.godCap!==false&&v?.snake?.step===v?.step&&typeof campaignHydrateOpponent==='function'?campaignHydrateOpponent({roster:v.snake.cpu||{}}):{};
+  for(const [slot,x] of Object.entries(lineup))if(!x||x.id===c.id)delete lineup[slot];
+  const roll={sport:v.sport,roster:{...lineup,[pos.id]:c},surge:null,status:'draft'};
   useVariantSurge(roll,c.id,campaignCpuSurgeSeed(v,index));
   return variantRoster(roll)[pos.id]||c;
 }
@@ -1029,6 +1041,19 @@ function campaignSetTiers(v,tiers){
   v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
   return true;
 }
+// God-tier limit (data/power-tier-filter.js): at most 2 God-tier characters in the player's lineup and in the CPU's,
+// counted as fielded (a surged form counts by its own tier). On by default; locked with the other campaign rules.
+function campaignGodCapBlocks(c,v=S.campaign,slot=v?.selected){
+  if(!c||v?.godCap===false||typeof DA_TIER_FILTER==='undefined')return false;
+  const lineup=typeof campaignVariantRoster==='function'?campaignVariantRoster(v):v.roster;
+  return DA_TIER_FILTER.capBlocks(c,lineup,slot,true);
+}
+function campaignSetGodCap(v,on){
+  if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
+  v.godCap=!!on;
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
+  return true;
+}
 function campaignSetSingleUse(v,on){
   if(!campaignSettingsOpen(v))return false;
   v.singleUse=!!on;
@@ -1102,13 +1127,16 @@ function campaignSurgeSlots(v){
 }
 // One mystery-surge dialog for every roster-based mode. Only editability and lock scope differ.
 function renderBoardSurgeDialog({reveal,base,scope,closeAct,confirmAct,editAct,busy=false}){
+  if(reveal?.fizzled){
+    return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge fizzled"><h3>Surge fizzled!</h3><p>${esc(reveal.base)} could not reach their other form and stays as they are.</p><p class="note">The surge is spent for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
+  }
   if(reveal){
     const original=reveal.id?candById('mashup',reveal.id):null;
     const ability=original&&globalThis.DA_VARIANT_ABILITY_API?.variantAbilityProfile(original,{name:reveal.name});
     return `<div class="h2h-variant-shade campaign-surge-reveal"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge revealed"><h3>Variant Surge!</h3><p>${esc(reveal.base)} has transformed into</p><h3>${esc(reveal.name)}</h3>${ability?.move?`<p class="note">Unique move: ${esc(ability.move)}</p>`:'' }<p class="note">Transformation locked for this ${esc(scope)}.</p><button class="btn primary" data-act="${closeAct}">Continue</button></div></div>`;
   }
   if(!base)return '';
-  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
+  return `<div class="h2h-variant-shade"><div class="h2h-variant-dialog" role="dialog" aria-modal="true" aria-label="Variant Surge"><h3>Variant Surge</h3><p><b>${esc(base.n)}</b> is eligible for a Variant Surge. The new form is a surprise, a character with only one other form may fizzle, and the roll is permanent for this ${esc(scope)}.</p><div class="row"><button class="btn" data-act="${closeAct}" ${busy?'disabled':''}>Cancel</button>${editAct?`<button class="btn" data-act="${editAct}">Change character</button>`:''}<button class="btn primary" data-act="${confirmAct}" ${busy?'disabled':''}>${busy?'Activating…':'Activate Surge'}</button></div></div></div>`;
 }
 function renderCampaignSurgeDialog(v){
   const slot=v.surgeDialog;

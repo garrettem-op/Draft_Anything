@@ -5,21 +5,27 @@
 (function(g){
  const raw={
   women:{
+    anime:'Android 18',
+    invincible:'Anissa|Atom Eve|Dupli-Kate|Monster Girl|War Woman',
     dc:'Wonder Woman|Mera|Black Canary|Hawkgirl|Zatanna|Big Barda|Vixen|Supergirl (Kara Zor-El)|Power Girl|Starfire|Raven|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Amanda Waller|Cheetah|Circe|Giganta|Poison Ivy|Killer Frost|Death of the Endless|Perpetua',
     lotr:'Arwen Undómiel|Galadriel|Lúthien Tinúviel|Melian|Elwing|Idril Celebrindal|Aredhel|Nienor Níniel|Éowyn|Tar-Míriel|Ungoliant|Varda (Elbereth)|Vairë|Yavanna|Estë|Nienna|Vána|Nessa|Uinen|Arien',
     harrypotter:'Hermione Granger|Minerva McGonagall|Lily Potter|Luna Lovegood|Ginny Weasley|Molly Weasley|Narcissa Malfoy|Bellatrix Lestrange|Dolores Umbridge|Nymphadora Tonks|Tina Goldstein|Queenie Goldstein|Leta Lestrange|Seraphina Picquery|Nagini|Winky|Pomona Sprout|Sybill Trelawney|Madam Poppy Pomfrey|Madam Hooch|Rita Skeeter|Amelia Bones|Cho Chang|Fleur Delacour|Madame Maxime|Lavender Brown|Parvati Patil|Padma Patil|Pansy Parkinson|Rowena Ravenclaw|Helga Hufflepuff|The Grey Lady (Helena Ravenclaw)|Moaning Myrtle'
   },
   kids:{
+    invincible:'Invincible|Kid Omni-Man|Atom Eve|Rex Splode',
     anime:'Ichigo Kurosaki',
     dc:'Shazam|Robin (Damian Wayne)|Red Robin (Tim Drake)|Blue Beetle (Jaime Reyes)|Superboy (Conner Kent)|Jon Kent|Static|Beast Boy|Raven|Supergirl (Kara Zor-El)',
     harrypotter:'Harry Potter|Hermione Granger|Ron Weasley|Neville Longbottom|Luna Lovegood|Ginny Weasley|Fred Weasley|George Weasley|Draco Malfoy|Regulus Black|Cho Chang|Cedric Diggory|Seamus Finnigan|Dean Thomas|Lavender Brown|Parvati Patil|Padma Patil|Lee Jordan|Pansy Parkinson|Vincent Crabbe|Gregory Goyle|Oliver Wood'
   },
   mortal:{
+    invincible:'Robot|Darkwing|Cecil Stedman',
     dc:'Batman|Green Arrow|Nightwing|Robin (Damian Wayne)|Red Robin (Tim Drake)|Red Hood|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Alfred Pennyworth|Lucius Fox|Commissioner James Gordon|Joker|Lex Luthor|Riddler|Penguin|Talia al Ghul|Scarecrow|Two-Face|Deadshot|Peacemaker|Amanda Waller',
     lotr:'Frodo Baggins|Samwise Gamgee|Meriadoc Brandybuck|Peregrin Took|Bilbo Baggins|Aragorn|Boromir|Faramir|Denethor II|Théoden|Éowyn|Éomer|Gríma Wormtongue|Gimli|Thorin Oakenshield|Balin|Dwalin|Dáin II Ironfoot|Glóin|Bard the Bowman|Beren Erchamion|Húrin Thalion|Túrin Turambar|Nienor Níniel|Ar-Pharazôn|Elendil|Isildur|Anárion|Amandil',
     harrypotter:'Jacob Kowalski|Argus Filch'
   },
   red:{
+    anime:'Jiren',
+    invincible:'Omni-Man|Kid Omni-Man|War Woman|Dinosaurus|Red Rush',
     dc:'Superman|Supergirl (Kara Zor-El)|The Flash (Barry Allen)|The Flash (Wally West)|Shazam|Robin (Damian Wayne)|Red Hood|Atrocitus|Harley Quinn',
     lotr:'Smaug',
     harrypotter:'Fawkes'
@@ -44,12 +50,12 @@
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
-   starwars:"Grogu|Omega|Ezra Bridger"
+   starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
-   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest"
+   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
    mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales",
@@ -128,6 +134,11 @@
    'red:muppets:Elmo':{reason:'Elmo is a red-furred Sesame Street Muppet.',url:'https://www.sesameworkshop.org/characters'},
    'red:lotr:Glaurung':{reason:'Glaurung is described as golden, not red.',url:'https://tolkiengateway.net/wiki/Glaurung',excluded:true},
    'red:games:Scorpion':{reason:'Scorpion’s signature design is yellow, not red.',url:'https://www.mortalkombat.com/',excluded:true},
+   "kids:starwars:Wicket":{reason:"Wookieepedia calls Wicket 'still a young Ewok' in his story, and in Return of the Jedi and the Ewok films he is a youngster, played by an eleven-year-old Warwick Davis.",url:"https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"},
+   "mortal:starwars:Dryden Vos":{reason:"Dryden Vos is a Near-Human crime lord whose only weapons are kinetite blades and his Crimson Dawn guards; he shows no superhuman ability in Solo.",url:"https://starwars.fandom.com/wiki/Dryden_Vos"},
+   "mortal:starwars:Omega":{reason:"Omega is a pure, unaltered clone of Jango Fett with none of Clone Force 99's mutations; she fights with an energy bow and her wits (The Bad Batch).",url:"https://starwars.fandom.com/wiki/Omega"},
+   "mortal:starwars:Wicket":{reason:"Wicket is an Ewok scout who fights with a spear and sling and has no superhuman ability, the same standard used for Kuiil and Nien Nunb.",url:"https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"},
+   "mortal:starwars:Jar Jar Binks":{reason:"Jar Jar is a Gungan whose only edges are swimming and luck; like Admiral Ackbar he has no superhuman ability, so he counts as a mortal.",url:"https://starwars.fandom.com/wiki/Jar_Jar_Binks"},
    'red:starwars:Savage Opress':{reason:'Savage Opress has yellow and black markings, not red.',url:'https://www.starwars.com/databank/savage-opress',excluded:true},
    'red:pokemon:Charmander':{reason:'Charmander is orange, not red.',url:'https://www.pokemon.com/us/pokedex/charmander',excluded:true},
    // Base women verdicts for the Ghost Rider forms of existing characters (2026-12-12): a form inherits its base's women ruling.

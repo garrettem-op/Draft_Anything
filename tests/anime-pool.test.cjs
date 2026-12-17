@@ -10,18 +10,20 @@ const { VARIANT_ABILITY_PROFILES } = require('../data/variant-abilities.js');
 const CATALOG = require('../data/campaign-variant-expansion.js');
 const TIERS = require('../research/option-c/power-tiers.json');
 
-const NAMES = ['Goku', 'Saitama', 'Satoru Gojo', 'Frieza', 'Ichigo Kurosaki', 'Piccolo', 'Tobi (Obito Uchiha)', 'Hit', 'Jinbe', 'Shenron', 'Koro-sensei', 'Doraemon'];
+const NAMES = ['Goku', 'Saitama', 'Satoru Gojo', 'Frieza', 'Ichigo Kurosaki', 'Piccolo', 'Tobi (Obito Uchiha)', 'Hit', 'Jinbe', 'Shenron', 'Koro-sensei', 'Doraemon',
+  // Batch 2A (2026-12-17): twelve Dragon Ball characters.
+  'Vegeta', 'Gohan', 'Cell', 'Majin Buu', 'Beerus', 'Broly', 'Jiren', 'Future Trunks', 'Goku Black', 'Android 18', 'Krillin', 'Master Roshi'];
 const app = loadApp();
 const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, n) => { const c = getCands(p).find(c => c.n === n); if (!c) throw new Error('no ' + n); return c; };
   const T = (c) => ({ rating: 80, rows: [{ pos, cand: c, fit: fitIn('brawl', c, pos) }] });
   const duel = (a, b, n = 200) => { const ta = T(find('anime', a)), tb = T(find('anime', b)); let w = 0; for (let s = 0; s < n; s++) if (DA_BRAWL_COMBAT.resolveBrawlCombat(ta, tb, [80, 80], rngFrom('anime|' + s)).winner === 0) w++; return w / n; };`;
 const run = (body) => JSON.parse(app.run(`JSON.stringify((() => { ${DUEL} ${body} })())`));
 
-test('the Anime pool is a built-in, Mashup-selectable pool with all twelve researched characters', () => {
+test('the Anime pool is a built-in, Mashup-selectable pool with every researched character', () => {
   const r = JSON.parse(app.run(`JSON.stringify({ builtin: BUILTIN.includes('anime'), names: getCands('anime').map(c => c.n), mashup: getCands('mashup').filter(c => c.pool === 'anime').length, label: UNIVERSE_LABEL.anime })`));
   assert.equal(r.builtin, true);
   assert.deepEqual(r.names, NAMES);
-  assert.equal(r.mashup, 12);
+  assert.equal(r.mashup, NAMES.length);
   assert.equal(r.label, 'Anime');
 });
 
@@ -52,4 +54,23 @@ test('documented results hold: Hit beat Frieza (Dragon Ball Super ep. 37) and Go
   assert.ok(r.hit >= 0.6, 'Hit vs Frieza ' + r.hit);
   assert.ok(r.goku > 0.5, 'Goku vs Piccolo ' + r.goku);
   assert.ok(r.rivals > 0.3 && r.rivals < 0.8, 'Goku vs Frieza stays a contest ' + r.rivals);
+});
+
+test('batch 2A documented results hold: Beerus beat Goku in Battle of Gods, Jiren matched Goku blow for blow, Frieza killed Krillin on Namek', () => {
+  const r = run(`return { beerus: duel('Beerus', 'Goku'), jiren: duel('Jiren', 'Goku'), krillin: duel('Frieza', 'Krillin'), rivals: duel('Vegeta', 'Goku') };`);
+  assert.ok(r.beerus >= 0.6, 'Beerus vs Goku ' + r.beerus);
+  assert.ok(r.jiren >= 0.45, 'Jiren vs base Goku ' + r.jiren);
+  assert.ok(r.krillin >= 0.6, 'Frieza vs Krillin ' + r.krillin);
+  assert.ok(r.rivals > 0.2 && r.rivals < 0.8, 'Vegeta vs Goku stays a contest ' + r.rivals);
+});
+
+test('batch 2A: Android 18 is the pool\'s first woman, Vegeta is royalty and Future Trunks and Goku Black are swordsmen', () => {
+  require('../data/campaign-audits/royalty.js'); require('../data/campaign-audits/sword.js');
+  const A = globalThis.DA_CAMPAIGN_TAG_AUDITS;
+  assert.equal(A.royalty['anime:Vegeta'][0], 'yes');
+  assert.equal(A.sword['anime:Future Trunks'][0], 'yes');
+  assert.equal(A.sword['anime:Goku Black'][0], 'yes');
+  const D = require('../data/campaign-dispositions/anime-dragon-ball-2a.cjs').records;
+  assert.equal(D['anime:Android 18'].tags.women.decision, 'yes');
+  assert.equal(D['anime:Gohan|Super Saiyan 2'].tags.kids.decision, 'yes');
 });

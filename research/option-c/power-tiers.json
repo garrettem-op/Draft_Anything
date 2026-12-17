@@ -1535,6 +1535,42 @@
   "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms."
  },
  "proficiency": {
+  "invincible:Darkwing": {
+   "level": "master",
+   "technique": "Hand-to-hand combat"
+  },
+  "invincible:Darkwing II": {
+   "level": "expert",
+   "technique": "Acrobatics and martial arts"
+  },
+  "invincible:Dupli-Kate": {
+   "level": "expert",
+   "technique": "Mixed martial arts"
+  },
+  "invincible:Battle Beast": {
+   "level": "master",
+   "technique": "Mastery of unarmed and armed combat"
+  },
+  "invincible:War Woman": {
+   "level": "master",
+   "technique": "Classical armed combat with a mace"
+  },
+  "invincible:Cecil Stedman": {
+   "level": "trained",
+   "technique": "Firearms"
+  },
+  "invincible:Rex Splode": {
+   "level": "expert",
+   "technique": "Acrobatics and martial arts"
+  },
+  "invincible:Thragg": {
+   "level": "master",
+   "technique": "Training in every form of combat"
+  },
+  "invincible:Allen the Alien": {
+   "level": "expert",
+   "technique": "Armed and unarmed combat training"
+  },
   "actionmovies:Achilles": {
    "level": "master",
    "technique": "Spear thrusts and sweeps"

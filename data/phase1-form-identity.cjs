@@ -25,12 +25,16 @@ add('mcu','male','Silver Surfer','Silver Surfer: Black (2019), Norrin Radd');
 add('mcu','male','Knull','Queen in Black (2026): Knull as the King in All');
 // Anime pool forms (2026-12-14): every base with forms is referred to as he in its series.
 add('anime','male','Goku|Frieza|Piccolo|Ichigo Kurosaki|Tobi (Obito Uchiha)','Anime pool research, research/option-c/batches/claude-anime-20261214.json');
+// Anime batch 2A forms (2026-12-17): every Dragon Ball base with forms is referred to as he.
+add('anime','male','Vegeta|Gohan|Cell|Majin Buu|Broly|Jiren|Future Trunks|Goku Black|Master Roshi','Anime batch 2A research, research/option-c/batches/claude-anime-20261217-dragon-ball-2a.json');
 // Johnny Blaze is the same man as King of Hell (Ghost Rider, 2019).
 add('mcu','male','Ghost Rider (Johnny Blaze)','Damnation (2018) and Ghost Rider (2019): Johnny Blaze as King of Hell');
 // Eddie Brock is the same man as the King in Black (King in Black #5, 2021).
 add('mcu','male','Venom','King in Black #5 (2021): Eddie Brock as the King in Black');
 // Al Simmons is the same man in the Armageddon Angel Form (Spawn #150-164).
 add('games','male','Spawn','Spawn #150-164 (Armageddon): Al Simmons in his Angel Form');
+// Mark Grayson is the same man as Emperor Mark (Invincible #141-144).
+add('invincible','male','Invincible','Invincible #141-144: Mark Grayson as Emperor of the Viltrum Empire');
 // Ghost Rider forms of existing characters (2026-12-12): Frank Castle (Cosmic Ghost Rider), Phil Coulson and Clint Barton are men.
 add('mcu','male','The Punisher|Phil Coulson|Hawkeye','Thanos (vol. 2) #13 (Frank Castle), Agents of S.H.I.E.L.D. 4x22 (Phil Coulson), Doctor Strange: Damnation (2018) (Clint Barton)');
 
