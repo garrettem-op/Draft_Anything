@@ -26,7 +26,6 @@ const FORM_RULES = ['flight', 'magic', 'psychic', 'aquatic', 'fire', 'ice', 'ele
 // Decisions proposed during PR #679 that were not granted because no source settled them.
 const PENDING = Object.freeze([
   ['dc:Batman|Devastator Batman', 'giants', 'Doomsday-virus hybrid; sources give 6’8”, below the eight-foot bar. Needs a scale feat.'],
-  ['games:Bowser|Dreamy Bowser', 'magic', 'Dream Stone empowerment; not shown as spellcasting. Needs a ruling on artifact power.'],
   ['mcu:Wolverine|Hellverine (Logan)', 'magic', 'Demonic possession and hellfire; fire is granted, spellcasting is not shown.'],
   ['mcu:Wolverine|Phoenix Wolverine', 'flight', 'Far-future Phoenix host; no specific flight scene cited yet.']
 ]);
