@@ -52,7 +52,15 @@
       "unknowns": [
         "Specific combat training or tactical background is not emphasized in the films."
       ],
-      "researchStatus": "provisional"
+      "researchStatus": "provisional",
+      "feats": [
+        {
+          "claim": "Pressured Bryan into allowing Kim's trip to Paris, which set the story in motion.",
+          "citation": "Taken (2008 film), Plot",
+          "depiction": "Taken (2008 film)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "actionmovies:Leonidas",
@@ -267,7 +275,15 @@
       "unknowns": [
         "Direct combat prowess is non-existent; her strengths lie in influence and survival."
       ],
-      "researchStatus": "provisional"
+      "researchStatus": "provisional",
+      "feats": [
+        {
+          "claim": "Met secretly with Maximus and Senator Gracchus and arranged Maximus's night escape from Rome to his legions at Ostia.",
+          "citation": "Gladiator (2000 film), Plot",
+          "depiction": "Gladiator (2000 film)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "actionmovies:Lucy Pevensie",
