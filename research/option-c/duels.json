@@ -514,6 +514,150 @@
      "counter-vibrations"
     ]
    ]
+  },
+  {
+   "favours": "invincible:Thragg",
+   "over": "invincible:Omni-Man",
+   "kind": "win",
+   "target": [
+    0.75,
+    0.9
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "invincible:Thragg",
+     "Omni-Man"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Omni-Man",
+   "over": "invincible:Invincible",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.8
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "invincible:Omni-Man",
+     "Invincible"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Battle Beast",
+   "over": "invincible:Invincible",
+   "kind": "win",
+   "target": [
+    0.7,
+    0.9
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "invincible:Battle Beast",
+     "Invincible"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Thragg",
+   "over": "invincible:Battle Beast",
+   "kind": "win",
+   "target": [
+    0.65,
+    0.85
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "invincible:Thragg",
+     "Battle Beast"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Allen the Alien",
+   "over": "invincible:Omni-Man",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "invincible:Allen the Alien",
+     "Omni-Man"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Kid Omni-Man",
+   "over": "invincible:Mauler Twins",
+   "kind": "win",
+   "target": [
+    0.75,
+    0.95
+   ],
+   "edge": 1.3,
+   "basis": [
+    [
+     "invincible:Kid Omni-Man",
+     "Mauler Twins"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Invincible",
+   "over": "invincible:Conquest",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "invincible:Invincible",
+     "Conquest"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Invincible",
+   "over": "invincible:Dinosaurus",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.8
+   ],
+   "edge": 1.08,
+   "basis": [
+    [
+     "invincible:Invincible",
+     "Dinosaurus"
+    ]
+   ]
+  },
+  {
+   "favours": "invincible:Anissa",
+   "over": "invincible:Invincible",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.08,
+   "basis": [
+    [
+     "invincible:Anissa",
+     "Invincible"
+    ]
+   ]
   }
  ]
 }

@@ -3089,6 +3089,15 @@
       "source": "https://spawn.fandom.com/wiki/Spawn"
     }
   ],
+  "invincible:Invincible": [
+    {
+      "name": "Emperor Mark",
+      "changes": {"str": 3, "end": 2, "iq": 10, "clu": 4, "ldr": 15, "tch": 10},
+      "origin": "Invincible #141-144 (2018): Mark kills Thragg and becomes Emperor of the Viltrum Empire",
+      "continuity": "Invincible (Image Comics)",
+      "source": "https://imagecomics.fandom.com/wiki/Invincible_(Mark_Grayson)"
+    }
+  ],
   "anime:Vegeta": [
     {
       "name": "Super Saiyan",

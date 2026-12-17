@@ -48,8 +48,12 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-14: Wario and the Action Movies seven added (CHARACTER_ABILITY_RECORDS_MIXED45).
 // Moved 2026-12-14: added Aladdin's sourced throne-room infiltration.
 // Moved 2026-12-16: Thanos's Black Order added (Ebony Maw, Proxima Midnight, Corvus Glaive, Cull Obsidian; CHARACTER_ABILITY_RECORDS_BLACKORDER).
+// Moved 2026-12-17: catch-up batch 3 (Games part 1) added 38 sourced grants found by its 16-tag review and turned 8 name-list
+// carry-overs into evidence records (CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1).
+// Moved 2026-12-17: the 100 founding Action Movies characters joined the audited roster (catch-up batch 7; CHARACTER_ABILITY_RECORDS_ACTIONMOVIES).
+// Moved 2026-12-17: the Invincible pool added (31 characters; grants in CHARACTER_ABILITY_RECORDS_INVINCIBLE).
 // Moved 2026-12-17: Anime batch 2A added (twelve Dragon Ball characters; CHARACTER_ABILITY_RECORDS_ANIME_2A).
-const PINNED_INDEX_DIGEST = '03216b16030c554a2c00954604b38e6065ed55b69bf1a94fc08cfeaa6bad9783';
+const PINNED_INDEX_DIGEST = '49001109994f97fc21c54657270e6657ebcc758a6e8ed47ec734757b517a42b5';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

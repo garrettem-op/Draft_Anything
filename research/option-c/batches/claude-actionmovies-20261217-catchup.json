@@ -1,0 +1,255 @@
+{
+ "batchId": "Claude manual-research batch actionmovies-20261217-catchup",
+ "schemaVersion": 1,
+ "pool": "actionmovies",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-17",
+ "method": "Wikipedia film plot pages and IMFDb, each fetched and checked on 2026-12-17. Each feat names its film.",
+ "characters": [
+  {
+   "id": "actionmovies:Hector",
+   "continuity": "Troy (2004 film), Eric Bana's Hector; the film has no sequels or comic continuation",
+   "summary": "Hector is the Crown Prince of Troy and its greatest warrior. He kills Ajax the Great and Patroclus in battle, and dies in single combat with Achilles outside the city walls.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Sword and shield fighting",
+     "Spear fighting",
+     "Leading the Trojan army"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bronze armour and shield",
+     "Battle experience"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary mortal body",
+    "Bound by duty to defend Troy"
+   ],
+   "depictions": [
+    {
+     "title": "Troy (2004)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "On foot and by chariot"
+   ],
+   "limitations": [
+    "No supernatural power"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Troy_(film)",
+     "supports": "Troy (2004) plot: Hector is the Crown Prince of Troy and its greatest warrior. He kills Ajax the Great and Patroclus in battle, and dies in single combat with Achilles outside th"
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Ajax the Great in the battle after the failed duel between Paris and Menelaus.",
+     "citation": "Troy (2004 film), Plot",
+     "depiction": "Troy (2004)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Patroclus in battle, believing him to be Achilles.",
+     "citation": "Troy (2004 film), Plot",
+     "depiction": "Troy (2004)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ajax the Great",
+     "result": "win",
+     "citation": "Troy (2004), Plot",
+     "note": "Killed in the battle on the beach",
+     "depiction": "Troy (2004)",
+     "source": 0
+    },
+    {
+     "opponent": "Patroclus",
+     "result": "win",
+     "citation": "Troy (2004), Plot",
+     "note": "Killed believing him to be Achilles",
+     "depiction": "Troy (2004)",
+     "source": 0
+    },
+    {
+     "opponent": "Achilles",
+     "result": "loss",
+     "citation": "Troy (2004), Plot",
+     "note": "Killed in single combat outside the walls",
+     "depiction": "Troy (2004)",
+     "source": 0
+    }
+   ],
+   "unknowns": [],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited plot page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/action-movies-catchup.cjs."
+  },
+  {
+   "id": "actionmovies:Paris",
+   "continuity": "Troy (2004 film), Orlando Bloom's Paris; the film has no sequels or comic continuation",
+   "summary": "Paris is a prince of Troy whose love affair with Helen starts the war. He loses a duel to Menelaus and is saved by Hector, but during the sack of Troy he kills Achilles with arrows.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Archery",
+     "Sword fighting"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Distance and cover"
+    ]
+   },
+   "weaknesses": [
+    "Loses the duel with Menelaus",
+    "An ordinary mortal body"
+   ],
+   "depictions": [
+    {
+     "title": "Troy (2004)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "No supernatural power"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Troy_(film)",
+     "supports": "Troy (2004) plot: Paris is a prince of Troy whose love affair with Helen starts the war. He loses a duel to Menelaus and is saved by Hector, but during the sack of Troy he kills "
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Shot Achilles through the heel with an arrow during the sack of Troy, then fired several more into him.",
+     "citation": "Troy (2004 film), Plot",
+     "depiction": "Troy (2004)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Menelaus",
+     "result": "loss",
+     "citation": "Troy (2004), Plot",
+     "note": "Wounded in their duel and saved by Hector",
+     "depiction": "Troy (2004)",
+     "source": 0
+    },
+    {
+     "opponent": "Achilles",
+     "result": "win",
+     "citation": "Troy (2004), Plot",
+     "note": "Killed with arrows in the sack of Troy",
+     "depiction": "Troy (2004)",
+     "source": 0
+    }
+   ],
+   "unknowns": [],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited plot page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/action-movies-catchup.cjs."
+  },
+  {
+   "id": "actionmovies:Tama Riyadi",
+   "continuity": "The Raid (2011 film, also released as The Raid: Redemption), Ray Sahetapy's Tama; The Raid 2 (2014) follows the survivors without him",
+   "summary": "Tama Riyadi is the crime lord who owns the Jakarta tower block the police raid. He watches the building through cameras, sets the tenants on the trapped officers with a PA announcement, and executes captives with a revolver.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Revolver executions",
+     "Commanding his gangs over the PA system",
+     "Surveillance cameras"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "His gangs and Mad Dog"
+    ]
+   },
+   "weaknesses": [
+    "Relies on others to fight",
+    "An ordinary mortal body"
+   ],
+   "depictions": [
+    {
+     "title": "The Raid (2011)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "No supernatural power"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Raid:_Redemption",
+     "supports": "The Raid (2011) plot: Tama Riyadi is the crime lord who owns the Jakarta tower block the police raid. He watches the building through cameras, sets the tenants on the trapped officer"
+    },
+    {
+     "url": "https://www.imfdb.org/wiki/Raid:_Redemption,_The",
+     "supports": "IMFDb: Tama executes captives with a revolver."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Offered free permanent residence over the PA to any tenant who killed the trapped officers.",
+     "citation": "The Raid (2011), Plot",
+     "depiction": "The Raid (2011)",
+     "source": 0
+    },
+    {
+     "claim": "Discovered Andi's betrayal through his surveillance cameras and incapacitated him.",
+     "citation": "The Raid (2011), Plot",
+     "depiction": "The Raid (2011)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Andi",
+     "result": "win",
+     "citation": "The Raid (2011), Plot",
+     "note": "Incapacitated him after learning of the betrayal",
+     "depiction": "The Raid (2011)",
+     "source": 0
+    },
+    {
+     "opponent": "Wahyu",
+     "result": "loss",
+     "citation": "The Raid (2011), Plot",
+     "note": "Killed by Wahyu after revealing he knew of the raid",
+     "depiction": "The Raid (2011)",
+     "source": 0
+    }
+   ],
+   "unknowns": [],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-17",
+   "reviewNotes": "Each feat and result was checked against the cited plot page on 2026-12-17. Campaign rulings are in data/campaign-dispositions/action-movies-catchup.cjs."
+  }
+ ]
+}

@@ -73,7 +73,21 @@
         }
       ],
       "earlierSummary": "Lucius Fox runs Wayne Enterprises and equips Batman. The cited sources describe no combat ability.",
-      "limitations": []
+      "limitations": [],
+      "feats": [
+        {
+          "claim": "Joined Wayne Enterprises as Bruce Wayne’s new executive and runs the company day to day while Bruce operates as Batman.",
+          "citation": "Batman #307 (Jan. 1979)",
+          "depiction": "Batman (Comic series)",
+          "source": 0
+        },
+        {
+          "claim": "Supplied Batman Incorporated with resources and research prototypes for its worldwide operations.",
+          "citation": "Batman Inc. #1-3 (2010-2011)",
+          "depiction": "DC Comics (Post-Crisis / Modern)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "dc:Martian Manhunter",
@@ -392,7 +406,21 @@
         }
       ],
       "earlierSummary": "Scott Free is the greatest escape artist in the universe, originating from New Genesis. He utilizes Mother Box technology, high-tech gadgets, exceptional acrobatics, and tactical genius to escape any trap and overcome cosmic adversaries.",
-      "limitations": []
+      "limitations": [],
+      "feats": [
+        {
+          "claim": "Took on the name Mister Miracle as a super escape artist after fleeing Apokolips, escaping death traps as his act.",
+          "citation": "Mister Miracle #1 (Apr. 1971)",
+          "depiction": "Mister Miracle (Comic series)",
+          "source": 0
+        },
+        {
+          "claim": "Fought alongside the Justice League of America against the threat in a three-part team-up.",
+          "citation": "Justice League of America #183-185 (Oct.-Dec. 1980)",
+          "depiction": "DC Comics (Post-Crisis / Modern)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "dc:Mister Mxyzptlk",
@@ -491,7 +519,21 @@
           "depiction": "DC Comics (Modern)"
         }
       ],
-      "earlierSummary": "Mister Mxyzptlk is a mischievous fifth-dimensional imp with near-omnipotent reality-warping powers. He can alter reality, matter, and physics on a whim, limited only by his own whimsical rules and the self-imposed condition that saying his name backwards sends him back to the fifth dimension."
+      "earlierSummary": "Mister Mxyzptlk is a mischievous fifth-dimensional imp with near-omnipotent reality-warping powers. He can alter reality, matter, and physics on a whim, limited only by his own whimsical rules and the self-imposed condition that saying his name backwards sends him back to the fifth dimension.",
+      "feats": [
+        {
+          "claim": "Manipulated Bizarro, Brainiac, Lex Luthor and the Legion of Super-Villains into a final assault on Superman, until Superman sent him into the Phantom Zone and tore him apart.",
+          "citation": "Whatever Happened to the Man of Tomorrow? (Superman #423, Action Comics #583, 1986)",
+          "depiction": "Superman (Comic series)",
+          "source": 0
+        },
+        {
+          "claim": "Tricked by the Joker into giving away 99.99% of his fifth-dimensional power, which let the Joker remake the universe.",
+          "citation": "Emperor Joker, Adventures of Superman #583 (2000)",
+          "depiction": "DC Comics (Modern)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "dc:Mr. Freeze",
@@ -581,7 +623,21 @@
       ],
       "earlierSummary": "Dr. Victor Fries is a cryogenic scientist who uses a specialized refrigerated suit to survive sub-zero temperatures. He commits crimes using powerful freeze guns and cryogenic weaponry to fund his research to cure his frozen wife, Nora.",
       "limitations": [],
-      "notableResults": []
+      "notableResults": [],
+      "feats": [
+        {
+          "claim": "Revived cryogenic captives as an army and plotted to release bacteria from an ancient ice core.",
+          "citation": "All-Star Batman #7 (2017), \"Ends of the Earth\"",
+          "depiction": "DC Comics (Post-Crisis / Modern)",
+          "source": 0
+        },
+        {
+          "claim": "Built an ice cannon, robbed a bank and fought Batman and Jason Todd’s Robin before being defeated.",
+          "citation": "Batman #375 (Sept. 1984)",
+          "depiction": "Batman: Detective Comics (Comic series)",
+          "source": 0
+        }
+      ]
     },
     {
       "id": "dc:Nightwing",
@@ -665,7 +721,21 @@
       "researchStatus": "provisional",
       "earlierSummary": "Dick Grayson is the original Robin turned independent hero Nightwing. He is a master acrobat, exceptional martial artist, and tactical leader who fights crime using escrima sticks, winged gliders, and supreme hand-to-hand combat skills.",
       "limitations": [],
-      "notableResults": []
+      "notableResults": [],
+      "feats": [
+        {
+          "claim": "Defeated Jason Todd in their fight over who would take up the cowl after Bruce Wayne’s apparent death.",
+          "citation": "Batman: Battle for the Cowl #3 (2009)",
+          "depiction": "DC Comics (Post-Crisis / Modern)",
+          "source": 2
+        },
+        {
+          "claim": "Led the Teen Titans as a non-powered acrobat, martial artist and strategist.",
+          "citation": "The New Teen Titans (1980 series)",
+          "depiction": "Nightwing (Comic series)",
+          "source": 1
+        }
+      ]
     },
     {
       "id": "dc:Ocean Master",
@@ -767,7 +837,21 @@
       ],
       "earlierSummary": "Orm Marius, the Ocean Master, is Aquaman's half-brother and rival for the throne of Atlantis. He is a powerful warrior equipped with mystical Atlantean artifacts, magical tridents that manipulate energy and weather, and advanced underwater combat prowess.",
       "limitations": [],
-      "conditional": []
+      "conditional": [],
+      "feats": [
+        {
+          "claim": "Electrocuted the Justice League, trapped them in water cocoons, sent them to the abyssal plain and tried to sink Boston during Throne of Atlantis.",
+          "citation": "Justice League vol. 2 #16 (2013)",
+          "depiction": "Aquaman (Comic series)",
+          "source": 0
+        },
+        {
+          "claim": "Tried to summon a tidal wave on Boston with his helmet before Mera turned it to hard water and Aquaman defeated him.",
+          "citation": "Justice League vol. 2 #17 (2013)",
+          "depiction": "DC Comics (Post-Crisis / Modern)",
+          "source": 0
+        }
+      ]
     }
   ]
 }
