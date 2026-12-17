@@ -379,3 +379,22 @@ test('Royal Court is fully audited, live, and keeps nicknames and nobility out',
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });
+
+test('Graveyard Shift is fully audited, live, and keeps the living out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/undead.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'undead')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='undead');
+    return {ok,missing:campaignAuditMissing('undead'),live:campaignAuditLive('undead'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','undead')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' undead for a limit of '+r.limit);
+  for(const id of ['dc:Solomon Grundy','lotr:Witch-king of Angmar','games:Scorpion','pokemon:Gengar','harrypotter:Nearly Headless Nick','starwars:Yoda'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Ghost Rider (Johnny Blaze)','mcu:Hela','harrypotter:Dementor','lotr:Sauron','starwars:Obi-Wan Kenobi'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
