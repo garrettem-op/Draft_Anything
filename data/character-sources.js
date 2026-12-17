@@ -633,7 +633,7 @@ window.DA_CHARACTER_SOURCES = {
   "mcu:Echo": ["Hawkeye (2021)","Maya Lopez, a deaf Choctaw fighter who can copy any movement she sees."],
   "mcu:Ego": ["Guardians of the Galaxy Vol. 2 (2017)","A Celestial who is a living planet and Peter Quill's father."],
   "mcu:Electro": ["The Amazing Spider-Man 2 (2014)","Max Dillon, an engineer turned into living electricity, back in No Way Home."],
-  "mcu:Elektra": ["Daredevil (2016)","Elektra Natchios, a sai-wielding assassin and Matt Murdock's former love."],
+  "mcu:Elektra": ["Daredevil (2003)","Elektra Natchios, Jennifer Garner's sai-wielding assassin and Matt Murdock's lost love, back in Deadpool & Wolverine."],
   "mcu:Erik Selvig": ["Thor (2011)","An astrophysicist, Jane Foster's mentor and Thor's friend."],
   "mcu:Eson the Searcher": ["Guardians of the Galaxy (2014)","A Celestial who seeks out worlds for the Celestials, seen wielding the Power Stone.","https://marvel.fandom.com/wiki/Celestials"],
   "mcu:Exitar the Exterminator": ["The Eternals #2 (1976)","The largest Celestial, who carries out the Celestials' sentence of destruction.","https://marvel.fandom.com/wiki/Exitar_(Earth-616)"],
