@@ -1,0 +1,87 @@
+# Editing hub
+
+The owner edits the game in one place, the **Draft Anything editing hub** (a private claude.ai page:
+https://claude.ai/artifact/39MXPjUrkxr9jni5tqTyVo, artifact slug `115ce037-4b5e-4cf7-bea8-c4f2845c80d6`).
+It shows every character, synergy tag, Campaign challenge tag, army and item from `main`, with text fields,
+attribute sliders, ability cards, yes/no tag switches and tag member lists. Pressing **Save** stores one
+**change set** in the page's database. An apply session turns each saved change set into one pull request.
+
+**Owner decision (GMAN, 2026-12-19):** a hub pull request **merges itself once every test passes**. If a test
+fails, the pull request stays open and the hub shows the change set as `failed` with the reason.
+
+Everything the owner sets in the hub is an **owner ruling**. Where a game gate needs a source and he gave no
+link, the record cites `docs/OWNER_RULINGS.md`, which the apply script writes, one section per change set.
+
+## Files
+
+| File | What it does |
+| --- | --- |
+| `tools/editing-hub/extract.js` | Runs inside the game page and returns the hub snapshot (characters, groups, Campaign verdicts, armies, items). |
+| `tools/editing-hub/snapshot.cjs` | Serves a checkout, opens it in headless Chromium and writes the snapshot (`--root`, `--out`). |
+| `tools/editing-hub/apply.cjs` | Applies a change set's mechanical edits; lists the rest under `manual` with the reason. Never guesses. |
+| `tools/editing-hub/verify.cjs` | `--before`: which ops conflict with current main. `--after`: which ops did not land in the game. |
+| `tools/editing-hub/repin-golden.cjs` | Re-pins the seeded V1 golden digests when the set's own rating or tag edits move them, with a revision entry. |
+| `tests/editing-hub-apply.test.cjs` | Unit tests for the apply script. |
+
+## Change set shape
+
+`changesets/<id>` in the hub database: `{ id, createdAt, status, note, base: {commit, date}, ops: [...], pr, log, problems }`.
+`status` is `pending` (saved), `applying`, `merged`, `open` (PR open, tests failed or waiting), `failed` or `conflict`.
+
+Each op is `{ t, k, f, key?, from, to, why? }`:
+
+| t | k | f / key | Applied by |
+| --- | --- | --- | --- |
+| `char` | `pool:Name` | `t` (blurb), `attr`/key, `from`, `desc`, `group`/group id | script |
+| `char` | | `emoji` | script for built-in pools; registered pools take the archetype icon |
+| `char` | | `camp`/one of the ten audited tags (sword … animal) | script (record in `data/campaign-audits/<tag>.js`, ruling logged) |
+| `char` | | `camp`/one of the 16 core tags, `abilities` | by hand (below) |
+| `form` | `pool:Name\|Form` | `attr`/key (the form's change from the base) | script |
+| `group` | group id | `name`, `strength` (0–100) | script (built-in pool tags; label tags rename every member row) |
+| `group` | | `create`, `delete`; any `arch:`/`tag:` membership | by hand |
+| `rule` | Campaign rule | `name`, `delete` | by hand |
+| `army` | army id | `name`, `unitType`, `units`, `attr`/rating | script (catalog.js and profiles/<id>.json) |
+| `army` | | `doctrine`, `support` | by hand (`army-beta/battle.js` ARMY_DOCTRINE, SUPPORT) |
+| `doctrine` | doctrine id | `summary`, a number | script |
+| `item` | item id | `name`, `effectText`, `best`, `limits`, `weight`, `effect.<path>` | script |
+| `item` | | `create`, `delete` | by hand |
+| `suggest` | suggestion id | `build` (with the edited item in `data`) | by hand: build the item per `docs/V3_ITEMS.md` |
+
+## Apply procedure
+
+Do the change sets oldest first, one pull request each.
+
+1. Read pending sets: `db_query` on the hub slug, collection `changesets`, `where status == pending`. None: stop.
+2. Mark the set `applying` (`db_write` merge with `ifVersion`).
+3. Fresh shallow clone of `main`, branch `hub/<set id>`. Save the set's JSON to a scratch file.
+4. `node tools/editing-hub/snapshot.cjs --out /tmp/before.json`, then `verify.cjs <set> /tmp/before.json --before`.
+   A conflicting op (main no longer has its `from`) is dropped and listed in `problems`; the rest go ahead.
+   If every op conflicts, mark the set `conflict` and stop.
+5. `node tools/editing-hub/apply.cjs <set> --snap /tmp/before.json --report /tmp/report.json`.
+6. Do each `manual` op by hand:
+   - **Core Campaign tag** (women, red, kids, mortal and the 12 power families): follow `docs/ADDING_A_CHARACTER.md` §4.
+     Disposition record in `data/campaign-dispositions/editing-hub.cjs` (create it on first use, same helpers),
+     reason = `Owner ruling (GMAN, editing hub): <his reason>`, source = his link or the `OWNER_RULINGS.md` anchor.
+     A yes needs a runtime grant: an ability record (`data/character-abilities.js`, `verification: "owner-ruling"`,
+     `ruling` text) or a trait entry (`data/new-pool-traits.js`). A no removes the grant. Then run the regeneration
+     list in §4 and `tools/campaign-tag-completeness.cjs`.
+   - **Abilities**: edit the character's records in `data/character-abilities.js` (`verification: "owner-ruling"`);
+     a deleted family removes its record (and any grant it gave). Regenerate as above.
+   - **New or deleted tag, renamed Campaign challenge, army doctrine/support, new or removed item, built suggestion**:
+     edit the defining file named in the table. A built suggestion gets a catalog entry in `data/items.js`, an
+     `ITEM_LOOK`/`ITEM_SHAPE` drawing in index.html, and only the effect primitives `data/items.js` already supports
+     unless the PR adds the mechanic with a test.
+   - If a manual op cannot be done safely (missing data, a rule it would break), skip it and say why in `problems`.
+7. Run the tests: `node --test tests/*.test.cjs`, `node tests/volleyball-score-audit.test.js`, `node tests/browser-smoke.cjs`.
+   If only the seeded golden digests fail and the set changed ratings, tags or blurbs, run
+   `node tools/editing-hub/repin-golden.cjs --reason "Editing hub <set id>: <what changed>"` and rerun those tests.
+   Seeded tests that reshuffle (army rival, terrains) are fixed the way roster adds fix them: raise sample sizes,
+   never skip or loosen a check to get green.
+8. `node tools/editing-hub/snapshot.cjs --out /tmp/after.json` and `verify.cjs <set> /tmp/after.json --after`.
+   Anything still missing is fixed or listed in `problems`.
+9. Commit (`Editing hub <set id>: <summary>`), push, open the PR with a table of every op (what, from, to, applied
+   by script / by hand / skipped and why) and what was and was not tested. Assign `garrettem-op`.
+10. All tests pass: squash-merge. Otherwise leave it open.
+11. Write back: `status` (`merged`, `open` or `failed`), `pr` (URL), `log` (one line), `problems` (list).
+12. After a merge, refresh the hub: `snapshot.cjs` on the new `main`, publish it as `data/hub.json` on the hub
+    artifact (`publish_files`, patch mode, only that file).
