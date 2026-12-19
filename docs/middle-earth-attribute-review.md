@@ -33,3 +33,39 @@ Version 1 is not changed. The Valar and Morgoth are left as they are (owner's co
 | Amandil | `iq=92,clu=84,ldr=90` | Lord of Andúnië and counsellor to the King, a great ship-captain who sailed West to plead for Númenor and was never heard of again. The commander template gave him the same Leadership 99 as Elendil with no battle to show for it (combat audit 2026-11-27). | https://en.wikipedia.org/wiki/N%C3%BAmenor |
 | Théoden | `iq=84,clu=96,ldr=97` | Led the Rohirrim at Helm's Deep and in the charge on the Pelennor, but for years he was the dupe of Gríma Wormtongue: a great battle leader, not a strategist with Game IQ 96. | https://en.wikipedia.org/wiki/Th%C3%A9oden |
 | Denethor II | `iq=91,clu=50,ldr=86` | A capable and far-sighted Steward who ruled Gondor from the Citadel and sent others to command in the field; he broke in despair during the siege. Leadership 99 put him beside Aragorn (combat audit 2026-11-27). | https://en.wikipedia.org/wiki/Denethor |
+
+## The Valar and the Elf-lords (owner ruling, 2026-12-17)
+
+The owner found a Fast Lane team of three Flashes, Omni-Man, Invincible and Superman losing to Námo and Elf-lords. Two template lines caused it: all 14 Valar carried 99 in every attribute (so Nienna, the Vala of mourning, was rated as strong as Tulkas), and Elrond, Galadriel, Círdan, Celebrimbor, Fëanor and Finrod shared one Elf-lord line with Speed 94, which put 51 Middle-earth characters in the Speed 90+ challenge. The ruling: the Valar are gods (rated by what each does in the texts, with a divine rank in Battle Royale: docs/option-c/FIGHT_RULES.md, rule 11), and Elves are swift and skilled but killable by sword and arrow, not speedsters.
+
+The fighting Valar (Manwë, Varda, Ulmo, Aulë, Oromë, Tulkas) keep the template. The Valar who never fight in the texts keep a god's Endurance and mind but lose a warrior's body and weapon scores. Elf-lords' Speed sits between the Elf template (88) and 90, by how each is described; Middle-earth now has 27 characters at Speed 90 or more (eagles, dragons, Balrogs, Maiar and the fighting Valar).
+
+| Character | Changed attributes | Why | Source |
+| --- | --- | --- | --- |
+| Námo (Mandos) | `spd=85,agi=85,str=75,siz=90,lep=75,end=99,tch=60,acc=65,ref=90,iq=99,clu=99,ldr=95` | Keeper of the Houses of the Dead and speaker of the Doom of the Noldor; he judges and foretells and takes no part in any battle. | https://en.wikipedia.org/wiki/Valar#Mandos |
+| Nienna | `spd=70,agi=75,str=60,siz=80,lep=60,end=99,tch=50,acc=55,ref=85,iq=99,clu=99,ldr=90` | The Vala of pity and mourning, whose tears heal; she never fights. | https://en.wikipedia.org/wiki/Nienna |
+| Vairë | `spd=70,agi=80,str=60,siz=75,lep=60,end=99,tch=70,acc=60,ref=85,iq=99,clu=95,ldr=80` | The Weaver, who weaves the story of the world into tapestries in the Halls of Mandos. | https://en.wikipedia.org/wiki/Valar#Vair%C3%AB |
+| Estë | `spd=75,agi=80,str=60,siz=75,lep=60,end=99,tch=60,acc=60,ref=85,iq=97,clu=95,ldr=80` | The gentle healer of hurts and weariness, who sleeps by day on her isle. | https://en.wikipedia.org/wiki/Valar#Est%C3%AB |
+| Irmo (Lórien) | `spd=80,agi=82,str=68,siz=85,lep=65,end=99,tch=62,acc=65,ref=88,iq=99,clu=95,ldr=88` | Master of visions and dreams in the gardens of Lórien. | https://en.wikipedia.org/wiki/Valar#Irmo |
+| Yavanna | `spd=80,agi=80,str=75,siz=95,lep=65,end=99,tch=65,acc=62,ref=85,iq=99,clu=95,ldr=90` | Giver of fruits, who sang the Two Trees into being; she can take the form of a tree reaching to the sky, but she is no warrior. | https://en.wikipedia.org/wiki/Yavanna |
+| Vána | `spd=92,agi=95,str=62,siz=70,lep=85,end=99,tch=60,acc=62,ref=90,iq=92,clu=92,ldr=80` | The Ever-young, at whose coming flowers spring up and birds sing. | https://en.wikipedia.org/wiki/Valar#V%C3%A1na |
+| Nessa | `spd=99,agi=99,str=65,siz=70,lep=95,end=99,tch=65,acc=65,ref=95,iq=90,clu=92,ldr=75` | Swift as an arrow and a lover of dance; she outruns the deer but does not fight. | https://en.wikipedia.org/wiki/Valar#Nessa |
+| Tulkas | `str=99,iq=80` | The greatest in strength and deeds of prowess, who wrestled Melkor down; slow to anger and no counsellor. | https://en.wikipedia.org/wiki/Valar#Tulkas |
+| Elrond | `spd=84,str=82,tch=88,acc=86,iq=99` | Loremaster and healer of Rivendell, who fought in the Last Alliance but is remembered for wisdom, not arms. | https://en.wikipedia.org/wiki/Elrond |
+| Galadriel | `spd=86,str=85,tch=90,acc=88,iq=99` | Strong and tall "as the men", an athlete in her youth and a Ring-bearer, but not a field champion. | https://en.wikipedia.org/wiki/Galadriel |
+| Círdan the Shipwright | `spd=80,str=84,tch=90,acc=86,iq=99` | The ancient shipwright of the Havens, a counsellor more than a fighter. | https://en.wikipedia.org/wiki/C%C3%ADrdan |
+| Celebrimbor | `spd=82,str=84,tch=99,acc=86,iq=99` | The greatest smith of the Second Age; he died defending Eregion, not as a champion. | https://en.wikipedia.org/wiki/Celebrimbor |
+| Finwë | `spd=84,str=86,acc=88,ldr=99` | First High King of the Noldor, slain by Morgoth at Formenos. | https://en.wikipedia.org/wiki/Finw%C3%AB |
+| Finarfin | `spd=85,str=88,iq=97` | The wise son of Finwë who stayed in Aman and led the host of the West in the War of Wrath. | https://en.wikipedia.org/wiki/Finarfin |
+| Finrod Felagund | `spd=86,str=88,iq=99` | Wise king of Nargothrond who wrestled a werewolf to death, but lost his duel of song with Sauron. | https://en.wikipedia.org/wiki/Finrod_Felagund |
+| Fëanor | `spd=88,tch=99,iq=99` | Mightiest of the Noldor in body and mind, who fought Balrogs alone; fleet as an Elf, not a speedster. | https://en.wikipedia.org/wiki/F%C3%ABanor |
+| Fingolfin | `spd=88,str=98,clu=99` | Rode alone to Angband and wounded Morgoth seven times. | https://en.wikipedia.org/wiki/Fingolfin |
+| Maedhros | `spd=88,clu=94` | The eldest son of Fëanor and the fiercest captain of the Noldor. | https://en.wikipedia.org/wiki/Maedhros |
+| Turgon | `spd=87,ldr=99` | The hidden king of Gondolin, a warrior-king who fought at the Nirnaeth. | https://en.wikipedia.org/wiki/Turgon |
+| Gil-galad | `spd=88,ldr=99` | Last High King of the Noldor, who fought Sauron with the spear Aeglos. | https://en.wikipedia.org/wiki/Gil-galad |
+| Glorfindel | `spd=89,str=96` | Slayer of a Balrog at Gondolin; returned to Middle-earth and stood against the Witch-king. | https://en.wikipedia.org/wiki/Glorfindel |
+| Thranduil | `spd=87,ldr=96` | The Elvenking of the Woodland Realm. | https://en.wikipedia.org/wiki/Thranduil |
+| Thingol | `spd=85,siz=88,ldr=98` | The tallest of the Children of Ilúvatar and king of Doriath. | https://en.wikipedia.org/wiki/Thingol |
+| Eärendil | `spd=88,lep=99,ldr=98` | The mariner who sails the sky in Vingilot and slew Ancalagon; his ship flies, not his feet. | https://en.wikipedia.org/wiki/E%C3%A4rendil |
+| Ecthelion of the Fountain | `spd=88,clu=99` | Lord of the House of the Fountain who killed Gothmog, Lord of Balrogs. | https://en.wikipedia.org/wiki/Gondolin |
+| Lúthien Tinúviel | `spd=88` | A dancer, fleet of foot; the Elf-lord line gave her Speed 94. | https://en.wikipedia.org/wiki/L%C3%BAthien |
