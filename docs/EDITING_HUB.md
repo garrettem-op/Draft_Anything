@@ -22,7 +22,9 @@ link, the record cites `docs/OWNER_RULINGS.md`, which the apply script writes, o
 | `tools/editing-hub/apply.cjs` | Applies a change set's mechanical edits; lists the rest under `manual` with the reason. Never guesses. |
 | `tools/editing-hub/verify.cjs` | `--before`: which ops conflict with current main. `--after`: which ops did not land in the game. |
 | `tools/editing-hub/repin-golden.cjs` | Re-pins the seeded V1 golden digests when the set's own rating or tag edits move them, with a revision entry. |
+| `tools/editing-hub/challenges.cjs` | Ruling challenges: Supabase dispute rows to hub documents (`import`), the owner's decisions back to SQL (`writeback`). |
 | `tests/editing-hub-apply.test.cjs` | Unit tests for the apply script. |
+| `tests/editing-hub-challenges.test.cjs` | Unit tests for the challenge sync. |
 
 ## Change set shape
 
@@ -36,7 +38,7 @@ Each op is `{ t, k, f, key?, from, to, why? }`:
 | `char` | `pool:Name` | `t` (blurb), `attr`/key, `from`, `desc`, `group`/group id | script |
 | `char` | | `emoji` | script for built-in pools; registered pools take the archetype icon |
 | `char` | | `camp`/one of the ten audited tags (sword … animal) | script (record in `data/campaign-audits/<tag>.js`, ruling logged) |
-| `char` | | `camp`/one of the 16 core tags, `abilities` | by hand (below) |
+| `char` | | `camp`/one of the 16 core tags, `abilities` | by hand (below). A camp op from a ruling challenge also carries `src` (first https source) and `challenge` (dispute ids). |
 | `form` | `pool:Name\|Form` | `attr`/key (the form's change from the base) | script |
 | `group` | group id | `name`, `strength` (0–100) | script (built-in pool tags; label tags rename every member row) |
 | `group` | | `create`, `delete`; any `arch:`/`tag:` membership | by hand |
@@ -96,3 +98,37 @@ Do the change sets oldest first, one pull request each.
 11. Write back: `status` (`merged`, `open` or `failed`), `pr` (URL), `log` (one line), `problems` (list).
 12. After a merge, refresh the hub: `snapshot.cjs` on the new `main`, publish it as `data/hub.json` on the hub
     artifact (`publish_files`, patch mode, only that file).
+
+## Ruling challenges (owner request, GMAN, 2026-12-19)
+
+When a player challenges a Campaign ruling in the game ("Maui should count for Under the Sea"), the
+`character-knowledge` edge function researches it and stores it in `public.character_disputes`
+(Supabase project `pbwpyzfgqdcmchfciqeu`). The hub's **Challenges** tab lists every one the owner has not
+decided: the character (tap to open its editor), the ruling being challenged, the player's claim and what
+the research found, with **Approve** and **Deny**.
+
+- **Approve** saves a change set at once (no Save press): one `char`/`camp` op giving the character that
+  tag, `why` = his note or the research feat plus the first source, `src`, `challenge` = dispute ids. Every
+  open challenge for the same character and tag is decided together. If the character already has the tag,
+  Approve only closes the challenge.
+- **Deny** closes it. Either can be undone until the sync below records it.
+
+Hub collection `challenges/<dispute id>`: `{ id, k, pool, name, rule, claim, sourceUrl, feat, rationale,
+aiStatus, aiVerdict, aiReason, confidence, sources, createdAt, status: open|approved|denied, found, inGame,
+decidedAt, note, changeset, synced, syncedAt }`.
+
+### Sync (every apply run, before the change sets)
+
+1. **New challenges in:** `node tools/editing-hub/challenges.cjs sql` prints the query. Run it with the
+   Supabase `execute_sql` tool (wrap it as `select json_agg(t) from (<query>) t`), save the rows to
+   `/tmp/disputes.json`, list the hub's `challenges` ids to `/tmp/have.json`, then
+   `node tools/editing-hub/challenges.cjs import /tmp/disputes.json --snap <hub.json> --have /tmp/have.json`
+   and `db_write` each printed `{path, data}` as a `set` (50 per call). The snapshot is the live
+   `data/hub.json` (or a fresh `snapshot.cjs`) and fills `found` / `inGame`.
+2. **Decisions out:** `db_query` `challenges` where `status in [approved, denied]`, save them, run
+   `node tools/editing-hub/challenges.cjs writeback /tmp/decided.json`, run the printed `sql` with
+   `execute_sql` (it is one transaction and safe to re-run), then merge `{synced: true, syncedAt}` into each
+   printed id. Approve marks the dispute `approved` and writes the `character_knowledge` fact, so every
+   player gets the tag right away; deny marks it `rejected`. Both log a `character_knowledge_reviews` row.
+3. The approval's change set then goes through the normal apply procedure (core Campaign tag, by hand,
+   §6), with the op's `why` as his reason and `src` as the source.
