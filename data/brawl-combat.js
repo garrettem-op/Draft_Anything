@@ -27,6 +27,9 @@
     return researchFor(c)||own;
   };
   const shieldFor=c=>abilityApi?.brawlShieldOf?.(c)||null;
+  // Fight rule 13: documented speed classes (data/speed-classes.js). Looked up at call time; absent means class 0.
+  const speedApi=()=>(root&&root.DA_SPEED_CLASSES)||(typeof module!=='undefined'&&module.exports?(()=>{try{return require('./speed-classes.js');}catch(e){return null;}})():null);
+  const speedClassFor=c=>Number(speedApi()?.speedClassOf?.(c))||0;
   // Version 2: guards, weaknesses, a power barrier and fighting proficiency from the research record
   // (data/option-c/research-moves.js researchCombatOf). Null on a page without it, so V1 is unchanged.
   const researchCombatFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchCombatOf==='function'?api.researchCombatOf(c):null;};
@@ -1758,7 +1761,7 @@
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
       women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
-      divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
@@ -1801,6 +1804,15 @@
   const GAP_EXTREME=0,GAP_CAP_EXTREME=.45;
   // Fight rule 12: per body tier of overmatch, extra force on a bodily blow and the chance a landed blow ends it.
   const OVERPOWER_STEP=.25,OVERPOWER_FINISH=.10;
+  // Fight rule 13: a speedster two or more speed classes faster than its opponent gets a speed action each round
+  // against that opponent, and that opponent's aimed blows land far less often. A combat rank or an unaimed or
+  // area power equalizes (VS-debate "speed equalization"); durability is handled by the damage rules as before.
+  const SPEED_GAP=2,SPEED_DODGE=.30,SPEED_DODGE_FLOOR=.30;
+  // A beyond-human body (guard tier 3 or more) equalizes too: speed cannot knock out what it cannot hurt (the Flash
+  // against the Hulk or a Balrog), and such powerhouses fight at speeds their peers can follow (Doomsday with
+  // Superman, Battle Beast with Invincible). Speed decides against ordinary and superhuman bodies only.
+  const outpaces=(f,t)=>!!f&&!!t&&f.rulesOn&&(f.speedClass||0)-(t.speedClass||0)>=SPEED_GAP&&!combatRank(t)&&
+    (Number(t.guardTier)||0)<=2;
   const AVERAGE_BUILD=70,STRENGTH_BEHIND_SKILL=.4,PROPHECY_DOUBT=.75,TOON_STRIKE=.9;
   const formSpread=()=>FORM_SPREAD,formFade=()=>FORM_FADE;
   function resolveBrawlCombat(A,B,effectiveRatings,rng,options={}) {
@@ -1949,15 +1961,16 @@
       // The second enhanced/intrinsic-power action follows the normal initiative pass,
       // preserving an opportunity for enemies to respond or counterattack.
       const actions=ordered.concat(ordered.filter(x=>combatRank(x.f)&&x.f.combatant!==false)
-        .map(x=>({...x,action:1})));
+        .map(x=>({...x,action:1})))
+        .concat(ordered.filter(x=>x.f.speedClass>=SPEED_GAP).map(x=>({...x,action:1,speed:true})));
       roundActions=actions;
-      for(const {f,action=0,entry=false} of actions) {
+      for(const {f,action=0,entry=false,speed=false} of actions) {
         if(f.hp<=0)continue;
         if(f.entering)f.entering=false;
         if(f.heldRound===round){f.heldRound=0;continue;}
         // The intrinsic second action is Apex parity; it is not taken when every opponent left
         // is an unranked high-order peer.
-        if(action&&!f.apexRank&&fighters[1-f.side].every(o=>o.hp<=0||unrankedHighOrderPeer(f,o)))continue;
+        if(action&&!speed&&!f.apexRank&&fighters[1-f.side].every(o=>o.hp<=0||unrankedHighOrderPeer(f,o)))continue;
         const standing=fighters[1-f.side].filter(x=>x.hp>0);
         if(!standing.length)break;
         const enemies=standing.filter(x=>!x.entering).sort(byIdentity);
@@ -2065,6 +2078,8 @@
             if(guard){overrides.intercepted.add(guard);guard.intercepts++;target.redirected++;target=guard;targeting='intercept';}
           }
         }else target=pickTarget(enemies,rng);
+        // Rule 13: the speed action is only for an opponent this speedster outpaces.
+        if(speed&&(redirected||!outpaces(f,target)))continue;
         if(signature)f.powerUses++;
         const spreads=effect==='area'&&enemies.some(other=>other!==target&&other.tank===target.tank);
         const impacts=[{target,share:spreads?.75:1,secondary:false,carry:null}];
@@ -2105,6 +2120,9 @@
           // Anticipation does not depend on the striker's body, but a power that needs no aim ignores it.
           const unaimed=!!p&&(signature||f.powerStrike)&&['reality','cosmic','magic','psychic','control','time'].includes(p.domain);
           if(target.dodge&&!unaimed)hitChance=Math.max(.5,hitChance-target.dodge);
+          // Rule 13: an aimed blow rarely finds a speedster who outpaces its striker; an area blast does not need to.
+          if(!unaimed&&effect!=='area'&&effect!=='splash'&&!secondary&&outpaces(target,f))
+            hitChance=Math.max(SPEED_DODGE_FLOOR,hitChance-SPEED_DODGE);
           if(supportActive[f.side]&&supports[f.side]?.kind==='link')hitChance=Math.min(.97,hitChance+SUPPORT.linkHit);
           if(effect==='focused')hitChance=Math.min(.98,hitChance+.05);
           if(impaired)hitChance=Math.max(.25,hitChance-.18);
