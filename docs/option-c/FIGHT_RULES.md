@@ -75,6 +75,7 @@ Now the body tier of a researched character follows **documented durability**, r
 | hardy | a tough constitution, a thick hide, pain tolerance | body tier by Strength and Endurance, at most 2 |
 | none documented | | at most 2 |
 
+- **A form keeps its base's body (2026-12-19).** A form (a power surge held as its own identity) whose own record documents no durability takes its base character's grade and wording, marked `inherited` in `data/option-c/research-moves-data.js`. A form's own reading still wins (Immortal Hulk stays extreme, Titan Hulk superhuman), and a `noDurability` entry for the form stops it where the form really changes the body (Human Shrek is a man for the day, not an ogre). Before this, 70 forms fought with a near-human body their base did not have: Green Scar Hulk, World Breaker Hulk, King Shazam, Emperor Mark, Infinity Gauntlet Thanos and Superman Red/Blue among them.
 - **Not the body:** a suit, armour, a cowl, a shield, a ring or a vehicle is gear (rule 4), a conditional or one-off effect is not standing durability, and "no superhuman durability" is a negation. Cartoons and Muppets keep their own resilience models. NBA players and the three unresearched identities keep the Version 1 reading.
 - **Above the scale.** An extreme body turns 22% of a blow from a body two tiers below it and 11% from one tier below (up to 45%), and such a striker has no good days against it (rule 5). A body that is extreme, or strong above the scale (rule 3), and has Strength 90 also strikes one tier above the scale, so the Hulk, Thor and Superman still hurt each other, and gear counts for nothing against them.
 - **A tough body takes blows like a bigger one.** Documented durability sets a floor under Size where Size feeds health and armour (75 / 85 / 95), so a Dwarf's constitution is not penalised for his height.
@@ -86,7 +87,8 @@ Now the body tier of a researched character follows **documented durability**, r
 
 - **Every strong body is reviewed (2026-12-19).** A researched base character rated Strength 90 and Endurance 85 either documents its durability or carries a reviewed reason why its body is human-range (`noDurability`), so a template stat line never decides it alone. The review graded 51 (Goku, Vegeta, Gohan, Future Trunks, Goku Black, Frieza, Beerus, Jiren, Hit, Saitama, Juggernaut and the ten Celestials extreme; Ichigo, Jinbe, Rogue, Cull Obsidian, White Diamond, Abeloth and both Mewtwos superhuman; the Elf-lords, Elendil, Húrin, Dáin, Landroval, Zangief, Goro, Shrek's Dragon and the Predator hardy) and confirmed 20 as human-range: gear is not the body (Lex Luthor, Darth Vader, Reinhardt, Jax, Toph, M'Baku, the Arbiter), and Achilles (Troy, 2004), Dutch, Éomer, Akuma, Sagat, Shao Kahn, Motaro, Thrall, Gaston, Mufasa, M. Bison, Agent Smith and the Son have no beyond-human toughness on record. Missing wording was added to the records with a source. `tests/fight-rules-body.test.cjs` keeps the list complete.
 
-Counts (2026-12-19): 149 extreme, 243 superhuman and 109 hardy identities; 177 grades set and 30 removed by review.
+
+Counts (2026-12-19): 192 extreme, 287 superhuman and 118 hardy identities, of which 96 forms inherit their base's grade; 177 grades set and 31 removed by review.
 
 ## 7. Delivery: weapon and power skill, not footspeed
 Speed fed striking power three times, so a faster fighter hit harder, and lowering Speed for a limp or an old man's body cost a duellist tens of points. How fast a blow arrives is skill with the weapon or the power: documented proficiency, a reviewed melee signature or a power now sets the same floor (82 / 88 / 94, or the power's own) under the Speed and Reflexes that go into striking power, under the Speed that decides who acts first, and under the Speed that decides whether the blow outpaces its target. Being hit still reads the stored Agility and Reflexes.
@@ -151,6 +153,38 @@ Where the record shows a mind or magic power working on that exact opponent (Lú
 | Sub-Zero | Scorpion | even | 1.1 | 40 to 60% |
 | Batman | Bane | even | 1.15 | 40 to 60% |
 | Superman | Darkseid | even | 1.2 | 35 to 60% |
+
+## 11. Gods and the god-killer (owner ruling, 2026-12-17)
+
+The Valar are gods: their bodies can be wounded (Fingolfin wounded Morgoth seven times) but their spirits cannot die, so a Vala who falls in a fight has been driven from the field, not killed. Each Vala holds divine rank 1, the rank Morgoth already held (`DIVINE_RANK` in `data/brawl-combat.js`): 570 extra health and the rank's shell against unranked blows, with no high-order signature needed. What the Vala does with it follows the texts:
+
+- Manwë and Tulkas strike as hard as Morgoth (x2.3); Ulmo, Varda, Aulë and Oromë, the other Valar who fought the wars against him, strike at x2.0. All six take the rank's second action each round.
+- Námo, Nienna, Vairë, Estë, Irmo, Yavanna, Vána and Nessa are not combatants in the texts. They keep the god's body and health but strike at x0.75 of their own (now non-template) build and take no second action.
+
+Gorr the God Butcher's Necrosword was made to kill gods. Against a god (the deity and Vala archetypes, and the gods of the hand-authored pools: Thor, Loki, Odin, Hela, Heimdall, Sif, Hercules, Zeus, Surtur, Kratos, and the cartoon Hercules and Hades), his blows land at x1.5 and pass the divine body and the rank's shell. Celestials and Knull are not gods for this rule.
+
+Both are Version 2 fight rules: with `?researchPowers=0` neither runs. Measured (300 seeded duels, Damage slot): Omni-Man beats Námo 38% (48% before), Tulkas 0% (3%), Nienna 53%; Gorr beats Námo 71% and Thor 71%, and Omni-Man 42% (unchanged); Morgoth beats Tulkas 65% and Manwë 55%; Odin beats Manwë 39%.
+
+## 12. An extreme body overpowers an ordinary one (owner ruling, 2026-12-17)
+
+Durability already turns aside a weaker body's blows (rule 6); nothing worked the other way, so Omni-Man hit an Elf no harder than anyone else did. Now a bodily blow from a striker two or more body tiers above an ordinary body's guard (a Viltrumite or Kryptonian, strike tier 4, on an Elf or a human, guard tier 2) lands 25% harder per tier (x1.5), and each landed blow has a 10% chance per tier beyond the first to end the fight outright (`finisher: 'overpowered'`): Omni-Man tears through those who fight him.
+
+An ordinary body is a human one ('No Powers Allowed'), documented durability no better than hardy, or, where durability is not recorded, a fighter with no power behind the body. So superhuman durability (Black Panther, Spider-Man, Captain America), an unrecorded body that fights with a power (Goku's ki), cartoons and Muppets are not overpowered, and a one-tier gap (Deathstroke on Cassandra Cain) stays a fight of skill. Version 2 only.
+
+Measured (200 seeded duels, Damage slot, before to after): Omni-Man vs Fëanor 91% to 100%, Invincible vs Legolas 96% to 100%, Doomsday vs Batman 94% to 100%, Superman vs Lex Luthor 91% to 100%; unchanged: Omni-Man vs Black Panther 71%, Superman vs Spider-Man 82%, Superman vs Goku 65%, Hulk vs Captain America 90%, Gorr vs Omni-Man 43%.
+
+## 13. Speed classes (owner ruling, 2026-12-17)
+
+On the 1-99 scale the Flash (Speed 99) and an Elf-lord (88) are both "very fast", and Speed only fed initiative and hit chance, so the Flash beat Fëanor 53% of the time. Speed-debate communities (VS Battles, Death Battle) rate speed on its own scale: a large speed gap decides a fight unless the slower fighter can shrug off every blow. `data/speed-classes.js` lists documented speed classes with a feat and a source: 1 superhuman, 2 supersonic (Sonic, Thor, Wonder Woman, Makkari, Iron Man's armours), 3 light speed (the Speed Force runners, Kryptonians, Viltrumites, the Silver Surfer, Dragon Ball's top fighters). Everyone else is class 0; cartoons keep cartoon physics. A form keeps its base class.
+
+A fighter two or more classes faster than its opponent outpaces it:
+
+- it takes a speed action each round (at the second action's 0.82 damage), used only on an opponent it outpaces;
+- that opponent's aimed blows land 30 points less often (floor 30%); an area or splash blast and an unaimed power (reality, cosmic, magic, psychic, control, time) still land.
+
+Speed is equalized by matching speed (one class apart is no edge), a combat rank (Galactus, Odin), and a beyond-human body (guard tier 3 or more): speed cannot knock out what it cannot hurt (the Flash against the Hulk or a Balrog), and such powerhouses fight at speeds their peers can follow (Doomsday with Superman, Battle Beast with Invincible). Time travel and erasing opponents from history are not modelled: they would make the Speed Force runners win every fight. Version 2 only.
+
+Measured (200 seeded duels, Damage slot, before to after): Wally West vs Fëanor 53% to 98%, vs Black Panther 58% to 100%, vs Captain America 71% to 100%, vs Batman 78% to 100%; Sonic vs Captain America 37% to 81%; Makkari vs Black Widow 59% to 100%. Unchanged: Wally vs Omni-Man 45%, vs Superman 40%, vs Thor 46%, vs the Hulk 43%, vs Durin's Bane 37%, vs Galactus 0%; Barry Allen vs Reverse-Flash 52%; Thor vs Iron Man 56%; Superman vs Wonder Woman 35%.
 
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).

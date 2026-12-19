@@ -741,7 +741,8 @@
   "games:Shao Kahn": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (armoured; regularly beaten by mortal fighters).",
   "games:Motaro": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (projectile reflection is a technique, not toughness).",
   "starwars:Darth Vader": "Reviewed 2026-12-19: the cybernetic suit is armour (rule 4); the body inside is badly injured, not tough.",
-  "starwars:The Son": "Reviewed 2026-12-19: his immortality held only on Mortis while the Father lived; a one-off condition, not the body."
+  "starwars:The Son": "Reviewed 2026-12-19: his immortality held only on Mortis while the Father lived; a one-off condition, not the body.",
+  "toons:Shrek|Human Shrek": "A human body: the potion turned Shrek into a man for the day, so the ogre's hide does not carry over to this form."
  },
  "evasion": {
   "mcu:Daredevil": {

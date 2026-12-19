@@ -93,8 +93,10 @@
     const bc = combat();
     const ability = bc && typeof bc.signatureOf === 'function' ? bc.signatureOf(c) : null;
     let tier = 'normal';
-    if (ability) {
-      const intrinsic = typeof bc.intrinsicPowerOf === 'function' && bc.intrinsicPowerOf(c, ability);
+    // A divine rank needs no signature (the Valar, owner ruling 2026-12-17), so it is read first.
+    const intrinsic = bc && typeof bc.intrinsicPowerOf === 'function' && bc.intrinsicPowerOf(c, ability);
+    if (intrinsic) tier = 'god';
+    else if (ability) {
       const apex = typeof bc.apexRankOf === 'function' ? bc.apexRankOf(c, ability) : 0;
       const t = Number(ability.tier) || 0;
       tier = intrinsic || apex === 2 || t >= 4 ? 'god' : t >= 3 ? 'super' : t >= 1 ? 'powered' : 'normal';
