@@ -156,3 +156,37 @@ test('support: a reviewed healer on the bench tends the wounded; size is mass, n
   assert.ok(r.wiltOn < r.wiltOff - 4 && r.conanOn >= r.conanOff, 'a 7-footer\'s Size counts in part toward taking blows: ' + r.wiltOn + ' / ' + r.wiltOff);
   assert.ok(TRANSFER.combatTransfer({ pool: 'nba', n: 'Wilt Chamberlain' }).toughness < 1 && TRANSFER.combatTransfer({ pool: 'actionmovies', n: 'Conan' }).toughness === 1);
 });
+
+test('a form keeps its base\'s body unless its own record or a review says otherwise (2026-12-19)', () => {
+  const row = (id) => DATA.combat.find((r) => r[0] === id);
+  // Green Scar Hulk's record documents no durability, so he takes the Hulk's extreme grade, marked inherited.
+  assert.deepEqual(row('mcu:Hulk|Green Scar Hulk')[7].slice(0, 2), row('mcu:Hulk')[7].slice(0, 2));
+  assert.equal(row('mcu:Hulk|Green Scar Hulk')[7][3], 'inherited');
+  assert.equal(RM.researchCombatOf(cand('mcu:Hulk|Green Scar Hulk')).durability.grade, 'extreme');
+  assert.equal(RM.researchCombatOf(cand('mcu:Hulk|Green Scar Hulk')).durability.inherited, true);
+  // A form's own reading wins: Titan Hulk stays superhuman, Immortal Hulk keeps his own extreme wording.
+  assert.equal(row('mcu:Hulk|Titan Hulk')[7][0], 'superhuman');
+  assert.equal(row('mcu:Hulk|Titan Hulk')[7][3], undefined);
+  assert.equal(row('mcu:Hulk|Immortal Hulk')[7][1], 'Indestructible skeletal structure');
+  // A reviewed noDurability on the form stops it: Human Shrek is a man for the day.
+  assert.ok(BODIES.noDurability['toons:Shrek|Human Shrek']);
+  assert.ok(!(row('toons:Shrek|Human Shrek') || [])[7]);
+  // Every inherited grade matches a base that has one, and the form is not marked removed.
+  for (const r of DATA.combat.filter((x) => x[7] && x[7][3] === 'inherited')) {
+    const base = row(r[0].slice(0, r[0].indexOf('|')));
+    assert.ok(base && base[7] && base[7][0] === r[7][0] && base[7][1] === r[7][1], r[0] + ' matches its base');
+    assert.ok(!BODIES.noDurability[r[0]], r[0] + ' is not removed by review');
+  }
+  // In the fight: the form now strikes and guards like the Hulk it grows out of.
+  const out = JSON.parse(loadApp().run(`JSON.stringify((() => {
+    const hulk = getCands('mcu').find((c) => c.n === 'Hulk');
+    const scar = variantRoster({ sport: 'brawl', roster: { d1: hulk }, surge: [{ id: hulk.id, name: 'Green Scar Hulk' }] }).d1;
+    const T = (c) => teamScore('brawl', { d1: c });
+    const g = decisiveGame('brawl', T(scar), T(hulk), 0, rngFrom('scar'));
+    let w = 0; for (let s = 0; s < 200; s++) if (decisiveGame('brawl', T(scar), T(hulk), 0, rngFrom('scar|' + s)).winner === 0) w++;
+    return { guard: g.combat.sides[0].fighters[0].guardTier, durability: g.combat.sides[0].fighters[0].durability, share: w / 200 };
+  })())`));
+  assert.equal(out.durability, 'extreme');
+  assert.equal(out.guard, 4);
+  assert.ok(out.share > 0.3, 'Green Scar Hulk is no longer a pushover for the Hulk: ' + out.share);
+});

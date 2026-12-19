@@ -121,6 +121,21 @@ function buildCombat() {
     if (dur || eva) row.push(dur, eva);
     byId.set(r.id, row);
   }
+  /* A form is the same body as its base character (2026-12-19, owner request): a form whose own record
+     documents no durability takes its base's grade and wording, marked inherited. A form's own reading,
+     or a noDurability entry for the form, still wins. Before this, Green Scar Hulk fought with a
+     near-human body while the Hulk he grows out of is extreme. */
+  for (const id of seenBodies) {
+    const bar = id.indexOf('|');
+    if (bar < 0 || bodies.noDurability[id]) continue;
+    const own = byId.get(id);
+    if (own && own[7]) continue;
+    const base = byId.get(id.slice(0, bar));
+    if (!base || !base[7]) continue;
+    const dur = [base[7][0], base[7][1], base[7][2] ? 1 : 0, 'inherited'];
+    if (own) { while (own.length < 9) own.push(null); own[7] = dur; }
+    else byId.set(id, [id, [], [], null, null, base[5] || '', null, dur, null]);
+  }
   for (const k of ['durability', 'noDurability', 'evasion', 'noEvasion']) for (const id of Object.keys(bodies[k])) if (!seenBodies.has(id)) throw new Error(id + ': bodies.json ' + k + ' entry for an identity with no usable record');
   for (const id of Object.keys(reviewed)) if (!byId.has(id)) throw new Error(id + ': reviewed proficiency for an identity with no usable record');
   const rows = [...byId.values()].sort((a, b) => a[0].localeCompare(b[0]));
@@ -336,7 +351,8 @@ function render({ rows, combat = [], counters = [], reviewedPools = [], recorded
     '  ];',
     '  /* Combat extras, one row per identity: [identity, guards, weaknesses, [shield kind, wording] | null,',
     '     [proficiency level, technique, 1 if reviewed] | null, source, [armour grade, wording] | null,',
-    '     [durability grade, wording, 1 if reviewed] | null, [anticipation wording, 1 if reviewed] | null]. */',
+    '     [durability grade, wording, 1 if reviewed, "inherited" when a form takes its base\'s] | null,',
+    '     [anticipation wording, 1 if reviewed] | null]. */',
     '  const COMBAT = [',
     ...combat.map((r) => '    ' + JSON.stringify(r) + ','),
     '  ];',
