@@ -156,3 +156,37 @@ test('support: a reviewed healer on the bench tends the wounded; size is mass, n
   assert.ok(r.wiltOn < r.wiltOff - 4 && r.conanOn >= r.conanOff, 'a 7-footer\'s Size counts in part toward taking blows: ' + r.wiltOn + ' / ' + r.wiltOff);
   assert.ok(TRANSFER.combatTransfer({ pool: 'nba', n: 'Wilt Chamberlain' }).toughness < 1 && TRANSFER.combatTransfer({ pool: 'actionmovies', n: 'Conan' }).toughness === 1);
 });
+
+test('every strong researched body has a reviewed durability reading (2026-12-19)', () => {
+  // A researched base character rated Strength 90+ and Endurance 85+ must either document its durability or
+  // carry a reviewed noDurability reason, so a template stat line never silently caps a strong body at tier 2
+  // (or silently lets an ordinary one reach tier 3). Cartoons and Muppets keep their own resilience models.
+  const gaps = JSON.parse(loadApp().run(`JSON.stringify((() => {
+    const R = DA_RESEARCH_MOVES, i = CAMPAIGN_ATTR_INDEX, out = [];
+    for (const pool of Object.keys(POOLS)) {
+      if (pool === 'mashup' || pool === 'nba') continue;
+      for (const c of getCands(pool)) {
+        if (!R.researchRecordedOf(c) || c.a[i.str] < 90 || c.a[i.end] < 85) continue;
+        if ((typeof toonForceOf === 'function' && toonForceOf(c)) || (typeof muppetForceOf === 'function' && muppetForceOf(c))) continue;
+        const r = R.researchCombatOf(c);
+        if (!(r && r.durability)) out.push(pool + ':' + c.n);
+      }
+    }
+    return out;
+  })())`));
+  const unreviewed = gaps.filter((id) => !BODIES.noDurability[id]);
+  assert.deepEqual(unreviewed, [], 'strong bodies with no reviewed reading');
+  const grade = (id) => (RM.researchCombatOf(cand(id)) || {}).durability?.grade || null;
+  assert.equal(grade('anime:Goku'), 'extreme');
+  assert.equal(grade('anime:Saitama'), 'extreme');
+  assert.equal(grade('mcu:Juggernaut'), 'extreme');
+  assert.equal(grade('mcu:Arishem the Judge'), 'extreme');
+  assert.equal(grade('mcu:Rogue'), 'superhuman');
+  assert.equal(grade('games:Mewtwo'), 'superhuman');
+  assert.equal(grade('pokemon:Mewtwo'), 'superhuman');
+  assert.equal(grade('actionmovies:Jungle Hunter Predator'), 'hardy');
+  assert.equal(grade('lotr:Elrond'), 'hardy');
+  // Gear is not the body: Lex Luthor's warsuit and Darth Vader's suit stay armour.
+  assert.equal(grade('dc:Lex Luthor'), null);
+  assert.equal(grade('starwars:Darth Vader'), null);
+});

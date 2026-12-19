@@ -316,7 +316,8 @@
       "defense": {
         "mechanisms": [
           "Active camouflage cloak",
-          "Energy shield/armor"
+          "Energy shield/armor",
+          "Dense Yautja bone and muscle: survives gunshot wounds with little or no treatment"
         ]
       },
       "weaknesses": [
@@ -342,6 +343,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Predator_(1987_film)",
           "supports": "Jungle Hunter Predator's weaponry, cloaking, and combat feats in the 1987 film."
+        },
+        {
+          "url": "https://avp.fandom.com/wiki/Yautja_(Predator)",
+          "supports": "Yautja bone and muscle are denser than a human's, making them highly resilient to physical damage; they survive gunshot wounds with minimal or no medical attention."
         }
       ],
       "feats": [
