@@ -149,8 +149,28 @@
     'dc:Death of the Endless': [1,570,2.3],
     'lotr:Morgoth (Melkor)': [1,570,2.3]
   });
+  // The Valar are gods by nature, not by a kit (owner ruling 2026-12-17): each one holds Morgoth's rank 1, so its
+  // body is very hard to put down and "fell" means the body is driven from the field (their spirits cannot die).
+  // The rank does not need a high-order signature: Tulkas wrestles and Oromë hunts. The multiplier is what the
+  // Vala does with it: Manwë and Tulkas (who wrestled Melkor down) strike as hard as Morgoth, the other Aratar who
+  // fought the wars against him a little less, and the Valar of mourning, dreams, weaving, healing, growth and
+  // dance keep the body but strike below it and take no second action (they are not combatants in the texts).
+  // A Vala who never fights keeps the god's body but takes no second action and strikes below its own build.
+  const NON_COMBATANT=.75;
+  const DIVINE_RANK=Object.freeze({
+    'lotr:Manwë':[1,570,2.3],'lotr:Tulkas':[1,570,2.3],
+    'lotr:Ulmo':[1,570,2.0],'lotr:Varda (Elbereth)':[1,570,2.0],'lotr:Aulë':[1,570,2.0],'lotr:Oromë':[1,570,2.0],
+    'lotr:Námo (Mandos)':[1,570,NON_COMBATANT,false],'lotr:Nienna':[1,570,NON_COMBATANT,false],
+    'lotr:Vairë':[1,570,NON_COMBATANT,false],'lotr:Estë':[1,570,NON_COMBATANT,false],
+    'lotr:Irmo (Lórien)':[1,570,NON_COMBATANT,false],'lotr:Yavanna':[1,570,NON_COMBATANT,false],
+    'lotr:Vána':[1,570,NON_COMBATANT,false],'lotr:Nessa':[1,570,NON_COMBATANT,false]
+  });
   function intrinsicPowerOf(c,ability){
-    if(!c||c.variantBase||c.variantAbilities||!highOrderPower(ability))return null;
+    if(!c||c.variantBase||c.variantAbilities)return null;
+    // Version 2 fight rule (research switch on), so Version 1's engine is unchanged.
+    const divine=fightRulesOn()?DIVINE_RANK[String(c.pool)+':'+String(c.n)]:null;
+    if(divine)return {rank:divine[0],hp:divine[1],multiplier:divine[2],...(divine[3]===false?{combatant:false}:{})};
+    if(!highOrderPower(ability))return null;
     const rec=INTRINSIC_POWER[String(c.pool)+':'+String(c.n)];
     return rec&&ability.tier>=rec[0]+3?{rank:rec[0],hp:rec[1],multiplier:rec[2]}:null;
   }
@@ -217,8 +237,17 @@
     'lotr:Tulkas':{shortRange:true},
     'dc:Wonder Woman':{intercept:true},
     'dc:Hellbat Armor Batman':{intercept:true},
-    'mcu:Abomination':{shortRange:true}
+    'mcu:Abomination':{shortRange:true},
+    // The All-Black Necrosword was forged to kill gods (Thor: God of Thunder #2-11, Thor: Love and Thunder).
+    'mcu:Gorr the God Butcher':{godKiller:true}
   });
+  // Gods for the god-killer (owner ruling 2026-12-17): the deity and Valar archetypes, and the gods of the
+  // hand-authored pools, which carry no archetype. Celestials and Knull are not on it: Gorr killed gods, not them.
+  const DIVINE_ARCHETYPES=new Set(['deity','vala']);
+  const DIVINE_IDS=new Set(['mcu:Thor','mcu:Loki','mcu:Odin','mcu:Hela','mcu:Heimdall','mcu:Sif','mcu:Hercules',
+    'mcu:Zeus','mcu:Surtur','toons:Hercules','toons:Hades','games:Kratos']);
+  const isDivine=c=>!!c&&(DIVINE_ARCHETYPES.has(c.archetype)||DIVINE_IDS.has(String(c.pool)+':'+String(c.variantBase||c.n)));
+  const GOD_KILLER_EDGE=1.5;
   const tacticsFor=c=>TACTICS[String(c.pool)+':'+String(c.n)]||{};
   // Exact selected form + active move. Magnitudes are arena tuning values.
   const MOVE_EFFECTS=new Map([
@@ -1689,7 +1718,7 @@
     const intrinsic=intrinsicPowerOf(c,ability);
     const intrinsicRank=intrinsic?.rank||0;
     const intrinsicHp=intrinsic?.hp||0;
-    const combatMultiplier=Math.max(intrinsic?.multiplier||1,apexRank===2?2.7:apexRank?2.3:1);
+    const combatMultiplier=intrinsic?.combatant===false&&!apexRank?intrinsic.multiplier:Math.max(intrinsic?.multiplier||1,apexRank===2?2.7:apexRank?2.3:1);
     // High-order magic/reality/cosmic entities bring limited protective power
     // even when their human/child physical stats are unexceptional. This is a
     // depleted gameplay ward, not an assertion of literal invulnerability.
@@ -1732,7 +1761,7 @@
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
       women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
-      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
@@ -1773,6 +1802,8 @@
   const FORM_SPREAD=.6,FORM_FADE=.6;
   // Fight rule 6: what an extreme body turns of a lesser body's blow, beyond the ordinary step per tier.
   const GAP_EXTREME=0,GAP_CAP_EXTREME=.45;
+  // Fight rule 12: per body tier of overmatch, extra force on a bodily blow and the chance a landed blow ends it.
+  const OVERPOWER_STEP=.25,OVERPOWER_FINISH=.10;
   // Fight rule 13: a speedster two or more speed classes faster than its opponent gets a speed action each round
   // against that opponent, and that opponent's aimed blows land far less often. A combat rank or an unaimed or
   // area power equalizes (VS-debate "speed equalization"); durability is handled by the damage rules as before.
@@ -1929,7 +1960,7 @@
       const overrides=formation?formationOverrides(fighters,round):null;
       // The second enhanced/intrinsic-power action follows the normal initiative pass,
       // preserving an opportunity for enemies to respond or counterattack.
-      const actions=ordered.concat(ordered.filter(x=>combatRank(x.f))
+      const actions=ordered.concat(ordered.filter(x=>combatRank(x.f)&&x.f.combatant!==false)
         .map(x=>({...x,action:1})))
         .concat(ordered.filter(x=>x.f.speedClass>=SPEED_GAP).map(x=>({...x,action:1,speed:true})));
       roundActions=actions;
@@ -2109,6 +2140,17 @@
             const chance=overcomeChance(f,target,p,!!duel?.proven);
             if(chance>0&&rng()<chance)finisher=p.overcome;
           }
+          // Fight rule 12 (owner ruling 2026-12-17): an extreme body overpowers an ordinary one. A bodily blow from a
+          // striker two or more body tiers above an ordinary body's guard (a Viltrumite or Kryptonian on an Elf
+          // or a human) can end the fight outright, as Omni-Man tears through those who fight him.
+          // Only an ordinary body: a human one, documented durability no better than hardy, or, where durability is not
+          // recorded, a fighter with no power behind the body. Superhuman durability (Black Panther, Spider-Man) and an
+          // unrecorded body that fights with a power (Goku's ki) are not overpowered.
+          const ordinaryTarget=!target.toon&&!target.muppet&&(target.ordinaryBody||
+            (target.durability?target.durability.rank<=1:!target.powerStrike));
+          // Two tiers or more only: an enhanced body against a trained human (Deathstroke on Cassandra Cain) is skill's fight.
+          const overpowerGap=f.rulesOn&&bodily&&!redirected&&!f.toon&&ordinaryTarget&&strikerTier-tGuard>=2?strikerTier-tGuard:0;
+          if(!secondary&&!finisher&&overpowerGap&&rng()<OVERPOWER_FINISH*(overpowerGap-1))finisher='overpowered';
           if(!secondary&&!redirected&&!finisher&&action===0&&f.counters.length&&(round-1)%3===0){
             const counter=f.counters.find(x=>x.targets.includes(target.researchId)&&!(x.kind==='break'&&target.broken));
             if(counter&&rng()<counter.chance){
@@ -2136,6 +2178,11 @@
           const domain=alternate&&effect==='trample'?'melee':signature?p.domain:psychicBase?'psychic':'physical';
           const interaction=powerInteraction(f,target,signature);
           raw=Math.round(raw*interaction.counterMultiplier*interaction.peerScale*interaction.hpScale);
+          // A god-killer's blade wounds a god as it wounds anyone else: past the divine body and the rank's shell.
+          const godSlaying=f.rulesOn&&!!f.tactics.godKiller&&target.divine;
+          if(godSlaying)raw=Math.round(raw*GOD_KILLER_EDGE);
+          // Rule 12: what a tougher body turns aside (the gap below), a stronger body drives through.
+          if(overpowerGap>0)raw=Math.round(raw*(1+OVERPOWER_STEP*overpowerGap));
           if(effect==='channelled'&&!target.guard.includes(domain))raw=Math.round(raw*1.04);
           if(effect==='impact'&&target.tank)raw=Math.round(raw*1.08);
           if(carry!==null)raw=Math.min(raw,carry);
@@ -2151,7 +2198,7 @@
           // Signature reality/cosmic/magic attacks bypass the *physical* gap;
           // their own specific domain guards still apply above.
           const physicalAttack=(!signature&&!psychicBase)||['melee','toxin','tech','physical'].includes(domain);
-          if(physicalAttack){
+          if(physicalAttack&&!godSlaying){
             block+=raw*Math.max(target.armorPhysicalGuard,target.wornArmor*gearScale);
             // A reviewed melee signature strikes above its owner's stored body. Skill works around a
             // tougher human-range body, not an extreme one.
@@ -2162,7 +2209,7 @@
             const bypass=f.toon?.dimensions?clamp((Number(f.toon.dimensions.body)||0)/99,0,1):0;
             block+=raw*Math.min(tGuard>3?GAP_CAP_EXTREME:.32,.11*gap+(tGuard>3&&gap>0?GAP_EXTREME:0))*(1-bypass);
           }
-          if(combatRank(target)&&!combatRank(f)&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
+          if(combatRank(target)&&!combatRank(f)&&!godSlaying&&!interaction.peerSignature&&!unrankedHighOrderPeer(target,f)){
             // Standard weapons and punches struggle against empowered forms,
             // but high-order documented abilities remain meaningful counters.
             const threat=Math.max(p?.tier||0,f.physicalTier===3?3:0);
