@@ -221,7 +221,8 @@
           "Elven plate and chain mail",
           "Agile evasive maneuvers",
           "Royal guards",
-          "Not established by the cited source"
+          "Not established by the cited source",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -257,6 +258,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Thranduil",
           "supports": "Role as Elvenking of Mirkwood, weapons, participation in major battles"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [

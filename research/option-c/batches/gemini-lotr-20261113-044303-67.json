@@ -217,7 +217,8 @@
         "mechanisms": [
           "Enclosed mountain redoubt of Gondolin",
           "Royal plate armor and guards",
-          "Gondolin's secrecy"
+          "Gondolin's secrecy",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -260,6 +261,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/H%C3%BArin",
           "supports": "Húrin held the stand that let Turgon escape."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [

@@ -505,6 +505,210 @@
   "invincible:Mauler Twins": {
    "grade": "superhuman",
    "mechanism": "Tough, enlarged bodies"
+  },
+  "lotr:Elrond": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Galadriel": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Thranduil": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Círdan the Shipwright": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Celebrimbor": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Fingolfin": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Finwë": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Finarfin": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Finrod Felagund": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Turgon": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Ecthelion of the Fountain": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Eärendil": {
+   "grade": "hardy",
+   "mechanism": "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
+  },
+  "lotr:Thingol": {
+   "grade": "hardy",
+   "mechanism": "Innate high elven resilience"
+  },
+  "lotr:Fëanor": {
+   "grade": "hardy",
+   "mechanism": "High spiritual fire and endurance"
+  },
+  "lotr:Elendil": {
+   "grade": "hardy",
+   "mechanism": "great physical stature and endurance"
+  },
+  "lotr:Húrin Thalion": {
+   "grade": "hardy",
+   "mechanism": "Unbreakable morale and divine resilience"
+  },
+  "lotr:Dáin II Ironfoot": {
+   "grade": "hardy",
+   "mechanism": "Exceptional dwarven physical toughness and stamina"
+  },
+  "lotr:Landroval": {
+   "grade": "hardy",
+   "mechanism": "Avian agility and thick plumage/hide"
+  },
+  "actionmovies:Jungle Hunter Predator": {
+   "grade": "hardy",
+   "mechanism": "Dense Yautja bone and muscle: survives gunshot wounds with little or no treatment"
+  },
+  "anime:Goku": {
+   "grade": "extreme",
+   "mechanism": "Saiyan durability that grows after every near-death recovery (zenkai)"
+  },
+  "anime:Vegeta": {
+   "grade": "extreme",
+   "mechanism": "Saiyan durability and zenkai recovery"
+  },
+  "anime:Gohan": {
+   "grade": "extreme",
+   "mechanism": "Half-Saiyan durability"
+  },
+  "anime:Future Trunks": {
+   "grade": "extreme",
+   "mechanism": "Half-Saiyan durability"
+  },
+  "anime:Goku Black": {
+   "grade": "extreme",
+   "mechanism": "Saiyan zenkai growth from every fight"
+  },
+  "anime:Frieza": {
+   "grade": "extreme",
+   "mechanism": "Durability that survived the explosion of Namek"
+  },
+  "anime:Beerus": {
+   "grade": "extreme",
+   "mechanism": "God-level durability"
+  },
+  "anime:Jiren": {
+   "grade": "extreme",
+   "mechanism": "Near-impenetrable body"
+  },
+  "anime:Saitama": {
+   "grade": "extreme",
+   "mechanism": "Takes Boros's planet-destroying Collapsing Star Roaring Cannon without harm"
+  },
+  "anime:Hit": {
+   "grade": "extreme",
+   "mechanism": "Took full-power blows from Super Saiyan Blue Goku and from Jiren in the Tournament of Power and kept fighting"
+  },
+  "anime:Ichigo Kurosaki": {
+   "grade": "superhuman",
+   "mechanism": "Hollow mask boosts durability"
+  },
+  "anime:Jinbe": {
+   "grade": "superhuman",
+   "mechanism": "Fish-Man durability"
+  },
+  "mcu:Arishem the Judge": {
+   "grade": "extreme",
+   "mechanism": "Each Fourth Host Celestial withstood a full attack by the combined Eternals and Asgardians"
+  },
+  "mcu:Eson the Searcher": {
+   "grade": "extreme",
+   "mechanism": "Each Fourth Host Celestial withstood a full attack by the combined Eternals and Asgardians"
+  },
+  "mcu:Tiamut the Dreaming Celestial": {
+   "grade": "extreme",
+   "mechanism": "Planet-sized body"
+  },
+  "mcu:Exitar the Exterminator": {
+   "grade": "extreme",
+   "mechanism": "Nearly invulnerable: Thor's full-strength hammer blow only punched a small hole in his armor"
+  },
+  "mcu:Ziran the Tester": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Jemiah the Analyzer": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Gammenon the Gatherer": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Hargen the Measurer": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Oneg the Prober": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Tefral the Surveyor": {
+   "grade": "extreme",
+   "mechanism": "Withstood the combined Eternals and Asgardians as part of the Fourth Host"
+  },
+  "mcu:Juggernaut": {
+   "grade": "extreme",
+   "mechanism": "Mystical force field adds invulnerability to physical attacks"
+  },
+  "mcu:Rogue": {
+   "grade": "superhuman",
+   "mechanism": "Absorbed Ms. Marvel durability"
+  },
+  "mcu:Cull Obsidian": {
+   "grade": "superhuman",
+   "mechanism": "Super-dense, unbreakable skin (comics)"
+  },
+  "toons:White Diamond": {
+   "grade": "superhuman",
+   "mechanism": "Huge durable light-body"
+  },
+  "toons:Dragon (Shrek)": {
+   "grade": "hardy",
+   "mechanism": "Huge scaled body"
+  },
+  "games:Zangief": {
+   "grade": "hardy",
+   "mechanism": "Heavy frame and endurance"
+  },
+  "games:Goro": {
+   "grade": "hardy",
+   "mechanism": "Massive Shokan body and four arms"
+  },
+  "starwars:Abeloth": {
+   "grade": "superhuman",
+   "mechanism": "Reforms after being cut or crushed"
+  },
+  "games:Mewtwo": {
+   "grade": "superhuman",
+   "mechanism": "Recover"
+  },
+  "pokemon:Mewtwo": {
+   "grade": "superhuman",
+   "mechanism": "Recover: heals half its health mid-battle (level-up move since Red and Blue)"
   }
  },
  "noDurability": {
@@ -518,6 +722,26 @@
   "toons:Anna": "A human body; the wording does not describe beyond-human durability.",
   "toons:Fred Flintstone": "A human body; the wording does not describe beyond-human durability.",
   "toons:Marge Simpson": "Household slapstick is not combat durability (combat audit 2026-11-27).",
+  "dc:Lex Luthor": "Reviewed 2026-12-19: a human body; the warsuit is armour (rule 4), not the body.",
+  "lotr:Éomer": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (a Man of Rohan).",
+  "actionmovies:Achilles": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (Troy, 2004: no invulnerability; killed by arrows).",
+  "actionmovies:Dutch Schaefer": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness.",
+  "actionmovies:Agent Smith": "Reviewed 2026-12-19: a program's body inside the Matrix; like Neo's, its toughness there is conditional, not a standing body.",
+  "mcu:M'Baku": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (peak human; the Jabari armour is gear).",
+  "toons:Gaston": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness.",
+  "toons:Toph Beifong": "Reviewed 2026-12-19: a human body; rock and metal plating is earthbending armour, not the body.",
+  "toons:Mufasa": "Reviewed 2026-12-19: a lion's body; the record itself gives the biological limits of a large mammal.",
+  "games:Arbiter": "Reviewed 2026-12-19: Sangheili energy shields and harness are gear; the record documents no body toughness.",
+  "games:M. Bison": "Reviewed 2026-12-19: Psycho Power barrier is a shield and clone transfer is a one-off; the body is human-range.",
+  "games:Reinhardt": "Reviewed 2026-12-19: a human body; Barrier Field and Crusader armour are gear.",
+  "games:Thrall": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (an orc; plate armour and elemental shields are gear).",
+  "games:Akuma": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (the record notes very low stamina in the games).",
+  "games:Sagat": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness.",
+  "games:Jax": "Reviewed 2026-12-19: a human body; the bionic arms are armour-like gear.",
+  "games:Shao Kahn": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (armoured; regularly beaten by mortal fighters).",
+  "games:Motaro": "Reviewed 2026-12-19: a human-range body; the record documents no beyond-human toughness (projectile reflection is a technique, not toughness).",
+  "starwars:Darth Vader": "Reviewed 2026-12-19: the cybernetic suit is armour (rule 4); the body inside is badly injured, not tough.",
+  "starwars:The Son": "Reviewed 2026-12-19: his immortality held only on Mortis while the Father lived; a one-off condition, not the body.",
   "toons:Shrek|Human Shrek": "A human body: the potion turned Shrek into a man for the day, so the ogre's hide does not carry over to this form."
  },
  "evasion": {

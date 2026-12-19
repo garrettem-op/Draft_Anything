@@ -451,7 +451,8 @@
           "Reflect",
           "Light Screen",
           "Psychic barriers",
-          "Telekinetic deflection"
+          "Telekinetic deflection",
+          "Recover: heals half its health mid-battle (level-up move since Red and Blue)"
         ]
       },
       "weaknesses": [
@@ -501,6 +502,10 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/Psystrike_(move)",
           "supports": "Psystrike is Mewtwo's signature special Psychic move that deals damage based on the target's Defense."
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/mewtwo/moves/1",
+          "supports": "Generation I learnset: Barrier at level 63 and Recover at level 70 in Red, Blue and Yellow."
         }
       ],
       "campaignTags": [

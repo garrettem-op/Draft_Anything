@@ -246,7 +246,8 @@
           "Silver mail armor",
           "Impenetrable elven helm adorned with crystals",
           "Great shield",
-          "Not established by the cited source"
+          "Not established by the cited source",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -284,6 +285,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Fingolfin",
           "supports": "Fingolfin's lineage as High King of the Noldor, his sword Ringil, and his duel with Morgoth at the gates of Angband."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [
@@ -357,7 +362,8 @@
         "mechanisms": [
           "Elven armor and shield",
           "Immense mental discipline and psychic resistance",
-          "Not established by the cited source"
+          "Not established by the cited source",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -403,6 +409,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/L%C3%BAthien",
           "supports": "Found dead beside Beren on Sauron's Isle and buried there by Lúthien."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [
@@ -477,7 +487,8 @@
       "defense": {
         "mechanisms": [
           "Royal armor of the Noldor",
-          "Not established by the cited source"
+          "Not established by the cited source",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -512,6 +523,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Finw%C3%AB",
           "supports": "Finwë's role as first High King of the Noldor and his slaying by Morgoth at Formenos."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [
@@ -705,7 +720,8 @@
         "mechanisms": [
           "Nenya (Ring of Adamant), preserving and shielding Lórien",
           "Impenetrable mental barriers and psychic projection",
-          "Nenya preserves and protects Lothlórien"
+          "Nenya preserves and protects Lothlórien",
+          "Elven body: recovers from wounds that would be fatal to a Man, but can be killed in battle"
         ]
       },
       "weaknesses": [
@@ -751,6 +767,10 @@
         {
           "url": "https://en.wikipedia.org/wiki/Rings_of_Power",
           "supports": "Nenya protected and preserved Lothlórien; she rejected the One Ring."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elves_in_Middle-earth",
+          "supports": "Elves do not die of disease or old age and can recover from wounds which would be fatal to a Man, but can be killed in battle."
         }
       ],
       "feats": [
