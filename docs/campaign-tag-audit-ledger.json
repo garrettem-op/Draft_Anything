@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 316,
-    "abilityGranted": 1720,
-    "abilityMissing": 15752,
+    "abilityGranted": 1721,
+    "abilityMissing": 15751,
     "traitGranted": 862,
     "traitRejected": 13,
     "traitUnreviewed": 4949,
@@ -38537,13 +38537,13 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic"
+            "psychic",
+            "ice"
           ],
           "notGranted": [
             "magic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
             "stealth",

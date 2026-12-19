@@ -54,7 +54,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-17: the Invincible pool added (31 characters; grants in CHARACTER_ABILITY_RECORDS_INVINCIBLE).
 // Moved 2026-12-17: Anime batch 2A added (twelve Dragon Ball characters; CHARACTER_ABILITY_RECORDS_ANIME_2A).
 // Moved 2026-12-17: Star Wars 16-tag catch-up added 23 sourced grants found by its review (CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS).
-const PINNED_INDEX_DIGEST = '787ef7cf900383bd4944509e26bec39c21a5160a4a7718ddbdd91d9fd1530fff';
+// Moved 2026-12-19: editing hub set-mxuxdeh9, owner ruling: Superboy (Conner Kent) ice breath (ice grant).
+const PINNED_INDEX_DIGEST = '8dfe0692eaa2d1630640df24abc3c2105e906a0a19f4cbdb29db8854758a5820';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

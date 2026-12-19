@@ -1550,6 +1550,7 @@ const CHARACTER_ABILITY_RECORDS_NEW_POOLS = {
   "dc:Superboy (Conner Kent)": [
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies unaided as a Kryptonian hybrid clone.", "source": "https://en.wikipedia.org/wiki/Superboy_(Kon-El)", "continuity": "DC mainline comics", "audit": "2026-11-r2"},
     {"tag": "psychic", "tags": ["telekinesis"], "kind": "telekinesis", "feat": "Tactile telekinesis: moves and breaks objects he touches by force of mind; debuted in Reign of the Supermen (1993).", "source": "https://en.wikipedia.org/wiki/Superboy_(Kon-El)", "continuity": "DC mainline comics", "limitation": "Requires contact", "audit": "2026-11-r2"},
+    {"tag": "ice", "tags": ["ice-control"], "kind": "ice-control", "feat": "Ice (arctic) breath, the same freezing super-breath as Superman. It depends on the Superboy version; Conner Kent has it.", "source": "https://en.wikipedia.org/wiki/Conner_Kent", "continuity": "DC mainline comics", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, editing hub set-mxuxdeh9, 2026-12-19): Arctic / Ice Breath.", "audit": "2026-12-19"},
   ],
   "dc:Jon Kent": [
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "Flies unaided as Superman's half-Kryptonian son.", "source": "https://en.wikipedia.org/wiki/Jon_Kent_(character)", "continuity": "DC mainline comics", "audit": "2026-11-r2"},
@@ -9084,7 +9085,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Deadshot": [],
     "Peacemaker": [],
     "Amanda Waller": [],
-    "Superboy (Conner Kent)": ["flight", "natural-flight", "psychic", "telekinesis"],
+    "Superboy (Conner Kent)": ["flight", "natural-flight", "psychic", "telekinesis", "ice", "ice-control"],
     "Jon Kent": ["flight", "natural-flight"],
     "Krypto": ["flight", "natural-flight"],
     "Lobo": ["healing", "self-regeneration"],
