@@ -1,10 +1,10 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "787ef7cf900383bd4944509e26bec39c21a5160a4a7718ddbdd91d9fd1530fff",
- "grants": 1720,
+ "indexDigest": "8dfe0692eaa2d1630640df24abc3c2105e906a0a19f4cbdb29db8854758a5820",
+ "grants": 1721,
  "totals": {
-  "owner-ruling": 25,
+  "owner-ruling": 26,
   "corroborated": 10,
   "credible": 1304,
   "needs-review": 126,
@@ -12,7 +12,7 @@
   "unsourced": 255
  },
  "checkedBy": {
-  "owner": 25,
+  "owner": 26,
   "review": 441,
   "automated": 999,
   "none": 255
@@ -75,7 +75,7 @@
    "unsourced": 22
   },
   "dc": {
-   "owner-ruling": 6,
+   "owner-ruling": 7,
    "corroborated": 0,
    "credible": 69,
    "needs-review": 70,
@@ -165,7 +165,7 @@
    "unsourced": 15
   },
   "ice": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
    "credible": 76,
    "needs-review": 5,
@@ -222,7 +222,7 @@
   }
  },
  "communityOnly": {
-  "owner-ruling": 24,
+  "owner-ruling": 25,
   "corroborated": 0,
   "credible": 1018,
   "needs-review": 108,
@@ -231,7 +231,7 @@
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 312,
+  "community\ten.wikipedia.org": 313,
   "community\t*.fandom.com": 715,
   "official\tstarwars.com": 32,
   "official\tmarvel.com": 11,
@@ -18266,6 +18266,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Superboy_(Kon-El)"
+  },
+  {
+   "id": "dc:Superboy (Conner Kent)",
+   "pool": "dc",
+   "character": "Superboy (Conner Kent)",
+   "tag": "ice",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Conner_Kent"
   },
   {
    "id": "dc:Jon Kent",
