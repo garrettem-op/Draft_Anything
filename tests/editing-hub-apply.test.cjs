@@ -102,3 +102,81 @@ test('verify reads the value each op points at from a hub snapshot', () => {
   assert.ok(same(' God  of Thunder', 'God of Thunder'));
   assert.ok(same(0.4, '0.4'));
 });
+
+test('Variant Surge odds: the hub writes owner overrides, and the game uses them', () => {
+  const dir = scratch();
+  const s = { chars: [
+    { k: 'mcu:Silver Surfer', forms: [{ n: 'Silver Surfer Black', pct: 100, lands: 21 }] },
+    { k: 'mcu:Iron Man', forms: ['Bleeding Edge Iron Man', 'Model Prime Iron Man', 'Superior Iron Man', 'Godbuster Iron Man', 'Nanotech Mark L'].map((n) => ({ n, pct: 20 })) },
+  ] };
+  const pick = { 'Bleeding Edge Iron Man': 10, 'Model Prime Iron Man': 10, 'Superior Iron Man': 50, 'Godbuster Iron Man': 20, 'Nanotech Mark L': 10 };
+  const r = run({ id: 'set-t6', ops: [
+    { t: 'odds', k: 'mcu:Silver Surfer', f: 'lands', key: 'Silver Surfer Black', from: 21, to: 45 },
+    { t: 'odds', k: 'mcu:Iron Man', f: 'pick', from: {}, to: pick },
+    { t: 'odds', k: 'mcu:Iron Man', f: 'pick', from: {}, to: { 'Superior Iron Man': 100 } },
+    { t: 'odds', k: 'mcu:Silver Surfer', f: 'lands', key: 'Silver Surfer Black', from: 21, to: 140 },
+  ] }, dir, s);
+  assert.deepEqual(r.applied, [0, 1]);
+  assert.deepEqual(r.manual.map((m) => m.i), [2, 3]);
+  const block = /const VARIANT_ODDS_OVERRIDES=\{\n[\s\S]*?\};\n/.exec(read(dir, 'data/campaign-strategy.js'))[0];
+  const parsed = require('node:vm').runInNewContext(block + 'VARIANT_ODDS_OVERRIDES');
+  assert.deepEqual(JSON.parse(JSON.stringify(parsed)), { 'mcu:Iron Man': { pick }, 'mcu:Silver Surfer': { lands: { 'Silver Surfer Black': 45 } } });
+
+  // The game side: the same overrides, set in a loaded game, change the odds the player sees and rolls.
+  const { loadApp } = require('./helpers/option-c-app-harness.cjs');
+  const app = loadApp();
+  app.sandbox.ov = JSON.parse(JSON.stringify(parsed));
+  const out = app.run(`(()=>{const f=n=>getCands('mashup').find(c=>c.pool==='mcu'&&c.n===n);
+    const before=variantSurgeSuccessChance(f('Silver Surfer'));Object.assign(VARIANT_ODDS_OVERRIDES,ov);
+    const im=variantOdds(f('Iron Man'));const res={before,after:variantSurgeSuccessChance(f('Silver Surfer')),
+      im:Object.fromEntries(im.map(x=>[x.form.name,Math.round(x.percent*10)/10]))};
+    for(const k of Object.keys(ov))delete VARIANT_ODDS_OVERRIDES[k];res.reset=variantSurgeSuccessChance(f('Silver Surfer'));return JSON.stringify(res);})()`);
+  const o = JSON.parse(out);
+  assert.equal(o.after, 45); assert.equal(o.reset, o.before); assert.notEqual(o.before, 45);
+  assert.deepEqual(o.im, pick);
+});
+
+test('terrains: field values and background music', (t) => {
+  const dir = scratch();
+  const r = run({ id: 'set-t7', ops: [
+    { t: 'terrain', k: 'Hoth', f: 'frontage', from: 30, to: 28 },
+    { t: 'terrain', k: 'Dragon\u2019s volcano', f: 'challenges', from: 'dragon,fire,earth', to: ['dragon', 'fire'] },
+    { t: 'terrain', k: 'Hoth', f: 'medium', from: 'land', to: 'air' },
+    { t: 'terrain', k: 'Hoth', f: 'name', from: 'Hoth', to: 'Ice planet' },
+    { t: 'terrain', k: 'Hoth', f: 'medium', from: 'land', to: 'lava' },
+    { t: 'terrain', k: 'Atlantis', f: 'music', from: null, to: { asset: '0123456789abcdef0123456789abcdef' } },
+  ] }, dir, {});
+  assert.deepEqual(r.applied, [0, 1, 2]);
+  assert.deepEqual(r.manual.map((m) => m.i), [3, 4, 5]);
+  assert.match(r.manual[2].why, /read_asset/);
+  const battle = read(dir, 'army-beta/battle.js');
+  assert.match(battle, /\n  \{name:'Hoth', frontage:28, range:0\.85, medium:'air'\},\n/);
+  assert.match(battle, /\{name:'Dragon\\u2019s volcano', frontage:24, range:0\.45, medium:'land', space:'open', challenges:\['dragon','fire'\]\},/);
+  const fields = require('node:vm').runInNewContext(/const fields = (\[[\s\S]*?\n\]);/.exec(battle)[1]);
+  assert.equal(fields.length, 15); assert.equal(fields[0].name, 'Thermopylae');
+
+  if (require('node:child_process').spawnSync('ffmpeg', ['-version']).status !== 0) return t.skip('ffmpeg not installed here; the apply session has it');
+  const music = fs.mkdtempSync(path.join(os.tmpdir(), 'hub-music-')), id = 'fedcba9876543210fedcba9876543210';
+  require('node:child_process').spawnSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'sine=frequency=440:duration=1', '-c:a', 'libopus', path.join(music, id + '.webm')]);
+  const m = run({ id: 'set-t8', ops: [{ t: 'terrain', k: 'Dragon\u2019s volcano', f: 'music', from: null, to: { asset: id } }] }, dir, {}, { musicDir: music });
+  assert.deepEqual(m.manual, []);
+  assert.ok(fs.statSync(path.join(dir, 'assets/music/dragons-volcano.mp3')).size > 1000);
+  const win = {}; require('node:vm').runInNewContext(read(dir, 'data/terrain-music.js'), { window: win }); const map = win.DA_TERRAIN_MUSIC;
+  assert.equal(JSON.stringify(map), JSON.stringify({ 'Dragon\u2019s volcano': 'assets/music/dragons-volcano.mp3' }));
+  const off = run({ id: 'set-t9', ops: [{ t: 'terrain', k: 'Dragon\u2019s volcano', f: 'music', from: 'x', to: null }] }, dir, {});
+  assert.deepEqual(off.manual, []);
+  assert.ok(!fs.existsSync(path.join(dir, 'assets/music/dragons-volcano.mp3')));
+  assert.doesNotMatch(read(dir, 'data/terrain-music.js'), /volcano/);
+});
+
+test('the game ships no terrain music the map does not point at', () => {
+  const map = require('../data/terrain-music.js');
+  const dir = path.join(root, 'assets/music');
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.mp3')) : [];
+  const fields = require('node:vm').runInNewContext(/const fields = (\[[\s\S]*?\n\]);/.exec(read(root, 'army-beta/battle.js'))[1]);
+  for (const [name, rel] of Object.entries(map)) {
+    assert.ok(fields.some((f) => f.name === name), 'music for unknown terrain ' + name);
+    assert.ok(fs.existsSync(path.join(root, rel)), rel);
+  }
+  for (const f of files) assert.ok(Object.values(map).includes('assets/music/' + f), 'unused music file ' + f);
+});

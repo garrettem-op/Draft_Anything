@@ -28,7 +28,12 @@ for(const pid of pools)for(const c of getCands(pid)){
   }
   r.ab=Object.values(ab);
   r.cs={};for(const rule of rules){const x=S(()=>campaignEligibilityResult(c,rule,null));if(x)r.cs[rule]=[x.allowed?1:0,ri(clip(x.reason||'',240)),ri(x.source||'')];}
-  const vo=S(()=>variantOptions(c),[]);if(vo&&vo.length)r.forms=vo.map(v=>({n:v.name,ch:v.changes||{},o:v.origin||''}));
+  const vo=S(()=>variantOptions(c),[]);if(vo&&vo.length){
+    const od=S(()=>variantOdds(c),[])||[];const pc={};for(const x of od)pc[x.form.name]=Math.round(x.percent*10)/10;
+    const one=od.length===1?S(()=>singleFormSurgeDetail(c,od[0])):null;
+    r.forms=vo.map(v=>{const o={n:v.name,ch:v.changes||{},o:v.origin||'',pct:pc[v.name]??null};if(one&&od[0].form.name===v.name){o.lands=one.chance;o.why=one.reason+(one.tier?' ('+one.tier+' tier)':'');}return o;});
+    const ov=S(()=>VARIANT_ODDS_OVERRIDES[key]);if(ov)r.oddsOv=ov;
+  }
   chars.push(r);
 }
 const armies=(DA_ARMY_CATALOG||[]).map(a=>({id:a.id,name:a.name,cont:a.continuity,status:a.status,units:a.deployment&&a.deployment.units,unitType:a.deployment&&a.deployment.unitType,
@@ -36,7 +41,9 @@ const armies=(DA_ARMY_CATALOG||[]).map(a=>({id:a.id,name:a.name,cont:a.continuit
   extra:Object.keys(a).filter(k=>!['schemaVersion','id','name','continuity','status','deployment','ratings','sources','calibration','equipment','commanderId','ratingRationale','ratingSources'].includes(k))}));
 const items=(DA_ITEMS.CATALOG||[]).map(i=>({id:i.id,name:i.name,kind:i.kind,universe:i.universe,cont:i.continuity,basis:i.basis,users:i.users||[],effect:i.effect||{},
   effectText:i.effectText||'',best:i.best||'',limits:i.limits||'',target:i.target||null,weight:i.weight??null}));
+const terrains=S(()=>DA_ARMY_BATTLE.fields.map(f=>({name:f.name,frontage:f.frontage,range:f.range,medium:f.medium||'land',space:f.space||null,challenges:f.challenges||[],
+  music:S(()=>DA_TERRAIN_MUSIC[f.name],null)||null})),[]);
 const pm=pools.map(p=>({id:p,name:POOLS[p].name,short:POOLS[p].short||POOLS[p].name}));
 return JSON.stringify({attrs:ATTRS.map(a=>({k:a.k,n:a.n,d:a.d})),pools:pm,groups,rules:rules.map(r=>({rule:r,name:stageName[r]||r,audited:AUD.includes(r)})),
-  reasons:RS,doctrines:S(()=>DA_ARMY_BATTLE.DOCTRINES,{}),families:[...new Set(Object.values(fam))],chars,armies,items});
+  reasons:RS,doctrines:S(()=>DA_ARMY_BATTLE.DOCTRINES,{}),families:[...new Set(Object.values(fam))],chars,armies,items,terrains});
 })()

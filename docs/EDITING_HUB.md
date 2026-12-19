@@ -2,7 +2,8 @@
 
 The owner edits the game in one place, the **Draft Anything editing hub** (a private claude.ai page:
 https://claude.ai/artifact/39MXPjUrkxr9jni5tqTyVo, artifact slug `115ce037-4b5e-4cf7-bea8-c4f2845c80d6`).
-It shows every character, synergy tag, Campaign challenge tag, army and item from `main`, with text fields,
+It shows every character (with its Variant Surge form chances), synergy tag, Campaign challenge tag, army,
+item and battle terrain (with its background music) from `main`, with text fields,
 attribute sliders, ability cards, yes/no tag switches and tag member lists. Pressing **Save** stores one
 **change set** in the page's database. An apply session turns each saved change set into one pull request.
 
@@ -46,6 +47,11 @@ Each op is `{ t, k, f, key?, from, to, why? }`:
 | `item` | item id | `name`, `effectText`, `best`, `limits`, `weight`, `effect.<path>` | script |
 | `item` | | `create`, `delete` | by hand |
 | `suggest` | suggestion id | `build` (with the edited item in `data`) | by hand: build the item per `docs/V3_ITEMS.md` |
+| `odds` | `pool:Name` | `pick` (`to` = `{form: percent}` for every form; `null` clears) | script (`VARIANT_ODDS_OVERRIDES` in `data/campaign-strategy.js`) |
+| `odds` | | `lands`/form name (chance a lone form lands, 0–100; `null` clears) | script (same table) |
+| `terrain` | terrain name | `frontage` (2–60), `range` (0–1), `medium` (land/water/air), `space` (close/medium/open), `challenges` (rule ids) | script (`fields` in `army-beta/battle.js`) |
+| `terrain` | | `music` (`to` = `{asset, file, bytes, seconds}` or `null`) | script, once the apply session has saved the asset (step 5) |
+| `terrain` | | `name`, `create`, `delete` | by hand (the battle viewer draws each terrain by name; tests use the first five) |
 
 ## Apply procedure
 
@@ -57,7 +63,12 @@ Do the change sets oldest first, one pull request each.
 4. `node tools/editing-hub/snapshot.cjs --out /tmp/before.json`, then `verify.cjs <set> /tmp/before.json --before`.
    A conflicting op (main no longer has its `from`) is dropped and listed in `problems`; the rest go ahead.
    If every op conflicts, mark the set `conflict` and stop.
-5. `node tools/editing-hub/apply.cjs <set> --snap /tmp/before.json --report /tmp/report.json`.
+5. Music: for each `terrain`/`music` op with an asset, `read_asset` (hub slug, that id, `byte_offset` parts of
+   4 MiB when larger) and copy the saved file to `/tmp/music/<asset id>.webm` (join parts in order, check the
+   sha256 `read_asset` gives). The hub page storage takes no mp3, so the page converts the owner's mp3 to an
+   Opus WebM before upload; the apply script turns it back into `assets/music/<terrain>.mp3` with ffmpeg (160 kbps)
+   and points `data/terrain-music.js` at it. Then
+   `node tools/editing-hub/apply.cjs <set> --snap /tmp/before.json --music-dir /tmp/music --report /tmp/report.json`.
 6. Do each `manual` op by hand:
    - **Core Campaign tag** (women, red, kids, mortal and the 12 power families): follow `docs/ADDING_A_CHARACTER.md` §4.
      Disposition record in `data/campaign-dispositions/editing-hub.cjs` (create it on first use, same helpers),
