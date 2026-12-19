@@ -96,7 +96,7 @@
         shield: shield ? Object.freeze({ kind: shield[0], feat: shield[1] }) : null,
         proficiency: prof ? Object.freeze({ level: prof[0], technique: prof[1], reviewed: !!prof[2] }) : null,
         armor: armor ? Object.freeze({ grade: armor[0], feat: armor[1] }) : null,
-        durability: durability ? Object.freeze({ grade: durability[0], feat: durability[1], reviewed: !!durability[2] }) : null,
+        durability: durability ? Object.freeze({ grade: durability[0], feat: durability[1], reviewed: !!durability[2], inherited: durability[3] === 'inherited' }) : null,
         evasion: evasion ? Object.freeze({ feat: evasion[0], reviewed: !!evasion[1] }) : null, source });
     }
     return combatIndex;
@@ -161,7 +161,7 @@
       counters: held ? held.map((x) => ({ name: x.name, chance: x.chance, targets: x.targets.slice(), basis: x.basis, kind: x.kind, verb: x.verb })) : [],
       armor: m.armor ? { grade: m.armor.grade, feat: m.armor.feat, guard: ARMOR[m.armor.grade], source: m.source } : null,
       /* Fight rule 6: the body's own durability (grade 1 hardy, 2 superhuman, 3 extreme) and anticipation. */
-      durability: m.durability ? { grade: m.durability.grade, rank: DURABILITY[m.durability.grade], feat: m.durability.feat, reviewed: m.durability.reviewed, source: m.source } : null,
+      durability: m.durability ? { grade: m.durability.grade, rank: DURABILITY[m.durability.grade], feat: m.durability.feat, reviewed: m.durability.reviewed, ...(m.durability.inherited ? { inherited: true } : {}), source: m.source } : null,
       evasion: m.evasion ? { feat: m.evasion.feat, reviewed: m.evasion.reviewed, dodge: DODGE, source: m.source } : null,
       guard: m.guard.slice(), weakTo: m.weakTo.slice(),
       shield: m.shield ? { kind: m.shield.kind, feat: m.shield.feat, source: m.source, origin: 'research', ...SHIELD } : null,

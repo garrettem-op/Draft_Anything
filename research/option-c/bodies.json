@@ -517,7 +517,8 @@
   "pokemon:Ivysaur": "Conditional or one-off; not the body's standing durability.",
   "toons:Anna": "A human body; the wording does not describe beyond-human durability.",
   "toons:Fred Flintstone": "A human body; the wording does not describe beyond-human durability.",
-  "toons:Marge Simpson": "Household slapstick is not combat durability (combat audit 2026-11-27)."
+  "toons:Marge Simpson": "Household slapstick is not combat durability (combat audit 2026-11-27).",
+  "toons:Shrek|Human Shrek": "A human body: the potion turned Shrek into a man for the day, so the ogre's hide does not carry over to this form."
  },
  "evasion": {
   "mcu:Daredevil": {
