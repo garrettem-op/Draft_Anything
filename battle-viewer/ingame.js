@@ -15,7 +15,22 @@
   const replays = root.DA_BATTLE_RECORDER.install(root);
   const doc = typeof document !== 'undefined' && document.body ? document : null;
   const offers = new Map(), seen = new Set(), pending = new Set(), KEEP = 40;
-  let overlay = null, player = null, coveredApp = null;
+  let overlay = null, player = null, coveredApp = null, music = null;
+  // Terrain background music (data/terrain-music.js). The player's mute choice is remembered.
+  const MUTE_KEY = 'da-terrain-music-muted';
+  const store = () => { try { return root.localStorage || null; } catch (e) { return null; } };
+  const musicMuted = () => store()?.getItem(MUTE_KEY) === '1';
+  function musicFor(replay) {
+    const name = replay && replay.field && replay.field.name;
+    const src = name && root.DA_TERRAIN_MUSIC ? root.DA_TERRAIN_MUSIC[name] : null;
+    if (!src || typeof root.Audio !== 'function') return null;
+    try { const a = new root.Audio(src); a.loop = true; a.volume = 0.5; a.preload = 'auto'; return a; } catch (e) { return null; }
+  }
+  function musicPlay() {
+    if (!music || musicMuted()) return;
+    try { const p = music.play(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* autoplay refused */ }
+  }
+  function musicPause() { if (music) try { music.pause(); } catch (e) { /* ignore */ } }
   const FADE = 700, LINGER = 1600;
 
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -74,6 +89,7 @@
     if (win) { win.clearTimeout(fading); win.clearTimeout(layoutTimer); win.removeEventListener('resize', onResize); win.removeEventListener('orientationchange', onResize); }
     fading = 0;
     if (player) { player.destroy(); player = null; }
+    if (music) { musicPause(); music.removeAttribute('src'); music = null; }
     if (overlay) { leaveFullScreen(); overlay.remove(); overlay = null; }
     if (doc) doc.removeEventListener('keydown', onKey, true);
     if (coveredApp) {
@@ -124,6 +140,7 @@
       '<div class="da-theater-bar"><button type="button" data-t="play">Pause</button><button type="button" data-t="restart">Restart</button>' +
       '<span class="da-theater-speeds"><button type="button" data-speed="1" class="on">1x</button><button type="button" data-speed="2">2x</button><button type="button" data-speed="4">4x</button></span>' +
       '<input type="range" min="0" max="1000" value="0" aria-label="Battle timeline">' +
+      '<button type="button" data-t="music" hidden aria-pressed="false">Music on</button>' +
       '<button type="button" data-t="close" class="go">Skip to result</button></div>' +
       '<div class="da-theater-turn" hidden><div class="da-theater-phone" aria-hidden="true"></div><h2>Turn your phone sideways</h2>' +
       '<p>The battle plays full screen in landscape. Your battle report follows it.</p>' +
@@ -132,16 +149,23 @@
     const canvas = overlay.querySelector('canvas'), scrub = overlay.querySelector('input'), playBtn = overlay.querySelector('[data-t=play]'), closeBtn = overlay.querySelector('.da-theater-bar [data-t=close]');
     const turn = overlay.querySelector('.da-theater-turn');
     player = root.DA_BATTLE_VIEWER.create(canvas, replay, {});
+    music = musicFor(replay);
+    const musicBtn = overlay.querySelector('[data-t=music]');
+    const musicLabel = () => { musicBtn.textContent = musicMuted() ? 'Music off' : 'Music on'; musicBtn.setAttribute('aria-pressed', String(!musicMuted())); };
+    if (music) { musicBtn.hidden = false; musicLabel(); }
+    let wasPlaying = false;
     let scrubbing = false, started = false, finished = false;
     const start = gesture => {
       if (started || !player) return;
       started = true; turn.hidden = true;
       if (gesture) goFullScreen();
-      layout(); player.seek(0); player.play(); closeBtn.focus();
+      layout(); player.seek(0); player.play(); musicPlay(); closeBtn.focus();
     };
     player.onFrame(p => {
       const ended = p.time >= p.duration;
       playBtn.textContent = p.playing ? 'Pause' : 'Play';
+      if (music && started && p.playing !== wasPlaying) { if (p.playing) musicPlay(); else musicPause(); }
+      wasPlaying = p.playing;
       if (!scrubbing) scrub.value = Math.round(p.time / p.duration * 1000);
       // The battle is over: hold the final scene for a moment, then fade to the report.
       if (ended && started && !scrubbing && !finished) { finished = true; fading = win.setTimeout(() => { fading = 0; fadeOut(); }, LINGER); }
@@ -151,6 +175,7 @@
       const t = e.target.closest('button'); if (!t || !player) return;
       if (t.dataset.t === 'close') { win.clearTimeout(fading); fading = 0; fadeOut(); }
       else if (t.dataset.t === 'start') start(true);
+      else if (t.dataset.t === 'music') { const off = !musicMuted(); try { store()?.setItem(MUTE_KEY, off ? '1' : '0'); } catch (err) { /* private mode */ } musicLabel(); if (off) musicPause(); else if (player.playing !== false) musicPlay(); }
       else if (t.dataset.t === 'play') { if (player.time >= player.duration) player.seek(0); player.toggle(); }
       else if (t.dataset.t === 'restart') { player.seek(0); player.play(); }
       else if (t.dataset.speed) { for (const b of overlay.querySelectorAll('[data-speed]')) b.classList.toggle('on', b === t); player.setSpeed(Number(t.dataset.speed)); }

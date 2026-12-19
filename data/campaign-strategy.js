@@ -365,6 +365,16 @@ const VARIANT_ODDS_TABLE=[
   [],[100],[75,25],[55,35,10],[45,30,20,5],[35,30,20,12,3],
   [30,25,20,15,8,2],[28,24,19,14,9,5,1],[25,22,18,14,10,6,4,1]
 ];
+// Owner settings from the editing hub (docs/EDITING_HUB.md), one line per character, keyed
+// 'pool:Name'. `pick` replaces the computed Variant Surge pick chances (percent per form name;
+// renormalized over the forms still allowed in the lineup). `lands` replaces the single-form
+// success chance for a form when it is the only one left. Anything not listed keeps the rule.
+const VARIANT_ODDS_OVERRIDES={
+};
+function variantOddsOverride(base){
+  if(!base)return null;
+  return VARIANT_ODDS_OVERRIDES[(base.pool||'')+':'+(base.variantBase||base.n)]||null;
+}
 // A gameplay estimate, not a new canonical power audit. Explicit reviewed
 // surgePower overrides can refine the ranking without editing the odds engine.
 function variantPowerEstimate(base,form){
@@ -396,6 +406,11 @@ function variantOdds(base,lineup=null){
     const mean=weights.slice(i,j).reduce((a,b)=>a+b,0)/(j-i);
     for(let k=i;k<j;k++)weights[k]=mean;
     i=j;
+  }
+  const pick=variantOddsOverride(base)?.pick;
+  if(pick&&n>1&&ranked.every(e=>Number.isFinite(pick[e.form.name]))){
+    const sum=ranked.reduce((a,e)=>a+Math.max(0,pick[e.form.name]),0);
+    if(sum>0)ranked.forEach((e,i)=>{weights[i]=100*Math.max(0,pick[e.form.name])/sum;});
   }
   return ranked.map((entry,i)=>({...entry,percent:weights[i],
     classification:entry.power<-.5?'Depowered':entry.power<=.5?'Lateral':entry.power<4?'Enhanced':entry.power<9?'Ascended':'God-tier'}));
@@ -439,6 +454,8 @@ function surgeTierRank(list,strength){
   return Math.max(0,Math.min(1,(below+equal/2)/list.length));
 }
 function singleFormSurgeDetail(base,entry){
+  const lands=variantOddsOverride(base)?.lands?.[entry.form.name];
+  if(Number.isFinite(lands))return {chance:Math.max(0,Math.min(100,Math.round(lands))),tier:null,rank:null,reason:'owner setting'};
   if(!(entry.power>0.5))return {chance:100,tier:null,rank:null,reason:'not an upgrade'};
   if(typeof DA_TIER_FILTER==='undefined'||typeof fitIn!=='function'||typeof getCands!=='function'||!SPORTS.brawl)
     return {chance:100,tier:null,rank:null,reason:'engine unavailable'};
@@ -521,5 +538,5 @@ function campaignVariantRoster(v){return variantRoster(v);}
 if(typeof module!=='undefined'&&module.exports){
   module.exports={CAMPAIGN_TACTICS,CAMPAIGN_VARIANTS,campaignStageSeed,campaignCombatSeed,campaignOpponentPool,campaignBuildOpponent,
     campaignChallengeCeiling,campaignFinalBossOpponent,campaignActiveAverage,campaignTeamVariety,campaignTacticalMatch,campaignVariantOptions,
-    campaignUseVariantSurge,campaignVariantForm,campaignVariantRoster,variantOptions,variantOdds,variantSurgeSuccessChance,singleFormSurgeDetail,SINGLE_FORM_SURGE_RANGES,variantSurgeRecords,variantSurgeCandidates,useVariantSurge,variantForm,variantForms,variantRoster,cpuVariantRoster};
+    campaignUseVariantSurge,campaignVariantForm,campaignVariantRoster,variantOptions,variantOdds,variantSurgeSuccessChance,singleFormSurgeDetail,SINGLE_FORM_SURGE_RANGES,VARIANT_ODDS_OVERRIDES,variantSurgeRecords,variantSurgeCandidates,useVariantSurge,variantForm,variantForms,variantRoster,cpuVariantRoster};
 }

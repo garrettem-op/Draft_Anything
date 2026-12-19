@@ -25,7 +25,15 @@ const out = { ok: [], bad: [], unchecked: [] };
     if (Object.entries(snap.groups).some(([id, g]) => id.startsWith(pool + ':') && same(g.name, op.to))) have = op.to;
   }
   if (have === NOT_READ) return out.unchecked.push({ i, op: label });
-  const want = mode === '--before' ? op.from : op.to;
+  let want = mode === '--before' ? op.from : op.to;
+  // The game rescales pick chances to 100 and shows them to one decimal.
+  if (op.t === 'odds' && op.f === 'pick' && want && typeof want === 'object') {
+    const sum = Object.values(want).reduce((a, b) => a + Number(b), 0) || 1;
+    const close = have && Object.keys(want).length === Object.keys(have).length && Object.keys(want).every((n) => Math.abs(100 * want[n] / sum - have[n]) <= 0.15);
+    return (close ? out.ok : out.bad).push({ i, op: label, want, have });
+  }
+  // Music arrives as an mp3 path in the game; the hub op carries the uploaded asset.
+  if (op.t === 'terrain' && op.f === 'music' && want && want.asset) want = require('./apply.cjs').musicPath(op.k);
   if (op.f === 'create' && mode === '--after') return (have ? out.ok : out.bad).push({ i, op: label, want: 'exists', have: have ? 'exists' : 'missing' });
   (same(have, want) ? out.ok : out.bad).push({ i, op: label, want, have });
 });

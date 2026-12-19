@@ -327,8 +327,116 @@ function editDoctrine(repo, id, field, to) {
   repo.write(rel, text.slice(0, m.index) + line + text.slice(m.index + m[0].length));
 }
 
+// ---------- Variant Surge odds (data/campaign-strategy.js VARIANT_ODDS_OVERRIDES) ----------
+const ODDS_FILE = 'data/campaign-strategy.js';
+function oddsBlock(repo) {
+  const text = repo.read(ODDS_FILE), m = /const VARIANT_ODDS_OVERRIDES=\{\n([\s\S]*?)\};\n/.exec(text);
+  if (!m) manual('VARIANT_ODDS_OVERRIDES block not found');
+  return { text, m };
+}
+function readOverrides(repo) {
+  const { m } = oddsBlock(repo), out = {};
+  for (const line of m[1].split('\n')) {
+    const r = /^\s*("(?:[^"\\]|\\.)*"):(\{.*\}),?\s*$/.exec(line);
+    if (r) out[JSON.parse(r[1])] = JSON.parse(r[2]);
+  }
+  return out;
+}
+function writeOverrides(repo, all) {
+  const { text, m } = oddsBlock(repo);
+  const body = Object.keys(all).sort().filter((k) => Object.keys(all[k]).length)
+    .map((k) => '  ' + JSON.stringify(k) + ':' + JSON.stringify(all[k]) + ',\n').join('');
+  repo.write(ODDS_FILE, text.slice(0, m.index) + 'const VARIANT_ODDS_OVERRIDES={\n' + body + '};\n' + text.slice(m.index + m[0].length));
+}
+const pct = (v) => { const n = Math.round(Number(v) * 10) / 10; if (!(n >= 0 && n <= 100)) manual('a chance must be 0 to 100, got ' + v); return n; };
+function editOdds(repo, k, f, key, to, snap) {
+  const c = snap && snap.chars ? snap.chars.find((x) => x.k === k) : null;
+  const forms = c && c.forms ? c.forms.map((x) => x.n) : null;
+  const all = readOverrides(repo), cur = all[k] || {};
+  if (f === 'pick') {
+    if (to == null) { delete cur.pick; }
+    else {
+      const names = Object.keys(to); if (names.length < 2) manual('pick chances need two or more forms');
+      if (forms && (names.length !== forms.length || names.some((n) => !forms.includes(n)))) manual('pick chances must list exactly this character\'s forms');
+      const pick = {}; for (const n of names) pick[n] = pct(to[n]);
+      const sum = Object.values(pick).reduce((a, b) => a + b, 0); if (sum <= 0) manual('pick chances add up to 0');
+      cur.pick = pick;
+    }
+  } else if (f === 'lands') {
+    if (forms && !forms.includes(key)) manual('unknown form ' + key);
+    cur.lands = cur.lands || {};
+    if (to == null) delete cur.lands[key]; else cur.lands[key] = pct(to);
+    if (!Object.keys(cur.lands).length) delete cur.lands;
+  } else manual('no automatic edit for odds.' + f);
+  all[k] = cur; writeOverrides(repo, all);
+}
+
+// ---------- terrains (army-beta/battle.js `fields`, data/terrain-music.js) ----------
+const FIELDS_FILE = 'army-beta/battle.js', MUSIC_FILE = 'data/terrain-music.js';
+const MEDIA = ['land', 'water', 'air'], SPACES = ['close', 'medium', 'open'];
+const jsName = (s) => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/[^\x20-\x7e]/g, (ch) => '\\u' + ch.charCodeAt(0).toString(16).padStart(4, '0')) + "'";
+function fieldLine(repo, name) {
+  const text = repo.read(FIELDS_FILE), m = /const fields = \[\n([\s\S]*?)\n\];/.exec(text);
+  if (!m) manual('terrain list not found');
+  const lines = m[1].split('\n'); let at = -1, obj = null;
+  lines.forEach((line, i) => {
+    const r = /^\s*(\{name:.*\}),?\s*$/.exec(line); if (!r) return;
+    const o = require('node:vm').runInNewContext('(' + r[1] + ')');
+    if (o.name === name) { if (at >= 0) manual('terrain ' + name + ' found twice'); at = i; obj = o; }
+  });
+  if (at < 0) manual('terrain ' + name + ' not found');
+  return { text, m, lines, at, obj };
+}
+function writeField(repo, fl) {
+  const o = fl.obj, parts = ['name:' + jsName(o.name), 'frontage:' + o.frontage, 'range:' + o.range];
+  if (o.medium) parts.push('medium:' + sq(o.medium)); if (o.space) parts.push('space:' + sq(o.space));
+  if (o.challenges) parts.push('challenges:[' + o.challenges.map(sq).join(',') + ']');
+  const indent = /^\s*/.exec(fl.lines[fl.at])[0], comma = /,\s*$/.test(fl.lines[fl.at]) ? ',' : '';
+  fl.lines[fl.at] = indent + '{' + parts.join(', ') + '}' + comma;
+  repo.write(FIELDS_FILE, fl.text.slice(0, fl.m.index) + 'const fields = [\n' + fl.lines.join('\n') + '\n];' + fl.text.slice(fl.m.index + fl.m[0].length));
+}
+const musicPath = (name) => 'assets/music/' + slugLabel(name.replace(/[\u2018\u2019']/g, '')) + '.mp3';
+function editMusicMap(repo, name, rel) {
+  const text = repo.read(MUSIC_FILE), m = /const TERRAIN_MUSIC = \{\n([\s\S]*?)  \};/.exec(text);
+  if (!m) manual('terrain music map not found');
+  const map = {};
+  for (const line of m[1].split('\n')) { const r = /^\s*("(?:[^"\\]|\\.)*"):\s*("(?:[^"\\]|\\.)*"),?\s*$/.exec(line); if (r) map[JSON.parse(r[1])] = JSON.parse(r[2]); }
+  if (rel) map[name] = rel; else delete map[name];
+  const body = Object.keys(map).sort().map((k) => '    ' + JSON.stringify(k) + ': ' + JSON.stringify(map[k]) + ',\n').join('');
+  repo.write(MUSIC_FILE, text.slice(0, m.index) + 'const TERRAIN_MUSIC = {\n' + body + '  };' + text.slice(m.index + m[0].length));
+}
+// The hub stores music as an Opus WebM (its page storage takes no mp3). The apply session saves
+// that asset (read_asset) as <musicDir>/<asset id>.webm; here it becomes an mp3 in the game.
+function editMusic(repo, name, to, opts) {
+  fieldLine(repo, name);
+  const rel = musicPath(name), abs = path.join(repo.root, rel);
+  if (to == null) { editMusicMap(repo, name, null); if (fs.existsSync(abs)) fs.unlinkSync(abs); return; }
+  const id = to && to.asset; if (!/^[0-9a-f]{32}$/.test(String(id || ''))) manual('music op has no asset id');
+  const src = opts.musicDir && ['webm', 'mp4', 'bin'].map((x) => path.join(opts.musicDir, id + '.' + x)).find((p) => fs.existsSync(p));
+  if (!src) manual('save hub asset ' + id + ' (read_asset) to <musicDir>/' + id + '.webm, then apply again');
+  fs.mkdirSync(path.dirname(abs), { recursive: true });
+  const r = require('node:child_process').spawnSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', src, '-vn', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '160k', '-ar', '44100', abs], { encoding: 'utf8' });
+  if (r.error || r.status !== 0) manual('ffmpeg could not convert the music: ' + (r.error ? r.error.message : r.stderr).slice(0, 200));
+  editMusicMap(repo, name, rel);
+}
+function editTerrain(repo, name, f, to, opts) {
+  if (f === 'music') return editMusic(repo, name, to, opts);
+  if (f === 'name' || f === 'create' || f === 'delete') manual('renaming, adding or removing a terrain is done by hand (battle viewer drawings and tests use the names)');
+  const fl = fieldLine(repo, name), o = fl.obj;
+  if (f === 'frontage') { const n = Math.round(Number(to)); if (!(n >= 2 && n <= 60)) manual('frontage must be 2 to 60'); o.frontage = n; }
+  else if (f === 'range') { const n = Math.round(Number(to) * 100) / 100; if (!(n >= 0 && n <= 1)) manual('range must be 0 to 1'); o.range = n; }
+  else if (f === 'medium') { if (!MEDIA.includes(to)) manual('medium must be land, water or air'); o.medium = to; }
+  else if (f === 'space') { if (!SPACES.includes(to)) manual('space must be close, medium or open'); o.space = to; }
+  else if (f === 'challenges') {
+    const list = (Array.isArray(to) ? to : String(to || '').split(',')).map((x) => String(x).trim()).filter(Boolean);
+    if (list.some((x) => !/^[a-z][a-z-]*$/.test(x))) manual('challenge ids are lower-case rule ids');
+    if (list.length) o.challenges = [...new Set(list)]; else delete o.challenges;
+  } else manual('no automatic edit for terrain.' + f);
+  writeField(repo, fl);
+}
+
 // ---------- dispatch ----------
-function applyOp(repo, op, snap) {
+function applyOp(repo, op, snap, opts = {}) {
   const { t, k, f, key, to } = op;
   if (t === 'char') {
     if (f === 't') return editRow(repo, k, (p, kind) => { p.blurb = cleanText(to, 120); });
@@ -359,29 +467,31 @@ function applyOp(repo, op, snap) {
   if (t === 'army') return editArmy(repo, k, f, key, to);
   if (t === 'doctrine') return editDoctrine(repo, k, f, to);
   if (t === 'item') { if (f === 'delete' || f === 'create') manual('adding or removing an item is done by hand'); return editItem(repo, k, f, to); }
+  if (t === 'odds') return editOdds(repo, k, f, key, to, snap);
+  if (t === 'terrain') return editTerrain(repo, k, f, to, opts);
   manual('no automatic edit for ' + t + '.' + f);
 }
 
-function run(changeset, root, snap) {
+function run(changeset, root, snap, opts = {}) {
   const repo = makeRepo(root);
   const report = { id: changeset.id, applied: [], manual: [] };
   (changeset.ops || []).forEach((op, i) => {
-    try { applyOp(repo, { ...op, set: changeset.id }, snap); report.applied.push(i); }
+    try { applyOp(repo, { ...op, set: changeset.id }, snap, opts); report.applied.push(i); }
     catch (e) { if (e instanceof Manual) report.manual.push({ i, op: [op.t, op.k, op.f, op.key].filter((x) => x != null).join(' '), why: e.message }); else throw e; }
   });
   return report;
 }
 
-module.exports = { run, applyOp, slugLabel };
+module.exports = { run, applyOp, slugLabel, musicPath };
 
 if (require.main === module) {
   const args = process.argv.slice(2);
   const opt = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : null; };
   const file = args.find((a, i) => !a.startsWith('--') && !(i && args[i - 1].startsWith('--')));
-  if (!file) { console.error('usage: apply.cjs <changeset.json> [--root repo] [--snap hub.json] [--report out.json]'); process.exit(2); }
+  if (!file) { console.error('usage: apply.cjs <changeset.json> [--root repo] [--snap hub.json] [--music-dir dir] [--report out.json]'); process.exit(2); }
   const root = path.resolve(opt('--root') || path.join(__dirname, '..', '..'));
   const snap = opt('--snap') ? JSON.parse(fs.readFileSync(opt('--snap'), 'utf8')) : null;
-  const report = run(JSON.parse(fs.readFileSync(file, 'utf8')), root, snap);
+  const report = run(JSON.parse(fs.readFileSync(file, 'utf8')), root, snap, { musicDir: opt('--music-dir') ? path.resolve(opt('--music-dir')) : null });
   const out = JSON.stringify(report, null, 2);
   if (opt('--report')) fs.writeFileSync(opt('--report'), out + '\n');
   console.log(out);

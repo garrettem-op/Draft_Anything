@@ -36,11 +36,26 @@ function valueOf(snap, op) {
     if (f.startsWith('effect.')) { const v = f.slice(7).split('.').reduce((o, p) => (o == null ? o : o[p]), it.effect); return Array.isArray(v) ? v.join(',') : v; }
     return it[f];
   }
+  if (t === 'odds') {
+    const c = snap.chars.find((x) => x.k === k); if (!c || !c.forms) return undefined;
+    if (f === 'pick') { const o = {}; for (const fm of c.forms) o[fm.n] = fm.pct; return o; }
+    if (f === 'lands') { const fm = c.forms.find((x) => x.n === key); return fm ? fm.lands : undefined; }
+  }
+  if (t === 'terrain') {
+    const tr = (snap.terrains || []).find((x) => x.name === k); if (!tr) return undefined;
+    if (f === 'challenges') return (tr.challenges || []).join(',');
+    if (f === 'music') return tr.music || null;
+    return tr[f];
+  }
   return NOT_READ;
 }
 // Loose equality: numbers by value, text by trimmed whitespace, lists by content.
 function same(a, b) {
-  if (typeof a === 'number' || typeof b === 'number') return Number(a) === Number(b);
+  if (typeof a === 'number' || typeof b === 'number') return Math.abs(Number(a) - Number(b)) < 0.051;
+  if (a && b && typeof a === 'object' && typeof b === 'object' && !Array.isArray(a)) {
+    const ka = Object.keys(a).sort(), kb = Object.keys(b).sort();
+    return ka.join('|') === kb.join('|') && ka.every((x) => same(a[x], b[x]));
+  }
   if (typeof a === 'string' || typeof b === 'string') return String(a ?? '').replace(/\s+/g, ' ').trim() === String(b ?? '').replace(/\s+/g, ' ').trim();
   return JSON.stringify(a) === JSON.stringify(b);
 }
