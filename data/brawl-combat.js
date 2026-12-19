@@ -1799,6 +1799,8 @@
   const FORM_SPREAD=.6,FORM_FADE=.6;
   // Fight rule 6: what an extreme body turns of a lesser body's blow, beyond the ordinary step per tier.
   const GAP_EXTREME=0,GAP_CAP_EXTREME=.45;
+  // Fight rule 12: per body tier of overmatch, extra force on a bodily blow and the chance a landed blow ends it.
+  const OVERPOWER_STEP=.25,OVERPOWER_FINISH=.10;
   const AVERAGE_BUILD=70,STRENGTH_BEHIND_SKILL=.4,PROPHECY_DOUBT=.75,TOON_STRIKE=.9;
   const formSpread=()=>FORM_SPREAD,formFade=()=>FORM_FADE;
   function resolveBrawlCombat(A,B,effectiveRatings,rng,options={}) {
@@ -2120,6 +2122,17 @@
             const chance=overcomeChance(f,target,p,!!duel?.proven);
             if(chance>0&&rng()<chance)finisher=p.overcome;
           }
+          // Fight rule 12 (owner ruling 2026-12-17): an extreme body overpowers an ordinary one. A bodily blow from a
+          // striker two or more body tiers above an ordinary body's guard (a Viltrumite or Kryptonian on an Elf
+          // or a human) can end the fight outright, as Omni-Man tears through those who fight him.
+          // Only an ordinary body: a human one, documented durability no better than hardy, or, where durability is not
+          // recorded, a fighter with no power behind the body. Superhuman durability (Black Panther, Spider-Man) and an
+          // unrecorded body that fights with a power (Goku's ki) are not overpowered.
+          const ordinaryTarget=!target.toon&&!target.muppet&&(target.ordinaryBody||
+            (target.durability?target.durability.rank<=1:!target.powerStrike));
+          // Two tiers or more only: an enhanced body against a trained human (Deathstroke on Cassandra Cain) is skill's fight.
+          const overpowerGap=f.rulesOn&&bodily&&!redirected&&!f.toon&&ordinaryTarget&&strikerTier-tGuard>=2?strikerTier-tGuard:0;
+          if(!secondary&&!finisher&&overpowerGap&&rng()<OVERPOWER_FINISH*(overpowerGap-1))finisher='overpowered';
           if(!secondary&&!redirected&&!finisher&&action===0&&f.counters.length&&(round-1)%3===0){
             const counter=f.counters.find(x=>x.targets.includes(target.researchId)&&!(x.kind==='break'&&target.broken));
             if(counter&&rng()<counter.chance){
@@ -2150,6 +2163,8 @@
           // A god-killer's blade wounds a god as it wounds anyone else: past the divine body and the rank's shell.
           const godSlaying=f.rulesOn&&!!f.tactics.godKiller&&target.divine;
           if(godSlaying)raw=Math.round(raw*GOD_KILLER_EDGE);
+          // Rule 12: what a tougher body turns aside (the gap below), a stronger body drives through.
+          if(overpowerGap>0)raw=Math.round(raw*(1+OVERPOWER_STEP*overpowerGap));
           if(effect==='channelled'&&!target.guard.includes(domain))raw=Math.round(raw*1.04);
           if(effect==='impact'&&target.tank)raw=Math.round(raw*1.08);
           if(carry!==null)raw=Math.min(raw,carry);
