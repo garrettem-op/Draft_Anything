@@ -1,10 +1,10 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8dfe0692eaa2d1630640df24abc3c2105e906a0a19f4cbdb29db8854758a5820",
- "grants": 1721,
+ "indexDigest": "cbff282a13609ba41cb8b44e5ace907447dca864dbc8a73a79ee9216e84e13a2",
+ "grants": 1731,
  "totals": {
-  "owner-ruling": 26,
+  "owner-ruling": 36,
   "corroborated": 10,
   "credible": 1304,
   "needs-review": 126,
@@ -12,7 +12,7 @@
   "unsourced": 255
  },
  "checkedBy": {
-  "owner": 26,
+  "owner": 36,
   "review": 441,
   "automated": 999,
   "none": 255
@@ -27,7 +27,7 @@
    "unsourced": 0
   },
   "mcu": {
-   "owner-ruling": 1,
+   "owner-ruling": 2,
    "corroborated": 0,
    "credible": 167,
    "needs-review": 8,
@@ -35,7 +35,7 @@
    "unsourced": 91
   },
   "toons": {
-   "owner-ruling": 8,
+   "owner-ruling": 9,
    "corroborated": 10,
    "credible": 86,
    "needs-review": 5,
@@ -43,7 +43,7 @@
    "unsourced": 25
   },
   "muppets": {
-   "owner-ruling": 2,
+   "owner-ruling": 3,
    "corroborated": 0,
    "credible": 15,
    "needs-review": 2,
@@ -51,7 +51,7 @@
    "unsourced": 2
   },
   "games": {
-   "owner-ruling": 0,
+   "owner-ruling": 2,
    "corroborated": 0,
    "credible": 216,
    "needs-review": 27,
@@ -67,7 +67,7 @@
    "unsourced": 98
   },
   "starwars": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
    "credible": 137,
    "needs-review": 9,
@@ -83,7 +83,7 @@
    "unsourced": 0
   },
   "lotr": {
-   "owner-ruling": 4,
+   "owner-ruling": 5,
    "corroborated": 0,
    "credible": 72,
    "needs-review": 0,
@@ -91,7 +91,7 @@
    "unsourced": 0
   },
   "harrypotter": {
-   "owner-ruling": 3,
+   "owner-ruling": 6,
    "corroborated": 0,
    "credible": 153,
    "needs-review": 2,
@@ -125,7 +125,7 @@
  },
  "byTag": {
   "flight": {
-   "owner-ruling": 5,
+   "owner-ruling": 6,
    "corroborated": 0,
    "credible": 208,
    "needs-review": 38,
@@ -133,7 +133,7 @@
    "unsourced": 73
   },
   "magic": {
-   "owner-ruling": 1,
+   "owner-ruling": 5,
    "corroborated": 2,
    "credible": 171,
    "needs-review": 8,
@@ -149,7 +149,7 @@
    "unsourced": 21
   },
   "aquatic": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 4,
    "credible": 29,
    "needs-review": 7,
@@ -173,7 +173,7 @@
    "unsourced": 9
   },
   "electric": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
    "credible": 86,
    "needs-review": 3,
@@ -189,7 +189,7 @@
    "unsourced": 32
   },
   "stealth": {
-   "owner-ruling": 6,
+   "owner-ruling": 8,
    "corroborated": 0,
    "credible": 133,
    "needs-review": 5,
@@ -197,7 +197,7 @@
    "unsourced": 4
   },
   "teleport": {
-   "owner-ruling": 6,
+   "owner-ruling": 7,
    "corroborated": 0,
    "credible": 125,
    "needs-review": 9,
@@ -222,7 +222,7 @@
   }
  },
  "communityOnly": {
-  "owner-ruling": 25,
+  "owner-ruling": 29,
   "corroborated": 0,
   "credible": 1018,
   "needs-review": 108,
@@ -232,8 +232,8 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 313,
-  "community\t*.fandom.com": 715,
-  "official\tstarwars.com": 32,
+  "community\t*.fandom.com": 717,
+  "official\tstarwars.com": 33,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
@@ -247,6 +247,7 @@
   "official\td23.com": 7,
   "official\tpixar.com": 1,
   "editorial\tsyfy.com": 1,
+  "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
   "community\ttvtropes.org": 7,
@@ -256,8 +257,10 @@
   "community\tautoassembly.org.uk": 1,
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
+  "community\tyoutube.com": 1,
   "community\thalopedia.org": 3,
   "community\twarcraft.wiki.gg": 3,
+  "official\tclassic.battle.net": 1,
   "community\tmariowiki.com": 19,
   "community\tzeldadungeon.net": 3,
   "community\ttheportalwiki.com": 3,
@@ -275,6 +278,7 @@
   "community\tgamerguides.com": 1,
   "community\twikibound.info": 2,
   "community\traymanpc.com": 1,
+  "official\tcsassets.nintendo.com": 1,
   "community\tkhwiki.com": 1,
   "game-data\tbulbapedia.bulbagarden.net": 2,
   "community\tstarwars.archivum.wiki": 1,
@@ -284,6 +288,7 @@
   "community\thp-lexicon.org": 1,
   "editorial\tsparknotes.com": 3,
   "community\tharrypotterstats.com": 1,
+  "dialogue\tassets.scriptslug.com": 1,
   "dialogue\timdb.com": 2,
   "official\tdisneyplus.com": 1,
   "dialogue\tmoviemistakes.com": 1,
@@ -302,7 +307,9 @@
   "community\tcomicbookrealm.com": 1,
   "editorial\tcbr.com": 3,
   "community\tmasseffect2.wiki.fextralife.com": 1,
-  "editorial\tfilmsite.org": 6
+  "editorial\tfilmsite.org": 6,
+  "dialogue\tthinkmovies.it": 1,
+  "community\ttolkiengateway.net": 1
  },
  "conditions": [
   {
@@ -3459,6 +3466,19 @@
    "id": "mcu:The Watcher",
    "pool": "mcu",
    "character": "The Watcher",
+   "tag": "magic",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.sideshow.com/blog/recap-what-if-episode-9"
+  },
+  {
+   "id": "mcu:The Watcher",
+   "pool": "mcu",
+   "character": "The Watcher",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "automated",
@@ -4992,6 +5012,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Demigod with a magic hook"
+  },
+  {
+   "id": "toons:Maui",
+   "pool": "toons",
+   "character": "Maui",
+   "tag": "aquatic",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "dialogue"
+   ],
+   "source": "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf"
   },
   {
    "id": "toons:Elsa",
@@ -6683,6 +6716,19 @@
    "id": "muppets:Big Bird",
    "pool": "muppets",
    "character": "Big Bird",
+   "tag": "flight",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.youtube.com/watch?v=5UC2_gkdUBw"
+  },
+  {
+   "id": "muppets:Big Bird",
+   "pool": "muppets",
+   "character": "Big Bird",
    "tag": "giants",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -7361,6 +7407,19 @@
    "source": "https://metroid.fandom.com/wiki/Ice_Beam",
    "gate": "candidate",
    "gateNote": "Power Suit beam upgrade"
+  },
+  {
+   "id": "games:Samus Aran",
+   "pool": "games",
+   "character": "Samus Aran",
+   "tag": "electric",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/Wii_Metroid_Prime_Trilogy?_a=DATC1RAAZAA0"
   },
   {
    "id": "games:Samus Aran",
@@ -9694,6 +9753,19 @@
     "community"
    ],
    "source": "https://warcraft.wiki.gg/wiki/Lich_King_(tactics)"
+  },
+  {
+   "id": "games:Arthas Menethil",
+   "pool": "games",
+   "character": "Arthas Menethil",
+   "tag": "teleport",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://classic.battle.net/war3/basics/townportalscrolls.shtml"
   },
   {
    "id": "games:Arthas Menethil",
@@ -15132,6 +15204,19 @@
    "id": "starwars:Darth Vader",
    "pool": "starwars",
    "character": "Darth Vader",
+   "tag": "magic",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.starwars.com/news/darth-vader-kylo-ren-grandfather-grandson"
+  },
+  {
+   "id": "starwars:Darth Vader",
+   "pool": "starwars",
+   "character": "Darth Vader",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "automated",
@@ -19688,6 +19773,19 @@
    "source": "https://lotr.fandom.com/wiki/Vána"
   },
   {
+   "id": "lotr:Tulkas",
+   "pool": "lotr",
+   "character": "Tulkas",
+   "tag": "magic",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Tulkas"
+  },
+  {
    "id": "lotr:Ossë",
    "pool": "lotr",
    "character": "Ossë",
@@ -20024,6 +20122,19 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Tom_Riddle"
+  },
+  {
+   "id": "harrypotter:Lord Voldemort",
+   "pool": "harrypotter",
+   "character": "Lord Voldemort",
+   "tag": "stealth",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm"
   },
   {
    "id": "harrypotter:Lord Voldemort",
@@ -21627,6 +21738,19 @@
    "source": "https://harrypotter.fandom.com/wiki/Helga_Hufflepuff"
   },
   {
+   "id": "harrypotter:Bloody Baron",
+   "pool": "harrypotter",
+   "character": "Bloody Baron",
+   "tag": "stealth",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Bloody_Baron"
+  },
+  {
    "id": "harrypotter:Peeves",
    "pool": "harrypotter",
    "character": "Peeves",
@@ -21807,6 +21931,19 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Thunderbird"
+  },
+  {
+   "id": "harrypotter:Zouwu",
+   "pool": "harrypotter",
+   "character": "Zouwu",
+   "tag": "magic",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "dialogue"
+   ],
+   "source": "https://assets.scriptslug.com/live/pdf/scripts/fantastic-beasts-the-crimes-of-grindelwald-2018.pdf?v=1729114906"
   },
   {
    "id": "harrypotter:Zouwu",

@@ -7885,9 +7885,43 @@ const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
     }
   ]
 };
+/* Owner rulings from the editing hub's ruling challenges (players challenged a Campaign verdict; GMAN
+   approved it in the hub on 2026-12-20). One record per approved challenge; see docs/EDITING_HUB.md. */
+const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
+  "toons:Maui": [
+    {"tag": "aquatic", "tags": ["swimmer"], "kind": "swimmer", "feat": "In Moana 2 (2024), Maui transforms into Shark Maui and dives into the ocean; later Shark Maui launches from the sea and bites a threatening storm tentacle.", "source": "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf", "continuity": "Moana 2 (2024), screenplay", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh63u3, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "games:Samus Aran": [
+    {"tag": "electric", "tags": ["electric-weapon"], "kind": "electric-weapon", "feat": "In Metroid Prime, Samus can acquire and fire the Wave Beam; Nintendo's Metroid Prime Trilogy manual describes its shots as delivering electric shocks that can immobilize enemies.", "source": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/Wii_Metroid_Prime_Trilogy?_a=DATC1RAAZAA0", "continuity": "Metroid Prime (2002), Metroid Prime Trilogy manual", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh7548, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "mcu:The Watcher": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "In What If...? season 1, episode 9, the Watcher gathers heroes from different universes and relocates Natasha Romanoff to a universe that lost its Black Widow.", "source": "https://www.sideshow.com/blog/recap-what-if-episode-9", "continuity": "What If...? (2021), season 1 episode 9", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh7i1i, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "harrypotter:Zouwu": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "In Fantastic Beasts: The Crimes of Grindelwald, the Zouwu escapes the French Ministry of Magic with Newt and reaches Pere Lachaise Cemetery in a single magically powered leap.", "source": "https://assets.scriptslug.com/live/pdf/scripts/fantastic-beasts-the-crimes-of-grindelwald-2018.pdf?v=1729114906", "continuity": "Fantastic Beasts: The Crimes of Grindelwald (2018), screenplay", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh83dh, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "lotr:Tulkas": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "Tulkas manifests in a visible bodily form (the Valaquenta gives him golden hair and beard); the Ainulindale explains that the Valar's bodies are voluntarily assumed forms they can put aside while remaining present but imperceptible.", "source": "https://tolkiengateway.net/wiki/Tulkas", "continuity": "The Silmarillion (1977): Ainulindale and Valaquenta", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh9t3w, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "starwars:Darth Vader": [
+    {"tag": "magic", "tags": ["innate-magic"], "kind": "innate-magic", "feat": "In Star Wars: Episode IV - A New Hope, Darth Vader uses the Force to choke Admiral Motti without physical contact, releasing him when Tarkin intervenes.", "source": "https://www.starwars.com/news/darth-vader-kylo-ren-grandfather-grandson", "continuity": "Star Wars: Episode IV - A New Hope (1977)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhaa6r, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "harrypotter:Lord Voldemort": [
+    {"tag": "stealth", "tags": ["invisibility"], "kind": "invisibility", "feat": "In Harry Potter and the Deathly Hallows, chapter 24 'The Wandmaker', Voldemort casts a Disillusionment Charm on himself before robbing Dumbledore's tomb; it conceals him so completely he cannot see himself.", "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm", "continuity": "Harry Potter and the Deathly Hallows (2007), ch. 24", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhc1dw, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "harrypotter:Bloody Baron": [
+    {"tag": "stealth", "tags": ["invisibility"], "kind": "invisibility", "feat": "Owner ruling: no direct stealth feat by the Bloody Baron is established; in Philosopher's Stone, chapter 16, Harry impersonates him under the Invisibility Cloak and convinces Peeves that the Baron is invisible.", "source": "https://harrypotter.fandom.com/wiki/Bloody_Baron", "continuity": "Harry Potter and the Philosopher's Stone (1997), ch. 16", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhc7vs, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "muppets:Big Bird": [
+    {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "In Sesame Street episode 0521, 'Big Bird's alphabet show' (April 23, 1973), Big Bird inflates himself like a balloon and floats upward; later he takes off to demonstrate the letter F, flying offscreen before he crashes down.", "source": "https://www.youtube.com/watch?v=5UC2_gkdUBw", "continuity": "Sesame Street episode 0521 (1973)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhfv7r, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+  "games:Arthas Menethil": [
+    {"tag": "teleport", "tags": ["magical-teleport"], "kind": "magical-teleport", "feat": "In Warcraft III: Reign of Chaos, Human chapter 5 'March of the Scourge', Arthas can use a Scroll of Town Portal to teleport himself and nearby troops to a friendly town hall.", "source": "https://classic.battle.net/war3/basics/townportalscrolls.shtml", "continuity": "Warcraft III: Reign of Chaos (2002)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhh821, 2026-12-20).", "audit": "2026-12-20-hub"},
+  ],
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -7927,7 +7961,7 @@ const CHARACTER_ABILITY_DISPUTES = Object.freeze([
   {id:"dc:Ocean Master", tag:"magic", verdict:"incorrect", reason:"Granted by the old roster description 'Atlantean sorcerer'. Orm's sorcery came from a demonic pact in some 1990s stories only; modern continuity has none.", source:"https://en.wikipedia.org/wiki/Ocean_Master", audit:"2026-11-r2"},
   {id:"dc:Doctor Manhattan", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Doctor Manhattan's powers are quantum and physical (Watchmen); nothing in the source is magic or sorcery.", source:"https://en.wikipedia.org/wiki/Doctor_Manhattan", audit:"2026-11-r2"},
   {id:"lotr:Galadriel", tag:"healing", verdict:"incorrect", reason:"Seed-list grant. Tolkien gives Galadriel no healing feat; her powers are Nenya, foresight and mind-speech.", source:"https://lotr.fandom.com/wiki/Galadriel", audit:"2026-11-r2"},
-  {id:"lotr:Tulkas", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tulkas's power is overwhelming physical strength; the Valaquenta says he uses no weapon and gives him no sorcery.", source:"https://lotr.fandom.com/wiki/Tulkas", audit:"2026-11-r2"},
+  {id:"lotr:Tulkas", tag:"magic", verdict:"ruling", reason:"Owner ruling (GMAN, editing hub ruling challenge set-mxvh9t3w, 2026-12-20) overturns the 2026-11-r2 'incorrect' verdict: Tulkas is a Vala, a divine spirit who takes a bodily form at will, which the owner counts as innate magic. The earlier audit read his raw strength as non-magical.", source:"https://tolkiengateway.net/wiki/Tulkas", audit:"2026-12-20-hub"},
   {id:"lotr:Nessa", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Nessa is known only for speed and dance.", source:"https://lotr.fandom.com/wiki/Nessa", audit:"2026-11-r2"},
   {id:"lotr:Tilion", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Tilion is a hunter who steers the Moon; no sorcery is described.", source:"https://lotr.fandom.com/wiki/Tilion", audit:"2026-11-r2"},
   {id:"lotr:Arien", tag:"magic", verdict:"incorrect", reason:"Seed-list grant. Arien is a spirit of fire who guides the Sun; she qualifies for fire and Skyborne, but no sorcery is described.", source:"https://en.wikipedia.org/wiki/Maiar", audit:"2026-11-r2"},
@@ -8295,7 +8329,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mole Man": [],
     "Franklin Richards": ["healing", "heals-others"],
     "Stick": [],
-    "The Watcher": ["psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
+    "The Watcher": ["magic", "innate-magic", "psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
     "Arishem the Judge": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Tiamut the Dreaming Celestial": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Eson the Searcher": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
@@ -8370,7 +8404,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Baloo": [],
     "Tarzan": [],
     "Moana": ["aquatic", "swimmer"],
-    "Maui": ["flight", "natural-flight", "magic", "magic-item"],
+    "Maui": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "swimmer"],
     "Elsa": ["magic", "spellcaster", "ice", "ice-control"],
     "Stitch": ["flight", "pilot", "tech", "gadgets"],
     "Aladdin": ["flight", "mount", "stealth", "infiltration"],
@@ -8543,7 +8577,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pops": [],
     "Hilda": [],
     "Annie Sue": [],
-    "Big Bird": ["giants", "giant-sized"],
+    "Big Bird": ["flight", "natural-flight", "giants", "giant-sized"],
     "Mr. Snuffleupagus": [],
     "Cookie Monster": [],
     "Elmo": [],
@@ -8610,7 +8644,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Link": ["flight", "mount", "magic", "spellcaster", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
     "Zelda": ["magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport"],
     "Ganondorf": ["flight", "natural-flight", "magic", "spellcaster", "electric", "electric-control", "teleport", "self-teleport"],
-    "Samus Aran": ["flight", "pilot", "ice", "ice-control", "tech", "powered-armor"],
+    "Samus Aran": ["flight", "pilot", "ice", "ice-control", "electric", "electric-weapon", "tech", "powered-armor"],
     "Kirby": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "King Dedede": ["flight", "natural-flight", "giants", "size-change"],
     "Meta Knight": ["flight", "natural-flight", "teleport", "self-teleport"],
@@ -8710,7 +8744,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Winston": ["electric", "electric-weapon", "tech", "inventor"],
     "Reinhardt": ["fire", "fire-control", "tech", "powered-armor"],
     "Illidan Stormrage": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control"],
-    "Arthas Menethil": ["magic", "spellcaster", "ice", "ice-control", "healing", "heals-others"],
+    "Arthas Menethil": ["magic", "spellcaster", "ice", "ice-control", "teleport", "magical-teleport", "healing", "heals-others"],
     "Thrall": ["magic", "spellcaster", "electric", "electric-control", "healing", "self-regeneration"],
     "Jim Raynor": ["tech", "powered-armor"],
     "Sarah Kerrigan": ["psychic", "telepathy", "telekinesis", "stealth", "invisibility", "healing", "self-regeneration"],
@@ -8909,7 +8943,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Kylo Ren": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "healing", "heals-others"],
     "Leia Organa": ["flight", "natural-flight", "psychic", "telekinesis", "stealth", "infiltration"],
     "Padmé Amidala": ["stealth", "infiltration"],
-    "Darth Vader": ["flight", "pilot", "psychic", "telekinesis", "tech", "cyborg"],
+    "Darth Vader": ["flight", "pilot", "magic", "innate-magic", "psychic", "telekinesis", "tech", "cyborg"],
     "Emperor Palpatine": ["psychic", "telekinesis", "electric", "electric-control"],
     "Darth Maul": ["flight", "pilot", "psychic", "telepathy", "telekinesis", "tech", "cyborg"],
     "Count Dooku": ["flight", "pilot", "psychic", "telekinesis", "electric", "electric-control"],
@@ -9217,7 +9251,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Nienna": ["magic", "spellcaster", "healing", "heals-others"],
     "Oromë": ["magic", "magic-item"],
     "Vána": ["magic", "spellcaster"],
-    "Tulkas": [],
+    "Tulkas": ["magic", "innate-magic"],
     "Nessa": [],
     "Ossë": ["magic", "spellcaster", "aquatic", "water-control"],
     "Uinen": ["magic", "spellcaster", "aquatic", "water-control"],
@@ -9229,7 +9263,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Hermione Granger": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
     "Ron Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Albus Dumbledore": ["magic", "spellcaster", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
-    "Lord Voldemort": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "teleport", "self-teleport", "teleports-others"],
+    "Lord Voldemort": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
     "Severus Snape": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration", "teleport", "self-teleport", "healing", "heals-others"],
     "Minerva McGonagall": ["magic", "spellcaster"],
     "Rubeus Hagrid": ["flight", "pilot", "magic", "spellcaster", "giants", "giant-sized"],
@@ -9312,7 +9346,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Helga Hufflepuff": ["magic", "spellcaster"],
     "The Grey Lady (Helena Ravenclaw)": [],
     "Nearly Headless Nick": [],
-    "Bloody Baron": [],
+    "Bloody Baron": ["stealth", "invisibility"],
     "Moaning Myrtle": [],
     "Peeves": ["stealth", "invisibility"],
     "Basilisk": ["giants", "giant-sized"],
@@ -9328,7 +9362,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Niffler": [],
     "Bowtruckle (Pickett)": [],
     "Thunderbird (Frank)": ["flight", "natural-flight"],
-    "Zouwu": ["giants", "giant-sized"],
+    "Zouwu": ["magic", "innate-magic", "giants", "giant-sized"],
     "Obscurus": [],
     "Fluffy": ["giants", "giant-sized"],
   }),
@@ -9522,14 +9556,15 @@ function characterAbilityEvidence(candidate, tag) {
 const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // official: the rights holder or its licensed publications
   'starwars.com':'official', 'marvel.com':'official', 'd23.com':'official', 'disneyplus.com':'official',
-  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'primagames.com':'official', 'netflix.com':'official',
+  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'classic.battle.net':'official', 'csassets.nintendo.com':'official', 'primagames.com':'official', 'netflix.com':'official',
   // game-data: values reproduced mechanically from the games (learnsets, Pokédex text)
   'pokemondb.net':'game-data',
   // dialogue: screenplays and transcribed dialogue of the work itself
-  'imsdb.com':'dialogue', 'sellingyourscreenplay.com':'dialogue', 'imdb.com':'dialogue', 'moviemistakes.com':'dialogue',
+  'imsdb.com':'dialogue', 'sellingyourscreenplay.com':'dialogue', 'assets.scriptslug.com':'dialogue', 'thinkmovies.it':'dialogue', 'imdb.com':'dialogue', 'moviemistakes.com':'dialogue',
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
+  'sideshow.com':'editorial',
   'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
@@ -9543,7 +9578,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
-  'silmarillionwritersguild.org':'community', 'vimeo.com':'community', 'martijn.coppoolse.com':'community',
+  'silmarillionwritersguild.org':'community', 'tolkiengateway.net':'community', 'vimeo.com':'community', 'youtube.com':'community', 'martijn.coppoolse.com':'community',
 });
 const CHARACTER_ABILITY_SOURCE_TYPES = Object.freeze(['official', 'game-data', 'dialogue', 'editorial', 'community']);
 /* Source type for one URL: a listed host, any *.fandom.com wiki ('community'), or null when unclassified. */

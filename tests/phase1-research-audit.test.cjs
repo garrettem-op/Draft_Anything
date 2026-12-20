@@ -137,7 +137,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 16989 -> 15646 on 2026-12-17: the Star Wars 16-tag catch-up gave all 98 grandfathered Star Wars characters and their
  // 8 forms a reviewed disposition, replacing their needs-review placeholders.
  // 15646 -> 15645 on 2026-12-19: editing hub owner ruling (set-mxuxdeh9) settled Superboy (Conner Kent) ice as yes.
- assert.equal(load().summary.needsReview,15645);
+ // 15645 -> 15636 on 2026-12-20: the 10 editing hub ruling challenges (owner rulings) settled 9 needs-review tags as yes.
+ assert.equal(load().summary.needsReview,15636);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
