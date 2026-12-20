@@ -366,7 +366,8 @@ test('every incorrect dispute is rejected under the PR #44 tag criteria (Vision 
   }
   for (const [id, tag] of [['mcu:Vision', 'psychic'], ['lotr:Éowyn', 'magic'], ['pokemon:Snorlax', 'giants'], ['mcu:The Thing', 'giants'],
     ['toons:Popeye', 'healing'], ['mcu:Hawkeye', 'stealth'], ['dc:Harley Quinn', 'stealth'], ['dc:Doctor Manhattan', 'magic'],
-    ['lotr:Galadriel', 'healing'], ['lotr:Tulkas', 'magic'], ['harrypotter:Norbert (Norberta)', 'flight']]) {
+    ['lotr:Galadriel', 'healing'], ['harrypotter:Norbert (Norberta)', 'flight']]) {
+    // lotr:Tulkas magic left this list 2026-12-20: owner ruling via the editing hub (set-mxvh9t3w) turned that dispute into a 'ruling'.
     assert.ok(incorrect.some(d => d.id === id && d.tag === tag), id + ' ' + tag + ' must be a recorded incorrect dispute');
   }
   // Vision keeps his documented flight and synthezoid tags.

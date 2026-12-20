@@ -10324,10 +10324,6 @@ const notes={
    "no",
    "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft."
   ],
-  "teleport": [
-   "no",
-   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft."
-  ],
   "giants": [
    "no",
    "Arthas Menethil is a man of ordinary height in plate armor, below the roughly eight-foot Giant Problems line, and he never grows larger in Warcraft III and World of Warcraft."
@@ -10378,10 +10374,6 @@ const notes={
    "no",
    "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
   ],
-  "teleport": [
-   "no",
-   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
-  ],
   "giants": [
    "no",
    "Arthas Menethil is a man of ordinary height in plate armor, below the roughly eight-foot Giant Problems line, and he never grows larger in Warcraft III and World of Warcraft The same holds in the Death Knight Arthas form."
@@ -10431,10 +10423,6 @@ const notes={
   "stealth": [
    "no",
    "Arthas Menethil fights openly with the runeblade Frostmourne, necromancy, Death Coil and frost magic; he has no invisibility, camouflage or covert infiltration feat in Warcraft III and World of Warcraft The same holds in the The Lich King form."
-  ],
-  "teleport": [
-   "no",
-   "Arthas Menethil travels on foot and on his undead horse Invincible; he cannot teleport, blink or open portals in Warcraft III and World of Warcraft The same holds in the The Lich King form."
   ],
   "giants": [
    "no",
@@ -21774,10 +21762,6 @@ const notes={
   ]
  },
  "starwars:Darth Vader": {
-  "magic": [
-   "no",
-   "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item."
-  ],
   "aquatic": [
    "no",
    "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force."
@@ -21828,10 +21812,6 @@ const notes={
   ]
  },
  "starwars:Darth Vader|Vader of Mustafar (Fully Restored)": {
-  "magic": [
-   "no",
-   "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Vader of Mustafar (Fully Restored)."
-  ],
   "aquatic": [
    "no",
    "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force; the same holds for Vader of Mustafar (Fully Restored)."

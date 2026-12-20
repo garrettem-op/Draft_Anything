@@ -55,7 +55,9 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-17: Anime batch 2A added (twelve Dragon Ball characters; CHARACTER_ABILITY_RECORDS_ANIME_2A).
 // Moved 2026-12-17: Star Wars 16-tag catch-up added 23 sourced grants found by its review (CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS).
 // Moved 2026-12-19: editing hub set-mxuxdeh9, owner ruling: Superboy (Conner Kent) ice breath (ice grant).
-const PINNED_INDEX_DIGEST = '8dfe0692eaa2d1630640df24abc3c2105e906a0a19f4cbdb29db8854758a5820';
+// Moved 2026-12-20: editing hub ruling challenges, 10 owner-ruling grants (Maui aquatic, Samus electric, Watcher/Zouwu/Tulkas/Vader magic,
+//   Voldemort/Bloody Baron stealth, Big Bird flight, Arthas teleport; Tulkas magic dispute became a 'ruling').
+const PINNED_INDEX_DIGEST = 'cbff282a13609ba41cb8b44e5ace907447dca864dbc8a73a79ee9216e84e13a2';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

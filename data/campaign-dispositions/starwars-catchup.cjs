@@ -780,10 +780,11 @@ module.exports = { records: {
     sources: {
       b0: S("https://starwars.fandom.com/wiki/Darth_Vader", "Wookieepedia: Darth Vader (biography, powers and abilities, equipment, appearances)"),
       e0: S("https://starwars.fandom.com/wiki/Force_choke", "Force-chokes Admiral Motti aboard the Death Star ('I find your lack of faith disturbing'); later chokes Captain Needa and Admiral Ozzel."),
+      h0: S("https://www.starwars.com/news/darth-vader-kylo-ren-grandfather-grandson", "StarWars.com: Vader uses the Force to choke Admiral Motti in A New Hope (cited in the approved ruling challenge)."),
     },
     tags: {
       "flight": d("yes", "Vader flies his TIE Advanced x1 in the Death Star trench run (A New Hope) and his own starfighter in Rogue One and the Marvel Darth Vader comics.", ["b0"]),
-      "magic": d("no", "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item.", ["b0"]),
+      "magic": d("yes", "Owner ruling (GMAN, editing hub ruling challenge set-mxvhaa6r, 2026-12-20): Vader's Force power counts as magic; in A New Hope he chokes Admiral Motti without touching him.", ["e0", "h0"]),
       "psychic": d("yes", "Force-chokes Admiral Motti aboard the Death Star ('I find your lack of faith disturbing'); later chokes Captain Needa and Admiral Ozzel.", ["e0"]),
       "aquatic": d("no", "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force.", ["b0"]),
       "fire": d("no", "Darth Vader's weapons in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force; he carries no flamethrower and commands no fire.", ["b0"]),
@@ -807,10 +808,11 @@ module.exports = { records: {
     sources: {
       b0: S("https://starwars.fandom.com/wiki/Darth_Vader", "Wookieepedia: Darth Vader (biography, powers and abilities, equipment, appearances)"),
       e0: S("https://starwars.fandom.com/wiki/Force_choke", "Force-chokes Admiral Motti aboard the Death Star ('I find your lack of faith disturbing'); later chokes Captain Needa and Admiral Ozzel; this carries over to Vader of Mustafar (Fully Restored)."),
+      h0: S("https://www.starwars.com/news/darth-vader-kylo-ren-grandfather-grandson", "StarWars.com: Vader uses the Force to choke Admiral Motti in A New Hope (owner ruling on the base carries over to this form)."),
     },
     tags: {
       "flight": d("yes", "The same Vader flies his own TIE Advanced and starships through the Darth Vader (2017) comics, so the base's piloting carries over to this form.", ["b0"]),
-      "magic": d("no", "Darth Vader draws on the Force, which the game rates as psychic power rather than sorcery; he casts no spells and wields no enchanted item; the same holds for Vader of Mustafar (Fully Restored).", ["b0"]),
+      "magic": d("yes", "Owner ruling on the base (GMAN, editing hub ruling challenge set-mxvhaa6r, 2026-12-20) carries over: Vader's Force power counts as magic, as when he chokes Admiral Motti without touching him; the same holds for Vader of Mustafar (Fully Restored).", ["e0", "h0"]),
       "psychic": d("yes", "Force-chokes Admiral Motti aboard the Death Star ('I find your lack of faith disturbing'); later chokes Captain Needa and Admiral Ozzel; this carries over to Vader of Mustafar (Fully Restored).", ["e0"]),
       "aquatic": d("no", "Darth Vader breathes air and has no water breathing, swimming power or water control; he fights on land with a lightsaber and the dark side of the Force; the same holds for Vader of Mustafar (Fully Restored).", ["b0"]),
       "fire": d("no", "Darth Vader's weapons in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi are a lightsaber and the dark side of the Force; he carries no flamethrower and commands no fire; the same holds for Vader of Mustafar (Fully Restored).", ["b0"]),

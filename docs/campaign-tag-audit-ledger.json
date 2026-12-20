@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 316,
-    "abilityGranted": 1721,
-    "abilityMissing": 15751,
+    "abilityGranted": 1731,
+    "abilityMissing": 15741,
     "traitGranted": 862,
     "traitRejected": 13,
     "traitUnreviewed": 4949,
@@ -10772,13 +10772,13 @@
       "The Watcher": {
         "abilities": {
           "granted": [
+            "magic",
             "psychic",
             "stealth",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "aquatic",
             "fire",
             "ice",
@@ -13356,11 +13356,11 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "aquatic"
           ],
           "notGranted": [
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -19452,10 +19452,10 @@
       "Big Bird": {
         "abilities": {
           "granted": [
+            "flight",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -21746,6 +21746,7 @@
           "granted": [
             "flight",
             "ice",
+            "electric",
             "tech"
           ],
           "notGranted": [
@@ -21753,7 +21754,6 @@
             "psychic",
             "aquatic",
             "fire",
-            "electric",
             "stealth",
             "teleport",
             "healing",
@@ -25341,6 +25341,7 @@
           "granted": [
             "magic",
             "ice",
+            "teleport",
             "healing"
           ],
           "notGranted": [
@@ -25351,7 +25352,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -32220,11 +32220,11 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "psychic",
             "tech"
           ],
           "notGranted": [
-            "magic",
             "aquatic",
             "fire",
             "ice",
@@ -43135,10 +43135,11 @@
       },
       "Tulkas": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -43503,6 +43504,7 @@
             "flight",
             "magic",
             "psychic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -43511,7 +43513,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -46501,7 +46502,9 @@
       },
       "Bloody Baron": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -46511,7 +46514,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -47064,11 +47066,11 @@
       "Zouwu": {
         "abilities": {
           "granted": [
+            "magic",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
