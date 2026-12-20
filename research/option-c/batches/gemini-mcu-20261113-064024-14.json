@@ -165,7 +165,8 @@
         "mechanisms": [
           "Superhuman durability",
           "Vibranium armor and greaves",
-          "Superhuman durability (survived a close-range explosion set off by Shuri, though badly hurt)"
+          "Superhuman durability (survived a close-range explosion set off by Shuri, though badly hurt)",
+          "Healing factor that restores damaged tissue when he is immersed in water"
         ]
       },
       "weaknesses": [
@@ -195,7 +196,8 @@
       ],
       "limitations": [
         "Must stay hydrated or exposed to moisture to maintain peak physical condition outside of water.",
-        "His strength drops when he is out of water long enough to dry out"
+        "His strength drops when he is out of water long enough to dry out",
+        "Peak strength (Hulk-level by the director's account) depends on being near enough water."
       ],
       "sources": [
         {
@@ -217,9 +219,43 @@
         {
           "url": "https://looper.com/1086179/the-ending-of-black-panther-wakanda-forever-explained",
           "supports": "Namor's mutations make him adept at swimming, fighting and flying; he surrenders to Shuri after the fight."
+        },
+        {
+          "url": "https://www.slashfilm.com/1100919/every-fight-scene-in-black-panther-wakanda-forever-ranked",
+          "supports": "Namor's punch shatters M'Baku's breastplate and sends him flying about 50 feet; he slices through the hull of Shuri's heated airship with his vibranium spear."
+        },
+        {
+          "url": "https://screenrant.com/black-panther-2-namor-mbaku-infinity-war-thanos-hulk/",
+          "supports": "Namor defeats M'Baku with a single punch that breaks his armor; Coogler: as powerful as the Hulk around water."
+        },
+        {
+          "url": "https://www.looper.com/1098615/ryan-coogler-compares-namors-abilities-in-black-panther-wakanda-forever-to-that-of-thor-and-the-hulk/",
+          "supports": "Director Ryan Coogler (Marvel.com): 'He's as strong as Thor'; 'If he's around enough water he can be as strong as the Hulk.'"
+        },
+        {
+          "url": "https://collider.com/marvels-namor-strengths-and-weaknesses-of-the-black-panther-wakanda-forever-character/",
+          "supports": "Namor's healing factor activates when he is immersed in water, restoring damaged tissue; he flies faster than military aircraft."
         }
       ],
       "feats": [
+        {
+          "claim": "Punched M'Baku, who had leapt at him from behind, in a single blow that shattered his breastplate and sent him flying about 50 feet.",
+          "citation": "Black Panther: Wakanda Forever (2022 film)",
+          "depiction": "Black Panther: Wakanda Forever (2022 film)",
+          "source": 5
+        },
+        {
+          "claim": "Rated by director Ryan Coogler as strong as Thor, and as strong as the Hulk when he is around enough water.",
+          "citation": "Ryan Coogler interview, Marvel.com (2022)",
+          "depiction": "Black Panther: Wakanda Forever (2022 film)",
+          "source": 7
+        },
+        {
+          "claim": "Sliced through the hull of Shuri's heated Wakandan airship with his vibranium spear, bringing it down in the desert, while already drying out.",
+          "citation": "Black Panther: Wakanda Forever (2022 film)",
+          "depiction": "Black Panther: Wakanda Forever (2022 film)",
+          "source": 5
+        },
         {
           "claim": "Stabbed Shuri through the abdomen during their final battle, while weakened by dehydration.",
           "citation": "Black Panther: Wakanda Forever (2022 film)",
@@ -246,6 +282,14 @@
         }
       ],
       "notableResults": [
+        {
+          "opponent": "M'Baku",
+          "result": "win",
+          "citation": "Black Panther: Wakanda Forever (2022 film)",
+          "note": "Knocked M'Baku out of the fight with one punch that broke his armor during Talokan's attack on Wakanda.",
+          "depiction": "Black Panther: Wakanda Forever (2022 film)",
+          "source": 6
+        },
         {
           "opponent": "Shuri (Black Panther)",
           "result": "loss",

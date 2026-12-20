@@ -709,6 +709,10 @@
   "pokemon:Mewtwo": {
    "grade": "superhuman",
    "mechanism": "Recover: heals half its health mid-battle (level-up move since Red and Blue)"
+  },
+  "mcu:Namor": {
+   "grade": "superhuman",
+   "mechanism": "Superhuman durability (survived a close-range explosion set off by Shuri, though badly hurt)"
   }
  },
  "noDurability": {
