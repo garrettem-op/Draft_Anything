@@ -1121,7 +1121,8 @@
           "Divine invulnerability",
           "Impenetrable magical forcefields",
           "Asgardian physiology (superhuman strength and regenerative healing)",
-          "The Odinforce"
+          "The Odinforce",
+          "Virtually indestructible durability (Official Handbook power grid); unhurt by energy blasts from cosmic beings"
         ]
       },
       "weaknesses": [
@@ -1149,6 +1150,10 @@
         {
           "title": "Marvel Cinematic Universe",
           "kind": "earlier-record"
+        },
+        {
+          "title": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "kind": "comic"
         }
       ],
       "mobility": [
@@ -1158,7 +1163,8 @@
       ],
       "limitations": [
         "Requires periodic bouts of Odinsleep to recharge his vast cosmic vitality.",
-        "Must periodically enter the Odinsleep to rest and maintain his power"
+        "Must periodically enter the Odinsleep to rest and maintain his power",
+        "His power depends on Asgard's dimension and fades if he skips the Odinsleep (Official Handbook)."
       ],
       "sources": [
         {
@@ -1168,9 +1174,77 @@
         {
           "url": "https://marvelcinematicuniverse.fandom.com/wiki/Odin",
           "supports": "His dominion over the Nine Realms and divine magical feats."
+        },
+        {
+          "url": "https://marvel.fandom.com/wiki/Odin_Borson_(Earth-616)",
+          "supports": "Power Grid: superhuman strength (75-100 tons), virtually indestructible durability; Odinforce feats: Infinity (Thor #185-188), Seth (Journey into Mystery vol. 3 #513), Galactus (Mighty Thor (2011) #5-6), War of the Serpent (Mighty Thor (2011) #7), Thanos Annual #1 ranking; Odinsleep and dependence on Asgard (Official Handbook)."
+        },
+        {
+          "url": "https://marvel.com/articles/comics/thor-lore-the-surtur-saga",
+          "supports": "Odin joins the war against Surtur with the Scepter Supreme, grows to Surtur's size and fights him hand to hand, then has Thor and Loki blast the ground so he and Surtur fall into Muspelheim (Thor #340-353)."
+        },
+        {
+          "url": "https://nickperon.com/thor-1970s/thor-188",
+          "supports": "Thor #188: freed from Infinity, Odin uses the Power Sceptre to restore all the damage Infinity did to the universe."
+        },
+        {
+          "url": "https://www.marvel.com/comics/guides/1048/odin",
+          "supports": "Official Marvel character guide: defeats Laufey (Journey into Mystery #112); Surtur Saga (Thor #353); rebuilds Asgard and the Bifrost with a gesture (Fear Itself #1); sacrifice against the Celestials (Thor #300)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Odin_(Marvel_Comics)",
+          "supports": "Vast strength, stamina and durability far beyond a normal Asgardian; prevents Surtur lighting Twilight (Thor #353); compresses a planet's population into the Mangog and banishes it (Thor #154-157)."
         }
       ],
       "feats": [
+        {
+          "claim": "Grew to Surtur's size, fought him hand to hand and stopped him lighting Twilight, then had Thor and Loki blast the ground so he dragged Surtur with him into Muspelheim.",
+          "citation": "Thor #340-353 (1984-85), the Surtur Saga",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 3
+        },
+        {
+          "claim": "While bound to Infinity his power destroyed galaxies; once freed he used the Power Sceptre to restore all of the damage done to the universe.",
+          "citation": "Thor #185-188 (1970-71)",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 4
+        },
+        {
+          "claim": "Fought Galactus in space, grew to match his size and stunned him with a headbutt.",
+          "citation": "The Mighty Thor (2011) #4-6",
+          "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "source": 2
+        },
+        {
+          "claim": "Thanos, holding the Infinity Gauntlet, ranked Odin as an equal of Galactus.",
+          "citation": "Thanos Annual #1",
+          "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "source": 2
+        },
+        {
+          "claim": "His battle with Seth 'shattered galaxies, reignited dying suns' and began tearing at the fabric of the Multiverse.",
+          "citation": "Journey into Mystery (vol. 3) #513",
+          "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "source": 2
+        },
+        {
+          "claim": "Compressed a whole planet's population into the Mangog and later banished it.",
+          "citation": "Thor #154-157 (1968)",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 6
+        },
+        {
+          "claim": "Rebuilt Asgard and the Bifrost with a gesture and turned Asgard into a war engine against the Serpent.",
+          "citation": "Fear Itself #1-7 (2011)",
+          "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "source": 2
+        },
+        {
+          "claim": "Entered the Destroyer armor empowered by Asgard's life force to confront the Celestial Fourth Host, then revived Thor and Brunnhilde.",
+          "citation": "Thor #300-301 (1980)",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 5
+        },
         {
           "claim": "Stripped Thor of his divine power, enchanted Mjolnir so only the worthy could wield it, and banished both to Earth in a single spell.",
           "citation": "Thor (2011 film)",
@@ -1216,12 +1290,38 @@
         "The exact mechanics of how his death instantly released Hela from her confinement.",
         "Unverified (cited source failed the automatic check): Conquered the Nine Realms alongside Hela, then banished her to Hel, binding his life force to her prison.",
         "Unverified result (cited source failed the automatic check): win vs Hela",
-        "Full extent of his power output at his absolute historical prime.",
         "The MCU Wiki describes Odin beating Laufey in single combat and defeating Hela and Surtur, but gives no film citation; these may come from tie-ins rather than films or Disney+ series, so they are not listed as results.",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
+        "Comics feats added 2026-12-21 at the owner's request (Thor #154-353, Mighty Thor (2011), Fear Itself); losses kept in view: the Mangog outlasted Odin and Thor (Mighty Thor vol. 2 #703-706), Malekith captured him (War of the Realms #4-6)."
       ],
       "researchStatus": "provisional",
-      "earlierSummary": "Odin is the Allfather of Asgard, wielding immense cosmic-level magic, divine strength, and the power of the Odinforce."
+      "earlierSummary": "Odin is the Allfather of Asgard, wielding immense cosmic-level magic, divine strength, and the power of the Odinforce.",
+      "notableResults": [
+        {
+          "opponent": "Laufey",
+          "result": "win",
+          "citation": "Journey into Mystery #112 (1965)",
+          "note": "Killed the Frost Giant king in battle and took the throne of Asgard.",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 5
+        },
+        {
+          "opponent": "Surtur",
+          "result": "draw",
+          "citation": "Thor #353 (1985)",
+          "note": "Fought him hand to hand at giant size and stopped Ragnarok, at the cost of falling into Muspelheim with him.",
+          "depiction": "Thor (Marvel Comics, 1962-)",
+          "source": 3
+        },
+        {
+          "opponent": "Cul (the Serpent)",
+          "result": "win",
+          "citation": "The Mighty Thor (2011) #7",
+          "note": "Defeated and imprisoned his brother in the original War of the Serpent.",
+          "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
+          "source": 2
+        }
+      ]
     },
     {
       "id": "mcu:Odin|Odin in Destroyer Armor",

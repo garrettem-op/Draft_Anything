@@ -33,7 +33,7 @@ test('conventional transformed fighters remain susceptible to high-order counter
 const keys=['spd','agi','str','siz','lep','end','tch','acc','ref','iq','clu','ldr'];
 const hero=(pool,n,a=Array(12).fill(90))=>({pool,n,id:pool+':'+n,a});
 function form(c,f){return {...c,n:f.name,variantBase:c.n,variantAbilities:variantAbilityProfile(c,f),a:c.a.map((v,i)=>Math.min(99,v+(f.changes[keys[i]]||0)))};}
-const odin=form(hero('mcu','Odin',[72,62,94,76,82,82,88,92,82,96,86,94]),expansion['mcu:Odin'][1]);
+const odin=form(hero('mcu','Odin',[84,70,97,82,90,97,94,92,88,96,94,99]),expansion['mcu:Odin'][1]);
 const melkor=form(hero('lotr','Morgoth (Melkor)'),expansion['lotr:Morgoth (Melkor)'][0]);
 const spectre=hero('dc','The Spectre'),mxy=hero('dc','Mister Mxyzptlk'),lucifer=hero('dc','Lucifer Morningstar');
 const team=cs=>({rating:100,rows:cs.map((cand,i)=>({cand,fit:95,pos:{id:['tk1','tk2','d1','d2','d3'][i],tank:i<2}}))});

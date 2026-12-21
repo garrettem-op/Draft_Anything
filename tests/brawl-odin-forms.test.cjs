@@ -4,7 +4,7 @@ const expansion=require('../data/campaign-variant-expansion.js');
 const {variantAbilityProfile}=require('../data/variant-abilities.js');
 const {brawlAbilityOf}=require('../data/brawl-attack-profiles.js');
 const {apexRankOf,resolveBrawlCombat}=require('../data/brawl-combat.js');
-const base={pool:'mcu',id:'mcu:Odin',n:'Odin',a:[72,62,94,76,82,82,88,92,82,96,86,94]};
+const base={pool:'mcu',id:'mcu:Odin',n:'Odin',a:[84,70,97,82,90,97,94,92,88,96,94,99]};
 const keys=['spd','agi','str','siz','lep','end','tch','acc','ref','iq','clu','ldr'];
 function form(c,f){return {...c,n:f.name,variantBase:c.n,variantAbilities:variantAbilityProfile(c,f),a:c.a.map((v,i)=>Math.min(99,Math.max(1,v+(f.changes[keys[i]]||0))))};}
 function solo(c){return {rating:95,rows:[{pos:{id:'tk1',tank:true},fit:95,cand:c}]};}
