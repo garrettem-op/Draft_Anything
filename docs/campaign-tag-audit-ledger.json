@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 316,
-    "abilityGranted": 1731,
-    "abilityMissing": 15741,
+    "abilityGranted": 1732,
+    "abilityMissing": 15740,
     "traitGranted": 862,
     "traitRejected": 13,
     "traitUnreviewed": 4949,
@@ -7473,6 +7473,7 @@
         "abilities": {
           "granted": [
             "magic",
+            "electric",
             "teleport"
           ],
           "notGranted": [
@@ -7481,7 +7482,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing",

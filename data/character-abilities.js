@@ -7888,6 +7888,9 @@ const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
 /* Owner rulings from the editing hub's ruling challenges (players challenged a Campaign verdict; GMAN
    approved it in the hub on 2026-12-20). One record per approved challenge; see docs/EDITING_HUB.md. */
 const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
+  "mcu:Odin": [
+    {"tag": "electric", "tags": ["electric-control"], "kind": "electric-control", "feat": "Odin's command of the Odinforce lets him generate lightning, control storms and project destructive energy blasts (Thor comics depiction of the All-Father).", "source": "https://marvel.fandom.com/wiki/Odin_Borson_(Earth-616)", "continuity": "Marvel comics (Thor), Odin Borson of Earth-616", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, editing hub change set set-mxxnx3qi, 2026-12-21): the Odinforce counts as electric.", "audit": "2026-12-21-hub"},
+  ],
   "toons:Maui": [
     {"tag": "aquatic", "tags": ["swimmer"], "kind": "swimmer", "feat": "In Moana 2 (2024), Maui transforms into Shark Maui and dives into the ocean; later Shark Maui launches from the sea and bites a threatening storm tentacle.", "source": "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf", "continuity": "Moana 2 (2024), screenplay", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvh63u3, 2026-12-20).", "audit": "2026-12-20-hub"},
   ],
@@ -8237,7 +8240,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Ironheart": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
     "Valkyrie": ["flight", "pilot", "mount"],
     "Loki": ["magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport"],
-    "Odin": ["magic", "spellcaster", "teleport", "portals", "teleports-others"],
+    "Odin": ["magic", "spellcaster", "electric", "electric-control", "teleport", "portals", "teleports-others"],
     "Hela": ["healing", "self-regeneration"],
     "Heimdall": ["psychic", "telepathy", "teleport", "portals", "teleports-others"],
     "Sif": [],
