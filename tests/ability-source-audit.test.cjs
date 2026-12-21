@@ -57,7 +57,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-19: editing hub set-mxuxdeh9, owner ruling: Superboy (Conner Kent) ice breath (ice grant).
 // Moved 2026-12-20: editing hub ruling challenges, 10 owner-ruling grants (Maui aquatic, Samus electric, Watcher/Zouwu/Tulkas/Vader magic,
 //   Voldemort/Bloody Baron stealth, Big Bird flight, Arthas teleport; Tulkas magic dispute became a 'ruling').
-const PINNED_INDEX_DIGEST = 'cbff282a13609ba41cb8b44e5ace907447dca864dbc8a73a79ee9216e84e13a2';
+// Moved 2026-12-21: editing hub set-mxxnx3qi, owner ruling: Odin electric (Odinforce).
+const PINNED_INDEX_DIGEST = '4970fce06a6643d39b57cbb0650fc4238f9f7cf8e3b7d8dae3f9da766156cb1c';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

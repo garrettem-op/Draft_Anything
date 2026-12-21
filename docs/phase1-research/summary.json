@@ -24,10 +24,10 @@
     "base": 1456,
     "forms": 316,
     "cells": 28352,
-    "yes": 3092,
+    "yes": 3093,
     "no": 9624,
-    "needsReview": 15636,
-    "existingSourceYes": 1476,
+    "needsReview": 15635,
+    "existingSourceYes": 1477,
     "existingCarryoverYes": 255,
     "existingTraitYes": 722,
     "individualFormYes": 436,
@@ -54,9 +54,9 @@
       "mcu": {
         "characters": 184,
         "forms": 93,
-        "yes": 519,
+        "yes": 520,
         "no": 884,
-        "needsReview": 3029
+        "needsReview": 3028
       },
       "toons": {
         "characters": 152,

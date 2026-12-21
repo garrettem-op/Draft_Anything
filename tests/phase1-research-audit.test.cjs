@@ -138,7 +138,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 8 forms a reviewed disposition, replacing their needs-review placeholders.
  // 15646 -> 15645 on 2026-12-19: editing hub owner ruling (set-mxuxdeh9) settled Superboy (Conner Kent) ice as yes.
  // 15645 -> 15636 on 2026-12-20: the 10 editing hub ruling challenges (owner rulings) settled 9 needs-review tags as yes.
- assert.equal(load().summary.needsReview,15636);
+ // 15636 -> 15635 on 2026-12-21: editing hub owner ruling (set-mxxnx3qi) settled Odin electric as yes.
+ assert.equal(load().summary.needsReview,15635);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

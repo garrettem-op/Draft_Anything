@@ -1,10 +1,10 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "cbff282a13609ba41cb8b44e5ace907447dca864dbc8a73a79ee9216e84e13a2",
- "grants": 1731,
+ "indexDigest": "4970fce06a6643d39b57cbb0650fc4238f9f7cf8e3b7d8dae3f9da766156cb1c",
+ "grants": 1732,
  "totals": {
-  "owner-ruling": 36,
+  "owner-ruling": 37,
   "corroborated": 10,
   "credible": 1304,
   "needs-review": 126,
@@ -12,7 +12,7 @@
   "unsourced": 255
  },
  "checkedBy": {
-  "owner": 36,
+  "owner": 37,
   "review": 441,
   "automated": 999,
   "none": 255
@@ -27,7 +27,7 @@
    "unsourced": 0
   },
   "mcu": {
-   "owner-ruling": 2,
+   "owner-ruling": 3,
    "corroborated": 0,
    "credible": 167,
    "needs-review": 8,
@@ -173,7 +173,7 @@
    "unsourced": 9
   },
   "electric": {
-   "owner-ruling": 1,
+   "owner-ruling": 2,
    "corroborated": 0,
    "credible": 86,
    "needs-review": 3,
@@ -222,7 +222,7 @@
   }
  },
  "communityOnly": {
-  "owner-ruling": 29,
+  "owner-ruling": 30,
   "corroborated": 0,
   "credible": 1018,
   "needs-review": 108,
@@ -232,7 +232,7 @@
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 313,
-  "community\t*.fandom.com": 717,
+  "community\t*.fandom.com": 718,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -2313,6 +2313,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "All-Father sorcery"
+  },
+  {
+   "id": "mcu:Odin",
+   "pool": "mcu",
+   "character": "Odin",
+   "tag": "electric",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Odin_Borson_(Earth-616)"
   },
   {
    "id": "mcu:Odin",
