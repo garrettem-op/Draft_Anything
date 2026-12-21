@@ -1356,15 +1356,17 @@ canvas.lobby-lineup.strip { display: none; }
   .lobby-team.theirs .lobby-slot { flex-direction: column-reverse; }
   .lobby-hex { width: 44px; height: 49px; } .lobby-hex .lobby-fig, .lobby-hex > i { width: 39px; height: 44px; font-size: 13px; } .lobby-hex .lobby-fig .hero-fig { width: 38px; height: 38px; }
   .lobby-who small { display: none; } .lobby-who b { font-size: 9.5px; font-weight: 600; max-width: 54px; }
+  .lobby-slot:not(.filled) .lobby-who b { white-space: normal; overflow-wrap: anywhere; line-height: 1; }
   .lobby-team.theirs .lobby-hex { width: 34px; height: 38px; } .lobby-team.theirs .lobby-hex .lobby-fig, .lobby-team.theirs .lobby-hex > i { width: 30px; height: 34px; } .lobby-team.theirs .lobby-hex .lobby-fig .hero-fig { width: 29px; height: 29px; }
   /* Phone: the line-up stands in the portrait strip itself; each figure is its slot's button. */
   .lobby-stage { display: none; }
   .lobby-team .lobby-slots { position: relative; flex: 1 1 auto; max-height: none; overflow: hidden; }
   .lobby-team.live canvas.lobby-lineup.strip { display: block; }
-  .lobby-team.live .lobby-slot, .lobby-team.live.theirs .lobby-slot { flex: 1 1 0; width: auto; min-width: 0; height: 84px; justify-content: flex-end; flex-direction: column; }
-  .lobby-team.live.theirs .lobby-slot { height: 62px; }
+  .lobby-team.live .lobby-slot, .lobby-team.live.theirs .lobby-slot { flex: 1 1 0; width: auto; min-width: 0; height: 84px; padding: 2px 1px; justify-content: flex-end; flex-direction: column; }
+  .lobby-team.live.theirs .lobby-slot { min-height: 62px; height: auto; }
   .lobby-team.live .lobby-slot.filled .lobby-hex { display: none; }
-  .lobby-team.live .lobby-slot:not(.filled) .lobby-hex { opacity: .55; transform: scale(.72); transform-origin: 50% 100%; margin-bottom: -2px; }
+  .lobby-team.live .lobby-slot:not(.filled) .lobby-hex { max-width: 100%; height: auto; aspect-ratio: 44 / 49; opacity: .55; transform: scale(.72); transform-origin: 50% 100%; margin-bottom: -2px; }
+  .lobby-team.live .lobby-slot:not(.filled) .lobby-hex > i { width: 89%; height: 90%; }
   .lobby-team.live .lobby-who { width: 100%; } .lobby-team.live .lobby-who b { max-width: 100%; font-size: 9px; text-overflow: clip; }
   .lobby-team.live.theirs .lobby-slot { flex-direction: column; }
   .picker.lobby .lobby-main .picker-current.hero-preview { min-height: 96px; padding: 8px 10px; gap: 10px; }
@@ -5382,7 +5384,7 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
   const rows = spots.map(p => {
     const c = roster?.[p.id];
     const hex = `<span class="lobby-hex">${c ? heroFigure(c, { cls: 'lobby-fig' }) || '<i>' + esc(p.ab) + '</i>' : '<i>?</i>'}</span>`;
-    const who = `<span class="lobby-who"><small>${esc(p.nm)}</small><b>${c ? esc(c.n) : 'Open'}</b></span>`;
+    const who = `<span class="lobby-who">${c ? `<small>${esc(p.nm)}</small>` : ''}<b>${esc(c ? c.n : p.nm)}</b></span>`;
     if (o.theirs && !o.act) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
     if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
     return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''} ${o.placing && !c ? 'target' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c || o.placing && c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
