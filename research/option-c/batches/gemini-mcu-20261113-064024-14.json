@@ -1198,13 +1198,13 @@
       ],
       "feats": [
         {
-          "claim": "Grew to Surtur's size, fought him hand to hand and stopped him lighting Twilight, then had Thor and Loki blast the ground so he dragged Surtur with him into Muspelheim.",
+          "claim": "Grew to Surtur's size by his own power and fought him hand to hand, stopping him lighting Twilight; the finish was assisted: Thor and Loki blasted the ground so he dragged Surtur with him into Muspelheim.",
           "citation": "Thor #340-353 (1984-85), the Surtur Saga",
           "depiction": "Thor (Marvel Comics, 1962-)",
           "source": 3
         },
         {
-          "claim": "While bound to Infinity his power destroyed galaxies; once freed he used the Power Sceptre to restore all of the damage done to the universe.",
+          "claim": "While bound to Infinity his power destroyed galaxies; once freed he used the Power Sceptre (an artifact) to restore all of the damage done to the universe.",
           "citation": "Thor #185-188 (1970-71)",
           "depiction": "Thor (Marvel Comics, 1962-)",
           "source": 4
@@ -1238,12 +1238,6 @@
           "citation": "Fear Itself #1-7 (2011)",
           "depiction": "Marvel Comics Earth-616 (Journey into Mystery, Mighty Thor, Fear Itself)",
           "source": 2
-        },
-        {
-          "claim": "Entered the Destroyer armor empowered by Asgard's life force to confront the Celestial Fourth Host, then revived Thor and Brunnhilde.",
-          "citation": "Thor #300-301 (1980)",
-          "depiction": "Thor (Marvel Comics, 1962-)",
-          "source": 5
         },
         {
           "claim": "Stripped Thor of his divine power, enchanted Mjolnir so only the worthy could wield it, and banished both to Earth in a single spell.",
@@ -1292,7 +1286,8 @@
         "Unverified result (cited source failed the automatic check): win vs Hela",
         "The MCU Wiki describes Odin beating Laufey in single combat and defeating Hela and Surtur, but gives no film citation; these may come from tie-ins rather than films or Disney+ series, so they are not listed as results.",
         "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified.",
-        "Comics feats added 2026-12-21 at the owner's request (Thor #154-353, Mighty Thor (2011), Fear Itself); losses kept in view: the Mangog outlasted Odin and Thor (Mighty Thor vol. 2 #703-706), Malekith captured him (War of the Realms #4-6)."
+        "Comics feats added 2026-12-21 at the owner's request (Thor #154-353, Mighty Thor (2011), Fear Itself); losses kept in view: the Mangog outlasted Odin and Thor (Mighty Thor vol. 2 #703-706), Malekith captured him (War of the Realms #4-6).",
+        "Odin's Destroyer-armor fight with the Fourth Host (Thor #300-301) is evidence for the Odin in Destroyer Armor form, not the base."
       ],
       "researchStatus": "provisional",
       "earlierSummary": "Odin is the Allfather of Asgard, wielding immense cosmic-level magic, divine strength, and the power of the Odinforce.",
@@ -1309,7 +1304,7 @@
           "opponent": "Surtur",
           "result": "draw",
           "citation": "Thor #353 (1985)",
-          "note": "Fought him hand to hand at giant size and stopped Ragnarok, at the cost of falling into Muspelheim with him.",
+          "note": "Fought him hand to hand at giant size and stopped Ragnarok; assisted finish (Thor and Loki opened the ground), and he fell into Muspelheim with him.",
           "depiction": "Thor (Marvel Comics, 1962-)",
           "source": 3
         },
