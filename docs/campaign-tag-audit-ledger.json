@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 316,
-    "abilityGranted": 1732,
-    "abilityMissing": 15740,
+    "abilityGranted": 1733,
+    "abilityMissing": 15739,
     "traitGranted": 862,
     "traitRejected": 13,
     "traitUnreviewed": 4949,
@@ -6134,7 +6134,8 @@
             "flight",
             "magic",
             "psychic",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "aquatic",
@@ -6143,7 +6144,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"

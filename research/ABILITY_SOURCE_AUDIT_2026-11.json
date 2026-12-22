@@ -1,10 +1,10 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "4970fce06a6643d39b57cbb0650fc4238f9f7cf8e3b7d8dae3f9da766156cb1c",
- "grants": 1732,
+ "indexDigest": "44b9917b922091a104eb7bdd4e94f3c16e18acd786d50600ef3b130b49217859",
+ "grants": 1733,
  "totals": {
-  "owner-ruling": 37,
+  "owner-ruling": 38,
   "corroborated": 10,
   "credible": 1304,
   "needs-review": 126,
@@ -12,7 +12,7 @@
   "unsourced": 255
  },
  "checkedBy": {
-  "owner": 37,
+  "owner": 38,
   "review": 441,
   "automated": 999,
   "none": 255
@@ -27,7 +27,7 @@
    "unsourced": 0
   },
   "mcu": {
-   "owner-ruling": 3,
+   "owner-ruling": 4,
    "corroborated": 0,
    "credible": 167,
    "needs-review": 8,
@@ -205,7 +205,7 @@
    "unsourced": 13
   },
   "healing": {
-   "owner-ruling": 0,
+   "owner-ruling": 1,
    "corroborated": 0,
    "credible": 93,
    "needs-review": 22,
@@ -222,7 +222,7 @@
   }
  },
  "communityOnly": {
-  "owner-ruling": 30,
+  "owner-ruling": 31,
   "corroborated": 0,
   "credible": 1018,
   "needs-review": 108,
@@ -302,7 +302,7 @@
   "community\tvengeanceunbound.blogspot.com": 2,
   "community\tmightyavengers.net": 2,
   "editorial\tcatalog.afi.com": 1,
-  "community\tuncannyxmen.net": 4,
+  "community\tuncannyxmen.net": 5,
   "editorial\tgamesradar.com": 2,
   "community\tcomicbookrealm.com": 1,
   "editorial\tcbr.com": 3,
@@ -1569,6 +1569,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Opens sling-ring portals for himself and others"
+  },
+  {
+   "id": "mcu:Doctor Strange",
+   "pool": "mcu",
+   "character": "Doctor Strange",
+   "tag": "healing",
+   "status": "owner-ruling",
+   "checkedBy": "owner",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncannyxmen.net/comics/issue/new-avengers-2nd-series-2"
   },
   {
    "id": "mcu:Black Panther",
