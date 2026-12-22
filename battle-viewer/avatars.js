@@ -28,7 +28,7 @@
     Flying: ['#9fb8ea', null], Bug: ['#9dba2c', null], Normal: ['#c9b79a', null], Ground: ['#c9a45c', null], Fighting: ['#c0543c', null], Psychic: ['#f06a9a', 'psychic'],
     Rock: ['#a8935a', null], Steel: ['#9aa7b8', null], Ice: ['#8fd8e8', 'ice'], Ghost: ['#6a5a9a', null], Dragon: ['#6a5ae0', null] };
   const HOUSE = { Gryffindor: ['#8f1f2a', '#e0a82e'], Slytherin: ['#1f6b45', '#b8c0c8'], Ravenclaw: ['#23427a', '#a8763a'], Hufflepuff: ['#e0b82e', '#2a2018'] };
-  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff' };
+  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', light: '#fff8d8', energy: '#7fd4ff' };
 
   // What an emoji on a roster card says about the figure. [ears, face, colour, extra]
   const EMOJI = {
@@ -225,7 +225,7 @@
     const bw = 15 * s.bulk, HY = -20, skin = s.skin, ghost = s.ghostly ? .78 : 1;
     c.globalAlpha = ghost;
 
-    if (s.aura) { const g = c.createRadialGradient(0, -4, 8, 0, -4, 62); g.addColorStop(0, AURA[s.aura] + 'cc'); g.addColorStop(1, AURA[s.aura] + '00'); c.fillStyle = g; c.beginPath(); c.arc(0, -4, 62, 0, 7); c.fill(); }
+    if (AURA[s.aura]) { const g = c.createRadialGradient(0, -4, 8, 0, -4, 62); g.addColorStop(0, AURA[s.aura] + 'cc'); g.addColorStop(1, AURA[s.aura] + '00'); c.fillStyle = g; c.beginPath(); c.arc(0, -4, 62, 0, 7); c.fill(); }
     if (!bust) {
       // behind the body
       if (s.back === 'cape') { poly([[-bw + 2, 8], [bw - 2, 8], [bw + 12, 47], [-bw - 12, 47]]); fs(s.cape || shade(s.outfit, .7)); }
@@ -389,7 +389,7 @@
     c.restore();
   }
 
-  const api = { spec, draw, LOOKS: Object.assign({}, LOOKS, MORE) };
+  const api = { spec, draw, AURA, LOOKS: Object.assign({}, LOOKS, MORE) };
   if (root) root.DA_AVATARS = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

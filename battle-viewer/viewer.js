@@ -346,7 +346,7 @@
       // Step back, spring in, and bounce off a little past where it started.
       const back = u < REL ? Math.sin(u / REL * Math.PI / 2) * 13 : u < .55 ? 13 * (1 - (u - REL) / (.55 - REL)) : 0;
       const q2 = clamp((u - .55) / .45, 0, 1);
-      const k = u < REL ? 0 : u < .55 ? Math.pow((u - REL) / (.55 - REL), 1.6) : 1 - easeInOut(q2);
+      const k = u < REL ? 0 : u < .55 ? Math.pow((u - REL) / (.55 - REL), 1.25) : 1 - easeInOut(q2);
       const off = u < .55 ? back : Math.sin(q2 * Math.PI) * 10;
       if (!f.blink) { p.x -= dx / len * off; p.y -= dy / len * off; }
       if (f.blink) { const there = u > .22 && u < .8; alpha = Math.abs(u - .22) < .08 || Math.abs(u - .8) < .08 ? .25 : 1; if (there) { p.x += dx / len * reach; p.y += dy / len * reach; } }
@@ -1400,31 +1400,48 @@
     }
   }
 
+  // Draws one part of the picture. If it fails, only that part is missing: the rest of the frame is still
+  // drawn, the canvas is put back as it was, and playback goes on. Each failure is reported once.
+  function part(c, cache, name, fn) {
+    const saves = cache.saves; let depth = saves ? saves.n : 0;
+    try { fn(); } catch (error) {
+      while (saves && saves.n > depth) c.restore();
+      const key = name + ': ' + (error && error.message);
+      if (!cache.problems.includes(key)) { cache.problems.push(key); if (typeof console !== 'undefined') console.warn('Battle viewer could not draw ' + key); }
+    }
+  }
+  // Counts a context's open save() calls, so a part that fails halfway can be unwound.
+  function countSaves(c) {
+    const saves = { n: 0 }, save = c.save, restore = c.restore;
+    c.save = function () { saves.n++; return save.call(c); };
+    c.restore = function () { if (saves.n > 0) saves.n--; return restore.call(c); };
+    return saves;
+  }
   function render(c, tl, t, cache) {
     const s = shakeAt(tl, t);
     c.save(); c.translate(s.x, s.y);
     if (cache.terrain) c.drawImage(cache.terrain, 0, 0, VW, VH); else drawTerrain(c, tl);
     // The latest marks are enough: a long fight does not have to redraw all of them.
     let shown = 0;
-    for (let i = tl.marks.length - 1; i >= 0 && shown < 36; i--) if (tl.marks[i].t <= t) { FX.drawMark(c, tl.marks[i], t); shown++; }
-    drawArmies(c, tl, t);
-    drawTactics(c, tl, t);
+    for (let i = tl.marks.length - 1; i >= 0 && shown < 36; i--) if (tl.marks[i].t <= t) { part(c, cache, 'a ground mark', () => FX.drawMark(c, tl.marks[i], t)); shown++; }
+    part(c, cache, 'the armies', () => drawArmies(c, tl, t));
+    part(c, cache, 'the army tactics', () => drawTactics(c, tl, t));
     const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || a.home.y - b.home.y);
-    for (const f of order) drawFighter(c, tl, f, t, cache.images);
+    for (const f of order) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
     for (const e of tl.events) {
       if (e.t > t) break;
-      if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images);
+      part(c, cache, e.style || e.type, () => { if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images); });
     }
-    drawMedium(c, tl, t);
+    part(c, cache, 'the air or water', () => drawMedium(c, tl, t));
     c.restore();
-    drawHud(c, tl, t);
-    drawOverlays(c, tl, t);
+    part(c, cache, 'the scoreboard', () => drawHud(c, tl, t));
+    part(c, cache, 'the captions', () => drawOverlays(c, tl, t));
   }
 
   // ---------------------------------------------------------------- player
   function create(canvas, replay, options = {}) {
     const tl = build(replay), ctx = canvas.getContext('2d');
-    const cache = { terrain: null, images: new Map() };
+    const cache = { terrain: null, images: new Map(), problems: [], saves: countSaves(ctx) };
     const doc = canvas.ownerDocument;
     const off = doc.createElement('canvas'); off.width = VW; off.height = VH;
     drawTerrain(off.getContext('2d'), tl); cache.terrain = off;
@@ -1443,6 +1460,7 @@
     }
     function frame(now) {
       if (dead) return;
+      raf = doc.defaultView.requestAnimationFrame(frame); // first, so an error in this frame cannot end playback
       const dt = Math.min(.1, (now - last) / 1000); last = now;
       if (playing) {
         // Brief slow motion around a knockout.
@@ -1456,10 +1474,9 @@
         if (t >= tl.duration) playing = false;
       }
       draw();
-      raf = doc.defaultView.requestAnimationFrame(frame);
     }
     const api = {
-      timeline: tl, duration: tl.duration,
+      problems: cache.problems, timeline: tl, duration: tl.duration,
       get time() { return t; }, get playing() { return playing; }, get speed() { return speed; },
       play() { if (t >= tl.duration) t = 0; playing = true; },
       pause() { playing = false; },
@@ -1476,7 +1493,7 @@
     return api;
   }
 
-  const api = { build, create, describe, hpAt, VW, VH, INTRO };
+  const api = { build, create, describe, hpAt, posAt: fighterPos, VW, VH, INTRO };
   if (root) root.DA_BATTLE_VIEWER = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);
