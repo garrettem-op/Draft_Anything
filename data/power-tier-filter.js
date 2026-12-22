@@ -5,7 +5,7 @@
  * dealt, drafted by the CPU or reachable through a power surge.
  *
  * A character's tier is read from the battle engine's own signature attack, so the filter and the fights
- * always agree (no second list to keep in step):
+ * agree, except for the few label-only owner rulings in LABEL_TIERS:
  *   God tier   intrinsic cosmic rank (Galactus, Odin, the Spectre...), a flagship Apex form, or a reviewed
  *              signature of power tier 4 or 5 (planetary, cosmic or reality-affecting; the paramount power
  *              of a high-powered setting). Rubric: docs/option-c/POWER_TIERS.md.
@@ -75,6 +75,13 @@
     'dc:killer-croc': 'powered', 'lotr:beorn': 'powered', 'lotr:elwing': 'powered',
     'actionmovies:t-800-terminator-2': 'powered', 'actionmovies:t-1000': 'powered', 'actionmovies:agent-smith': 'powered'
   });
+  // Label-only owner rulings: the label a player filters by, where it should differ from the main attack's tier.
+  // Fights never read this, so combat is unchanged. Keyed by name, forms as 'Base|Form'.
+  // Wolverine (owner ruling 2026-12-22): his healing factor is a major power his claw attack does not show.
+  // Hellverine and Phoenix Wolverine keep the tier of their own attacks.
+  const LABEL_TIERS = Object.freeze({
+    'mcu:Wolverine': 'super', 'mcu:Wolverine|Old Man Logan': 'super', 'mcu:Wolverine|Weapon X Wolverine': 'super'
+  });
   function unsignedTier(c) {
     const id = c.id || '';
     if (UNSIGNED_POWERS[id]) return UNSIGNED_POWERS[id];
@@ -89,6 +96,7 @@
   function tierOf(c) {
     if (!c || !c.pool) return 'normal';
     const key = c.pool + ':' + (c.variantBase ? c.variantBase + '|' : '') + c.n;
+    if (LABEL_TIERS[key]) return LABEL_TIERS[key];
     if (tierCache.has(key)) return tierCache.get(key);
     const bc = combat();
     const ability = bc && typeof bc.signatureOf === 'function' ? bc.signatureOf(c) : null;

@@ -22,6 +22,21 @@ test('tiers are read from the battle engine: intrinsic cosmic rank and tier 4+ a
   assert.equal(tierOf('nba', 'Michael Jordan'), 'normal');
 });
 
+test('Wolverine is labelled Super by owner ruling (2026-12-22) while his attack tier stays 2', () => {
+  const r = JSON.parse(run(`JSON.stringify((() => {
+    const c = ocCand('mcu', 'Wolverine'), out = {};
+    const read = x => [DA_TIER_FILTER.tierOf(x), DA_BRAWL_COMBAT.signatureOf(x).tier];
+    out.base = read(c);
+    for (const name of ['Old Man Logan', 'Weapon X Wolverine', 'Hellverine (Logan)', 'Phoenix Wolverine'])
+      out[name] = read(variantRoster({ sport: 'brawl', roster: { d1: c }, surge: [{ id: c.id, name }] }).d1);
+    const offered = tiers => draftCands('mcu', tiers).some(x => x.n === 'Wolverine');
+    out.offered = [offered(['super']), offered(['powered'])];
+    return out;
+  })())`));
+  assert.deepEqual(r, { base: ['super', 2], 'Old Man Logan': ['super', 2], 'Weapon X Wolverine': ['super', 2],
+    'Hellverine (Logan)': ['super', 3], 'Phoenix Wolverine': ['god', 4], offered: [true, false] });
+});
+
 test('characters with real powers but no engine signature are not filed under No powers (owner report 2026-12-15)', () => {
   for (const [pool, name] of [['mcu', 'Spider-Man'], ['mcu', 'Groot'], ['mcu', 'Deadpool'], ['mcu', 'Heimdall'], ['mcu', 'Captain America'],
     ['dc', 'Plastic Man'], ['dc', 'Beast Boy'], ['toons', 'Mr. Incredible'], ['pokemon', 'Magikarp'], ['rangers', 'Red Ranger']])
