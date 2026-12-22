@@ -58,7 +58,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-20: editing hub ruling challenges, 10 owner-ruling grants (Maui aquatic, Samus electric, Watcher/Zouwu/Tulkas/Vader magic,
 //   Voldemort/Bloody Baron stealth, Big Bird flight, Arthas teleport; Tulkas magic dispute became a 'ruling').
 // Moved 2026-12-21: editing hub set-mxxnx3qi, owner ruling: Odin electric (Odinforce).
-const PINNED_INDEX_DIGEST = '4970fce06a6643d39b57cbb0650fc4238f9f7cf8e3b7d8dae3f9da766156cb1c';
+// Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
+const PINNED_INDEX_DIGEST = '44b9917b922091a104eb7bdd4e94f3c16e18acd786d50600ef3b130b49217859';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

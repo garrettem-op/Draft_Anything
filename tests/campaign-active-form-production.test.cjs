@@ -451,3 +451,12 @@ test('Owner ruling accepts Link and Ancient Hero armor; Power Girl is explicitly
     assert.notEqual(base(powerGirl,'kids',fresh(),side).source,'missing-trait-evidence');
   }
 });
+
+test('Doctor Strange and his Black Priest form play The Medics (owner ruling 2026-12-22)',()=>{
+  const strange=get('mcu','Doctor Strange');
+  for(const side of ['player','cpu']){
+    assert.equal(!!base(strange,'healing',fresh(),side).allowed,true,'base '+side);
+    assert.equal(!!inForm(strange,'Black Priest Doctor Strange','healing',fresh(),side).allowed,true,'Black Priest '+side);
+  }
+  assert.equal(!!surged(strange,'Black Priest Doctor Strange','healing').allowed,true);
+});

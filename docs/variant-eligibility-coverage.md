@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 316 |
 | Forms with at least one reviewed decision | 316 |
-| Reviewed form decisions | 863 |
+| Reviewed form decisions | 864 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -216,7 +216,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Doctor Doom → God Emperor Doom | magic | — |
 | mcu:Doctor Doom → Infamous Iron Man (Victor von Doom) | tech, magic | — |
 | mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
-| mcu:Doctor Strange → Black Priest Doctor Strange | magic | — |
+| mcu:Doctor Strange → Black Priest Doctor Strange | magic, healing | — |
 | mcu:Doctor Strange → Damnation Ghost Rider | fire, healing, red | aquatic, ice, electric, tech, stealth, giants, kids, mortal |
 | mcu:Doctor Strange → Defender Strange | magic | — |
 | mcu:Doctor Strange → God of Magic Strange | magic | — |

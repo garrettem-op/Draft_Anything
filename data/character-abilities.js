@@ -7888,6 +7888,9 @@ const CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS = {
 /* Owner rulings from the editing hub's ruling challenges (players challenged a Campaign verdict; GMAN
    approved it in the hub on 2026-12-20). One record per approved challenge; see docs/EDITING_HUB.md. */
 const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
+  "mcu:Doctor Strange": [
+    {"tag": "healing", "tags": ["self-regeneration"], "kind": "self-regeneration", "feat": "Stabbed by Wolverine's claws, Strange casts the Gorgerell self-healing spell from the Scroll of Melsalam on himself and carries on (New Avengers vol. 2 #2, 2010).", "source": "https://uncannyxmen.net/comics/issue/new-avengers-2nd-series-2", "continuity": "Marvel Comics Earth-616", "limitation": "Needs a spell; not a passive healing factor", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, 2026-12-22): Doctor Strange's self-healing spell counts for The Medics.", "audit": "2026-12-22-owner"},
+  ],
   "mcu:Odin": [
     {"tag": "electric", "tags": ["electric-control"], "kind": "electric-control", "feat": "Odin's command of the Odinforce lets him generate lightning, control storms and project destructive energy blasts (Thor comics depiction of the All-Father).", "source": "https://marvel.fandom.com/wiki/Odin_Borson_(Earth-616)", "continuity": "Marvel comics (Thor), Odin Borson of Earth-616", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, editing hub change set set-mxxnx3qi, 2026-12-21): the Odinforce counts as electric.", "audit": "2026-12-21-hub"},
   ],
@@ -8203,7 +8206,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Hawkeye": ["tech", "gadgets"],
     "Kate Bishop": ["tech", "gadgets"],
     "Spider-Man": ["tech", "powered-armor", "gadgets"],
-    "Doctor Strange": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "telekinesis", "teleport", "portals", "teleports-others"],
+    "Doctor Strange": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "telekinesis", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
     "Black Panther": ["tech", "powered-armor", "stealth", "infiltration"],
     "Captain Marvel": ["flight", "natural-flight", "teleport", "self-teleport"],
     "Scarlet Witch": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
