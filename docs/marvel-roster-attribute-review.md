@@ -106,3 +106,24 @@ Marvel Comics Earth-616 Simon Williams in his corporeal ionic-empowered state.
 | ldr | 75 | Team veteran without frequent formal command |
 
 [What are Wonder Man’s powers? Comics and final episode comparison](https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/) · [Powers; Equipment; Weaknesses; Origin](https://comicbookrealm.com/report/character/905/wonder%2Bman) · [Avengers vol. 3 #3, Fata Morgana](https://mightyavengers.net/comics/issue/avengers-3rd-series-3)
+
+### Odin
+
+Marvel Comics Earth-616 Odin Borson, the All-Father, with the Odinforce (the roster also covers the films; comics evidence counts equally under the 2026-11-20 research scope). Re-rated 2026-12-21 at the owner's request: the old row (average 83.8) sat below Thor, Loki and Hela with no recorded basis. Raw Strength stays under Thor's 99 because the Official Handbook rates Odin's unaided strength (75-100 tons) below Thor's 100+. Only unaided feats score the base ratings: equipment feats (Destroyer armor, Power Sceptre) and team feats are recorded as evidence but not counted, so the Destroyer form does not double-count them.
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 84 | Flies under his own Odinforce and rides Sleipnir; teleportation is not counted toward speed |
+| agi | 70 | Seasoned warrior king, not an acrobat |
+| str | 97 | Grows to Surtur's size and fights him hand to hand (Thor #353); stuns Galactus with a headbutt (Mighty Thor (2011) #5) |
+| siz | 82 | Can grow to giant size with the Odinforce (Thor #353; Mighty Thor (2011) #6) |
+| lep | 90 | Self-powered flight and levitation (Odinforce); teleportation not counted |
+| end | 97 | Handbook "virtually indestructible", unhurt by energy blasts from cosmic beings; survived the fall into Muspelheim with Surtur in his own body (Thor #353). The Destroyer armor's Fourth Host fight is not counted here; it belongs to the Odin in Destroyer Armor form |
+| tch | 94 | Defeated Laufey (Journey into Mystery #112) and the Serpent Cul (Mighty Thor (2011) #7); banished the Mangog (Thor #157) |
+| acc | 92 | Odinforce blasts and Gungnir |
+| ref | 88 | Watches the realms from Hlidskjalf; millennia of combat |
+| iq | 96 | Ancient king and strategist who planned for the Celestials' Fourth Host centuries ahead (Thor #300-301); unchanged |
+| clu | 94 | Gave himself up to stop Surtur at the decisive moment (Thor #353) |
+| ldr | 99 | Ruled and led Asgard's armies for millennia; turned Asgard into a war engine against the Serpent (Fear Itself #1-7) |
+
+[Powers; Power Grid; History (Infinity, Seth, Galactus, Serpent)](https://marvel.fandom.com/wiki/Odin_Borson_(Earth-616)) · [Thor Lore: The Surtur Saga](https://marvel.com/articles/comics/thor-lore-the-surtur-saga) · [Thor #188, Infinity](https://nickperon.com/thor-1970s/thor-188) · [Marvel.com character guide: Odin](https://www.marvel.com/comics/guides/1048/odin)
