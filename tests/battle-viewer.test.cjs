@@ -175,6 +175,30 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.deepEqual(look('dc:aquaman'), look('dc:aquaman'));
 });
 
+test('blows are staged from the engine events: holds, ground marks and thrown knockouts, inside the field', () => {
+  let knockouts = 0, marks = 0;
+  for (const { s, armyIds } of cases) {
+    const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    const landed = new Set(tl.events.filter(e => e.type === 'hit').map(e => e.ti));
+    let last = 0;
+    for (const [at, seconds] of tl.holds) { assert.ok(at >= last && landed.has(tl.events.find(e => Math.abs(e.ti + .02 - at) < 1e-9).ti)); assert.ok(seconds > 0 && seconds < .2); last = at; }
+    for (const m of tl.marks) { assert.ok(['scorch', 'ice', 'crack', 'shells'].includes(m.kind) && Number.isFinite(m.x + m.y + m.t)); marks++; }
+    for (const f of tl.fighters) {
+      if (f.koT === Infinity) { assert.equal(f.throwBy, undefined); continue; }
+      if (!f.throwBy) continue;
+      knockouts++;
+      assert.ok(Number.isFinite(f.throwBy.x + f.throwBy.y));
+    }
+  }
+  assert.ok(knockouts > 20 && marks > 20);
+});
+
+test('words inside other words do not pick the animation', () => {
+  const look = move => effects.styleOf({ type: 'hit', sig: true, move, domain: 'tech', seed: 1, by: { id: 'x', role: 'hero' } }).style;
+  assert.equal(look('Sword slash'), 'blade'); assert.equal(look('Whip lash'), 'whip');
+  assert.equal(look('Rocket barrage'), 'missile'); assert.equal(look('Rock throw'), 'quake');
+});
+
 test('army styles reach the replay: each side names its style, and staged tactics are ones the engine reported', () => {
   const flipRep = require('../battle-viewer/record.js').flip;
   let staged = 0;

@@ -20,6 +20,14 @@ pacing are staging only.
 | `ingame.js` | The viewer inside the game. The game page loads it after its main script. It keeps what a replay needs for every Battle Royale the game resolves (`record.js` `install`, which listens to `playGame` and takes the trace back off the result) and gives the result screens a Watch the battle button. The battle opens by itself, full screen, the first time a Battle Royale result is shown (championship, season, Campaign and Head-to-Head all go through `daComparison` in `data/after-action.js`). |
 | `index.html` | Draft lobby (team slots down each side, a large preview, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
 
+How blows are staged (`effects.js` and `viewer.js`), after the usual game-feel rules:
+
+- **Wind-up:** the attacker leans back and gathers power for the first fifth of the attack, then releases. Fired attacks kick the attacker back; melee attackers bounce off.
+- **Hit:** the target turns white for a few frames, squashes, is pushed back, and sparks fly on in the direction of the blow. The picture holds still for 35 to 170 ms on heavy blows (`holds`; only playback waits, the timeline is unchanged).
+- **Ground:** ice and earth moves burst out of the ground in spikes that grow toward the target (in the sky, ice is thrown instead).
+- **Aftermath:** fire, frost, electricity and fumes cling to the target for about two seconds, and scorch marks, cracks, ice and shell casings stay on the ground (`marks`).
+- **Knockout:** a longer hold, then the figure is thrown the way the blow was going and stays where it lands.
+
 What is shown: heroes as standing toy figures on a ring in their team's colour (giants larger, flyers hovering, teleporters blinking), each
 hero's company as ranked soldiers that fall as the engine reports casualties and fall back to the
 reinforcement or commander when their hero goes down, signature moves animated by what they are (see `effects.js`), knockouts, reinforcement and commander entries, and leaderless
