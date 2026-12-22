@@ -6,6 +6,11 @@
  * styleOf(attack)        -> { style, color, lunge, impact }
  * draw(ctx, fx)          -> the wind-up and travel, before the blow lands
  * drawImpact(ctx, fx)    -> what the landing looks like
+ * drawAfter(ctx, fx)     -> what clings to the target afterwards (flames, frost, sparks)
+ * drawMark(ctx, mark, t) -> what stays on the ground (scorch, cracks, ice, shell casings)
+ *
+ * Every effect follows the same few cartoon rules: wind up before the release, stretch in flight,
+ * spray in the direction of the hit, travel in arcs, and leave something behind.
  */
 (function (root) {
   'use strict';
@@ -29,10 +34,10 @@
     ['saber', /saber|soresu|ataru|makashi|djem so|juyo|vaapad|shien|niman|shii-cho/],
     ['eyebeam', /\bvision|optic|omega|\beye/],
     ['beam', /laser/],
-    ['whip', /whip|lash\b|chain|tentacle|lasso|\btail/],
+    ['whip', /whip|\blash|chain|tentacle|lasso|\btail/],
     ['ice', /\bice|\bicy|frost|aurora|blizzard|freez|snow|\bcold|cryo/],
     ['water', /water|hydro|\bsurf|tidal|bubble|aqua|liquid|whirlpool/],
-    ['quake', /earth|quake|\brock|stone|\bsand|ground|pillar|seismic|fissure|\bdig/],
+    ['quake', /earth|quake|\brock(?!et)|stone|\bsand|ground|pillar|seismic|fissure|\bdig/],
     ['sonic', /sonic|\bboom|\bsing|scream|\broar|voice|shout|screech|howl|unrelenting|canary/],
     ['wind', /gust|\bwind|storm|tornado|hurricane|cyclone|whirlwind|\bair\b/],
     ['fire', /fire|fier|\bheat|\bburn|inferno|solar|ember|blaze|lava|magma|phoenix|flame/],
@@ -63,6 +68,12 @@
   const LUNGE = new Set(['saber', 'claw', 'blade', 'spin', 'smash', 'jab', 'cross', 'combo', 'swoop', 'stomp']);
   const IMPACT = { fire: 'explosion', flame: 'explosion', missile: 'explosion', ice: 'frost', water: 'splash', quake: 'rocks', smash: 'rocks',
     stomp: 'rocks', reality: 'glitch', toxin: 'cloud', shadow: 'dark', cosmic: 'star', lightning: 'zap', rune: 'star', mind: 'rings', sonic: 'rings' };
+  // Styles that throw something have no pose of their own before the release, so they gather power first.
+  const GATHER = new Set(['ice', 'water', 'sonic', 'fire', 'missile', 'toxin', 'shadow', 'mind', 'swarm', 'quake']);
+  // Styles that kick the attacker back as they go off (in field units).
+  const RECOIL = { gun: 7, missile: 16, beam: 9, fire: 9, eyebeam: 5, flame: 6, sonic: 7, cosmic: 6, ice: 5, spell: 4, rune: 5 };
+  const RELEASE = .22; // share of an attack spent winding up
+  const AFTER = { explosion: 'burn', frost: 'frost', zap: 'shock', cloud: 'fumes', dark: 'gloom' };
   const SPELL = ['#ff5a5a', '#5ad1ff', '#ffd95a', '#c58bff', '#7dff9a'];
   const SABER = ['#58b8ff', '#5dff7a', '#ff4b4b', '#c77dff', '#ffe45c'];
 
@@ -96,7 +107,7 @@
     }
     // One look per fighter for moves that are theirs (a saber keeps its colour), per attack otherwise.
     const own = attack.by && attack.by.id ? [...attack.by.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7) : attack.seed;
-    return { style, color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst' };
+    return { style, color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
   }
 
   // ------------------------------------------------------------ drawing helpers
@@ -120,14 +131,90 @@
     c.closePath(); c.fill();
   }
 
-  /* fx: { style, color, u (0..1 over the attack), k (0..1 up to the landing), t, ax, ay, bx, by,
-   *       power, seed, rA, rT, big } */
+  // A streak of light: bright at the head, thin and clear at the tail.
+  function streak(c, x, y, ang, len, w, col) {
+    c.save(); c.translate(x, y); c.rotate(ang);
+    c.fillStyle = col; c.beginPath(); c.moveTo(w, 0); c.quadraticCurveTo(w * .4, w, -len * .3, w * .45); c.lineTo(-len, 0); c.lineTo(-len * .3, -w * .45); c.quadraticCurveTo(w * .4, -w, w, 0); c.fill();
+    c.restore();
+  }
+  function glow(c, x, y, r, col, alpha) {
+    if (r <= 0 || alpha <= 0) return;
+    const g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, col); g.addColorStop(1, 'rgba(255,255,255,0)');
+    const was = c.globalAlpha; c.globalAlpha = alpha; c.fillStyle = g; dot(c, x, y, r); c.globalAlpha = was;
+  }
+  // The path of a weapon: a crescent, thick where the blade is and thin where it came from.
+  function crescent(c, x, y, r, from, to, width, col, alpha) {
+    const N = 14, ring = (w, k0) => {
+      c.beginPath();
+      for (let i = 0; i <= N; i++) { const q = i / N, a = lerp(from, to, q), rr = r + w * q; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); }
+      for (let i = N; i >= 0; i--) { const q = i / N, a = lerp(from, to, q), rr = r - w * k0 * q; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); }
+      c.closePath(); c.fill();
+    };
+    c.globalAlpha = alpha * .8; c.fillStyle = col; ring(width, .8);
+    c.globalAlpha = alpha; c.fillStyle = '#fff'; ring(width * .45, .5);
+  }
+  // Power gathering in the hand: motes pulled inward and a core that swells, gone at the release.
+  function gather(c, x, y, u, t, seed, col, power) {
+    if (u < RELEASE) {
+      const g = u / RELEASE;
+      glow(c, x, y, (14 + 34 * g) * power, col, .7 * g);
+      for (let j = 0; j < 9; j++) {
+        const q = (g * 1.6 + hash(seed + j)) % 1, a = hash(seed + j * 5) * 6.283 + q * 2, d = (1 - q) * 46;
+        c.globalAlpha = q * .9; c.fillStyle = j % 3 ? col : '#fff'; dot(c, x + Math.cos(a) * d, y + Math.sin(a) * d, 1.5 + q * 2);
+      }
+      c.globalAlpha = 1; c.fillStyle = '#fff'; dot(c, x, y, (2 + 7 * g + Math.sin(t * 50) * .8) * power);
+    } else if (u < RELEASE + .14) {
+      const g = (u - RELEASE) / .14;
+      c.globalAlpha = 1 - g; c.strokeStyle = col; c.lineWidth = 5 * (1 - g) + 1; c.beginPath(); c.arc(x, y, (12 + 34 * easeOut(g)) * power, 0, 7); c.stroke();
+    }
+  }
+  const PALETTE = { ice: ['#dff7ff', '#8fdcff', '#3f9fe0'], rock: ['#d9b98a', '#9a744a', '#5c4128'] };
+  // One spike out of the ground: a lit face, a dark face and a bright tip.
+  function spike(c, x, y, h, w, lean, pal, alpha) {
+    if (h < 2) return;
+    const tx = x + lean * h, ty = y - h, mx = x + lean * h * .25 + w * .12;
+    c.globalAlpha = alpha;
+    c.fillStyle = pal[2]; c.beginPath(); c.moveTo(x - w, y); c.lineTo(tx, ty); c.lineTo(x + w, y); c.lineTo(x, y + w * .45); c.fill();
+    c.fillStyle = pal[1]; c.beginPath(); c.moveTo(x - w, y); c.lineTo(tx, ty); c.lineTo(mx, y + w * .4); c.fill();
+    c.fillStyle = pal[0]; c.beginPath(); c.moveTo(lerp(x - w, tx, .55), lerp(y, ty, .55)); c.lineTo(tx, ty); c.lineTo(lerp(mx, tx, .5), lerp(y, ty, .5)); c.fill();
+  }
+  /* Spikes bursting out of the ground from the attacker to the target, each bigger than the last,
+   * with a cluster round the target. o: { x0, y0, x1, y1, front (0..1), melt (0..1), cluster (0..1),
+   * seed, power, pal, rows, rT } */
+  function erupt(c, o) {
+    const dx = o.x1 - o.x0, dy = o.y1 - o.y0, len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len, list = [];
+    const pop = q => q <= 0 ? 0 : q < 1 ? 1.25 * easeOut(q) : 1.25 - .25 * Math.min(1, (q - 1) * 2);
+    for (let i = 0; i < o.rows; i++) {
+      const q = (i + .5) / o.rows, up = pop((o.front * 1.12 - q) * 9);
+      if (!up) continue;
+      const size = lerp(.3, 1, q) * o.power;
+      for (const side of [0, -1, 1]) {
+        if (side && q < .15) continue;
+        const j = i * 3 + side + 1, off = side * (7 + q * 30) * (.7 + hash(o.seed + j * 5) * .6) + (hash(o.seed + j) - .5) * 14;
+        const h = (side ? 30 : 58) * size * (.8 + hash(o.seed + j * 7) * .45) * up * (1 - o.melt);
+        list.push([o.x0 + dx * q * .93 + nx * off, o.y0 + dy * q * .93 + ny * off * .6, h, (side ? 11 : 17) * (.5 + size * .5), (dx / len) * (.15 + hash(o.seed + j * 17) * .4) + side * nx * .4]);
+      }
+    }
+    if (o.cluster > 0) for (let j = 0; j < 9; j++) {
+      const a = j / 9 * 6.283 + hash(o.seed + j * 11) * .5, r = o.rT * (1.05 + hash(o.seed + j * 3) * .4), front = Math.sin(a) > 0;
+      const h = (front ? 34 : 78) * o.power * (.75 + hash(o.seed + j * 13) * .5) * pop(o.cluster * 1.6) * (1 - o.melt);
+      list.push([o.x1 + Math.cos(a) * r, o.y1 + Math.sin(a) * r * .45, h, 17 * (.6 + o.power * .4), Math.cos(a) * .45]);
+    }
+    list.sort((p, q) => p[1] - q[1]);
+    for (const p of list) spike(c, p[0], p[1], p[2], p[3], p[4], o.pal, 1 - o.melt * .5);
+  }
+
+  /* fx: { style, color, u (0..1 over the attack), k (0..1 from the release to the landing), t, ax, ay, bx, by,
+   *       power, seed, rA, rT, big, footA, footT (how far the feet are below ax/ay and bx/by), air (no ground here) } */
   function draw(c, fx) {
     const { style, color: col, u, k, t, ax, ay, bx, by, power, seed, rA, rT } = fx;
     const dx = bx - ax, dy = by - ay, len = Math.hypot(dx, dy) || 1, ux = dx / len, uy = dy / len, nx = -uy, ny = ux;
     const P = q => [ax + dx * q, ay + dy * q];
     const ang = Math.atan2(dy, dx);
+    const footA = fx.footA || 0, footT = fx.footT || 0;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+    if (GATHER.has(style)) gather(c, ax + ux * rA * .9, ay + uy * rA * .9, u, t, seed, col, Math.min(1.4, power));
     switch (style) {
       case 'lightning': {
         if (u < .22) { c.globalAlpha = u / .22; c.fillStyle = col; dot(c, ax, ay, rA + 6 + hash(seed + Math.floor(t * 40)) * 8); }
@@ -169,6 +256,10 @@
         break;
       }
       case 'ice': {
+        if (!fx.air) {
+          erupt(c, { x0: ax + ux * rA, y0: ay + footA, x1: bx, y1: by + footT, front: k, cluster: clamp((u - .5) / .12, 0, 1), melt: clamp((u - .84) / .16, 0, 1), seed, power: clamp(power, .8, 1.5), pal: PALETTE.ice, rows: 19, rT });
+          break;
+        }
         if (k < 1) for (let j = 0; j < 7; j++) {
           const kk = clamp(k * 1.25 - j * .04, 0, 1); if (!kk || kk >= 1) continue;
           const off = (j - 3) * 16 * (1 - kk), p = P(easeInOut(kk)), x = p[0] + nx * off, y = p[1] + ny * off;
@@ -187,14 +278,14 @@
         break;
       }
       case 'quake': case 'stomp': {
-        const g = style === 'stomp' ? clamp((u - .45) / .3, 0, 1) : clamp(u / .55, 0, 1);
+        const g = style === 'stomp' ? clamp((u - .45) / .3, 0, 1) : k;
         if (g > 0 && u < .95) {
-          const sx = style === 'stomp' ? bx - ux * 30 : ax + ux * rA, sy = (style === 'stomp' ? by - uy * 30 : ay + uy * rA) + 14;
-          const ex = lerp(sx, bx, g), ey = lerp(sy, by + 14, g);
+          const sx = style === 'stomp' ? bx - ux * 30 : ax + ux * rA, sy = style === 'stomp' ? by - uy * 30 + footT : ay + uy * rA + footA;
+          const ex = lerp(sx, bx, g), ey = lerp(sy, by + footT, g);
           const pts = jagged(sx, sy, ex, ey, seed, 14, Math.max(2, Math.round(10 * g)));
           c.globalAlpha = .85; c.strokeStyle = '#2b1d10'; c.lineWidth = 7; c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.stroke();
           c.strokeStyle = col; c.lineWidth = 2; c.stroke();
-          pts.forEach((p, i) => { const h = Math.sin(clamp(g * pts.length - i, 0, 1) * Math.PI) * 18; if (h > 1) { c.globalAlpha = .9; c.fillStyle = i % 2 ? '#8a6a44' : col; c.beginPath(); c.moveTo(p[0] - 8, p[1]); c.lineTo(p[0] + (hash(seed + i) - .5) * 8, p[1] - h); c.lineTo(p[0] + 8, p[1]); c.fill(); } });
+          erupt(c, { x0: sx, y0: sy, x1: bx, y1: by + footT, front: g, cluster: clamp((u - .5) / .12, 0, 1), melt: clamp((u - .8) / .15, 0, 1), seed, power: clamp(power, .7, 1.5) * (style === 'stomp' ? .6 : .9), pal: PALETTE.rock, rows: style === 'stomp' ? 3 : 17, rT });
         }
         break;
       }
@@ -223,13 +314,22 @@
           const kk = clamp(k * (1 + m * .12) - m * .1, 0, 1); if (!kk || kk >= 1) continue;
           const bend = (style === 'missile' ? (m - 1) * 90 : 26) * Math.sin(kk * Math.PI);
           const pos = q => { const p = P(easeInOut(q)), b = (style === 'missile' ? (m - 1) * 90 : 26) * Math.sin(q * Math.PI); return [p[0] + nx * b, p[1] + ny * b - (style === 'fire' ? Math.sin(q * Math.PI) * 20 : 0)]; };
+          if (style === 'fire') {
+            // A stretched fireball: tongues of flame that lag behind the head.
+            const h0 = pos(kk), h1 = pos(Math.max(0, kk - .04)), dir = Math.atan2(h0[1] - h1[1], h0[0] - h1[0]);
+            glow(c, h0[0], h0[1], 52 * power, col, .55);
+            for (let j = 0; j < 5; j++) { const wag = Math.sin(t * 26 + j * 1.9) * .16; c.globalAlpha = .75 - j * .1; streak(c, h0[0], h0[1], dir + wag + (j - 2) * .09, (62 + hash(seed + j) * 46) * power, (13 - j * 1.6) * power, j % 2 ? '#ffd06a' : col); }
+          }
           for (let j = 1; j < 12; j++) {
             const q = Math.max(0, kk - j * .028), p = pos(q); c.globalAlpha = (1 - j / 12) * .55;
             c.fillStyle = style === 'missile' ? '#c9c9c9' : j < 4 ? '#ffe08a' : col; dot(c, p[0] + (hash(seed + j + m * 40) - .5) * 9, p[1] + (hash(seed + j + m * 40 + 7) - .5) * 9, (style === 'missile' ? 4 + j * .7 : 13 - j) * power * .8);
           }
           const head = pos(kk); c.globalAlpha = 1;
           if (style === 'missile') { c.fillStyle = '#eee'; c.strokeStyle = col; c.lineWidth = 5; const back = pos(Math.max(0, kk - .03)); line(c, back[0], back[1], head[0], head[1]); dot(c, head[0], head[1], 4); }
-          else { c.fillStyle = col; dot(c, head[0], head[1], 13 * power); c.fillStyle = '#fff6c9'; dot(c, head[0], head[1], 7 * power); }
+          else {
+            const back = pos(Math.max(0, kk - .04)), dir = Math.atan2(head[1] - back[1], head[0] - back[0]);
+            for (const [r, colour] of [[14, col], [8, '#fff6c9']]) { c.fillStyle = colour; c.beginPath(); c.ellipse(head[0], head[1], r * power * 1.45, r * power * .85, dir, 0, 7); c.fill(); }
+          }
           void bend;
         }
         break;
@@ -324,11 +424,18 @@
         const shots = style === 'volley' ? 12 : 5, arrow = /arrow|\bbow\b/i.test(fx.move || '');
         for (let j = 0; j < shots; j++) {
           const q = clamp(k * 1.5 - j * (style === 'volley' ? hash(seed * 7 + j) * .04 + .02 : .1), 0, 1); if (!q || q >= 1) continue;
+          const spread = style === 'gun' ? (hash(seed * 3 + j) - .5) * 26 : 0;
           const sx = style === 'volley' ? ax + (hash(seed + j * 3) - .5) * 150 : ax + ux * rA, sy = style === 'volley' ? ay + (hash(seed + j * 3 + 1) - .5) * 150 : ay + uy * rA;
-          const lift = arrow ? Math.sin(q * Math.PI) * 30 : 0, tl = arrow ? .1 : .07;
-          c.globalAlpha = .95; c.strokeStyle = col; c.lineWidth = arrow ? 3 : 2.6;
-          line(c, lerp(sx, bx, Math.max(0, q - tl)), lerp(sy, by, Math.max(0, q - tl)) - lift, lerp(sx, bx, q), lerp(sy, by, q) - lift);
-          if (style === 'gun' && q < .12) { c.fillStyle = '#fff6c9'; star(c, sx + ux * 8, sy + uy * 8, 13, 5, j); }
+          const ex = bx + nx * spread, ey = by + ny * spread, lift = arrow ? Math.sin(q * Math.PI) * 30 : 0, tl = arrow ? .1 : .07;
+          const x = lerp(sx, ex, q), y = lerp(sy, ey, q) - lift;
+          c.globalAlpha = .95;
+          if (style === 'gun' && !arrow) {
+            streak(c, x, y, Math.atan2(ey - sy, ex - sx), 54, 3.4, col); c.fillStyle = '#fff'; dot(c, x, y, 2.2);
+            if (q < .16) { const f = 1 - q / .16; glow(c, sx + ux * 8, sy + uy * 8, 40, '#fff1a8', .8 * f); c.globalAlpha = 1; c.fillStyle = '#fff6c9'; star(c, sx + ux * 10, sy + uy * 10, 8 + 14 * f, 5, j * 1.7); }
+          } else {
+            c.strokeStyle = col; c.lineWidth = arrow ? 3 : 2.6;
+            line(c, lerp(sx, ex, Math.max(0, q - tl)), lerp(sy, ey, Math.max(0, q - tl)) - lift, x, y);
+          }
         }
         break;
       }
@@ -350,9 +457,9 @@
           const arcs = style === 'claw' ? 3 : 1;
           for (let a = 0; a < arcs; a++) {
             const r = rT + 8 + a * 9, from = base - 1.15 * flip + s * .6 * flip, to = base + 1.15 * flip + s * .6 * flip;
-            if (style === 'saber') { c.strokeStyle = col; c.globalAlpha = (1 - s) * .35; c.lineWidth = 16 * power; c.beginPath(); c.arc(bx, by, r, Math.min(from, to), Math.max(from, to)); c.stroke(); c.globalAlpha = 1 - s; c.lineWidth = 5 * power; c.strokeStyle = '#fff'; }
-            else c.strokeStyle = col;
-            c.beginPath(); c.arc(bx, by, r, Math.min(from, to), Math.max(from, to)); c.stroke();
+            // The blade sweeps through: the head of the crescent leads and the tail catches up.
+            const lead = easeOut(clamp(s / .55, 0, 1)), tail = clamp((s - .35) / .65, 0, 1);
+            crescent(c, bx, by, r, lerp(from, to, tail), lerp(from, to, lead), (style === 'saber' ? 13 : style === 'claw' ? 6 : fx.big ? 17 : 10) * power, col, 1 - s * s);
           }
         });
         if (style === 'spin' && u > .1 && u < .6) for (let j = 0; j < 3; j++) { c.globalAlpha = .6; c.strokeStyle = col; c.lineWidth = 4; const a0 = t * 26 + j * 2.1; c.beginPath(); c.arc(fx.px, fx.py, rA + 6, a0, a0 + 1.3); c.stroke(); }
@@ -369,11 +476,22 @@
     c.restore();
   }
 
-  /* fx: { impact, style, color, s (0..1 over the burst), v (seconds since landing), bx, by, R, rT, seed, big, ko, t } */
+  /* fx: { impact, style, color, s (0..1 over the burst), v (seconds since landing), bx, by, R, rT, seed, big, ko, t,
+   *       dir (the way the blow was travelling), foot, air } */
   function drawImpact(c, fx) {
     const { impact, color: col, s, v, bx, by, R, rT, seed } = fx;
     c.save(); c.lineCap = 'round';
-    const sparks = (count, colour, reach) => { for (let j = 0; j < count; j++) { const a = hash(seed * 11 + j) * 6.283, sp = (30 + hash(seed * 11 + j + 99) * reach) * easeOut(s); c.globalAlpha = 1 - s; c.fillStyle = j % 3 ? colour : '#fff'; dot(c, bx + Math.cos(a) * sp, by + Math.sin(a) * sp, 3.2 * (1 - s) + 1); } };
+    const dir = fx.dir || 0;
+    // Sparks fly on through the target, the way the blow was going, and fall in arcs.
+    const sparks = (count, colour, reach) => {
+      c.lineCap = 'round';
+      for (let j = 0; j < count; j++) {
+        const back = j % 5 === 4, a = dir + (back ? Math.PI : 0) + (hash(seed * 11 + j) - .5) * (back ? 2.6 : 1.5), far = (50 + hash(seed * 11 + j + 99) * reach * 1.5) * (back ? .5 : 1);
+        const at = q => [bx + Math.cos(a) * far * easeOut(q), by + Math.sin(a) * far * easeOut(q) - 26 * q + 62 * q * q];
+        const h = at(s), p = at(Math.max(0, s - .12));
+        c.globalAlpha = 1 - s * s; c.strokeStyle = j % 3 ? colour : '#fff'; c.lineWidth = 4.2 * (1 - s) + 1; line(c, p[0], p[1], h[0], h[1]);
+      }
+    };
     if (s < 1) {
       c.globalAlpha = (1 - s) * .9; c.strokeStyle = col; c.lineWidth = (fx.big ? 8 : 5) * (1 - s) + 1;
       c.beginPath(); c.arc(bx, by, rT * .6 + R * easeOut(s), 0, 7); c.stroke();
@@ -385,6 +503,13 @@
         for (let j = 0; j < 6; j++) { const age = v - j * .04; if (age < 0 || age > 1.1) continue; c.globalAlpha = .32 * (1 - age / 1.1); c.fillStyle = '#3a3a3a'; dot(c, bx + (hash(seed + j) - .5) * R * .9, by + (hash(seed + j + 9) - .5) * R * .5 - age * 46, 10 + age * 26); }
         break;
       case 'frost':
+        if (!fx.air && v < 1.5) {
+          // The spikes break into shards that tumble away, and snow hangs in the air.
+          const w = clamp((v - .42) / .7, 0, 1);
+          if (w > 0 && w < 1) for (let j = 0; j < 16; j++) { const a = -Math.PI * hash(seed + j), d = (20 + hash(seed + j * 3) * R) * easeOut(w), x = bx + Math.cos(a) * d * 1.3, y = by + (fx.foot || 0) + Math.sin(a) * d * .8 + 60 * w * w, r = 7 * (1 - w) + 2, q = w * 9 + j; c.globalAlpha = 1 - w; c.fillStyle = j % 2 ? '#dff7ff' : '#8fdcff'; c.beginPath(); for (let i = 0; i < 3; i++) c.lineTo(x + Math.cos(q + i * 2.1) * r, y + Math.sin(q + i * 2.1) * r); c.fill(); }
+          for (let j = 0; j < 14; j++) { c.globalAlpha = .8 * (1 - v / 1.5); c.fillStyle = '#fff'; dot(c, bx + (hash(seed + j * 9) - .5) * R * 2.4 + Math.sin(v * 3 + j) * 10, by - 50 + hash(seed + j * 4) * 70 + v * 34, 2.2); }
+          glow(c, bx, by + (fx.foot || 0), R * .9 + v * 30, '#dff7ff', .4 * (1 - v / 1.5));
+        }
         if (v < 1) { c.globalAlpha = 1 - v; c.strokeStyle = '#fff'; c.lineWidth = 3; for (let j = 0; j < 6; j++) { const a = j * 1.047 + .3, r = (rT + 26) * easeOut(clamp(v / .2, 0, 1)); line(c, bx, by, bx + Math.cos(a) * r, by + Math.sin(a) * r); line(c, bx + Math.cos(a) * r * .6, by + Math.sin(a) * r * .6, bx + Math.cos(a + .5) * r * .85, by + Math.sin(a + .5) * r * .85); } c.globalAlpha = (1 - v) * .3; c.fillStyle = col; dot(c, bx, by, rT + 14); }
         break;
       case 'splash':
@@ -418,7 +543,61 @@
     c.restore();
   }
 
-  const api = { styleOf, draw, drawImpact, RULES, LUNGE };
+  /* What clings to a figure after the blow. fx: { kind, v (seconds since landing), life, t, x, y, w, h, seed } */
+  function drawAfter(c, fx) {
+    const { kind, v, life, t, x, y, w, h, seed } = fx, fade = clamp(v / .12, 0, 1) * clamp((life - v) / (life * .6), 0, 1);
+    if (fade <= 0) return;
+    c.save(); c.lineCap = 'round';
+    if (kind === 'burn') {
+      glow(c, x, y, h * .62, '#ff8a2a', .32 * fade);
+      for (let j = 0; j < 9; j++) {
+        const ph = (t * 1.7 + hash(seed + j)) % 1, fx0 = x + (hash(seed + j * 3) - .5) * w * 1.5, fy = y + h * .42 - hash(seed + j * 7) * h * .6 - ph * 22, r = (11 - ph * 8) * fade;
+        c.globalAlpha = .85 * (1 - ph) * fade; c.fillStyle = ph < .35 ? '#ffe27a' : ph < .7 ? '#ff9a3c' : '#e0451c';
+        c.beginPath(); c.moveTo(fx0 - r * .6, fy); c.quadraticCurveTo(fx0 - r * .7, fy - r, fx0 + Math.sin(t * 14 + j) * 4, fy - r * 2.4); c.quadraticCurveTo(fx0 + r * .7, fy - r, fx0 + r * .6, fy); c.fill();
+      }
+    } else if (kind === 'frost') {
+      c.globalAlpha = .3 * fade; c.fillStyle = '#a8ecff'; c.beginPath(); c.ellipse(x, y, w * 1.05, h * .5, 0, 0, 7); c.fill();
+      for (let j = 0; j < 7; j++) spike(c, x + (j - 3) * w * .33, y + h * .46 + (j % 2) * 5, (15 + hash(seed + j) * 15) * fade, 5, (j - 3) * .09, PALETTE.ice, .95 * fade);
+    } else if (kind === 'shock') {
+      const flick = Math.floor(t * 22);
+      if (hash(seed + flick) > .35) for (let j = 0; j < 2; j++) { const a = hash(seed + flick * 3 + j) * 6.283, b = a + 1.6; glowLine(c, jagged(x + Math.cos(a) * w * .9, y + Math.sin(a) * h * .4, x + Math.cos(b) * w * .9, y + Math.sin(b) * h * .4, seed + flick + j, 7, 4), '#fff36b', 1.6 * fade); }
+    } else {
+      const col = kind === 'fumes' ? '#9cff6b' : '#7a4bd0';
+      for (let j = 0; j < 7; j++) { const ph = (t * .9 + hash(seed + j)) % 1; c.globalAlpha = .5 * (1 - ph) * fade; c.fillStyle = col; dot(c, x + (hash(seed + j * 3) - .5) * w * 1.7, y + h * .3 - ph * h * .8, 3 + ph * 6); }
+    }
+    c.restore();
+  }
+
+  /* What a blow leaves on the ground. mark: { kind, t, x, y, R, seed, dir } */
+  function drawMark(c, m, t) {
+    const age = t - m.t, grow = easeOut(clamp(age / .15, 0, 1)), hold = 1 - .55 * clamp((age - 4) / 6, 0, 1), { x, y, R, seed } = m;
+    c.save();
+    if (m.kind === 'scorch') {
+      c.fillStyle = '#140d08';
+      for (let j = 0; j < 4; j++) { c.globalAlpha = .17 * hold; c.beginPath(); c.ellipse(x + (hash(seed + j) - .5) * R * .5, y + (hash(seed + j + 5) - .5) * R * .2, R * (.95 - j * .17) * grow, R * (.42 - j * .07) * grow, 0, 0, 7); c.fill(); }
+      if (age < 2.4) for (let j = 0; j < 8; j++) { const p = 1 - age / 2.4; c.globalAlpha = p * (.5 + .5 * Math.sin(t * 9 + j * 2)); c.fillStyle = '#ff8a2a'; dot(c, x + (hash(seed + j * 3) - .5) * R * 1.3, y + (hash(seed + j * 5) - .5) * R * .5, 2); }
+    } else if (m.kind === 'crack') {
+      c.globalAlpha = .6 * hold; c.strokeStyle = '#21160c'; c.lineCap = 'round';
+      for (let j = 0; j < 7; j++) { const a = j * .9 + hash(seed + j) * .6, r = R * (.6 + hash(seed + j * 3) * .5) * grow, pts = jagged(x, y, x + Math.cos(a) * r, y + Math.sin(a) * r * .45, seed + j * 9, 6, 4); c.lineWidth = 3; c.beginPath(); pts.forEach((p, i) => { if (i) { c.lineTo(p[0], p[1]); } else c.moveTo(p[0], p[1]); }); c.stroke(); }
+      c.fillStyle = '#6b5236'; for (let j = 0; j < 6; j++) dot(c, x + (hash(seed + j * 7) - .5) * R * 1.7, y + (hash(seed + j * 11) - .5) * R * .7, 2.5);
+    } else if (m.kind === 'ice') {
+      // Ice melts: the patch is gone after a while.
+      const left = 1 - clamp((age - 2) / 5, 0, 1); if (left > 0) {
+        c.globalAlpha = .4 * left; c.fillStyle = '#c4f0ff'; c.beginPath(); c.ellipse(x, y, R * grow, R * .42 * grow, 0, 0, 7); c.fill();
+        c.globalAlpha = .7 * left; c.strokeStyle = '#fff'; c.lineWidth = 1.5; for (let j = 0; j < 6; j++) { const a = j * 1.05 + hash(seed); line(c, x, y, x + Math.cos(a) * R * .8 * grow, y + Math.sin(a) * R * .33 * grow); }
+      }
+    } else if (m.kind === 'shells') {
+      // Casings jump out of the gun one after another, bounce and lie where they stop.
+      for (let j = 0; j < 5; j++) {
+        const v = age - j * .09; if (v < 0) continue;
+        const q = clamp(v / .45, 0, 1), px = x - Math.cos(m.dir) * (8 + hash(seed + j) * 34) * q + (hash(seed + j * 3) - .5) * 26 * q, py = y + (hash(seed + j * 5) - .5) * 18 * q, up = 34 * (1 - q) + Math.abs(Math.sin(q * Math.PI * 1.7)) * 20 * (1 - q);
+        c.save(); c.translate(px, py - up); c.rotate(q * 9 + j); c.globalAlpha = hold; c.fillStyle = '#e8b53a'; c.fillRect(-3.5, -1.5, 7, 3); c.restore();
+      }
+    }
+    c.restore();
+  }
+
+  const api = { styleOf, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
   if (root) root.DA_BATTLE_FX = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

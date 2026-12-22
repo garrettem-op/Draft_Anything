@@ -50,6 +50,22 @@
     while (lo < hi) { const m = (lo + hi + 1) >> 1; if (list[m][0] <= t) lo = m; else hi = m - 1; }
     return list[lo];
   }
+  // ------------------------------------------------- how a blow is felt
+  const REL = FX.RELEASE;
+  // How hard a landed blow reads on screen, 0..1.
+  const weight = e => e.ko ? 1 : clamp((e.absorbed || 0) / 170 + (e.sig || e.finisher ? .3 : 0), .12, .9);
+  // Seconds the whole picture holds still when a blow lands, so the eye can register it.
+  const holdFor = e => e.type !== 'hit' || !e.T ? 0 : e.ko ? .17 : e.sig || e.finisher ? .075 : (e.absorbed || 0) > 60 ? .035 : 0;
+  // Things that wobble settle like a spring.
+  const spring = (v, freq, damp) => v < 0 ? 0 : Math.cos(v * freq) * Math.exp(-v * damp);
+  // A knocked-out figure is thrown the way the blow was going, lands, bounces once and lies there.
+  const THROW = .55;
+  function thrown(f, t) {
+    const v = t - f.koT - .02; if (!f.throwBy || v <= 0) return { x: 0, y: 0, z: 0, k: 0 };
+    const k = clamp(v / THROW, 0, 1), b = clamp((v - THROW) / .22, 0, 1), o = f.throwBy;
+    return { x: o.x * (easeOut(k) * .88 + b * .12), y: o.y * (easeOut(k) * .88 + b * .12), z: Math.sin(k * Math.PI) * o.high + Math.sin(b * Math.PI) * 9, k };
+  }
+  const MARK = { explosion: 'scorch', zap: 'scorch', frost: 'ice', rocks: 'crack' };
   // ---------------------------------------------------------------- timeline
   function build(replay) {
     const frontage = replay.field ? replay.field.frontage : 24;
@@ -186,7 +202,26 @@
       tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', shieldName: e.tactic.shieldName || '', seed: e.i });
     }
 
-    return { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos };
+    const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [] };
+    // What the fight leaves behind: marks on the ground, the way each fallen figure is thrown, and the holds.
+    const medium = replay.field && replay.field.medium;
+    tl.air = medium === 'air';
+    for (const e of events) {
+      if (e.type !== 'hit' || !e.A || !e.T) continue;
+      const a = fighterBase(tl, e.A, e.ti), b = fighterBase(tl, e.T, e.ti), len = Math.hypot(b.x - a.x, b.y - a.y) || 1, heavy = weight(e);
+      e.dir = Math.atan2(b.y - a.y, b.x - a.x);
+      if (e.ko) {
+        const far = 70 + 60 * clamp((e.incoming || e.absorbed || 0) / 260, 0, 1);
+        const x = clamp(b.x + (b.x - a.x) / len * far, 50, VW - 50), y = clamp(b.y + (b.y - a.y) / len * far * .7, HUD + 70, VH - 80);
+        e.T.throwBy = { x: x - b.x, y: y - b.y, high: 34 + 26 * heavy, spin: Math.sign(b.x - a.x) || 1, burn: e.impact === 'explosion' };
+      }
+      const hold = holdFor(e); if (hold) tl.holds.push([e.ti + .02, hold]);
+      const kind = MARK[e.impact], ground = !tl.air && !(medium === 'water' && kind === 'scorch');
+      if (kind && ground && (e.sig || e.ko || e.style === 'stomp')) tl.marks.push({ kind, t: e.ti, x: b.x, y: b.y + feet(e.T), R: 34 + 44 * heavy, seed: e.i * 23 + 5, dir: e.dir });
+      if (e.style === 'gun' && !medium && !/arrow|\bbow\b/i.test(e.move || '')) tl.marks.push({ kind: 'shells', t: e.t + e.d * REL, x: a.x, y: a.y + feet(e.A), R: 20, seed: e.i * 23 + 5, dir: e.dir });
+    }
+    tl.holds.sort((p, q) => p[0] - q[0]);
+    return tl;
   }
 
   const ENTRY = new Set(['last-stand', 'reinforce', 'fall-back']);
@@ -302,7 +337,12 @@
       if (t < e.t || t > e.t + e.d || !e.lunge) continue;
       const u = (t - e.t) / e.d, q = fighterBase(tl, e.T, t);
       const dx = q.x - p.x, dy = q.y - p.y, len = Math.hypot(dx, dy) || 1, reach = Math.max(0, len - (f.r + e.T.r) * .9);
-      const k = u < .55 ? easeOut(u / .55) : 1 - easeInOut((u - .55) / .45);
+      // Step back, spring in, and bounce off a little past where it started.
+      const back = u < REL ? Math.sin(u / REL * Math.PI / 2) * 13 : u < .55 ? 13 * (1 - (u - REL) / (.55 - REL)) : 0;
+      const q2 = clamp((u - .55) / .45, 0, 1);
+      const k = u < REL ? 0 : u < .55 ? Math.pow((u - REL) / (.55 - REL), 1.6) : 1 - easeInOut(q2);
+      const off = u < .55 ? back : Math.sin(q2 * Math.PI) * 10;
+      if (!f.blink) { p.x -= dx / len * off; p.y -= dy / len * off; }
       if (f.blink) { const there = u > .22 && u < .8; alpha = Math.abs(u - .22) < .08 || Math.abs(u - .8) < .08 ? .25 : 1; if (there) { p.x += dx / len * reach; p.y += dy / len * reach; } }
       else {
         p.x += dx / len * reach * k; p.y += dy / len * reach * k;
@@ -310,13 +350,22 @@
         if (e.style === 'swoop') { const bend = Math.sin(k * Math.PI) * 70 * (e.i % 2 ? 1 : -1); p.x += -dy / len * bend; p.y += dx / len * bend; }
       }
     }
+    if (t < f.koT) for (const e of f.attacks) {
+      // A thrown or fired attack: draw back while it builds, then the kick as it leaves.
+      if (e.lunge || !e.recoil || t < e.t || t > e.t + e.d) continue;
+      const u = (t - e.t) / e.d, cos = Math.cos(e.dir || 0), sin = Math.sin(e.dir || 0);
+      let kick = u < REL ? 6 * easeOut(u / REL) : e.recoil * Math.exp(-(u - REL) * 9) * clamp((u - REL) / .03 + .4, 0, 1);
+      if (e.style === 'gun' && u >= REL && u < .55) kick = e.recoil * (.4 + .6 * Math.abs(Math.sin((u - REL) * 48)));
+      p.x -= cos * kick; p.y -= sin * kick;
+    }
+    if (t >= f.koT) { const o = thrown(f, t); p.x += o.x; p.y += o.y; p.z = o.z; p.alpha = alpha; return p; }
     for (const e of f.hitsTaken) {
       const v = t - e.ti;
       // Held in the air by a telekinetic grip, then dropped as the blow lands.
       if (e.style === 'grip' && e.type !== 'miss' && t > e.t + e.d * .15 && v < .12) p.y -= 20 * easeOut(clamp((t - e.t - e.d * .15) / (e.d * .3), 0, 1)) * (v > 0 ? 1 - v / .12 : 1);
-      if (e.type === 'miss' || v < 0 || v > .28 || !e.A) continue;
+      if (e.type === 'miss' || v < 0 || v > .4 || !e.A) continue;
       const a = fighterBase(tl, e.A, t), dx = p.x - a.x, dy = p.y - a.y, len = Math.hypot(dx, dy) || 1;
-      const kick = Math.min(16, 4 + (e.absorbed || 0) / 14) * (1 - v / .28);
+      const kick = (5 + 21 * weight(e)) * (v < .06 ? .55 + .45 * v / .06 : 1 - easeInOut((v - .06) / .34));
       p.x += dx / len * kick; p.y += dy / len * kick;
     }
     p.alpha = alpha;
@@ -615,6 +664,33 @@
   const initials = name => name.replace(/[^A-Za-z0-9 ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || '?';
   const poolHue = pool => Math.floor(hash([...pool].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7)) * 360);
 
+  const whited = spec => { const o = {}, w = v => typeof v === 'string' && /^#[0-9a-f]{3,6}$/i.test(v) ? '#ffffff' : v; for (const k in spec) o[k] = Array.isArray(spec[k]) ? spec[k].map(w) : w(spec[k]); o.aura = null; return o; };
+  const feet = f => figH(f) * .46;
+  // How a standing figure is bent out of shape: [width, height, lean]. It squashes when hit and leans into its own attacks.
+  function poseOf(f, t) {
+    let sx = 1, sy = 1, lean = 0;
+    for (const e of f.hitsTaken) {
+      const v = t - e.ti; if (e.type === 'miss' || v < 0 || v > .7) continue;
+      const a = .34 * weight(e) * spring(v, 21, 6.5), way = Math.cos(e.dir || 0) < 0 ? -1 : 1;
+      sx += a * .8; sy -= a; lean += way * .26 * weight(e) * spring(v, 13, 6);
+    }
+    for (const e of f.attacks) {
+      const u = (t - e.t) / e.d; if (u < 0 || u > 1 || !e.T) continue;
+      const way = Math.cos(e.dir === undefined ? (f.side ? Math.PI : 0) : e.dir) < 0 ? -1 : 1, big = e.sig || e.finisher ? 1 : .6;
+      if (u < REL) { const g = easeOut(u / REL); lean -= way * .24 * g * big; sy -= .1 * g * big; sx += .07 * g * big; }
+      else { const v = (u - REL) * e.d, g = Math.min(1, v / .05); lean += way * big * (.3 * g * Math.exp(-v * 5) - .24 * (1 - g)); sy += .1 * big * g * Math.exp(-v * 9); }
+    }
+    return [clamp(sx, .7, 1.4), clamp(sy, .6, 1.25), clamp(lean, -.45, .45)];
+  }
+  // Fire, frost and the like stay on the target for a moment after a special move.
+  function clinging(f, t) {
+    for (let i = f.hitsTaken.length - 1; i >= 0; i--) {
+      const e = f.hitsTaken[i], v = t - e.ti; if (e.type === 'miss' || v < 0 || !e.sig) continue;
+      const kind = FX.AFTER[e.impact], life = kind === 'shock' ? .9 : e.ko ? 2.6 : 1.9;
+      return kind && v < life ? { kind, v, life, seed: e.i * 41 + 9 } : null;
+    }
+    return null;
+  }
   function drawFighter(c, tl, f, t, images) {
     if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
@@ -623,25 +699,41 @@
     c.save();
     c.globalAlpha = (dead ? lerp(1, .5, clamp(since / 1.2, 0, 1)) : 1) * p.alpha;
     c.fillStyle = 'rgba(0,0,0,.32)'; c.beginPath(); c.ellipse(p.x + lift * .6, p.y + r * .55 + lift, r * (lift ? .8 : 1), r * .42, 0, 0, 7); c.fill();
-    const y = p.y - lift;
+    const y = p.y - lift - (p.z || 0);
     let flash = 0;
-    for (const e of f.hitsTaken) { const v = t - e.ti; if (e.type !== 'miss' && v >= 0 && v < .2) flash = Math.max(flash, 1 - v / .2); }
+    for (const e of f.hitsTaken) { const v = t - e.ti; if (e.type !== 'miss' && v >= 0 && v < .2) flash = Math.max(flash, v < .1 ? 1 : 1 - (v - .1) / .1); }
     if (f.role === 'troops') {
       c.fillStyle = team.dark; c.strokeStyle = team.main; c.lineWidth = 4;
       c.beginPath(); c.moveTo(p.x, y - r); c.lineTo(p.x + r, y); c.lineTo(p.x, y + r); c.lineTo(p.x - r, y); c.closePath(); c.fill(); c.stroke();
       text(c, '⚔', p.x, y + 1, r, '#fff', { stroke: false });
     } else if (f.figure) {
       // Stand-in figure: a whole toy figure standing on a ring in its team's colour. A knocked-out figure tips over and greys out.
-      const H = figH(f) * grow, tip = dead ? clamp(since / .45, 0, 1) : 0;
+      const H = figH(f) * grow, tip = dead ? clamp((since - .02) / (f.throwBy ? THROW : .45), 0, 1) : 0;
       if (!dead) {
         c.lineWidth = f.role === 'commander' ? 5 : 3.5; c.strokeStyle = team.main; c.fillStyle = team.dark; c.globalAlpha *= .9;
         c.beginPath(); c.ellipse(p.x, p.y + H * .46, r * 1.05, r * .4, 0, 0, 7); c.fill(); c.stroke();
         if (f.role === 'commander') { c.strokeStyle = '#ffd766'; c.lineWidth = 2; c.beginPath(); c.ellipse(p.x, p.y + H * .46, r * 1.05 + 6, r * .4 + 4, 0, 0, 7); c.stroke(); }
         c.globalAlpha = p.alpha;
       }
-      c.save(); c.translate(p.x, y + tip * H * .3); c.rotate(tip * (f.side ? -1 : 1) * 1.45); if (f.side) c.scale(-1, 1);
-      AV.draw(c, dead ? f.figureOut : f.figure, 0, 0, H); c.restore();
-      if (flash) { c.save(); c.globalAlpha = flash * .55; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(p.x, y, r * 1.1, H * .5, 0, 0, 7); c.fill(); c.restore(); flash = 0; }
+      const pose = dead ? [1, 1, 0] : poseOf(f, t), way = f.throwBy ? f.throwBy.spin : f.side ? 1 : -1, foot = H * .46 * (1 - tip);
+      if (dead && since > THROW && since < THROW + .5) { // dust where the body lands
+        const q = (since - THROW) / .5; c.save(); c.globalAlpha = .4 * (1 - q); c.fillStyle = '#d8cbb4';
+        for (let j = 0; j < 8; j++) { const a = j * .785; c.beginPath(); c.ellipse(p.x + Math.cos(a) * r * (1 + q * 1.4), p.y + H * .3 + Math.sin(a) * r * .5 * (1 + q), 7 + q * 9, 5 + q * 6, 0, 0, 7); c.fill(); }
+        c.restore();
+      }
+      // Squash and lean about the feet, so the figure stays planted.
+      c.save(); c.translate(p.x, y + tip * H * .3 + foot); c.rotate(pose[2] + tip * way * 1.45); c.scale(pose[0] * (f.side ? -1 : 1), pose[1]);
+      const white = flash > 0 && (f.figureWhite || (f.figureWhite = whited(f.figure)));
+      if (dead && since < .1) AV.draw(c, white || f.figure, 0, -foot, H);
+      else {
+        AV.draw(c, dead ? f.figureOut : f.figure, 0, -foot, H);
+        if (white && flash >= 1) AV.draw(c, white, 0, -foot, H);
+      }
+      c.restore();
+      if (white && flash < 1) { c.save(); c.globalAlpha = flash * .5; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(p.x, y, r * 1.1, H * .5, 0, 0, 7); c.fill(); c.restore(); }
+      flash = 0;
+      const on = clinging(f, t);
+      if (on) FX.drawAfter(c, { ...on, t, x: p.x, y: y + tip * H * .3, w: dead ? lerp(r, H * .42, tip) : r, h: dead ? lerp(H, r * 1.5, tip) : H });
     } else {
       c.beginPath(); c.arc(p.x, y, r, 0, 7);
       const img = images && images.get(f.key);
@@ -884,22 +976,24 @@
     if (!e.A || !e.T) return;
     const u = (t - e.t) / e.d, v = t - e.ti, miss = e.type === 'miss';
     if (u < 0 || v > 1.5) return;
-    const a = fighterPos(tl, e.A, t), b = fighterPos(tl, e.T, t);
+    // A figure that has been knocked out is flying away: the blow stays where it landed.
+    const a = fighterPos(tl, e.A, t), b = t >= e.T.koT ? fighterBase(tl, e.T, t) : fighterPos(tl, e.T, t);
     const ay = a.y - (e.A.flyer ? 12 : 0), by = b.y - (e.T.flyer ? 12 : 0);
     const big = e.sig || !!e.finisher, power = clamp((e.incoming || 40) / 160, .6, 2);
     const off = miss ? { x: (hash(e.i * 5) - .5) * 90, y: (hash(e.i * 5 + 1) - .5) * 90 - 40 } : { x: 0, y: 0 };
     const tx = b.x + off.x, ty = by + off.y;
     // Cast attacks leave from where the attacker stands; lunging ones are drawn at the target.
     const home = e.lunge ? a : fighterBase(tl, e.A, t);
-    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp(u / .55, 0, 1), t, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer ? 12 : 0),
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A), footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer ? 12 : 0),
       bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
       const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1);
-      FX.drawImpact(c, { impact: e.impact, style: e.style, color: e.color, s: clamp(v / .45, 0, 1), v, t, bx: b.x, by, R, rT: e.T.r, seed: e.i * 17 + 3, big, ko: e.ko });
+      FX.drawImpact(c, { impact: e.impact, style: e.style, color: e.color, s: clamp(v / .45, 0, 1), v, t, bx: b.x, by, R, rT: e.T.r, seed: e.i * 17 + 3, big, ko: e.ko, dir: e.dir || 0, foot: feet(e.T), air: tl.air });
       if (v < 1.2) {
-        const s2 = v / 1.2, size = 18 + Math.min(24, (e.absorbed || 0) / 12);
+        // Numbers pop, then arc away with the blow and drop.
+        const s2 = v / 1.2, pop = 1 + .55 * Math.max(0, 1 - v / .14), size = (18 + Math.min(24, (e.absorbed || 0) / 12)) * pop, drift = (Math.cos(e.dir || 0) < 0 ? -1 : 1) * 44 * s2;
         c.save(); c.globalAlpha = 1 - s2 * s2;
-        text(c, e.ko ? 'KO!' : '-' + (e.absorbed != null ? e.absorbed : e.amount), b.x + (hash(e.i) - .5) * 30, by - e.T.r - 26 - s2 * 46, e.ko ? 44 : size, e.ko ? '#ff4a3d' : big ? '#ffe066' : '#fff', { weight: 900 });
+        text(c, e.ko ? 'KO!' : '-' + (e.absorbed != null ? e.absorbed : e.amount), b.x + (hash(e.i) - .5) * 30 + drift, by - e.T.r - 26 - 118 * s2 + 92 * s2 * s2, e.ko ? 44 * pop : size, e.ko ? '#ff4a3d' : big ? '#ffe066' : '#fff', { weight: 900 });
         c.restore();
       }
     } else if (v >= 0 && v < .8) {
@@ -1304,6 +1398,9 @@
     const s = shakeAt(tl, t);
     c.save(); c.translate(s.x, s.y);
     if (cache.terrain) c.drawImage(cache.terrain, 0, 0, VW, VH); else drawTerrain(c, tl);
+    // The latest marks are enough: a long fight does not have to redraw all of them.
+    let shown = 0;
+    for (let i = tl.marks.length - 1; i >= 0 && shown < 36; i--) if (tl.marks[i].t <= t) { FX.drawMark(c, tl.marks[i], t); shown++; }
     drawArmies(c, tl, t);
     drawTactics(c, tl, t);
     const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || a.home.y - b.home.y);
@@ -1327,7 +1424,7 @@
     drawTerrain(off.getContext('2d'), tl); cache.terrain = off;
     if (ART) for (const e of tl.events) if (e.type === 'item' && !cache.images.has('item:' + e.item)) { const img = new (doc.defaultView.Image)(); img.src = ART.dataUri(e.item, 128); cache.images.set('item:' + e.item, img); }
     for (const f of tl.fighters) if (f.image) { const img = new (doc.defaultView.Image)(); img.src = (options.imageBase || '') + f.image; cache.images.set(f.key, img); }
-    let t = 0, speed = options.speed || 1, playing = false, raf = 0, last = 0, dead = false;
+    let t = 0, speed = options.speed || 1, playing = false, raf = 0, last = 0, dead = false, hold = 0;
     const listeners = [];
     function size() {
       const dpr = Math.min(2, doc.defaultView.devicePixelRatio || 1), w = canvas.clientWidth || VW;
@@ -1344,7 +1441,10 @@
       if (playing) {
         // Brief slow motion around a knockout.
         const slow = tl.events.some(e => e.ko && Math.abs(t - e.ti) < .3) ? .4 : 1;
-        t = Math.min(tl.duration, t + dt * speed * slow);
+        // The picture holds for a few frames on each heavy blow. Only playback waits: the timeline is unchanged.
+        const wait = Math.min(hold, dt * speed); hold -= wait;
+        const next = t + (dt * speed - wait) * slow, stop = wait ? null : tl.holds.find(h => h[0] > t && h[0] <= next);
+        if (stop) { t = stop[0]; hold = stop[1]; } else t = Math.min(tl.duration, next);
         if (t >= tl.duration) playing = false;
       }
       draw();
@@ -1356,7 +1456,7 @@
       play() { if (t >= tl.duration) t = 0; playing = true; },
       pause() { playing = false; },
       toggle() { playing ? api.pause() : api.play(); },
-      seek(x) { t = clamp(x, 0, tl.duration); draw(); },
+      seek(x) { hold = 0; t = clamp(x, 0, tl.duration); draw(); },
       setSpeed(x) { speed = x; },
       onFrame(fn) { listeners.push(fn); },
       resize() { size(); draw(); },
