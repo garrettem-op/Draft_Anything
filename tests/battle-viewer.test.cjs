@@ -295,3 +295,59 @@ test('Version 3 items reach the battle: each item floats by its holder, every ef
   assert.ok(grew >= 2 && shrank >= 1, 'Super Mushroom and the serum grow their holder, the Poison Mushroom shrinks its target');
   for (const kind of ['equip', 'strike', 'ward', 'armor', 'evade', 'drain', 'vigor', 'sap']) assert.ok(seen.has(kind), kind + ' was animated in these fights');
 });
+
+// A canvas context that refuses what a real browser refuses. The lenient stub above let a figure with an
+// unknown glow colour through, and in the browser that stopped the whole battle (2026-12-22).
+function strictCanvas() {
+  const state = { depth: 0 };
+  const number = (name, list) => { for (const v of list) if (!Number.isFinite(v)) throw new TypeError(name + ' needs finite numbers: ' + list); };
+  const colour = c => /^(#([0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})|rgba?\([\d., %e-]+\)|hsla?\([\d., %a-z-]+\)|(?!undefined|null|NaN)[a-z]+)$/i.test(String(c));
+  const gradient = (count, radii) => (...a) => {
+    assert.equal(a.length, count); number('gradient', a); for (const i of radii) if (a[i] < 0) throw new RangeError('negative gradient radius');
+    return { addColorStop(at, c) { if (!(at >= 0 && at <= 1)) throw new RangeError('colour stop ' + at); if (!colour(c)) throw new SyntaxError('not a colour: ' + c); } };
+  };
+  const real = { save() { state.depth++; }, restore() { state.depth--; }, createLinearGradient: gradient(4, []), createRadialGradient: gradient(6, [2, 5]), measureText: s => ({ width: String(s).length * 8 }),
+    arc(x, y, r) { number('arc', [x, y, r]); if (r < 0) throw new RangeError('negative arc radius'); },
+    ellipse(x, y, a, b) { number('ellipse', [x, y, a, b]); if (a < 0 || b < 0) throw new RangeError('negative ellipse radius'); },
+    translate(x, y) { number('translate', [x, y]); }, rotate(a) { number('rotate', [a]); }, scale(x, y) { number('scale', [x, y]); },
+    roundRect(x, y, w, h, r) { number('roundRect', [x, y, w, h]); if (r < 0) throw new RangeError('negative corner radius'); } };
+  const ctx = new Proxy(real, { get: (o, k) => k in o ? o[k] : () => {}, set: (o, k, v) => { o[k] = v; return true; } });
+  const window = { devicePixelRatio: 3, Image: class {}, requestAnimationFrame: () => 0, cancelAnimationFrame() {}, performance };
+  return { ctx, state, canvas: { clientWidth: 844, getContext: () => ctx, ownerDocument: { defaultView: window, createElement: () => ({ getContext: () => strictCanvas().ctx }) } } };
+}
+const roster = app.run(`[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()]`);
+const looksEnv = app.run('({characterAbilityTags,kitFor,jerseyNum})');
+
+test('every figure on the roster draws in a real browser context, glow included', () => {
+  const { ctx, state } = strictCanvas();
+  for (const c of roster) {
+    const s = avatars.spec(describe(looksEnv, c));
+    assert.ok(!s.aura || avatars.AURA[s.aura], c.id + ' has an unknown glow: ' + s.aura);
+    avatars.draw(ctx, s, 0, 0, 100); avatars.draw(ctx, s, 0, 0, 40, { bust: true });
+    assert.equal(state.depth, 0, c.id);
+  }
+  for (const id of Object.keys(avatars.LOOKS)) { const glow = /(?:^| )aura=(\S+)/.exec(avatars.LOOKS[id]) || [0, avatars.LOOKS[id].aura]; assert.ok(!glow[1] || avatars.AURA[glow[1]], id + ' has an unknown glow: ' + glow[1]); }
+});
+
+test('battles draw from start to end with nothing missing', () => {
+  for (const { s, armyIds } of cases) {
+    const { canvas, state } = strictCanvas();
+    const player = viewer.create(canvas, record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    for (let t = 0; t <= player.duration; t += .11) { player.seek(t); assert.equal(state.depth, 0); }
+    assert.deepEqual(player.problems, [], 'seed ' + s);
+  }
+});
+
+test('one broken drawing does not stop the battle', () => {
+  const { canvas, ctx, state } = strictCanvas();
+  const player = viewer.create(canvas, record(env, { rosters: rosters(3), armyIds: null, seed: 5 }));
+  const drawn = [], warn = console.warn; ctx.fillText = s => drawn.push(s); console.warn = () => {};
+  const [broken, ...rest] = player.timeline.fighters; let left = 0;
+  // Fails after opening several layers, the way a bad colour did.
+  Object.defineProperty(broken, 'figure', { get() { ctx.save(); ctx.save(); left++; throw new SyntaxError('bad colour'); } });
+  try { player.seek(6); player.seek(7); } finally { console.warn = warn; }
+  assert.ok(left >= 2); assert.equal(state.depth, 0, 'the canvas is put back as it was');
+  assert.equal(player.problems.length, 1, 'reported once');
+  for (const f of rest.filter(f => f.role !== 'troops')) assert.ok(drawn.includes(f.name), f.name + ' is still drawn');
+  assert.ok(drawn.some(s => /^ROUND/.test(s)), 'and so is the scoreboard');
+});
