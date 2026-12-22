@@ -225,10 +225,23 @@ const server=http.createServer((req,res)=>{
     window.campTestInput=document.getElementById('camp-query');
     window.campTestRow=document.querySelector('#camp-plist .talent-entry');
   });
-  await search.pressSequentially('Aang');
-  assert.equal(await search.inputValue(),'Aang','Campaign search lost keystrokes');
+  // Color Wheel offers one color only, so Aang may not be there: then search for a non-MCU character who is.
+  const offered=await page.locator('#camp-plist .talent-entry').evaluateAll(rows=>{
+    const all=rows.map(r=>({name:r.querySelector('.who b').textContent.trim(),search:r.dataset.search,mcu:r.dataset.pools.split(' ').includes('mcu')}));
+    const mcu=all.filter(r=>r.mcu);
+    const ok=r=>!r.mcu&&!mcu.some(m=>m.search.includes(r.name.toLowerCase()));
+    return {count:all.length,target:(all.find(r=>r.name==='Aang')||all.find(ok))?.name};
+  });
+  const wheel=await page.evaluate(()=>!!campaignStage().criteria?.colorWheel);
+  assert.ok(offered.target,'No searchable character is offered');
+  if(!wheel){
+    assert.equal(offered.target,'Aang','Aang must be offered outside Color Wheel');
+    assert.equal(offered.count,await page.evaluate(()=>getCands('mashup').length),'The picker must offer every candidate');
+  }
+  await search.pressSequentially(offered.target);
+  assert.equal(await search.inputValue(),offered.target,'Campaign search lost keystrokes');
   assert.ok(await page.evaluate(()=>window.campTestInput===document.activeElement&&window.campTestRow===document.querySelector('#camp-plist .talent-entry')),'Search rebuilt the input or rows');
-  assert.ok(await page.locator('#camp-plist .talent-entry:not([hidden]) .who b').allTextContents().then(names=>names.includes('Aang')),'Search did not find Aang');
+  assert.ok(await page.locator('#camp-plist .talent-entry:not([hidden]) .who b').allTextContents().then(names=>names.some(n=>n.trim()===offered.target)),'Search did not find '+offered.target);
   await search.fill('no-character-xyz-123');
   assert.equal(await page.locator('#camp-plist .talent-entry:not([hidden])').count(),0);
   assert.ok(await page.locator('.camp-no-matches').isVisible());
@@ -237,13 +250,13 @@ const server=http.createServer((req,res)=>{
   await page.locator('[data-input="camp-pool"][value="mcu"]').check();
   const filtered=await page.locator('#camp-plist .talent-entry:not([hidden])').evaluateAll(rows=>({count:rows.length,allMCU:rows.every(r=>r.dataset.pools.split(' ').includes('mcu'))}));
   assert.ok(filtered.count>0&&filtered.allMCU,'Talent pool filter returned non-MCU characters');
-  await search.fill('Aang');
+  await search.fill(offered.target);
   assert.equal(await page.locator('#camp-plist .talent-entry:not([hidden])').count(),0,'Search and pool filter must intersect');
   await search.fill('');
   await page.locator('[data-act="camp-filter-clear"]').click();
   await page.locator('[data-act="camp-filter-done"]').click();
   assert.equal(await page.locator('.camp-filter').evaluate(el=>el.open),false);
-  assert.equal(await page.locator('#camp-plist .talent-entry:not([hidden])').count(),await page.evaluate(()=>getCands('mashup').length),'Clear filters did not restore every candidate');
+  assert.equal(await page.locator('#camp-plist .talent-entry:not([hidden])').count(),offered.count,'Clear filters did not restore every candidate');
 
   const scroll=await page.evaluate(()=>{
    const el=document.getElementById('camp-plist');el.scrollTop=470;return el.scrollTop;
