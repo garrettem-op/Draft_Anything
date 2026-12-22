@@ -193,6 +193,24 @@ test('blows are staged from the engine events: holds, ground marks and thrown kn
   assert.ok(knockouts > 20 && marks > 20);
 });
 
+test('every blow has a sound, on time, and every sound can be made', () => {
+  const sounds = require('../battle-viewer/sounds.js');
+  assert.equal(sounds.create(undefined), null);
+  assert.equal(sounds.create({}), null, 'a browser without Web Audio stays silent');
+  const kinds = new Set();
+  for (const { s, armyIds } of cases) {
+    const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    let last = 0;
+    for (const q of tl.cues) {
+      assert.ok(q.t >= last && q.t <= tl.duration); last = q.t; kinds.add(q.kind);
+      const layers = sounds.recipe(q);
+      assert.ok(layers.length && layers.every(l => l.from > 0 && l.to > 0 && l.dur > 0 && l.gain > 0 && l.attack < l.dur), q.kind + ' ' + q.style);
+    }
+    for (const e of tl.events) if (e.A && e.T) assert.ok(tl.cues.some(q => q.t === e.ti && q.seed === e.i), 'no sound for event ' + e.i);
+  }
+  assert.deepEqual([...kinds].sort(), ['cast', 'fall', 'hit', 'ko', 'miss']);
+});
+
 test('words inside other words do not pick the animation', () => {
   const look = move => effects.styleOf({ type: 'hit', sig: true, move, domain: 'tech', seed: 1, by: { id: 'x', role: 'hero' } }).style;
   assert.equal(look('Sword slash'), 'blade'); assert.equal(look('Whip lash'), 'whip');

@@ -202,12 +202,18 @@
       tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', shieldName: e.tactic.shieldName || '', seed: e.i });
     }
 
-    const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [] };
+    const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [], cues: [] };
     // What the fight leaves behind: marks on the ground, the way each fallen figure is thrown, and the holds.
     const medium = replay.field && replay.field.medium;
     tl.air = medium === 'air';
     for (const e of events) {
-      if (e.type !== 'hit' || !e.A || !e.T) continue;
+      if (!e.A || !e.T) continue;
+      // What the blow sounds like and when: once as it is released, once as it lands.
+      const cue = (kind, when, x) => tl.cues.push({ t: when, kind, style: e.style, impact: e.impact, power: weight(e), pan: x / VW * 2 - 1, seed: e.i });
+      if (!e.lunge || e.sig) cue('cast', e.t + e.d * REL, e.A.home.x);
+      cue(e.type === 'miss' ? 'miss' : e.ko ? 'ko' : 'hit', e.ti, e.T.home.x);
+      if (e.ko) cue('fall', e.ti + .02 + THROW, e.T.home.x);
+      if (e.type !== 'hit') continue;
       const a = fighterBase(tl, e.A, e.ti), b = fighterBase(tl, e.T, e.ti), len = Math.hypot(b.x - a.x, b.y - a.y) || 1, heavy = weight(e);
       e.dir = Math.atan2(b.y - a.y, b.x - a.x);
       if (e.ko) {
@@ -220,7 +226,7 @@
       if (kind && ground && (e.sig || e.ko || e.style === 'stomp')) tl.marks.push({ kind, t: e.ti, x: b.x, y: b.y + feet(e.T), R: 34 + 44 * heavy, seed: e.i * 23 + 5, dir: e.dir });
       if (e.style === 'gun' && !medium && !/arrow|\bbow\b/i.test(e.move || '')) tl.marks.push({ kind: 'shells', t: e.t + e.d * REL, x: a.x, y: a.y + feet(e.A), R: 20, seed: e.i * 23 + 5, dir: e.dir });
     }
-    tl.holds.sort((p, q) => p[0] - q[0]);
+    tl.holds.sort((p, q) => p[0] - q[0]); tl.cues.sort((p, q) => p.t - q.t);
     return tl;
   }
 
@@ -1440,11 +1446,13 @@
       const dt = Math.min(.1, (now - last) / 1000); last = now;
       if (playing) {
         // Brief slow motion around a knockout.
+        const from = t;
         const slow = tl.events.some(e => e.ko && Math.abs(t - e.ti) < .3) ? .4 : 1;
         // The picture holds for a few frames on each heavy blow. Only playback waits: the timeline is unchanged.
         const wait = Math.min(hold, dt * speed); hold -= wait;
         const next = t + (dt * speed - wait) * slow, stop = wait ? null : tl.holds.find(h => h[0] > t && h[0] <= next);
         if (stop) { t = stop[0]; hold = stop[1]; } else t = Math.min(tl.duration, next);
+        if (options.onCue && t > from) for (const q of tl.cues) { if (q.t > t) break; if (q.t > from) options.onCue(q); }
         if (t >= tl.duration) playing = false;
       }
       draw();

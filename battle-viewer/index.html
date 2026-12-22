@@ -113,6 +113,7 @@
       <div class="controls">
         <button id="play">Play</button>
         <button id="restart">Restart</button>
+        <button id="sound" aria-pressed="true">Sound on</button>
         <span id="speeds"><button data-speed="0.5">0.5×</button><button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="4">4×</button></span>
         <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Scrub through the battle">
         <span class="time" id="time">0:00 / 0:00</span>
@@ -143,6 +144,7 @@
 <script src="avatars.js"></script>
 <script src="effects.js"></script>
 <script src="viewer.js"></script>
+<script src="sounds.js"></script>
 <script>
 (function () {
   'use strict';
@@ -296,7 +298,7 @@
     history.replaceState(null, '', '#' + save(s));
     show('battle');
     if (player) player.destroy();
-    player = DA_BATTLE_VIEWER.create($('cv'), replay, { imageBase: '../' });
+    player = DA_BATTLE_VIEWER.create($('cv'), replay, { imageBase: '../', onCue: cue => { if (sounds && soundOn) sounds.play(cue); } });
     window.DA_BATTLE_PLAYER = player; window.DA_BATTLE_REPLAY = replay;
     player.setSpeed(Number(document.querySelector('#speeds .on').dataset.speed));
     player.onFrame(tick);
@@ -367,6 +369,13 @@
   $('shuffle').onclick = () => { shuffle(); renderAll(); };
   $('rematch').onclick = () => { $('seed').value = newSeed(); fight(); };
   $('back').onclick = backToDraft;
+  // The same remembered switch as the game's own viewer (ingame.js).
+  const SOUND_KEY = 'da-battle-sounds-muted', sounds = DA_BATTLE_SOUNDS.create(window);
+  let soundOn = true; try { soundOn = localStorage.getItem(SOUND_KEY) !== '1'; } catch (e) { /* private mode */ }
+  const soundLabel = () => { $('sound').textContent = soundOn ? 'Sound on' : 'Sound off'; $('sound').setAttribute('aria-pressed', String(soundOn)); };
+  $('sound').hidden = !sounds; soundLabel();
+  $('sound').onclick = () => { soundOn = !soundOn; try { localStorage.setItem(SOUND_KEY, soundOn ? '0' : '1'); } catch (e) { /* private mode */ } soundLabel(); };
+  addEventListener('pointerdown', () => { if (sounds && soundOn) sounds.wake(); });
   $('play').onclick = () => player && player.toggle();
   $('restart').onclick = () => { if (player) { player.seek(0); player.play(); } };
   $('speeds').addEventListener('click', e => {

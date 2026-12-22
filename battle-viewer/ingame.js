@@ -30,6 +30,10 @@
     if (!music || musicMuted()) return;
     try { const p = music.play(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* autoplay refused */ }
   }
+  // Hit sounds (battle-viewer/sounds.js), with their own remembered switch.
+  const SOUND_KEY = 'da-battle-sounds-muted';
+  let sounds = null;
+  const soundMuted = () => store()?.getItem(SOUND_KEY) === '1';
   function musicPause() { if (music) try { music.pause(); } catch (e) { /* ignore */ } }
   const FADE = 700, LINGER = 1600;
 
@@ -89,6 +93,7 @@
     if (win) { win.clearTimeout(fading); win.clearTimeout(layoutTimer); win.removeEventListener('resize', onResize); win.removeEventListener('orientationchange', onResize); }
     fading = 0;
     if (player) { player.destroy(); player = null; }
+    if (sounds) { sounds.close(); sounds = null; }
     if (music) { musicPause(); music.removeAttribute('src'); music = null; }
     if (overlay) { leaveFullScreen(); overlay.remove(); overlay = null; }
     if (doc) doc.removeEventListener('keydown', onKey, true);
@@ -140,6 +145,7 @@
       '<div class="da-theater-bar"><button type="button" data-t="play">Pause</button><button type="button" data-t="restart">Restart</button>' +
       '<span class="da-theater-speeds"><button type="button" data-speed="1" class="on">1x</button><button type="button" data-speed="2">2x</button><button type="button" data-speed="4">4x</button></span>' +
       '<input type="range" min="0" max="1000" value="0" aria-label="Battle timeline">' +
+      '<button type="button" data-t="sound" hidden aria-pressed="false">Sound on</button>' +
       '<button type="button" data-t="music" hidden aria-pressed="false">Music on</button>' +
       '<button type="button" data-t="close" class="go">Skip to result</button></div>' +
       '<div class="da-theater-turn" hidden><div class="da-theater-phone" aria-hidden="true"></div><h2>Turn your phone sideways</h2>' +
@@ -148,7 +154,11 @@
     doc.body.appendChild(overlay);
     const canvas = overlay.querySelector('canvas'), scrub = overlay.querySelector('input'), playBtn = overlay.querySelector('[data-t=play]'), closeBtn = overlay.querySelector('.da-theater-bar [data-t=close]');
     const turn = overlay.querySelector('.da-theater-turn');
-    player = root.DA_BATTLE_VIEWER.create(canvas, replay, {});
+    sounds = root.DA_BATTLE_SOUNDS ? root.DA_BATTLE_SOUNDS.create(win) : null;
+    player = root.DA_BATTLE_VIEWER.create(canvas, replay, { onCue: cue => { if (sounds && !soundMuted()) sounds.play(cue); } });
+    const soundBtn = overlay.querySelector('[data-t=sound]');
+    const soundLabel = () => { soundBtn.textContent = soundMuted() ? 'Sound off' : 'Sound on'; soundBtn.setAttribute('aria-pressed', String(!soundMuted())); };
+    if (sounds) { soundBtn.hidden = false; soundLabel(); }
     music = musicFor(replay);
     const musicBtn = overlay.querySelector('[data-t=music]');
     const musicLabel = () => { musicBtn.textContent = musicMuted() ? 'Music off' : 'Music on'; musicBtn.setAttribute('aria-pressed', String(!musicMuted())); };
@@ -172,9 +182,11 @@
       if (!ended && finished && !overlay.classList.contains('leaving')) { finished = false; win.clearTimeout(fading); fading = 0; }
     });
     overlay.addEventListener('click', e => {
+      if (sounds && !soundMuted()) sounds.wake(); // any tap lets the browser play sound
       const t = e.target.closest('button'); if (!t || !player) return;
       if (t.dataset.t === 'close') { win.clearTimeout(fading); fading = 0; fadeOut(); }
       else if (t.dataset.t === 'start') start(true);
+      else if (t.dataset.t === 'sound') { try { store()?.setItem(SOUND_KEY, soundMuted() ? '0' : '1'); } catch (err) { /* private mode */ } soundLabel(); if (sounds && !soundMuted()) sounds.wake(); }
       else if (t.dataset.t === 'music') { const off = !musicMuted(); try { store()?.setItem(MUTE_KEY, off ? '1' : '0'); } catch (err) { /* private mode */ } musicLabel(); if (off) musicPause(); else if (player.playing !== false) musicPlay(); }
       else if (t.dataset.t === 'play') { if (player.time >= player.duration) player.seek(0); player.toggle(); }
       else if (t.dataset.t === 'restart') { player.seek(0); player.play(); }

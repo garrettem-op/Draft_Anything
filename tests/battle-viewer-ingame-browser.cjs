@@ -92,6 +92,12 @@ const server=http.createServer((req,res)=>{
   await page.locator('.da-theater canvas').waitFor();
   assert.equal(await page.locator('.da-theater-turn:visible').count(),0,'no turn prompt on a wide screen');
   assert.equal(await page.locator('.da-theater.turned').count(),0);
+  // Hit sounds have their own remembered switch.
+  assert.equal(await page.textContent('.da-theater [data-t="sound"]'),'Sound on');
+  await page.click('.da-theater [data-t="sound"]');
+  assert.equal(await page.textContent('.da-theater [data-t="sound"]'),'Sound off');
+  assert.equal(await page.evaluate(()=>localStorage.getItem('da-battle-sounds-muted')),'1');
+  await page.click('.da-theater [data-t="sound"]');
   await page.click('.da-theater [data-speed="4"]');
   await page.evaluate(()=>{const r=document.querySelector('.da-theater input');r.value=990;r.dispatchEvent(new Event('input'));r.dispatchEvent(new Event('change'));});
   await page.locator('.da-theater.leaving').waitFor({timeout:15000});
