@@ -17,6 +17,7 @@ pacing are staging only.
 | `effects.js` | Attack animations. Picks a look from the move's name, damage type and attacker (about 30 families: lightning, flame, eye beams, sabers, spells, telekinetic grip, swarms, sky pillars and so on) and draws it. |
 | `avatars.js` | Stand-in figures. Builds a small toy-style caricature for any character from plain roster data (pool, groups, colour tags, ability tags, attributes, emoji) and draws it. |
 | `looks.js` | Hand-written figures for about 900 characters, one short line each (`hg=hood helm=dkgreen face=metalmask ...`): costume colours, the kind of helmet, mask, hat or hair, cape, what they carry. General cues only. No copied logos, lettering or traced artwork (a chest mark is at most a plain shape of our own, like a simple spider), and human figures all share the same neutral toy face, so these stay original caricatures and not likenesses. |
+| `sounds.js` | Hit sounds, made in the browser from noise and tones (no audio files). `viewer.js` lists what to play and when (`cues`): the release and the landing of each attack, knockouts and the body coming down. Both viewers have a Sound button whose choice is remembered. |
 | `ingame.js` | The viewer inside the game. The game page loads it after its main script. It keeps what a replay needs for every Battle Royale the game resolves (`record.js` `install`, which listens to `playGame` and takes the trace back off the result) and gives the result screens a Watch the battle button. The battle opens by itself, full screen, the first time a Battle Royale result is shown (championship, season, Campaign and Head-to-Head all go through `daComparison` in `data/after-action.js`). |
 | `index.html` | Draft lobby (team slots down each side, a large preview, a searchable hex grid of the roster, Lock in), playback controls, box score, and a shareable link (sides + armies + field + seed). |
 
@@ -38,7 +39,7 @@ Known limits of the prototype:
 - Base forms only; variants and surges are not selectable.
 - Characters without a line in `looks.js` (and all NBA players, who are trophy-style figures in kit colours) get a figure derived from roster data, so some are generic. Add a line to `looks.js` to fix one.
 - The lobby is the viewer's own picker. The main game's draft screens are unchanged.
-- Sound, a free camera and terrain that affects movement are not built.
+- A free camera and terrain that affects movement are not built.
 - The hidden game frame starts the whole app, including its online connection.
 - A trace longer than 1,500 events is cut by the engine; the page says so when it happens.
 
