@@ -59,7 +59,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 //   Voldemort/Bloody Baron stealth, Big Bird flight, Arthas teleport; Tulkas magic dispute became a 'ruling').
 // Moved 2026-12-21: editing hub set-mxxnx3qi, owner ruling: Odin electric (Odinforce).
 // Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
-const PINNED_INDEX_DIGEST = '44b9917b922091a104eb7bdd4e94f3c16e18acd786d50600ef3b130b49217859';
+// Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
+const PINNED_INDEX_DIGEST = '7fad005b1d5f79b4dbcbe521edc9d55888dcd3023c85ea805278cdb766a0a11d';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

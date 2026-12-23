@@ -7921,6 +7921,15 @@ const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
   "muppets:Big Bird": [
     {"tag": "flight", "tags": ["natural-flight"], "kind": "natural-flight", "feat": "In Sesame Street episode 0521, 'Big Bird's alphabet show' (April 23, 1973), Big Bird inflates himself like a balloon and floats upward; later he takes off to demonstrate the letter F, flying offscreen before he crashes down.", "source": "https://www.youtube.com/watch?v=5UC2_gkdUBw", "continuity": "Sesame Street episode 0521 (1973)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhfv7r, 2026-12-20).", "audit": "2026-12-20-hub"},
   ],
+  "dc:Lucifer Morningstar": [
+    {"tag": "psychic", "tags": ["telepathy", "telekinesis"], "kind": "telepathy-and-telekinesis", "feat": "Enters the mind of a dying man (Lucifer #4, 2000) and flings knives at attackers by telekinesis; telepathy is one of the common powers of an archangel.", "source": "https://dc.fandom.com/wiki/Lucifer_Morningstar_(New_Earth)", "continuity": "The Sandman and Lucifer (Vertigo)", "limitation": "The knife scene is cited without an issue number", "audit": "2026-12-23-mind-games"},
+  ],
+  "dc:Mister Mxyzptlk": [
+    {"tag": "psychic", "tags": ["mind-control"], "kind": "memory-alteration", "feat": "Erases Lois Lane's memory of her son Jon and brainwashes himself into believing he is Clark Kent (Superman Reborn, Action Comics #975, 2017); wiped Superman's identity from Lex Luthor's mind (Superman/Batman #23).", "source": "https://dc.fandom.com/wiki/Action_Comics_Vol_1_975", "continuity": "DC mainline comics", "limitation": "Works through his reality-warping magic; no telepathy is documented", "audit": "2026-12-23-mind-games"},
+  ],
+  "dc:Anti-Monitor": [
+    {"tag": "psychic", "tags": ["mind-control"], "kind": "mind-control", "feat": "Takes control of Harbinger through a Shadow Demon that merges with one of her duplicates, and makes her kill the Monitor (Crisis on Infinite Earths #4, 1985).", "source": "https://en.wikipedia.org/wiki/Harbinger_(DC_Comics)", "continuity": "Crisis on Infinite Earths (1985–86)", "limitation": "The control runs through a Shadow Demon he commands; a direct telepathy claim (Crisis #2) rests on a fan feat list only", "audit": "2026-12-23-mind-games"},
+  ],
   "games:Arthas Menethil": [
     {"tag": "teleport", "tags": ["magical-teleport"], "kind": "magical-teleport", "feat": "In Warcraft III: Reign of Chaos, Human chapter 5 'March of the Scourge', Arthas can use a Scroll of Town Portal to teleport himself and nearby troops to a friendly town hall.", "source": "https://classic.battle.net/war3/basics/townportalscrolls.shtml", "continuity": "Warcraft III: Reign of Chaos (2002)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhh821, 2026-12-20).", "audit": "2026-12-20-hub"},
   ],
@@ -9131,11 +9140,11 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Lobo": ["healing", "self-regeneration"],
     "Etrigan": ["magic", "spellcaster", "fire", "fire-control"],
     "Trigon": ["magic", "spellcaster", "teleport", "portals", "teleports-others", "dimensional-transport"],
-    "Anti-Monitor": ["flight", "natural-flight", "teleport", "teleports-others", "dimensional-transport"],
+    "Anti-Monitor": ["flight", "natural-flight", "psychic", "mind-control", "teleport", "teleports-others", "dimensional-transport"],
     "The Spectre": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
-    "Mister Mxyzptlk": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Mister Mxyzptlk": ["magic", "spellcaster", "psychic", "mind-control", "teleport", "self-teleport"],
     "Doctor Manhattan": ["flight", "natural-flight", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
-    "Lucifer Morningstar": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Lucifer Morningstar": ["magic", "spellcaster", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport"],
     "Dream of the Endless": ["magic", "magic-item", "teleport", "self-teleport"],
     "Death of the Endless": ["magic", "innate-magic"],
     "Perpetua": ["teleport", "self-teleport", "teleports-others", "dimensional-transport"],

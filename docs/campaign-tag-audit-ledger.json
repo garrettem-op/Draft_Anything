@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 1733,
-    "abilityMissing": 15739,
+    "abilityGranted": 1736,
+    "abilityMissing": 15736,
     "traitGranted": 920,
     "traitRejected": 167,
     "traitUnreviewed": 4737,
@@ -39103,11 +39103,11 @@
         "abilities": {
           "granted": [
             "flight",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -39173,11 +39173,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -39243,11 +39243,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",

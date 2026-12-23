@@ -533,3 +533,10 @@ test('stealth sweep batch 1 (2026-12-12): sourced stealth feats reach Ghost Prot
     assert.equal(accepts(id, 'stealth'), true, id);
   }
 });
+
+test('Mind Games (2026-12-23): Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor have sourced psychic rulings', () => {
+  for (const id of ['dc:Lucifer Morningstar', 'dc:Mister Mxyzptlk', 'dc:Anti-Monitor']) {
+    assert.ok(game.abilities[id]?.some(f => f.tag === 'psychic' && f.source), id + ' needs a sourced psychic feat');
+    assert.equal(accepts(id, 'psychic'), true, id);
+  }
+});

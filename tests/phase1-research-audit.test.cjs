@@ -144,7 +144,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15633 -> 15631 on 2026-12-23: Magneto and the Kuurth form reviewed to yes for Seeing Red.
  // 15631 -> 15516 the same day: Seeing Red review of the picks whose recorded main color is red.
  // 15516 -> 15410 the same day: owner ruling settles red for all NBA picks by jersey color.
- assert.equal(load().summary.needsReview,15410);
+ // 15410 -> 15407 the same day: Mind Games rulings for Anti-Monitor, Lucifer Morningstar and Mister Mxyzptlk.
+ assert.equal(load().summary.needsReview,15407);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
