@@ -145,6 +145,7 @@
    'women:mcu:Doctor Strange':{reason:'Stephen Strange is a man, referred to as he in the films and comics.',url:'https://en.wikipedia.org/wiki/Doctor_Strange',excluded:true},
    'women:mcu:Black Panther':{reason:"T'Challa, King of Wakanda, is a man.",url:'https://en.wikipedia.org/wiki/Black_Panther_(character)',excluded:true},
    'women:mcu:Hawkeye':{reason:'Clint Barton is a man.',url:'https://en.wikipedia.org/wiki/Clint_Barton',excluded:true},
+   'women:toons:Jafar':{reason:'Jafar is a man, called he throughout Aladdin and The Return of Jafar.',url:'https://en.wikipedia.org/wiki/Jafar_(Aladdin)',excluded:true},
    'women:mcu:Falcon':{reason:'Sam Wilson is a man.',url:'https://en.wikipedia.org/wiki/Sam_Wilson_(Marvel_Cinematic_Universe)',excluded:true},
    'women:mcu:The Punisher':{reason:'Frank Castle is a man.',url:'https://en.wikipedia.org/wiki/Punisher',excluded:true},
    'women:mcu:Phil Coulson':{reason:'Phil Coulson is a man.',url:'https://en.wikipedia.org/wiki/Phil_Coulson',excluded:true}

@@ -63,7 +63,7 @@ add('harrypotter','male','Albus Dumbledore|Lord Voldemort|Severus Snape|Sirius B
  'Harry Potter and Fantastic Beasts portrayals of the same male characters in the specified form');
 
 add('toons','female','Elsa','Frozen II (2019), Elsa the Fifth Spirit');
-add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus Prime|Megatron|SpongeBob SquarePants|Stitch',
+add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus Prime|Megatron|SpongeBob SquarePants|Stitch|Jafar',
  'The corresponding animated films and television episodes portray these same characters in their altered forms');
 /** Form-specific decision, not inherited power eligibility. */
 function formIdentityFinding(base,form){

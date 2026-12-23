@@ -1782,6 +1782,7 @@
  "anime:Android 18": ["no", "She fights with ki blasts and martial arts and never swings a sword in any cited fight."],
  "anime:Krillin": ["no", "Krillin fights with ki techniques and martial arts; he never swings a sword in any cited fight."],
  "anime:Master Roshi": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
- "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."]
+ "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
+ "toons:Jafar|Genie Jafar": ["no", "He fights with genie magic and his fists; the swords he conjured belong to his earlier sorcerer form and he never wields one here."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not control earth, stone or sand and has no body of rock."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not control earth, stone or sand and has no body of rock."],
  "toons:Zuko": ["no","Zuko does not control earth, stone or sand and has no body of rock."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not control earth, stone or sand in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not control earth, stone or sand in this form."],
+ "toons:Jafar|Genie Jafar": ["yes", "The Return of Jafar (1994): he splits the palace gardens open over a pool of lava; the Disney Wiki lists earth manipulation.", "https://en.wikipedia.org/wiki/The_Return_of_Jafar"]
 };
 })(typeof window!=='undefined'?window:globalThis);

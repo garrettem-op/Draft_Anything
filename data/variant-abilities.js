@@ -131,6 +131,7 @@
     ['toons:Aang','Avatar State Aang','Avatar State Elements','elemental,magic','elemental','psychic',4,'lift','Avatar State can be dangerous if interrupted.'],
     ['toons:Mickey Mouse','Sorcerer\'s Apprentice Mickey','Enchanted Brooms','magic,toon','magic','',3,'chaos','Poor spell control can backfire.'],
     ['toons:Elsa','Fifth Spirit Elsa','Fifth Spirit Elements','elemental,magic','elemental','',4,'lift','Spiritual role and physical combat are not equivalent.'],
+    ['toons:Jafar','Genie Jafar',"Lava-splitting genie magic",'magic,elemental','magic','',4,'chaos',"Bound to his lamp and barred from killing; destroying the lamp destroys him."],
     ['toons:SpongeBob SquarePants','Invincibubble SpongeBob','Invincibubble Bounce','toon,regeneration','toon','',3,'unbreakable','Cartoon durability is contextual, not absolute.']
   ];
   const lookup=Object.create(null);

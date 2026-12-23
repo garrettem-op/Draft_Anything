@@ -1,0 +1,164 @@
+{
+ "batchId": "Claude manual-research batch toons-20261223-genie-jafar",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-23",
+ "method": "Wikipedia, Disney Wiki, KH Wiki and TV Tropes pages for Aladdin (1992), The Return of Jafar (1994) and Kingdom Hearts; each feat names its film or game.",
+ "characters": [
+  {
+   "id": "toons:Jafar|Genie Jafar",
+   "continuity": "Disney's Aladdin (1992), The Return of Jafar (1994) and the Kingdom Hearts games (2002, 2005), after his third wish; the 2019 live-action film is a separate version",
+   "summary": "Jafar's third wish turns him into an all-powerful genie. In The Return of Jafar he knocks out the Genie, shatters the Magic Carpet and splits the palace gardens open over lava. He is bound to his lamp, cannot kill, and dies when Iago kicks the lamp into the lava.",
+   "offense": {
+    "domains": [
+     "magic",
+     "physical",
+     "elemental"
+    ],
+    "techniques": [
+     "Genie magic",
+     "Splitting the earth open over lava",
+     "Lightning from his eyes and the sky",
+     "Colossal genie blows",
+     "Shapeshifting and impersonation"
+    ],
+    "range": "melee to strategic"
+   },
+   "defense": {
+    "mechanisms": [
+     "All-powerful genie body that ends only with his lamp"
+    ]
+   },
+   "weaknesses": [
+    "Destroying his lamp destroys him",
+    "Arrogance: tricked into the lamp by Aladdin"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "Aladdin (1992 film)",
+     "kind": "source"
+    },
+    {
+     "title": "The Return of Jafar (1994 film)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Kingdom Hearts (2002) and Kingdom Hearts II (2005)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Genie flight",
+    "Teleportation"
+   ],
+   "limitations": [
+    "Genie rules: he cannot kill, force love or raise the dead",
+    "Bound to the lamp and its master's commands"
+   ],
+   "sources": [
+    {
+     "url": "https://disney.fandom.com/wiki/Jafar",
+     "supports": "Disney Wiki, genie form: blood-red skin and black claws; reality manipulation, teleportation, underwater breathing, earth manipulation, lightning, shapeshifting, telekinesis, size alteration, fire and water tornadoes; cannot kill, revive the dead or outlive the lamp."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Return_of_Jafar",
+     "supports": "The Return of Jafar plot: knocks Genie unconscious, shatters Carpet, splits the palace gardens open over lava, burns Iago, poses as Jasmine and as a gang of horsemen; destroyed when Iago kicks the lamp into the lava."
+    },
+    {
+     "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists",
+     "supports": "TV Tropes, Jafar: nearly omnipotent as a genie and stronger than Genie, bound to lamp and master; teleports Abis Mal to the ocean floor; dies with his lamp."
+    },
+    {
+     "url": "https://khwiki.com/Genie_Jafar",
+     "supports": "KH Wiki, Genie Jafar: throws lava and fires a thunder beam in Kingdom Hearts; grows colossal and fights in the sky above Agrabah with Firaga and Thundaga in Kingdom Hearts II."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jafar_(Aladdin)",
+     "supports": "Wikipedia, Jafar: his final wish makes him an all-powerful genie, trapped in a lamp by Aladdin's trick."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Knocked the Genie unconscious and shattered the Magic Carpet in the palace ambush.",
+     "citation": "The Return of Jafar (1994 film)",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 1
+    },
+    {
+     "claim": "Split the palace gardens open into a pool of lava and stranded Aladdin on a sinking rock.",
+     "citation": "The Return of Jafar (1994 film)",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 1
+    },
+    {
+     "claim": "Turned into a whole gang of horsemen on winged horses and captured the Sultan, Jasmine, Genie and Abu.",
+     "citation": "The Return of Jafar (1994 film)",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 1
+    },
+    {
+     "claim": "Grew to a colossal size and fought Sora in the sky above Agrabah with fire and lightning.",
+     "citation": "Kingdom Hearts II (2005)",
+     "depiction": "Kingdom Hearts (2002) and Kingdom Hearts II (2005)",
+     "source": 3
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "As a colossal genie he fights Sora in the open sky above Agrabah in Kingdom Hearts II (KH Wiki: Genie Jafar).",
+     "source": 3
+    },
+    {
+     "tag": "magic",
+     "claim": "His third wish makes him an all-powerful genie whose magic conjures, transforms and reshapes the palace around his enemies.",
+     "source": 4
+    },
+    {
+     "tag": "psychic",
+     "claim": "The Disney Wiki lists telekinesis among his genie powers; his staff hypnosis belongs to the base form (judgement call).",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "He stands on the ocean floor after teleporting Abis Mal there, and the Disney Wiki lists underwater breathing and water tornadoes (judgement call).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "He splits the palace gardens open over lava and burns Iago in The Return of Jafar, and throws lava and Firaga in Kingdom Hearts.",
+     "source": 1
+    },
+    {
+     "tag": "electric",
+     "claim": "He fires a thunder beam from his eyes in Kingdom Hearts and calls down Thundaga lightning in Kingdom Hearts II.",
+     "source": 3
+    },
+    {
+     "tag": "stealth",
+     "claim": "He poses as Princess Jasmine to frame Aladdin for the Sultan's murder, and earlier ambushes the royal party disguised as horsemen (The Return of Jafar).",
+     "source": 1
+    },
+    {
+     "tag": "teleport",
+     "claim": "He teleports Abis Mal to the ocean floor to threaten him, and teleportation is listed among his genie powers.",
+     "source": 2
+    },
+    {
+     "tag": "giants",
+     "claim": "He towers over the palace gardens in his monstrous genie form and grows to a colossal size in Kingdom Hearts II.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Whether he could beat a freed Genie one on one without ambush"
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-23",
+   "reviewNotes": "Feats checked against summaries of the cited reference pages on 2026-12-23, not against the films or games. Owner ruling 2026-12-23: Genie Jafar is tier 4.",
+   "formDifferences": "Gains the power of a genie: colossal size, lava and lightning, shapeshifting and conjuring at will. He is red-skinned, bound to a lamp and forbidden to kill."
+  }
+ ]
+}

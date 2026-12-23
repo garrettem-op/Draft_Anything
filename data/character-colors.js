@@ -1500,6 +1500,7 @@
     "toons:Megatron|Galvatron (Megatron Reborn)": ["purple", "Purple Galvatron body (The Transformers: The Movie)"],
     "toons:SpongeBob SquarePants|Invincibubble SpongeBob": ["yellow", "Keeps the base main color: yellow sponge body"],
     "toons:Elsa|Fifth Spirit Elsa": ["white", "White Fifth Spirit gown (Frozen II)"],
+    "toons:Jafar|Genie Jafar": ["red", "Blood-red genie skin (The Return of Jafar)", "https://disney.fandom.com/wiki/Jafar"],
     "toons:Stitch|Experiment 626 Unrestrained": ["blue", "Keeps the base main color: blue fur"],
     "games:Ken Masters|Violent Ken": ["red", "Keeps the base main color: red karate gi"],
     "games:Akuma|Shin Akuma": ["black", "Keeps the base main color: black gi and red hair"],

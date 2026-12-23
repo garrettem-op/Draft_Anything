@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko fights with firebending, a martial art modelled on Northern Shaolin kung fu, trained by Iroh.","https://en.wikipedia.org/wiki/Zuko"],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."],
+ "toons:Jafar|Genie Jafar": ["no", "He overpowers enemies with magic and sheer size, without a trained fighting style."]
 };
 })(typeof window!=='undefined'?window:globalThis);

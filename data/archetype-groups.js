@@ -3054,7 +3054,7 @@
             {
               record: "research/option-c/batches/gemini-toons-20261113-125815-46.json",
               id: "toons:Jafar",
-              url: "https://en.wikipedia.org/wiki/Jafar_(Disney)"
+              url: "https://en.wikipedia.org/wiki/Jafar_(Aladdin)"
             }
           ],
           basis: "Royal vizier and sorcerer."

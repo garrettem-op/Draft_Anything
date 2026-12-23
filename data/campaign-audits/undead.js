@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear is not undead, a ghost or a spirit of the dead."],
  "toons:Yosemite Sam": ["no","Yosemite Sam is not undead, a ghost or a spirit of the dead."],
  "toons:Zuko": ["no","Zuko is not undead, a ghost or a spirit of the dead."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not undead, a ghost or a spirit of the dead in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not undead, a ghost or a spirit of the dead in this form."],
+ "toons:Jafar|Genie Jafar": ["no", "He is a living genie bound to a lamp, not a dead man or a spirit of the dead."]
 };
 })(typeof window!=='undefined'?window:globalThis);

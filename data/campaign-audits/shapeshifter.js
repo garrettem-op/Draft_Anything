@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear cannot change into other people, creatures or objects."],
  "toons:Yosemite Sam": ["no","Yosemite Sam cannot change into other people, creatures or objects."],
  "toons:Zuko": ["no","Zuko cannot change into other people, creatures or objects."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."],
+ "toons:Jafar|Genie Jafar": ["yes", "The Return of Jafar (1994): he poses as Jasmine and turns into a gang of horsemen.", "https://en.wikipedia.org/wiki/The_Return_of_Jafar"]
 };
 })(typeof window!=='undefined'?window:globalThis);

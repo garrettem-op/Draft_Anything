@@ -1782,6 +1782,7 @@
  "anime:Android 18": ["no", "Android 18 is a human-based cyborg, not a dragon, and never turns into one."],
  "anime:Krillin": ["no", "Krillin is a human martial artist, not a dragon, and never turns into one."],
  "anime:Master Roshi": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."],
- "anime:Master Roshi|MAX Power": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."]
+ "anime:Master Roshi|MAX Power": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."],
+ "toons:Jafar|Genie Jafar": ["no", "A red humanoid genie, never a dragon; the dragon-winged horses in The Return of Jafar are his disguise's mounts."]
 };
 })(typeof window!=='undefined'?window:globalThis);

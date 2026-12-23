@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fire a handheld firearm or blaster in combat."],
  "toons:Yosemite Sam": ["yes","Hare Trigger (1945) onward: Yosemite Sam fights Bugs Bunny with his twin six-shooters.","https://en.wikipedia.org/wiki/Yosemite_Sam"],
  "toons:Zuko": ["no","Zuko does not fire a handheld firearm or blaster in combat."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."],
+ "toons:Jafar|Genie Jafar": ["no", "He fights with genie magic and never fires a gun or blaster."]
 };
 })(typeof window!=='undefined'?window:globalThis);

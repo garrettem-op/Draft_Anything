@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 316 |
-| Forms with at least one reviewed decision | 316 |
-| Reviewed form decisions | 864 |
+| Catalog forms | 317 |
+| Forms with at least one reviewed decision | 317 |
+| Reviewed form decisions | 879 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -340,6 +340,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Aang → Avatar State Aang | aquatic, ice | — |
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
 | toons:Elsa → Fifth Spirit Elsa | ice | — |
+| toons:Jafar → Genie Jafar | flight, magic, psychic, aquatic, fire, electric, stealth, teleport, giants, red | ice, tech, healing, kids, mortal |
 | toons:Megatron → Galvatron (Megatron Reborn) | — | mortal, red |
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
 | toons:Optimus Prime → Jetfire-Powered Optimus Prime | flight | mortal |

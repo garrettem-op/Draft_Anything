@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a bow or crossbow."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a bow or crossbow."],
  "toons:Zuko": ["no","Zuko does not fight with a bow or crossbow."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."],
+ "toons:Jafar|Genie Jafar": ["no", "He throws lava and lightning and never uses a bow or crossbow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -713,6 +713,10 @@
   "mcu:Namor": {
    "grade": "superhuman",
    "mechanism": "Superhuman durability (survived a close-range explosion set off by Shuri, though badly hurt)"
+  },
+  "toons:Jafar|Genie Jafar": {
+   "grade": "superhuman",
+   "mechanism": "All-powerful genie body that ends only with his lamp"
   }
  },
  "noDurability": {

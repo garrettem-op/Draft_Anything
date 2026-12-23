@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["no","Yogi Bear holds no royal title by birth, marriage or reign."],
  "toons:Yosemite Sam": ["no","Yosemite Sam holds no royal title by birth, marriage or reign."],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko is the banished Prince of the Fire Nation and is crowned Fire Lord in the finale.","https://en.wikipedia.org/wiki/Zuko"],
- "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender, 'The Blue Spirit' (2005): the masked Blue Spirit is Prince Zuko of the Fire Nation.","https://en.wikipedia.org/wiki/Zuko"]
+ "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender, 'The Blue Spirit' (2005): the masked Blue Spirit is Prince Zuko of the Fire Nation.","https://en.wikipedia.org/wiki/Zuko"],
+ "toons:Jafar|Genie Jafar": ["no", "His reign as Sultan ends when the third wish binds him to a lamp; as a genie he seizes the palace but serves the lamp's master."]
 };
 })(typeof window!=='undefined'?window:globalThis);

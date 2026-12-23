@@ -65,6 +65,7 @@
  ['dc:Doctor Fate','Magic of Order','magic',4,.30,['magic'],3,'https://en.wikipedia.org/wiki/Nabu_(DC_Comics)','Power comes from Nabu, a Lord of Order, through the Helmet of Fate; without the helmet Fate is far weaker.'],
  ['dc:Zatanna','Backwards spellcasting','magic',3,.24,['magic'],3,'https://www.dc.com/characters/zatanna','Spells cast by speaking backwards; silencing or disrupting her speech blocks them.'],
  ['toons:Genie','Phenomenal cosmic power','magic',4,.26,['magic'],3,'https://en.wikipedia.org/wiki/Genie_(Disney)','Bound by his rules (no killing, no romance, no revival); a freed Genie has "semi-phenomenal" power. Arena use is bounded and not wish-granting.'],
+ ["toons:Jafar|Genie Jafar", "Lava-splitting genie magic", "magic", 4, 0.26, ["magic"], 3, "https://en.wikipedia.org/wiki/The_Return_of_Jafar", "Bound to his lamp and barred from killing; destroying the lamp destroys him."],
  ['mcu:The Watcher','Cosmic intervention','cosmic',4,.30,['cosmic'],4,'https://www.marvel.com/comics/guides/2196/when-the-watcher-does-more-than-watch','Uatu has a non-interference oath; being drafted for battle assumes he chooses to intervene.'],
  ['mcu:Odin','Odinforce discharge','magic',4,.32,['magic','cosmic'],3,'https://latency.marvel.com/comics/discover/1048/odin','Odinforce requires replenishment during Odinsleep; no automatic victory.'],
  // Publisher-grounded exceptional beings, with continuity limits from the existing exceptional-power register.

@@ -1782,6 +1782,7 @@
  "toons:Yogi Bear": ["yes","Yogi Bear is a bear in The Huckleberry Hound Show (1958).","https://en.wikipedia.org/wiki/Yogi_Bear"],
  "toons:Yosemite Sam": ["no","Yosemite Sam is not an animal or creature and cannot turn into one."],
  "toons:Zuko": ["no","Zuko is not an animal or creature and cannot turn into one."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not an animal or creature in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not an animal or creature in this form."],
+ "toons:Jafar|Genie Jafar": ["no", "A red humanoid genie; the giant cobra is the sorcerer form's transformation and does not appear once he is a genie."]
 };
 })(typeof window!=='undefined'?window:globalThis);

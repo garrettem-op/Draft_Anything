@@ -3220,6 +3220,15 @@
       "continuity": "Akira Toriyama and Toyotarou canon",
       "source": "https://dragonball.fandom.com/wiki/Master_Roshi"
     }
+  ],
+  "toons:Jafar": [
+    {
+      "name": "Genie Jafar",
+      "changes": {"spd": 15, "agi": 10, "str": 15, "siz": 15, "lep": 15, "end": 15, "tch": 5, "acc": 5, "ref": 8},
+      "origin": "Aladdin (1992) and The Return of Jafar (1994) · third wish, all-powerful genie",
+      "continuity": "Disney animation",
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_Jafar"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

@@ -78,6 +78,8 @@ const EXPECTED_BASE=[
   ['mcu:Mephisto','teleport',true],['mcu:Mephisto','giants',true],['mcu:Colossus','giants',false],['mcu:Miles Morales','electric',true],['mcu:Miles Morales','kids',true],['mcu:Miles Morales','psychic',false],
 ];
 const EXPECTED_FORM=[
+  // Genie Jafar (2026-12-23)
+  ['toons:Jafar','Genie Jafar','red',true],['toons:Jafar','Genie Jafar','giants',true],['toons:Jafar','Genie Jafar','electric',true],['toons:Jafar','Genie Jafar','stealth',true],['toons:Jafar','Genie Jafar','ice',false],['toons:Jafar','Genie Jafar','healing',false],['toons:Jafar','Genie Jafar','women',false],['toons:Jafar','Genie Jafar','mortal',false],
   ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
   ['invincible:Invincible','Emperor Mark','kids',false],['invincible:Invincible','Emperor Mark','flight',true],['invincible:Invincible','Emperor Mark','red',false],
   ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
@@ -144,7 +146,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal(bases,396);assert.equal(forms,88);assert.equal(cells,484*16);
+  assert.equal(bases,396);assert.equal(forms,89);assert.equal(cells,485*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

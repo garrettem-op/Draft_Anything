@@ -26625,6 +26625,32 @@ const notes={
    "The crown makes him an immortal ice wizard, not an ordinary human."
   ]
  },
+ "toons:Jafar|Genie Jafar": {
+  "ice": [
+   "no",
+   "His elements as a genie are lava, fire, lightning and water; in Kingdom Hearts ice is the magic Sora uses against him."
+  ],
+  "tech": [
+   "no",
+   "Everything he does is wish-given genie magic; he builds no machines and carries only a magic lamp."
+  ],
+  "healing": [
+   "no",
+   "Genie rules bar him from bringing back the dead, and his magic is used to harm and deceive, never to mend a wound."
+  ],
+  "women": [
+   "no",
+   "Jafar is a man, called he and him in both films; posing as Jasmine is a disguise, not who he is."
+  ],
+  "kids": [
+   "no",
+   "He is the same grown man who served for years as the Sultan's grand vizier before becoming a genie."
+  ],
+  "mortal": [
+   "no",
+   "He is an all-powerful genie whose life is tied to a magic lamp, no longer a human being at all."
+  ]
+ },
  "toons:Lapis Lazuli": {
   "magic": [
    "no",

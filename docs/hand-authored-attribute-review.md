@@ -249,3 +249,16 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,58,97,94,70,97,55,62
 | Game IQ | 45 | The Order's blunt instrument. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Clutch | 70 | Fights on after losing a hand. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Leadership | 50 | A follower, never a leader. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+
+## Jafar re-rated, and Genie Jafar (2026-12-23, owner request)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr. Jafar goes from `52,54,44,58,44,64,84,76,64,94,58,76` to `52,54,44,58,44,64,94,90,72,94,72,76`. The roster rates him after his second wish, as the world's most powerful sorcerer. His body ratings stay low, and his fight move stays tier 3 (owner ruling).
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Touch | 84 to 94 | Fine transmutation in mid-fight: Jasmine into an hourglass, Abu into a toy, Carpet unravelled. | https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists |
+| Accuracy | 76 to 90 | Hits each of those targets at range and drops swords around Aladdin; level with Maleficent. | https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists |
+| Reflexes | 64 to 72 | Answers several attackers in turn; still tricked and never an athlete. | https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists |
+| Clutch | 58 to 72 | Beats every rescuer until his ego costs him the last wish. | https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film) |
+
+**Genie Jafar** (form, tier 4 by owner ruling): `spd +15, agi +10, str +15, siz +15, lep +15, end +15, tch +5, acc +5, ref +8`. Colossal, flying and nearly omnipotent, but bound to his lamp. Sources: https://en.wikipedia.org/wiki/The_Return_of_Jafar, https://khwiki.com/Genie_Jafar

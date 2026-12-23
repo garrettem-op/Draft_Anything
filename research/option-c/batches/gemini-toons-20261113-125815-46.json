@@ -850,8 +850,8 @@
     },
     {
       "id": "toons:Jafar",
-      "continuity": "Aladdin (1992 film), The Return of Jafar (1994 film), and associated television/comic appearances",
-      "summary": "Jafar is a cunning vizier and sorcerer who employs hypnotic royal staff manipulation, dark magic, shapeshifting into monstrous forms, and serpentine combat tactics.",
+      "continuity": "Aladdin (1992 film) as the sorcerer of his second wish, and the Hercules crossover episode (Hercules and the Arabian Night)",
+      "summary": "Jafar is Agrabah's royal vizier. His cobra staff hypnotizes the Sultan, and his second wish makes him the world's most powerful sorcerer: he transmutes people and objects, breathes fire, conjures weapons and becomes a giant cobra. His third wish, Genie Jafar, is a separate form with its own record.",
       "offense": {
         "domains": [
           "magic",
@@ -861,11 +861,10 @@
         "techniques": [
           "Hypnotic staff control",
           "Dark magic blasts",
-          "Serpentine transformation",
-          "Genie-level reality warping",
-          "Hypnotic staff rays",
-          "Energy blasts",
-          "Serpent transformation"
+          "Transmuting people and objects",
+          "Fire breath",
+          "Vortexes and conjured traps",
+          "Giant cobra transformation"
         ],
         "range": "strategic"
       },
@@ -877,9 +876,8 @@
         ]
       },
       "weaknesses": [
-        "Arrogance and overreliance on newly acquired cosmic power",
-        "Vulnerable to entrapment within a lamp",
-        "Arrogance and overconfidence in his newly acquired cosmic powers"
+        "Arrogance: Aladdin tricks him into wishing himself into a lamp",
+        "Hypnosis depends on his staff, which can be smashed"
       ],
       "depictionScope": "all",
       "depictions": [
@@ -888,35 +886,71 @@
           "kind": "source"
         },
         {
-          "title": "The Return of Jafar (1994 film)",
+          "title": "Hercules: The Animated Series, Hercules and the Arabian Night",
           "kind": "sequel"
-        },
-        {
-          "title": "Aladdin (1992)",
-          "kind": "earlier-record"
         }
       ],
       "mobility": [
-        "Magical levitation",
-        "Serpentine slithering",
-        "Flight via magic"
+        "Serpentine slithering in cobra form"
       ],
       "limitations": [
-        "Bound by the inherent weaknesses of genie existence once transformed",
-        "Genie form remains bound to the laws of lamp confinement"
+        "The Genie who granted his sorcery outranks him",
+        "His open sorcery comes from his second wish"
       ],
       "sources": [
         {
-          "url": "https://en.wikipedia.org/wiki/Jafar_(Disney)",
-          "supports": "Jafar's sorcery, staff hypnosis, and transformation into a genie"
+          "url": "https://en.wikipedia.org/wiki/Jafar_(Aladdin)",
+          "supports": "Staff hypnosis, giant cobra form, wishes, and the Hercules crossover revival"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+          "supports": "Plot: wishes to be sultan and a powerful sorcerer, and sends Aladdin to a frozen wasteland"
+        },
+        {
+          "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists",
+          "supports": "Sorcerer tropes: fire breath, vortexes, hourglass, toy, unraveled Carpet and dropped swords in the finale"
+        },
+        {
+          "url": "https://disney.fandom.com/wiki/Jafar",
+          "supports": "Powers: levitation, fire breath and fire immunity, summoning, transforming himself and others; Hercules crossover feats"
         }
       ],
       "feats": [
         {
-          "claim": "Hypnotized the Sultan of Agrabah and later seized the Genie's lamp to become an all-powerful genie.",
+          "claim": "In one fight he trapped Jasmine in a giant hourglass, turned Abu into a toy, unravelled the Magic Carpet and dropped swords around Aladdin.",
+          "citation": "Aladdin (1992 film), palace finale (TV Tropes)",
+          "depiction": "Aladdin (1992 film)",
+          "source": 2
+        },
+        {
+          "claim": "As the world's most powerful sorcerer he sent Aladdin to a frozen wasteland and took over Agrabah.",
+          "citation": "Aladdin (1992 film)",
+          "depiction": "Aladdin (1992 film)",
+          "source": 1
+        },
+        {
+          "claim": "Breathed fire at Aladdin and walked unharmed through his own flames.",
+          "citation": "Aladdin (1992 film), palace finale (Disney Wiki)",
+          "depiction": "Aladdin (1992 film)",
+          "source": 3
+        },
+        {
+          "claim": "Turned himself into a giant cobra to fight Aladdin.",
           "citation": "Aladdin (1992 film)",
           "depiction": "Aladdin (1992 film)",
           "source": 0
+        },
+        {
+          "claim": "Hypnotized the Sultan of Agrabah with his cobra-headed staff.",
+          "citation": "Aladdin (1992 film)",
+          "depiction": "Aladdin (1992 film)",
+          "source": 0
+        },
+        {
+          "claim": "Revived by Hades without genie power, he summoned giant beasts and set Aladdin and Hercules against each other in disguise before Hercules broke his staff.",
+          "citation": "Hercules and the Arabian Night (Disney Wiki)",
+          "depiction": "Hercules: The Animated Series, Hercules and the Arabian Night",
+          "source": 3
         }
       ],
       "campaignTags": [
@@ -939,13 +973,20 @@
           "tag": "magic-item",
           "claim": "Uses a cobra-headed staff for hypnosis.",
           "source": 0
+        },
+        {
+          "tag": "fire-control",
+          "claim": "Breathes fire as a sorcerer in the palace finale.",
+          "source": 3
         }
       ],
       "unknowns": [
         "Power limits when operating independently without magical artifacts",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "How long his wish-given sorcery would last without the lamp"
       ],
-      "researchStatus": "provisional"
+      "researchStatus": "reviewed",
+      "reviewedBy": "Claude (claude-opus-5-6), 2026-12-23",
+      "reviewNotes": "Feats checked against summaries of the cited reference pages on 2026-12-23, not against the films. Genie feats moved to the Genie Jafar record. Owner ruling 2026-12-23: base Jafar stays tier 3."
     }
   ]
 }

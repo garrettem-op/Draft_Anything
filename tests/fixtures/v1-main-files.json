@@ -62,6 +62,7 @@
   "data/pools-dc.js": "Version 2 DC attribute review (docs/dc-attribute-review.md).",
   "data/pools-harry-potter.js": "Version 2 Harry Potter attribute review (docs/harry-potter-attribute-review.md).",
   "data/pools-middle-earth.js": "Version 2 Middle-earth attribute review (docs/middle-earth-attribute-review.md).",
+  "data/toons-profiles.js": "Jafar re-rated as the sorcerer of his second wish, with his sourced sorcery feats (owner request 2026-12-23).",
   "data/variant-abilities.js": "Resolve documented Ranger incarnation signatures through the shared ability evaluator.",
   "data/variant-form-research.js": "Owner-approved Ancient Hero Aspect armor eligibility with exact form identity and sources.",
   "index.html": "Loads the Option C scripts and archetype groups, wires the research-powers switch and Head-to-Head host setting; corrects three hand-authored attribute rows (docs/hand-authored-attribute-review.md).",
