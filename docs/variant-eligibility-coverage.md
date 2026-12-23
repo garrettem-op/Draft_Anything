@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 891 |
+| Reviewed form decisions | 1132 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -63,24 +63,24 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Vegeta → Super Saiyan 3 | flight | stealth, red, kids, mortal |
 | anime:Vegeta → Super Saiyan Blue (Evolved) | flight, stealth | red, kids, mortal |
 | anime:Vegeta → Ultra Ego | flight | stealth, red, kids, mortal |
-| dc:Aquaman → Water-Hand Aquaman | aquatic, healing | — |
-| dc:Batman → Dawnbreaker Batman | flight | mortal, red |
-| dc:Batman → Devastator Batman | — | mortal |
-| dc:Batman → Hellbat Armor Batman | tech | — |
-| dc:Batman → Kingdom Come Batman | tech, mortal | — |
-| dc:Batman → Murder Machine Batman | — | mortal |
-| dc:Batman → Red Death Batman | red | mortal |
-| dc:Batman → The Batman Who Laughs | tech | red |
-| dc:Batman → The Darkest Knight | flight, teleport | mortal |
-| dc:Beast Boy → Starro Beast Boy | giants | — |
-| dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech | — |
-| dc:Darkseid → Infinite Frontier Darkseid | — | mortal |
-| dc:Deathstroke → Godkiller Deathstroke | healing | — |
-| dc:Green Lantern (Hal Jordan) → Parallax Hal Jordan | flight | mortal |
-| dc:Green Lantern (Hal Jordan) → The Spectre (Hal Jordan) | magic, flight | — |
-| dc:Green Lantern (Hal Jordan) → White Lantern Hal Jordan | flight | — |
-| dc:Green Lantern (John Stewart) → Ascended John Stewart | flight | — |
-| dc:Joker → Emperor Joker | — | mortal |
+| dc:Aquaman → Water-Hand Aquaman | aquatic, healing, magic, psychic, teleport | flight, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
+| dc:Batman → Dawnbreaker Batman | flight, tech, stealth | mortal, red, magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, kids |
+| dc:Batman → Devastator Batman | flight, tech, stealth, healing | mortal, magic, psychic, aquatic, fire, ice, electric, teleport, red, kids |
+| dc:Batman → Hellbat Armor Batman | tech, flight, stealth, mortal | magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, red, kids |
+| dc:Batman → Kingdom Come Batman | tech, mortal, flight, stealth | magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, red, kids |
+| dc:Batman → Murder Machine Batman | flight, tech, stealth | mortal, magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, red, kids |
+| dc:Batman → Red Death Batman | red, flight, electric, tech, stealth | mortal, magic, psychic, aquatic, fire, ice, teleport, healing, giants, kids |
+| dc:Batman → The Batman Who Laughs | tech, flight, stealth, mortal | red, magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, kids |
+| dc:Batman → The Darkest Knight | flight, teleport, tech, stealth | mortal, magic, psychic, aquatic, fire, ice, electric, healing, giants, red, kids |
+| dc:Beast Boy → Starro Beast Boy | giants, flight, psychic, aquatic, healing, kids | magic, fire, ice, electric, tech, stealth, teleport, red, mortal |
+| dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech, flight, electric, teleport, kids | magic, psychic, aquatic, fire, ice, stealth, healing, giants, red, mortal |
+| dc:Darkseid → Infinite Frontier Darkseid | psychic, teleport, healing, giants | mortal, flight, magic, aquatic, fire, ice, electric, tech, stealth, red, kids |
+| dc:Deathstroke → Godkiller Deathstroke | healing, magic, tech | flight, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
+| dc:Green Lantern (Hal Jordan) → Parallax Hal Jordan | flight, psychic, tech, healing | mortal, magic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids |
+| dc:Green Lantern (Hal Jordan) → The Spectre (Hal Jordan) | magic, flight, psychic | aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| dc:Green Lantern (Hal Jordan) → White Lantern Hal Jordan | flight, tech, healing | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
+| dc:Green Lantern (John Stewart) → Ascended John Stewart | flight, tech | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
+| dc:Joker → Emperor Joker | magic, healing | mortal, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
 | dc:Kilowog → Dark Lantern | magic, giants | red, kids, mortal, flight, psychic, tech |
 | dc:Lex Luthor → Apex Lex | — | mortal |
 | dc:Lex Luthor → Superman-Lex in Apokolips Armor | tech | — |

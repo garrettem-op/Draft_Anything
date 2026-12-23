@@ -270,7 +270,8 @@ test('variants without reviewed eligibility data are listed for follow-up, and t
 });
 
 test('characters gain challenge eligibility through a reviewed transformation',()=>{
-  for(const [pool,n,rule,form] of [['dc','Batman','flight','Dawnbreaker Batman'],['mcu','Odin','giants','Odin in Destroyer Armor'],
+  // Batman left the flight example on 2026-12-24: he pilots his own aircraft, so his base form qualifies.
+  for(const [pool,n,rule,form] of [['mcu','Odin','giants','Odin in Destroyer Armor'],
     ['pokemon','Pikachu','giants','Gigantamax Pikachu'],['dc','Superman','electric','Superman Blue'],
     ['dc','Batman','teleport','The Darkest Knight']]){
     const c=get(pool,n);
@@ -292,10 +293,10 @@ test('characters lose challenge eligibility through a reviewed transformation',(
 
 test('only the actually rolled variant decides, and a spent roll cannot qualify through another form',()=>{
   const batman=get('dc','Batman'),v=fresh();
-  assert.equal(run('campaignCanPotentiallyPick(__c,"flight",__p,"player",__v)',{__c:batman,__p:pos,__v:v}),true,'an unspent surge could still produce Dawnbreaker');
+  assert.equal(run('campaignCanPotentiallyPick(__c,"teleport",__p,"player",__v)',{__c:batman,__p:pos,__v:v}),true,'an unspent surge could still produce The Darkest Knight');
   const spent=fresh({surge:[{id:batman.id,name:'Red Death Batman'}]});
-  assert.equal(surged(batman,'Red Death Batman','flight').allowed,false);
-  assert.equal(run('campaignCanPotentiallyPick(__c,"flight",__p,"player",__v)',{__c:batman,__p:pos,__v:spent}),false,'Dawnbreaker no longer reachable');
+  assert.equal(surged(batman,'Red Death Batman','teleport').allowed,false);
+  assert.equal(run('campaignCanPotentiallyPick(__c,"teleport",__p,"player",__v)',{__c:batman,__p:pos,__v:spent}),false,'The Darkest Knight no longer reachable');
   // Unreviewed forms inherit the base classification instead of copying another form's evidence.
   const odin=get('mcu','Odin');
   assert.equal(surged(odin,'Young Odin (Prehistoric Avengers)','giants').allowed,false);
