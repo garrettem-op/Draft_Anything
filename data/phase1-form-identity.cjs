@@ -65,6 +65,8 @@ add('harrypotter','male','Albus Dumbledore|Lord Voldemort|Severus Snape|Sirius B
 add('toons','female','Elsa','Frozen II (2019), Elsa the Fifth Spirit');
 add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus Prime|Megatron|SpongeBob SquarePants|Stitch',
  'The corresponding animated films and television episodes portray these same characters in their altered forms');
+// Genie Jafar (2026-12-23): Jafar is a man in Aladdin (1992) and The Return of Jafar (1994).
+add('toons','male','Jafar','Aladdin (1992); The Return of Jafar (1994)');
 /** Form-specific decision, not inherited power eligibility. */
 function formIdentityFinding(base,form){
  const record=identities[base?.id||base?.pool+':'+base?.n];

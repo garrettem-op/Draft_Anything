@@ -1,0 +1,154 @@
+{
+ "batchId": "Claude manual-research batch toons-jafar-20261223 (Genie Jafar form)",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-5), 2026-12-23",
+ "method": "Wikipedia (The Return of Jafar, Aladdin (1992 Disney film)), the Disney Wiki Jafar page and TV Tropes (Aladdin antagonists, The Return of Jafar) opened during research. Powers the wiki lists without a scene are left in unknowns.",
+ "characters": [
+  {
+   "id": "toons:Jafar|Genie Jafar",
+   "continuity": "Aladdin (1992), the end of the film after his third wish, and The Return of Jafar (1994), where he is the lamp-bound genie throughout",
+   "summary": "Jafar's third wish makes him a genie with phenomenal cosmic power, bound to a lamp and to the genie rules. In The Return of Jafar he emerges as a gigantic red genie, ambushes Aladdin's group, knocks Genie unconscious, shatters Carpet, disguises himself to frame Aladdin, and splits the palace gardens into a lava pool. He is destroyed when Iago kicks his lamp into the lava.",
+   "offense": {
+    "domains": [
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Cosmic genie sorcery",
+     "Lava and fire",
+     "Transformation and disguise",
+     "Giant size"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Genie body: destroying his lamp is the only way to kill him (The Return of Jafar)"
+    ]
+   },
+   "weaknesses": [
+    "Bound to his lamp and its master; destroyed if the lamp is destroyed (Iago kicks it into the lava)",
+    "Genie rules: he cannot directly kill, so he works through others such as Abis Mal"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "Aladdin (1992 film)",
+     "kind": "source"
+    },
+    {
+     "title": "The Return of Jafar (1994 film)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Hovers as a genie"
+   ],
+   "limitations": [
+    "Cannot directly kill, make people fall in love or raise the dead",
+    "Cannot travel far from his lamp"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Return_of_Jafar",
+     "supports": "As a genie he ambushes the group, knocks Genie unconscious and shatters Carpet; splits open the palace gardens into a pool of lava; poses as Jasmine to frame Aladdin; destroyed when Iago kicks the lamp into the lava; destroying the lamp is the only way to kill him."
+    },
+    {
+     "url": "https://disney.fandom.com/wiki/Jafar",
+     "supports": "Genie form: red skin and yellow eyes; reality manipulation, conjuring, shape-shifting and size alteration; stated limits (cannot kill, cannot go far from the lamp); he could not directly kill Aladdin in The Return of Jafar."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/TheReturnOfJafar",
+     "supports": "He comes out of the lamp as a gigantic red genie and hovers over Abis Mal."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists",
+     "supports": "Big Red Devil: his genie form is bright red; Blessed with Suck: phenomenal cosmic powers but bound by the lamp, dying if it is destroyed."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+     "supports": "Third wish: Aladdin tricks him into becoming a genie, and he is sucked into his new lamp."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Splits open the palace gardens into a pool of lava and traps Aladdin on a sinking rock.",
+     "citation": "Wikipedia: The Return of Jafar, plot",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 0
+    },
+    {
+     "claim": "Ambushes Aladdin's group, knocks Genie unconscious and shatters Carpet.",
+     "citation": "Wikipedia: The Return of Jafar, plot",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 0
+    },
+    {
+     "claim": "Emerges from his lamp as a gigantic red genie hovering over Abis Mal.",
+     "citation": "TV Tropes: The Return of Jafar",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 2
+    },
+    {
+     "claim": "Poses as Jasmine to frame Aladdin.",
+     "citation": "Wikipedia: The Return of Jafar, plot",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Genie",
+     "result": "win",
+     "citation": "Wikipedia: The Return of Jafar, plot",
+     "note": "Knocks Genie unconscious in the ambush.",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 0
+    },
+    {
+     "opponent": "Aladdin",
+     "result": "loss",
+     "citation": "Wikipedia: The Return of Jafar, plot",
+     "note": "Has Aladdin trapped over the lava until Iago kicks the lamp into it.",
+     "depiction": "The Return of Jafar (1994 film)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "spellcaster",
+     "claim": "A genie with phenomenal cosmic power.",
+     "source": 3
+    },
+    {
+     "tag": "fire-control",
+     "claim": "Turns the palace gardens into a lava pool.",
+     "source": 0
+    },
+    {
+     "tag": "size-change",
+     "claim": "Emerges as a gigantic red genie.",
+     "source": 2
+    },
+    {
+     "tag": "natural-flight",
+     "claim": "Hovers over Abis Mal as a genie.",
+     "source": 2
+    },
+    {
+     "tag": "infiltration",
+     "claim": "Poses as Jasmine to frame Aladdin.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The Disney Wiki also lists lightning, water tornadoes, underwater breathing, telekinesis and teleportation for the genie form without naming scenes; they are not credited here."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-5), 2026-12-23",
+   "reviewNotes": "Added on the owner's ruling (2026-12-23) that Genie Jafar is a form at tier 4. Wikipedia's plot of The Return of Jafar, the Disney Wiki and two TV Tropes pages agree on the form, its feats and its limits.",
+   "formDifferences": "Jafar after his third wish: a lamp-bound genie with phenomenal cosmic power, a gigantic red body and the genie rules (no killing, tied to the lamp); the sorcerer's cobra staff is gone."
+  }
+ ]
+}

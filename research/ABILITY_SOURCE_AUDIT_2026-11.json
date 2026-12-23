@@ -5,9 +5,9 @@
  "grants": 1733,
  "totals": {
   "owner-ruling": 38,
-  "corroborated": 10,
+  "corroborated": 11,
   "credible": 1304,
-  "needs-review": 126,
+  "needs-review": 125,
   "investigate": 0,
   "unsourced": 255
  },
@@ -36,9 +36,9 @@
   },
   "toons": {
    "owner-ruling": 9,
-   "corroborated": 10,
+   "corroborated": 11,
    "credible": 86,
-   "needs-review": 5,
+   "needs-review": 4,
    "investigate": 0,
    "unsourced": 25
   },
@@ -158,9 +158,9 @@
   },
   "fire": {
    "owner-ruling": 1,
-   "corroborated": 2,
+   "corroborated": 3,
    "credible": 98,
-   "needs-review": 5,
+   "needs-review": 4,
    "investigate": 0,
    "unsourced": 15
   },
@@ -223,16 +223,16 @@
  },
  "communityOnly": {
   "owner-ruling": 31,
-  "corroborated": 0,
+  "corroborated": 1,
   "credible": 1018,
-  "needs-review": 108,
+  "needs-review": 107,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
   "community\ten.wikipedia.org": 313,
-  "community\t*.fandom.com": 718,
+  "community\t*.fandom.com": 719,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -5218,14 +5218,13 @@
    "pool": "toons",
    "character": "Jafar",
    "tag": "fire",
-   "status": "needs-review",
+   "status": "corroborated",
    "checkedBy": "review",
-   "reviewReason": "unconfirmed-scene",
    "priority": 2,
    "sourceTypes": [
     "community"
    ],
-   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists",
+   "source": "https://disney.fandom.com/wiki/Jafar",
    "gate": "wish-form",
    "gateNote": "Only the wish-empowered sorcerer uses fire."
   },

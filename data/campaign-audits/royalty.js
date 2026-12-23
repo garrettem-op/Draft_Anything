@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson holds no royal title by birth, marriage or reign."],
  "toons:Ice King": ["yes","He rules the Ice Kingdom as its self-styled king (Wikipedia: Ice King).","https://en.wikipedia.org/wiki/Ice_King"],
  "toons:Jafar": ["yes","Aladdin (1992): Jafar wishes himself Sultan of Agrabah and reigns until Aladdin tricks him.","https://en.wikipedia.org/wiki/Jafar"],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: a lamp-bound genie serving whoever holds the lamp (Abis Mal), no longer Sultan or royal."],
  "toons:Jasmine": ["yes","Aladdin (1992): Jasmine is a princess, daughter of the Sultan of Agrabah.","https://en.wikipedia.org/wiki/Jasmine_(Aladdin)"],
  "toons:Jerry": ["no","Jerry holds no royal title by birth, marriage or reign."],
  "toons:Johnny Bravo": ["no","Johnny Bravo holds no royal title by birth, marriage or reign."],

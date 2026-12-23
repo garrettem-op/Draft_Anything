@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson does not control earth, stone or sand and has no body of rock."],
  "toons:Ice King": ["no","Has no power over earth, stone or sand."],
  "toons:Jafar": ["no","Jafar does not control earth, stone or sand and has no body of rock."],
+ "toons:Jafar|Genie Jafar": ["yes","The Return of Jafar (1994): Jafar splits open the palace gardens into a pool of lava and traps Aladdin on a sinking rock.","https://en.wikipedia.org/wiki/The_Return_of_Jafar"],
  "toons:Jasmine": ["no","Jasmine does not control earth, stone or sand and has no body of rock."],
  "toons:Jerry": ["no","Jerry does not control earth, stone or sand and has no body of rock."],
  "toons:Johnny Bravo": ["no","Johnny Bravo does not control earth, stone or sand and has no body of rock."],

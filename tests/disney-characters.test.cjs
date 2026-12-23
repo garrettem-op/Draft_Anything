@@ -131,10 +131,10 @@ test('"corroborated" Disney records cite a second source independent of the firs
     for (const u of second) assert.match(u, /^https:\/\/\S+$/, n + ' ' + r.tag);
     assert.ok(second.some(u => host(u) !== host(r.source)), n + ' ' + r.tag + ': the corroborating source is the same site as the first');
   }
-  // Records the review called out by name. Jafar's fire is flagged for accuracy (the scene is unconfirmed),
-  // not for its source; Maleficent's teleport cites one site twice, so it is credible, not corroborated.
+  // Records the review called out by name. Jafar's fire breath was confirmed on 2026-12-23 (Disney Wiki plus
+  // TV Tropes); Maleficent's teleport cites one site twice, so it is credible, not corroborated.
   const rec = (n, tag) => CHARACTER_ABILITIES['toons:' + n].find(r => r.tag === tag);
-  assert.equal(rec('Jafar', 'fire').verification, 'needs-review');
+  assert.equal(rec('Jafar', 'fire').verification, 'corroborated');
   assert.equal(rec('Maleficent', 'teleport').verification, 'credible');
   assert.ok(!/comicvine/.test(host(rec('Maleficent', 'teleport').source)), 'Maleficent teleport cites the film synopsis');
   assert.equal(rec('Peter Pan', 'flight').verification, 'owner-ruling', "Peter Pan's flight is owner-settled");

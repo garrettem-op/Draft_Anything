@@ -31,9 +31,9 @@ Owner ruling, 2026-11-10: the goal is an accurate character knowledge database, 
 | Status | Grants | Share |
 | --- | ---: | ---: |
 | owner-ruling | 38 | 2% |
-| corroborated | 10 | 1% |
+| corroborated | 11 | 1% |
 | credible | 1304 | 75% |
-| needs-review | 126 | 7% |
+| needs-review | 125 | 7% |
 | investigate | 0 | 0% |
 | unsourced | 255 | 15% |
 | **all** | **1733** | |
@@ -47,7 +47,7 @@ Owner ruling, 2026-11-10: the goal is an accurate character knowledge database, 
 | automated | 999 | Rules only: documentation triage, not a fact-check. |
 | none | 255 | Carry-over with no source link. |
 
-**1352 grants are documented (owner-ruling, corroborated or credible).** That is documentation triage. Only 479 were checked by a person; the rest are traceable claims that have not been independently fact-checked.
+**1353 grants are documented (owner-ruling, corroborated or credible).** That is documentation triage. Only 479 were checked by a person; the rest are traceable claims that have not been independently fact-checked.
 
 ### Grants that cite community sources only (1157)
 
@@ -56,8 +56,9 @@ The first version of this audit labelled every one of these "provisional" becaus
 | Status | Grants |
 | --- | ---: |
 | owner-ruling | 31 |
+| corroborated | 1 |
 | credible | 1018 |
-| needs-review | 108 |
+| needs-review | 107 |
 
 The "provisional" label is retired.
 
@@ -66,7 +67,7 @@ The "provisional" label is retired.
 | Pool | owner-ruling | corroborated | credible | needs-review | investigate | unsourced | Total | Documented |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | MCU | 4 | 0 | 167 | 8 | 0 | 91 | 270 | 63% |
-| Cartoons | 9 | 10 | 86 | 5 | 0 | 25 | 135 | 78% |
+| Cartoons | 9 | 11 | 86 | 4 | 0 | 25 | 135 | 79% |
 | Muppets | 3 | 0 | 15 | 2 | 0 | 2 | 22 | 82% |
 | Video games | 2 | 0 | 216 | 27 | 0 | 17 | 262 | 83% |
 | Pokémon | 0 | 0 | 224 | 3 | 0 | 98 | 325 | 69% |
@@ -88,7 +89,7 @@ The "provisional" label is retired.
 | magic | 5 | 2 | 171 | 8 | 0 | 14 | 200 |
 | psychic | 0 | 0 | 115 | 6 | 0 | 21 | 142 |
 | aquatic | 1 | 4 | 29 | 7 | 0 | 38 | 79 |
-| fire | 1 | 2 | 98 | 5 | 0 | 15 | 121 |
+| fire | 1 | 3 | 98 | 4 | 0 | 15 | 121 |
 | ice | 1 | 0 | 76 | 5 | 0 | 9 | 91 |
 | electric | 2 | 0 | 86 | 3 | 0 | 17 | 108 |
 | tech | 0 | 0 | 104 | 16 | 0 | 32 | 152 |
@@ -103,7 +104,7 @@ For transparency only: type never lowers a rating. Every host is classified in `
 
 | Type | Host | Citations |
 | --- | --- | ---: |
-| community | *.fandom.com | 718 |
+| community | *.fandom.com | 719 |
 | community | en.wikipedia.org | 313 |
 | community | mariowiki.com | 19 |
 | community | comicvine.gamespot.com | 13 |
@@ -471,7 +472,7 @@ Ordered by risk and dispute, not by source domain: `investigate` first, then `ne
 
 </details>
 
-### Priority 2 (280)
+### Priority 2 (279)
 
 <details><summary>MCU (62)</summary>
 
@@ -540,9 +541,8 @@ Ordered by risk and dispute, not by source domain: `investigate` first, then `ne
 
 </details>
 
-<details><summary>Cartoons (27)</summary>
+<details><summary>Cartoons (26)</summary>
 
-- Jafar: fire (needs-review, unconfirmed-scene)
 - Katara: ice (needs-review, untraceable)
 - Plankton: aquatic (needs-review, untraceable)
 - Blossom: flight (unsourced, missing-source)

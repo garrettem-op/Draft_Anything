@@ -1565,6 +1565,7 @@
  "toons:Hercules": ["no", "Hercules (Demigod, zero to hero) is not a dragon and never becomes one."],
  "toons:Homer Simpson": ["no", "Homer Simpson (D'oh) is not a dragon and never becomes one."],
  "toons:Jafar": ["no", "A sorcerer who becomes a giant cobra and then a genie; never a dragon."],
+ "toons:Jafar|Genie Jafar": ["no", "Genie Jafar, a form of Jafar: a gigantic red genie, neither a dragon nor a dragon transformation."],
  "toons:Jasmine": ["no", "Jasmine (Princess who will not be told who to marry) is not a dragon and never becomes one."],
  "toons:Jerry": ["no", "Jerry (Always wins) is not a dragon and never becomes one."],
  "toons:Johnny Bravo": ["no", "Johnny Bravo (Man, I'm pretty) is not a dragon and never becomes one."],

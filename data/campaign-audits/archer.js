@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson does not fight with a bow or crossbow."],
  "toons:Ice King": ["no","Never fights with a bow."],
  "toons:Jafar": ["no","Jafar does not fight with a bow or crossbow."],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: does not fight with a bow or crossbow in this form."],
  "toons:Jasmine": ["no","Jasmine does not fight with a bow or crossbow."],
  "toons:Jerry": ["no","Jerry does not fight with a bow or crossbow."],
  "toons:Johnny Bravo": ["no","Johnny Bravo does not fight with a bow or crossbow."],

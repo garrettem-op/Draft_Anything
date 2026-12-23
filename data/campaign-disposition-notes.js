@@ -26625,6 +26625,48 @@ const notes={
    "The crown makes him an immortal ice wizard, not an ordinary human."
   ]
  },
+ "toons:Jafar|Genie Jafar": {
+  "psychic": [
+   "no",
+   "His hypnosis came through the cobra staff, which is gone once he is a genie; his genie scenes are ambush, disguise and lava, with no mind control of anyone."
+  ],
+  "aquatic": [
+   "no",
+   "His genie scenes take place in the desert, the palace and its gardens, and he is destroyed in lava; the wiki lists water powers for him without naming any scene."
+  ],
+  "ice": [
+   "no",
+   "The genie attacks shown in both films are lava, ambushes and disguises; nothing he does as a genie freezes or chills, and the wiki lists no cold power for him."
+  ],
+  "electric": [
+   "no",
+   "The only electricity in The Return of Jafar is the jolt that destroys him with his lamp; the wiki lists lightning for him without naming a scene where he uses it."
+  ],
+  "tech": [
+   "no",
+   "A genie of pure magic who is bound to an oil lamp, he uses no machines, armour or gadgets in Aladdin or The Return of Jafar."
+  ],
+  "teleport": [
+   "no",
+   "The wiki lists teleportation for the genie form without a scene; in The Return of Jafar he reaches his targets by ambush and disguise while tied to his lamp."
+  ],
+  "healing": [
+   "no",
+   "The genie rules forbid raising the dead, and when Iago kicks his lamp into the lava he is destroyed outright with no recovery or healing of others."
+  ],
+  "women": [
+   "no",
+   "Jafar is a man in both films; the genie form keeps his own identity, voice and goatee while bound to the lamp."
+  ],
+  "kids": [
+   "no",
+   "He is the adult former grand vizier of Agrabah, and the genie form keeps his adult body and age."
+  ],
+  "mortal": [
+   "no",
+   "A genie with phenomenal cosmic power who can be killed only by destroying his lamp is not an ordinary human."
+  ]
+ },
  "toons:Lapis Lazuli": {
   "magic": [
    "no",

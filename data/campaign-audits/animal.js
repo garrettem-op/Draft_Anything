@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson is not an animal or creature and cannot turn into one."],
  "toons:Ice King": ["no","Not an animal or animal hybrid."],
  "toons:Jafar": ["yes","Aladdin (1992): Jafar turns himself into a giant cobra.","https://en.wikipedia.org/wiki/Jafar"],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: a humanoid red genie, not an animal or creature, in this form."],
  "toons:Jasmine": ["no","Jasmine is not an animal or creature and cannot turn into one."],
  "toons:Jerry": ["yes","Jerry is a mouse in Puss Gets the Boot (1940).","https://en.wikipedia.org/wiki/Jerry_Mouse"],
  "toons:Johnny Bravo": ["no","Johnny Bravo is not an animal or creature and cannot turn into one."],
