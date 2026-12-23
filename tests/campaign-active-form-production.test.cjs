@@ -179,7 +179,7 @@ test('Seeing Red rulings hold for bases, and forms that change color do not inhe
   const form=(pool,name,f)=>surged(get(pool,name),f,'red',v).allowed;
   for(const [pool,name] of [['mcu','Juggernaut'],['mcu','Shang-Chi'],['mcu','Elektra'],['dc','Wonder Woman'],['toons','Gaston'],['pokemon','Magikarp']])
     assert.equal(base(get(pool,name),'red',v).allowed,true,name);
-  for(const [pool,name] of [['mcu','Thor'],['nba','Michael Jordan'],['harrypotter','Harry Potter'],['muppets','Pepe the King Prawn'],['pokemon','Charizard']]){
+  for(const [pool,name] of [['mcu','Thor'],['nba','Magic Johnson'],['harrypotter','Harry Potter'],['muppets','Pepe the King Prawn'],['pokemon','Charizard']]){
     const r=base(get(pool,name),'red',v);
     assert.equal(r.allowed,false,name);
     assert.ok(!r.source.startsWith('missing-'),name+' must show a ruling, not unverified');
@@ -188,6 +188,19 @@ test('Seeing Red rulings hold for bases, and forms that change color do not inhe
   assert.equal(form('mcu','Jean Grey','Phoenix Force Jean Grey'),false);
   assert.equal(form('mcu','Juggernaut','Captain Universe'),false);
   assert.equal(form('dc','Wonder Woman','Golden Eagle Armor Wonder Woman'),false);
+});
+
+test('NBA picks qualify for Seeing Red exactly when their jersey main color is red (owner ruling 2026-12-23)',()=>{
+  const sandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT,'data/character-colors.js'),'utf8'),sandbox);
+  const colors=Object.values(sandbox.window).find(x=>x&&x['nba:Michael Jordan'])||Object.values(sandbox.window).flatMap(x=>Object.values(x||{})).find(x=>x&&x['nba:Michael Jordan']);
+  const v=fresh({}),players=game.roster.filter(c=>c.pool==='nba');
+  assert.equal(players.length,134);
+  for(const c of players){
+    const r=base(c,'red',v);
+    assert.equal(r.allowed,colors['nba:'+c.n][0]==='red',c.n);
+    assert.ok(!String(r.source).startsWith('missing-'),c.n);
+  }
 });
 
 test('Arcane Assembly accepts Death and Oromë and explains why the Void is ineligible',()=>{
