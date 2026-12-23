@@ -19787,6 +19787,8202 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Ziran is not an ordinary mortal."
   ]
  },
+ "nba:Adrian Dantley": {
+  "flight": [
+   "no",
+   "Adrian Dantley, a small forward listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Adrian Dantley is a real person known for playing basketball; the roster entry is the Utah Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Adrian Dantley is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Adrian Dantley's career (NBA 1976–1991 · Utah Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Adrian Dantley produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Adrian Dantley has no cold or freezing power; calm under pressure is temperament, and the Utah Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Adrian Dantley generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1991)."
+  ],
+  "tech": [
+   "no",
+   "Adrian Dantley competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Adrian Dantley works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Utah Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "Adrian Dantley moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Adrian Dantley recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Adrian Dantley is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Adrian Dantley is a man, referred to as he throughout the cited biography of the Utah Jazz player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Adrian Dantley that is purple: Utah Jazz purple jersey."
+  ],
+  "kids": [
+   "no",
+   "Adrian Dantley is drafted as the adult professional of the NBA 1976–1991 · Utah Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Alex English": {
+  "flight": [
+   "no",
+   "Alex English, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Alex English is a real person known for playing basketball; the roster entry is the Denver Nuggets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Alex English is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Alex English's career (NBA 1976–1991 · Denver Nuggets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Alex English produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Alex English has no cold or freezing power; calm under pressure is temperament, and the Denver Nuggets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Alex English generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1991)."
+  ],
+  "tech": [
+   "no",
+   "Alex English competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Alex English works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Denver Nuggets career."
+  ],
+  "teleport": [
+   "no",
+   "Alex English moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Alex English recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Alex English is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Alex English is a man, referred to as he throughout the cited biography of the Denver Nuggets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Alex English that is blue: Denver Nuggets rainbow-and-navy jersey."
+  ],
+  "kids": [
+   "no",
+   "Alex English is drafted as the adult professional of the NBA 1976–1991 · Denver Nuggets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Allen Iverson": {
+  "flight": [
+   "no",
+   "Allen Iverson, a shooting guard listed at 6 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Allen Iverson is a real person known for playing basketball; the roster entry is the Philadelphia 76ers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Allen Iverson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Allen Iverson's career (NBA 1996–2010 · Philadelphia 76ers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Allen Iverson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Allen Iverson has no cold or freezing power; calm under pressure is temperament, and the Philadelphia 76ers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Allen Iverson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1996–2010)."
+  ],
+  "tech": [
+   "no",
+   "Allen Iverson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Allen Iverson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia 76ers career."
+  ],
+  "teleport": [
+   "no",
+   "Allen Iverson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Allen Iverson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Allen Iverson is listed at 6 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Allen Iverson is a man, referred to as he throughout the cited biography of the Philadelphia 76ers player."
+  ],
+  "kids": [
+   "no",
+   "Allen Iverson is drafted as the adult professional of the NBA 1996–2010 · Philadelphia 76ers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Alonzo Mourning": {
+  "flight": [
+   "no",
+   "Alonzo Mourning, a center listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Alonzo Mourning is a real person known for playing basketball; the roster entry is the Miami Heat figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Alonzo Mourning is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Alonzo Mourning's career (NBA 1992–2008 · Miami Heat) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Alonzo Mourning produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Alonzo Mourning has no cold or freezing power; calm under pressure is temperament, and the Miami Heat career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Alonzo Mourning generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1992–2008)."
+  ],
+  "tech": [
+   "no",
+   "Alonzo Mourning competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Alonzo Mourning works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Miami Heat career."
+  ],
+  "teleport": [
+   "no",
+   "Alonzo Mourning moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Alonzo Mourning recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Alonzo Mourning is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Alonzo Mourning is a man, referred to as he throughout the cited biography of the Miami Heat player."
+  ],
+  "kids": [
+   "no",
+   "Alonzo Mourning is drafted as the adult professional of the NBA 1992–2008 · Miami Heat career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Amar'e Stoudemire": {
+  "flight": [
+   "no",
+   "Amar'e Stoudemire, a power forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Amar'e Stoudemire is a real person known for playing basketball; the roster entry is the Phoenix Suns figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Amar'e Stoudemire is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Amar'e Stoudemire's career (NBA 2002–2016 · Phoenix Suns) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Amar'e Stoudemire produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Amar'e Stoudemire has no cold or freezing power; calm under pressure is temperament, and the Phoenix Suns career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Amar'e Stoudemire generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2002–2016)."
+  ],
+  "tech": [
+   "no",
+   "Amar'e Stoudemire competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Amar'e Stoudemire works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Phoenix Suns career."
+  ],
+  "teleport": [
+   "no",
+   "Amar'e Stoudemire moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Amar'e Stoudemire recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Amar'e Stoudemire is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Amar'e Stoudemire is a man, referred to as he throughout the cited biography of the Phoenix Suns player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Amar'e Stoudemire that is purple: Phoenix Suns purple-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Amar'e Stoudemire is drafted as the adult professional of the NBA 2002–2016 · Phoenix Suns career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Andre Iguodala": {
+  "flight": [
+   "no",
+   "Andre Iguodala, a small forward listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Andre Iguodala is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Andre Iguodala is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Andre Iguodala's career (NBA 2004–2023 · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Andre Iguodala produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Andre Iguodala has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Andre Iguodala generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2004–2023)."
+  ],
+  "tech": [
+   "no",
+   "Andre Iguodala competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Andre Iguodala works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Andre Iguodala moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Andre Iguodala recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Andre Iguodala is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Andre Iguodala is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Andre Iguodala that is blue: Golden State Warriors blue jersey (also 76ers)."
+  ],
+  "kids": [
+   "no",
+   "Andre Iguodala is drafted as the adult professional of the NBA 2004–2023 · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Anthony Davis": {
+  "flight": [
+   "no",
+   "Anthony Davis, a power forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Anthony Davis is a real person known for playing basketball; the roster entry is the New Orleans Pelicans figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Anthony Davis is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Anthony Davis's career (NBA 2012– · New Orleans Pelicans) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Anthony Davis produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Anthony Davis has no cold or freezing power; calm under pressure is temperament, and the New Orleans Pelicans career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Anthony Davis generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2012–)."
+  ],
+  "tech": [
+   "no",
+   "Anthony Davis competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Anthony Davis works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New Orleans Pelicans career."
+  ],
+  "teleport": [
+   "no",
+   "Anthony Davis moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Anthony Davis recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Anthony Davis is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Anthony Davis is a man, referred to as he throughout the cited biography of the New Orleans Pelicans player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Anthony Davis that is purple: Los Angeles Lakers purple-and-gold jersey (also Pelicans)."
+  ],
+  "kids": [
+   "no",
+   "Anthony Davis is drafted as the adult professional of the NBA 2012– · New Orleans Pelicans career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Anthony Edwards": {
+  "flight": [
+   "no",
+   "Anthony Edwards, a shooting guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Anthony Edwards is a real person known for playing basketball; the roster entry is the Minnesota Timberwolves figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Anthony Edwards is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Anthony Edwards's career (NBA 2020– · Minnesota Timberwolves) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Anthony Edwards produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Anthony Edwards has no cold or freezing power; calm under pressure is temperament, and the Minnesota Timberwolves career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Anthony Edwards generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2020–)."
+  ],
+  "tech": [
+   "no",
+   "Anthony Edwards competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Anthony Edwards works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Minnesota Timberwolves career."
+  ],
+  "teleport": [
+   "no",
+   "Anthony Edwards moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Anthony Edwards recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Anthony Edwards is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Anthony Edwards is a man, referred to as he throughout the cited biography of the Minnesota Timberwolves player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Anthony Edwards that is blue: Minnesota Timberwolves blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Anthony Edwards is drafted as the adult professional of the NBA 2020– · Minnesota Timberwolves career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Ben Wallace": {
+  "flight": [
+   "no",
+   "Ben Wallace, a center listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Ben Wallace is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Ben Wallace is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Ben Wallace's career (NBA 1996–2012 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Ben Wallace produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Ben Wallace has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Ben Wallace generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1996–2012)."
+  ],
+  "tech": [
+   "no",
+   "Ben Wallace competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ben Wallace works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Ben Wallace moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Ben Wallace recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Ben Wallace is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Ben Wallace is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Ben Wallace that is blue: Detroit Pistons blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Ben Wallace is drafted as the adult professional of the NBA 1996–2012 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bernard King": {
+  "flight": [
+   "no",
+   "Bernard King, a small forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bernard King is a real person known for playing basketball; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bernard King is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bernard King's career (NBA 1977–1993 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bernard King produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bernard King has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bernard King generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1977–1993)."
+  ],
+  "tech": [
+   "no",
+   "Bernard King competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bernard King works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Bernard King moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bernard King recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bernard King is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bernard King is a man, referred to as he throughout the cited biography of the New York Knicks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bernard King that is blue: New York Knicks blue-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Bernard King is drafted as the adult professional of the NBA 1977–1993 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bill Laimbeer": {
+  "flight": [
+   "no",
+   "Bill Laimbeer, a center listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bill Laimbeer is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bill Laimbeer is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bill Laimbeer's career (NBA 1980–1994 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bill Laimbeer produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bill Laimbeer has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bill Laimbeer generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1980–1994)."
+  ],
+  "tech": [
+   "no",
+   "Bill Laimbeer competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bill Laimbeer works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Bill Laimbeer moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bill Laimbeer recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bill Laimbeer is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bill Laimbeer is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bill Laimbeer that is blue: Detroit Pistons blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Bill Laimbeer is drafted as the adult professional of the NBA 1980–1994 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bill Russell": {
+  "flight": [
+   "no",
+   "Bill Russell, a center listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bill Russell is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bill Russell is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bill Russell's career (NBA 1956–1969 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bill Russell produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bill Russell has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bill Russell generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1956–1969)."
+  ],
+  "tech": [
+   "no",
+   "Bill Russell competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bill Russell works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Bill Russell moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bill Russell recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bill Russell is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bill Russell is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bill Russell that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Bill Russell is drafted as the adult professional of the NBA 1956–1969 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bill Walton": {
+  "flight": [
+   "no",
+   "Bill Walton, a center listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bill Walton is a real person known for playing basketball; the roster entry is the Portland Trail Blazers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bill Walton is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bill Walton's career (NBA 1974–1987 · Portland Trail Blazers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bill Walton produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bill Walton has no cold or freezing power; calm under pressure is temperament, and the Portland Trail Blazers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bill Walton generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1974–1987)."
+  ],
+  "tech": [
+   "no",
+   "Bill Walton competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bill Walton works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Portland Trail Blazers career."
+  ],
+  "teleport": [
+   "no",
+   "Bill Walton moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bill Walton recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bill Walton is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bill Walton is a man, referred to as he throughout the cited biography of the Portland Trail Blazers player."
+  ],
+  "kids": [
+   "no",
+   "Bill Walton is drafted as the adult professional of the NBA 1974–1987 · Portland Trail Blazers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Blake Griffin": {
+  "flight": [
+   "no",
+   "Blake Griffin, a power forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Blake Griffin is a real person known for playing basketball; the roster entry is the Los Angeles Clippers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Blake Griffin is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Blake Griffin's career (NBA 2010–2023 · Los Angeles Clippers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Blake Griffin produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Blake Griffin has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Clippers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Blake Griffin generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2010–2023)."
+  ],
+  "tech": [
+   "no",
+   "Blake Griffin competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Blake Griffin works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Clippers career."
+  ],
+  "teleport": [
+   "no",
+   "Blake Griffin moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Blake Griffin recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Blake Griffin is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Blake Griffin is a man, referred to as he throughout the cited biography of the Los Angeles Clippers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Blake Griffin that is blue: Los Angeles Clippers blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Blake Griffin is drafted as the adult professional of the NBA 2010–2023 · Los Angeles Clippers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bob Cousy": {
+  "flight": [
+   "no",
+   "Bob Cousy, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bob Cousy is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bob Cousy is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bob Cousy's career (NBA 1950–1970 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bob Cousy produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bob Cousy has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bob Cousy generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1950–1970)."
+  ],
+  "tech": [
+   "no",
+   "Bob Cousy competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bob Cousy works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Bob Cousy moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bob Cousy recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bob Cousy is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bob Cousy is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bob Cousy that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Bob Cousy is drafted as the adult professional of the NBA 1950–1970 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bob McAdoo": {
+  "flight": [
+   "no",
+   "Bob McAdoo, a center listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bob McAdoo is a real person known for playing basketball; the roster entry is the Buffalo Braves figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bob McAdoo is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bob McAdoo's career (NBA 1972–1986 · Buffalo Braves) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bob McAdoo produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bob McAdoo has no cold or freezing power; calm under pressure is temperament, and the Buffalo Braves career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bob McAdoo generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1972–1986)."
+  ],
+  "tech": [
+   "no",
+   "Bob McAdoo competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bob McAdoo works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Buffalo Braves career."
+  ],
+  "teleport": [
+   "no",
+   "Bob McAdoo moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bob McAdoo recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bob McAdoo is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bob McAdoo is a man, referred to as he throughout the cited biography of the Buffalo Braves player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bob McAdoo that is blue: Buffalo Braves blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Bob McAdoo is drafted as the adult professional of the NBA 1972–1986 · Buffalo Braves career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Bob Pettit": {
+  "flight": [
+   "no",
+   "Bob Pettit, a power forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Bob Pettit is a real person known for playing basketball; the roster entry is the St. Louis Hawks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Bob Pettit is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Bob Pettit's career (NBA 1954–1965 · St. Louis Hawks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Bob Pettit produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Bob Pettit has no cold or freezing power; calm under pressure is temperament, and the St. Louis Hawks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Bob Pettit generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1954–1965)."
+  ],
+  "tech": [
+   "no",
+   "Bob Pettit competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bob Pettit works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the St. Louis Hawks career."
+  ],
+  "teleport": [
+   "no",
+   "Bob Pettit moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Bob Pettit recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Bob Pettit is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Bob Pettit is a man, referred to as he throughout the cited biography of the St. Louis Hawks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Bob Pettit that is blue: St. Louis Hawks blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Bob Pettit is drafted as the adult professional of the NBA 1954–1965 · St. Louis Hawks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Carmelo Anthony": {
+  "flight": [
+   "no",
+   "Carmelo Anthony, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Carmelo Anthony is a real person known for playing basketball; the roster entry is the Denver Nuggets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Carmelo Anthony is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Carmelo Anthony's career (NBA 2003–2022 · Denver Nuggets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Carmelo Anthony produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Carmelo Anthony has no cold or freezing power; calm under pressure is temperament, and the Denver Nuggets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Carmelo Anthony generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2003–2022)."
+  ],
+  "tech": [
+   "no",
+   "Carmelo Anthony competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Carmelo Anthony works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Denver Nuggets career."
+  ],
+  "teleport": [
+   "no",
+   "Carmelo Anthony moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Carmelo Anthony recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Carmelo Anthony is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Carmelo Anthony is a man, referred to as he throughout the cited biography of the Denver Nuggets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Carmelo Anthony that is blue: Denver Nuggets and Knicks blue jerseys."
+  ],
+  "kids": [
+   "no",
+   "Carmelo Anthony is drafted as the adult professional of the NBA 2003–2022 · Denver Nuggets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Charles Barkley": {
+  "flight": [
+   "no",
+   "Charles Barkley, a power forward listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Charles Barkley is a real person known for playing basketball; the roster entry is the Phoenix Suns figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Charles Barkley is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Charles Barkley's career (NBA 1984–2000 · Phoenix Suns) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Charles Barkley produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Charles Barkley has no cold or freezing power; calm under pressure is temperament, and the Phoenix Suns career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Charles Barkley generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1984–2000)."
+  ],
+  "tech": [
+   "no",
+   "Charles Barkley competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Charles Barkley works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Phoenix Suns career."
+  ],
+  "teleport": [
+   "no",
+   "Charles Barkley moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Charles Barkley recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Charles Barkley is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Charles Barkley is a man, referred to as he throughout the cited biography of the Phoenix Suns player."
+  ],
+  "kids": [
+   "no",
+   "Charles Barkley is drafted as the adult professional of the NBA 1984–2000 · Phoenix Suns career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Chris Bosh": {
+  "flight": [
+   "no",
+   "Chris Bosh, a power forward listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Chris Bosh is a real person known for playing basketball; the roster entry is the Toronto Raptors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Chris Bosh is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Chris Bosh's career (NBA 2003–2016 · Toronto Raptors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Chris Bosh produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Chris Bosh has no cold or freezing power; calm under pressure is temperament, and the Toronto Raptors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Chris Bosh generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2003–2016)."
+  ],
+  "tech": [
+   "no",
+   "Chris Bosh competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Chris Bosh works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Toronto Raptors career."
+  ],
+  "teleport": [
+   "no",
+   "Chris Bosh moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Chris Bosh recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Chris Bosh is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Chris Bosh is a man, referred to as he throughout the cited biography of the Toronto Raptors player."
+  ],
+  "kids": [
+   "no",
+   "Chris Bosh is drafted as the adult professional of the NBA 2003–2016 · Toronto Raptors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Chris Paul": {
+  "flight": [
+   "no",
+   "Chris Paul, a point guard listed at 6 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Chris Paul is a real person known for playing basketball; the roster entry is the New Orleans Hornets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Chris Paul is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Chris Paul's career (NBA 2005– · New Orleans Hornets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Chris Paul produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Chris Paul has no cold or freezing power; calm under pressure is temperament, and the New Orleans Hornets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Chris Paul generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2005–)."
+  ],
+  "tech": [
+   "no",
+   "Chris Paul competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Chris Paul works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New Orleans Hornets career."
+  ],
+  "teleport": [
+   "no",
+   "Chris Paul moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Chris Paul recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Chris Paul is listed at 6 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Chris Paul is a man, referred to as he throughout the cited biography of the New Orleans Hornets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Chris Paul that is blue: New Orleans Hornets teal-blue and Clippers blue jerseys."
+  ],
+  "kids": [
+   "no",
+   "Chris Paul is drafted as the adult professional of the NBA 2005– · New Orleans Hornets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Chris Webber": {
+  "flight": [
+   "no",
+   "Chris Webber, a power forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Chris Webber is a real person known for playing basketball; the roster entry is the Sacramento Kings figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Chris Webber is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Chris Webber's career (NBA 1993–2008 · Sacramento Kings) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Chris Webber produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Chris Webber has no cold or freezing power; calm under pressure is temperament, and the Sacramento Kings career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Chris Webber generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1993–2008)."
+  ],
+  "tech": [
+   "no",
+   "Chris Webber competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Chris Webber works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Sacramento Kings career."
+  ],
+  "teleport": [
+   "no",
+   "Chris Webber moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Chris Webber recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Chris Webber is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Chris Webber is a man, referred to as he throughout the cited biography of the Sacramento Kings player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Chris Webber that is purple: Sacramento Kings purple jersey."
+  ],
+  "kids": [
+   "no",
+   "Chris Webber is drafted as the adult professional of the NBA 1993–2008 · Sacramento Kings career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Chuck Daly": {
+  "flight": [
+   "no",
+   "Chuck Daly, a head coach (Dream Team), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Chuck Daly is a real person known for coaching from the bench; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Chuck Daly is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Chuck Daly's career (NBA coach 1981–1999 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Chuck Daly produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Chuck Daly has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Chuck Daly generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1981–1999)."
+  ],
+  "tech": [
+   "no",
+   "Chuck Daly competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Chuck Daly works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Chuck Daly moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Chuck Daly recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Chuck Daly is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Chuck Daly is a man, referred to as he throughout the cited biography of the Detroit Pistons coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Chuck Daly that is blue: coached the Detroit Pistons (blue) Bad Boys."
+  ],
+  "kids": [
+   "no",
+   "Chuck Daly is drafted as the adult professional of the NBA coach 1981–1999 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Clyde Drexler": {
+  "flight": [
+   "no",
+   "Clyde Drexler, a shooting guard listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Clyde Drexler is a real person known for playing basketball; the roster entry is the Portland Trail Blazers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Clyde Drexler is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Clyde Drexler's career (NBA 1983–1998 · Portland Trail Blazers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Clyde Drexler produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Clyde Drexler has no cold or freezing power; calm under pressure is temperament, and the Portland Trail Blazers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Clyde Drexler generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1983–1998)."
+  ],
+  "tech": [
+   "no",
+   "Clyde Drexler competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Clyde Drexler works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Portland Trail Blazers career."
+  ],
+  "teleport": [
+   "no",
+   "Clyde Drexler moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Clyde Drexler recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Clyde Drexler is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Clyde Drexler is a man, referred to as he throughout the cited biography of the Portland Trail Blazers player."
+  ],
+  "kids": [
+   "no",
+   "Clyde Drexler is drafted as the adult professional of the NBA 1983–1998 · Portland Trail Blazers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Damian Lillard": {
+  "flight": [
+   "no",
+   "Damian Lillard, a point guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Damian Lillard is a real person known for playing basketball; the roster entry is the Portland Trail Blazers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Damian Lillard is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Damian Lillard's career (NBA 2012– · Portland Trail Blazers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Damian Lillard produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Damian Lillard has no cold or freezing power; calm under pressure is temperament, and the Portland Trail Blazers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Damian Lillard generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2012–)."
+  ],
+  "tech": [
+   "no",
+   "Damian Lillard competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Damian Lillard works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Portland Trail Blazers career."
+  ],
+  "teleport": [
+   "no",
+   "Damian Lillard moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Damian Lillard recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Damian Lillard is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Damian Lillard is a man, referred to as he throughout the cited biography of the Portland Trail Blazers player."
+  ],
+  "kids": [
+   "no",
+   "Damian Lillard is drafted as the adult professional of the NBA 2012– · Portland Trail Blazers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dave Bing": {
+  "flight": [
+   "no",
+   "Dave Bing, a point guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dave Bing is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dave Bing is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dave Bing's career (NBA 1966–1978 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dave Bing produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dave Bing has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dave Bing generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1966–1978)."
+  ],
+  "tech": [
+   "no",
+   "Dave Bing competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dave Bing works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Dave Bing moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dave Bing recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dave Bing is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dave Bing is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dave Bing that is blue: Detroit Pistons blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Dave Bing is drafted as the adult professional of the NBA 1966–1978 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dave Cowens": {
+  "flight": [
+   "no",
+   "Dave Cowens, a center listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dave Cowens is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dave Cowens is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dave Cowens's career (NBA 1970–1983 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dave Cowens produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dave Cowens has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dave Cowens generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1970–1983)."
+  ],
+  "tech": [
+   "no",
+   "Dave Cowens competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dave Cowens works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Dave Cowens moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dave Cowens recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dave Cowens is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dave Cowens is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dave Cowens that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Dave Cowens is drafted as the adult professional of the NBA 1970–1983 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:David Robinson": {
+  "flight": [
+   "no",
+   "David Robinson, a center listed at 7 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "David Robinson is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; David Robinson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "David Robinson's career (NBA 1989–2003 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "David Robinson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "David Robinson has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "David Robinson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1989–2003)."
+  ],
+  "tech": [
+   "no",
+   "David Robinson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "David Robinson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "David Robinson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "David Robinson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "David Robinson is listed at 7 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "David Robinson is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For David Robinson that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "David Robinson is drafted as the adult professional of the NBA 1989–2003 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dennis Johnson": {
+  "flight": [
+   "no",
+   "Dennis Johnson, a shooting guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dennis Johnson is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dennis Johnson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dennis Johnson's career (NBA 1976–1990 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dennis Johnson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dennis Johnson has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dennis Johnson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1990)."
+  ],
+  "tech": [
+   "no",
+   "Dennis Johnson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dennis Johnson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Dennis Johnson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dennis Johnson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dennis Johnson is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dennis Johnson is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dennis Johnson that is green: Boston Celtics green jersey (also SuperSonics)."
+  ],
+  "kids": [
+   "no",
+   "Dennis Johnson is drafted as the adult professional of the NBA 1976–1990 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dennis Rodman": {
+  "flight": [
+   "no",
+   "Dennis Rodman, a power forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dennis Rodman is a real person known for playing basketball; the roster entry is the Chicago Bulls figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dennis Rodman is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dennis Rodman's career (NBA 1986–2000 · Chicago Bulls) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dennis Rodman produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dennis Rodman has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dennis Rodman generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1986–2000)."
+  ],
+  "tech": [
+   "no",
+   "Dennis Rodman competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dennis Rodman works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Chicago Bulls career."
+  ],
+  "teleport": [
+   "no",
+   "Dennis Rodman moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dennis Rodman recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dennis Rodman is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dennis Rodman is a man, referred to as he throughout the cited biography of the Chicago Bulls player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dennis Rodman that is blue: Detroit Pistons blue jersey (also Spurs, Bulls)."
+  ],
+  "kids": [
+   "no",
+   "Dennis Rodman is drafted as the adult professional of the NBA 1986–2000 · Chicago Bulls career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Derrick Rose": {
+  "flight": [
+   "no",
+   "Derrick Rose, a point guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Derrick Rose is a real person known for playing basketball; the roster entry is the Chicago Bulls figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Derrick Rose is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Derrick Rose's career (NBA 2008–2024 · Chicago Bulls) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Derrick Rose produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Derrick Rose has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Derrick Rose generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2008–2024)."
+  ],
+  "tech": [
+   "no",
+   "Derrick Rose competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Derrick Rose works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Chicago Bulls career."
+  ],
+  "teleport": [
+   "no",
+   "Derrick Rose moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Derrick Rose recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Derrick Rose is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Derrick Rose is a man, referred to as he throughout the cited biography of the Chicago Bulls player."
+  ],
+  "kids": [
+   "no",
+   "Derrick Rose is drafted as the adult professional of the NBA 2008–2024 · Chicago Bulls career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Devin Booker": {
+  "flight": [
+   "no",
+   "Devin Booker, a shooting guard listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Devin Booker is a real person known for playing basketball; the roster entry is the Phoenix Suns figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Devin Booker is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Devin Booker's career (NBA 2015– · Phoenix Suns) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Devin Booker produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Devin Booker has no cold or freezing power; calm under pressure is temperament, and the Phoenix Suns career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Devin Booker generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2015–)."
+  ],
+  "tech": [
+   "no",
+   "Devin Booker competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Devin Booker works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Phoenix Suns career."
+  ],
+  "teleport": [
+   "no",
+   "Devin Booker moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Devin Booker recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Devin Booker is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Devin Booker is a man, referred to as he throughout the cited biography of the Phoenix Suns player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Devin Booker that is purple: Phoenix Suns purple jersey."
+  ],
+  "kids": [
+   "no",
+   "Devin Booker is drafted as the adult professional of the NBA 2015– · Phoenix Suns career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dikembe Mutombo": {
+  "flight": [
+   "no",
+   "Dikembe Mutombo, a center listed at 7 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dikembe Mutombo is a real person known for playing basketball; the roster entry is the Denver Nuggets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dikembe Mutombo is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dikembe Mutombo's career (NBA 1991–2009 · Denver Nuggets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dikembe Mutombo produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dikembe Mutombo has no cold or freezing power; calm under pressure is temperament, and the Denver Nuggets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dikembe Mutombo generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1991–2009)."
+  ],
+  "tech": [
+   "no",
+   "Dikembe Mutombo competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dikembe Mutombo works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Denver Nuggets career."
+  ],
+  "teleport": [
+   "no",
+   "Dikembe Mutombo moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dikembe Mutombo recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dikembe Mutombo is listed at 7 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dikembe Mutombo is a man, referred to as he throughout the cited biography of the Denver Nuggets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dikembe Mutombo that is blue: Denver Nuggets navy rainbow-era jersey (also Hawks, 76ers)."
+  ],
+  "kids": [
+   "no",
+   "Dikembe Mutombo is drafted as the adult professional of the NBA 1991–2009 · Denver Nuggets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dirk Nowitzki": {
+  "flight": [
+   "no",
+   "Dirk Nowitzki, a power forward listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dirk Nowitzki is a real person known for playing basketball; the roster entry is the Dallas Mavericks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dirk Nowitzki is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dirk Nowitzki's career (NBA 1998–2019 · Dallas Mavericks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dirk Nowitzki produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dirk Nowitzki has no cold or freezing power; calm under pressure is temperament, and the Dallas Mavericks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dirk Nowitzki generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1998–2019)."
+  ],
+  "tech": [
+   "no",
+   "Dirk Nowitzki competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dirk Nowitzki works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Dallas Mavericks career."
+  ],
+  "teleport": [
+   "no",
+   "Dirk Nowitzki moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dirk Nowitzki recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dirk Nowitzki is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dirk Nowitzki is a man, referred to as he throughout the cited biography of the Dallas Mavericks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dirk Nowitzki that is blue: Dallas Mavericks blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Dirk Nowitzki is drafted as the adult professional of the NBA 1998–2019 · Dallas Mavericks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Doc Rivers": {
+  "flight": [
+   "no",
+   "Doc Rivers, a head coach (ex-PG), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Doc Rivers is a real person known for coaching from the bench; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Doc Rivers is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Doc Rivers's career (NBA coach 1999– · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Doc Rivers produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Doc Rivers has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Doc Rivers generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1999–)."
+  ],
+  "tech": [
+   "no",
+   "Doc Rivers competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Doc Rivers works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Doc Rivers moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Doc Rivers recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Doc Rivers is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Doc Rivers is a man, referred to as he throughout the cited biography of the Boston Celtics coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Doc Rivers that is green: coached the Boston Celtics (green) to the 2008 title."
+  ],
+  "kids": [
+   "no",
+   "Doc Rivers is drafted as the adult professional of the NBA coach 1999– · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dominique Wilkins": {
+  "flight": [
+   "no",
+   "Dominique Wilkins, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dominique Wilkins is a real person known for playing basketball; the roster entry is the Atlanta Hawks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dominique Wilkins is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dominique Wilkins's career (NBA 1982–1999 · Atlanta Hawks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dominique Wilkins produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dominique Wilkins has no cold or freezing power; calm under pressure is temperament, and the Atlanta Hawks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dominique Wilkins generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1982–1999)."
+  ],
+  "tech": [
+   "no",
+   "Dominique Wilkins competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dominique Wilkins works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Atlanta Hawks career."
+  ],
+  "teleport": [
+   "no",
+   "Dominique Wilkins moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dominique Wilkins recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dominique Wilkins is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dominique Wilkins is a man, referred to as he throughout the cited biography of the Atlanta Hawks player."
+  ],
+  "kids": [
+   "no",
+   "Dominique Wilkins is drafted as the adult professional of the NBA 1982–1999 · Atlanta Hawks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Don Nelson": {
+  "flight": [
+   "no",
+   "Don Nelson, a head coach (Nellie Ball), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Don Nelson is a real person known for coaching from the bench; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Don Nelson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Don Nelson's career (NBA coach 1976–2010 · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Don Nelson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Don Nelson has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Don Nelson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1976–2010)."
+  ],
+  "tech": [
+   "no",
+   "Don Nelson competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Don Nelson works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Don Nelson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Don Nelson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Don Nelson is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Don Nelson is a man, referred to as he throughout the cited biography of the Golden State Warriors coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Don Nelson that is green: coached the Milwaukee Bucks (green), also Warriors and Mavericks."
+  ],
+  "kids": [
+   "no",
+   "Don Nelson is drafted as the adult professional of the NBA coach 1976–2010 · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Draymond Green": {
+  "flight": [
+   "no",
+   "Draymond Green, a power forward listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Draymond Green is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Draymond Green is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Draymond Green's career (NBA 2012– · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Draymond Green produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Draymond Green has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Draymond Green generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2012–)."
+  ],
+  "tech": [
+   "no",
+   "Draymond Green competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Draymond Green works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Draymond Green moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Draymond Green recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Draymond Green is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Draymond Green is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Draymond Green that is blue: Golden State Warriors royal blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Draymond Green is drafted as the adult professional of the NBA 2012– · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dwight Howard": {
+  "flight": [
+   "no",
+   "Dwight Howard, a center listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dwight Howard is a real person known for playing basketball; the roster entry is the Orlando Magic figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dwight Howard is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dwight Howard's career (NBA 2004–2022 · Orlando Magic) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dwight Howard produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dwight Howard has no cold or freezing power; calm under pressure is temperament, and the Orlando Magic career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dwight Howard generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2004–2022)."
+  ],
+  "tech": [
+   "no",
+   "Dwight Howard competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dwight Howard works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Orlando Magic career."
+  ],
+  "teleport": [
+   "no",
+   "Dwight Howard moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dwight Howard recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dwight Howard is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dwight Howard is a man, referred to as he throughout the cited biography of the Orlando Magic player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Dwight Howard that is blue: Orlando Magic blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Dwight Howard is drafted as the adult professional of the NBA 2004–2022 · Orlando Magic career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Dwyane Wade": {
+  "flight": [
+   "no",
+   "Dwyane Wade, a shooting guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Dwyane Wade is a real person known for playing basketball; the roster entry is the Miami Heat figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Dwyane Wade is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Dwyane Wade's career (NBA 2003–2019 · Miami Heat) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Dwyane Wade produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Dwyane Wade has no cold or freezing power; calm under pressure is temperament, and the Miami Heat career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Dwyane Wade generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2003–2019)."
+  ],
+  "tech": [
+   "no",
+   "Dwyane Wade competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dwyane Wade works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Miami Heat career."
+  ],
+  "teleport": [
+   "no",
+   "Dwyane Wade moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Dwyane Wade recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Dwyane Wade is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Dwyane Wade is a man, referred to as he throughout the cited biography of the Miami Heat player."
+  ],
+  "kids": [
+   "no",
+   "Dwyane Wade is drafted as the adult professional of the NBA 2003–2019 · Miami Heat career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Earl Monroe": {
+  "flight": [
+   "no",
+   "Earl Monroe, a shooting guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Earl Monroe is a real person known for playing basketball; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Earl Monroe is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Earl Monroe's career (NBA 1967–1980 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Earl Monroe produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Earl Monroe has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Earl Monroe generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1967–1980)."
+  ],
+  "tech": [
+   "no",
+   "Earl Monroe competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Earl Monroe works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Earl Monroe moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Earl Monroe recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Earl Monroe is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Earl Monroe is a man, referred to as he throughout the cited biography of the New York Knicks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Earl Monroe that is blue: New York Knicks blue-and-orange jersey (also Bullets)."
+  ],
+  "kids": [
+   "no",
+   "Earl Monroe is drafted as the adult professional of the NBA 1967–1980 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Elgin Baylor": {
+  "flight": [
+   "no",
+   "Elgin Baylor, a small forward listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Elgin Baylor is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Elgin Baylor is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Elgin Baylor's career (NBA 1958–1971 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Elgin Baylor produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Elgin Baylor has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Elgin Baylor generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1958–1971)."
+  ],
+  "tech": [
+   "no",
+   "Elgin Baylor competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elgin Baylor works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Elgin Baylor moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Elgin Baylor recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Elgin Baylor is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Elgin Baylor is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Elgin Baylor that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Elgin Baylor is drafted as the adult professional of the NBA 1958–1971 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Elvin Hayes": {
+  "flight": [
+   "no",
+   "Elvin Hayes, a power forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Elvin Hayes is a real person known for playing basketball; the roster entry is the Washington Bullets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Elvin Hayes is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Elvin Hayes's career (NBA 1968–1984 · Washington Bullets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Elvin Hayes produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Elvin Hayes has no cold or freezing power; calm under pressure is temperament, and the Washington Bullets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Elvin Hayes generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1968–1984)."
+  ],
+  "tech": [
+   "no",
+   "Elvin Hayes competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elvin Hayes works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Washington Bullets career."
+  ],
+  "teleport": [
+   "no",
+   "Elvin Hayes moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Elvin Hayes recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Elvin Hayes is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Elvin Hayes is a man, referred to as he throughout the cited biography of the Washington Bullets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Elvin Hayes that is blue: Washington Bullets blue jersey (also Rockets)."
+  ],
+  "kids": [
+   "no",
+   "Elvin Hayes is drafted as the adult professional of the NBA 1968–1984 · Washington Bullets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Erik Spoelstra": {
+  "flight": [
+   "no",
+   "Erik Spoelstra, a head coach (2 titles), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Erik Spoelstra is a real person known for coaching from the bench; the roster entry is the Miami Heat figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Erik Spoelstra is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Erik Spoelstra's career (NBA coach 2008– · Miami Heat) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Erik Spoelstra produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Erik Spoelstra has no cold or freezing power; calm under pressure is temperament, and the Miami Heat career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Erik Spoelstra generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 2008–)."
+  ],
+  "tech": [
+   "no",
+   "Erik Spoelstra competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Erik Spoelstra works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Miami Heat career."
+  ],
+  "teleport": [
+   "no",
+   "Erik Spoelstra moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Erik Spoelstra recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Erik Spoelstra is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Erik Spoelstra is a man, referred to as he throughout the cited biography of the Miami Heat coach."
+  ],
+  "kids": [
+   "no",
+   "Erik Spoelstra is drafted as the adult professional of the NBA coach 2008– · Miami Heat career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Gary Payton": {
+  "flight": [
+   "no",
+   "Gary Payton, a point guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Gary Payton is a real person known for playing basketball; the roster entry is the Seattle SuperSonics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Gary Payton is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Gary Payton's career (NBA 1990–2007 · Seattle SuperSonics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Gary Payton produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Gary Payton has no cold or freezing power; calm under pressure is temperament, and the Seattle SuperSonics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Gary Payton generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1990–2007)."
+  ],
+  "tech": [
+   "no",
+   "Gary Payton competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gary Payton works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Seattle SuperSonics career."
+  ],
+  "teleport": [
+   "no",
+   "Gary Payton moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Gary Payton recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Gary Payton is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Gary Payton is a man, referred to as he throughout the cited biography of the Seattle SuperSonics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Gary Payton that is green: Seattle SuperSonics green-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Gary Payton is drafted as the adult professional of the NBA 1990–2007 · Seattle SuperSonics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:George Gervin": {
+  "flight": [
+   "no",
+   "George Gervin, a shooting guard listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "George Gervin is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; George Gervin is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "George Gervin's career (NBA 1976–1986 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "George Gervin produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "George Gervin has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "George Gervin generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1986)."
+  ],
+  "tech": [
+   "no",
+   "George Gervin competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "George Gervin works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "George Gervin moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "George Gervin recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "George Gervin is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "George Gervin is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For George Gervin that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "George Gervin is drafted as the adult professional of the NBA 1976–1986 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:George Mikan": {
+  "flight": [
+   "no",
+   "George Mikan, a center listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "George Mikan is a real person known for playing basketball; the roster entry is the Minneapolis Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; George Mikan is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "George Mikan's career (NBA 1948–1956 · Minneapolis Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "George Mikan produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "George Mikan has no cold or freezing power; calm under pressure is temperament, and the Minneapolis Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "George Mikan generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1948–1956)."
+  ],
+  "tech": [
+   "no",
+   "George Mikan competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "George Mikan works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Minneapolis Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "George Mikan moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "George Mikan recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "George Mikan is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "George Mikan is a man, referred to as he throughout the cited biography of the Minneapolis Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For George Mikan that is blue: Minneapolis Lakers blue jersey."
+  ],
+  "kids": [
+   "no",
+   "George Mikan is drafted as the adult professional of the NBA 1948–1956 · Minneapolis Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Giannis Antetokounmpo": {
+  "flight": [
+   "no",
+   "Giannis Antetokounmpo, a power forward listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Giannis Antetokounmpo is a real person known for playing basketball; the roster entry is the Milwaukee Bucks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Giannis Antetokounmpo is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Giannis Antetokounmpo's career (NBA 2013– · Milwaukee Bucks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Giannis Antetokounmpo produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Giannis Antetokounmpo has no cold or freezing power; calm under pressure is temperament, and the Milwaukee Bucks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Giannis Antetokounmpo generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2013–)."
+  ],
+  "tech": [
+   "no",
+   "Giannis Antetokounmpo competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Giannis Antetokounmpo works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Milwaukee Bucks career."
+  ],
+  "teleport": [
+   "no",
+   "Giannis Antetokounmpo moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Giannis Antetokounmpo recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Giannis Antetokounmpo is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Giannis Antetokounmpo is a man, referred to as he throughout the cited biography of the Milwaukee Bucks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Giannis Antetokounmpo that is green: Milwaukee Bucks green jersey."
+  ],
+  "kids": [
+   "no",
+   "Giannis Antetokounmpo is drafted as the adult professional of the NBA 2013– · Milwaukee Bucks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Grant Hill": {
+  "flight": [
+   "no",
+   "Grant Hill, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Grant Hill is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Grant Hill is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Grant Hill's career (NBA 1994–2013 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Grant Hill produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Grant Hill has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Grant Hill generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1994–2013)."
+  ],
+  "tech": [
+   "no",
+   "Grant Hill competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Grant Hill works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Grant Hill moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Grant Hill recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Grant Hill is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Grant Hill is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Grant Hill that is blue: Detroit Pistons blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Grant Hill is drafted as the adult professional of the NBA 1994–2013 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Gregg Popovich": {
+  "flight": [
+   "no",
+   "Gregg Popovich, a head coach (5 titles), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Gregg Popovich is a real person known for coaching from the bench; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Gregg Popovich is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Gregg Popovich's career (NBA coach 1996–2025 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Gregg Popovich produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Gregg Popovich has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Gregg Popovich generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1996–2025)."
+  ],
+  "tech": [
+   "no",
+   "Gregg Popovich competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gregg Popovich works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Gregg Popovich moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Gregg Popovich recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Gregg Popovich is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Gregg Popovich is a man, referred to as he throughout the cited biography of the San Antonio Spurs coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Gregg Popovich that is black: coached the San Antonio Spurs (black and silver)."
+  ],
+  "kids": [
+   "no",
+   "Gregg Popovich is drafted as the adult professional of the NBA coach 1996–2025 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Hakeem Olajuwon": {
+  "flight": [
+   "no",
+   "Hakeem Olajuwon, a center listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Hakeem Olajuwon is a real person known for playing basketball; the roster entry is the Houston Rockets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Hakeem Olajuwon is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Hakeem Olajuwon's career (NBA 1984–2002 · Houston Rockets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Hakeem Olajuwon produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Hakeem Olajuwon has no cold or freezing power; calm under pressure is temperament, and the Houston Rockets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Hakeem Olajuwon generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1984–2002)."
+  ],
+  "tech": [
+   "no",
+   "Hakeem Olajuwon competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hakeem Olajuwon works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Houston Rockets career."
+  ],
+  "teleport": [
+   "no",
+   "Hakeem Olajuwon moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Hakeem Olajuwon recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Hakeem Olajuwon is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Hakeem Olajuwon is a man, referred to as he throughout the cited biography of the Houston Rockets player."
+  ],
+  "kids": [
+   "no",
+   "Hakeem Olajuwon is drafted as the adult professional of the NBA 1984–2002 · Houston Rockets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Hal Greer": {
+  "flight": [
+   "no",
+   "Hal Greer, a shooting guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Hal Greer is a real person known for playing basketball; the roster entry is the Philadelphia 76ers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Hal Greer is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Hal Greer's career (NBA 1958–1973 · Philadelphia 76ers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Hal Greer produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Hal Greer has no cold or freezing power; calm under pressure is temperament, and the Philadelphia 76ers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Hal Greer generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1958–1973)."
+  ],
+  "tech": [
+   "no",
+   "Hal Greer competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hal Greer works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia 76ers career."
+  ],
+  "teleport": [
+   "no",
+   "Hal Greer moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Hal Greer recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Hal Greer is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Hal Greer is a man, referred to as he throughout the cited biography of the Philadelphia 76ers player."
+  ],
+  "kids": [
+   "no",
+   "Hal Greer is drafted as the adult professional of the NBA 1958–1973 · Philadelphia 76ers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Isiah Thomas": {
+  "flight": [
+   "no",
+   "Isiah Thomas, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Isiah Thomas is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Isiah Thomas is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Isiah Thomas's career (NBA 1981–1994 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Isiah Thomas produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Isiah Thomas has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Isiah Thomas generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1981–1994)."
+  ],
+  "tech": [
+   "no",
+   "Isiah Thomas competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Isiah Thomas works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Isiah Thomas moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Isiah Thomas recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Isiah Thomas is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Isiah Thomas is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Isiah Thomas that is blue: Detroit Pistons blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Isiah Thomas is drafted as the adult professional of the NBA 1981–1994 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Ja Morant": {
+  "flight": [
+   "no",
+   "Ja Morant, a point guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Ja Morant is a real person known for playing basketball; the roster entry is the Memphis Grizzlies figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Ja Morant is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Ja Morant's career (NBA 2019– · Memphis Grizzlies) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Ja Morant produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Ja Morant has no cold or freezing power; calm under pressure is temperament, and the Memphis Grizzlies career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Ja Morant generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2019–)."
+  ],
+  "tech": [
+   "no",
+   "Ja Morant competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ja Morant works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Memphis Grizzlies career."
+  ],
+  "teleport": [
+   "no",
+   "Ja Morant moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Ja Morant recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Ja Morant is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Ja Morant is a man, referred to as he throughout the cited biography of the Memphis Grizzlies player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Ja Morant that is blue: Memphis Grizzlies navy-and-beale-street-blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Ja Morant is drafted as the adult professional of the NBA 2019– · Memphis Grizzlies career, not as a child or a high-school player."
+  ]
+ },
+ "nba:James Harden": {
+  "flight": [
+   "no",
+   "James Harden, a shooting guard listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "James Harden is a real person known for playing basketball; the roster entry is the Houston Rockets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; James Harden is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "James Harden's career (NBA 2009– · Houston Rockets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "James Harden produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "James Harden has no cold or freezing power; calm under pressure is temperament, and the Houston Rockets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "James Harden generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2009–)."
+  ],
+  "tech": [
+   "no",
+   "James Harden competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "James Harden works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Houston Rockets career."
+  ],
+  "teleport": [
+   "no",
+   "James Harden moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "James Harden recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "James Harden is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "James Harden is a man, referred to as he throughout the cited biography of the Houston Rockets player."
+  ],
+  "kids": [
+   "no",
+   "James Harden is drafted as the adult professional of the NBA 2009– · Houston Rockets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:James Worthy": {
+  "flight": [
+   "no",
+   "James Worthy, a small forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "James Worthy is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; James Worthy is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "James Worthy's career (NBA 1982–1994 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "James Worthy produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "James Worthy has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "James Worthy generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1982–1994)."
+  ],
+  "tech": [
+   "no",
+   "James Worthy competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "James Worthy works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "James Worthy moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "James Worthy recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "James Worthy is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "James Worthy is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For James Worthy that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "James Worthy is drafted as the adult professional of the NBA 1982–1994 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Jason Kidd": {
+  "flight": [
+   "no",
+   "Jason Kidd, a point guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Jason Kidd is a real person known for playing basketball; the roster entry is the New Jersey Nets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Jason Kidd is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Jason Kidd's career (NBA 1994–2013 · New Jersey Nets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Jason Kidd produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Jason Kidd has no cold or freezing power; calm under pressure is temperament, and the New Jersey Nets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Jason Kidd generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1994–2013)."
+  ],
+  "tech": [
+   "no",
+   "Jason Kidd competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jason Kidd works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New Jersey Nets career."
+  ],
+  "teleport": [
+   "no",
+   "Jason Kidd moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Jason Kidd recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Jason Kidd is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Jason Kidd is a man, referred to as he throughout the cited biography of the New Jersey Nets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Jason Kidd that is blue: New Jersey Nets / Dallas Mavericks blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Jason Kidd is drafted as the adult professional of the NBA 1994–2013 · New Jersey Nets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Jayson Tatum": {
+  "flight": [
+   "no",
+   "Jayson Tatum, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Jayson Tatum is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Jayson Tatum is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Jayson Tatum's career (NBA 2017– · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Jayson Tatum produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Jayson Tatum has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Jayson Tatum generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2017–)."
+  ],
+  "tech": [
+   "no",
+   "Jayson Tatum competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jayson Tatum works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Jayson Tatum moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Jayson Tatum recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Jayson Tatum is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Jayson Tatum is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Jayson Tatum that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Jayson Tatum is drafted as the adult professional of the NBA 2017– · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Jerry Sloan": {
+  "flight": [
+   "no",
+   "Jerry Sloan, a head coach (ex-guard), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Jerry Sloan is a real person known for coaching from the bench; the roster entry is the Utah Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Jerry Sloan is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Jerry Sloan's career (NBA coach 1979–2011 · Utah Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Jerry Sloan produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Jerry Sloan has no cold or freezing power; calm under pressure is temperament, and the Utah Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Jerry Sloan generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1979–2011)."
+  ],
+  "tech": [
+   "no",
+   "Jerry Sloan competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jerry Sloan works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Utah Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "Jerry Sloan moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Jerry Sloan recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Jerry Sloan is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Jerry Sloan is a man, referred to as he throughout the cited biography of the Utah Jazz coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Jerry Sloan that is purple: coached the Utah Jazz (purple)."
+  ],
+  "kids": [
+   "no",
+   "Jerry Sloan is drafted as the adult professional of the NBA coach 1979–2011 · Utah Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Jerry West": {
+  "flight": [
+   "no",
+   "Jerry West, a shooting guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Jerry West is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Jerry West is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Jerry West's career (NBA 1960–1974 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Jerry West produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Jerry West has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Jerry West generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1960–1974)."
+  ],
+  "tech": [
+   "no",
+   "Jerry West competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jerry West works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Jerry West moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Jerry West recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Jerry West is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Jerry West is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Jerry West that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Jerry West is drafted as the adult professional of the NBA 1960–1974 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Jimmy Butler": {
+  "flight": [
+   "no",
+   "Jimmy Butler, a small forward listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Jimmy Butler is a real person known for playing basketball; the roster entry is the Miami Heat figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Jimmy Butler is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Jimmy Butler's career (NBA 2011– · Miami Heat) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Jimmy Butler produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Jimmy Butler has no cold or freezing power; calm under pressure is temperament, and the Miami Heat career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Jimmy Butler generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2011–)."
+  ],
+  "tech": [
+   "no",
+   "Jimmy Butler competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jimmy Butler works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Miami Heat career."
+  ],
+  "teleport": [
+   "no",
+   "Jimmy Butler moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Jimmy Butler recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Jimmy Butler is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Jimmy Butler is a man, referred to as he throughout the cited biography of the Miami Heat player."
+  ],
+  "kids": [
+   "no",
+   "Jimmy Butler is drafted as the adult professional of the NBA 2011– · Miami Heat career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Joel Embiid": {
+  "flight": [
+   "no",
+   "Joel Embiid, a center listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Joel Embiid is a real person known for playing basketball; the roster entry is the Philadelphia 76ers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Joel Embiid is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Joel Embiid's career (NBA 2016– · Philadelphia 76ers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Joel Embiid produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Joel Embiid has no cold or freezing power; calm under pressure is temperament, and the Philadelphia 76ers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Joel Embiid generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2016–)."
+  ],
+  "tech": [
+   "no",
+   "Joel Embiid competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Joel Embiid works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia 76ers career."
+  ],
+  "teleport": [
+   "no",
+   "Joel Embiid moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Joel Embiid recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Joel Embiid is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Joel Embiid is a man, referred to as he throughout the cited biography of the Philadelphia 76ers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Joel Embiid that is blue: Philadelphia 76ers blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Joel Embiid is drafted as the adult professional of the NBA 2016– · Philadelphia 76ers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:John Havlicek": {
+  "flight": [
+   "no",
+   "John Havlicek, a small forward listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "John Havlicek is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; John Havlicek is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "John Havlicek's career (NBA 1962–1978 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "John Havlicek produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "John Havlicek has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "John Havlicek generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1962–1978)."
+  ],
+  "tech": [
+   "no",
+   "John Havlicek competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "John Havlicek works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "John Havlicek moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "John Havlicek recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "John Havlicek is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "John Havlicek is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For John Havlicek that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "John Havlicek is drafted as the adult professional of the NBA 1962–1978 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:John Stockton": {
+  "flight": [
+   "no",
+   "John Stockton, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "John Stockton is a real person known for playing basketball; the roster entry is the Utah Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; John Stockton is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "John Stockton's career (NBA 1984–2003 · Utah Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "John Stockton produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "John Stockton has no cold or freezing power; calm under pressure is temperament, and the Utah Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "John Stockton generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1984–2003)."
+  ],
+  "tech": [
+   "no",
+   "John Stockton competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "John Stockton works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Utah Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "John Stockton moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "John Stockton recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "John Stockton is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "John Stockton is a man, referred to as he throughout the cited biography of the Utah Jazz player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For John Stockton that is purple: Utah Jazz purple mountain jersey."
+  ],
+  "kids": [
+   "no",
+   "John Stockton is drafted as the adult professional of the NBA 1984–2003 · Utah Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Julius Erving": {
+  "flight": [
+   "no",
+   "Julius Erving, a small forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Julius Erving is a real person known for playing basketball; the roster entry is the Philadelphia 76ers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Julius Erving is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Julius Erving's career (NBA 1976–1987 · Philadelphia 76ers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Julius Erving produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Julius Erving has no cold or freezing power; calm under pressure is temperament, and the Philadelphia 76ers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Julius Erving generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1987)."
+  ],
+  "tech": [
+   "no",
+   "Julius Erving competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Julius Erving works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia 76ers career."
+  ],
+  "teleport": [
+   "no",
+   "Julius Erving moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Julius Erving recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Julius Erving is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Julius Erving is a man, referred to as he throughout the cited biography of the Philadelphia 76ers player."
+  ],
+  "kids": [
+   "no",
+   "Julius Erving is drafted as the adult professional of the NBA 1976–1987 · Philadelphia 76ers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kareem Abdul-Jabbar": {
+  "flight": [
+   "no",
+   "Kareem Abdul-Jabbar, a center listed at 7 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kareem Abdul-Jabbar is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kareem Abdul-Jabbar is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kareem Abdul-Jabbar's career (NBA 1969–1989 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kareem Abdul-Jabbar produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kareem Abdul-Jabbar has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kareem Abdul-Jabbar generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1969–1989)."
+  ],
+  "tech": [
+   "no",
+   "Kareem Abdul-Jabbar competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kareem Abdul-Jabbar works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Kareem Abdul-Jabbar moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kareem Abdul-Jabbar recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kareem Abdul-Jabbar is listed at 7 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kareem Abdul-Jabbar is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kareem Abdul-Jabbar that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Kareem Abdul-Jabbar is drafted as the adult professional of the NBA 1969–1989 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Karl Malone": {
+  "flight": [
+   "no",
+   "Karl Malone, a power forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Karl Malone is a real person known for playing basketball; the roster entry is the Utah Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Karl Malone is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Karl Malone's career (NBA 1985–2004 · Utah Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Karl Malone produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Karl Malone has no cold or freezing power; calm under pressure is temperament, and the Utah Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Karl Malone generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1985–2004)."
+  ],
+  "tech": [
+   "no",
+   "Karl Malone competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Karl Malone works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Utah Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "Karl Malone moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Karl Malone recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Karl Malone is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Karl Malone is a man, referred to as he throughout the cited biography of the Utah Jazz player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Karl Malone that is purple: Utah Jazz purple mountain jersey."
+  ],
+  "kids": [
+   "no",
+   "Karl Malone is drafted as the adult professional of the NBA 1985–2004 · Utah Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kawhi Leonard": {
+  "flight": [
+   "no",
+   "Kawhi Leonard, a small forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kawhi Leonard is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kawhi Leonard is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kawhi Leonard's career (NBA 2011– · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kawhi Leonard produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kawhi Leonard has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kawhi Leonard generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2011–)."
+  ],
+  "tech": [
+   "no",
+   "Kawhi Leonard competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kawhi Leonard works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Kawhi Leonard moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kawhi Leonard recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kawhi Leonard is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kawhi Leonard is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kawhi Leonard that is blue: Los Angeles Clippers blue jersey (also Spurs, Raptors)."
+  ],
+  "kids": [
+   "no",
+   "Kawhi Leonard is drafted as the adult professional of the NBA 2011– · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kevin Durant": {
+  "flight": [
+   "no",
+   "Kevin Durant, a small forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kevin Durant is a real person known for playing basketball; the roster entry is the Oklahoma City Thunder figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kevin Durant is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kevin Durant's career (NBA 2007– · Oklahoma City Thunder) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kevin Durant produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kevin Durant has no cold or freezing power; calm under pressure is temperament, and the Oklahoma City Thunder career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kevin Durant generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2007–)."
+  ],
+  "tech": [
+   "no",
+   "Kevin Durant competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kevin Durant works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Oklahoma City Thunder career."
+  ],
+  "teleport": [
+   "no",
+   "Kevin Durant moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kevin Durant recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kevin Durant is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kevin Durant is a man, referred to as he throughout the cited biography of the Oklahoma City Thunder player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kevin Durant that is blue: Oklahoma City Thunder / Warriors blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Kevin Durant is drafted as the adult professional of the NBA 2007– · Oklahoma City Thunder career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kevin Garnett": {
+  "flight": [
+   "no",
+   "Kevin Garnett, a power forward listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kevin Garnett is a real person known for playing basketball; the roster entry is the Minnesota Timberwolves figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kevin Garnett is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kevin Garnett's career (NBA 1995–2016 · Minnesota Timberwolves) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kevin Garnett produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kevin Garnett has no cold or freezing power; calm under pressure is temperament, and the Minnesota Timberwolves career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kevin Garnett generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1995–2016)."
+  ],
+  "tech": [
+   "no",
+   "Kevin Garnett competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kevin Garnett works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Minnesota Timberwolves career."
+  ],
+  "teleport": [
+   "no",
+   "Kevin Garnett moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kevin Garnett recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kevin Garnett is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kevin Garnett is a man, referred to as he throughout the cited biography of the Minnesota Timberwolves player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kevin Garnett that is blue: Minnesota Timberwolves blue jersey (also Celtics)."
+  ],
+  "kids": [
+   "no",
+   "Kevin Garnett is drafted as the adult professional of the NBA 1995–2016 · Minnesota Timberwolves career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kevin Love": {
+  "flight": [
+   "no",
+   "Kevin Love, a power forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kevin Love is a real person known for playing basketball; the roster entry is the Minnesota Timberwolves figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kevin Love is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kevin Love's career (NBA 2008– · Minnesota Timberwolves) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kevin Love produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kevin Love has no cold or freezing power; calm under pressure is temperament, and the Minnesota Timberwolves career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kevin Love generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2008–)."
+  ],
+  "tech": [
+   "no",
+   "Kevin Love competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kevin Love works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Minnesota Timberwolves career."
+  ],
+  "teleport": [
+   "no",
+   "Kevin Love moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kevin Love recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kevin Love is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kevin Love is a man, referred to as he throughout the cited biography of the Minnesota Timberwolves player."
+  ],
+  "kids": [
+   "no",
+   "Kevin Love is drafted as the adult professional of the NBA 2008– · Minnesota Timberwolves career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kevin McHale": {
+  "flight": [
+   "no",
+   "Kevin McHale, a power forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kevin McHale is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kevin McHale is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kevin McHale's career (NBA 1980–1993 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kevin McHale produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kevin McHale has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kevin McHale generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1980–1993)."
+  ],
+  "tech": [
+   "no",
+   "Kevin McHale competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kevin McHale works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Kevin McHale moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kevin McHale recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kevin McHale is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kevin McHale is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kevin McHale that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Kevin McHale is drafted as the adult professional of the NBA 1980–1993 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Klay Thompson": {
+  "flight": [
+   "no",
+   "Klay Thompson, a shooting guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Klay Thompson is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Klay Thompson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Klay Thompson's career (NBA 2011– · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Klay Thompson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Klay Thompson has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Klay Thompson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2011–)."
+  ],
+  "tech": [
+   "no",
+   "Klay Thompson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Klay Thompson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Klay Thompson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Klay Thompson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Klay Thompson is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Klay Thompson is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Klay Thompson that is blue: Golden State Warriors royal blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Klay Thompson is drafted as the adult professional of the NBA 2011– · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kobe Bryant": {
+  "flight": [
+   "no",
+   "Kobe Bryant, a shooting guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kobe Bryant is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kobe Bryant is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kobe Bryant's career (NBA 1996–2016 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kobe Bryant produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kobe Bryant has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kobe Bryant generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1996–2016)."
+  ],
+  "tech": [
+   "no",
+   "Kobe Bryant competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kobe Bryant works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Kobe Bryant moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kobe Bryant recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kobe Bryant is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kobe Bryant is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Kobe Bryant that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Kobe Bryant is drafted as the adult professional of the NBA 1996–2016 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kyle Lowry": {
+  "flight": [
+   "no",
+   "Kyle Lowry, a point guard listed at 6 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kyle Lowry is a real person known for playing basketball; the roster entry is the Toronto Raptors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kyle Lowry is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kyle Lowry's career (NBA 2006– · Toronto Raptors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kyle Lowry produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kyle Lowry has no cold or freezing power; calm under pressure is temperament, and the Toronto Raptors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kyle Lowry generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2006–)."
+  ],
+  "tech": [
+   "no",
+   "Kyle Lowry competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kyle Lowry works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Toronto Raptors career."
+  ],
+  "teleport": [
+   "no",
+   "Kyle Lowry moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kyle Lowry recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kyle Lowry is listed at 6 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kyle Lowry is a man, referred to as he throughout the cited biography of the Toronto Raptors player."
+  ],
+  "kids": [
+   "no",
+   "Kyle Lowry is drafted as the adult professional of the NBA 2006– · Toronto Raptors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Kyrie Irving": {
+  "flight": [
+   "no",
+   "Kyrie Irving, a point guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Kyrie Irving is a real person known for playing basketball; the roster entry is the Cleveland Cavaliers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Kyrie Irving is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Kyrie Irving's career (NBA 2011– · Cleveland Cavaliers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Kyrie Irving produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Kyrie Irving has no cold or freezing power; calm under pressure is temperament, and the Cleveland Cavaliers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Kyrie Irving generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2011–)."
+  ],
+  "tech": [
+   "no",
+   "Kyrie Irving competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kyrie Irving works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Cleveland Cavaliers career."
+  ],
+  "teleport": [
+   "no",
+   "Kyrie Irving moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Kyrie Irving recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Kyrie Irving is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Kyrie Irving is a man, referred to as he throughout the cited biography of the Cleveland Cavaliers player."
+  ],
+  "kids": [
+   "no",
+   "Kyrie Irving is drafted as the adult professional of the NBA 2011– · Cleveland Cavaliers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Larry Bird": {
+  "flight": [
+   "no",
+   "Larry Bird, a small forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Larry Bird is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Larry Bird is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Larry Bird's career (NBA 1979–1992 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Larry Bird produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Larry Bird has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Larry Bird generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1979–1992)."
+  ],
+  "tech": [
+   "no",
+   "Larry Bird competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Larry Bird works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Larry Bird moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Larry Bird recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Larry Bird is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Larry Bird is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Larry Bird that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Larry Bird is drafted as the adult professional of the NBA 1979–1992 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Larry Brown": {
+  "flight": [
+   "no",
+   "Larry Brown, a head coach (NCAA + NBA champ), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Larry Brown is a real person known for coaching from the bench; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Larry Brown is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Larry Brown's career (NBA coach 1976–2011 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Larry Brown produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Larry Brown has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Larry Brown generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1976–2011)."
+  ],
+  "tech": [
+   "no",
+   "Larry Brown competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Larry Brown works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Larry Brown moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Larry Brown recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Larry Brown is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Larry Brown is a man, referred to as he throughout the cited biography of the Detroit Pistons coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Larry Brown that is blue: coached the Detroit Pistons (blue) to the 2004 title, also 76ers."
+  ],
+  "kids": [
+   "no",
+   "Larry Brown is drafted as the adult professional of the NBA coach 1976–2011 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:LeBron James": {
+  "flight": [
+   "no",
+   "LeBron James, a small forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "LeBron James is a real person known for playing basketball; the roster entry is the Cleveland Cavaliers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; LeBron James is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "LeBron James's career (NBA 2003– · Cleveland Cavaliers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "LeBron James produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "LeBron James has no cold or freezing power; calm under pressure is temperament, and the Cleveland Cavaliers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "LeBron James generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2003–)."
+  ],
+  "tech": [
+   "no",
+   "LeBron James competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "LeBron James works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Cleveland Cavaliers career."
+  ],
+  "teleport": [
+   "no",
+   "LeBron James moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "LeBron James recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "LeBron James is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "LeBron James is a man, referred to as he throughout the cited biography of the Cleveland Cavaliers player."
+  ],
+  "kids": [
+   "no",
+   "LeBron James is drafted as the adult professional of the NBA 2003– · Cleveland Cavaliers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Lenny Wilkens": {
+  "flight": [
+   "no",
+   "Lenny Wilkens, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Lenny Wilkens is a real person known for playing basketball; the roster entry is the St. Louis Hawks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Lenny Wilkens is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Lenny Wilkens's career (NBA 1960–1975 · St. Louis Hawks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Lenny Wilkens produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Lenny Wilkens has no cold or freezing power; calm under pressure is temperament, and the St. Louis Hawks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Lenny Wilkens generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1960–1975)."
+  ],
+  "tech": [
+   "no",
+   "Lenny Wilkens competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Lenny Wilkens works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the St. Louis Hawks career."
+  ],
+  "teleport": [
+   "no",
+   "Lenny Wilkens moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Lenny Wilkens recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Lenny Wilkens is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Lenny Wilkens is a man, referred to as he throughout the cited biography of the St. Louis Hawks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Lenny Wilkens that is blue: St. Louis Hawks blue jersey (also SuperSonics coach)."
+  ],
+  "kids": [
+   "no",
+   "Lenny Wilkens is drafted as the adult professional of the NBA 1960–1975 · St. Louis Hawks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Luka Dončić": {
+  "flight": [
+   "no",
+   "Luka Dončić, a point guard listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Luka Dončić is a real person known for playing basketball; the roster entry is the Dallas Mavericks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Luka Dončić is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Luka Dončić's career (NBA 2018– · Dallas Mavericks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Luka Dončić produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Luka Dončić has no cold or freezing power; calm under pressure is temperament, and the Dallas Mavericks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Luka Dončić generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2018–)."
+  ],
+  "tech": [
+   "no",
+   "Luka Dončić competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Luka Dončić works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Dallas Mavericks career."
+  ],
+  "teleport": [
+   "no",
+   "Luka Dončić moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Luka Dončić recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Luka Dončić is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Luka Dončić is a man, referred to as he throughout the cited biography of the Dallas Mavericks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Luka Dončić that is blue: Dallas Mavericks blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Luka Dončić is drafted as the adult professional of the NBA 2018– · Dallas Mavericks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Magic Johnson": {
+  "flight": [
+   "no",
+   "Magic Johnson, a point guard listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Magic Johnson is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Magic Johnson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Magic Johnson's career (NBA 1979–1996 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Magic Johnson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Magic Johnson has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Magic Johnson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1979–1996)."
+  ],
+  "tech": [
+   "no",
+   "Magic Johnson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Magic Johnson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Magic Johnson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Magic Johnson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Magic Johnson is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Magic Johnson is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Magic Johnson that is purple: Los Angeles Lakers purple-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Magic Johnson is drafted as the adult professional of the NBA 1979–1996 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Manu Ginóbili": {
+  "flight": [
+   "no",
+   "Manu Ginóbili, a shooting guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Manu Ginóbili is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Manu Ginóbili is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Manu Ginóbili's career (NBA 2002–2018 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Manu Ginóbili produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Manu Ginóbili has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Manu Ginóbili generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2002–2018)."
+  ],
+  "tech": [
+   "no",
+   "Manu Ginóbili competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Manu Ginóbili works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Manu Ginóbili moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Manu Ginóbili recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Manu Ginóbili is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Manu Ginóbili is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Manu Ginóbili that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "Manu Ginóbili is drafted as the adult professional of the NBA 2002–2018 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Manute Bol": {
+  "flight": [
+   "no",
+   "Manute Bol, a center listed at 7 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Manute Bol is a real person known for playing basketball; the roster entry is the Washington Bullets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Manute Bol is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Manute Bol's career (NBA 1985–1995 · Washington Bullets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Manute Bol produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Manute Bol has no cold or freezing power; calm under pressure is temperament, and the Washington Bullets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Manute Bol generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1985–1995)."
+  ],
+  "tech": [
+   "no",
+   "Manute Bol competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Manute Bol works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Washington Bullets career."
+  ],
+  "teleport": [
+   "no",
+   "Manute Bol moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Manute Bol recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Manute Bol is listed at 7 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Manute Bol is a man, referred to as he throughout the cited biography of the Washington Bullets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Manute Bol that is blue: Washington Bullets blue jersey (also Warriors, 76ers)."
+  ],
+  "kids": [
+   "no",
+   "Manute Bol is drafted as the adult professional of the NBA 1985–1995 · Washington Bullets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Michael Jordan": {
+  "flight": [
+   "no",
+   "Michael Jordan, a shooting guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Michael Jordan is a real person known for playing basketball; the roster entry is the Chicago Bulls figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Michael Jordan is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Michael Jordan's career (NBA 1984–2003 · Chicago Bulls) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Michael Jordan produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Michael Jordan has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Michael Jordan generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1984–2003)."
+  ],
+  "tech": [
+   "no",
+   "Michael Jordan competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Michael Jordan works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Chicago Bulls career."
+  ],
+  "teleport": [
+   "no",
+   "Michael Jordan moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Michael Jordan recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Michael Jordan is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Michael Jordan is a man, referred to as he throughout the cited biography of the Chicago Bulls player."
+  ],
+  "kids": [
+   "no",
+   "Michael Jordan is drafted as the adult professional of the NBA 1984–2003 · Chicago Bulls career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Mike D'Antoni": {
+  "flight": [
+   "no",
+   "Mike D'Antoni, a head coach (Seven Seconds or Less), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Mike D'Antoni is a real person known for coaching from the bench; the roster entry is the Phoenix Suns figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Mike D'Antoni is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Mike D'Antoni's career (NBA coach 1998–2020 · Phoenix Suns) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Mike D'Antoni produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Mike D'Antoni has no cold or freezing power; calm under pressure is temperament, and the Phoenix Suns career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Mike D'Antoni generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1998–2020)."
+  ],
+  "tech": [
+   "no",
+   "Mike D'Antoni competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mike D'Antoni works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Phoenix Suns career."
+  ],
+  "teleport": [
+   "no",
+   "Mike D'Antoni moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Mike D'Antoni recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Mike D'Antoni is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Mike D'Antoni is a man, referred to as he throughout the cited biography of the Phoenix Suns coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Mike D'Antoni that is purple: coached the Phoenix Suns (purple and orange) Seven Seconds or Less teams."
+  ],
+  "kids": [
+   "no",
+   "Mike D'Antoni is drafted as the adult professional of the NBA coach 1998–2020 · Phoenix Suns career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Moses Malone": {
+  "flight": [
+   "no",
+   "Moses Malone, a center listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Moses Malone is a real person known for playing basketball; the roster entry is the Philadelphia 76ers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Moses Malone is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Moses Malone's career (NBA 1976–1995 · Philadelphia 76ers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Moses Malone produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Moses Malone has no cold or freezing power; calm under pressure is temperament, and the Philadelphia 76ers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Moses Malone generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1995)."
+  ],
+  "tech": [
+   "no",
+   "Moses Malone competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Moses Malone works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia 76ers career."
+  ],
+  "teleport": [
+   "no",
+   "Moses Malone moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Moses Malone recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Moses Malone is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Moses Malone is a man, referred to as he throughout the cited biography of the Philadelphia 76ers player."
+  ],
+  "kids": [
+   "no",
+   "Moses Malone is drafted as the adult professional of the NBA 1976–1995 · Philadelphia 76ers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Muggsy Bogues": {
+  "flight": [
+   "no",
+   "Muggsy Bogues, a point guard listed at 5 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Muggsy Bogues is a real person known for playing basketball; the roster entry is the Charlotte Hornets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Muggsy Bogues is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Muggsy Bogues's career (NBA 1987–2001 · Charlotte Hornets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Muggsy Bogues produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Muggsy Bogues has no cold or freezing power; calm under pressure is temperament, and the Charlotte Hornets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Muggsy Bogues generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1987–2001)."
+  ],
+  "tech": [
+   "no",
+   "Muggsy Bogues competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Muggsy Bogues works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Charlotte Hornets career."
+  ],
+  "teleport": [
+   "no",
+   "Muggsy Bogues moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Muggsy Bogues recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Muggsy Bogues is listed at 5 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Muggsy Bogues is a man, referred to as he throughout the cited biography of the Charlotte Hornets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Muggsy Bogues that is blue: Charlotte Hornets teal jersey."
+  ],
+  "kids": [
+   "no",
+   "Muggsy Bogues is drafted as the adult professional of the NBA 1987–2001 · Charlotte Hornets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Nate Archibald": {
+  "flight": [
+   "no",
+   "Nate Archibald, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Nate Archibald is a real person known for playing basketball; the roster entry is the Kansas City-Omaha Kings figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Nate Archibald is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Nate Archibald's career (NBA 1970–1984 · Kansas City-Omaha Kings) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Nate Archibald produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Nate Archibald has no cold or freezing power; calm under pressure is temperament, and the Kansas City-Omaha Kings career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Nate Archibald generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1970–1984)."
+  ],
+  "tech": [
+   "no",
+   "Nate Archibald competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Nate Archibald works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Kansas City-Omaha Kings career."
+  ],
+  "teleport": [
+   "no",
+   "Nate Archibald moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Nate Archibald recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Nate Archibald is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Nate Archibald is a man, referred to as he throughout the cited biography of the Kansas City-Omaha Kings player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Nate Archibald that is blue: Kansas City-Omaha Kings blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Nate Archibald is drafted as the adult professional of the NBA 1970–1984 · Kansas City-Omaha Kings career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Nate Thurmond": {
+  "flight": [
+   "no",
+   "Nate Thurmond, a center listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Nate Thurmond is a real person known for playing basketball; the roster entry is the San Francisco Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Nate Thurmond is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Nate Thurmond's career (NBA 1963–1977 · San Francisco Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Nate Thurmond produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Nate Thurmond has no cold or freezing power; calm under pressure is temperament, and the San Francisco Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Nate Thurmond generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1963–1977)."
+  ],
+  "tech": [
+   "no",
+   "Nate Thurmond competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Nate Thurmond works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Francisco Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Nate Thurmond moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Nate Thurmond recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Nate Thurmond is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Nate Thurmond is a man, referred to as he throughout the cited biography of the San Francisco Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Nate Thurmond that is blue: San Francisco / Golden State Warriors blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Nate Thurmond is drafted as the adult professional of the NBA 1963–1977 · San Francisco Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Nikola Jokić": {
+  "flight": [
+   "no",
+   "Nikola Jokić, a center listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Nikola Jokić is a real person known for playing basketball; the roster entry is the Denver Nuggets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Nikola Jokić is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Nikola Jokić's career (NBA 2015– · Denver Nuggets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Nikola Jokić produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Nikola Jokić has no cold or freezing power; calm under pressure is temperament, and the Denver Nuggets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Nikola Jokić generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2015–)."
+  ],
+  "tech": [
+   "no",
+   "Nikola Jokić competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Nikola Jokić works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Denver Nuggets career."
+  ],
+  "teleport": [
+   "no",
+   "Nikola Jokić moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Nikola Jokić recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Nikola Jokić is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Nikola Jokić is a man, referred to as he throughout the cited biography of the Denver Nuggets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Nikola Jokić that is blue: Denver Nuggets navy-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Nikola Jokić is drafted as the adult professional of the NBA 2015– · Denver Nuggets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Oscar Robertson": {
+  "flight": [
+   "no",
+   "Oscar Robertson, a point guard listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Oscar Robertson is a real person known for playing basketball; the roster entry is the Cincinnati Royals figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Oscar Robertson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Oscar Robertson's career (NBA 1960–1974 · Cincinnati Royals) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Oscar Robertson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Oscar Robertson has no cold or freezing power; calm under pressure is temperament, and the Cincinnati Royals career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Oscar Robertson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1960–1974)."
+  ],
+  "tech": [
+   "no",
+   "Oscar Robertson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Oscar Robertson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Cincinnati Royals career."
+  ],
+  "teleport": [
+   "no",
+   "Oscar Robertson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Oscar Robertson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Oscar Robertson is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Oscar Robertson is a man, referred to as he throughout the cited biography of the Cincinnati Royals player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Oscar Robertson that is blue: Cincinnati Royals blue jersey (also Bucks)."
+  ],
+  "kids": [
+   "no",
+   "Oscar Robertson is drafted as the adult professional of the NBA 1960–1974 · Cincinnati Royals career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Pat Riley": {
+  "flight": [
+   "no",
+   "Pat Riley, a head coach (Showtime), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Pat Riley is a real person known for coaching from the bench; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Pat Riley is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Pat Riley's career (NBA coach 1981–2008 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Pat Riley produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Pat Riley has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Pat Riley generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1981–2008)."
+  ],
+  "tech": [
+   "no",
+   "Pat Riley competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pat Riley works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Pat Riley moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Pat Riley recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Pat Riley is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Pat Riley is a man, referred to as he throughout the cited biography of the Los Angeles Lakers coach."
+  ],
+  "kids": [
+   "no",
+   "Pat Riley is drafted as the adult professional of the NBA coach 1981–2008 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Patrick Ewing": {
+  "flight": [
+   "no",
+   "Patrick Ewing, a center listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Patrick Ewing is a real person known for playing basketball; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Patrick Ewing is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Patrick Ewing's career (NBA 1985–2002 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Patrick Ewing produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Patrick Ewing has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Patrick Ewing generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1985–2002)."
+  ],
+  "tech": [
+   "no",
+   "Patrick Ewing competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Patrick Ewing works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Patrick Ewing moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Patrick Ewing recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Patrick Ewing is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Patrick Ewing is a man, referred to as he throughout the cited biography of the New York Knicks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Patrick Ewing that is blue: New York Knicks blue-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Patrick Ewing is drafted as the adult professional of the NBA 1985–2002 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Pau Gasol": {
+  "flight": [
+   "no",
+   "Pau Gasol, a power forward listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Pau Gasol is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Pau Gasol is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Pau Gasol's career (NBA 2001–2019 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Pau Gasol produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Pau Gasol has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Pau Gasol generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2001–2019)."
+  ],
+  "tech": [
+   "no",
+   "Pau Gasol competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pau Gasol works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Pau Gasol moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Pau Gasol recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Pau Gasol is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Pau Gasol is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Pau Gasol that is purple: Los Angeles Lakers purple-and-gold jersey (also Grizzlies)."
+  ],
+  "kids": [
+   "no",
+   "Pau Gasol is drafted as the adult professional of the NBA 2001–2019 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Paul George": {
+  "flight": [
+   "no",
+   "Paul George, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Paul George is a real person known for playing basketball; the roster entry is the Indiana Pacers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Paul George is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Paul George's career (NBA 2010– · Indiana Pacers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Paul George produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Paul George has no cold or freezing power; calm under pressure is temperament, and the Indiana Pacers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Paul George generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2010–)."
+  ],
+  "tech": [
+   "no",
+   "Paul George competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Paul George works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Indiana Pacers career."
+  ],
+  "teleport": [
+   "no",
+   "Paul George moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Paul George recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Paul George is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Paul George is a man, referred to as he throughout the cited biography of the Indiana Pacers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Paul George that is blue: Indiana Pacers and Clippers blue jerseys."
+  ],
+  "kids": [
+   "no",
+   "Paul George is drafted as the adult professional of the NBA 2010– · Indiana Pacers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Paul Pierce": {
+  "flight": [
+   "no",
+   "Paul Pierce, a small forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Paul Pierce is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Paul Pierce is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Paul Pierce's career (NBA 1998–2017 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Paul Pierce produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Paul Pierce has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Paul Pierce generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1998–2017)."
+  ],
+  "tech": [
+   "no",
+   "Paul Pierce competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Paul Pierce works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Paul Pierce moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Paul Pierce recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Paul Pierce is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Paul Pierce is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Paul Pierce that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Paul Pierce is drafted as the adult professional of the NBA 1998–2017 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Penny Hardaway": {
+  "flight": [
+   "no",
+   "Penny Hardaway, a point guard listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Penny Hardaway is a real person known for playing basketball; the roster entry is the Orlando Magic figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Penny Hardaway is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Penny Hardaway's career (NBA 1993–2008 · Orlando Magic) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Penny Hardaway produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Penny Hardaway has no cold or freezing power; calm under pressure is temperament, and the Orlando Magic career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Penny Hardaway generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1993–2008)."
+  ],
+  "tech": [
+   "no",
+   "Penny Hardaway competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Penny Hardaway works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Orlando Magic career."
+  ],
+  "teleport": [
+   "no",
+   "Penny Hardaway moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Penny Hardaway recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Penny Hardaway is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Penny Hardaway is a man, referred to as he throughout the cited biography of the Orlando Magic player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Penny Hardaway that is blue: Orlando Magic blue pinstripe jersey."
+  ],
+  "kids": [
+   "no",
+   "Penny Hardaway is drafted as the adult professional of the NBA 1993–2008 · Orlando Magic career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Pete Maravich": {
+  "flight": [
+   "no",
+   "Pete Maravich, a point guard listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Pete Maravich is a real person known for playing basketball; the roster entry is the New Orleans Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Pete Maravich is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Pete Maravich's career (NBA 1970–1980 · New Orleans Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Pete Maravich produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Pete Maravich has no cold or freezing power; calm under pressure is temperament, and the New Orleans Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Pete Maravich generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1970–1980)."
+  ],
+  "tech": [
+   "no",
+   "Pete Maravich competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pete Maravich works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New Orleans Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "Pete Maravich moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Pete Maravich recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Pete Maravich is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Pete Maravich is a man, referred to as he throughout the cited biography of the New Orleans Jazz player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Pete Maravich that is purple: New Orleans Jazz purple-green-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Pete Maravich is drafted as the adult professional of the NBA 1970–1980 · New Orleans Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Phil Jackson": {
+  "flight": [
+   "no",
+   "Phil Jackson, a head coach (11 titles), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Phil Jackson is a real person known for coaching from the bench; the roster entry is the Chicago Bulls & Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Phil Jackson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Phil Jackson's career (NBA coach 1989–2011 · Chicago Bulls & Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Phil Jackson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Phil Jackson has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls & Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Phil Jackson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1989–2011)."
+  ],
+  "tech": [
+   "no",
+   "Phil Jackson competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Phil Jackson works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Chicago Bulls & Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Phil Jackson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Phil Jackson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Phil Jackson is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Phil Jackson is a man, referred to as he throughout the cited biography of the Chicago Bulls & Los Angeles Lakers coach."
+  ],
+  "kids": [
+   "no",
+   "Phil Jackson is drafted as the adult professional of the NBA coach 1989–2011 · Chicago Bulls & Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Rajon Rondo": {
+  "flight": [
+   "no",
+   "Rajon Rondo, a point guard listed at 6 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Rajon Rondo is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Rajon Rondo is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Rajon Rondo's career (NBA 2006–2022 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Rajon Rondo produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Rajon Rondo has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Rajon Rondo generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2006–2022)."
+  ],
+  "tech": [
+   "no",
+   "Rajon Rondo competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rajon Rondo works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Rajon Rondo moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Rajon Rondo recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Rajon Rondo is listed at 6 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Rajon Rondo is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Rajon Rondo that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Rajon Rondo is drafted as the adult professional of the NBA 2006–2022 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Rasheed Wallace": {
+  "flight": [
+   "no",
+   "Rasheed Wallace, a power forward listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Rasheed Wallace is a real person known for playing basketball; the roster entry is the Detroit Pistons figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Rasheed Wallace is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Rasheed Wallace's career (NBA 1995–2013 · Detroit Pistons) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Rasheed Wallace produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Rasheed Wallace has no cold or freezing power; calm under pressure is temperament, and the Detroit Pistons career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Rasheed Wallace generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1995–2013)."
+  ],
+  "tech": [
+   "no",
+   "Rasheed Wallace competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rasheed Wallace works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Detroit Pistons career."
+  ],
+  "teleport": [
+   "no",
+   "Rasheed Wallace moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Rasheed Wallace recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Rasheed Wallace is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Rasheed Wallace is a man, referred to as he throughout the cited biography of the Detroit Pistons player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Rasheed Wallace that is blue: Detroit Pistons blue jersey (also Trail Blazers)."
+  ],
+  "kids": [
+   "no",
+   "Rasheed Wallace is drafted as the adult professional of the NBA 1995–2013 · Detroit Pistons career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Ray Allen": {
+  "flight": [
+   "no",
+   "Ray Allen, a shooting guard listed at 6 ft 5 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Ray Allen is a real person known for playing basketball; the roster entry is the Milwaukee Bucks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Ray Allen is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Ray Allen's career (NBA 1996–2014 · Milwaukee Bucks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Ray Allen produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Ray Allen has no cold or freezing power; calm under pressure is temperament, and the Milwaukee Bucks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Ray Allen generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1996–2014)."
+  ],
+  "tech": [
+   "no",
+   "Ray Allen competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ray Allen works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Milwaukee Bucks career."
+  ],
+  "teleport": [
+   "no",
+   "Ray Allen moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Ray Allen recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Ray Allen is listed at 6 ft 5 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Ray Allen is a man, referred to as he throughout the cited biography of the Milwaukee Bucks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Ray Allen that is green: Seattle SuperSonics and Boston Celtics green jerseys."
+  ],
+  "kids": [
+   "no",
+   "Ray Allen is drafted as the adult professional of the NBA 1996–2014 · Milwaukee Bucks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Red Auerbach": {
+  "flight": [
+   "no",
+   "Red Auerbach, a head coach (Celtics dynasty), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Red Auerbach is a real person known for coaching from the bench; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Red Auerbach is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Red Auerbach's career (NBA coach 1946–1966 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Red Auerbach produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Red Auerbach has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Red Auerbach generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1946–1966)."
+  ],
+  "tech": [
+   "no",
+   "Red Auerbach competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Red Auerbach works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Red Auerbach moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Red Auerbach recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Red Auerbach is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Red Auerbach is a man, referred to as he throughout the cited biography of the Boston Celtics coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Red Auerbach that is green: coached the Boston Celtics (green)."
+  ],
+  "kids": [
+   "no",
+   "Red Auerbach is drafted as the adult professional of the NBA coach 1946–1966 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Red Holzman": {
+  "flight": [
+   "no",
+   "Red Holzman, a head coach (2 titles), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Red Holzman is a real person known for coaching from the bench; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Red Holzman is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Red Holzman's career (NBA coach 1953–1982 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Red Holzman produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Red Holzman has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Red Holzman generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 1953–1982)."
+  ],
+  "tech": [
+   "no",
+   "Red Holzman competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Red Holzman works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Red Holzman moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Red Holzman recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Red Holzman is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Red Holzman is a man, referred to as he throughout the cited biography of the New York Knicks coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Red Holzman that is blue: coached the New York Knicks (blue and orange)."
+  ],
+  "kids": [
+   "no",
+   "Red Holzman is drafted as the adult professional of the NBA coach 1953–1982 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Reggie Miller": {
+  "flight": [
+   "no",
+   "Reggie Miller, a shooting guard listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Reggie Miller is a real person known for playing basketball; the roster entry is the Indiana Pacers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Reggie Miller is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Reggie Miller's career (NBA 1987–2005 · Indiana Pacers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Reggie Miller produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Reggie Miller has no cold or freezing power; calm under pressure is temperament, and the Indiana Pacers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Reggie Miller generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1987–2005)."
+  ],
+  "tech": [
+   "no",
+   "Reggie Miller competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Reggie Miller works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Indiana Pacers career."
+  ],
+  "teleport": [
+   "no",
+   "Reggie Miller moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Reggie Miller recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Reggie Miller is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Reggie Miller is a man, referred to as he throughout the cited biography of the Indiana Pacers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Reggie Miller that is blue: Indiana Pacers navy-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Reggie Miller is drafted as the adult professional of the NBA 1987–2005 · Indiana Pacers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Rick Barry": {
+  "flight": [
+   "no",
+   "Rick Barry, a small forward listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Rick Barry is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Rick Barry is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Rick Barry's career (NBA 1965–1980 · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Rick Barry produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Rick Barry has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Rick Barry generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1965–1980)."
+  ],
+  "tech": [
+   "no",
+   "Rick Barry competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rick Barry works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Rick Barry moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Rick Barry recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Rick Barry is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Rick Barry is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Rick Barry that is blue: San Francisco / Golden State Warriors blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Rick Barry is drafted as the adult professional of the NBA 1965–1980 · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Rick Carlisle": {
+  "flight": [
+   "no",
+   "Rick Carlisle, a head coach (2011 title), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Rick Carlisle is a real person known for coaching from the bench; the roster entry is the Dallas Mavericks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Rick Carlisle is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Rick Carlisle's career (NBA coach 2001– · Dallas Mavericks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Rick Carlisle produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Rick Carlisle has no cold or freezing power; calm under pressure is temperament, and the Dallas Mavericks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Rick Carlisle generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 2001–)."
+  ],
+  "tech": [
+   "no",
+   "Rick Carlisle competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rick Carlisle works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Dallas Mavericks career."
+  ],
+  "teleport": [
+   "no",
+   "Rick Carlisle moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Rick Carlisle recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Rick Carlisle is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Rick Carlisle is a man, referred to as he throughout the cited biography of the Dallas Mavericks coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Rick Carlisle that is blue: coached the Dallas Mavericks (blue) to the 2011 title."
+  ],
+  "kids": [
+   "no",
+   "Rick Carlisle is drafted as the adult professional of the NBA coach 2001– · Dallas Mavericks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Robert Horry": {
+  "flight": [
+   "no",
+   "Robert Horry, a power forward listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Robert Horry is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Robert Horry is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Robert Horry's career (NBA 1992–2008 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Robert Horry produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Robert Horry has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Robert Horry generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1992–2008)."
+  ],
+  "tech": [
+   "no",
+   "Robert Horry competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Robert Horry works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Robert Horry moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Robert Horry recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Robert Horry is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Robert Horry is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Robert Horry that is purple: Los Angeles Lakers purple-and-gold jersey (also Rockets, Spurs)."
+  ],
+  "kids": [
+   "no",
+   "Robert Horry is drafted as the adult professional of the NBA 1992–2008 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Robert Parish": {
+  "flight": [
+   "no",
+   "Robert Parish, a center listed at 7 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Robert Parish is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Robert Parish is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Robert Parish's career (NBA 1976–1997 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Robert Parish produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Robert Parish has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Robert Parish generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1976–1997)."
+  ],
+  "tech": [
+   "no",
+   "Robert Parish competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Robert Parish works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Robert Parish moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Robert Parish recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Robert Parish is listed at 7 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Robert Parish is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Robert Parish that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Robert Parish is drafted as the adult professional of the NBA 1976–1997 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Rudy Gobert": {
+  "flight": [
+   "no",
+   "Rudy Gobert, a center listed at 7 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Rudy Gobert is a real person known for playing basketball; the roster entry is the Utah Jazz figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Rudy Gobert is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Rudy Gobert's career (NBA 2013– · Utah Jazz) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Rudy Gobert produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Rudy Gobert has no cold or freezing power; calm under pressure is temperament, and the Utah Jazz career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Rudy Gobert generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2013–)."
+  ],
+  "tech": [
+   "no",
+   "Rudy Gobert competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rudy Gobert works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Utah Jazz career."
+  ],
+  "teleport": [
+   "no",
+   "Rudy Gobert moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Rudy Gobert recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Rudy Gobert is listed at 7 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Rudy Gobert is a man, referred to as he throughout the cited biography of the Utah Jazz player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Rudy Gobert that is purple: Utah Jazz jerseys (purple mountain throwbacks)."
+  ],
+  "kids": [
+   "no",
+   "Rudy Gobert is drafted as the adult professional of the NBA 2013– · Utah Jazz career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Russell Westbrook": {
+  "flight": [
+   "no",
+   "Russell Westbrook, a point guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Russell Westbrook is a real person known for playing basketball; the roster entry is the Oklahoma City Thunder figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Russell Westbrook is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Russell Westbrook's career (NBA 2008– · Oklahoma City Thunder) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Russell Westbrook produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Russell Westbrook has no cold or freezing power; calm under pressure is temperament, and the Oklahoma City Thunder career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Russell Westbrook generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2008–)."
+  ],
+  "tech": [
+   "no",
+   "Russell Westbrook competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Russell Westbrook works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Oklahoma City Thunder career."
+  ],
+  "teleport": [
+   "no",
+   "Russell Westbrook moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Russell Westbrook recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Russell Westbrook is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Russell Westbrook is a man, referred to as he throughout the cited biography of the Oklahoma City Thunder player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Russell Westbrook that is blue: Oklahoma City Thunder blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Russell Westbrook is drafted as the adult professional of the NBA 2008– · Oklahoma City Thunder career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Sam Jones": {
+  "flight": [
+   "no",
+   "Sam Jones, a shooting guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Sam Jones is a real person known for playing basketball; the roster entry is the Boston Celtics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Sam Jones is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Sam Jones's career (NBA 1957–1969 · Boston Celtics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Sam Jones produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Sam Jones has no cold or freezing power; calm under pressure is temperament, and the Boston Celtics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Sam Jones generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1957–1969)."
+  ],
+  "tech": [
+   "no",
+   "Sam Jones competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sam Jones works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Boston Celtics career."
+  ],
+  "teleport": [
+   "no",
+   "Sam Jones moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Sam Jones recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Sam Jones is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Sam Jones is a man, referred to as he throughout the cited biography of the Boston Celtics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Sam Jones that is green: Boston Celtics green jersey."
+  ],
+  "kids": [
+   "no",
+   "Sam Jones is drafted as the adult professional of the NBA 1957–1969 · Boston Celtics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Scottie Pippen": {
+  "flight": [
+   "no",
+   "Scottie Pippen, a small forward listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Scottie Pippen is a real person known for playing basketball; the roster entry is the Chicago Bulls figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Scottie Pippen is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Scottie Pippen's career (NBA 1987–2004 · Chicago Bulls) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Scottie Pippen produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Scottie Pippen has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Scottie Pippen generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1987–2004)."
+  ],
+  "tech": [
+   "no",
+   "Scottie Pippen competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Scottie Pippen works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Chicago Bulls career."
+  ],
+  "teleport": [
+   "no",
+   "Scottie Pippen moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Scottie Pippen recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Scottie Pippen is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Scottie Pippen is a man, referred to as he throughout the cited biography of the Chicago Bulls player."
+  ],
+  "kids": [
+   "no",
+   "Scottie Pippen is drafted as the adult professional of the NBA 1987–2004 · Chicago Bulls career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Shai Gilgeous-Alexander": {
+  "flight": [
+   "no",
+   "Shai Gilgeous-Alexander, a point guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Shai Gilgeous-Alexander is a real person known for playing basketball; the roster entry is the Oklahoma City Thunder figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Shai Gilgeous-Alexander is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Shai Gilgeous-Alexander's career (NBA 2018– · Oklahoma City Thunder) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Shai Gilgeous-Alexander produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Shai Gilgeous-Alexander has no cold or freezing power; calm under pressure is temperament, and the Oklahoma City Thunder career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Shai Gilgeous-Alexander generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2018–)."
+  ],
+  "tech": [
+   "no",
+   "Shai Gilgeous-Alexander competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Shai Gilgeous-Alexander works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Oklahoma City Thunder career."
+  ],
+  "teleport": [
+   "no",
+   "Shai Gilgeous-Alexander moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Shai Gilgeous-Alexander recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Shai Gilgeous-Alexander is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Shai Gilgeous-Alexander is a man, referred to as he throughout the cited biography of the Oklahoma City Thunder player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Shai Gilgeous-Alexander that is blue: Oklahoma City Thunder blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Shai Gilgeous-Alexander is drafted as the adult professional of the NBA 2018– · Oklahoma City Thunder career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Shaquille O'Neal": {
+  "flight": [
+   "no",
+   "Shaquille O'Neal, a center listed at 7 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Shaquille O'Neal is a real person known for playing basketball; the roster entry is the Los Angeles Lakers figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Shaquille O'Neal is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Shaquille O'Neal's career (NBA 1992–2011 · Los Angeles Lakers) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Shaquille O'Neal produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Shaquille O'Neal has no cold or freezing power; calm under pressure is temperament, and the Los Angeles Lakers career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Shaquille O'Neal generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1992–2011)."
+  ],
+  "tech": [
+   "no",
+   "Shaquille O'Neal competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Shaquille O'Neal works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Los Angeles Lakers career."
+  ],
+  "teleport": [
+   "no",
+   "Shaquille O'Neal moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Shaquille O'Neal recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Shaquille O'Neal is listed at 7 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Shaquille O'Neal is a man, referred to as he throughout the cited biography of the Los Angeles Lakers player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Shaquille O'Neal that is purple: Los Angeles Lakers purple-and-gold jersey (also Magic, Heat)."
+  ],
+  "kids": [
+   "no",
+   "Shaquille O'Neal is drafted as the adult professional of the NBA 1992–2011 · Los Angeles Lakers career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Shawn Kemp": {
+  "flight": [
+   "no",
+   "Shawn Kemp, a power forward listed at 6 ft 10 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Shawn Kemp is a real person known for playing basketball; the roster entry is the Seattle SuperSonics figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Shawn Kemp is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Shawn Kemp's career (NBA 1989–2003 · Seattle SuperSonics) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Shawn Kemp produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Shawn Kemp has no cold or freezing power; calm under pressure is temperament, and the Seattle SuperSonics career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Shawn Kemp generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1989–2003)."
+  ],
+  "tech": [
+   "no",
+   "Shawn Kemp competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Shawn Kemp works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Seattle SuperSonics career."
+  ],
+  "teleport": [
+   "no",
+   "Shawn Kemp moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Shawn Kemp recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Shawn Kemp is listed at 6 ft 10 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Shawn Kemp is a man, referred to as he throughout the cited biography of the Seattle SuperSonics player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Shawn Kemp that is green: Seattle SuperSonics green-and-gold jersey."
+  ],
+  "kids": [
+   "no",
+   "Shawn Kemp is drafted as the adult professional of the NBA 1989–2003 · Seattle SuperSonics career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Spud Webb": {
+  "flight": [
+   "no",
+   "Spud Webb, a point guard listed at 5 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Spud Webb is a real person known for playing basketball; the roster entry is the Atlanta Hawks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Spud Webb is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Spud Webb's career (NBA 1985–1998 · Atlanta Hawks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Spud Webb produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Spud Webb has no cold or freezing power; calm under pressure is temperament, and the Atlanta Hawks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Spud Webb generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1985–1998)."
+  ],
+  "tech": [
+   "no",
+   "Spud Webb competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Spud Webb works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Atlanta Hawks career."
+  ],
+  "teleport": [
+   "no",
+   "Spud Webb moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Spud Webb recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Spud Webb is listed at 5 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Spud Webb is a man, referred to as he throughout the cited biography of the Atlanta Hawks player."
+  ],
+  "kids": [
+   "no",
+   "Spud Webb is drafted as the adult professional of the NBA 1985–1998 · Atlanta Hawks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Stephen Curry": {
+  "flight": [
+   "no",
+   "Stephen Curry, a point guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Stephen Curry is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Stephen Curry is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Stephen Curry's career (NBA 2009– · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Stephen Curry produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Stephen Curry has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Stephen Curry generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2009–)."
+  ],
+  "tech": [
+   "no",
+   "Stephen Curry competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Stephen Curry works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Stephen Curry moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Stephen Curry recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Stephen Curry is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Stephen Curry is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Stephen Curry that is blue: Golden State Warriors royal blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Stephen Curry is drafted as the adult professional of the NBA 2009– · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Steve Kerr": {
+  "flight": [
+   "no",
+   "Steve Kerr, a head coach (ex-sharpshooter), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Steve Kerr is a real person known for coaching from the bench; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Steve Kerr is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Steve Kerr's career (NBA coach 2014– · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Steve Kerr produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Steve Kerr has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Steve Kerr generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 2014–)."
+  ],
+  "tech": [
+   "no",
+   "Steve Kerr competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Steve Kerr works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Steve Kerr moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Steve Kerr recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Steve Kerr is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Steve Kerr is a man, referred to as he throughout the cited biography of the Golden State Warriors coach."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Steve Kerr that is blue: coached the Golden State Warriors (royal blue)."
+  ],
+  "kids": [
+   "no",
+   "Steve Kerr is drafted as the adult professional of the NBA coach 2014– · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Steve Nash": {
+  "flight": [
+   "no",
+   "Steve Nash, a point guard listed at 6 ft 3 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Steve Nash is a real person known for playing basketball; the roster entry is the Phoenix Suns figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Steve Nash is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Steve Nash's career (NBA 1996–2015 · Phoenix Suns) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Steve Nash produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Steve Nash has no cold or freezing power; calm under pressure is temperament, and the Phoenix Suns career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Steve Nash generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1996–2015)."
+  ],
+  "tech": [
+   "no",
+   "Steve Nash competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Steve Nash works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Phoenix Suns career."
+  ],
+  "teleport": [
+   "no",
+   "Steve Nash moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Steve Nash recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Steve Nash is listed at 6 ft 3 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Steve Nash is a man, referred to as he throughout the cited biography of the Phoenix Suns player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Steve Nash that is purple: Phoenix Suns purple-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Steve Nash is drafted as the adult professional of the NBA 1996–2015 · Phoenix Suns career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Tim Duncan": {
+  "flight": [
+   "no",
+   "Tim Duncan, a power forward listed at 6 ft 11 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Tim Duncan is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Tim Duncan is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Tim Duncan's career (NBA 1997–2016 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Tim Duncan produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Tim Duncan has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Tim Duncan generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1997–2016)."
+  ],
+  "tech": [
+   "no",
+   "Tim Duncan competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tim Duncan works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Tim Duncan moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Tim Duncan recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Tim Duncan is listed at 6 ft 11 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Tim Duncan is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Tim Duncan that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "Tim Duncan is drafted as the adult professional of the NBA 1997–2016 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Tim Hardaway": {
+  "flight": [
+   "no",
+   "Tim Hardaway, a point guard listed at 6 ft 0 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Tim Hardaway is a real person known for playing basketball; the roster entry is the Golden State Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Tim Hardaway is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Tim Hardaway's career (NBA 1989–2003 · Golden State Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Tim Hardaway produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Tim Hardaway has no cold or freezing power; calm under pressure is temperament, and the Golden State Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Tim Hardaway generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1989–2003)."
+  ],
+  "tech": [
+   "no",
+   "Tim Hardaway competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tim Hardaway works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Golden State Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Tim Hardaway moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Tim Hardaway recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Tim Hardaway is listed at 6 ft 0 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Tim Hardaway is a man, referred to as he throughout the cited biography of the Golden State Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Tim Hardaway that is blue: Golden State Warriors blue jersey (also Heat)."
+  ],
+  "kids": [
+   "no",
+   "Tim Hardaway is drafted as the adult professional of the NBA 1989–2003 · Golden State Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Tom Thibodeau": {
+  "flight": [
+   "no",
+   "Tom Thibodeau, a head coach (defense guru), is an ordinary human athlete who jumps and lands; coaching from the bench involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Tom Thibodeau is a real person known for coaching from the bench; the roster entry is the Chicago Bulls figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Tom Thibodeau is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Tom Thibodeau's career (NBA coach 2010– · Chicago Bulls) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Tom Thibodeau produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Tom Thibodeau has no cold or freezing power; calm under pressure is temperament, and the Chicago Bulls career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Tom Thibodeau generates no electricity and uses no electrical weapon in a real-world basketball career (NBA coach 2010–)."
+  ],
+  "tech": [
+   "no",
+   "Tom Thibodeau competes with a ball, a uniform and shoes on the players and a clipboard on the bench, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tom Thibodeau works in front of a full arena in the coaching box, with no invisibility, disguise or infiltration in the Chicago Bulls career."
+  ],
+  "teleport": [
+   "no",
+   "Tom Thibodeau moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Tom Thibodeau recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Tom Thibodeau is a coach of ordinary human height, far below the roughly eight-foot giant line, and never changes size."
+  ],
+  "women": [
+   "no",
+   "Tom Thibodeau is a man, referred to as he throughout the cited biography of the Chicago Bulls coach."
+  ],
+  "kids": [
+   "no",
+   "Tom Thibodeau is drafted as the adult professional of the NBA coach 2010– · Chicago Bulls career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Tony Parker": {
+  "flight": [
+   "no",
+   "Tony Parker, a point guard listed at 6 ft 2 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Tony Parker is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Tony Parker is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Tony Parker's career (NBA 2001–2019 · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Tony Parker produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Tony Parker has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Tony Parker generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2001–2019)."
+  ],
+  "tech": [
+   "no",
+   "Tony Parker competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tony Parker works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Tony Parker moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Tony Parker recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Tony Parker is listed at 6 ft 2 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Tony Parker is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Tony Parker that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "Tony Parker is drafted as the adult professional of the NBA 2001–2019 · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Tracy McGrady": {
+  "flight": [
+   "no",
+   "Tracy McGrady, a shooting guard listed at 6 ft 8 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Tracy McGrady is a real person known for playing basketball; the roster entry is the Orlando Magic figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Tracy McGrady is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Tracy McGrady's career (NBA 1997–2012 · Orlando Magic) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Tracy McGrady produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Tracy McGrady has no cold or freezing power; calm under pressure is temperament, and the Orlando Magic career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Tracy McGrady generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1997–2012)."
+  ],
+  "tech": [
+   "no",
+   "Tracy McGrady competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tracy McGrady works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Orlando Magic career."
+  ],
+  "teleport": [
+   "no",
+   "Tracy McGrady moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Tracy McGrady recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Tracy McGrady is listed at 6 ft 8 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Tracy McGrady is a man, referred to as he throughout the cited biography of the Orlando Magic player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Tracy McGrady that is blue: Orlando Magic blue pinstripe jersey (also Rockets)."
+  ],
+  "kids": [
+   "no",
+   "Tracy McGrady is drafted as the adult professional of the NBA 1997–2012 · Orlando Magic career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Victor Wembanyama": {
+  "flight": [
+   "no",
+   "Victor Wembanyama, a center listed at 7 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Victor Wembanyama is a real person known for playing basketball; the roster entry is the San Antonio Spurs figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Victor Wembanyama is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Victor Wembanyama's career (NBA 2023– · San Antonio Spurs) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Victor Wembanyama produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Victor Wembanyama has no cold or freezing power; calm under pressure is temperament, and the San Antonio Spurs career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Victor Wembanyama generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2023–)."
+  ],
+  "tech": [
+   "no",
+   "Victor Wembanyama competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Victor Wembanyama works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the San Antonio Spurs career."
+  ],
+  "teleport": [
+   "no",
+   "Victor Wembanyama moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Victor Wembanyama recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Victor Wembanyama is listed at 7 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Victor Wembanyama is a man, referred to as he throughout the cited biography of the San Antonio Spurs player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Victor Wembanyama that is black: San Antonio Spurs black-and-silver jersey."
+  ],
+  "kids": [
+   "no",
+   "Victor Wembanyama is drafted as the adult professional of the NBA 2023– · San Antonio Spurs career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Vince Carter": {
+  "flight": [
+   "no",
+   "Vince Carter, a shooting guard listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Vince Carter is a real person known for playing basketball; the roster entry is the Toronto Raptors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Vince Carter is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Vince Carter's career (NBA 1998–2020 · Toronto Raptors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Vince Carter produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Vince Carter has no cold or freezing power; calm under pressure is temperament, and the Toronto Raptors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Vince Carter generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1998–2020)."
+  ],
+  "tech": [
+   "no",
+   "Vince Carter competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Vince Carter works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Toronto Raptors career."
+  ],
+  "teleport": [
+   "no",
+   "Vince Carter moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Vince Carter recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Vince Carter is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Vince Carter is a man, referred to as he throughout the cited biography of the Toronto Raptors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Vince Carter that is purple: Toronto Raptors purple dinosaur jersey."
+  ],
+  "kids": [
+   "no",
+   "Vince Carter is drafted as the adult professional of the NBA 1998–2020 · Toronto Raptors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Walt Frazier": {
+  "flight": [
+   "no",
+   "Walt Frazier, a point guard listed at 6 ft 4 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Walt Frazier is a real person known for playing basketball; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Walt Frazier is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Walt Frazier's career (NBA 1967–1980 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Walt Frazier produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Walt Frazier has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Walt Frazier generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1967–1980)."
+  ],
+  "tech": [
+   "no",
+   "Walt Frazier competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Walt Frazier works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Walt Frazier moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Walt Frazier recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Walt Frazier is listed at 6 ft 4 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Walt Frazier is a man, referred to as he throughout the cited biography of the New York Knicks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Walt Frazier that is blue: New York Knicks blue-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Walt Frazier is drafted as the adult professional of the NBA 1967–1980 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Wes Unseld": {
+  "flight": [
+   "no",
+   "Wes Unseld, a center listed at 6 ft 7 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Wes Unseld is a real person known for playing basketball; the roster entry is the Baltimore Bullets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Wes Unseld is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Wes Unseld's career (NBA 1968–1981 · Baltimore Bullets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Wes Unseld produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Wes Unseld has no cold or freezing power; calm under pressure is temperament, and the Baltimore Bullets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Wes Unseld generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1968–1981)."
+  ],
+  "tech": [
+   "no",
+   "Wes Unseld competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Wes Unseld works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Baltimore Bullets career."
+  ],
+  "teleport": [
+   "no",
+   "Wes Unseld moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Wes Unseld recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Wes Unseld is listed at 6 ft 7 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Wes Unseld is a man, referred to as he throughout the cited biography of the Baltimore Bullets player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Wes Unseld that is blue: Baltimore / Washington Bullets blue jersey."
+  ],
+  "kids": [
+   "no",
+   "Wes Unseld is drafted as the adult professional of the NBA 1968–1981 · Baltimore Bullets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Willis Reed": {
+  "flight": [
+   "no",
+   "Willis Reed, a center listed at 6 ft 9 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Willis Reed is a real person known for playing basketball; the roster entry is the New York Knicks figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Willis Reed is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Willis Reed's career (NBA 1964–1974 · New York Knicks) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Willis Reed produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Willis Reed has no cold or freezing power; calm under pressure is temperament, and the New York Knicks career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Willis Reed generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1964–1974)."
+  ],
+  "tech": [
+   "no",
+   "Willis Reed competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Willis Reed works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New York Knicks career."
+  ],
+  "teleport": [
+   "no",
+   "Willis Reed moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Willis Reed recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Willis Reed is listed at 6 ft 9 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Willis Reed is a man, referred to as he throughout the cited biography of the New York Knicks player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Willis Reed that is blue: New York Knicks blue-and-orange jersey."
+  ],
+  "kids": [
+   "no",
+   "Willis Reed is drafted as the adult professional of the NBA 1964–1974 · New York Knicks career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Wilt Chamberlain": {
+  "flight": [
+   "no",
+   "Wilt Chamberlain, a center listed at 7 ft 1 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Wilt Chamberlain is a real person known for playing basketball; the roster entry is the Philadelphia Warriors figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Wilt Chamberlain is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Wilt Chamberlain's career (NBA 1959–1973 · Philadelphia Warriors) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Wilt Chamberlain produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Wilt Chamberlain has no cold or freezing power; calm under pressure is temperament, and the Philadelphia Warriors career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Wilt Chamberlain generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 1959–1973)."
+  ],
+  "tech": [
+   "no",
+   "Wilt Chamberlain competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Wilt Chamberlain works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Philadelphia Warriors career."
+  ],
+  "teleport": [
+   "no",
+   "Wilt Chamberlain moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Wilt Chamberlain recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Wilt Chamberlain is listed at 7 ft 1 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Wilt Chamberlain is a man, referred to as he throughout the cited biography of the Philadelphia Warriors player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Wilt Chamberlain that is purple: Los Angeles Lakers purple-and-gold jersey (also Warriors, 76ers)."
+  ],
+  "kids": [
+   "no",
+   "Wilt Chamberlain is drafted as the adult professional of the NBA 1959–1973 · Philadelphia Warriors career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Yao Ming": {
+  "flight": [
+   "no",
+   "Yao Ming, a center listed at 7 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Yao Ming is a real person known for playing basketball; the roster entry is the Houston Rockets figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Yao Ming is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Yao Ming's career (NBA 2002–2011 · Houston Rockets) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Yao Ming produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Yao Ming has no cold or freezing power; calm under pressure is temperament, and the Houston Rockets career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Yao Ming generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2002–2011)."
+  ],
+  "tech": [
+   "no",
+   "Yao Ming competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Yao Ming works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the Houston Rockets career."
+  ],
+  "teleport": [
+   "no",
+   "Yao Ming moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Yao Ming recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Yao Ming is listed at 7 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Yao Ming is a man, referred to as he throughout the cited biography of the Houston Rockets player."
+  ],
+  "kids": [
+   "no",
+   "Yao Ming is drafted as the adult professional of the NBA 2002–2011 · Houston Rockets career, not as a child or a high-school player."
+  ]
+ },
+ "nba:Zion Williamson": {
+  "flight": [
+   "no",
+   "Zion Williamson, a power forward listed at 6 ft 6 in, is an ordinary human athlete who jumps and lands; playing basketball involves no flight, glide or piloted craft."
+  ],
+  "magic": [
+   "no",
+   "Zion Williamson is a real person known for playing basketball; the roster entry is the New Orleans Pelicans figure, who casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Reading the game well is basketball judgment, not telepathy or telekinesis; Zion Williamson is a real person with ordinary human senses."
+  ],
+  "aquatic": [
+   "no",
+   "Zion Williamson's career (NBA 2019– · New Orleans Pelicans) was spent on a basketball court; a real person breathes air and cannot control water."
+  ],
+  "fire": [
+   "no",
+   "Zion Williamson produces and controls no fire; a hot shooting night is a figure of speech, and the NBA career is real-world sport."
+  ],
+  "ice": [
+   "no",
+   "Zion Williamson has no cold or freezing power; calm under pressure is temperament, and the New Orleans Pelicans career is real-world sport."
+  ],
+  "electric": [
+   "no",
+   "Zion Williamson generates no electricity and uses no electrical weapon in a real-world basketball career (NBA 2019–)."
+  ],
+  "tech": [
+   "no",
+   "Zion Williamson competes with a ball, a uniform and shoes, not powered armor, robotics or advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Zion Williamson works in front of a full arena in a numbered uniform, with no invisibility, disguise or infiltration in the New Orleans Pelicans career."
+  ],
+  "teleport": [
+   "no",
+   "Zion Williamson moves on foot like any person; quick cuts and road trips are ordinary travel, not teleportation or portals."
+  ],
+  "healing": [
+   "no",
+   "Zion Williamson recovers from injuries at a normal human pace with medical care, and has no power to heal anyone else."
+  ],
+  "giants": [
+   "no",
+   "Zion Williamson is listed at 6 ft 6 in; the tallest NBA player on record is 7 ft 7 in, so nobody in the league reaches the roughly eight-foot giant line."
+  ],
+  "women": [
+   "no",
+   "Zion Williamson is a man, referred to as he throughout the cited biography of the New Orleans Pelicans player."
+  ],
+  "red": [
+   "no",
+   "Owner ruling 2026-12-23: NBA picks go by jersey color. For Zion Williamson that is blue: New Orleans Pelicans navy jersey."
+  ],
+  "kids": [
+   "no",
+   "Zion Williamson is drafted as the adult professional of the NBA 2019– · New Orleans Pelicans career, not as a child or a high-school player."
+  ]
+ },
  "starwars:Aayla Secura": {
   "flight": [
    "no",
