@@ -174,6 +174,22 @@ test('Seeing Red accepts Magneto and the active Kuurth form',()=>{
   }
 });
 
+test('Seeing Red rulings hold for bases, and forms that change color do not inherit them',()=>{
+  const v=fresh({});
+  const form=(pool,name,f)=>surged(get(pool,name),f,'red',v).allowed;
+  for(const [pool,name] of [['mcu','Juggernaut'],['mcu','Shang-Chi'],['mcu','Elektra'],['dc','Wonder Woman'],['toons','Gaston'],['pokemon','Magikarp']])
+    assert.equal(base(get(pool,name),'red',v).allowed,true,name);
+  for(const [pool,name] of [['mcu','Thor'],['nba','Michael Jordan'],['harrypotter','Harry Potter'],['muppets','Pepe the King Prawn'],['pokemon','Charizard']]){
+    const r=base(get(pool,name),'red',v);
+    assert.equal(r.allowed,false,name);
+    assert.ok(!r.source.startsWith('missing-'),name+' must show a ruling, not unverified');
+  }
+  assert.equal(form('mcu','Jean Grey','Dark Phoenix'),true);
+  assert.equal(form('mcu','Jean Grey','Phoenix Force Jean Grey'),false);
+  assert.equal(form('mcu','Juggernaut','Captain Universe'),false);
+  assert.equal(form('dc','Wonder Woman','Golden Eagle Armor Wonder Woman'),false);
+});
+
 test('Arcane Assembly accepts Death and Oromë and explains why the Void is ineligible',()=>{
   const death=get('dc','Death of the Endless');
   const orome=get('lotr','Oromë');

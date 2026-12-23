@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 880 |
+| Reviewed form decisions | 891 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -101,9 +101,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:The Flash (Barry Allen) → Future Flash (Barry Allen) | healing | mortal |
 | dc:The Flash (Wally West) → Doctor Manhattan-Powered Wally | teleport | mortal |
 | dc:The Flash (Wally West) → Mobius Chair Wally West | flight, teleport | — |
-| dc:Wonder Woman → Flashpoint Wonder Woman | flight | — |
-| dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight | — |
-| dc:Wonder Woman → Witching Hour Wonder Woman | magic, flight | — |
+| dc:Wonder Woman → Flashpoint Wonder Woman | red, flight | — |
+| dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight | red |
+| dc:Wonder Woman → Witching Hour Wonder Woman | red, magic, flight | — |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
 | games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |
@@ -135,7 +135,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Link → Ancient Hero's Aspect Link | kids | — |
 | games:Link → Fierce Deity Link | magic | kids |
 | games:Link → Wolf Link | — | tech, red |
-| games:Liu Kang → Fire God Liu Kang | fire | mortal |
+| games:Liu Kang → Fire God Liu Kang | fire | red, mortal |
 | games:Luigi → Ice Luigi | ice | — |
 | games:Luigi → Super Star Luigi | — | fire, red |
 | games:Mario → Cat Mario | — | red |
@@ -207,9 +207,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Blade → Varnae-Possessed Blade | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Captain America → Hydra Supreme (Steve Rogers) | tech | — |
 | mcu:Captain America → Worthy Captain America | electric, magic | — |
-| mcu:Captain Marvel → Binary (Carol Danvers) | flight | mortal |
+| mcu:Captain Marvel → Binary (Carol Danvers) | red, flight | mortal |
 | mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
-| mcu:Cyclops → Phoenix Five Cyclops | — | mortal |
+| mcu:Cyclops → Phoenix Five Cyclops | — | mortal, red |
 | mcu:Deadpool → Zenpool | healing | — |
 | mcu:Doctor Doom → Beyonder-Powered Doom | magic | mortal |
 | mcu:Doctor Doom → Doom 2099 | tech | — |
@@ -238,12 +238,12 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Iron Man → Model Prime Iron Man | tech | — |
 | mcu:Iron Man → Nanotech Mark L | tech | — |
 | mcu:Iron Man → Superior Iron Man | tech | — |
-| mcu:Jean Grey → Dark Phoenix | psychic, fire | — |
-| mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire | — |
+| mcu:Jean Grey → Dark Phoenix | red, psychic, fire | — |
+| mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire | red |
 | mcu:Jean Grey → White Phoenix of the Crown | psychic, flight | — |
-| mcu:Juggernaut → Captain Universe | — | mortal |
+| mcu:Juggernaut → Captain Universe | — | red, mortal |
 | mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants, red | — |
-| mcu:Juggernaut → Trion Juggernaut | magic | — |
+| mcu:Juggernaut → Trion Juggernaut | red, magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |
 | mcu:Loki → God of Stories Loki | magic, teleport | — |
@@ -283,7 +283,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:War Machine → Iron Patriot (Rhodey) | tech, flight | — |
 | mcu:Winter Soldier → Captain America (Bucky Barnes) | tech | — |
 | mcu:Winter Soldier → White Wolf (Bucky Barnes) | tech | — |
-| mcu:Wolverine → Hellverine (Logan) | fire | — |
+| mcu:Wolverine → Hellverine (Logan) | fire, red | — |
 | mcu:Wolverine → Old Man Logan | healing | — |
 | mcu:Wolverine → Phoenix Wolverine | healing, fire | — |
 | mcu:Wolverine → Weapon X Wolverine | healing | — |
