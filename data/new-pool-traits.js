@@ -58,7 +58,7 @@
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman",
@@ -92,6 +92,7 @@
  const sourceNotes=Object.freeze({
    'mortal:lotr:Troll Chieftain':{reason:'At the Black Gate in The Return of the King, the Mordor Troll Chieftain who duels Aragorn has strength and toughness beyond human limits.',url:'https://assets.warhammer-community.com/eng_17-r8unyf5oeb-ahddbuvldc.pdf#page=6',excluded:true},
    'mortal:mcu:Daredevil':{reason:'In the Daredevil series, Matt Murdock uses superhuman senses gained after his childhood accident to detect people and track their movements.',url:'https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a',excluded:true},
+   "red:mcu:Magneto":{"reason": "Magneto's classic costume, worn since The X-Men #1 (1963), is a red bodysuit and red helmet with a purple cape and belt; he returns to the red and purple armor in Resurrection of Magneto #4 (2024).", "url": "https://uncannyxmen.net/characters/magneto/costume-gallery"},
    "red:mcu:Vulcan":{"reason": "The adult Shi’ar portrayal uses a prominent red section in the red-and-black Vulcan costume.", "url": "https://uncannyxmen.net/characters/vulcan"},
    "red:mcu:Surtur":{"reason": "The fire giant’s body and horned silhouette are dominated by red and orange living flame.", "url": "https://marvel.fandom.com/wiki/Surtur_(Earth-616)"},
    "red:mcu:Gladiator (Marvel)":{"reason": "Kallark’s Imperial Guard uniform features an expansive red torso and red cape.", "url": "https://uncannyxmen.net/characters/gladiator"},

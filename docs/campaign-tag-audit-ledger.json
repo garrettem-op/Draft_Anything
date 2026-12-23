@@ -928,9 +928,9 @@
     "forms": 317,
     "abilityGranted": 1733,
     "abilityMissing": 15739,
-    "traitGranted": 862,
+    "traitGranted": 863,
     "traitRejected": 14,
-    "traitUnreviewed": 4948,
+    "traitUnreviewed": 4947,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -11458,7 +11458,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://uncannyxmen.net/characters/magneto/costume-gallery",
+            "reason": "Magneto's classic costume, worn since The X-Men #1 (1963), is a red bodysuit and red helmet with a purple cape and belt; he returns to the red and purple armor in Resurrection of Magneto #4 (2024)."
           },
           "kids": {
             "decision": "needs-individual-review"

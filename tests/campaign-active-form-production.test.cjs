@@ -153,6 +153,27 @@ test('Giant Problems accepts Apocalypse and the active Kuurth form',()=>{
   }
 });
 
+test('Seeing Red accepts Magneto and the active Kuurth form',()=>{
+  const magneto=get('mcu','Magneto');
+  const juggernaut=get('mcu','Juggernaut');
+  const form='Kuurth, Breaker of Stone';
+  const rule='red';
+  const stageOrder=run('[...CAMPAIGN_STAGES,...CAMPAIGN_EXTRA].findIndex(s=>s.rule===__r)',{__r:rule});
+  const v=fresh({stageOrder:[stageOrder],roster:{p0:juggernaut,p1:magneto},
+    surge:[{id:juggernaut.id,name:form}],validation:true,validationOpen:true});
+  const previous=ctx.S.campaign;
+  try{
+    ctx.S.campaign=v;
+    assert.equal(base(magneto,rule,v).allowed,true);
+    assert.equal(surged(juggernaut,form,rule,v).source,'campaign-variant-evidence');
+    assert.equal(inForm(juggernaut,form,rule,v,'cpu').allowed,true);
+    assert.deepEqual([...run('campaignInvalidSlots()')],[]);
+    assert.equal(run('renderCampaignRejected()'),'');
+  }finally{
+    ctx.S.campaign=previous;
+  }
+});
+
 test('Arcane Assembly accepts Death and Oromë and explains why the Void is ineligible',()=>{
   const death=get('dc','Death of the Endless');
   const orome=get('lotr','Oromë');

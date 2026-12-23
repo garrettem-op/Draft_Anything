@@ -140,7 +140,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15645 -> 15636 on 2026-12-20: the 10 editing hub ruling challenges (owner rulings) settled 9 needs-review tags as yes.
  // 15636 -> 15635 on 2026-12-21: editing hub owner ruling (set-mxxnx3qi) settled Odin electric as yes.
  // 15635 -> 15633 on 2026-12-22: owner ruling settled healing as yes for Doctor Strange and his Black Priest form.
- assert.equal(load().summary.needsReview,15633);
+ // 15633 -> 15631 on 2026-12-23: Magneto and the Kuurth form reviewed to yes for Seeing Red.
+ assert.equal(load().summary.needsReview,15631);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 879 |
+| Reviewed form decisions | 880 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -242,7 +242,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire | — |
 | mcu:Jean Grey → White Phoenix of the Crown | psychic, flight | — |
 | mcu:Juggernaut → Captain Universe | — | mortal |
-| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants | — |
+| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants, red | — |
 | mcu:Juggernaut → Trion Juggernaut | magic | — |
 | mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |

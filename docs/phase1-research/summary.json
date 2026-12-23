@@ -24,13 +24,13 @@
     "base": 1456,
     "forms": 317,
     "cells": 28368,
-    "yes": 3101,
+    "yes": 3103,
     "no": 9634,
-    "needsReview": 15633,
+    "needsReview": 15631,
     "existingSourceYes": 1478,
     "existingCarryoverYes": 255,
-    "existingTraitYes": 722,
-    "individualFormYes": 443,
+    "existingTraitYes": 723,
+    "individualFormYes": 444,
     "individualFormNo": 510,
     "explicitDisputeNo": 29,
     "formIdentityYes": 32,
@@ -54,9 +54,9 @@
       "mcu": {
         "characters": 184,
         "forms": 93,
-        "yes": 522,
+        "yes": 524,
         "no": 884,
-        "needsReview": 3026
+        "needsReview": 3024
       },
       "toons": {
         "characters": 152,
