@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 1736,
-    "abilityMissing": 15736,
-    "traitGranted": 920,
+    "abilityGranted": 1810,
+    "abilityMissing": 15662,
+    "traitGranted": 922,
     "traitRejected": 167,
-    "traitUnreviewed": 4737,
+    "traitUnreviewed": 4735,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -35857,11 +35857,11 @@
       "Batman": {
         "abilities": {
           "granted": [
+            "flight",
             "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -36007,7 +36007,9 @@
       "Green Lantern (Hal Jordan)": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36016,10 +36018,8 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36042,7 +36042,8 @@
       "Green Lantern (John Stewart)": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -36051,7 +36052,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -36077,15 +36077,15 @@
       "Aquaman": {
         "abilities": {
           "granted": [
+            "magic",
             "psychic",
-            "aquatic"
+            "aquatic",
+            "electric"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -36151,7 +36151,8 @@
           "granted": [
             "flight",
             "tech",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36161,7 +36162,6 @@
             "ice",
             "electric",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36260,7 +36260,9 @@
           "granted": [
             "flight",
             "magic",
-            "electric"
+            "electric",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "psychic",
@@ -36269,8 +36271,6 @@
             "ice",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36292,16 +36292,17 @@
       },
       "Green Arrow": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -36328,9 +36329,11 @@
       },
       "Black Canary": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "stealth"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -36338,7 +36341,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -36403,6 +36405,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "tech",
             "healing"
           ],
           "notGranted": [
@@ -36412,7 +36415,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "giants"
@@ -36509,7 +36511,9 @@
       "John Constantine": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -36520,8 +36524,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36617,18 +36619,18 @@
         "abilities": {
           "granted": [
             "flight",
-            "fire"
+            "psychic",
+            "fire",
+            "healing"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36727,17 +36729,17 @@
       "Big Barda": {
         "abilities": {
           "granted": [
+            "flight",
+            "tech",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "healing",
             "giants"
@@ -36792,7 +36794,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Booster_Gold",
+            "reason": "A human ex-football player whose abilities all come from stolen future technology, the same standard as other armored humans in the game."
           }
         }
       },
@@ -36800,7 +36804,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "electric",
+            "tech",
+            "teleport"
           ],
           "notGranted": [
             "magic",
@@ -36808,9 +36814,7 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -36874,7 +36878,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36885,7 +36890,6 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37102,6 +37106,7 @@
           "granted": [
             "flight",
             "aquatic",
+            "healing",
             "giants"
           ],
           "notGranted": [
@@ -37112,8 +37117,7 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -37293,6 +37297,7 @@
       "Batgirl (Barbara Gordon)": {
         "abilities": {
           "granted": [
+            "tech",
             "stealth"
           ],
           "notGranted": [
@@ -37303,7 +37308,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -37332,17 +37336,17 @@
       "Batwoman": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -37450,12 +37454,13 @@
       },
       "Harley Quinn": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "aquatic"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -37529,17 +37534,18 @@
       },
       "Alfred Pennyworth": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "psychic",
+            "tech",
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -37602,7 +37608,9 @@
       },
       "Commissioner James Gordon": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -37611,7 +37619,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -37638,7 +37645,11 @@
       },
       "Joker": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "electric",
+            "stealth",
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -37646,11 +37657,8 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37712,20 +37720,20 @@
       "Darkseid": {
         "abilities": {
           "granted": [
-            "teleport"
+            "psychic",
+            "teleport",
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -37747,10 +37755,12 @@
       "Doomsday": {
         "abilities": {
           "granted": [
-            "healing"
+            "flight",
+            "teleport",
+            "healing",
+            "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -37758,9 +37768,7 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "teleport",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -37782,19 +37790,19 @@
       "Brainiac": {
         "abilities": {
           "granted": [
-            "tech"
+            "psychic",
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37817,19 +37825,19 @@
       "General Zod": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "ice",
+            "healing"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37854,7 +37862,8 @@
           "granted": [
             "flight",
             "fire",
-            "ice"
+            "ice",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -37864,7 +37873,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37887,6 +37895,7 @@
       "Deathstroke": {
         "abilities": {
           "granted": [
+            "tech",
             "healing"
           ],
           "notGranted": [
@@ -37897,7 +37906,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "giants"
@@ -38026,7 +38034,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "tech"
           ],
           "notGranted": [
             "psychic",
@@ -38034,7 +38043,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38132,17 +38140,17 @@
       "Black Manta": {
         "abilities": {
           "granted": [
+            "flight",
             "aquatic",
-            "tech"
+            "electric",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "fire",
             "ice",
-            "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -38160,7 +38168,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Black_Manta",
+            "reason": "He has no innate superpowers: a human who relies on armor and combat skill, the same standard as other armored humans in the game."
           }
         }
       },
@@ -38201,10 +38211,11 @@
       },
       "Cheetah": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -38238,19 +38249,19 @@
       "Ares (DC)": {
         "abilities": {
           "granted": [
-            "teleport"
+            "magic",
+            "psychic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -38274,17 +38285,17 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
+            "fire",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -38310,11 +38321,11 @@
       "Giganta": {
         "abilities": {
           "granted": [
+            "magic",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -38526,7 +38537,9 @@
       },
       "Bane": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -38538,7 +38551,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -38773,7 +38785,9 @@
       },
       "Deadshot": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -38782,7 +38796,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38923,19 +38936,19 @@
       "Jon Kent": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "ice",
+            "electric",
+            "healing"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
-            "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -39031,18 +39044,18 @@
         "abilities": {
           "granted": [
             "magic",
-            "fire"
+            "psychic",
+            "fire",
+            "ice",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
-            "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -39104,7 +39117,9 @@
           "granted": [
             "flight",
             "psychic",
-            "teleport"
+            "teleport",
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -39113,9 +39128,7 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -39208,13 +39221,13 @@
         "abilities": {
           "granted": [
             "flight",
+            "psychic",
             "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -39278,11 +39291,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -39423,7 +39436,8 @@
       "Black Lightning": {
         "abilities": {
           "granted": [
-            "electric"
+            "electric",
+            "tech"
           ],
           "notGranted": [
             "flight",
@@ -39432,7 +39446,6 @@
             "aquatic",
             "fire",
             "ice",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -39565,7 +39578,8 @@
       "Gorilla Grodd": {
         "abilities": {
           "granted": [
-            "psychic"
+            "psychic",
+            "tech"
           ],
           "notGranted": [
             "flight",
@@ -39574,7 +39588,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",

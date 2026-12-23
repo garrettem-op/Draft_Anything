@@ -7934,9 +7934,934 @@ const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
     {"tag": "teleport", "tags": ["magical-teleport"], "kind": "magical-teleport", "feat": "In Warcraft III: Reign of Chaos, Human chapter 5 'March of the Scourge', Arthas can use a Scroll of Town Portal to teleport himself and nearby troops to a friendly town hall.", "source": "https://classic.battle.net/war3/basics/townportalscrolls.shtml", "continuity": "Warcraft III: Reign of Chaos (2002)", "verification": "owner-ruling", "ruling": "Owner ruling (GMAN, ruling challenge approved in the editing hub, set-mxvhh821, 2026-12-20).", "audit": "2026-12-20-hub"},
   ],
 };
+/* Hourly campaign check, DC, first 52 characters and their 18 forms (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_DC_1 = {
+  "dc:Alfred Pennyworth": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "Revived by Brandon Crawford as the Outsider, he gained superhuman powers including telekinesis and turned them on Batman and Robin.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "Only while he was the Outsider",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He single-handedly builds, programs and maintains much of Batman's most advanced technology, the Batcomputer included.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "A former British intelligence officer who worked undercover in occupied France, he still uses acting, disguise and voice mimicry in the field.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Anti-Monitor": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "When his body is destroyed he regenerates in the Sixth Dimension, as shown in Justice League vol. 4 #19-22.",
+      "source": "https://en.wikipedia.org/wiki/Anti-Monitor",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized",
+        "size-change"
+      ],
+      "kind": "giant-sized",
+      "feat": "His size changes drastically by story and is ranked just slightly larger than Galactus, far above the eight-foot line.",
+      "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Aquaman": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He wields the enchanted Tridents of Neptune and Poseidon, and his divine empowerment includes limited magical powers.",
+      "source": "https://en.wikipedia.org/wiki/Aquaman",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control",
+        "electric-weapon"
+      ],
+      "kind": "electric-control",
+      "feat": "The Trident of Poseidon lets him summon thunder and lightning, and as an Avatar of the Blue he generates bolts of lightning.",
+      "source": "https://en.wikipedia.org/wiki/Aquaman",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Ares (DC)": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic",
+        "spellcaster"
+      ],
+      "kind": "innate-magic",
+      "feat": "An Olympian god with dark magic, including necromancy and an undead army once he becomes God of the Dead.",
+      "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "He commands any weapon or armor by telekinesis and manipulates mortals toward war.",
+      "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Violence itself restores him: acts of war and bloodshed heal the wounds he has taken.",
+      "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Atrocitus": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets",
+        "inventor"
+      ],
+      "kind": "gadgets",
+      "feat": "He built an improvised cosmic divining rod from stolen gun parts, and fights with a rechargeable power ring.",
+      "source": "https://en.wikipedia.org/wiki/Atrocitus",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Bane": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Venom raises him to superhuman levels and gives him accelerated healing on top of its strength.",
+      "source": "https://en.wikipedia.org/wiki/Bane_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "While dosed with Venom",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Batgirl (Barbara Gordon)": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets",
+        "inventor"
+      ],
+      "kind": "gadgets",
+      "feat": "A master hacker who as Oracle runs a private information network, and a gadget user whose cowl carries infrared vision.",
+      "source": "https://en.wikipedia.org/wiki/Barbara_Gordon",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Batman": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies his own aircraft, from the Batgyro in Detective Comics #31 (1939) to the later Batplane and Batwing.",
+      "source": "https://en.wikipedia.org/wiki/Batplane",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Batwoman": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "Her cape of composite nanotube material has a gliding function as well as weighted, sharpened edges.",
+      "source": "https://en.wikipedia.org/wiki/Kate_Kane",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "The DEO built tasers into her gauntlets and gloves as permanent upgrades to the suit.",
+      "source": "https://en.wikipedia.org/wiki/Kate_Kane",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Her suit carries encrypted radio, GPS and biotelemetry, thermal imaging in the cowl and hard-light projectors in the gauntlets.",
+      "source": "https://en.wikipedia.org/wiki/Kate_Kane",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Beast Boy": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His healing factor closes bullet wounds, burns and broken bones in seconds.",
+      "source": "https://en.wikipedia.org/wiki/Beast_Boy",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Big Barda": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "The Mega-Rod she carries enables her to fly as well as to fire energy.",
+      "source": "https://en.wikipedia.org/wiki/Big_Barda",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets",
+        "powered-armor"
+      ],
+      "kind": "gadgets",
+      "feat": "She fights in Apokoliptian battle armor with the Mega-Rod, a device that fires energy and alters gravity.",
+      "source": "https://en.wikipedia.org/wiki/Big_Barda",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Bizarro": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Green kryptonite heals and strengthens his body, much as yellow sunlight does for Superman.",
+      "source": "https://en.wikipedia.org/wiki/Bizarro",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Black Adam": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport",
+        "magical-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "The Power of Aten gives him a limited gift of teleportation, taking him to and from the Rock of Eternity with a thought.",
+      "source": "https://en.wikipedia.org/wiki/Black_Adam",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "In 52 #23 he saves the dying, paralyzed Amon by bestowing part of his own power on him.",
+      "source": "https://en.wikipedia.org/wiki/Black_Adam",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Black Canary": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "She can glide and propel herself across long distances by screaming downward with the Canary Cry.",
+      "source": "https://en.wikipedia.org/wiki/Black_Canary",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The original Black Canary posed as a criminal to infiltrate gangs, and the second is skilled in covert operations.",
+      "source": "https://en.wikipedia.org/wiki/Black_Canary",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Black Lightning": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He began with a technologically advanced power belt that generated his force field and electrical bolts.",
+      "source": "https://en.wikipedia.org/wiki/Black_Lightning",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Black Manta": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He is a trained helicopter pilot as well as a submarine captain.",
+      "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "His gauntlets give an electric shock strong enough to stun an Atlantean, and he has used a taser on Mera.",
+      "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The armor works as camouflage in dark water, letting him close on Atlantean targets unseen.",
+      "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Blue Beetle (Jaime Reyes)": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "He ends his fight with Blur by shocking the speedster into unconsciousness.",
+      "source": "https://dc.fandom.com/wiki/Jaime_Reyes_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport",
+        "dimensional-transport"
+      ],
+      "kind": "self-teleport",
+      "feat": "The scarab teleports him away after Brother Eye falls and later uses a dimensional mode of transport to bring him home.",
+      "source": "https://en.wikipedia.org/wiki/Blue_Beetle_(Jaime_Reyes)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Brainiac": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "telekinesis",
+        "mind-control"
+      ],
+      "kind": "telepathy",
+      "feat": "He has telepathy and telekinesis, and in Superman: Doomed he takes hold of eight billion minds.",
+      "source": "https://en.wikipedia.org/wiki/Brainiac_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His body regenerates from severe damage, shown in Superman #93.",
+      "source": "https://en.wikipedia.org/wiki/Brainiac_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Captain Atom": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration",
+        "heals-others"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His skin recovers at an accelerated rate, and in Jenny Sparks (2024) he uses his powers to heal people's diseases.",
+      "source": "https://dc.fandom.com/wiki/Nathaniel_Adam_(New_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Cheetah": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her powers are mystical, granted by the plant god Urzkartaga through the Cheetah spirit.",
+      "source": "https://en.wikipedia.org/wiki/Cheetah_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Circe": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Mind control is one of her magical powers, used to bend other people to her will.",
+      "source": "https://en.wikipedia.org/wiki/Circe_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She throws purple fire from her hands as one of her attack spells.",
+      "source": "https://en.wikipedia.org/wiki/Circe_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She lived among Wonder Woman's friends in disguise as the lawyer Donna Milton.",
+      "source": "https://en.wikipedia.org/wiki/Circe_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Commissioner James Gordon": [
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "After Bruce Wayne's apparent death he becomes Batman in a mecha-style armored suit.",
+      "source": "https://en.wikipedia.org/wiki/James_Gordon_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "During his time as Batman",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Cyborg": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His technological parts rebuild themselves after destruction, and his damaged flesh regenerates around them.",
+      "source": "https://dc.fandom.com/wiki/Victor_Stone_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Darkseid": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "telekinesis"
+      ],
+      "kind": "telepathy",
+      "feat": "He telepathically invades John Constantine's mind from another dimension, and also has telekinesis.",
+      "source": "https://dc.fandom.com/wiki/Uxas_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "He regenerates his eyes after Wonder Woman and Aquaman impale both of them.",
+      "source": "https://dc.fandom.com/wiki/Uxas_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized",
+        "size-change"
+      ],
+      "kind": "giant-sized",
+      "feat": "Listed at 8 ft 9 in and 1,815 lb, and able to adjust his size at will.",
+      "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Deadshot": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He fights in a battlesuit with wrist-mounted guns and a high-tech targeting sight over his right eye.",
+      "source": "https://en.wikipedia.org/wiki/Deadshot",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Deathstroke": [
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor",
+        "gadgets"
+      ],
+      "kind": "powered-armor",
+      "feat": "The Ikon Suit's gravity sheath hardens where it is struck and stores kinetic energy, and his staff fires bolts of energy.",
+      "source": "https://dc.fandom.com/wiki/Slade_Wilson_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Doctor Manhattan": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "He moves objects without touching them, a telekinesis the source names outright.",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Manhattan",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Doomsday": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He spontaneously develops the power of flight during his fight with Steel.",
+      "source": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "Gained by adaptation in that story",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport",
+        "dimensional-transport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He warps from place to place in the Phantom Zone and later teleports between it and Earth at will.",
+      "source": "https://dc.fandom.com/wiki/Doomsday_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A later version stands 8 ft 10 in and weighs over 900 lb, up from about 7 ft in his debut.",
+      "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Dream of the Endless": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He traps Alex Burgess's mind in a nightmare of eternal waking and floods Richard Madoc's mind with too many ideas.",
+      "source": "https://en.wikipedia.org/wiki/List_of_The_Sandman_characters",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Etrigan": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Jason Blood, the man he shares a body with, has limited telepathy and precognition.",
+      "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "Through his human host Jason Blood",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He has cryokinesis as well as pyrokinesis, letting him manipulate both ice and fire.",
+      "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His healing factor can handle an incredible amount of damage.",
+      "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Firestorm": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Jason Rusch, as Firestorm, reaches John Stewart telepathically and sifts through his mind.",
+      "source": "https://en.wikipedia.org/wiki/Firestorm_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "The Firestorm Matrix lets its users regenerate lost or damaged tissue.",
+      "source": "https://en.wikipedia.org/wiki/Firestorm_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:General Zod": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He has freeze breath along with the rest of the Kryptonian powers.",
+      "source": "https://en.wikipedia.org/wiki/General_Zod",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "A yellow sun gives him accelerated healing on top of invulnerability.",
+      "source": "https://en.wikipedia.org/wiki/General_Zod",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Giganta": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Her growth is described as magical in nature, since Black Alice can copy it.",
+      "source": "https://en.wikipedia.org/wiki/Giganta",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Gorilla Grodd": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A scientific genius who mastered Gorilla City's advanced technology and builds his own inventions.",
+      "source": "https://en.wikipedia.org/wiki/Gorilla_Grodd",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Green Arrow": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He owned and flew his own airplane, the Arrowplane, and still knows how to fly several kinds of planes.",
+      "source": "https://dc.fandom.com/wiki/Oliver_Queen_(New_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He uses high-tech equipment and specialty arrows, from explosive tips and flash grenades to tear gas and kryptonite.",
+      "source": "https://en.wikipedia.org/wiki/Green_Arrow",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Green Lantern (Hal Jordan)": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He wields the Guardians' rechargeable power ring, which the game already counts as technology for Kilowog.",
+      "source": "https://en.wikipedia.org/wiki/Hal_Jordan",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others",
+        "self-regeneration"
+      ],
+      "kind": "heals-others",
+      "feat": "He heals the paralyzed John Stewart so he can walk again, and his ring gives limited cellular regeneration.",
+      "source": "https://dc.fandom.com/wiki/Hal_Jordan_(New_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Green Lantern (John Stewart)": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He wields the Guardians' rechargeable power ring, which the game already counts as technology for Kilowog.",
+      "source": "https://en.wikipedia.org/wiki/John_Stewart_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Harley Quinn": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "In Harley Quinn vol. 1 #30 she gains the ability to breathe underwater.",
+      "source": "https://en.wikipedia.org/wiki/Harley_Quinn",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Hawkman": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "As the Thanagarian officer Katar Hol he carries alien technology that his human incarnation lacked.",
+      "source": "https://en.wikipedia.org/wiki/Hawkman",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "The Katar Hol version",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:John Constantine": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "magical-teleport",
+        "self-teleport"
+      ],
+      "kind": "magical-teleport",
+      "feat": "He magically teleports away from trouble in his New 52 appearances.",
+      "source": "https://en.wikipedia.org/wiki/John_Constantine",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "The demon blood in his veins gives him some power to heal his injuries.",
+      "source": "https://en.wikipedia.org/wiki/John_Constantine",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Joker": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "His lethal joy buzzer conducts a million volts of electricity into anyone who shakes his hand.",
+      "source": "https://en.wikipedia.org/wiki/Joker_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He works in disguise, from the Red Hood helmet of his origin to a false identity in later Batman stories.",
+      "source": "https://en.wikipedia.org/wiki/Joker_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Exposure to dionesium lets him regenerate from mortal injuries in Batman: Endgame.",
+      "source": "https://en.wikipedia.org/wiki/Joker_(character)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "limitation": "Through dionesium in that story",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:Jon Kent": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "His super-breath projects freezing blasts that make large amounts of ice, first shown in Superman vol. 4 #10.",
+      "source": "https://dc.fandom.com/wiki/Jonathan_Samuel_Kent_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He releases stored solar energy as electricity, firing blasts from his hands and lightning from his whole body.",
+      "source": "https://dc.fandom.com/wiki/Jonathan_Samuel_Kent_(Prime_Earth)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Accelerated healing is one of the Kryptonian powers he inherits from his father.",
+      "source": "https://en.wikipedia.org/wiki/Jon_Kent_(DC_Comics)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -9051,109 +9976,109 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   }),
   dc: Object.freeze({
     "Superman": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
-    "Batman": ["tech", "gadgets", "inventor", "stealth", "infiltration"],
+    "Batman": ["flight", "pilot", "tech", "gadgets", "inventor", "stealth", "infiltration"],
     "Wonder Woman": ["flight", "natural-flight", "magic", "magic-item"],
     "The Flash (Barry Allen)": ["healing", "self-regeneration"],
     "The Flash (Wally West)": ["healing", "self-regeneration"],
-    "Green Lantern (Hal Jordan)": ["flight", "powered-flight"],
-    "Green Lantern (John Stewart)": ["flight", "powered-flight"],
-    "Aquaman": ["psychic", "telepathy", "aquatic", "water-breathing", "swimmer"],
+    "Green Lantern (Hal Jordan)": ["flight", "powered-flight", "tech", "gadgets", "healing", "self-regeneration", "heals-others"],
+    "Green Lantern (John Stewart)": ["flight", "powered-flight", "tech", "gadgets"],
+    "Aquaman": ["magic", "magic-item", "psychic", "telepathy", "aquatic", "water-breathing", "swimmer", "electric", "electric-control", "electric-weapon"],
     "Mera": ["aquatic", "water-breathing", "water-control"],
-    "Cyborg": ["flight", "powered-flight", "tech", "cyborg", "teleport", "portals"],
+    "Cyborg": ["flight", "powered-flight", "tech", "cyborg", "teleport", "portals", "healing", "self-regeneration"],
     "Martian Manhunter": ["flight", "natural-flight", "psychic", "telepathy", "stealth", "invisibility", "healing", "self-regeneration"],
     "Shazam": ["flight", "natural-flight", "magic", "spellcaster", "electric", "electric-control"],
-    "Black Adam": ["flight", "natural-flight", "magic", "spellcaster", "electric", "electric-control"],
-    "Green Arrow": [],
-    "Black Canary": [],
+    "Black Adam": ["flight", "natural-flight", "magic", "spellcaster", "electric", "electric-control", "teleport", "self-teleport", "magical-teleport", "healing", "heals-others"],
+    "Green Arrow": ["flight", "pilot", "tech", "gadgets"],
+    "Black Canary": ["flight", "glide", "stealth", "infiltration"],
     "Hawkgirl": ["flight", "powered-flight", "healing", "self-regeneration"],
-    "Hawkman": ["flight", "powered-flight", "healing", "self-regeneration"],
+    "Hawkman": ["flight", "powered-flight", "tech", "gadgets", "healing", "self-regeneration"],
     "Zatanna": ["magic", "spellcaster", "teleport", "self-teleport"],
     "Doctor Fate": ["flight", "powered-flight", "magic", "spellcaster", "magic-item", "teleport", "self-teleport"],
-    "John Constantine": ["magic", "spellcaster"],
+    "John Constantine": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport", "healing", "self-regeneration"],
     "Swamp Thing": ["teleport", "self-teleport", "healing", "self-regeneration"],
     "The Atom (Ray Palmer)": ["tech", "gadgets", "inventor"],
-    "Firestorm": ["flight", "natural-flight", "fire", "fire-control"],
+    "Firestorm": ["flight", "natural-flight", "psychic", "telepathy", "fire", "fire-control", "healing", "self-regeneration"],
     "Plastic Man": ["stealth", "infiltration"],
     "Mister Miracle": ["flight", "powered-flight", "tech", "gadgets", "teleport", "portals"],
-    "Big Barda": ["teleport", "portals"],
+    "Big Barda": ["flight", "powered-flight", "tech", "powered-armor", "gadgets", "teleport", "portals"],
     "Booster Gold": ["flight", "powered-flight", "tech", "powered-armor"],
-    "Blue Beetle (Jaime Reyes)": ["flight", "powered-flight", "tech", "powered-armor"],
+    "Blue Beetle (Jaime Reyes)": ["flight", "powered-flight", "electric", "electric-weapon", "tech", "powered-armor", "teleport", "self-teleport", "dimensional-transport"],
     "Red Tornado": ["flight", "natural-flight", "tech", "robot-or-ai"],
-    "Captain Atom": ["flight", "natural-flight", "tech", "powered-armor"],
+    "Captain Atom": ["flight", "natural-flight", "tech", "powered-armor", "healing", "self-regeneration", "heals-others"],
     "Vixen": [],
     "Supergirl (Kara Zor-El)": ["flight", "natural-flight", "ice", "ice-control"],
     "Power Girl": ["flight", "natural-flight"],
     "Starfire": ["flight", "natural-flight"],
     "Raven": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport", "healing", "heals-others"],
-    "Beast Boy": ["flight", "natural-flight", "aquatic", "water-breathing", "swimmer", "giants", "size-change"],
+    "Beast Boy": ["flight", "natural-flight", "aquatic", "water-breathing", "swimmer", "healing", "self-regeneration", "giants", "size-change"],
     "Nightwing": ["stealth", "infiltration"],
     "Robin (Damian Wayne)": [],
     "Red Robin (Tim Drake)": [],
     "Red Hood": ["stealth", "infiltration"],
-    "Batgirl (Barbara Gordon)": ["stealth", "infiltration"],
-    "Batwoman": ["stealth", "infiltration"],
+    "Batgirl (Barbara Gordon)": ["tech", "gadgets", "inventor", "stealth", "infiltration"],
+    "Batwoman": ["flight", "glide", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Cassandra Cain": ["stealth", "infiltration"],
     "Catwoman": ["stealth", "infiltration"],
-    "Harley Quinn": [],
+    "Harley Quinn": ["aquatic", "water-breathing"],
     "Huntress": ["stealth", "infiltration"],
-    "Alfred Pennyworth": [],
+    "Alfred Pennyworth": ["psychic", "telekinesis", "tech", "inventor", "stealth", "infiltration"],
     "Lucius Fox": ["tech", "inventor"],
-    "Commissioner James Gordon": [],
-    "Joker": [],
+    "Commissioner James Gordon": ["tech", "powered-armor"],
+    "Joker": ["electric", "electric-weapon", "stealth", "infiltration", "healing", "self-regeneration"],
     "Lex Luthor": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
-    "Darkseid": ["teleport", "portals"],
-    "Doomsday": ["healing", "self-regeneration"],
-    "Brainiac": ["tech", "robot-or-ai"],
-    "General Zod": ["flight", "natural-flight"],
-    "Bizarro": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control"],
-    "Deathstroke": ["healing", "self-regeneration"],
+    "Darkseid": ["psychic", "telepathy", "telekinesis", "teleport", "portals", "healing", "self-regeneration", "giants", "giant-sized", "size-change"],
+    "Doomsday": ["flight", "natural-flight", "teleport", "self-teleport", "dimensional-transport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Brainiac": ["psychic", "telepathy", "telekinesis", "mind-control", "tech", "robot-or-ai", "healing", "self-regeneration"],
+    "General Zod": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
+    "Bizarro": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "healing", "self-regeneration"],
+    "Deathstroke": ["tech", "powered-armor", "gadgets", "healing", "self-regeneration"],
     "Reverse-Flash (Eobard Thawne)": [],
     "Zoom (Hunter Zolomon)": [],
     "Sinestro": ["flight", "powered-flight"],
-    "Atrocitus": ["flight", "powered-flight", "magic", "spellcaster"],
+    "Atrocitus": ["flight", "powered-flight", "magic", "spellcaster", "tech", "gadgets", "inventor"],
     "Larfleeze": ["flight", "powered-flight"],
     "Saint Walker": ["flight", "powered-flight", "healing", "heals-others"],
-    "Black Manta": ["aquatic", "swimmer", "tech", "powered-armor"],
+    "Black Manta": ["flight", "pilot", "aquatic", "swimmer", "electric", "electric-weapon", "tech", "powered-armor", "stealth", "infiltration"],
     "Ocean Master": ["aquatic", "water-breathing"],
-    "Cheetah": [],
-    "Ares (DC)": ["teleport", "self-teleport"],
-    "Circe": ["magic", "spellcaster", "teleport", "self-teleport", "portals", "teleports-others"],
-    "Giganta": ["giants", "size-change"],
+    "Cheetah": ["magic", "innate-magic"],
+    "Ares (DC)": ["magic", "spellcaster", "innate-magic", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Circe": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport", "portals", "teleports-others"],
+    "Giganta": ["magic", "innate-magic", "giants", "size-change"],
     "Solomon Grundy": ["healing", "self-regeneration"],
     "Poison Ivy": [],
     "Mr. Freeze": ["ice", "ice-weapon", "tech", "powered-armor"],
     "Riddler": [],
     "Penguin": [],
-    "Bane": [],
+    "Bane": ["healing", "self-regeneration"],
     "Ra's al Ghul": [],
     "Talia al Ghul": ["stealth", "infiltration"],
     "Scarecrow": [],
     "Clayface": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Killer Croc": ["aquatic", "swimmer", "healing", "self-regeneration"],
     "Two-Face": [],
-    "Deadshot": [],
+    "Deadshot": ["tech", "gadgets"],
     "Peacemaker": [],
     "Amanda Waller": [],
     "Superboy (Conner Kent)": ["flight", "natural-flight", "psychic", "telekinesis", "ice", "ice-control"],
-    "Jon Kent": ["flight", "natural-flight"],
+    "Jon Kent": ["flight", "natural-flight", "ice", "ice-control", "electric", "electric-control", "healing", "self-regeneration"],
     "Krypto": ["flight", "natural-flight"],
     "Lobo": ["healing", "self-regeneration"],
-    "Etrigan": ["magic", "spellcaster", "fire", "fire-control"],
+    "Etrigan": ["magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "ice", "ice-control", "healing", "self-regeneration"],
     "Trigon": ["magic", "spellcaster", "teleport", "portals", "teleports-others", "dimensional-transport"],
-    "Anti-Monitor": ["flight", "natural-flight", "psychic", "mind-control", "teleport", "teleports-others", "dimensional-transport"],
+    "Anti-Monitor": ["flight", "natural-flight", "psychic", "mind-control", "teleport", "teleports-others", "dimensional-transport", "healing", "self-regeneration", "giants", "giant-sized", "size-change"],
     "The Spectre": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Mister Mxyzptlk": ["magic", "spellcaster", "psychic", "mind-control", "teleport", "self-teleport"],
-    "Doctor Manhattan": ["flight", "natural-flight", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
+    "Doctor Manhattan": ["flight", "natural-flight", "psychic", "telekinesis", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration", "giants", "size-change"],
     "Lucifer Morningstar": ["magic", "spellcaster", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport"],
-    "Dream of the Endless": ["magic", "magic-item", "teleport", "self-teleport"],
+    "Dream of the Endless": ["magic", "magic-item", "psychic", "mind-control", "teleport", "self-teleport"],
     "Death of the Endless": ["magic", "innate-magic"],
     "Perpetua": ["teleport", "self-teleport", "teleports-others", "dimensional-transport"],
     "Static": ["flight", "powered-flight", "electric", "electric-control"],
-    "Black Lightning": ["electric", "electric-control"],
+    "Black Lightning": ["electric", "electric-control", "tech", "gadgets"],
     "King Shark": ["aquatic", "water-breathing", "healing", "self-regeneration"],
     "Killer Frost": ["ice", "ice-control"],
     "Captain Cold": ["ice", "ice-weapon", "tech", "gadgets"],
-    "Gorilla Grodd": ["psychic", "telepathy", "mind-control"],
+    "Gorilla Grodd": ["psychic", "telepathy", "mind-control", "tech", "inventor"],
     "Kilowog": ["flight", "natural-flight", "psychic", "telepathy", "tech", "gadgets", "giants", "giant-sized"],
   }),
   lotr: Object.freeze({
@@ -9589,7 +10514,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
-  'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
+  'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',

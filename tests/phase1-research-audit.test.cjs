@@ -145,7 +145,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15631 -> 15516 the same day: Seeing Red review of the picks whose recorded main color is red.
  // 15516 -> 15410 the same day: owner ruling settles red for all NBA picks by jersey color.
  // 15410 -> 15407 the same day: Mind Games rulings for Anti-Monitor, Lucifer Morningstar and Mister Mxyzptlk.
- assert.equal(load().summary.needsReview,15407);
+ // 15407 -> 14549 on 2026-12-24: hourly campaign check, DC, first 52 characters and their 18 forms.
+ assert.equal(load().summary.needsReview,14549);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

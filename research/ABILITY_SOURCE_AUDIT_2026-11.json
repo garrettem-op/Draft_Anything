@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "7fad005b1d5f79b4dbcbe521edc9d55888dcd3023c85ea805278cdb766a0a11d",
- "grants": 1736,
+ "indexDigest": "1e666ae0e997df30dd77401bcf46f972b67e907ccc3861193892681238e12267",
+ "grants": 1810,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1307,
-  "needs-review": 125,
+  "credible": 1318,
+  "needs-review": 188,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1002,
+  "automated": 1076,
   "none": 255
  },
  "byPool": {
@@ -77,8 +77,8 @@
   "dc": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 72,
-   "needs-review": 70,
+   "credible": 83,
+   "needs-review": 133,
    "investigate": 0,
    "unsourced": 0
   },
@@ -127,8 +127,8 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 208,
-   "needs-review": 38,
+   "credible": 209,
+   "needs-review": 44,
    "investigate": 0,
    "unsourced": 73
   },
@@ -136,22 +136,22 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 171,
-   "needs-review": 8,
+   "needs-review": 12,
    "investigate": 0,
    "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 118,
-   "needs-review": 6,
+   "credible": 119,
+   "needs-review": 14,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 29,
+   "credible": 30,
    "needs-review": 7,
    "investigate": 0,
    "unsourced": 38
@@ -160,15 +160,15 @@
    "owner-ruling": 1,
    "corroborated": 3,
    "credible": 98,
-   "needs-review": 4,
+   "needs-review": 5,
    "investigate": 0,
    "unsourced": 15
   },
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 76,
-   "needs-review": 5,
+   "credible": 77,
+   "needs-review": 7,
    "investigate": 0,
    "unsourced": 9
   },
@@ -176,15 +176,15 @@
    "owner-ruling": 2,
    "corroborated": 0,
    "credible": 86,
-   "needs-review": 3,
+   "needs-review": 9,
    "investigate": 0,
    "unsourced": 17
   },
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 104,
-   "needs-review": 16,
+   "credible": 105,
+   "needs-review": 29,
    "investigate": 0,
    "unsourced": 32
   },
@@ -192,23 +192,23 @@
    "owner-ruling": 8,
    "corroborated": 0,
    "credible": 133,
-   "needs-review": 5,
+   "needs-review": 10,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 125,
-   "needs-review": 9,
+   "credible": 126,
+   "needs-review": 12,
    "investigate": 0,
    "unsourced": 13
   },
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 93,
-   "needs-review": 22,
+   "credible": 98,
+   "needs-review": 34,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 66,
-   "needs-review": 2,
+   "needs-review": 5,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,15 +224,15 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1021,
-  "needs-review": 107,
+  "credible": 1032,
+  "needs-review": 170,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 314,
-  "community\t*.fandom.com": 721,
+  "community\ten.wikipedia.org": 371,
+  "community\t*.fandom.com": 735,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 11,
   "community\tvimeo.com": 1,
@@ -282,6 +282,7 @@
   "community\tkhwiki.com": 1,
   "game-data\tbulbapedia.bulbagarden.net": 2,
   "community\tstarwars.archivum.wiki": 1,
+  "community\tranker.com": 3,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
   "community\tmartijn.coppoolse.com": 1,
@@ -16939,6 +16940,19 @@
    "id": "dc:Batman",
    "pool": "dc",
    "character": "Batman",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Batplane"
+  },
+  {
+   "id": "dc:Batman",
+   "pool": "dc",
+   "character": "Batman",
    "tag": "tech",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -17034,6 +17048,34 @@
    "gateNote": "The ring must be recharged at a power battery"
   },
   {
+   "id": "dc:Green Lantern (Hal Jordan)",
+   "pool": "dc",
+   "character": "Green Lantern (Hal Jordan)",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hal_Jordan"
+  },
+  {
+   "id": "dc:Green Lantern (Hal Jordan)",
+   "pool": "dc",
+   "character": "Green Lantern (Hal Jordan)",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Hal_Jordan_(New_Earth)"
+  },
+  {
    "id": "dc:Green Lantern (John Stewart)",
    "pool": "dc",
    "character": "Green Lantern (John Stewart)",
@@ -17048,6 +17090,34 @@
    "source": "https://en.wikipedia.org/wiki/John_Stewart_(character)",
    "gate": "candidate",
    "gateNote": "The ring must be recharged at a power battery"
+  },
+  {
+   "id": "dc:Green Lantern (John Stewart)",
+   "pool": "dc",
+   "character": "Green Lantern (John Stewart)",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Stewart_(character)"
+  },
+  {
+   "id": "dc:Aquaman",
+   "pool": "dc",
+   "character": "Aquaman",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aquaman"
   },
   {
    "id": "dc:Aquaman",
@@ -17068,6 +17138,20 @@
    "pool": "dc",
    "character": "Aquaman",
    "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aquaman"
+  },
+  {
+   "id": "dc:Aquaman",
+   "pool": "dc",
+   "character": "Aquaman",
+   "tag": "electric",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
@@ -17130,6 +17214,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Cyborg_(DC_Comics)"
+  },
+  {
+   "id": "dc:Cyborg",
+   "pool": "dc",
+   "character": "Cyborg",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Victor_Stone_(Prime_Earth)"
   },
   {
    "id": "dc:Martian Manhunter",
@@ -17275,6 +17373,89 @@
    "source": "https://en.wikipedia.org/wiki/Black_Adam"
   },
   {
+   "id": "dc:Black Adam",
+   "pool": "dc",
+   "character": "Black Adam",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Adam"
+  },
+  {
+   "id": "dc:Black Adam",
+   "pool": "dc",
+   "character": "Black Adam",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Adam"
+  },
+  {
+   "id": "dc:Green Arrow",
+   "pool": "dc",
+   "character": "Green Arrow",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Oliver_Queen_(New_Earth)"
+  },
+  {
+   "id": "dc:Green Arrow",
+   "pool": "dc",
+   "character": "Green Arrow",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Green_Arrow"
+  },
+  {
+   "id": "dc:Black Canary",
+   "pool": "dc",
+   "character": "Black Canary",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Canary"
+  },
+  {
+   "id": "dc:Black Canary",
+   "pool": "dc",
+   "character": "Black Canary",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Canary"
+  },
+  {
    "id": "dc:Hawkgirl",
    "pool": "dc",
    "character": "Hawkgirl",
@@ -17309,6 +17490,20 @@
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hawkman"
+  },
+  {
+   "id": "dc:Hawkman",
+   "pool": "dc",
+   "character": "Hawkman",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -17412,6 +17607,34 @@
    "source": "https://en.wikipedia.org/wiki/John_Constantine"
   },
   {
+   "id": "dc:John Constantine",
+   "pool": "dc",
+   "character": "John Constantine",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Constantine"
+  },
+  {
+   "id": "dc:John Constantine",
+   "pool": "dc",
+   "character": "John Constantine",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Constantine"
+  },
+  {
    "id": "dc:Swamp Thing",
    "pool": "dc",
    "character": "Swamp Thing",
@@ -17468,11 +17691,39 @@
    "id": "dc:Firestorm",
    "pool": "dc",
    "character": "Firestorm",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Firestorm_(character)"
+  },
+  {
+   "id": "dc:Firestorm",
+   "pool": "dc",
+   "character": "Firestorm",
    "tag": "fire",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Firestorm_(character)"
+  },
+  {
+   "id": "dc:Firestorm",
+   "pool": "dc",
+   "character": "Firestorm",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -17535,6 +17786,33 @@
    "id": "dc:Big Barda",
    "pool": "dc",
    "character": "Big Barda",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Big_Barda"
+  },
+  {
+   "id": "dc:Big Barda",
+   "pool": "dc",
+   "character": "Big Barda",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Big_Barda"
+  },
+  {
+   "id": "dc:Big Barda",
+   "pool": "dc",
+   "character": "Big Barda",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -17590,6 +17868,20 @@
    "id": "dc:Blue Beetle (Jaime Reyes)",
    "pool": "dc",
    "character": "Blue Beetle (Jaime Reyes)",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Jaime_Reyes_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Blue Beetle (Jaime Reyes)",
+   "pool": "dc",
+   "character": "Blue Beetle (Jaime Reyes)",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -17598,6 +17890,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Jaime_Reyes"
+  },
+  {
+   "id": "dc:Blue Beetle (Jaime Reyes)",
+   "pool": "dc",
+   "character": "Blue Beetle (Jaime Reyes)",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blue_Beetle_(Jaime_Reyes)"
   },
   {
    "id": "dc:Red Tornado",
@@ -17654,6 +17960,19 @@
    ],
    "source": "https://dc.fandom.com/wiki/Nathaniel_Adam_(New_Earth)",
    "policyRuling": "owner-ruled 2026-11-11 (Garrett): the engineered Dilustel protective containment armor qualifies for Tech Titans under the standing armor policy. This settles eligibility only; it does not verify the feat. Source verification stays open until a specific comic issue or official primary reference is pinned."
+  },
+  {
+   "id": "dc:Captain Atom",
+   "pool": "dc",
+   "character": "Captain Atom",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Nathaniel_Adam_(New_Earth)"
   },
   {
    "id": "dc:Supergirl (Kara Zor-El)",
@@ -17812,6 +18131,20 @@
    "id": "dc:Beast Boy",
    "pool": "dc",
    "character": "Beast Boy",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Beast_Boy"
+  },
+  {
+   "id": "dc:Beast Boy",
+   "pool": "dc",
+   "character": "Beast Boy",
    "tag": "giants",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -17854,6 +18187,20 @@
    "id": "dc:Batgirl (Barbara Gordon)",
    "pool": "dc",
    "character": "Batgirl (Barbara Gordon)",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Barbara_Gordon"
+  },
+  {
+   "id": "dc:Batgirl (Barbara Gordon)",
+   "pool": "dc",
+   "character": "Batgirl (Barbara Gordon)",
    "tag": "stealth",
    "status": "owner-ruling",
    "checkedBy": "owner",
@@ -17862,6 +18209,48 @@
     "community"
    ],
    "source": "https://dc.fandom.com/wiki/Batgirl:_Year_One"
+  },
+  {
+   "id": "dc:Batwoman",
+   "pool": "dc",
+   "character": "Batwoman",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kate_Kane"
+  },
+  {
+   "id": "dc:Batwoman",
+   "pool": "dc",
+   "character": "Batwoman",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kate_Kane"
+  },
+  {
+   "id": "dc:Batwoman",
+   "pool": "dc",
+   "character": "Batwoman",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kate_Kane"
   },
   {
    "id": "dc:Batwoman",
@@ -17903,6 +18292,19 @@
    "source": "https://en.wikipedia.org/wiki/Catwoman"
   },
   {
+   "id": "dc:Harley Quinn",
+   "pool": "dc",
+   "character": "Harley Quinn",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harley_Quinn"
+  },
+  {
    "id": "dc:Huntress",
    "pool": "dc",
    "character": "Huntress",
@@ -17916,6 +18318,48 @@
    "source": "https://dcuguide.com/Detective_Comics_1049"
   },
   {
+   "id": "dc:Alfred Pennyworth",
+   "pool": "dc",
+   "character": "Alfred Pennyworth",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth"
+  },
+  {
+   "id": "dc:Alfred Pennyworth",
+   "pool": "dc",
+   "character": "Alfred Pennyworth",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth"
+  },
+  {
+   "id": "dc:Alfred Pennyworth",
+   "pool": "dc",
+   "character": "Alfred Pennyworth",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth"
+  },
+  {
    "id": "dc:Lucius Fox",
    "pool": "dc",
    "character": "Lucius Fox",
@@ -17927,6 +18371,61 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Lucius_Fox"
+  },
+  {
+   "id": "dc:Commissioner James Gordon",
+   "pool": "dc",
+   "character": "Commissioner James Gordon",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/James_Gordon_(character)"
+  },
+  {
+   "id": "dc:Joker",
+   "pool": "dc",
+   "character": "Joker",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Joker_(character)"
+  },
+  {
+   "id": "dc:Joker",
+   "pool": "dc",
+   "character": "Joker",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Joker_(character)"
+  },
+  {
+   "id": "dc:Joker",
+   "pool": "dc",
+   "character": "Joker",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Joker_(character)"
   },
   {
    "id": "dc:Lex Luthor",
@@ -17962,6 +18461,20 @@
    "id": "dc:Darkseid",
    "pool": "dc",
    "character": "Darkseid",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Uxas_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Darkseid",
+   "pool": "dc",
+   "character": "Darkseid",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -17970,6 +18483,61 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Darkseid"
+  },
+  {
+   "id": "dc:Darkseid",
+   "pool": "dc",
+   "character": "Darkseid",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Uxas_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Darkseid",
+   "pool": "dc",
+   "character": "Darkseid",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe"
+  },
+  {
+   "id": "dc:Doomsday",
+   "pool": "dc",
+   "character": "Doomsday",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+  },
+  {
+   "id": "dc:Doomsday",
+   "pool": "dc",
+   "character": "Doomsday",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Doomsday_(Prime_Earth)"
   },
   {
    "id": "dc:Doomsday",
@@ -17985,6 +18553,33 @@
    "source": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
   },
   {
+   "id": "dc:Doomsday",
+   "pool": "dc",
+   "character": "Doomsday",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe"
+  },
+  {
+   "id": "dc:Brainiac",
+   "pool": "dc",
+   "character": "Brainiac",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brainiac_(character)"
+  },
+  {
    "id": "dc:Brainiac",
    "pool": "dc",
    "character": "Brainiac",
@@ -17992,6 +18587,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brainiac_(character)"
+  },
+  {
+   "id": "dc:Brainiac",
+   "pool": "dc",
+   "character": "Brainiac",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -18006,6 +18614,34 @@
    "checkedBy": "automated",
    "reviewReason": "untraceable",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/General_Zod"
+  },
+  {
+   "id": "dc:General Zod",
+   "pool": "dc",
+   "character": "General Zod",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/General_Zod"
+  },
+  {
+   "id": "dc:General Zod",
+   "pool": "dc",
+   "character": "General Zod",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -18050,6 +18686,34 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Bizarro"
+  },
+  {
+   "id": "dc:Bizarro",
+   "pool": "dc",
+   "character": "Bizarro",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bizarro"
+  },
+  {
+   "id": "dc:Deathstroke",
+   "pool": "dc",
+   "character": "Deathstroke",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Slade_Wilson_(Prime_Earth)"
   },
   {
    "id": "dc:Deathstroke",
@@ -18108,6 +18772,20 @@
    "source": "https://en.wikipedia.org/wiki/Atrocitus"
   },
   {
+   "id": "dc:Atrocitus",
+   "pool": "dc",
+   "character": "Atrocitus",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Atrocitus"
+  },
+  {
    "id": "dc:Larfleeze",
    "pool": "dc",
    "character": "Larfleeze",
@@ -18152,6 +18830,20 @@
    "id": "dc:Black Manta",
    "pool": "dc",
    "character": "Black Manta",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Black Manta",
+   "pool": "dc",
+   "character": "Black Manta",
    "tag": "aquatic",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -18168,6 +18860,20 @@
    "id": "dc:Black Manta",
    "pool": "dc",
    "character": "Black Manta",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Black Manta",
+   "pool": "dc",
+   "character": "Black Manta",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -18176,6 +18882,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Black_Manta"
+  },
+  {
+   "id": "dc:Black Manta",
+   "pool": "dc",
+   "character": "Black Manta",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/David_Hyde_(Prime_Earth)"
   },
   {
    "id": "dc:Ocean Master",
@@ -18191,6 +18911,48 @@
    "source": "https://en.wikipedia.org/wiki/Ocean_Master"
   },
   {
+   "id": "dc:Cheetah",
+   "pool": "dc",
+   "character": "Cheetah",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cheetah_(character)"
+  },
+  {
+   "id": "dc:Ares (DC)",
+   "pool": "dc",
+   "character": "Ares (DC)",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)"
+  },
+  {
+   "id": "dc:Ares (DC)",
+   "pool": "dc",
+   "character": "Ares (DC)",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)"
+  },
+  {
    "id": "dc:Ares (DC)",
    "pool": "dc",
    "character": "Ares (DC)",
@@ -18202,6 +18964,20 @@
     "community"
    ],
    "source": "https://dcextendeduniverse.fandom.com/wiki/Ares"
+  },
+  {
+   "id": "dc:Ares (DC)",
+   "pool": "dc",
+   "character": "Ares (DC)",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ares_(DC_Comics)"
   },
   {
    "id": "dc:Circe",
@@ -18220,6 +18996,48 @@
    "id": "dc:Circe",
    "pool": "dc",
    "character": "Circe",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Circe_(character)"
+  },
+  {
+   "id": "dc:Circe",
+   "pool": "dc",
+   "character": "Circe",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Circe_(character)"
+  },
+  {
+   "id": "dc:Circe",
+   "pool": "dc",
+   "character": "Circe",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Circe_(character)"
+  },
+  {
+   "id": "dc:Circe",
+   "pool": "dc",
+   "character": "Circe",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -18228,6 +19046,20 @@
     "community"
    ],
    "source": "https://dc.fandom.com/wiki/Circe_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Giganta",
+   "pool": "dc",
+   "character": "Giganta",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Giganta"
   },
   {
    "id": "dc:Giganta",
@@ -18282,6 +19114,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Mr._Freeze"
+  },
+  {
+   "id": "dc:Bane",
+   "pool": "dc",
+   "character": "Bane",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bane_(DC_Comics)"
   },
   {
    "id": "dc:Talia al Ghul",
@@ -18351,6 +19197,20 @@
    "source": "https://en.wikipedia.org/wiki/Killer_Croc"
   },
   {
+   "id": "dc:Deadshot",
+   "pool": "dc",
+   "character": "Deadshot",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Deadshot"
+  },
+  {
    "id": "dc:Superboy (Conner Kent)",
    "pool": "dc",
    "character": "Superboy (Conner Kent)",
@@ -18405,6 +19265,47 @@
    "source": "https://en.wikipedia.org/wiki/Jon_Kent_(character)"
   },
   {
+   "id": "dc:Jon Kent",
+   "pool": "dc",
+   "character": "Jon Kent",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Jonathan_Samuel_Kent_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Jon Kent",
+   "pool": "dc",
+   "character": "Jon Kent",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dc.fandom.com/wiki/Jonathan_Samuel_Kent_(Prime_Earth)"
+  },
+  {
+   "id": "dc:Jon Kent",
+   "pool": "dc",
+   "character": "Jon Kent",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jon_Kent_(DC_Comics)"
+  },
+  {
    "id": "dc:Krypto",
    "pool": "dc",
    "character": "Krypto",
@@ -18448,10 +19349,52 @@
    "id": "dc:Etrigan",
    "pool": "dc",
    "character": "Etrigan",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon"
+  },
+  {
+   "id": "dc:Etrigan",
+   "pool": "dc",
+   "character": "Etrigan",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon"
+  },
+  {
+   "id": "dc:Etrigan",
+   "pool": "dc",
+   "character": "Etrigan",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon"
+  },
+  {
+   "id": "dc:Etrigan",
+   "pool": "dc",
+   "character": "Etrigan",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -18522,6 +19465,33 @@
     "community"
    ],
    "source": "https://www.comics.org/issue/2017071/?display=grid"
+  },
+  {
+   "id": "dc:Anti-Monitor",
+   "pool": "dc",
+   "character": "Anti-Monitor",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Anti-Monitor"
+  },
+  {
+   "id": "dc:Anti-Monitor",
+   "pool": "dc",
+   "character": "Anti-Monitor",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe"
   },
   {
    "id": "dc:The Spectre",
@@ -18613,6 +19583,20 @@
    "checkedBy": "automated",
    "reviewReason": "untraceable",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Doctor_Manhattan"
+  },
+  {
+   "id": "dc:Doctor Manhattan",
+   "pool": "dc",
+   "character": "Doctor Manhattan",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -18715,6 +19699,20 @@
    "id": "dc:Dream of the Endless",
    "pool": "dc",
    "character": "Dream of the Endless",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_The_Sandman_characters"
+  },
+  {
+   "id": "dc:Dream of the Endless",
+   "pool": "dc",
+   "character": "Dream of the Endless",
    "tag": "teleport",
    "status": "needs-review",
    "checkedBy": "review",
@@ -18787,6 +19785,20 @@
    "tag": "electric",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Lightning"
+  },
+  {
+   "id": "dc:Black Lightning",
+   "pool": "dc",
+   "character": "Black Lightning",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -18868,6 +19880,20 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gorilla_Grodd"
+  },
+  {
+   "id": "dc:Gorilla Grodd",
+   "pool": "dc",
+   "character": "Gorilla Grodd",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
    "sourceTypes": [
     "community"
    ],

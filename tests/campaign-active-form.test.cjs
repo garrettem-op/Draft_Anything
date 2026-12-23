@@ -13,7 +13,7 @@ const base={id:'dc:Batman',pool:'dc',n:'Batman',a:Array(12).fill(80)};
 const ctx={S,SPORTS:SPORT,characterAbilityTags:c=>c.n==='Batman'?['tech','stealth']:[],
  window:{DA_VARIANT_FORM_RESEARCH:require('../data/variant-form-research.js')},
  variantOdds:c=>ctx.variantOptions(c).map(form=>({form,percent:50,power:1})),
- variantOptions:c=>c.id===base.id?[{name:'Dawnbreaker Batman'},{name:'Red Death Batman'}]:[],
+ variantOptions:c=>c.id===base.id?[{name:'The Darkest Knight'},{name:'Red Death Batman'}]:[],
  variantSurgeRecords:v=>v.surge||[],
  variantRoster:v=>Object.fromEntries(Object.entries(v.roster).map(([k,c])=>{
    const r=v.surge?.find(x=>x.id===c.id);
@@ -23,14 +23,14 @@ ctx.campaignVariantRoster=ctx.variantRoster;
 vm.runInNewContext(code+';this.api={campaignFormEligibility,campaignActivePickResult,campaignCanPotentiallyPick,campaignInvalidSlots};',ctx);
 const p={id:'p'};
 test('only the actual form gains new powers; failed roll cannot qualify via a different form',()=>{
- assert.equal(ctx.api.campaignActivePickResult(base,'flight',p,'player',v).allowed,false);
- assert.equal(ctx.api.campaignCanPotentiallyPick(base,'flight',p,'player',v),true);
+ assert.equal(ctx.api.campaignActivePickResult(base,'teleport',p,'player',v).allowed,false);
+ assert.equal(ctx.api.campaignCanPotentiallyPick(base,'teleport',p,'player',v),true);
  v.surge=[{id:base.id,name:'Red Death Batman'}];
- assert.equal(ctx.api.campaignActivePickResult(base,'flight',p,'player',v).allowed,false);
- assert.equal(ctx.api.campaignCanPotentiallyPick(base,'flight',p,'player',v),false);
+ assert.equal(ctx.api.campaignActivePickResult(base,'teleport',p,'player',v).allowed,false);
+ assert.equal(ctx.api.campaignCanPotentiallyPick(base,'teleport',p,'player',v),false);
  assert.equal(ctx.api.campaignActivePickResult(base,'fast',p,'player',v).allowed,true);
- v.surge=[{id:base.id,name:'Dawnbreaker Batman'}];
- assert.equal(ctx.api.campaignActivePickResult(base,'flight',p,'player',v).allowed,true);
+ v.surge=[{id:base.id,name:'The Darkest Knight'}];
+ assert.equal(ctx.api.campaignActivePickResult(base,'teleport',p,'player',v).allowed,true);
  v.surge=[];
 });
 test('size evidence, pool and history retain the correct identity',()=>{
