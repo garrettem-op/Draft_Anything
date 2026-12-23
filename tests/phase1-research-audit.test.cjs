@@ -27,7 +27,8 @@ test('NBA human classification is researched and all 12 power tags are negative'
    assert.equal(c.decisions.mortal.decision,'yes',name);
    assert.equal(c.decisions.women.decision,'no',name);
    assert.equal(c.decisions.kids.decision,'no',name);
-   assert.equal(c.decisions.red.decision,'needs-review',name);
+   // 28 players and coaches of red teams were reviewed on 2026-12-23: a team jersey is not a red design. The rest stay open.
+   assert.ok(['needs-review','no'].includes(c.decisions.red.decision),name);
    for(const power of ['flight','magic','psychic','aquatic','fire','ice','electric','tech','stealth','teleport','healing','giants'])
      assert.equal(c.decisions[power].decision,'no',name+' '+power);
  }
@@ -140,7 +141,9 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15645 -> 15636 on 2026-12-20: the 10 editing hub ruling challenges (owner rulings) settled 9 needs-review tags as yes.
  // 15636 -> 15635 on 2026-12-21: editing hub owner ruling (set-mxxnx3qi) settled Odin electric as yes.
  // 15635 -> 15633 on 2026-12-22: owner ruling settled healing as yes for Doctor Strange and his Black Priest form.
- assert.equal(load().summary.needsReview,15633);
+ // 15633 -> 15631 on 2026-12-23: Magneto and the Kuurth form reviewed to yes for Seeing Red.
+ // 15631 -> 15516 the same day: Seeing Red review of the picks whose recorded main color is red.
+ assert.equal(load().summary.needsReview,15516);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

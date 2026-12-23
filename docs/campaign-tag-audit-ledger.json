@@ -928,9 +928,9 @@
     "forms": 317,
     "abilityGranted": 1733,
     "abilityMissing": 15739,
-    "traitGranted": 862,
-    "traitRejected": 14,
-    "traitUnreviewed": 4948,
+    "traitGranted": 892,
+    "traitRejected": 89,
+    "traitUnreviewed": 4843,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -959,7 +959,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Michael Jordan is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -995,7 +997,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on LeBron James is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1391,7 +1395,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Hakeem Olajuwon is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1571,7 +1577,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Moses Malone is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1679,7 +1687,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Charles Barkley is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1751,7 +1761,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Julius Erving is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1823,7 +1835,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Allen Iverson is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -1859,7 +1873,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Dwyane Wade is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2039,7 +2055,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Scottie Pippen is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2183,7 +2201,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on James Harden is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2435,7 +2455,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Dominique Wilkins is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2471,7 +2493,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Clyde Drexler is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2723,7 +2747,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Yao Ming is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -2903,7 +2929,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Spud Webb is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -3155,7 +3183,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Chris Bosh is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -3335,7 +3365,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Damian Lillard is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -3371,7 +3403,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Kyrie Irving is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -3515,7 +3549,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Jimmy Butler is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -3587,7 +3623,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Bill Walton is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -4091,7 +4129,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Alonzo Mourning is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -4271,7 +4311,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Kevin Love is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -4487,7 +4529,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Kyle Lowry is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -4559,7 +4603,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Derrick Rose is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -4703,7 +4749,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The red on Hal Greer is a team jersey that changes with club and home or road game, not a design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -5243,7 +5291,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Phil Jackson coached a team that plays in red but worked the sideline in suits, so there is no red design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -5351,7 +5401,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Pat Riley coached a team that plays in red but worked the sideline in suits, so there is no red design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -5423,7 +5475,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Erik Spoelstra coached a team that plays in red but worked the sideline in suits, so there is no red design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -5675,7 +5729,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Tom Thibodeau coached a team that plays in red but worked the sideline in suits, so there is no red design of his own."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -5858,7 +5914,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Thor's armor is silver and black (blue and black in the classic comics); the red cape is an accessory, as with Leonidas."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -6229,7 +6287,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://comicbook.com/marvel/news/captain-marvel-costumes-explored",
+            "reason": "Her Captain Marvel suit pairs blue with large red shoulders, gloves and boots plus a gold star, the same kind of red-and-blue split as Superman and Spider-Man."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -6451,7 +6511,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://tvtropes.org/pmwiki/pmwiki.php/RedIsHeroic/Comics",
+            "reason": "The Ant-Man suit he created and wore is primarily red, with black in the films and blue in the comics."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7062,7 +7124,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "He wears the dark red leather uniform of Yondu's Ravagers in Guardians of the Galaxy Vol. 2 (2017)."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7099,7 +7163,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.inverse.com/article/52678-black-panther-oscar-nominated-costume-designer-ruth-e-carter-explains-dora-milaje-armor",
+            "reason": "The Dora Milaje armor she wears in Black Panther (2018) is a fiery red; designer Ruth E. Carter deliberately heightened the red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7135,7 +7201,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.inverse.com/article/52678-black-panther-oscar-nominated-costume-designer-ruth-e-carter-explains-dora-milaje-armor",
+            "reason": "Ayo wears the fiery red Dora Milaje armor of the Black Panther films, the red that designer Ruth E. Carter deliberately heightened."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7385,7 +7453,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://thedirect.com/article/mcu-ironheart-armor-photos",
+            "reason": "Her finished Wakanda Forever (2022) armor is red, chosen as a nod to Tony Stark and to her father's red-and-black car."
           },
           "kids": {
             "decision": "yes",
@@ -8507,7 +8577,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://comicbook.com/movies/news/shang-chi-toys-reveal-best-look-at-costume-yet",
+            "reason": "His suit in Shang-Chi and the Legend of the Ten Rings (2021) is red and black, with a red vest-style top."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -8615,7 +8687,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Her costume is built around blue with a yellow lightning bolt; the red scarf and sleeves are accents."
           },
           "kids": {
             "decision": "yes",
@@ -9097,7 +9171,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Her clothes are olive Army uniforms and blue suits; the red hat and lipstick are accents."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -10193,7 +10269,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.marvel.com/articles/comics/elektra-best-looks-from-the-comics",
+            "reason": "Her signature costume since Daredevil #168 (1981) is a red one-shoulder leotard with matching boots, gloves and wraps."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -11458,7 +11536,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://uncannyxmen.net/characters/magneto/costume-gallery",
+            "reason": "Magneto's classic costume, worn since The X-Men #1 (1963), is a red bodysuit and red helmet with a purple cape and belt; he returns to the red and purple armor in Resurrection of Magneto #4 (2024)."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -11598,7 +11678,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://uncannyxmen.net/characters/juggernaut/costume-gallery",
+            "reason": "His armor, given by the gem of Cyttorak in The X-Men #12 (1965), is red-brown, and red and brown remained his standard colors."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -13197,7 +13279,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Her outfits change through Mulan (1998), from green and blue dress to army armor; red appears mainly in sashes and trim."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -13340,7 +13424,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://ca.news.yahoo.com/18-interesting-things-may-not-190417754.html",
+            "reason": "Her main outfit in Moana (2016) is red, a color the film's artists chose to signify royalty."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -13853,7 +13939,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Gaston_(Beauty_and_the_Beast)",
+            "reason": "Gaston is dressed in red in Beauty and the Beast (1991), where red marks evil against the heroes' blue."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -14389,7 +14477,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.halloweencostumes.com/deluxe-adult-lilo-costume.html",
+            "reason": "Her iconic outfit in Lilo & Stitch (2002) is a red dress with a leaf print."
           },
           "kids": {
             "decision": "yes",
@@ -14759,7 +14849,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://costumewall.com/title/the-incredibles/",
+            "reason": "Dash wears the same red supersuit as the rest of the Incredibles family."
           },
           "kids": {
             "decision": "yes",
@@ -14798,7 +14890,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Violet_Parr",
+            "reason": "Her supersuit in The Incredibles (2004) is a red unitard with black bottoms."
           },
           "kids": {
             "decision": "yes",
@@ -15217,7 +15311,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Shifu is a red panda in species, but his fur is largely white, gray and brown and his robe is brown."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -15535,7 +15631,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "His standard outfit in The Simpsons is a red-orange shirt with blue shorts, the same basis that qualifies Lisa's red dress."
           },
           "kids": {
             "decision": "yes",
@@ -16330,7 +16428,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "He begins Avatar: The Last Airbender (2005) in red Fire Nation robes, the same basis that qualifies Zuko; his Earth Kingdom clothes are green."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -18273,7 +18373,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Pepe is described as orange with messy orange hair, not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -18585,7 +18687,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Any red on Lips is limited to his hair; his body and clothes are not a red design."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -22229,7 +22333,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Ness wears a yellow-and-blue striped shirt and blue shorts; the red in his cap and shoes is an accent."
           },
           "kids": {
             "decision": "yes",
@@ -24436,7 +24542,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MortalKombatLiuKang",
+            "reason": "Since Mortal Kombat II his outfits always carry a red motif: a red headband and black trousers with red stripes."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -24683,7 +24791,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Sora_(Kingdom_Hearts)",
+            "reason": "In Kingdom Hearts (2002) he wears a red shirt and red trousers under a white and blue jacket; his later outfits are darker."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -24900,7 +25010,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Pyramid_Head",
+            "reason": "His defining feature is a large red triangular helmet, and he is also called Red Pyramid Thing."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -26475,7 +26587,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Charizard is primarily orange with a cream underside, not red, matching the Charmander ruling."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -30400,7 +30514,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Goldeen is white with orange markings, not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -30435,7 +30551,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Seaking is primarily orange and white with black markings, not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -30790,7 +30908,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://bulbapedia.bulbagarden.net/wiki/Magikarp_(Pok%C3%A9mon)",
+            "reason": "Magikarp is covered in large reddish-orange scales, and its Pokédex color is red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -35586,7 +35706,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Wonder_Woman",
+            "reason": "Her classic costume is a red top with a golden eagle and red boots, with blue star-spangled bottoms."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -36267,7 +36389,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "His Silver Age costume is split between red and blue, the same kind of design as Superman and Spider-Man."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -36302,7 +36426,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "His classic costume is a red and yellow suit under a head of living flame."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -36337,7 +36463,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Plastic_Man",
+            "reason": "He wears a red rubber costume with black and yellow trim."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -36372,7 +36500,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://tvtropes.org/pmwiki/pmwiki.php/RedIsHeroic/Comics",
+            "reason": "His escape artist costume is red, yellow and green, with red the main body color."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -36516,7 +36646,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://tvtropes.org/pmwiki/pmwiki.php/RedIsHeroic/Comics",
+            "reason": "The android's body and costume are red, as his name says."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -37990,7 +38122,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Only her hair is red; her classic outfit is a leopard print."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -38449,7 +38583,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "His classic assassin costume is a red suit with a silver mask and targeting eyepiece."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -38739,7 +38875,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Trigon is a demon with bright red skin and antlers."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -39667,7 +39805,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Red-brown is only one layer of his travelling clothes in The Lord of the Rings, under mail and a dark cloak."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -39813,7 +39953,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "His robes vary between burgundy, brown and gray across the films, with no fixed red design."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -40659,7 +40801,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "The Balrog is a dark being of shadow and fire; its body is rendered black, with flame around it."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -40871,7 +41015,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Tolkien gives Balin a white beard and a scarlet hood; one red garment does not make a red design."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -40943,7 +41089,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Any red is limited to his beard; his design is the iron-gray armor of the Iron Hills."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41364,7 +41512,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Tolkien ties Fëanor to fire in spirit and describes him as dark-haired, not as a red figure."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41500,7 +41650,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Maedhros is known for red hair, but Tolkien does not describe a red body or costume."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41534,7 +41686,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Tolkien describes Maglor as a singer and gives him no red body or costume; house colors alone do not qualify him."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41636,7 +41790,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Tolkien describes Curufin as his father's likeness and a smith, with no red body or costume."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41670,7 +41826,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Amrod's red-brown hair is his only red feature; Tolkien describes no red body or costume."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -41704,7 +41862,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Amras's red-brown hair is his only red feature; Tolkien describes no red body or costume."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -42376,7 +42536,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "His title the Red Maw refers to his jaws; the wolf himself is not described as red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -42483,7 +42645,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "As a Balrog he is a dark being of shadow and flame rather than a red-bodied one, matching the Durin's Bane ruling."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -43377,7 +43541,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Harry Potter wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -43416,7 +43582,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Hermione Granger wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -43453,7 +43621,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Ron Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "yes",
@@ -43737,7 +43907,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "James Potter wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -43774,7 +43946,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Lily Potter's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -43809,7 +43983,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Neville Longbottom wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -43887,7 +44063,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Ginny Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "yes",
@@ -43924,7 +44102,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Fred Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "yes",
@@ -43961,7 +44141,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "George Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "yes",
@@ -44000,7 +44182,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Molly Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -44035,7 +44219,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Arthur Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -44070,7 +44256,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Percy Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -44105,7 +44293,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Bill Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -44140,7 +44330,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Charlie Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -45828,7 +46020,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://harrypotter.fandom.com/wiki/Durmstrang_Institute",
+            "reason": "As a Durmstrang student he wears the school's blood-red robes in Goblet of Fire."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -45863,7 +46057,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Karkaroff is marked by his silver hair and sleek silver furs; the blood-red robes are his students' uniform."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -45935,7 +46131,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "His scarlet Quidditch robes are team kit; his everyday school robes are black with house trim."
           },
           "kids": {
             "decision": "yes",
@@ -45972,7 +46170,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Seamus Finnigan wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -46009,7 +46209,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Dean Thomas wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -46048,7 +46250,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Lavender Brown wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -46087,7 +46291,9 @@
             "reason": "Curated women classification for this universe."
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Parvati Patil wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -46163,7 +46369,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Lee Jordan wears black school robes in which Gryffindor scarlet is only house trim."
           },
           "kids": {
             "decision": "yes",
@@ -46348,7 +46556,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Scarlet belongs to his house banner; the books do not describe Godric himself in a red costume."
           },
           "kids": {
             "decision": "needs-individual-review"
