@@ -168,6 +168,10 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.equal(doom.headgear, 'hood'); assert.equal(doom.face, 'metalmask'); assert.equal(doom.outfit, '#2f6b3a');
   assert.equal(mando.headgear, 'helmet'); assert.equal(mando.visorShape, 'T');
   assert.equal(raph.face, 'domino'); assert.equal(raph.mask, '#c9282d'); assert.equal(raph.shell, 1);
+  // Jafar (owner note 2026-12-23): tall jewelled turban, cobra staff and a curled chin beard, not a beret and a face mask.
+  const jafar = look('toons:jafar');
+  assert.equal(jafar.headgear, 'vizier'); assert.equal(jafar.prop, 'cobra'); assert.equal(jafar.face, 'schemer');
+  assert.ok(jafar.drape && jafar.shoulders && jafar.lapels && jafar.robe);
   assert.ok(Object.keys(avatars.LOOKS).length > 800);
   // Chest marks are plain shapes of our own drawing (a simple spider at most), never a copied logo.
   for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe', 'spider'].includes(avatars.spec(describe(game, c)).emblem), c.id);

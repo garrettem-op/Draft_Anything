@@ -16,7 +16,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'hornCol']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -753,7 +753,7 @@
       'aladdin': 'hair=black hs=short hg=turban helm=maroon out=purple sleeveless=1 legs=white',
       'jasmine': 'hair=black hs=ponytail hg=tiara helm=teal out=teal',
       'genie': 'skin=sky bald hair=black hs=bun ears=elf face=beard bare out=sky belt=red ghostly bulk=1.4',
-      'jafar': 'hg=turban helm=black acc=red face=beard hair=black out=black cape=crimson back=cape prop=staff h=1.15',
+      'jafar': 'skin=#c98d62 ears=none hg=vizier helm=black crest=red drape=crimson acc=red face=schemer hair=black out=black lapels=sand shoulders=black robe=black belt=crimson cape=crimson back=cape prop=cobra bulk=0.9 h=1.1',
       'ariel': 'hair=red hs=long out=purple legs=green boots=green tail',
       'ursula': 'skin=lilac hair=white hs=spiky out=black tentacles bulk=1.5 face=clown',
       'king-triton': 'hair=white hs=long face=longbeard hg=crown bare out=teal prop=trident bulk=1.35',
