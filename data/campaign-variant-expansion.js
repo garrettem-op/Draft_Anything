@@ -2703,6 +2703,23 @@
       "continuity": "Nickelodeon"
     }
   ],
+  "toons:Jafar": [
+    {
+      "name": "Genie Jafar",
+      "changes": {
+        "spd": 8,
+        "str": 10,
+        "siz": 15,
+        "lep": 12,
+        "end": 15,
+        "tch": 5,
+        "acc": 5
+      },
+      "origin": "Aladdin (1992) third wish · The Return of Jafar (1994)",
+      "continuity": "Disney animated Aladdin films",
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_Jafar"
+    }
+  ],
   "toons:Elsa": [
     {
       "name": "Fifth Spirit Elsa",

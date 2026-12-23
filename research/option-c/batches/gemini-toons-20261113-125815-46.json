@@ -850,8 +850,8 @@
     },
     {
       "id": "toons:Jafar",
-      "continuity": "Aladdin (1992 film), The Return of Jafar (1994 film), and associated television/comic appearances",
-      "summary": "Jafar is a cunning vizier and sorcerer who employs hypnotic royal staff manipulation, dark magic, shapeshifting into monstrous forms, and serpentine combat tactics.",
+      "continuity": "Aladdin (1992): the grand vizier and, after Genie grants his second wish, the most powerful sorcerer in the world; plus his revival as an ordinary sorcerer in Hercules: The Animated Series, \"Hercules and the Arabian Night\" (1999). The lamp-bound genie of his third wish is the separate form Genie Jafar.",
+      "summary": "Jafar is the Sultan's vizier who hypnotises the Sultan with his cobra staff, seizes the lamp, and wishes himself into the world's most powerful sorcerer. In that form he conquers Agrabah, transforms Jasmine, Abu and Carpet, breathes fire, exposes and reverts Prince Ali, exiles Aladdin to a frozen wasteland and becomes a giant cobra. Only Genie outranks him, and Aladdin beats him by trickery, not by out-fighting him.",
       "offense": {
         "domains": [
           "magic",
@@ -859,27 +859,27 @@
           "physical"
         ],
         "techniques": [
-          "Hypnotic staff control",
           "Dark magic blasts",
-          "Serpentine transformation",
-          "Genie-level reality warping",
-          "Hypnotic staff rays",
-          "Energy blasts",
-          "Serpent transformation"
+          "Hypnotic staff control",
+          "Transformation spells",
+          "Fire breath",
+          "Giant cobra transformation",
+          "Levitation and conjuring"
         ],
-        "range": "strategic"
+        "range": "melee / ranged"
       },
       "defense": {
         "mechanisms": [
           "Magical barriers",
+          "Fire immunity (walks through his own flames)",
           "Transformation evasion",
           "Deception"
         ]
       },
       "weaknesses": [
-        "Arrogance and overreliance on newly acquired cosmic power",
-        "Vulnerable to entrapment within a lamp",
-        "Arrogance and overconfidence in his newly acquired cosmic powers"
+        "Ego and his hatred of being second-best: Aladdin tricks him into wishing to become a lamp-bound genie",
+        "His staff can be smashed, which breaks the hypnosis (Aladdin, 1992)",
+        "In the Hercules crossover his revival depends on the staff; Hercules breaks it and he is sealed in the River Styx"
       ],
       "depictionScope": "all",
       "depictions": [
@@ -888,64 +888,127 @@
           "kind": "source"
         },
         {
-          "title": "The Return of Jafar (1994 film)",
+          "title": "Hercules: The Animated Series, \"Hercules and the Arabian Night\" (1999)",
           "kind": "sequel"
-        },
-        {
-          "title": "Aladdin (1992)",
-          "kind": "earlier-record"
         }
       ],
       "mobility": [
         "Magical levitation",
-        "Serpentine slithering",
-        "Flight via magic"
+        "Serpentine slithering (cobra form)"
       ],
       "limitations": [
-        "Bound by the inherent weaknesses of genie existence once transformed",
-        "Genie form remains bound to the laws of lamp confinement"
+        "His open sorcery comes from Genie's second wish; before it he works magic only through the staff",
+        "Second to Genie in power, which he accepts when Aladdin says it (Aladdin, 1992)"
       ],
       "sources": [
         {
           "url": "https://en.wikipedia.org/wiki/Jafar_(Disney)",
-          "supports": "Jafar's sorcery, staff hypnosis, and transformation into a genie"
+          "supports": "Vizier and sorcerer; staff hypnosis of the Sultan; second wish to be the most powerful sorcerer; Aladdin taunts him as only second to Genie."
+        },
+        {
+          "url": "https://disney.fandom.com/wiki/Jafar",
+          "supports": "Powers after the second wish: levitation, fire breath, summoning, transforming himself and others (Jasmine into an hourglass prisoner, Abu into a toy, Carpet unravelled, the giant cobra), fire immunity, reverting Prince Ali; the Hercules crossover revival with an enchanted staff and summoned monsters."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Genie_(Disney)",
+          "supports": "Genie is forced to grant Jafar's first and second wishes to become Sultan and the world's most powerful sorcerer."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+          "supports": "Plot: the second wish makes Jafar a powerful sorcerer who sends Aladdin to a frozen wasteland; Aladdin tricks him into his third wish."
+        },
+        {
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists",
+          "supports": "After the second wish he conquers Agrabah effortlessly; Breath Weapon entry: fire breath as the most powerful sorcerer in the world."
+        },
+        {
+          "url": "https://ultimatepopculture.fandom.com/wiki/Hercules_and_the_Arabian_Night",
+          "supports": "Hercules and the Arabian Night: Jafar summons monsters against Hercules and initially gains the upper hand until Hercules smashes him with Phil's house."
         }
       ],
       "feats": [
         {
-          "claim": "Hypnotized the Sultan of Agrabah and later seized the Genie's lamp to become an all-powerful genie.",
-          "citation": "Aladdin (1992 film)",
+          "claim": "With his second wish becomes the most powerful sorcerer in the world, then turns Jasmine into an hourglass prisoner, Abu into a toy and unravels Carpet, and strips Prince Ali back to a street rat.",
+          "citation": "Disney Wiki: Jafar, powers and abilities (sorcerer)",
+          "depiction": "Aladdin (1992 film)",
+          "source": 1
+        },
+        {
+          "claim": "Sends Aladdin to a frozen wasteland at the ends of the earth with his sorcery.",
+          "citation": "Wikipedia: Aladdin (1992 Disney film), plot",
+          "depiction": "Aladdin (1992 film)",
+          "source": 3
+        },
+        {
+          "claim": "Breathes fire at Aladdin in the palace fight, walks through his own flames unharmed, then becomes a giant cobra and crushes Aladdin in his coils.",
+          "citation": "Disney Wiki: Jafar; TV Tropes: Breath Weapon",
+          "depiction": "Aladdin (1992 film)",
+          "source": 1
+        },
+        {
+          "claim": "Hypnotises the Sultan with his cobra-headed staff to bend royal decisions.",
+          "citation": "Wikipedia: Jafar (Disney)",
           "depiction": "Aladdin (1992 film)",
           "source": 0
+        },
+        {
+          "claim": "Revived by Hades, he summons monsters against Hercules and initially gains the upper hand.",
+          "citation": "Hercules and the Arabian Night (episode page)",
+          "depiction": "Hercules: The Animated Series, \"Hercules and the Arabian Night\" (1999)",
+          "source": 5
+        }
+      ],
+      "notableResults": [
+        {
+          "opponent": "Aladdin",
+          "result": "loss",
+          "citation": "Wikipedia: Aladdin (1992 Disney film), plot",
+          "note": "He wins the fight (Aladdin is trapped in the cobra's coils) and loses only to the trick that makes him wish to be a genie.",
+          "depiction": "Aladdin (1992 film)",
+          "source": 3
+        },
+        {
+          "opponent": "Hercules",
+          "result": "loss",
+          "citation": "Hercules and the Arabian Night (episode page)",
+          "note": "Has the upper hand with summoned monsters until Hercules smashes him with Phil's house; later Hercules breaks his staff.",
+          "depiction": "Hercules: The Animated Series, \"Hercules and the Arabian Night\" (1999)",
+          "source": 5
         }
       ],
       "campaignTags": [
         {
-          "tag": "magic",
-          "claim": "Employs royal staff hypnosis and dark sorcery",
-          "source": 0
-        },
-        {
-          "tag": "size-change",
-          "claim": "Transforms into a giant cobra",
-          "source": 0
-        },
-        {
           "tag": "spellcaster",
-          "claim": "Casts spells for transformation and energy projection.",
-          "source": 0
+          "claim": "The most powerful sorcerer in the world after his second wish.",
+          "source": 2
         },
         {
           "tag": "magic-item",
           "claim": "Uses a cobra-headed staff for hypnosis.",
           "source": 0
+        },
+        {
+          "tag": "mind-control",
+          "claim": "Hypnotises the Sultan with the staff.",
+          "source": 0
+        },
+        {
+          "tag": "fire-control",
+          "claim": "Breathes fire as the wish-made sorcerer.",
+          "source": 4
+        },
+        {
+          "tag": "size-change",
+          "claim": "Transforms into a giant cobra.",
+          "source": 1
         }
       ],
       "unknowns": [
-        "Power limits when operating independently without magical artifacts",
-        "Expanded to all depictions by the Gemini automated pass (owner ruling 2026-11-20). Earlier claims were carried over; new claims are not independently verified."
+        "No scene-by-scene timestamps were checked; claims rest on the wiki and plot pages above."
       ],
-      "researchStatus": "provisional"
+      "researchStatus": "reviewed",
+      "reviewedBy": "Claude (claude-opus-5-5), 2026-12-23",
+      "reviewNotes": "Rewritten on the owner's case that Jafar is underrated (2026-12-23). The record now covers the sorcerer of the second wish that the roster rates; genie-level claims moved to the Genie Jafar form record. The Disney Wiki, Wikipedia, Genie's Wikipedia page and TV Tropes agree on the second wish and its feats; the Hercules result is one episode page."
     }
   ]
 }

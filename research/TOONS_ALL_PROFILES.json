@@ -2900,11 +2900,11 @@
         "siz": 58,
         "lep": 44,
         "end": 64,
-        "tch": 84,
-        "acc": 76,
-        "ref": 64,
+        "tch": 94,
+        "acc": 90,
+        "ref": 72,
         "iq": 94,
-        "clu": 58,
+        "clu": 72,
         "ldr": 76
       },
       "attribute_rationales": {
@@ -2914,11 +2914,11 @@
         "siz": "Reach and mass in actual default embodiment, not visual exaggeration from a single gag — 58/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
         "lep": "Vertical reach from leaps, flight, propelled elevation or portal movement — 44/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
         "end": "Resistance to damage and exertion sustained across competition — 64/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
-        "tch": "Fine motor control and manipulation of ordinary sports objects — 84/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
-        "acc": "Reliable hitting, aim and directed projectile precision — 76/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
-        "ref": "Reaction and anticipation including sensory powers — 64/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
+        "tch": "Spell control - 94/99. As the most powerful sorcerer in the world he turns Jasmine, Abu and Carpet into other things, reverts Prince Ali and walks through his own fire (Aladdin, 1992). Level with Ursula and Maleficent at 90 and below Elsa at 97. Reviewed 2026-12-23.",
+        "acc": "Spell accuracy - 90/99. Exiles Aladdin to a frozen wasteland and lands fire and staff beams on him in the palace fight. Reviewed 2026-12-23.",
+        "ref": "Reflexes - 72/99. Catches Aladdin going for the lamp and answers with fire and the cobra; not a physical fighter. Reviewed 2026-12-23.",
         "iq": "Tactical and strategic decision-making, not pure academic knowledge — 94/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
-        "clu": "Consistent performance under pressure, separating fear from taking decisive action — 58/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994).",
+        "clu": "Clutch - 72/99. Wins the palace fight and has the upper hand on Hercules; loses only to tricks that play on his ego. Reviewed 2026-12-23.",
         "ldr": "Team coordination, trust and strategic leadership, not personal charisma alone — 76/99. Elite schemer with ranged magic; weak body and shaky composure. Counterexamples: Ego makes him easy to trick; staff can be smashed; becoming a genie bound him to a lamp. Source works: Aladdin (1992); The Return of Jafar (1994)."
       },
       "attribute_confidence": {

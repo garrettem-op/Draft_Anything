@@ -1304,6 +1304,7 @@
     ["toons:Genie|Phenomenal cosmic power", "channelled"],
     ["toons:Hades|Dark magic blasts", "focused"],
     ["toons:Jafar|Dark magic blasts", "focused"],
+    ["toons:Jafar|Genie Jafar|Cosmic genie sorcery", "area"],
     ["toons:Katara|Water whip", "focused"],
     ["toons:King Triton|Trident energy beam", "focused"],
     ["toons:Lumière|Flame projection", "focused"],

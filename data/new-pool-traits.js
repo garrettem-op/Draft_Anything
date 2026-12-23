@@ -147,7 +147,9 @@
    'women:mcu:Hawkeye':{reason:'Clint Barton is a man.',url:'https://en.wikipedia.org/wiki/Clint_Barton',excluded:true},
    'women:mcu:Falcon':{reason:'Sam Wilson is a man.',url:'https://en.wikipedia.org/wiki/Sam_Wilson_(Marvel_Cinematic_Universe)',excluded:true},
    'women:mcu:The Punisher':{reason:'Frank Castle is a man.',url:'https://en.wikipedia.org/wiki/Punisher',excluded:true},
-   'women:mcu:Phil Coulson':{reason:'Phil Coulson is a man.',url:'https://en.wikipedia.org/wiki/Phil_Coulson',excluded:true}
+   'women:mcu:Phil Coulson':{reason:'Phil Coulson is a man.',url:'https://en.wikipedia.org/wiki/Phil_Coulson',excluded:true},
+   // Base women verdict for Genie Jafar (2026-12-23): a form inherits its base's women ruling.
+   'women:toons:Jafar':{reason:'Jafar, the grand vizier of Agrabah, is a man in Aladdin (1992) and its sequels.',url:'https://en.wikipedia.org/wiki/Jafar_(Disney)',excluded:true}
  });
  g.DA_CAMPAIGN_TRAIT_EVIDENCE=(candidate,trait)=>{
    if(!candidate?.pool||!candidate?.n||!trait)return null;

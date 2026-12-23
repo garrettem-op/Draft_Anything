@@ -1499,6 +1499,7 @@
     "toons:Optimus Prime|Jetfire-Powered Optimus Prime": ["red", "Keeps the base main color: red cab with blue"],
     "toons:Megatron|Galvatron (Megatron Reborn)": ["purple", "Purple Galvatron body (The Transformers: The Movie)"],
     "toons:SpongeBob SquarePants|Invincibubble SpongeBob": ["yellow", "Keeps the base main color: yellow sponge body"],
+    "toons:Jafar|Genie Jafar": ["red", "Bright red genie body (The Return of Jafar)"],
     "toons:Elsa|Fifth Spirit Elsa": ["white", "White Fifth Spirit gown (Frozen II)"],
     "toons:Stitch|Experiment 626 Unrestrained": ["blue", "Keeps the base main color: blue fur"],
     "games:Ken Masters|Violent Ken": ["red", "Keeps the base main color: red karate gi"],

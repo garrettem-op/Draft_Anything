@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson cannot change into other people, creatures or objects."],
  "toons:Ice King": ["no","Keeps one fixed shape and form."],
  "toons:Jafar": ["yes","Aladdin (1992): Jafar disguises himself as an old prisoner and turns into a giant cobra to fight Aladdin.","https://en.wikipedia.org/wiki/Jafar"],
+ "toons:Jafar|Genie Jafar": ["yes","The Return of Jafar (1994): bound to his lamp as a genie, Jafar disguises himself as Jasmine to frame Aladdin.","https://en.wikipedia.org/wiki/The_Return_of_Jafar"],
  "toons:Jasmine": ["no","Jasmine cannot change into other people, creatures or objects."],
  "toons:Jerry": ["no","Jerry cannot change into other people, creatures or objects."],
  "toons:Johnny Bravo": ["no","Johnny Bravo cannot change into other people, creatures or objects."],

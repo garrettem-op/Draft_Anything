@@ -99,7 +99,7 @@ test('a vague claim is not traceable evidence, however long, and a URL field is 
   assert.equal(status('dc:Superman', 'healing'), 'needs-review');
   assert.equal(status('dc:Batman', 'stealth'), 'credible');
   assert.equal(status('lotr:Gandalf', 'fire'), 'credible');
-  assert.equal(status('toons:Jafar', 'fire'), 'needs-review', 'the fire scene itself is unconfirmed');
+  assert.equal(status('toons:Jafar', 'fire'), 'corroborated', 'fire breath confirmed by the Disney Wiki and TV Tropes (2026-12-23)');
 });
 
 test('corroboration needs a reviewed agreement marker, never just two URLs', () => {

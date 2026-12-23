@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Ice King": ["no","Fights without a trained martial art."],
  "toons:Jafar": ["no","Jafar does not fight with a trained martial art or formal hand-to-hand combat."],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: fights with genie magic, not a trained martial art, in this form."],
  "toons:Jasmine": ["no","Jasmine does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Jerry": ["no","Jerry does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Johnny Bravo": ["no","Johnny Bravo does not fight with a trained martial art or formal hand-to-hand combat."],

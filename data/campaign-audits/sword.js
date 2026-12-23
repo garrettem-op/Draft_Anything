@@ -1565,6 +1565,7 @@
  "toons:Hercules": ["yes", "Hercules (1997): trains with Phil and fights with a sword against the Hydra.", "https://en.wikipedia.org/wiki/Hercules_(Disney_character)"],
  "toons:Homer Simpson": ["no", "Homer Simpson (D'oh) does not fight with a sword."],
  "toons:Jafar": ["no", "Jafar (Royal vizier turned sorcerer) does not fight with a sword."],
+ "toons:Jafar|Genie Jafar": ["no", "Genie Jafar, a form of Jafar: fights with genie magic and lava, not with a sword, in this form."],
  "toons:Jasmine": ["no", "Jasmine (Princess who will not be told who to marry) does not fight with a sword."],
  "toons:Jerry": ["yes", "The Two Mouseketeers (1952): Jerry and Tuffy fight with musketeer swords in the French palace.", "https://en.wikipedia.org/wiki/The_Two_Mouseketeers"],
  "toons:Johnny Bravo": ["no", "Johnny Bravo (Man, I'm pretty) does not fight with a sword."],

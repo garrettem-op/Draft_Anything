@@ -8,6 +8,25 @@ The Marvel, cartoon, video-game and Star Wars pools were written by hand rather 
 | Black Widow | `agi=95,ref=92` | Red Room training made her a peak human, not an enhanced one: her Reflexes were rated above Captain America's. Her skill ratings are unchanged. | https://en.wikipedia.org/wiki/Natasha_Romanoff_(Marvel_Cinematic_Universe) |
 | Cloud Strife | `spd=88,agi=92,str=91,end=90,tch=90,acc=84,ref=94,iq=80,clu=94,ldr=74` | Mako-enhanced, fights at SOLDIER level with the Buster Sword one-handed, and defeats Sephiroth in Final Fantasy VII and again in Advent Children (his and Sephiroth's records both say so). The row was close to an ordinary soldier's: Touch 76 and Accuracy 70 for the game's finest swordsman after Sephiroth. Reviewed proficiency raised from expert to master. | https://en.wikipedia.org/wiki/Cloud_Strife |
 
+## Jafar re-rated and Genie Jafar added (Cartoons pool, 2026-12-23)
+
+Owner's case (2026-12-23): the roster rates Jafar as the sorcerer of the second wish, but his ratings and record only covered the staff hypnosis and the cobra. Owner chose option B: raise the sorcerer at tier 3, level with Maleficent and Ursula, and add the genie of his third wish as a tier 4 form, level with Genie.
+
+**Jafar (sorcerer)**: `tch 84 to 94, acc 76 to 90, ref 64 to 72, clu 58 to 72`; body ratings unchanged.
+- Touch 94: as the most powerful sorcerer in the world he turns Jasmine into an hourglass prisoner and Abu into a toy, unravels Carpet, reverts Prince Ali to a street rat and walks through his own flames (Aladdin, 1992). Peers: Maleficent and Ursula 90, Elsa 97. Source: https://disney.fandom.com/wiki/Jafar.
+- Accuracy 90: exiles Aladdin to a frozen wasteland and lands fire breath on him in the palace fight. Sources: https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film), https://tvtropes.org/pmwiki/pmwiki.php/Characters/AladdinAntagonists.
+- Reflexes 72: catches Aladdin going for the lamp and answers at once with fire and the cobra; still not a physical fighter.
+- Clutch 72 (was 58, "shaky composure"): he wins the palace fight and has the upper hand on Hercules with summoned monsters ("Hercules and the Arabian Night", 1999); he loses to tricks that play on his ego, not under pressure. Source: https://ultimatepopculture.fandom.com/wiki/Hercules_and_the_Arabian_Night.
+- Measured: Battle Royale Damage fit 73.2 to 82.4 (Maleficent 85.8, Hades 81.6, Aladdin 84.6). Research move "Dark magic blasts" stays tier 3, now cited to the sorcerer feats instead of the genie wish.
+
+**Genie Jafar** (form of Jafar; Aladdin, 1992, third wish, and The Return of Jafar, 1994): `spd +8, str +10, siz +15, lep +12, end +15, tch +5, acc +5`.
+- Size and strength: he comes out of the lamp as a gigantic red genie (TV Tropes: The Return of Jafar).
+- Leaping +12 and Speed +8: he hovers as a genie.
+- Endurance +15: destroying his lamp is the only way to kill him (Wikipedia: The Return of Jafar).
+- Touch and Accuracy +5: genie magic over a sorcerer's, shown when he splits the palace gardens into lava and knocks Genie unconscious.
+- Attack profile: "Cosmic genie sorcery", tier 4, pierce .26, level with Genie's "Phenomenal cosmic power"; limit: cannot kill directly and is bound to his lamp. Source: https://en.wikipedia.org/wiki/The_Return_of_Jafar.
+- Like every tier 4 surge form (Fifth Spirit Elsa, King Thor) he fights with Apex rank 1 (data/variant-abilities.js). Measured, 300 seeded duels: Genie Jafar beats the freed Genie 100% (documented: he knocks Genie unconscious in The Return of Jafar), splits with Fifth Spirit Elsa (39%) and loses to Odin (0.3%). As a lone God-tier form his surge lands only part of the time. Sorcerer Jafar: Aladdin 58%, Elsa 52%, Ursula 40%, Maleficent 9%, Genie 0%. Regression duels: tests/jafar-duels.test.cjs.
+
 ## New character: Knull (MCU pool, added 2026-12-12)
 
 Order: spd agi str siz lep end tch acc ref iq clu ldr = `95,88,99,70,92,99,94,90,90,92,80,88`. Compared with the existing Marvel gods: Hela `95,86,96,66,...`, Gorr (who took All-Black from him) `96,86,90,66,...`, Thanos `83,87,99,94,...`. Research record: `research/option-c/batches/claude-mcu-20261212-knull.json`.

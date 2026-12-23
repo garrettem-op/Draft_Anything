@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson is not undead, a ghost or a spirit of the dead."],
  "toons:Ice King": ["no","A living being, never brought back from death."],
  "toons:Jafar": ["no","Jafar is not undead, a ghost or a spirit of the dead."],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: a living genie bound to a lamp, not undead, a ghost or a spirit of the dead."],
  "toons:Jasmine": ["no","Jasmine is not undead, a ghost or a spirit of the dead."],
  "toons:Jerry": ["no","Jerry is not undead, a ghost or a spirit of the dead."],
  "toons:Johnny Bravo": ["no","Johnny Bravo is not undead, a ghost or a spirit of the dead."],

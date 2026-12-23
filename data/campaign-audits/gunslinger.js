@@ -1674,6 +1674,7 @@
  "toons:Homer Simpson": ["no","Homer Simpson does not fire a handheld firearm or blaster in combat."],
  "toons:Ice King": ["no","Never fires a gun in a fight."],
  "toons:Jafar": ["no","Jafar does not fire a handheld firearm or blaster in combat."],
+ "toons:Jafar|Genie Jafar": ["no","Genie Jafar, a form of Jafar: does not fire a handheld firearm or blaster in this form."],
  "toons:Jasmine": ["no","Jasmine does not fire a handheld firearm or blaster in combat."],
  "toons:Jerry": ["no","Jerry does not fire a handheld firearm or blaster in combat."],
  "toons:Johnny Bravo": ["no","Johnny Bravo does not fire a handheld firearm or blaster in combat."],

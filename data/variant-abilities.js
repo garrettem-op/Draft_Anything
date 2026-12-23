@@ -130,6 +130,7 @@
     ['toons:Popeye','Spinach-Powered Popeye','Spinach Punch','melee,toon','melee','',4,'unbreakable','Temporary spinach-fueled transformation.'],
     ['toons:Aang','Avatar State Aang','Avatar State Elements','elemental,magic','elemental','psychic',4,'lift','Avatar State can be dangerous if interrupted.'],
     ['toons:Mickey Mouse','Sorcerer\'s Apprentice Mickey','Enchanted Brooms','magic,toon','magic','',3,'chaos','Poor spell control can backfire.'],
+    ['toons:Jafar','Genie Jafar','Cosmic genie sorcery','magic,elemental','magic','',4,'chaos','Genie rules (The Return of Jafar, 1994): he cannot kill directly and is bound to his lamp, which destroys him if it is destroyed. Owner ruling 2026-12-23: tier 4.'],
     ['toons:Elsa','Fifth Spirit Elsa','Fifth Spirit Elements','elemental,magic','elemental','',4,'lift','Spiritual role and physical combat are not equivalent.'],
     ['toons:SpongeBob SquarePants','Invincibubble SpongeBob','Invincibubble Bounce','toon,regeneration','toon','',3,'unbreakable','Cartoon durability is contextual, not absolute.']
   ];
