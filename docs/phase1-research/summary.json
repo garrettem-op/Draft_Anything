@@ -24,12 +24,12 @@
     "base": 1456,
     "forms": 317,
     "cells": 28368,
-    "yes": 3138,
-    "no": 9714,
-    "needsReview": 15516,
+    "yes": 3166,
+    "no": 9792,
+    "needsReview": 15410,
     "existingSourceYes": 1478,
     "existingCarryoverYes": 255,
-    "existingTraitYes": 752,
+    "existingTraitYes": 780,
     "individualFormYes": 450,
     "individualFormNo": 515,
     "explicitDisputeNo": 29,
@@ -47,9 +47,9 @@
       "nba": {
         "characters": 134,
         "forms": 0,
-        "yes": 134,
-        "no": 1904,
-        "needsReview": 106
+        "yes": 162,
+        "no": 1982,
+        "needsReview": 0
       },
       "mcu": {
         "characters": 184,
