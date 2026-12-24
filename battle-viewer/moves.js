@@ -7,6 +7,7 @@
  *
  * POSES                     -> how the arms and legs are held (plain data, see below)
  * exchange(o)               -> a whole exchange: poses over time for both fighters, sparks, dust, sounds
+ * shot(o)                   -> a knockout from range: gather, let go, hit
  * strike(o)                 -> one ordinary blow: poses over time for the attacker
  * sample(track, t)          -> the pose at a moment (a pure function of time)
  *
@@ -47,6 +48,10 @@
     cutDown: pose({ lean: .2, x: 12, af: [22, 30], reach: [1.35, 1, 1, 1], ab: [150, 120], lf: [44, 96], lb: [134, 116] }),
     cutLow: pose({ lean: .06, x: -2, af: [130, 150], ab: [110, -30], lf: [50, 108], lb: [134, 78] }),
     cutUp: pose({ lean: -.06, x: 12, af: [-30, -46], reach: [1.35, 1, 1, 1], ab: [140, 100] }),
+    // Something thrown or fired: draw it in, then let it go and ride the kick.
+    gather: pose({ lean: -.2, x: -4, af: [120, 10], ab: [140, 40], lf: [66, 104], lb: [130, 84] }),
+    cast: pose({ lean: .1, x: 4, af: [-6, -4], ab: [-4, -6], reach: [1.3, 1.7, 1, 1], lf: [46, 96], lb: [132, 116] }),
+    hang: pose({ y: 24, lean: -.12, af: [-60, -110], ab: [-120, -70], lf: [74, 100], lb: [104, 126] }),
     // What the other fighter does about it.
     block: pose({ lean: -.1, x: -5, af: [-24, -96], ab: [-10, -84], lf: [58, 100], lb: [122, 98] }),
     blockLow: pose({ lean: -.06, x: -4, af: [58, 20], ab: [70, 8], lf: [18, 104], lb: [96, 92] }),
@@ -186,6 +191,16 @@
     if (!o.ko) { put(B, end - .5, 'guard', 'soft'); put(B, end, 'rest', 'run'); }
     return { t0: o.t0, ti, end, in: RUN_IN, out: .5, A, B, contacts, dust, finish, at: m.at };
   }
+  /* A knockout from range: they square up with room between them, the attacker gathers and lets go, the
+   * other braces and is hit. o: { t0, d, release, grip } -> as exchange(), plus `t`, when the attack starts. */
+  function shot(o) {
+    const A = [], B = [], go = o.t0 + RUN_IN, t = go + .08, ti = t + o.d * .55, off = t + o.d * o.release, end = ti + 1.35;
+    put(A, o.t0, 'rest'); put(B, o.t0, 'rest'); put(A, go, 'guard', 'run'); put(B, go, 'guard', 'run');
+    put(A, off - .07, 'gather', 'soft'); put(A, off, 'cast', 'snap'); put(A, ti + .45, 'cast', 'soft'); put(A, end - .5, 'guard', 'soft'); put(A, end, 'rest', 'run');
+    if (o.grip) { put(B, off, 'guard', 'soft'); put(B, off + .2, 'hang', 'soft'); put(B, ti, 'hang', 'soft'); }
+    else { put(B, off, 'ready', 'soft'); put(B, ti - .02, 'block', 'soft'); }
+    return { t0: o.t0, t, ti, end, in: RUN_IN, out: .5, A, B, contacts: [], dust: [], finish: 'cast', at: 'mid' };
+  }
   /* An ordinary blow, thrown in the time the attack already takes. o: { t, d, ti, seed, style, by: {blade, giant} } */
   function strike(o) {
     const kind = kindOf(o.by), track = [];
@@ -206,7 +221,7 @@
     return track;
   }
 
-  const api = { POSES, MOVES, ROUTINES, exchange, strike, reaction, sample, mix };
+  const api = { POSES, MOVES, ROUTINES, exchange, shot, strike, reaction, sample, mix };
   if (root) root.DA_BATTLE_MOVES = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

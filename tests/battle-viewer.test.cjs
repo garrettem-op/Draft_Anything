@@ -200,19 +200,22 @@ test('blows are staged from the engine events: holds, ground marks and thrown kn
 
 test('close-up fights are staging only: one blow at a time lands, and it is the one the engine reported', () => {
   const moves = require('../battle-viewer/moves.js');
-  let fights = 0;
+  let fights = 0; const ways = new Set();
   for (const { s, armyIds } of cases) {
     const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
-    assert.ok(tl.duels.length <= 7);
+    const kos = tl.events.filter(e => e.ko && e.A && e.T);
+    for (const e of kos) { assert.ok(tl.duels.some(D => D.e === e), 'seed ' + s + ': every knockout gets a close-up, whatever caused it'); ways.add(e.shot ? 'as it is' : e.lunge ? 'exchange' : 'shot'); }
+    assert.ok(tl.duels.length <= Math.max(7, kos.length));
     tl.duels.forEach((D, i) => {
       fights++;
-      assert.ok(D.e.type === 'hit' && D.e.ti === D.ti && D.t0 < D.ti && D.ti < D.end, 'the exchange ends on the reported blow');
-      assert.ok(D.att === D.e.A && D.def === D.e.T && D.att.side !== D.def.side);
+      assert.ok(D.e.type !== 'miss' && D.e.ti === D.ti && D.t0 < D.ti && D.ti < D.end, 'the exchange ends on the reported blow');
+      assert.ok(D.att === D.e.A && D.def === D.e.T && (D.solo || D.att.side !== D.def.side));
       if (i) assert.ok(D.t0 >= tl.duels[i - 1].end, 'one exchange at a time');
       // Nothing else is thrown while the camera is close in, and no health changes before the deciding blow.
       for (const e of tl.events) if (e.A && e !== D.e) assert.ok(e.t + e.d <= D.t0 || e.t >= D.end, 'seed ' + s + ' event ' + e.i);
       for (const f of tl.fighters) assert.ok(!f.hp.some(h => h[0] > D.t0 && h[0] < D.ti), f.name);
       for (const q of D.contacts) assert.ok(q.t > D.t0 && q.t < D.ti);
+      if (D.solo) return;
       for (const track of [D.A, D.B]) for (let j = 0; j < track.length; j++) {
         assert.ok(!j || track[j].t > track[j - 1].t);
         for (const limb of ['af', 'ab', 'lf', 'lb']) assert.ok(track[j].p[limb].every(Number.isFinite));
@@ -223,7 +226,7 @@ test('close-up fights are staging only: one blow at a time lands, and it is the 
       if (D.e.ko) { const p = viewer.posAt(tl, D.def, D.ti - .001), q = viewer.posAt(tl, D.def, D.ti + .001); assert.ok(Math.hypot(p.x - q.x, p.y - q.y) < 6, 'a knocked-out fighter falls from where the exchange was'); }
     });
   }
-  assert.ok(fights > 10);
+  assert.ok(fights > 10 && ways.has('exchange') && ways.has('shot'), [...ways].join());
   for (const m of Object.values(moves.MOVES)) for (const name of [m.wind, m.hit, ...m.defence]) assert.ok(moves.POSES[name], name);
 });
 

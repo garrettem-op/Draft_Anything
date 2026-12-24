@@ -68,23 +68,29 @@
     return { x: o0.x + o.x * (easeOut(k) * .88 + b * .12), y: o0.y + o.y * (easeOut(k) * .88 + b * .12), z: Math.sin(k * Math.PI) * o.high + Math.sin(b * Math.PI) * 9, k };
   }
   // ------------------------------------------------- close-up fights
-  // The big hand-to-hand blows (knockouts, signature moves) are fought out as an exchange of blows with the
-  // camera close in. They take the stage alone, so a battle gets only so many.
+  // Every knockout is shown close in, whatever caused it: hand-to-hand ones as an exchange of blows, blasts and
+  // spells as a shot across open ground, the rest (volleys, rebounds, friendly fire) as they are, only closer.
+  // They take the stage alone. Big hand-to-hand blows fill up the rest when a battle has few knockouts.
   const DUELS = 7;
   const BLADED = new Set(['sword', 'saber', 'saber2', 'axe', 'scythe', 'hammer', 'club', 'staff', 'spear', 'trident']);
   const kitOf = f => ({ giant: f.giant, blade: !!f.figure && BLADED.has(f.figure.prop) });
   function chooseDuels(ordered, get) {
-    const list = [];
+    const list = [], kos = new Map();
     ordered.forEach((e, i) => {
-      if (e.type !== 'hit' || e.friendlyFire || (e.tactic && e.tactic.guard)) return;
+      if (e.type === 'miss' || (e.tactic && e.tactic.guard)) return;
+      if (e.ko) { if (get(e.side, e.attacker) && get(e.friendlyFire ? e.side : 1 - e.side, e.target)) kos.set(i, 'solo'); }
+      if (e.type !== 'hit' || e.friendlyFire) return;
       const A = get(e.side, e.attacker), T = get(1 - e.side, e.target), sig = !!e.move && e.move !== 'Standard attack';
       if (!A || !T || !A.figure || !T.figure || A.role === 'troops' || T.role === 'troops') return;
-      if (!FX.styleOf({ type: e.type, sig, move: e.move, domain: e.domain, seed: i, by: A }).lunge) return;
+      const close = FX.styleOf({ type: e.type, sig, move: e.move, domain: e.domain, seed: i, by: A }).lunge;
+      if (e.ko) { kos.set(i, close ? 'exchange' : 'shot'); return; }
+      if (!close) return;
       // A blow named after something that is fired (heat vision, a blast) is not a fist fight.
       const rule = sig && FX.RULES.find(r => r[1].test(e.move.toLowerCase())); if (rule && !FX.LUNGE.has(rule[0])) return;
-      list.push([i, (e.ko ? 3 : 0) + (sig ? 1 : 0) + (e.finisher ? .5 : 0) + clamp((e.absorbed || 0) / 400, 0, .9)]);
+      list.push([i, (sig ? 1 : 0) + (e.finisher ? .5 : 0) + clamp((e.absorbed || 0) / 400, 0, .9)]);
     });
-    return new Set(list.sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, DUELS).map(x => x[0]));
+    for (const [i] of list.sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, Math.max(0, DUELS - kos.size))) kos.set(i, 'exchange');
+    return kos;
   }
   // The exchange a fighter is in at time t, if any.
   const duelOf = (f, t) => { for (const D of f.duels) if (t >= D.t0 && t < D.end) return D; return null; };
@@ -93,7 +99,7 @@
     const go = easeInOut(clamp((t - D.t0) / D.in, 0, 1)) * (1 - easeInOut(clamp((t - (D.end - D.out)) / D.out, 0, 1)));
     const pose = MOVES.sample(mine ? D.A : D.B, t), k = figH(f) / 100;
     // They meet a little in front of the one who is hit, level with each other, close enough to touch.
-    const mid = lerp(T.x, A.x, .22), x = mid - D.dir * (mine ? 1 : -1) * D.gap / 2;
+    const mid = lerp(T.x, A.x, D.mid), x = mid - D.dir * (mine ? 1 : -1) * D.gap / 2;
     return { x: lerp(p.x, x, go) + (mine ? D.dir : -D.dir) * pose.x * k, y: lerp(p.y, lerp(T.y, A.y, .15) + (figH(D.att) - figH(D.def)) * .23 * (mine ? -1 : 1), go), z: pose.y * k, pose };
   }
   // How the arms and legs are held at time t; null leaves the figure standing as it always does.
@@ -112,7 +118,7 @@
       const w = easeInOut(clamp((t - D.t0 + .15) / .5, 0, 1)) * (1 - easeInOut(clamp((t - D.end + .55) / .7, 0, 1)));
       if (w <= 0) continue;
       const T = fighterBase(tl, D.def, D.ti), A = fighterBase(tl, D.att, D.ti);
-      sum += w; x += w * lerp(T.x, A.x, .22); y += w * (lerp(T.y, A.y, .15) - 12); zoom += w * D.zoom; if (!best || w > best) best = w;
+      sum += w; x += w * lerp(T.x, A.x, D.mid); y += w * (lerp(T.y, A.y, D.solo ? 0 : .15) - 12); zoom += w * D.zoom; if (!best || w > best) best = w;
     }
     return sum ? { k: best, x: x / sum, y: y / sum, zoom: zoom / sum } : { k: 0, x: VW / 2, y: VH / 2, zoom: 1 };
   }
@@ -160,7 +166,7 @@
       while (j < ordered.length && j <= i + 3 && !ordered[j].ko) j++;
       if (j < ordered.length && j <= i + 3) { ordered.splice(j, 0, ordered.splice(i, 1)[0]); i = j; }
     }
-    const duelists = MOVES ? chooseDuels(ordered, get) : new Set(), duels = [];
+    const duelists = MOVES ? chooseDuels(ordered, get) : new Map(), duels = [];
     let busy = 0; // when the blows already started are over
     ordered.forEach((src, i) => {
       const e = { ...src, i };
@@ -181,11 +187,22 @@
         e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
           Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: e.move, domain: e.domain, seed: i, by: e.A }));
-          if (duelists.has(i)) {
+          const how = duelists.get(i), tall = Math.max(figH(e.A), figH(e.T));
+          if (how === 'solo') {
+            // Staged where it happens; the camera goes to the one who falls.
+            e.d = 1.3; e.t = t + .4; e.ti = e.t + e.d * .55;
+            e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), 1.8, 3), contacts: [], dust: [], at: 'mid' };
+            duels.push(e.shot);
+          } else if (how === 'shot') {
+            const D = MOVES.shot({ t0: t, d: 1.7, release: REL, grip: e.style === 'grip' });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: clamp(330 / tall, 1.6, 2.9) });
+            e.duel = D; e.d = 1.7; e.t = D.t; e.ti = D.ti; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+          } else if (how) {
             const D = MOVES.exchange({ t0: t, seed: i * 31 + 7, move: e.sig ? e.move : '', ko: !!e.ko, a: kitOf(e.A), b: kitOf(e.T) });
-            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / Math.max(figH(e.A), figH(e.T)), 2, 4) });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .22, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / tall, 2, 4) });
             e.duel = D; e.d = 1; e.ti = D.ti; e.t = D.ti - .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
-          } else if (MOVES && e.lunge) {
+          }
+          if (MOVES && e.lunge && !e.duel) {
             if (e.A.figure) e.A.moves.push(MOVES.strike({ t: e.t, d: e.d, ti: e.ti, seed: i * 31 + 7, style: e.style, sig: e.sig, move: e.move, by: kitOf(e.A) }));
             if (e.T.figure) e.T.moves.push({ track: MOVES.reaction({ ti: e.ti, miss: e.type === 'miss', seed: i * 31 + 7 }) });
           }
@@ -212,7 +229,7 @@
         }
       }
       events.push(e);
-      if (e.duel) busy = t = e.duel.end + .05; else { if (strike) busy = Math.max(busy, e.t + e.d); t += step * w; }
+      if (e.duel || e.shot) busy = t = (e.duel || e.shot).end + .05; else { if (strike) busy = Math.max(busy, e.t + e.d); t += step * w; }
     });
     for (const f of fighters) {
       if (!f.early) f.showT = f.enterT;
@@ -284,7 +301,7 @@
         const far = 70 + 60 * clamp((e.incoming || e.absorbed || 0) / 260, 0, 1);
         const x = clamp(b.x + (b.x - a.x) / len * far, 50, VW - 50), y = clamp(b.y + (b.y - a.y) / len * far * .7, HUD + 70, VH - 80);
         e.T.throwBy = { x: x - b.x, y: y - b.y, high: 34 + 26 * heavy, spin: Math.sign(b.x - a.x) || 1, burn: e.impact === 'explosion' };
-        e.T.limp = !!e.lunge;
+        e.T.limp = !!(e.lunge || e.duel || e.shot);
         // A fighter who falls in an exchange is thrown from where the exchange was.
         if (D) { const h = fighterBase(tl, e.T, e.ti); e.T.throwBy.from = { x: b.x - h.x, y: b.y - h.y }; }
       }
@@ -1057,16 +1074,16 @@
     // A figure that has been knocked out is flying away: the blow stays where it landed.
     const a = fighterPos(tl, e.A, t), b = t >= e.T.koT ? fighterBase(tl, e.T, t) : fighterPos(tl, e.T, t), from = t >= e.T.koT && e.T.throwBy && e.T.throwBy.from;
     if (from) { b.x += from.x; b.y += from.y; }
-    const ay = a.y - (e.A.flyer ? 12 : 0), by = b.y - (e.T.flyer ? 12 : 0);
+    const ay = a.y - (e.A.flyer && !e.duel ? 12 : 0), by = b.y - (e.T.flyer && !e.duel ? 12 : 0) - (e.duel && t < e.T.koT ? b.z || 0 : 0);
     const big = e.sig || !!e.finisher, power = clamp((e.incoming || 40) / 160, .6, 2);
     const off = miss ? { x: (hash(e.i * 5) - .5) * 90, y: (hash(e.i * 5 + 1) - .5) * 90 - 40 } : { x: 0, y: 0 };
     const tx = b.x + off.x, ty = by + off.y;
     // Cast attacks leave from where the attacker stands; lunging ones are drawn at the target.
-    const home = e.lunge ? a : fighterBase(tl, e.A, t);
-    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A), footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer ? 12 : 0),
+    const home = e.lunge || e.duel ? a : fighterBase(tl, e.A, t);
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A), footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0),
       bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
-      const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1);
+      const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1) * (e.duel || e.shot ? .5 : 1); // close in, half the size fills the picture
       FX.drawImpact(c, { impact: e.impact, style: e.style, color: e.color, s: clamp(v / .45, 0, 1), v, t, bx: b.x, by, R, rT: e.T.r, seed: e.i * 17 + 3, big, ko: e.ko, dir: e.dir || 0, foot: feet(e.T), air: tl.air });
       if (v < 1.2) {
         // Numbers pop, then arc away with the blow and drop.
@@ -1107,7 +1124,7 @@
     // The deciding blow: a ring and long streaks out of the point of contact.
     const v = t - D.ti;
     if (v >= 0 && v < .5) {
-      const b = duelSpot(tl, D, D.def, D.ti), x = b.x - D.dir * figH(D.def) * .2, y = b.y + { high: -.2, mid: .1, low: .3 }[D.at] * figH(D.def), big = D.e.ko ? 1.5 : 1, q = v / .5;
+      const b = D.solo ? fighterBase(tl, D.def, D.ti) : duelSpot(tl, D, D.def, D.ti), x = b.x - D.dir * figH(D.def) * .2, y = b.y + { high: -.2, mid: .1, low: .3 }[D.at] * figH(D.def), big = D.e.ko ? 1.5 : 1, q = v / .5;
       c.globalAlpha = (1 - q) * .8; c.strokeStyle = '#fff'; c.lineWidth = 9 * (1 - q) * k; c.beginPath(); c.arc(x, y, (20 + 95 * easeOut(q)) * k * big, 0, 7); c.stroke();
       burst(c, x - D.dir * -14 * k, y, 54 * k * big, v / .36, D.e.i * 29 + 3, '#ffb14a');
     }
@@ -1561,7 +1578,7 @@
     // The two in a close-up fight stand in front of everyone else, who fall into shadow.
     const pair = f => cam.k > 0 && tl.duels.some(D => (f === D.att || f === D.def) && t >= D.t0 && t < D.end + .4);
     for (const f of order) if (!pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
-    if (cam.k > 0) { c.fillStyle = 'rgba(8,10,22,' + (.62 * cam.k).toFixed(3) + ')'; c.fillRect(-60, -60, VW + 120, VH + 120); }
+    if (cam.k > 0) { c.fillStyle = 'rgba(8,10,22,' + (.74 * cam.k).toFixed(3) + ')'; c.fillRect(-60, -60, VW + 120, VH + 120); }
     for (const f of order) if (pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
     for (const D of tl.duels) part(c, cache, 'a close-up fight', () => drawDuel(c, tl, D, t));
     for (const e of tl.events) {
