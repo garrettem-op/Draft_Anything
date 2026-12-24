@@ -25,7 +25,19 @@
       "women": false,
       "kids": true,
       "red": true,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-jason.php"
   },
@@ -53,7 +65,19 @@
       "women": false,
       "kids": true,
       "red": false,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-billy.php"
   },
@@ -81,7 +105,19 @@
       "women": false,
       "kids": true,
       "red": false,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-zack.php"
   },
@@ -109,7 +145,19 @@
       "women": true,
       "kids": true,
       "red": false,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-trini.php"
   },
@@ -137,7 +185,19 @@
       "women": true,
       "kids": true,
       "red": false,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-kim.php"
   },
@@ -165,7 +225,19 @@
       "women": false,
       "kids": true,
       "red": false,
-      "mortal": false
+      "mortal": false,
+      "flight": false,
+      "magic": false,
+      "psychic": false,
+      "aquatic": false,
+      "fire": false,
+      "ice": false,
+      "electric": false,
+      "tech": true,
+      "stealth": false,
+      "teleport": true,
+      "healing": false,
+      "giants": false
     },
     "source": "https://rangercentral.com/database/1993_mightymorphin/rg-tommy2.php"
   }
@@ -196,7 +268,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -224,7 +308,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -251,7 +347,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -278,7 +386,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -305,7 +425,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -332,7 +464,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -359,7 +503,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": true,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -386,7 +542,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -413,7 +581,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -440,7 +620,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -467,7 +659,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -494,7 +698,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -521,7 +737,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -548,9 +776,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false,
+        "kids": true,
         "magic": true,
-        "fire": true
+        "fire": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": true,
+        "giants": true
       }
     },
     {
@@ -579,9 +817,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false,
+        "kids": true,
         "magic": true,
-        "fire": true
+        "fire": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": true,
+        "giants": false
       }
     },
     {
@@ -613,10 +861,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false,
+        "kids": true,
         "magic": true,
         "fire": true,
-        "flight": true
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": true,
+        "giants": false
       },
       "gearSource": "https://ranger-retrocenter.com/seasons/14-power-rangers-mystic-force/prmf-arsenal/red-dragon-fire-ranger/"
     },
@@ -644,7 +901,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -672,7 +941,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -699,7 +980,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -727,7 +1020,18 @@
         "red": true,
         "mortal": false,
         "kids": false,
-        "fire": true
+        "fire": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -755,7 +1059,18 @@
         "red": true,
         "mortal": false,
         "kids": false,
-        "fire": true
+        "fire": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -782,7 +1097,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -809,7 +1136,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -836,7 +1175,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -863,7 +1214,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -890,7 +1253,19 @@
         "women": false,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -917,7 +1292,19 @@
         "women": true,
         "red": true,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -943,7 +1330,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -969,7 +1369,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -995,7 +1408,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": true
       }
     },
     {
@@ -1021,7 +1447,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": true,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -1047,7 +1486,20 @@
       "eligibility": {
         "women": true,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -1073,7 +1525,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -1099,7 +1564,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -1125,7 +1603,20 @@
       "eligibility": {
         "women": false,
         "red": true,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     }
   ],
@@ -1155,7 +1646,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1182,7 +1685,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1209,7 +1724,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1236,7 +1763,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1263,7 +1802,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1290,7 +1841,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1317,7 +1880,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": true,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1344,7 +1919,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1371,7 +1958,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1399,7 +1998,18 @@
         "red": false,
         "mortal": false,
         "kids": false,
-        "aquatic": true
+        "aquatic": true,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1428,7 +2038,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1455,7 +2077,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1482,8 +2116,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false,
-        "magic": true
+        "kids": true,
+        "magic": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": true
       }
     },
     {
@@ -1511,8 +2156,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false,
-        "magic": true
+        "kids": true,
+        "magic": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1539,7 +2195,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1566,7 +2234,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1594,7 +2274,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1621,7 +2313,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1648,7 +2352,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": true,
+        "giants": false
       }
     },
     {
@@ -1675,7 +2391,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": true,
+        "fire": false,
+        "ice": true,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1702,7 +2430,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1731,7 +2471,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1758,8 +2510,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false,
-        "magic": true
+        "kids": true,
+        "magic": true,
+        "flight": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1786,7 +2549,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1813,7 +2588,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1840,7 +2627,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1866,7 +2665,20 @@
       "eligibility": {
         "women": false,
         "red": false,
-        "mortal": false
+        "mortal": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -1892,7 +2704,20 @@
       "eligibility": {
         "women": false,
         "red": false,
-        "mortal": false
+        "mortal": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     }
   ],
@@ -1921,7 +2746,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -1949,7 +2786,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": true
       }
     },
     {
@@ -1976,7 +2825,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2003,7 +2864,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2030,7 +2903,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2059,7 +2944,18 @@
         "red": false,
         "mortal": false,
         "kids": false,
-        "stealth": true
+        "stealth": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": true,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2086,7 +2982,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2113,7 +3021,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2140,7 +3060,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2167,7 +3099,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2194,7 +3138,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": true,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2221,7 +3177,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     }
   ],
@@ -2250,7 +3218,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2278,7 +3258,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2305,7 +3297,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2332,7 +3336,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2359,7 +3375,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2386,7 +3414,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2413,7 +3453,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2440,7 +3492,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2467,7 +3531,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2494,7 +3570,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2521,7 +3609,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2548,7 +3648,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2575,7 +3687,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2602,7 +3726,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2629,7 +3765,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2657,7 +3805,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2684,7 +3844,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2711,7 +3883,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2738,7 +3922,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2765,7 +3961,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2792,7 +4000,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2819,7 +4039,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2845,7 +4077,20 @@
       "eligibility": {
         "women": true,
         "red": false,
-        "mortal": false
+        "mortal": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false,
+        "kids": false
       }
     },
     {
@@ -2873,7 +4118,18 @@
         "red": false,
         "mortal": false,
         "magic": true,
-        "electric": true
+        "electric": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": true,
+        "kids": true
       }
     }
   ],
@@ -2902,7 +4158,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2930,7 +4198,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2958,7 +4238,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -2985,7 +4277,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3012,7 +4316,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3039,7 +4355,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3066,7 +4394,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3093,7 +4433,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3120,7 +4472,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3147,7 +4511,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3174,8 +4550,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false,
-        "magic": true
+        "kids": true,
+        "magic": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": true
       }
     },
     {
@@ -3203,8 +4590,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false,
-        "magic": true
+        "kids": true,
+        "magic": true,
+        "flight": true,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3231,7 +4629,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3258,7 +4668,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3285,7 +4707,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": true,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": true,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3312,7 +4746,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3339,7 +4785,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3366,7 +4824,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3393,7 +4863,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": true,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3420,7 +4902,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3447,7 +4941,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     }
   ],
@@ -3477,7 +4983,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3504,7 +5022,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": true,
+        "aquatic": true,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3531,7 +5061,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3558,7 +5100,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": true
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": true,
+        "teleport": true,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3587,7 +5141,17 @@
         "mortal": false,
         "kids": false,
         "magic": true,
-        "ice": true
+        "ice": true,
+        "flight": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": true,
+        "healing": true,
+        "giants": true
       }
     },
     {
@@ -3614,7 +5178,19 @@
         "women": false,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": false,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     },
     {
@@ -3641,7 +5217,19 @@
         "women": true,
         "red": false,
         "mortal": false,
-        "kids": false
+        "kids": true,
+        "flight": false,
+        "magic": false,
+        "psychic": false,
+        "aquatic": false,
+        "fire": false,
+        "ice": false,
+        "electric": false,
+        "tech": true,
+        "stealth": false,
+        "teleport": false,
+        "healing": false,
+        "giants": false
       }
     }
   ]

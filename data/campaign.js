@@ -553,11 +553,15 @@ function campaignDispositionNote(c,tag,form){
   if(!entry)return null;
   return (entry[0]==='unresolved'?'Open research question: ':'Reviewed: ')+entry[1];
 }
+function campaignRanger(c){
+  const bases=c?.pool==='rangers'&&typeof window!=='undefined'?window.DA_RANGERS?.bases:null;
+  return bases&&Object.hasOwn(bases,c.n)?bases[c.n]:null;
+}
 function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
-  if(c.pool==='rangers'){
-    const ranger=window.DA_RANGERS?.bases[c.n];
-    if(ranger && Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
+  const ranger=campaignRanger(c);
+  if(ranger){
+    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
   }
   if(trait==='mortal'&&c.pool==='nba')
     return {allowed:true,source:'nba-pool',reason:'Basketball participants have ordinary human bodies.'};
@@ -597,8 +601,9 @@ function campaignPassesStats(c,conditions){
 function campaignHoldsAcceptedTag(c,acceptedTags){
   // null means no roster record; [] means reviewed with no qualifying tags.
   // Both fail closed unless a separate approved player appeal exists.
-  // All catalogued Ranger mantles rely on morphed armor, including magic-powered forms.
-  if(c.pool==='rangers' && typeof window!=='undefined' && Object.hasOwn(window.DA_RANGERS?.bases || {},c.n) && acceptedTags.includes('tech'))return true;
+  // Ranger mantles carry their own reviewed rulings; all of them rely on morphed armor, so all pass tech.
+  const ranger=campaignRanger(c);
+  if(ranger && acceptedTags.some(tag=>ranger.eligibility[tag]===true))return true;
   const owned=typeof characterAbilityTags==='function'?characterAbilityTags(c):null;
   if(Array.isArray(owned))return acceptedTags.some(tag=>owned.includes(tag));
   if(owned&&typeof owned.has==='function')return acceptedTags.some(tag=>owned.has(tag));
@@ -655,7 +660,10 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
       const isDisputed=typeof CHARACTER_ABILITY_DISPUTES!=='undefined'&&
         CHARACTER_ABILITY_DISPUTES.some(d=>d.verdict==='incorrect'&&d.id===c.pool+':'+c.n&&d.tag===rule);
       if(isDisputed)return fail('A reviewed ability ruling explicitly rejects this tag.','reviewed-ability-dispute');
-      if(!(rule&&typeof KnowledgeEngine!=='undefined'&&KnowledgeEngine.has(c,rule)))
+      const appealed=rule&&typeof KnowledgeEngine!=='undefined'&&KnowledgeEngine.has(c,rule);
+      if(!appealed&&campaignRanger(c)?.eligibility[rule]===false)
+        return fail('Reviewed: '+campaignRanger(c).wearer+' does not qualify in Mighty Morphin Power Rangers.','ranger-incarnation');
+      if(!appealed)
         return fail(campaignDispositionNote(c,rule)||'No verified '+rule+' ability tag or approved appeal is recorded for this character.',
           campaignDispositionNote(c,rule)?'reviewed-disposition':'missing-ability-evidence');
     }
