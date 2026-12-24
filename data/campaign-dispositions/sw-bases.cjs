@@ -28,7 +28,8 @@ module.exports = { records: {
     }),
 
   'starwars:The Father': rec('starwars:The Father', 'Star Wars Canon (The Clone Wars season 3, Mortis arc); the Legends article treats the same events',
-    { f: S(WK + 'Father_(Mortis)', 'Powers and abilities: wings and flight, teleport while testing Anakin, memory purge, absorbing lightning; Immortality') },
+    { pic: S('https://www.starwars.com/databank/father', 'Databank picture: gray skin, beard and robes; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      f: S(WK + 'Father_(Mortis)', 'Powers and abilities: wings and flight, teleport while testing Anakin, memory purge, absorbing lightning; Immortality') },
     {
       flight: d('yes', 'The Father sprouts wings from his back and flies to his fighting children.', ['f']),
       magic: d('no', 'He uses the Force as the keeper of the balance, stripping his children of animal forms, and the page describes no spell or alchemy.', ['f']),
@@ -43,14 +44,14 @@ module.exports = { records: {
       healing: d('no', 'The Daughter revives Ahsoka with her own life force, and the Father page lists no healing of his own.', ['f']),
       giants: d('no', 'In the Mortis arc he stands among Anakin, Obi-Wan and Ahsoka at human scale.', ['f']),
       women: d('no', 'The Father is male in every depiction in the Mortis arc and its Legends article.', ['f']),
-      red: open('The page describes smooth gray skin and a long flowing beard, but not the colors of his clothing.',
-        'The color of the Father\'s robes in The Clone Wars.', 'A frame or official artwork of the Father.', ['f']),
+      red: d('no', 'The Father is shown with gray skin, a gray beard and pale gray robes. The project owner viewed the picture and ruled him not red.', ['pic']),
       kids: d('no', 'He is wizened and ancient with a long beard, having lived for eons, so not a child.', ['f']),
       mortal: d('no', 'He is immortal until the Dagger of Mortis kills him, and he wields the Force and flight.', ['f'])
     }),
 
   'starwars:The Son': rec('starwars:The Son', 'Star Wars Canon (The Clone Wars season 3, Mortis arc); the Legends article treats the same events',
-    { rt: S('https://comicvine.gamespot.com/forums/gen-discussion-1/the-son-of-mortis-respect-thread-1773886/', 'Feats: teleported out of Anakin\'s room, onto the flying ship, into the monastery'),
+    { pic: S('https://www.starwars.com/databank/son', 'Databank picture: black suit with thin red piping; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      rt: S('https://comicvine.gamespot.com/forums/gen-discussion-1/the-son-of-mortis-respect-thread-1773886/', 'Feats: teleported out of Anakin\'s room, onto the flying ship, into the monastery'),
       s: S(WK + 'Son', 'Powers and abilities: flight, red Force lightning, visions, stealth entry; Mortality after the Dagger') },
     {
       flight: d('yes', 'The Son flies in his gargoyle form and can also fly without that form.', ['s']),
@@ -66,14 +67,14 @@ module.exports = { records: {
       healing: d('no', 'The Son page lists no healing, only the dark side and visions.', ['s']),
       giants: d('no', 'The Son stands at human scale against Anakin and Obi-Wan in the Mortis arc.', ['s']),
       women: d('no', 'The Son is male in every depiction in the Mortis arc and in the Legends article.', ['s']),
-      red: open('His lightning is red, but the page does not describe the color of his clothing, skin or eyes.',
-        'The Son\'s costume colors in The Clone Wars.', 'A frame or official artwork of the Son.', ['s']),
+      red: d('no', 'The Son wears a black suit with thin red piping, with red face markings and eyes as accents. The project owner viewed the picture and ruled him not red.', ['pic']),
       kids: d('no', 'The Son is an ancient being born of the Father, shown as an adult.', ['s']),
       mortal: d('no', 'He was immortal on Mortis and loses that only when the Father uses the Dagger; he also flies and wields lightning.', ['s'])
     }),
 
   'starwars:The Daughter': rec('starwars:The Daughter', 'Star Wars Canon (The Clone Wars season 3, Mortis arc); the Legends article treats the same events',
-    { d: S(WK + 'Daughter', 'Powers and abilities: griffin flight, restoring Ahsoka, deflecting lightning; Physical description 2.13 m') },
+    { pic: S('https://www.starwars.com/databank/daughter', 'Databank picture: pale gold clothing, green hair; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      d: S(WK + 'Daughter', 'Powers and abilities: griffin flight, restoring Ahsoka, deflecting lightning; Physical description 2.13 m') },
     {
       flight: d('yes', 'The Daughter flies whenever she takes her griffin form on Mortis.', ['d']),
       magic: d('no', 'She wields the Force and shifts between humanoid and griffin forms, and the page names no spell or alchemy.', ['d']),
@@ -88,8 +89,7 @@ module.exports = { records: {
       healing: d('yes', 'She transfers her remaining life force into Ahsoka Tano, resurrecting her.', ['d']),
       giants: d('no', 'Her humanoid form is 2.13 m, well under the roughly eight foot giants line.', ['d']),
       women: d('yes', 'The Daughter is female, the light side counterpart of the Son.', ['d']),
-      red: open('The page gives teal hair, green eyes and a glowing aura, and does not describe her clothing colors.',
-        'The color of the Daughter\'s robes.', 'A frame or official artwork of the Daughter.', ['d']),
+      red: d('no', 'The Daughter wears pale gold and cream clothing with green hair and a yellow glow. The project owner viewed the picture and ruled her not red.', ['pic']),
       kids: d('no', 'She is an ancient being who looks like an adult woman, not a child.', ['d']),
       mortal: d('no', 'She became mortal only when stabbed with the Dagger, and she is a Force being who flies and revives the dead.', ['d'])
     }),
@@ -147,7 +147,8 @@ module.exports = { records: {
     }),
 
   'starwars:Darth Plagueis': rec('starwars:Darth Plagueis', 'Star Wars Canon (Revenge of the Sith mention) and Legends (Darth Plagueis novel)',
-    { p: S(WK + 'Darth_Plagueis/Legends', 'Powers and abilities: Sith alchemy, mind tricks, lightning from absorbed bolts, stowing away, preventing death, Resurrecting Venamis') },
+    { pic: S('https://comicvine.gamespot.com/darth-plagueis/4005-51950/', 'Character picture: black hooded robes, red lightsaber; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      p: S(WK + 'Darth_Plagueis/Legends', 'Powers and abilities: Sith alchemy, mind tricks, lightning from absorbed bolts, stowing away, preventing death, Resurrecting Venamis') },
     {
       flight: d('no', 'The page says he travels by starship only and gives no flight feat.', ['p']),
       magic: d('yes', 'He is believed to have perfected Sith alchemy, which the Wookieepedia calls magical dark side techniques.', ['p']),
@@ -162,8 +163,7 @@ module.exports = { records: {
       healing: d('yes', 'He held death off victims, clamped his own wounds and repeatedly resurrected Venamis.', ['p']),
       giants: d('no', 'Plagueis is a Muun, and the page gives him no size beyond the species.', ['p']),
       women: d('no', 'Plagueis is male in the novel and in the Revenge of the Sith retelling.', ['p']),
-      red: open('The page does not describe Plagueis\'s robe colors beyond Muuns in black robes at one ceremony.',
-        'The color of Plagueis\'s robes.', 'Official artwork of Darth Plagueis.', ['p']),
+      red: d('no', 'Darth Plagueis is shown in black hooded robes with a brown tunic, and the red comes from his lightsaber. The project owner viewed the picture and ruled him not red.', ['pic']),
       kids: d('no', 'He is an aged Sith Lord who died in 32 BBY, so he is not a child.', ['p']),
       mortal: d('no', 'He is a Muun Sith Lord with alchemy and the power to resurrect others.', ['p'])
     }),
@@ -194,7 +194,8 @@ module.exports = { records: {
     }),
 
   'starwars:Exar Kun': rec('starwars:Exar Kun', 'Star Wars Legends (Tales of the Jedi comics, Jedi Search and Dark Apprentice novels)',
-    { r: S('https://comicvine.gamespot.com/profile/deactivated-5e8a1f5fafc4e/blog/exar-kun-respect-thread-updated-2014/101338/', 'Powers section: knows Force Lightning and is depicted using it in the Jedi Archives; Nadd offer of healing'),
+    { pic: S('https://comicvine.gamespot.com/exar-kun/4005-48780/', 'Character picture: dark armor, purple-brown cloak; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      r: S('https://comicvine.gamespot.com/profile/deactivated-5e8a1f5fafc4e/blog/exar-kun-respect-thread-updated-2014/101338/', 'Powers section: knows Force Lightning and is depicted using it in the Jedi Archives; Nadd offer of healing'),
       e: S(WK + 'Exar_Kun/Legends', 'Powers and abilities: Sith spell, alchemy, mind domination, Force blast, double-bladed lightsaber; Physical description 1.9 m') },
     {
       flight: d('no', 'The page records great leaps and bounds and no levitation or flight.', ['e']),
@@ -210,8 +211,7 @@ module.exports = { records: {
       healing: d('no', 'His broken bones mended once, when he accepted Freedon Nadd\'s dark side bargain, and he does not heal himself or others in later battles.', ['e', 'r']),
       giants: d('no', 'The page gives his height as 1.9 meters, well under the roughly eight foot giants line.', ['e']),
       women: d('no', 'Exar Kun is a male Human in the Tales of the Jedi comics and novels.', ['e']),
-      red: open('The page names his lightsaber as blue and gives no robe or armor color.',
-        'The color of his armor and robes.', 'Official artwork of Exar Kun.', ['e']),
+      red: d('no', 'Exar Kun is shown in dark armor and a muted purple-brown cloak with a blue lightsaber. The project owner viewed the picture and ruled him not red.', ['pic']),
       kids: d('no', 'He is a fallen Jedi who became a Dark Lord of the Sith as an adult.', ['e']),
       mortal: d('no', 'He wields Sith sorcery, mind control and alchemy and survives as a spirit.', ['e'])
     }),

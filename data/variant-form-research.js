@@ -554,7 +554,6 @@ no("games:Kitana","Kitana Kahn","teleport","Kitana's teleports are Mortal Kombat
 yes("games:Kitana","Kitana Kahn","red","The Kitana page describes the Kitana Kahn fusion as red-clad, unlike her blue standard outfits.","https://mortalkombat.fandom.com/wiki/Kitana");
 no("games:Shao Kahn","General Shao","teleport","The only teleport in his Mortal Kombat 1 play is Away We Go, which comes from a Kameo partner, and Campaign rules do not count an ally's ability as his own; his own move list has no portal or blink.","https://srk.shib.live/w/Mortal_Kombat_1/General_Shao/Strategy");
 no("games:Shao Kahn","General Shao","healing","His Mortal Kombat 1 move list has no heal or revive, and the self-heal in Ridicule and the Goro and Mileena revivals are original-timeline feats of the emperor.","https://www.kamidogu.com/mortal-kombat-1/general-shao");
-unverified("games:Shang Tsung","Crowned Shang Tsung","red","His base outfits are crimson from Deadly Alliance on, but the page does not describe the clothing he wears in Aftermath with the Crown.","https://mortalkombat.fandom.com/wiki/Shang_Tsung");
 no("games:Akuma","Oni Akuma","aquatic","Nothing on the Oni page gives him a water ability, and the underwater feat is Akuma's from a different game.","https://streetfighter.fandom.com/wiki/Oni");
 no("games:Akuma","Oni Akuma","fire","His limbs glow superheated and he emerges unharmed from lava in his ending, which shows heat resistance and not a fire attack.","https://streetfighter.fandom.com/wiki/Oni");
 
@@ -4324,6 +4323,10 @@ no("games:Ken Masters","Violent Ken","psychic","Bison's Psycho Power controls Ke
 no("games:Ken Masters","Violent Ken","healing","The form adds speed, a teleport dash and a stronger super, and the Animated Movie recovery is ordinary healing through his training.","https://streetfighter.fandom.com/wiki/Ken_Masters");
 yes("games:Ken Masters","Violent Ken","red","Violent Ken keeps the usual red gi in SNK vs. Capcom: SVC Chaos, the form's first playable appearance.","https://streetfighter.fandom.com/wiki/Ken_Masters");
 no("games:Akuma","Shin Akuma","electric","The lightning super Kongou Kokuretsuzan belongs to ordinary Akuma in 3rd Strike and the Capcom vs. SNK games, while Shin Akuma's own page gives him fire and ki attacks.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+// Seeing Red picture rulings (2026-12-24).
+yes("games:Shang Tsung","Crowned Shang Tsung","red","In the Aftermath ending the crowned Shang Tsung sits on his throne in robes with large red sections under gold armor. The project owner viewed the picture and ruled him red.","https://screenrant.com/mortal-kombat-11-aftermath-ending-good-bad-explained/");
+no("games:Motaro","Minotaur Motaro","red","The Armageddon minotaur has pale skin, tan fur and a dark loincloth with one small red emblem. The project owner viewed the picture and ruled him not red.","https://fightersgeneration.com/characters2/motaro.html");
+no("games:Sakura Kasugano","Dark Sakura","red","Dark Sakura keeps the white and blue sailor uniform over darkened skin, with red only on the gloves, shoes and undershirt. The project owner viewed the picture and ruled her not red.","https://fightersgeneration.com/characters3/sakura.html");
 unverified("games:Motaro","Minotaur Motaro","giants","The curse reshapes his body into a bipedal minotaur, but no source gives the new height.","https://mortalkombat.fandom.com/wiki/Minotaur");
 const frozen=Object.freeze(records);
 if(typeof module!=='undefined'&&module.exports)module.exports=frozen;

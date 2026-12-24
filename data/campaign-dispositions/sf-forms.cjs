@@ -107,7 +107,8 @@ module.exports = { records: {
     'Marvel Super Heroes vs. Street Fighter and UDON Street Fighter Unlimited: Sakura consumed by the Satsui no Hado',
     { changes: 'Sakura\'s skin darkens, and she gains a stronger, flatter Hadoken and the Ashura Senku glide; in Street Fighter Unlimited she fights Akuma, Bison and Ryu.',
       carriesOver: 'Female sex, Ryu-style moveset and short stature carry over because Dark Sakura is Sakura under the Satsui no Hado; the page does not give a different outfit.' },
-    { st: S('https://strategywiki.org/wiki/Street_Fighter_Alpha/Sakura', 'Profile: a 16-year-old Japanese schoolgirl as of Alpha 3'),
+    { pic: S('https://fightersgeneration.com/characters3/sakura.html', 'Dark-skinned Sakura art: white and blue sailor uniform, red gloves and shoes; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      st: S('https://strategywiki.org/wiki/Street_Fighter_Alpha/Sakura', 'Profile: a 16-year-old Japanese schoolgirl as of Alpha 3'),
       rq: S('https://rq87.flyingomelette.com/RQ/Marvel/MSHSF/dsak.html', 'Move list: Ashura Senkuu teleports her to either side; Shun Goku Satsu'),
       w: S('https://en.wikipedia.org/wiki/Sakura_Kasugano', 'Alter ego Dark Sakura in Marvel Super Heroes vs. Street Fighter; Super Street Fighter graphic novels: Dark Hadou'),
       a: S(SFW + 'Ashura_Senku', 'Users: Akuma, Evil Ryu, Dark Sakura, Kage, Cyber-Akuma; teleport and glide') },
@@ -125,8 +126,7 @@ module.exports = { records: {
       healing: d('no', 'No regeneration or healing power is part of the Dark Sakura description.', ['w']),
       giants: d('no', 'Dark Sakura is Sakura at 157 cm, and the Satsui no Hado does not change her size.', ['w']),
       women: d('yes', 'Dark Sakura is the female Sakura Kasugano under the Satsui no Hado.', ['w']),
-      red: open('Sakura\'s sailor outfit carries red gloves, shoes and undershirt, but the sources do not describe what Dark Sakura wears.',
-        'What outfit and colors Dark Sakura shows in Marvel vs. Street Fighter.', 'Sprites or artwork of Dark Sakura.', ['w']),
+      red: d('no', 'Dark Sakura keeps the white and blue sailor uniform over darkened skin, with red only on the gloves, shoes and undershirt. The project owner viewed the picture and ruled her not red.', ['pic']),
       kids: d('yes', 'Dark Sakura is an alternate of the Alpha-era Sakura, the 16-year-old schoolgirl, from a crossover game released in the same years.', ['w', 'st']),
       mortal: d('no', 'Dark Sakura has Ashura Senku, a documented teleport, plus Satsui no Hado power.', ['a', 'w'])
     })
