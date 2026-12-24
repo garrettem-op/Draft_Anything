@@ -285,7 +285,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Winter Soldier → Captain America (Bucky Barnes) | tech, aquatic, electric, stealth, healing | flight, magic, psychic, fire, ice, teleport, giants, red, kids, mortal |
 | mcu:Winter Soldier → White Wolf (Bucky Barnes) | tech, aquatic, stealth, healing | flight, magic, psychic, fire, ice, electric, teleport, giants, red, kids, mortal |
 | mcu:Wolverine → Hellverine (Logan) | fire, red | — |
-| mcu:Wolverine → Old Man Logan | healing, flight, tech | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
+| mcu:Wolverine → Old Man Logan | healing | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Wolverine → Phoenix Wolverine | healing, fire | — |
 | mcu:Wolverine → Weapon X Wolverine | healing | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |

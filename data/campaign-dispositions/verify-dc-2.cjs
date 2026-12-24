@@ -364,7 +364,7 @@ module.exports = { records: {
     tags: {
       flight: d("yes", "His third Nightwing costume, from October 1995, has wings in the arms that let him glide.", ["w"]),
       magic: d("no", "Nightwing's abilities come from Batman's training and an acrobat's skill, not from spells, sorcery or an enchanted item.", ["w"]),
-      psychic: d("yes", "As Agent 37 he used Spyral's Hypnos implants to hypnotize people who looked into his eye.", ["e"]),
+      psychic: d("no", "Nightwing wins with acrobatics and escrima sticks; the hypnotic implants were Spyral's and belong to his time as Agent 37 (owner ruling 2026-12-24).", ["e"]),
       aquatic: d("no", "Nightwing fights on land with escrima sticks, acrobatics and gadgets; he is not a water fighter and does not breathe or control water.", ["w"]),
       fire: d("no", "Nightwing's attacks are escrima sticks, acrobatics and gadgets; none of them is flame, and he does not command fire.", ["w"]),
       ice: d("no", "Nightwing's attacks are escrima sticks, acrobatics and gadgets; none of them freezes a target, and he does not command cold.", ["w"]),
@@ -541,7 +541,7 @@ module.exports = { records: {
     tags: {
       flight: d("yes", "She flies like other Kryptonians, in the air and through space.", ["w"]),
       magic: d("no", "Power Girl's abilities come from Kryptonian biology, not from spells, sorcery or an enchanted item.", ["w"]),
-      psychic: d("yes", "The Lazarus rains gave her new psychic abilities, and she has also shown telekinesis.", ["w"]),
+      psychic: d("no", "Power Girl fights with Kryptonian strength, flight and breath; her psychic gifts date from one later story, after the Lazarus rains (owner ruling 2026-12-24).", ["w"]),
       aquatic: d("no", "Power Girl fights on land, in the air or in space with super-strength, heat vision and freeze breath; she is not a water fighter and does not breathe or control water.", ["w"]),
       fire: d("no", "Power Girl's attacks are super-strength, heat vision and freeze breath; none of them is flame, and she does not command fire.", ["w"]),
       ice: d("yes", "Freeze breath is one of her Kryptonian powers, and she uses it to shatter her gravity shackles.", ["w"]),
@@ -554,7 +554,7 @@ module.exports = { records: {
       women: d("yes", "Kara Zor-L is a woman, the Supergirl of Earth-Two who took the name Power Girl.", ["w"]),
       red: d("no", "Power Girl's signature look is white with a red cape; red is not the main color of the costume or body.", ["w"]),
       kids: d("no", "Power Girl is an adult in DC Comics, not a child, teenager or student hero.", ["w"]),
-      mortal: d("no", "Power Girl is a Kryptonian, with flight, ice, psychic powers beyond an ordinary human, so No Powers does not apply.", ["w"]),
+      mortal: d("no", "Power Girl is a Kryptonian, with flight, ice powers beyond an ordinary human, so No Powers does not apply.", ["w"]),
     }
   },
   "dc:Ra's al Ghul": {

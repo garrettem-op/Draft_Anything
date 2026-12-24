@@ -8397,20 +8397,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_DC_1 = {
       "audit": "2026-12-24-verify"
     }
   ],
-  "dc:Commissioner James Gordon": [
-    {
-      "tag": "tech",
-      "tags": [
-        "powered-armor"
-      ],
-      "kind": "powered-armor",
-      "feat": "After Bruce Wayne's apparent death he becomes Batman in a mecha-style armored suit.",
-      "source": "https://en.wikipedia.org/wiki/James_Gordon_(character)",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "During his time as Batman",
-      "audit": "2026-12-24-verify"
-    }
-  ],
   "dc:Cyborg": [
     {
       "tag": "healing",
@@ -8502,18 +8488,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_DC_1 = {
     }
   ],
   "dc:Doomsday": [
-    {
-      "tag": "flight",
-      "tags": [
-        "natural-flight"
-      ],
-      "kind": "natural-flight",
-      "feat": "He spontaneously develops the power of flight during his fight with Steel.",
-      "source": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "Gained by adaptation in that story",
-      "audit": "2026-12-24-verify"
-    },
     {
       "tag": "teleport",
       "tags": [
@@ -8798,18 +8772,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_DC_1 = {
       "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "healing",
-      "tags": [
-        "self-regeneration"
-      ],
-      "kind": "self-regeneration",
-      "feat": "Exposure to dionesium lets him regenerate from mortal injuries in Batman: Endgame.",
-      "source": "https://en.wikipedia.org/wiki/Joker_(character)",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "Through dionesium in that story",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "dc:Jon Kent": [
     {
@@ -9025,18 +8987,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_DC_2 = {
       "audit": "2026-12-24-verify"
     },
     {
-      "tag": "psychic",
-      "tags": [
-        "mind-control"
-      ],
-      "kind": "mind-control",
-      "feat": "As Agent 37 he used Spyral's Hypnos implants to hypnotize people who looked into his eye.",
-      "source": "https://dc.fandom.com/wiki/Richard_Grayson_(Prime_Earth)",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "Only with the Spyral implants",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "electric",
       "tags": [
         "electric-weapon"
@@ -9183,18 +9133,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_DC_2 = {
     }
   ],
   "dc:Power Girl": [
-    {
-      "tag": "psychic",
-      "tags": [
-        "telekinesis"
-      ],
-      "kind": "telekinesis",
-      "feat": "The Lazarus rains gave her new psychic abilities, and she has also shown telekinesis.",
-      "source": "https://en.wikipedia.org/wiki/Power_Girl",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "Later stories, after the Lazarus rains",
-      "audit": "2026-12-24-verify"
-    },
     {
       "tag": "ice",
       "tags": [
@@ -10347,18 +10285,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1 = {
       "audit": "2026-12-24-verify"
     },
     {
-      "tag": "fire",
-      "tags": [
-        "fire-control"
-      ],
-      "kind": "fire-control",
-      "feat": "In the comics she becomes host of the Phoenix Force and is empowered by its cosmic fire.",
-      "source": "https://en.wikipedia.org/wiki/Echo_(Marvel_Comics)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only while she hosts the Phoenix Force",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "stealth",
       "tags": [
         "infiltration"
@@ -10764,20 +10690,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2 = {
       "audit": "2026-12-24-verify"
     }
   ],
-  "mcu:Happy Hogan": [
-    {
-      "tag": "tech",
-      "tags": [
-        "powered-armor"
-      ],
-      "kind": "powered-armor",
-      "feat": "In the comics he puts on the Iron Man armor himself and is hurt while fighting in it.",
-      "source": "https://en.wikipedia.org/wiki/Happy_Hogan_(character)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Borrowed armor",
-      "audit": "2026-12-24-verify"
-    }
-  ],
   "mcu:Hawkeye": [
     {
       "tag": "flight",
@@ -10790,18 +10702,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2 = {
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "giants",
-      "tags": [
-        "size-change"
-      ],
-      "kind": "size-change",
-      "feat": "In the comics he takes Hank Pym's growth formula and fights as the giant Goliath.",
-      "source": "https://en.wikipedia.org/wiki/Goliath_(Marvel_Comics)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only while he used the growth formula",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "mcu:Heimdall": [
     {
@@ -11349,18 +11249,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2 = {
   ],
   "mcu:Mantis": [
     {
-      "tag": "fire",
-      "tags": [
-        "fire-control"
-      ],
-      "kind": "fire-control",
-      "feat": "She shows the power of pyrokinesis, control over fire, in Annihilation: Conquest.",
-      "source": "https://en.wikipedia.org/wiki/Mantis_(Marvel_Comics)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "One comic series",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "healing",
       "tags": [
         "self-regeneration"
@@ -11605,18 +11493,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
   ],
   "mcu:Mysterio": [
     {
-      "tag": "magic",
-      "tags": [
-        "innate-magic"
-      ],
-      "kind": "innate-magic",
-      "feat": "After his return from death he draws real magical power from Cyttorak for a time.",
-      "source": "https://en.wikipedia.org/wiki/Mysterio",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only in later comics",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "electric",
       "tags": [
         "electric-weapon"
@@ -11638,18 +11514,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "teleport",
-      "tags": [
-        "self-teleport"
-      ],
-      "kind": "self-teleport",
-      "feat": "In the Sinister War comic he teleports away and takes Mary Jane with him.",
-      "source": "https://en.wikipedia.org/wiki/Mysterio",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Shown once",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "mcu:Mystique": [
     {
@@ -11661,18 +11525,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "feat": "She can grow wings, or flatten her body so thin that she glides on the wind.",
       "source": "https://en.wikipedia.org/wiki/Mystique_(character)",
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "audit": "2026-12-24-verify"
-    },
-    {
-      "tag": "electric",
-      "tags": [
-        "electric-weapon"
-      ],
-      "kind": "electric-weapon",
-      "feat": "Posing as the mutant Surge, she uses a device that gives her an electrical charge.",
-      "source": "https://en.wikipedia.org/wiki/Mystique_(character)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only with the device",
       "audit": "2026-12-24-verify"
     },
     {
@@ -11765,18 +11617,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
   ],
   "mcu:Ned Leeds": [
     {
-      "tag": "flight",
-      "tags": [
-        "pilot"
-      ],
-      "kind": "pilot",
-      "feat": "In the comics he rides a flying glider during his time as the Hobgoblin.",
-      "source": "https://en.wikipedia.org/wiki/Ned_Leeds",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Comics only, as the Hobgoblin",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "magic",
       "tags": [
         "magic-item"
@@ -11785,18 +11625,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "feat": "He uses a Sling Ring on screen, and in the comics he studies chaos magic with Baron Mordo.",
       "source": "https://en.wikipedia.org/wiki/Ned_Leeds",
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "audit": "2026-12-24-verify"
-    },
-    {
-      "tag": "electric",
-      "tags": [
-        "electric-weapon"
-      ],
-      "kind": "electric-weapon",
-      "feat": "As the Hobgoblin in the comics he wears gloves that give electric shocks.",
-      "source": "https://en.wikipedia.org/wiki/Ned_Leeds",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Comics only, as the Hobgoblin",
       "audit": "2026-12-24-verify"
     },
     {
@@ -11810,18 +11638,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "healing",
-      "tags": [
-        "self-regeneration"
-      ],
-      "kind": "self-regeneration",
-      "feat": "In the comics the Goblin formula gives him a low-level rapid healing factor.",
-      "source": "https://en.wikipedia.org/wiki/Ned_Leeds",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Comics only, as the Hobgoblin",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "mcu:Nick Fury": [
     {
@@ -12123,18 +11939,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "audit": "2026-12-24-verify"
     },
     {
-      "tag": "psychic",
-      "tags": [
-        "telepathy"
-      ],
-      "kind": "telepathy",
-      "feat": "In the comics his clone gains powerful telepathy from the brain of Charles Xavier.",
-      "source": "https://en.wikipedia.org/wiki/Red_Skull",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only in one period of the comics",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "tech",
       "tags": [
         "gadgets"
@@ -12420,18 +12224,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "giants",
-      "tags": [
-        "size-change"
-      ],
-      "kind": "size-change",
-      "feat": "Once in the comics he grows to the size of a giant with Pym Particles.",
-      "source": "https://en.wikipedia.org/wiki/Shang-Chi",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only with Pym Particles",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "mcu:She-Hulk": [
     {
@@ -12708,20 +12500,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
       "audit": "2026-12-24-verify"
     }
   ],
-  "mcu:Taserface": [
-    {
-      "tag": "tech",
-      "tags": [
-        "cyborg"
-      ],
-      "kind": "cyborg",
-      "feat": "In the comics he is rebuilt as a cyborg with an array of weapons and becomes Overkill.",
-      "source": "https://en.wikipedia.org/wiki/Taserface",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "After his comics rebuild as Overkill",
-      "audit": "2026-12-24-verify"
-    }
-  ],
   "mcu:Taskmaster": [
     {
       "tag": "tech",
@@ -12925,30 +12703,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
       "audit": "2026-12-24-verify"
     },
     {
-      "tag": "magic",
-      "tags": [
-        "innate-magic"
-      ],
-      "kind": "innate-magic",
-      "feat": "For a time he has supernatural powers as the Fist of the Beast, leader of the Hand.",
-      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only as the Fist of the Beast",
-      "audit": "2026-12-24-verify"
-    },
-    {
-      "tag": "tech",
-      "tags": [
-        "powered-armor"
-      ],
-      "kind": "powered-armor",
-      "feat": "In the comics he takes the War Machine armor and fights crime in it.",
-      "source": "https://en.wikipedia.org/wiki/Punisher",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "While he has the War Machine armor",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "stealth",
       "tags": [
         "infiltration"
@@ -12959,44 +12713,8 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
       "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
       "audit": "2026-12-24-verify"
     },
-    {
-      "tag": "teleport",
-      "tags": [
-        "magical-teleport"
-      ],
-      "kind": "magical-teleport",
-      "feat": "He teleports to safety with the last of the power that he took from the Beast.",
-      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only with the Beast's power",
-      "audit": "2026-12-24-verify"
-    },
-    {
-      "tag": "healing",
-      "tags": [
-        "self-regeneration"
-      ],
-      "kind": "self-regeneration",
-      "feat": "While he is the Fist of the Beast, the Beast's power enables him to heal.",
-      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only as the Fist of the Beast",
-      "audit": "2026-12-24-verify"
-    }
   ],
   "mcu:The Thing": [
-    {
-      "tag": "magic",
-      "tags": [
-        "magic-item"
-      ],
-      "kind": "magic-item",
-      "feat": "He lifts one of the Serpent's enchanted hammers and becomes Angrir, Breaker of Souls.",
-      "source": "https://en.wikipedia.org/wiki/Thing_(comics)",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "Only as Angrir",
-      "audit": "2026-12-24-verify"
-    },
     {
       "tag": "tech",
       "tags": [
@@ -13156,18 +12874,6 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
     }
   ],
   "mcu:Valkyrie": [
-    {
-      "tag": "magic",
-      "tags": [
-        "magic-item"
-      ],
-      "kind": "magic-item",
-      "feat": "She steals the magical thunderbolt of Zeus and takes it into battle.",
-      "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder",
-      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
-      "limitation": "While she has the thunderbolt",
-      "audit": "2026-12-24-verify"
-    },
     {
       "tag": "electric",
       "tags": [
@@ -15176,7 +14882,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bruce Banner": ["tech", "powered-armor", "inventor"],
     "Smart Hulk": ["tech", "inventor", "giants", "giant-sized"],
     "Black Widow": ["flight", "pilot", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
-    "Hawkeye": ["flight", "pilot", "tech", "gadgets", "giants", "size-change"],
+    "Hawkeye": ["flight", "pilot", "tech", "gadgets"],
     "Kate Bishop": ["tech", "gadgets", "stealth", "infiltration"],
     "Spider-Man": ["flight", "glide", "electric", "electric-weapon", "tech", "powered-armor", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
     "Doctor Strange": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
@@ -15193,18 +14899,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "War Machine": ["flight", "powered-flight", "aquatic", "water-breathing", "electric", "electric-weapon", "tech", "powered-armor", "stealth", "invisibility"],
     "Pepper Potts": ["flight", "powered-flight", "tech", "powered-armor", "healing", "self-regeneration"],
     "Howard Stark": ["flight", "pilot", "tech", "inventor"],
-    "Happy Hogan": ["tech", "powered-armor"],
+    "Happy Hogan": [],
     "Star-Lord": ["flight", "powered-flight", "pilot", "psychic", "telepathy", "fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Gamora": ["tech", "cyborg", "healing", "self-regeneration"],
     "Drax": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration"],
     "Rocket": ["flight", "pilot", "electric", "electric-weapon", "tech", "gadgets", "inventor"],
     "Groot": ["healing", "self-regeneration", "giants", "size-change"],
-    "Mantis": ["psychic", "telepathy", "mind-control", "fire", "fire-control", "healing", "self-regeneration"],
+    "Mantis": ["psychic", "telepathy", "mind-control", "healing", "self-regeneration"],
     "Nebula": ["flight", "pilot", "electric", "electric-control", "tech", "cyborg", "stealth", "infiltration", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Yondu": ["flight", "powered-flight", "pilot", "tech", "cyborg", "gadgets"],
     "Cosmo the Spacedog": ["psychic", "telepathy", "telekinesis"],
     "Adam Warlock": ["flight", "natural-flight", "magic", "spellcaster", "healing", "self-regeneration"],
-    "Taserface": ["tech", "cyborg"],
+    "Taserface": [],
     "Okoye": ["flight", "powered-flight", "pilot", "electric", "electric-weapon", "tech", "powered-armor", "stealth", "infiltration"],
     "Ayo": ["tech", "powered-armor"],
     "Shuri": ["flight", "natural-flight", "magic", "innate-magic", "tech", "inventor"],
@@ -15214,7 +14920,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Namor": ["flight", "natural-flight", "magic", "magic-item", "psychic", "telepathy", "aquatic", "water-breathing", "swimmer", "electric", "electric-control"],
     "Attuma": ["aquatic", "water-breathing", "swimmer"],
     "Ironheart": ["flight", "powered-flight", "magic", "magic-item", "tech", "powered-armor", "inventor"],
-    "Valkyrie": ["flight", "pilot", "mount", "magic", "magic-item", "electric", "electric-weapon", "tech", "gadgets", "teleport", "dimensional-transport", "healing", "self-regeneration"],
+    "Valkyrie": ["flight", "pilot", "mount", "electric", "electric-weapon", "tech", "gadgets", "teleport", "dimensional-transport", "healing", "self-regeneration"],
     "Loki": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "mind-control", "ice", "ice-weapon", "stealth", "infiltration", "teleport", "self-teleport"],
     "Odin": ["flight", "mount", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "electric", "electric-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
     "Hela": ["flight", "natural-flight", "magic", "innate-magic", "teleport", "self-teleport", "healing", "self-regeneration"],
@@ -15226,9 +14932,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Gorr the God Butcher": ["flight", "natural-flight", "magic", "magic-item", "teleport", "self-teleport"],
     "Thanos": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "telekinesis", "tech", "inventor", "teleport", "portals", "healing", "heals-others", "giants", "giant-sized"],
     "Ultron": ["flight", "powered-flight", "psychic", "mind-control", "tech", "robot-or-ai", "healing", "self-regeneration"],
-    "Red Skull": ["flight", "pilot", "psychic", "telepathy", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Red Skull": ["flight", "pilot", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
     "Vulture": ["flight", "powered-flight", "tech", "gadgets", "inventor", "stealth", "infiltration"],
-    "Mysterio": ["magic", "innate-magic", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration", "teleport", "self-teleport"],
+    "Mysterio": ["electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Green Goblin": ["flight", "powered-flight", "fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets", "healing", "self-regeneration"],
     "Doc Ock": ["tech", "cyborg", "stealth", "infiltration"],
     "Electro": ["flight", "natural-flight", "electric", "electric-control", "teleport", "self-teleport"],
@@ -15245,7 +14951,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Wong": ["magic", "spellcaster", "teleport", "portals", "giants", "size-change"],
     "The Ancient One": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "teleport", "portals"],
     "Mordo": ["magic", "spellcaster", "psychic", "mind-control", "stealth", "invisibility", "infiltration", "teleport", "portals"],
-    "Shang-Chi": ["flight", "powered-flight", "magic", "magic-item", "psychic", "telepathy", "tech", "gadgets", "giants", "size-change"],
+    "Shang-Chi": ["flight", "powered-flight", "magic", "magic-item", "psychic", "telepathy", "tech", "gadgets"],
     "Xu Wenwu": ["flight", "powered-flight", "magic", "magic-item"],
     "Katy": [],
     "Ms. Marvel": ["magic", "magic-item", "stealth", "infiltration", "teleport", "self-teleport", "healing", "self-regeneration"],
@@ -15265,7 +14971,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Jimmy Woo": [],
     "Darcy Lewis": ["electric", "electric-weapon", "tech", "gadgets"],
     "Ghost": ["electric", "electric-weapon", "tech", "powered-armor", "stealth", "invisibility", "infiltration", "teleport", "digital-manifestation"],
-    "Ned Leeds": ["flight", "pilot", "magic", "magic-item", "electric", "electric-weapon", "tech", "gadgets", "teleport", "portals", "healing", "self-regeneration"],
+    "Ned Leeds": ["magic", "magic-item", "tech", "gadgets", "teleport", "portals"],
     "MJ": [],
     "Aunt May": [],
     "Ikaris": ["flight", "natural-flight", "psychic", "telepathy", "teleport", "self-teleport", "healing", "self-regeneration"],
@@ -15280,13 +14986,13 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sprite": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "mind-control", "stealth", "invisibility"],
     "Monica Rambeau": ["flight", "natural-flight", "pilot", "aquatic", "swimmer", "electric", "electric-control", "stealth", "invisibility", "teleport", "self-teleport"],
     "America Chavez": ["flight", "natural-flight", "teleport", "portals", "teleports-others"],
-    "Echo": ["magic", "innate-magic", "fire", "fire-control", "stealth", "infiltration", "healing", "heals-others"],
+    "Echo": ["magic", "innate-magic", "stealth", "infiltration", "healing", "heals-others"],
     "Kingpin": ["tech", "gadgets"],
     "Daredevil": ["tech", "gadgets", "healing", "self-regeneration"],
     "Jessica Jones": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Luke Cage": ["healing", "self-regeneration"],
     "Iron Fist": ["magic", "innate-magic", "psychic", "telepathy", "healing", "self-regeneration", "heals-others"],
-    "The Punisher": ["flight", "powered-flight", "pilot", "magic", "innate-magic", "tech", "powered-armor", "stealth", "infiltration", "teleport", "magical-teleport", "healing", "self-regeneration"],
+    "The Punisher": ["flight", "powered-flight", "pilot", "stealth", "infiltration"],
     "Deadpool": ["tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Wolverine": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Professor X": ["psychic", "telepathy", "tech", "inventor", "stealth", "invisibility"],
@@ -15301,7 +15007,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mister Fantastic": ["tech", "inventor"],
     "Invisible Woman": ["flight", "powered-flight", "psychic", "telekinesis", "stealth", "invisibility"],
     "Human Torch": ["flight", "natural-flight", "fire", "fire-control"],
-    "The Thing": ["flight", "pilot", "magic", "magic-item", "tech", "powered-armor", "healing", "self-regeneration"],
+    "The Thing": ["flight", "pilot", "tech", "powered-armor", "healing", "self-regeneration"],
     "H.E.R.B.I.E.": ["flight", "powered-flight", "electric", "electric-weapon", "tech", "robot-or-ai"],
     "Silver Surfer": ["flight", "powered-flight"],
     "Galactus": ["psychic", "telepathy", "telekinesis", "tech", "inventor", "teleport", "teleports-others", "healing", "heals-others", "giants", "giant-sized"],
@@ -15328,7 +15034,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Gambit": ["psychic", "mind-control", "stealth", "infiltration", "healing", "self-regeneration"],
     "Kitty Pryde": ["flight", "pilot", "magic", "magic-item", "stealth", "infiltration"],
     "Magneto": ["flight", "natural-flight", "psychic", "telepathy", "electric", "electric-control", "tech", "inventor", "stealth", "invisibility", "teleport", "self-teleport", "portals", "teleports-others"],
-    "Mystique": ["flight", "glide", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Mystique": ["flight", "glide", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
     "Sabretooth": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Apocalypse": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "telekinesis", "tech", "cyborg", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "size-change"],
     "Juggernaut": ["magic", "magic-item", "healing", "self-regeneration"],
@@ -16046,11 +15752,11 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Captain Atom": ["flight", "natural-flight", "tech", "powered-armor", "healing", "self-regeneration", "heals-others"],
     "Vixen": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "swimmer", "electric", "electric-control", "healing", "self-regeneration"],
     "Supergirl (Kara Zor-El)": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
-    "Power Girl": ["flight", "natural-flight", "psychic", "telekinesis", "ice", "ice-control"],
+    "Power Girl": ["flight", "natural-flight", "ice", "ice-control"],
     "Starfire": ["flight", "natural-flight"],
     "Raven": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport", "healing", "heals-others"],
     "Beast Boy": ["flight", "natural-flight", "aquatic", "water-breathing", "swimmer", "healing", "self-regeneration", "giants", "size-change"],
-    "Nightwing": ["flight", "glide", "psychic", "mind-control", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
+    "Nightwing": ["flight", "glide", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Robin (Damian Wayne)": ["flight", "glide", "tech", "gadgets"],
     "Red Robin (Tim Drake)": ["flight", "powered-flight", "tech", "gadgets"],
     "Red Hood": ["magic", "magic-item", "tech", "gadgets", "stealth", "infiltration"],
@@ -16062,11 +15768,11 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Huntress": ["stealth", "infiltration"],
     "Alfred Pennyworth": ["tech", "inventor", "stealth", "infiltration"],
     "Lucius Fox": ["tech", "inventor"],
-    "Commissioner James Gordon": ["tech", "powered-armor"],
-    "Joker": ["electric", "electric-weapon", "stealth", "infiltration", "healing", "self-regeneration"],
+    "Commissioner James Gordon": [],
+    "Joker": ["electric", "electric-weapon", "stealth", "infiltration"],
     "Lex Luthor": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
     "Darkseid": ["psychic", "telepathy", "telekinesis", "teleport", "portals", "healing", "self-regeneration", "giants", "giant-sized", "size-change"],
-    "Doomsday": ["flight", "natural-flight", "teleport", "self-teleport", "dimensional-transport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Doomsday": ["teleport", "self-teleport", "dimensional-transport", "healing", "self-regeneration", "giants", "giant-sized"],
     "Brainiac": ["psychic", "telepathy", "telekinesis", "mind-control", "tech", "robot-or-ai", "healing", "self-regeneration"],
     "General Zod": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
     "Bizarro": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "healing", "self-regeneration"],

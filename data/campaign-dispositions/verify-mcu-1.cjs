@@ -779,7 +779,7 @@ module.exports = { records: {
       magic: d("yes", "In the comics she mystically sees spoken words as universal echoes that show a person's hidden truth.", ["w"]),
       psychic: d("no", "Echo copies any movement she sees, which is a gift of the eyes and body; she neither enters minds nor moves things by thought.", ["w"]),
       aquatic: d("no", "Echo fights on land with copied martial arts and heavy strikes; she is not a water fighter and does not breathe or control water.", ["w"]),
-      fire: d("yes", "In the comics she becomes host of the Phoenix Force and is empowered by its cosmic fire.", ["w"]),
+      fire: d("no", "Echo copies movements and draws on her ancestors; the cosmic fire belongs to her time as host of the Phoenix Force (owner ruling 2026-12-24).", ["w"]),
       ice: d("no", "Echo's attacks are copied martial arts and heavy strikes; none of them freezes a target, and she does not command cold.", ["w"]),
       electric: d("no", "Echo's attacks are copied martial arts and heavy strikes; she does not throw lightning or carry a shock weapon.", ["w"]),
       tech: d("no", "Echo's prosthetic leg is an ordinary artificial leg, strong enough to kick with; her fighting comes from talent and training.", ["w"]),

@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 318,
-    "abilityGranted": 2298,
-    "abilityMissing": 15174,
+    "abilityGranted": 2274,
+    "abilityMissing": 15198,
     "traitGranted": 982,
     "traitRejected": 167,
     "traitUnreviewed": 4675,
@@ -6288,8 +6288,7 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech",
-            "giants"
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -6300,7 +6299,8 @@
             "electric",
             "stealth",
             "teleport",
-            "healing"
+            "healing",
+            "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -6931,9 +6931,7 @@
       },
       "Happy Hogan": {
         "abilities": {
-          "granted": [
-            "tech"
-          ],
+          "granted": [],
           "notGranted": [
             "flight",
             "magic",
@@ -6942,6 +6940,7 @@
             "fire",
             "ice",
             "electric",
+            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -7151,13 +7150,13 @@
         "abilities": {
           "granted": [
             "psychic",
-            "fire",
             "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
             "aquatic",
+            "fire",
             "ice",
             "electric",
             "tech",
@@ -7334,9 +7333,7 @@
       },
       "Taserface": {
         "abilities": {
-          "granted": [
-            "tech"
-          ],
+          "granted": [],
           "notGranted": [
             "flight",
             "magic",
@@ -7345,6 +7342,7 @@
             "fire",
             "ice",
             "electric",
+            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -7712,13 +7710,13 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic",
             "electric",
             "tech",
             "teleport",
             "healing"
           ],
           "notGranted": [
+            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -8137,13 +8135,13 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic",
             "tech",
             "stealth",
             "healing"
           ],
           "notGranted": [
             "magic",
+            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -8210,18 +8208,18 @@
       "Mysterio": {
         "abilities": {
           "granted": [
-            "magic",
             "electric",
             "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "notGranted": [
             "flight",
+            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
+            "teleport",
             "healing",
             "giants"
           ],
@@ -8820,8 +8818,7 @@
             "flight",
             "magic",
             "psychic",
-            "tech",
-            "giants"
+            "tech"
           ],
           "notGranted": [
             "aquatic",
@@ -8830,7 +8827,8 @@
             "electric",
             "stealth",
             "teleport",
-            "healing"
+            "healing",
+            "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -9569,19 +9567,19 @@
       "Ned Leeds": {
         "abilities": {
           "granted": [
-            "flight",
             "magic",
-            "electric",
             "tech",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "notGranted": [
+            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
+            "electric",
             "stealth",
+            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10125,7 +10123,6 @@
         "abilities": {
           "granted": [
             "magic",
-            "fire",
             "stealth",
             "healing"
           ],
@@ -10133,6 +10130,7 @@
             "flight",
             "psychic",
             "aquatic",
+            "fire",
             "ice",
             "electric",
             "tech",
@@ -10345,18 +10343,18 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic",
-            "tech",
-            "stealth",
-            "teleport",
-            "healing"
+            "stealth"
           ],
           "notGranted": [
+            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
+            "tech",
+            "teleport",
+            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10893,11 +10891,11 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic",
             "tech",
             "healing"
           ],
           "notGranted": [
+            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -11858,7 +11856,6 @@
         "abilities": {
           "granted": [
             "flight",
-            "electric",
             "tech",
             "stealth",
             "healing"
@@ -11869,6 +11866,7 @@
             "aquatic",
             "fire",
             "ice",
+            "electric",
             "teleport",
             "giants"
           ],
@@ -37158,11 +37156,11 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic",
             "ice"
           ],
           "notGranted": [
             "magic",
+            "psychic",
             "aquatic",
             "fire",
             "electric",
@@ -37312,13 +37310,13 @@
         "abilities": {
           "granted": [
             "flight",
-            "psychic",
             "electric",
             "tech",
             "stealth"
           ],
           "notGranted": [
             "magic",
+            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -37780,9 +37778,7 @@
       },
       "Commissioner James Gordon": {
         "abilities": {
-          "granted": [
-            "tech"
-          ],
+          "granted": [],
           "notGranted": [
             "flight",
             "magic",
@@ -37791,6 +37787,7 @@
             "fire",
             "ice",
             "electric",
+            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -37819,8 +37816,7 @@
         "abilities": {
           "granted": [
             "electric",
-            "stealth",
-            "healing"
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -37831,6 +37827,7 @@
             "ice",
             "tech",
             "teleport",
+            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -37927,12 +37924,12 @@
       "Doomsday": {
         "abilities": {
           "granted": [
-            "flight",
             "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
+            "flight",
             "magic",
             "psychic",
             "aquatic",
