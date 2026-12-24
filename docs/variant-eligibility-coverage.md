@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 3155 |
+| Reviewed form decisions | 3271 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -351,15 +351,15 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | teleport | mortal, giants, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, red, kids |
 | toons:Elsa → Fifth Spirit Elsa | ice, magic | flight, psychic, aquatic, fire, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | toons:Jafar → Genie Jafar | flight, magic, fire, stealth, giants, red | psychic, aquatic, ice, electric, tech, teleport, healing, kids, mortal |
-| toons:Megatron → Galvatron (Megatron Reborn) | — | mortal, red |
-| toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |
-| toons:Optimus Prime → Jetfire-Powered Optimus Prime | flight | mortal |
-| toons:Popeye → Spinach-Powered Popeye | — | mortal, flight, giants |
-| toons:Shrek → Human Shrek | — | giants, magic, flight |
-| toons:Simba → Adult King Simba | — | kids |
-| toons:SpongeBob SquarePants → Invincibubble SpongeBob | flight | mortal |
-| toons:Stitch → Experiment 626 Unrestrained | — | aquatic, giants, mortal |
-| toons:Zuko → Blue Spirit Zuko | stealth | fire |
+| toons:Megatron → Galvatron (Megatron Reborn) | flight, tech, giants | mortal, red, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, kids |
+| toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic, red | flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, kids, mortal |
+| toons:Optimus Prime → Jetfire-Powered Optimus Prime | flight, tech, giants, red | mortal, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, kids |
+| toons:Popeye → Spinach-Powered Popeye | — | mortal, flight, giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, red, kids |
+| toons:Shrek → Human Shrek | mortal | giants, magic, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, red, kids |
+| toons:Simba → Adult King Simba | — | kids, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, mortal |
+| toons:SpongeBob SquarePants → Invincibubble SpongeBob | flight, aquatic, healing | mortal, magic, psychic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
+| toons:Stitch → Experiment 626 Unrestrained | flight, tech | aquatic, giants, mortal, magic, psychic, fire, ice, electric, stealth, teleport, healing, red, kids |
+| toons:Zuko → Blue Spirit Zuko | stealth, kids | fire, flight, magic, psychic, aquatic, ice, electric, tech, teleport, healing, giants, red, mortal |
 
 ## Forms with no reviewed decision (0)
 
