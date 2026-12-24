@@ -146,13 +146,15 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15516 -> 15410 the same day: owner ruling settles red for all NBA picks by jersey color.
  // 15410 -> 15407 the same day: Mind Games rulings for Anti-Monitor, Lucifer Morningstar and Mister Mxyzptlk.
  // 15407 -> 14549 on 2026-12-24: hourly campaign check, DC, first 52 characters and their 18 forms.
- assert.equal(load().summary.needsReview,14549);
+ // 14549 -> 13714 on 2026-12-24: hourly campaign check, DC, 50 more characters and 18 forms.
+ assert.equal(load().summary.needsReview,13714);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{
  const f=base('dc',"Supergirl (Kara Zor-El)",'kids');
  assert.equal(f.decision,'yes');
- assert.equal(f.status,'individual-trait-review');
- assert.equal(f.source,"https://www.dc.com/blog/2016/08/11/karas-back-steve-orlando-takes-supergirl-to-new-heights");
- assert.equal(form('dc','dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl','kids').decision,'needs-review');
+ // The 2026-12-24 campaign check settled every tag for her in the disposition ledger, with the same source.
+ assert.equal(f.status,'disposition-ledger');
+ assert.ok(f.source.startsWith("https://www.dc.com/blog/2016/08/11/karas-back-steve-orlando-takes-supergirl-to-new-heights"),f.source);
+ assert.equal(form('dc','dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl','kids').decision,'yes');
 });

@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 1810,
-    "abilityMissing": 15662,
-    "traitGranted": 922,
+    "abilityGranted": 1881,
+    "abilityMissing": 15591,
+    "traitGranted": 925,
     "traitRejected": 167,
-    "traitUnreviewed": 4735,
+    "traitUnreviewed": 4732,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -35895,18 +35895,18 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "psychic",
+            "electric",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36112,11 +36112,11 @@
       "Mera": {
         "abilities": {
           "granted": [
+            "magic",
             "aquatic"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "fire",
             "ice",
@@ -36221,17 +36221,17 @@
           "granted": [
             "flight",
             "magic",
-            "electric"
+            "fire",
+            "electric",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36440,18 +36440,18 @@
         "abilities": {
           "granted": [
             "magic",
-            "teleport"
+            "psychic",
+            "aquatic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36546,20 +36546,20 @@
       "Swamp Thing": {
         "abilities": {
           "granted": [
+            "fire",
             "teleport",
-            "healing"
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -36581,18 +36581,18 @@
       "The Atom (Ray Palmer)": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "tech",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -36611,7 +36611,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Atom_(Ray_Palmer)",
+            "reason": "An ordinary human physicist whose power is in the equipment he invented."
           }
         }
       },
@@ -36655,7 +36657,9 @@
       "Plastic Man": {
         "abilities": {
           "granted": [
-            "stealth"
+            "stealth",
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
@@ -36666,9 +36670,7 @@
             "ice",
             "electric",
             "tech",
-            "teleport",
-            "healing",
-            "giants"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -36693,8 +36695,10 @@
         "abilities": {
           "granted": [
             "flight",
+            "electric",
             "tech",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36702,9 +36706,7 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36841,7 +36843,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36852,7 +36855,6 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36911,19 +36913,20 @@
       },
       "Vixen": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
+            "electric",
+            "healing"
+          ],
+          "notGranted": [
+            "psychic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36949,7 +36952,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "ice"
+            "ice",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -36960,7 +36964,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36989,14 +36992,14 @@
       "Power Girl": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "psychic",
+            "ice"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
             "stealth",
@@ -37055,7 +37058,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://dc.fandom.com/wiki/Koriand'r_(New_Earth)",
+            "reason": "She is eighteen when she first joins the Teen Titans, the team that made her famous."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -37141,17 +37146,17 @@
       "Nightwing": {
         "abilities": {
           "granted": [
+            "flight",
+            "psychic",
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -37177,16 +37182,17 @@
       },
       "Robin (Damian Wayne)": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -37217,16 +37223,17 @@
       },
       "Red Robin (Tim Drake)": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -37258,17 +37265,17 @@
       "Red Hood": {
         "abilities": {
           "granted": [
+            "magic",
+            "tech",
             "stealth"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -37929,15 +37936,16 @@
       },
       "Reverse-Flash (Eobard Thawne)": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "psychic",
+            "electric"
+          ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -37963,7 +37971,9 @@
       },
       "Zoom (Hunter Zolomon)": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "electric"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -37971,7 +37981,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -37998,16 +38007,16 @@
       "Sinestro": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "psychic",
+            "tech"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38070,7 +38079,8 @@
       "Larfleeze": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -38079,7 +38089,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38106,6 +38115,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "tech",
             "healing"
           ],
           "notGranted": [
@@ -38115,7 +38125,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "giants"
@@ -38394,7 +38403,9 @@
       },
       "Poison Ivy": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -38404,7 +38415,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -38465,7 +38475,9 @@
       },
       "Riddler": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -38474,7 +38486,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38501,16 +38512,17 @@
       },
       "Penguin": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "fire",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38626,7 +38638,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Talia_al_Ghul",
+            "reason": "Talia al Ghul is a woman, the daughter of Ra's al Ghul and mother of Damian Wayne."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -38824,16 +38838,17 @@
       },
       "Peacemaker": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -38973,7 +38988,8 @@
       "Krypto": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -38985,7 +39001,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -39008,17 +39023,17 @@
       "Lobo": {
         "abilities": {
           "granted": [
+            "flight",
+            "tech",
             "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "giants"
@@ -39079,19 +39094,19 @@
         "abilities": {
           "granted": [
             "magic",
-            "teleport"
+            "fire",
+            "teleport",
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -39152,18 +39167,18 @@
           "granted": [
             "flight",
             "magic",
-            "teleport"
+            "psychic",
+            "teleport",
+            "giants"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -39187,6 +39202,7 @@
           "granted": [
             "magic",
             "psychic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -39196,7 +39212,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -39255,19 +39270,19 @@
       "Lucifer Morningstar": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
             "psychic",
-            "teleport"
+            "fire",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -39362,11 +39377,12 @@
       "Perpetua": {
         "abilities": {
           "granted": [
-            "teleport"
+            "magic",
+            "teleport",
+            "giants"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -39374,8 +39390,7 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -39400,7 +39415,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "electric"
+            "electric",
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -39408,10 +39425,8 @@
             "aquatic",
             "fire",
             "ice",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -39471,12 +39486,12 @@
       "King Shark": {
         "abilities": {
           "granted": [
+            "magic",
             "aquatic",
             "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "fire",
             "ice",
@@ -39506,10 +39521,10 @@
       "Killer Frost": {
         "abilities": {
           "granted": [
+            "flight",
             "ice"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",

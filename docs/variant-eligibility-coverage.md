@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 1132 |
+| Reviewed form decisions | 1372 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -82,28 +82,28 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Green Lantern (John Stewart) → Ascended John Stewart | flight, tech | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
 | dc:Joker → Emperor Joker | magic, healing | mortal, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
 | dc:Kilowog → Dark Lantern | magic, giants | red, kids, mortal, flight, psychic, tech |
-| dc:Lex Luthor → Apex Lex | — | mortal |
-| dc:Lex Luthor → Superman-Lex in Apokolips Armor | tech | — |
-| dc:Martian Manhunter → Fernus the Burning | fire, psychic | — |
-| dc:Raven → The Unkindness | magic | — |
-| dc:Raven → White Raven | magic | — |
-| dc:Shazam → King Shazam | magic, electric | — |
-| dc:Sinestro → Parallax Sinestro | flight | — |
-| dc:Sinestro → White Lantern Sinestro | flight | — |
-| dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red | — |
-| dc:Superman → Kingdom Come Superman | flight, ice | — |
-| dc:Superman → Superman Blue | electric | red |
-| dc:Superman → Superman Doomed | flight | mortal |
-| dc:Superman → Superman Prime One Million | flight | mortal |
-| dc:Superman → Superman Red | red, electric | — |
-| dc:Swamp Thing → Parliament of Trees Swamp Thing | healing | mortal |
+| dc:Lex Luthor → Apex Lex | flight, psychic, tech | mortal, magic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
+| dc:Lex Luthor → Superman-Lex in Apokolips Armor | tech, flight, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
+| dc:Martian Manhunter → Fernus the Burning | fire, psychic, flight, stealth, healing | magic, aquatic, ice, electric, tech, teleport, giants, red, kids, mortal |
+| dc:Raven → The Unkindness | magic, flight, psychic, teleport, healing, kids | aquatic, fire, ice, electric, tech, stealth, giants, red, mortal |
+| dc:Raven → White Raven | magic, flight, psychic, teleport, healing, kids | aquatic, fire, ice, electric, tech, stealth, giants, red, mortal |
+| dc:Shazam → King Shazam | magic, electric, flight, fire, teleport, healing, red, kids | psychic, aquatic, ice, tech, stealth, giants, mortal |
+| dc:Sinestro → Parallax Sinestro | flight, psychic, tech | magic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
+| dc:Sinestro → White Lantern Sinestro | flight, psychic, tech, healing | magic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
+| dc:Supergirl (Kara Zor-El) → Red Lantern Supergirl | red, flight, ice, tech, healing, kids | magic, psychic, aquatic, fire, electric, stealth, teleport, giants, mortal |
+| dc:Superman → Kingdom Come Superman | flight, ice, healing, red | magic, psychic, aquatic, fire, electric, tech, stealth, teleport, giants, kids, mortal |
+| dc:Superman → Superman Blue | electric, flight, teleport, healing | red, magic, psychic, aquatic, fire, ice, tech, stealth, giants, kids, mortal |
+| dc:Superman → Superman Doomed | flight, ice, healing | mortal, magic, psychic, aquatic, fire, electric, tech, stealth, teleport, giants, red, kids |
+| dc:Superman → Superman Prime One Million | flight, ice, healing, red | mortal, magic, psychic, aquatic, fire, electric, tech, stealth, teleport, giants, kids |
+| dc:Superman → Superman Red | red, electric, flight, teleport, healing | magic, psychic, aquatic, fire, ice, tech, stealth, giants, kids, mortal |
+| dc:Swamp Thing → Parliament of Trees Swamp Thing | healing, fire, teleport, giants | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, red, kids |
 | dc:The Flash (Barry Allen) → Black Racer Barry Allen | — | mortal |
 | dc:The Flash (Barry Allen) → Future Flash (Barry Allen) | healing | mortal |
 | dc:The Flash (Wally West) → Doctor Manhattan-Powered Wally | teleport | mortal |
 | dc:The Flash (Wally West) → Mobius Chair Wally West | flight, teleport | — |
-| dc:Wonder Woman → Flashpoint Wonder Woman | red, flight | — |
-| dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight | red |
-| dc:Wonder Woman → Witching Hour Wonder Woman | red, magic, flight | — |
+| dc:Wonder Woman → Flashpoint Wonder Woman | red, flight, magic, psychic, electric, stealth, healing | aquatic, fire, ice, tech, teleport, giants, kids, mortal |
+| dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight, magic, psychic, electric, stealth, healing | red, aquatic, fire, ice, tech, teleport, giants, kids, mortal |
+| dc:Wonder Woman → Witching Hour Wonder Woman | red, magic, flight, psychic, electric, stealth, teleport, healing | aquatic, fire, ice, tech, giants, kids, mortal |
 | games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
 | games:Akuma → Shin Akuma | teleport | — |
 | games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |

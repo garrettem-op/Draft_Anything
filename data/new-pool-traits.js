@@ -37,6 +37,7 @@
  // Universe-scoped keys prevent characters with the same name inheriting each other's traits.
  const expanded={
  women:{
+   dc:"Talia al Ghul",
    mcu:"Cosmo the Spacedog|Proxima Midnight",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
@@ -47,6 +48,7 @@
    starwars:"Leia Organa|Padmé Amidala|Rey|Ahsoka Tano|Aayla Secura|Asajj Ventress|Reva|Jyn Erso|Mon Mothma|Hera Syndulla|Sabine Wren|Rose Tico|Admiral Holdo|Maz Kanata|Bo-Katan Kryze|Fennec Shand|Aurra Sing|Cara Dune|Captain Phasma|Omega|Qi'ra|Enfys Nest|Abeloth|The Daughter"
  },
  kids:{
+   dc:"Starfire",
    mcu:"Miles Morales",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono",
@@ -54,7 +56,7 @@
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
-   dc:"Black Manta|Booster Gold",
+   dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
@@ -92,6 +94,9 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "kids:dc:Starfire":{reason:"She is eighteen when she first joins the Teen Titans, the team that made her famous.",url:"https://dc.fandom.com/wiki/Koriand'r_(New_Earth)"},
+   "women:dc:Talia al Ghul":{reason:"Talia al Ghul is a woman, the daughter of Ra's al Ghul and mother of Damian Wayne.",url:"https://en.wikipedia.org/wiki/Talia_al_Ghul"},
+   "mortal:dc:The Atom (Ray Palmer)":{reason:"An ordinary human physicist whose power is in the equipment he invented.",url:"https://en.wikipedia.org/wiki/Atom_(Ray_Palmer)"},
    "mortal:dc:Black Manta":{reason:"He has no innate superpowers: a human who relies on armor and combat skill, the same standard as other armored humans in the game.",url:"https://en.wikipedia.org/wiki/Black_Manta"},
    "mortal:dc:Booster Gold":{reason:"A human ex-football player whose abilities all come from stolen future technology, the same standard as other armored humans in the game.",url:"https://en.wikipedia.org/wiki/Booster_Gold"},
    'mortal:lotr:Troll Chieftain':{reason:'At the Black Gate in The Return of the King, the Mordor Troll Chieftain who duels Aragorn has strength and toughness beyond human limits.',url:'https://assets.warhammer-community.com/eng_17-r8unyf5oeb-ahddbuvldc.pdf#page=6',excluded:true},

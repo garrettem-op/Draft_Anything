@@ -13143,6 +13143,118 @@ const notes={
    "Jon Kent is half Kryptonian, with flight, electric, ice, healing powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "dc:Killer Croc": {
+  "flight": [
+   "no",
+   "Killer Croc gets around by running and swimming; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Killer Croc's abilities come from a rare condition that turned his body reptilian, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Killer Croc beats opponents with bites, claws and crushing strength; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Killer Croc's attacks are bites, claws and crushing strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Killer Croc's attacks are bites, claws and crushing strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Killer Croc's attacks are bites, claws and crushing strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Killer Croc relies on a rare condition that turned his body reptilian rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Killer Croc lairs in the sewers and ambushes like an animal, but his fights are open brawls won by strength; hiding is not his method."
+  ],
+  "teleport": [
+   "no",
+   "Killer Croc crosses the distance by running and swimming; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Killer Croc is listed at 6 ft 5 in and in later stories 7 ft 5 in, so even at his largest listed size he stays under the eight-foot line."
+  ],
+  "women": [
+   "no",
+   "Killer Croc is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Killer Croc's signature look is green scaly skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Killer Croc is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Killer Croc is a human with a reptilian mutation, with aquatic, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Killer Frost": {
+  "magic": [
+   "no",
+   "Killer Frost's abilities come from an accident that made her body absorb heat and give off cold, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Killer Frost beats opponents with ice blasts, ice walls and draining heat; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Killer Frost fights on land with ice blasts, ice walls and draining heat; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Killer Frost drains heat out of people and fires in order to survive; that puts flames out, and what she throws back is ice."
+  ],
+  "electric": [
+   "no",
+   "Killer Frost's attacks are ice blasts, ice walls and draining heat; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Killer Frost is a trained scientist, but the lab work is her origin story; in battle she uses the cold her changed body makes, not machines."
+  ],
+  "stealth": [
+   "no",
+   "Killer Frost confronts opponents openly with ice blasts, ice walls and draining heat; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Killer Frost crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Killer Frost survives through ice armor and absorbed heat; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Killer Frost is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Killer Frost's signature look is icy blue and white; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Killer Frost is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Killer Frost is a heat-absorbing metahuman, with ice, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "dc:Kilowog": {
   "magic": [
    "no",
@@ -13249,6 +13361,3254 @@ const notes={
   "mortal": [
    "no",
    "The adult male Bolovaxian’s reanimated spirit, conjured in his giant outline. The ordinary-human challenge excludes this documented supernatural or superhuman capability."
+  ]
+ },
+ "dc:King Shark": {
+  "flight": [
+   "no",
+   "King Shark gets around by swimming and running; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "King Shark beats opponents with jaws, claws and superhuman strength; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "King Shark's attacks are jaws, claws and superhuman strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "King Shark's attacks are jaws, claws and superhuman strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "King Shark's attacks are jaws, claws and superhuman strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "King Shark relies on his divine shark ancestry rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "King Shark confronts opponents openly with jaws, claws and superhuman strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "King Shark crosses the distance by swimming and running; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "King Shark is a bulky humanoid shark drawn a head or so taller than the people around him, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "King Shark is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "King Shark's signature look is blue-gray shark skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "King Shark is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "King Shark is the demigod son of the Shark God, with aquatic, healing, magic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Krypto": {
+  "magic": [
+   "no",
+   "Krypto's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Krypto beats opponents with a super-powered tackle, bite and heat vision; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Krypto fights on land with a super-powered tackle, bite and heat vision; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Krypto's attacks are a super-powered tackle, bite and heat vision; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Krypto shares Kryptonian strength, senses, flight and heat vision, but his mouth is for biting and a powerful bark; a freezing breath is Superman's attack."
+  ],
+  "electric": [
+   "no",
+   "Krypto's attacks are a super-powered tackle, bite and heat vision; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Krypto relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Krypto confronts opponents openly with a super-powered tackle, bite and heat vision; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Krypto crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Krypto is the size of a large dog, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Krypto is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Krypto's signature look is white fur, with only the cape in red; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Krypto is a grown dog in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Krypto is a Kryptonian dog, with flight, super-strength and heat vision beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Larfleeze": {
+  "magic": [
+   "no",
+   "Larfleeze's abilities come from the orange power battery he carries, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Larfleeze is ruled by his own greed and steals the identities of those he kills as light constructs; that is an army of energy, not reading or controlling living minds."
+  ],
+  "aquatic": [
+   "no",
+   "Larfleeze fights on land, in the air or in space with orange light constructs and stolen identities; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Larfleeze's attacks are orange light constructs and stolen identities; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Larfleeze's attacks are orange light constructs and stolen identities; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Larfleeze's attacks are orange light constructs and stolen identities; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Larfleeze confronts opponents openly with orange light constructs and stolen identities; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Larfleeze crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Larfleeze survives through swarms of constructs and ring shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Larfleeze is a tall, hunched alien about the size of the other Lanterns, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Larfleeze is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Larfleeze's signature look is orange light over a gray-brown furred body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Larfleeze is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Larfleeze is an alien Orange Lantern, with flight, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Lex Luthor": {
+  "magic": [
+   "no",
+   "Lex Luthor's abilities come from a scientific genius and the machines he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Lex Luthor beats opponents with a powered warsuit, energy weapons and kryptonite; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lex Luthor fights on land with a powered warsuit, energy weapons and kryptonite; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lex Luthor's attacks are a powered warsuit, energy weapons and kryptonite; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lex Luthor's attacks are a powered warsuit, energy weapons and kryptonite; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lex Luthor's attacks are a powered warsuit, energy weapons and kryptonite; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Luthor schemes through front companies and false names while others do the field work; he faces Superman in armor and in public."
+  ],
+  "teleport": [
+   "no",
+   "Luthor builds a makeshift teleporter once, as an escape machine in the Salvation Run story; it is a fixed machine for that plot and not something he fights with."
+  ],
+  "healing": [
+   "no",
+   "Lex Luthor survives through warsuit armor and planning; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lex Luthor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lex Luthor is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lex Luthor's signature look is green and purple armor or a business suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lex Luthor is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Lex Luthor|Apex Lex": {
+  "magic": [
+   "no",
+   "Apex Lex's abilities come from a Martian-human body, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Apex Lex fights on land with telekinesis, shape-changing and technology; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Apex Lex's attacks are telekinesis, shape-changing and technology; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Apex Lex's attacks are telekinesis, shape-changing and technology; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Apex Lex's attacks are telekinesis, shape-changing and technology; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Apex Lex confronts opponents openly with telekinesis, shape-changing and technology; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Apex Lex crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Apex Lex survives through a remade Martian-human body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Apex Lex is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Apex Lex is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Apex Lex's signature look is pale gray-green skin and dark clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Apex Lex is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Perpetua has remade him as a human and Martian hybrid with new powers, so Apex Lex is no ordinary human."
+  ]
+ },
+ "dc:Lex Luthor|Superman-Lex in Apokolips Armor": {
+  "magic": [
+   "no",
+   "Superman-Lex in Apokolips Armor's abilities come from a scientific genius and the machines he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superman-Lex in Apokolips Armor beats opponents with an Apokoliptian battlesuit; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superman-Lex in Apokolips Armor fights on land with an Apokoliptian battlesuit; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman-Lex in Apokolips Armor's attacks are an Apokoliptian battlesuit; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Superman-Lex in Apokolips Armor's attacks are an Apokoliptian battlesuit; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Superman-Lex in Apokolips Armor's attacks are an Apokoliptian battlesuit; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Superman-Lex in Apokolips Armor confronts opponents openly with an Apokoliptian battlesuit; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Superman-Lex in Apokolips Armor crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Superman-Lex in Apokolips Armor survives through warsuit armor and planning; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Superman-Lex in Apokolips Armor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superman-Lex in Apokolips Armor is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Superman-Lex in Apokolips Armor's signature look is blue and gray armor with a red cape and S-shield; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Superman-Lex in Apokolips Armor is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Lobo": {
+  "magic": [
+   "no",
+   "Lobo's abilities come from Czarnian biology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Lobo tracks his targets by scent across space and beats them with a hook, guns and fists; none of that touches the mind."
+  ],
+  "aquatic": [
+   "no",
+   "Lobo fights on land, in the air or in space with a hook and chain, guns and brute strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lobo's attacks are a hook and chain, guns and brute strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lobo's attacks are a hook and chain, guns and brute strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lobo's attacks are a hook and chain, guns and brute strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Lobo confronts opponents openly with a hook and chain, guns and brute strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lobo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Lobo is a large, muscular man around seven feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lobo is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lobo's signature look is black leather over chalk-white skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lobo is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lobo is a Czarnian alien, with healing, flight, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Lucifer Morningstar": {
+  "aquatic": [
+   "no",
+   "Lucifer Morningstar fights on land, in the air or in space with fire, light and the power to shape creation; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Lucifer Morningstar's attacks are fire, light and the power to shape creation; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lucifer Morningstar's attacks are fire, light and the power to shape creation; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lucifer acts by divine will alone and has no use for machines, armor or gadgets in any of his fights."
+  ],
+  "stealth": [
+   "no",
+   "Lucifer lives openly under his own name, runs a piano bar and tells people who he is; he neither hides nor works undercover."
+  ],
+  "giants": [
+   "no",
+   "Lucifer Morningstar is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lucifer Morningstar is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lucifer Morningstar's signature look is a white or black suit with golden hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lucifer Morningstar is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lucifer Morningstar is a fallen archangel, with magic, psychic, teleport, flight, fire, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Lucius Fox": {
+  "flight": [
+   "no",
+   "Fox oversees the Batwing project, but others wear the suit and fly it; he stays on the ground as its designer."
+  ],
+  "magic": [
+   "no",
+   "Lucius Fox's abilities come from business and engineering talent, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Lucius Fox beats opponents with engineering skill and Wayne Enterprises equipment; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lucius Fox fights on land with engineering skill and Wayne Enterprises equipment; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lucius Fox's attacks are engineering skill and Wayne Enterprises equipment; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lucius Fox's attacks are engineering skill and Wayne Enterprises equipment; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lucius Fox's attacks are engineering skill and Wayne Enterprises equipment; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Lucius Fox confronts opponents openly with engineering skill and Wayne Enterprises equipment; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lucius Fox crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Lucius Fox survives through distance from the fight and company security; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lucius Fox is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lucius Fox is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lucius Fox's signature look is a gray business suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lucius Fox is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Martian Manhunter": {
+  "magic": [
+   "no",
+   "Martian Manhunter's abilities come from Martian biology, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Martian Manhunter fights on land, in the air or in space with telepathy, shape-shifting, phasing and Martian vision; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fire is the great weakness of the Green Martians and robs J'onn of his powers; the burning Martian is Fernus, a separate form in the game."
+  ],
+  "ice": [
+   "no",
+   "Martian Manhunter's attacks are telepathy, shape-shifting, phasing and Martian vision; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Martian Manhunter's attacks are telepathy, shape-shifting, phasing and Martian vision; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Martian Manhunter relies on Martian biology rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Martian Manhunter crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "J'onn stands about 6 ft 7 in and uses his shape-shifting for disguise, claws and stretching; giant size is not his signature."
+  ],
+  "women": [
+   "no",
+   "Martian Manhunter is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Martian Manhunter's signature look is green skin with a blue cape and only thin red straps; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Martian Manhunter is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Martian Manhunter is a Green Martian, with flight, psychic, stealth, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Martian Manhunter|Fernus the Burning": {
+  "magic": [
+   "no",
+   "Fernus the Burning's abilities come from Martian biology, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Fernus the Burning fights on land, in the air or in space with fire, telepathy and shape-shifting; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Fernus the Burning's attacks are fire, telepathy and shape-shifting; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fernus the Burning's attacks are fire, telepathy and shape-shifting; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fernus the Burning relies on Martian biology rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Fernus the Burning crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Fernus has J'onn's Martian build and wins by fire and telepathy; giant size is not part of Trial by Fire."
+  ],
+  "women": [
+   "no",
+   "Fernus the Burning is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fernus the Burning's signature look is dark flaming skin over a Martian body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fernus the Burning is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fernus the Burning is a Burning Martian, with flight, psychic, stealth, healing, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Mera": {
+  "flight": [
+   "no",
+   "Mera gets around by swimming and riding water; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Mera beats opponents with hard-water weapons and floods; she does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Mera's attacks are hard-water weapons and floods; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mera hardens water by changing its density and does not freeze it; cold powers are in fact something that can block her control."
+  ],
+  "electric": [
+   "no",
+   "Mera only borrowed Ocean Master's weather trident for a short time; her own weapon is hard water, not lightning."
+  ],
+  "tech": [
+   "no",
+   "Mera relies on command of water rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mera confronts opponents openly with hard-water weapons and floods; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mera crosses the distance by swimming and riding water; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "When Mera's red ring is broken it is Saint Walker and Carol Ferris who heal her; she herself uses water to strike and shield."
+  ],
+  "giants": [
+   "no",
+   "Mera is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Mera's signature look is a green scale suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mera is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mera is a water-dwelling metahuman queen, with aquatic, magic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Mister Miracle": {
+  "magic": [
+   "no",
+   "Mister Miracle's abilities come from New God technology and training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mister Miracle beats opponents with Aero-Discs, glove blasts and escape gadgets; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mister Miracle fights on land, in the air or in space with Aero-Discs, glove blasts and escape gadgets; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The fingertip lasers and boot jets are cutting and escape tools; heat from a tool is not the same as commanding flame."
+  ],
+  "ice": [
+   "no",
+   "Mister Miracle's attacks are Aero-Discs, glove blasts and escape gadgets; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Mister Miracle is a stage escape artist whose acts are watched by a crowd; slipping out of a trap in public is not sneaking."
+  ],
+  "giants": [
+   "no",
+   "Mister Miracle is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mister Miracle is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Mister Miracle is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mister Miracle is a New God, with flight, tech, teleport, electric, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Mister Mxyzptlk": {
+  "flight": [
+   "no",
+   "Mxyzptlk gets about by popping in and out of the fifth dimension and floats only as a gag; flying is not how he acts in a contest."
+  ],
+  "aquatic": [
+   "no",
+   "Mister Mxyzptlk fights on land with reality-warping pranks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mister Mxyzptlk's attacks are reality-warping pranks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mister Mxyzptlk's attacks are reality-warping pranks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mister Mxyzptlk's attacks are reality-warping pranks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mxyzptlk needs no machines: whatever device appears in a prank is conjured by fifth-dimensional magic and gone when he leaves."
+  ],
+  "healing": [
+   "no",
+   "Mister Mxyzptlk survives through reality warping; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mxyzptlk is famous for being tiny; he makes other things grow as a prank, while he himself stays a little man in a derby hat."
+  ],
+  "women": [
+   "no",
+   "Mister Mxyzptlk is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mister Mxyzptlk's signature look is purple and orange with a derby hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mister Mxyzptlk is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mister Mxyzptlk is a fifth-dimensional imp, with magic, psychic, teleport, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Mr. Freeze": {
+  "flight": [
+   "no",
+   "Mr. Freeze gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mr. Freeze's abilities come from cryogenic science, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mr. Freeze beats opponents with a freeze gun and cryogenic grenades; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mr. Freeze fights on land with a freeze gun and cryogenic grenades; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mr. Freeze's attacks are a freeze gun and cryogenic grenades; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Mr. Freeze's attacks are a freeze gun and cryogenic grenades; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Mr. Freeze confronts opponents openly with a freeze gun and cryogenic grenades; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mr. Freeze crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Freeze ages slowly because of his frozen body, but wounds and suit damage are real dangers to him; the cure he seeks for Nora is medical research."
+  ],
+  "giants": [
+   "no",
+   "Mr. Freeze is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mr. Freeze is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mr. Freeze's signature look is a blue and silver cryogenic suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mr. Freeze is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mr. Freeze is a man whose body can only live below freezing, with a frozen physiology and a suit of superhuman strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Nightwing": {
+  "magic": [
+   "no",
+   "Nightwing's abilities come from Batman's training and an acrobat's skill, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Nightwing fights on land with escrima sticks, acrobatics and gadgets; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nightwing's attacks are escrima sticks, acrobatics and gadgets; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nightwing's attacks are escrima sticks, acrobatics and gadgets; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Nightwing crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nightwing survives through agility and light armor; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nightwing is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Nightwing is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nightwing's signature look is black with a blue emblem; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nightwing is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Ocean Master": {
+  "flight": [
+   "no",
+   "Ocean Master gets around by swimming; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "An earlier review settled this: Orm's sorcery came from a demonic pact in a few 1990s stories, and modern comics present him as an Atlantean warrior king."
+  ],
+  "psychic": [
+   "no",
+   "Ocean Master beats opponents with a trident that fires energy and stirs storms; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Ocean Master's attacks are a trident that fires energy and stirs storms; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ocean Master's attacks are a trident that fires energy and stirs storms; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The trident discharges energy and drives the sea and weather against the surface; bolts of lightning are not his own signature attack."
+  ],
+  "tech": [
+   "no",
+   "His helmet and armor let him work under pressure and out of water; they are royal war gear and not a powered suit."
+  ],
+  "stealth": [
+   "no",
+   "Ocean Master confronts opponents openly with a trident that fires energy and stirs storms; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ocean Master crosses the distance by swimming; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ocean Master survives through Atlantean toughness and armor; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ocean Master is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ocean Master is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ocean Master's signature look is purple and dark blue armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ocean Master is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ocean Master is an Atlantean, with aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Peacemaker": {
+  "magic": [
+   "no",
+   "Peacemaker's abilities come from military training and high-tech weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Peacemaker beats opponents with firearms, explosives and trick helmets; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Peacemaker fights on land with firearms, explosives and trick helmets; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Peacemaker's attacks are firearms, explosives and trick helmets; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Peacemaker's attacks are firearms, explosives and trick helmets; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Peacemaker's attacks are firearms, explosives and trick helmets; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Peacemaker kicks in doors in a bright costume and a shining helmet; he serves on secret teams, but his own style is loud and direct."
+  ],
+  "teleport": [
+   "no",
+   "Peacemaker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Peacemaker survives through bulletproof fabric and helmets; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Peacemaker is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Peacemaker is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Peacemaker's signature look is white and blue with a silver helmet; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Peacemaker is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Penguin": {
+  "magic": [
+   "no",
+   "Penguin's abilities come from criminal cunning and trick umbrellas, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "The Penguin trains birds and pays or threatens people; training and blackmail are not power over minds."
+  ],
+  "aquatic": [
+   "no",
+   "Penguin fights on land with trick umbrellas and trained birds; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Penguin's attacks are trick umbrellas and trained birds; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Penguin's attacks are trick umbrellas and trained birds; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "The Penguin runs the Iceberg Lounge as a public figure while his gang does the stealing; he gives orders rather than sneaking in himself."
+  ],
+  "teleport": [
+   "no",
+   "Penguin crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Penguin survives through bodyguards and gadgets; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Penguin is a short, stout man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Penguin is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Penguin's signature look is a black tuxedo and top hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Penguin is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Perpetua": {
+  "flight": [
+   "no",
+   "Perpetua gets around by appearing anywhere in the Multiverse; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Perpetua's whispers tempt beings such as Darkseid and the Anti-Monitor to serve her; they persuade across space and do not read or seize minds."
+  ],
+  "aquatic": [
+   "no",
+   "Perpetua fights on land, in the air or in space with raw creation energy that ends universes; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Perpetua's attacks are raw creation energy that ends universes; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Perpetua's attacks are raw creation energy that ends universes; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Perpetua's attacks are raw creation energy that ends universes; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Perpetua works with the raw forces of creation; the Totality is her cosmic energy, not a machine or a suit she wears."
+  ],
+  "stealth": [
+   "no",
+   "Perpetua confronts opponents openly with raw creation energy that ends universes; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Perpetua creates and destroys whole universes and grants or strips power, as she does with Lex Luthor; mending wounds is not part of her story."
+  ],
+  "red": [
+   "no",
+   "Perpetua's signature look is a pale and golden cosmic form; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Perpetua is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Perpetua is a cosmic creator goddess, with teleport, giants, magic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Plastic Man": {
+  "flight": [
+   "no",
+   "Plastic Man stretches, bounces and spreads himself out; flying is only a one-line ability label for him and not how he crosses a fight."
+  ],
+  "magic": [
+   "no",
+   "Plastic Man was changed when acid got into a wound during a robbery; his body is chemistry and has nothing to do with spells."
+  ],
+  "psychic": [
+   "no",
+   "Plastic Man's rubbery mind makes him immune to telepaths; being immune is a defense, and he does not touch other minds."
+  ],
+  "aquatic": [
+   "no",
+   "Plastic Man fights on land with stretching, wrapping and shape-shifting; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Plastic Man's attacks are stretching, wrapping and shape-shifting; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Plastic Man's attacks are stretching, wrapping and shape-shifting; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Plastic Man's attacks are stretching, wrapping and shape-shifting; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Plastic Man relies on a chemical accident that changed his body rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Plastic Man crosses the distance by stretching, bouncing and rolling; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Plastic Man is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Plastic Man is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Plastic Man is a man turned into living rubber, with stealth, healing, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Poison Ivy": {
+  "flight": [
+   "no",
+   "Poison Ivy gets around on foot and on moving vines; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ivy's link to the Green came from Jason Woodrue's experiments and her own botany; she casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Ivy's hold over people comes from pheromones, a chemical they breathe in; the game has already settled that this is chemistry and not a psychic power."
+  ],
+  "aquatic": [
+   "no",
+   "Poison Ivy fights on land with toxins, vines and pheromones; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Poison Ivy's attacks are toxins, vines and pheromones; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Poison Ivy's attacks are toxins, vines and pheromones; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Poison Ivy's attacks are toxins, vines and pheromones; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Poison Ivy relies on plant biology and botany rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Poison Ivy crosses the distance on foot and on moving vines; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ivy resists every poison and disease, and when she was revived from the Green another hero brought her back; she has no wound-closing power of her own."
+  ],
+  "giants": [
+   "no",
+   "Poison Ivy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Poison Ivy's signature look is green; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Poison Ivy is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Poison Ivy is a human changed into a plant hybrid, with stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Power Girl": {
+  "magic": [
+   "no",
+   "Power Girl's abilities come from Kryptonian biology, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Power Girl fights on land, in the air or in space with super-strength, heat vision and freeze breath; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Power Girl's attacks are super-strength, heat vision and freeze breath; none of them is flame, and she does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Power Girl's attacks are super-strength, heat vision and freeze breath; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Power Girl runs a technology company and works with Mr. Terrific, but she fights with Kryptonian powers and not with gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Power Girl confronts opponents openly with super-strength, heat vision and freeze breath; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Power Girl crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "After a near-fatal wound Power Girl needed Superman to operate on her with his heat vision; her defense is hard-to-hurt skin rather than fast healing."
+  ],
+  "giants": [
+   "no",
+   "Power Girl is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Power Girl's signature look is white with a red cape; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Power Girl is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Power Girl is a Kryptonian, with flight, ice, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Ra's al Ghul": {
+  "flight": [
+   "no",
+   "Ra's al Ghul gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ra's relies on the Lazarus Pits, a natural chemical phenomenon, and on swordsmanship; a few stories hint at necromancy, but sorcery is not how he fights."
+  ],
+  "psychic": [
+   "no",
+   "Ra's wins by planning and swordplay; moving into a new body is his way of cheating death and not a power he uses on opponents."
+  ],
+  "aquatic": [
+   "no",
+   "Ra's al Ghul fights on land with swordsmanship and martial arts; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ra's al Ghul's attacks are swordsmanship and martial arts; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ra's al Ghul's attacks are swordsmanship and martial arts; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ra's al Ghul's attacks are swordsmanship and martial arts; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ra's al Ghul relies on the Lazarus Pits, alchemy and centuries of study rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "An earlier owner ruling settled this: leading a league of assassins is a role, and Ra's himself duels his enemies openly with a sword."
+  ],
+  "teleport": [
+   "no",
+   "Ra's al Ghul crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Lazarus Pits heal Ra's from the outside, like a medicine he has to bathe in; the game has already settled that this is not a healing power of his own."
+  ],
+  "giants": [
+   "no",
+   "Ra's al Ghul is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ra's al Ghul is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ra's al Ghul's signature look is green and gold robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ra's al Ghul is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ra's al Ghul is a man kept alive for centuries, with Lazarus Pit rejuvenation beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Raven": {
+  "aquatic": [
+   "no",
+   "Raven fights on land with her soul-self, empathy and dark magic; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Raven's father Trigon is the one who fights with hellfire; she phases safely through flames and strikes with her soul-self."
+  ],
+  "ice": [
+   "no",
+   "Raven's attacks are her soul-self, empathy and dark magic; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Raven's attacks are her soul-self, empathy and dark magic; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Raven relies on demon blood and mystic training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Raven confronts opponents openly with her soul-self, empathy and dark magic; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Raven's soul-self can take the shape of a huge black bird, but it is a projection of her spirit; her own body stays human-sized."
+  ],
+  "red": [
+   "no",
+   "Raven's signature look is a dark blue or purple hooded cloak; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Raven is the half-demon daughter of Trigon, with flight, magic, psychic, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Raven|The Unkindness": {
+  "aquatic": [
+   "no",
+   "The Unkindness fights on land with her soul-self, empathy and dark magic; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Unkindness's attacks are her soul-self, empathy and dark magic; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Unkindness's attacks are her soul-self, empathy and dark magic; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Unkindness's attacks are her soul-self, empathy and dark magic; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Unkindness relies on demon blood and mystic training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Unkindness confronts opponents openly with her soul-self, empathy and dark magic; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "The Unkindness is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "The Unkindness's signature look is black demonic form; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "The Unkindness is the half-demon daughter of Trigon, with flight, magic, psychic, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Raven|White Raven": {
+  "aquatic": [
+   "no",
+   "White Raven fights on land with her soul-self, empathy and dark magic; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "White Raven's attacks are her soul-self, empathy and dark magic; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "White Raven's attacks are her soul-self, empathy and dark magic; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "White Raven's attacks are her soul-self, empathy and dark magic; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "White Raven relies on demon blood and mystic training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "White Raven confronts opponents openly with her soul-self, empathy and dark magic; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "White Raven is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "White Raven's signature look is a white cloak; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "White Raven is the half-demon daughter of Trigon, with flight, magic, psychic, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Red Hood": {
+  "flight": [
+   "no",
+   "Red Hood gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Red Hood beats opponents with twin pistols, blades and martial arts; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Red Hood fights on land with twin pistols, blades and martial arts; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Red Hood's attacks are twin pistols, blades and martial arts; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Red Hood's attacks are twin pistols, blades and martial arts; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Red Hood's attacks are twin pistols, blades and martial arts; he does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Red Hood crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Talia restored Jason once by putting him in a Lazarus Pit; that was a single treatment, and since then he is hurt and recovers like anyone else."
+  ],
+  "giants": [
+   "no",
+   "Red Hood is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Red Hood is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Red Hood is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Red Robin (Tim Drake)": {
+  "magic": [
+   "no",
+   "Red Robin (Tim Drake)'s abilities come from detective skill, computers and training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Red Robin (Tim Drake) beats opponents with a bo staff, throwing discs and gadgets; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Red Robin (Tim Drake) fights on land with a bo staff, throwing discs and gadgets; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Red Robin (Tim Drake)'s attacks are a bo staff, throwing discs and gadgets; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Red Robin (Tim Drake)'s attacks are a bo staff, throwing discs and gadgets; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Red Robin (Tim Drake)'s attacks are a bo staff, throwing discs and gadgets; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Tim is known first as a detective and team leader; his celebrated feats are solving cases and out-planning Ra's al Ghul rather than a named infiltration of his own."
+  ],
+  "teleport": [
+   "no",
+   "Red Robin (Tim Drake) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Red Robin (Tim Drake) survives through armor and agility; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Red Robin (Tim Drake) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Red Robin (Tim Drake) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ]
+ },
+ "dc:Red Tornado": {
+  "magic": [
+   "no",
+   "Red Tornado's soul is an elemental of the air, and the game does not count being an elemental as sorcery, as already decided for Swamp Thing."
+  ],
+  "psychic": [
+   "no",
+   "Red Tornado beats opponents with cyclones and high-speed winds; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Red Tornado fights on land with cyclones and high-speed winds; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Red Tornado's attacks are cyclones and high-speed winds; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Red Tornado's attacks are cyclones and high-speed winds; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Red Tornado fights with wind; storms he stirs up are cyclones and gusts, with no lightning at his command."
+  ],
+  "stealth": [
+   "no",
+   "Red Tornado confronts opponents openly with cyclones and high-speed winds; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Red Tornado crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Red Tornado is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Red Tornado is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Red Tornado is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Red Tornado is an android, with flight, tech, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Reverse-Flash (Eobard Thawne)": {
+  "flight": [
+   "no",
+   "Thawne runs, up walls and across water, and travels in time by running; he stays on his feet and does not fly."
+  ],
+  "magic": [
+   "no",
+   "Reverse-Flash (Eobard Thawne)'s abilities come from the Negative Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Reverse-Flash (Eobard Thawne) fights on land with super-speed blows, phasing and time travel; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Reverse-Flash (Eobard Thawne)'s attacks are super-speed blows, phasing and time travel; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Reverse-Flash (Eobard Thawne)'s attacks are super-speed blows, phasing and time travel; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Thawne is a scientist from the future, but it was the speed he gained that made him dangerous; he fights with his body and not with machines."
+  ],
+  "stealth": [
+   "no",
+   "Thawne had his face altered to look like Barry Allen out of obsession and came to believe it himself; his attacks are open and personal."
+  ],
+  "teleport": [
+   "no",
+   "Thawne crosses into other times and dimensions by running faster than light; the game has already settled that extreme speed alone is not teleporting."
+  ],
+  "healing": [
+   "no",
+   "Thawne survives by changing history and being a living paradox; fast healing is only a one-line ability label for him."
+  ],
+  "giants": [
+   "no",
+   "Reverse-Flash (Eobard Thawne) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Reverse-Flash (Eobard Thawne) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Reverse-Flash (Eobard Thawne)'s signature look is yellow with red lightning details; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Reverse-Flash (Eobard Thawne) is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Reverse-Flash (Eobard Thawne) is a speedster from the 25th century, with psychic, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Riddler": {
+  "flight": [
+   "no",
+   "Riddler gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Riddler's abilities come from a genius for puzzles and engineering, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "The Riddler's mind games are puzzles and pressure; he out-thinks people and has no power over their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Riddler fights on land with riddles, deathtraps and a trick cane; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Riddler's attacks are riddles, deathtraps and a trick cane; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Riddler's attacks are riddles, deathtraps and a trick cane; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Riddler's question-mark staff hides a changing set of devices; lightning or shocks are not its signature in the comics."
+  ],
+  "stealth": [
+   "no",
+   "The Riddler cannot help announcing his crimes in advance with clues; that need to be noticed is the opposite of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Riddler crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Riddler used a Lazarus Pit a single time to cure his cancer in Hush; it was a stolen treatment and left him with no healing power."
+  ],
+  "giants": [
+   "no",
+   "Riddler is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Riddler is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Riddler's signature look is green with question marks; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Riddler is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Robin (Damian Wayne)": {
+  "magic": [
+   "no",
+   "Damian knows a good deal about the supernatural and has used arcane objects now and then, but he fights with a sword and training, not with spells."
+  ],
+  "psychic": [
+   "no",
+   "Robin (Damian Wayne) beats opponents with a sword, martial arts and Batman-style gadgets; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Robin (Damian Wayne) fights on land with a sword, martial arts and Batman-style gadgets; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Robin (Damian Wayne)'s attacks are a sword, martial arts and Batman-style gadgets; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Robin (Damian Wayne)'s attacks are a sword, martial arts and Batman-style gadgets; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Robin (Damian Wayne)'s attacks are a sword, martial arts and Batman-style gadgets; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Damian is known for attacking head-on with a sword; his assassin upbringing is a background, and no single infiltration scene stands out as his signature."
+  ],
+  "teleport": [
+   "no",
+   "Robin (Damian Wayne) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Damian was rebuilt by his mother's surgeons and later raised from the dead by others; he has no healing power of his own."
+  ],
+  "giants": [
+   "no",
+   "Robin (Damian Wayne) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Robin (Damian Wayne) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ]
+ },
+ "dc:Saint Walker": {
+  "magic": [
+   "no",
+   "Saint Walker's power is the blue light of hope channeled by a ring; his faith is religious and involves no spells."
+  ],
+  "psychic": [
+   "no",
+   "Saint Walker comforts people by faith and shows them images of their hopes with ring light; he does not read or take over their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Saint Walker fights on land, in the air or in space with blue light and hope; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Saint Walker's attacks are blue light and hope; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Saint Walker's attacks are blue light and hope; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Saint Walker's attacks are blue light and hope; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Saint Walker confronts opponents openly with blue light and hope; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Saint Walker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Saint Walker is a slender alien of about human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Saint Walker is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Saint Walker's signature look is blue; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Saint Walker is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Saint Walker is an alien Blue Lantern, with flight, healing, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Scarecrow": {
+  "flight": [
+   "no",
+   "Scarecrow wears a Sinestro Corps ring only for a short time in Blackest Night and is known for walking his victims through terror on the ground."
+  ],
+  "magic": [
+   "no",
+   "Scarecrow's abilities come from psychology and chemistry, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "The terror comes from a chemical in the victim's blood; Crane himself does not reach into anyone's mind."
+  ],
+  "aquatic": [
+   "no",
+   "Scarecrow fights on land with fear toxin and a scythe; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Scarecrow's attacks are fear toxin and a scythe; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Scarecrow's attacks are fear toxin and a scythe; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Scarecrow's attacks are fear toxin and a scythe; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Scarecrow's fear toxin is a drug he brews from chemicals, sprayed or injected; as with Bane's Venom, chemistry is not counted as machinery or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Scarecrow confronts opponents openly with fear toxin and a scythe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Scarecrow crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Scarecrow survives through fearlessness and gas masks; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Scarebeast is a large monster he briefly turned into in As the Crow Flies; it is described as large and monstrous, not as a towering giant."
+  ],
+  "women": [
+   "no",
+   "Scarecrow is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Scarecrow's signature look is brown burlap and rags; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Scarecrow is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Shazam": {
+  "psychic": [
+   "no",
+   "The Wisdom of Solomon gives Shazam knowledge, tongues and limited foresight; knowing things is not reading or controlling minds."
+  ],
+  "aquatic": [
+   "no",
+   "Shazam fights on land, in the air or in space with magic lightning and super-strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Shazam's attacks are magic lightning and super-strength; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Shazam relies on the wizard Shazam's magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Shazam confronts opponents openly with magic lightning and super-strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Shazam is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Shazam is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Shazam is a boy given the powers of gods, with flight, magic, electric, healing, teleport, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Shazam|King Shazam": {
+  "psychic": [
+   "no",
+   "King Shazam beats opponents with magic lightning and super-strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "King Shazam fights on land, in the air or in space with magic lightning and super-strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "King Shazam's attacks are magic lightning and super-strength; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "King Shazam relies on the wizard Shazam's magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "King Shazam confronts opponents openly with magic lightning and super-strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "King Shazam is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "King Shazam is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "King Shazam is a boy given the powers of gods, with flight, magic, electric, healing, teleport, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Sinestro": {
+  "magic": [
+   "no",
+   "Sinestro's power is the yellow light of fear shaped by a ring built on Qward; it is a device and not sorcery."
+  ],
+  "aquatic": [
+   "no",
+   "Sinestro fights on land, in the air or in space with yellow light constructs and fear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sinestro's attacks are yellow light constructs and fear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sinestro's attacks are yellow light constructs and fear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sinestro's attacks are yellow light constructs and fear; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Sinestro confronts opponents openly with yellow light constructs and fear; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sinestro travels to Qward and between sectors by ring flight; passage to the antimatter universe is a place he goes, not blinking around a battle."
+  ],
+  "healing": [
+   "no",
+   "Sinestro is brought back by the white Entity after Nekron kills him; his own ring is a weapon of fear and does not mend wounds in the stories told."
+  ],
+  "giants": [
+   "no",
+   "Sinestro is a tall alien of roughly human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sinestro is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sinestro's skin is a shade of pink-red, but the uniform that defines him is yellow and black, and blue in his earliest stories."
+  ],
+  "kids": [
+   "no",
+   "Sinestro is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sinestro is an alien Lantern, with flight, tech, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Sinestro|Parallax Sinestro": {
+  "magic": [
+   "no",
+   "Parallax Sinestro's abilities come from a yellow power ring, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Parallax Sinestro fights on land, in the air or in space with yellow light constructs and fear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Parallax Sinestro's attacks are yellow light constructs and fear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Parallax Sinestro's attacks are yellow light constructs and fear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Parallax Sinestro's attacks are yellow light constructs and fear; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Parallax Sinestro confronts opponents openly with yellow light constructs and fear; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Parallax Sinestro crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Parallax Sinestro survives through ring shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Parallax Sinestro is a tall alien of roughly human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Parallax Sinestro is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Parallax Sinestro's signature look is yellow and black over pink-red skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Parallax Sinestro is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Parallax Sinestro is an alien Lantern, with flight, tech, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Sinestro|White Lantern Sinestro": {
+  "magic": [
+   "no",
+   "White Lantern Sinestro's abilities come from a yellow power ring, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "White Lantern Sinestro fights on land, in the air or in space with white light constructs; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "White Lantern Sinestro's attacks are white light constructs; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "White Lantern Sinestro's attacks are white light constructs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "White Lantern Sinestro's attacks are white light constructs; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "White Lantern Sinestro confronts opponents openly with white light constructs; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "White Lantern Sinestro crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "White Lantern Sinestro is a tall alien of roughly human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "White Lantern Sinestro is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "White Lantern Sinestro's signature look is a white uniform; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "White Lantern Sinestro is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "White Lantern Sinestro is an alien Lantern, with flight, tech, psychic, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Solomon Grundy": {
+  "flight": [
+   "no",
+   "Solomon Grundy gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Grundy is a half-finished plant elemental raised by a swamp, and the game does not count elementals as sorcerers; he has never cast a spell."
+  ],
+  "psychic": [
+   "no",
+   "Solomon Grundy beats opponents with monstrous strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Grundy rises from Slaughter Swamp, but he is a land brawler; the swamp is where he is reborn and not where he fights."
+  ],
+  "fire": [
+   "no",
+   "Solomon Grundy's attacks are monstrous strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Solomon Grundy's attacks are monstrous strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Solomon Grundy's attacks are monstrous strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Solomon Grundy relies on swamp matter and elemental energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Solomon Grundy confronts opponents openly with monstrous strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Solomon Grundy crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Solomon Grundy is a hulking man, drawn at around seven feet, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Solomon Grundy is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Solomon Grundy's signature look is chalk-white skin and ragged dark clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Solomon Grundy is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Solomon Grundy is an undead swamp creature, with healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Starfire": {
+  "magic": [
+   "no",
+   "Starfire's starbolts came from Psion experiments on her Tamaranean body, which makes them science and alien biology rather than magic."
+  ],
+  "psychic": [
+   "no",
+   "Starfire learns a language through physical contact such as a kiss; it is an instinct of her species and does not read or control minds."
+  ],
+  "aquatic": [
+   "no",
+   "Starfire fights on land, in the air or in space with starbolts and warrior training; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Starfire's starbolts are blasts of stored solar energy; however hot, they are energy beams and not flame, as with Superman's heat vision."
+  ],
+  "ice": [
+   "no",
+   "Starfire's attacks are starbolts and warrior training; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Starfire's attacks are starbolts and warrior training; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Starfire commands a starship in some later stories, but in battle she relies on her own flight and starbolts rather than equipment."
+  ],
+  "stealth": [
+   "no",
+   "Starfire confronts opponents openly with starbolts and warrior training; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Starfire crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Starfire soaks up sunlight to power her flight and starbolts; she wins by toughness and firepower and does not close wounds with it."
+  ],
+  "giants": [
+   "no",
+   "Starfire is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Starfire's signature look is orange skin and a purple costume; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Starfire is a Tamaranean alien, with flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Static": {
+  "magic": [
+   "no",
+   "Static's abilities come from exposure to the Big Bang gas, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Static's bioelectric field shields him against mind control; that protects his own mind and gives him no hold over others."
+  ],
+  "aquatic": [
+   "no",
+   "Static fights on land with electricity and magnetism; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Static's attacks are electricity and magnetism; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Static's attacks are electricity and magnetism; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Static confronts opponents openly with electricity and magnetism; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Static crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Static is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Static is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Static's signature look is blue and white, or black and yellow; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Static is a teenage metahuman, with flight, electric, healing, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superboy (Conner Kent)": {
+  "magic": [
+   "no",
+   "Superboy (Conner Kent)'s abilities come from cloned Kryptonian and human DNA, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Superboy (Conner Kent) fights on land with tactile telekinesis and Kryptonian strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superboy (Conner Kent)'s attacks are tactile telekinesis and Kryptonian strength; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Superboy (Conner Kent)'s attacks are tactile telekinesis and Kryptonian strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Superboy (Conner Kent) relies on cloned Kryptonian and human DNA rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Superboy (Conner Kent) confronts opponents openly with tactile telekinesis and Kryptonian strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Superboy (Conner Kent) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Superboy was restored after his death by resting in a Kryptonian healing chrysalis; the machine did the healing, not a power of his."
+  ],
+  "giants": [
+   "no",
+   "Superboy (Conner Kent) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superboy (Conner Kent) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Superboy's best known outfit is a black T-shirt and jeans; only the S-shield on the chest is red."
+  ],
+  "mortal": [
+   "no",
+   "Superboy (Conner Kent) is a clone of Superman and Lex Luthor, with flight, psychic, ice powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Supergirl (Kara Zor-El)": {
+  "magic": [
+   "no",
+   "Supergirl's powers come from the yellow sun; magic is one of the few things that can hurt a Kryptonian."
+  ],
+  "psychic": [
+   "no",
+   "Supergirl (Kara Zor-El) beats opponents with heat vision, freeze breath and super-strength; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Supergirl (Kara Zor-El) fights on land, in the air or in space with heat vision, freeze breath and super-strength; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kara once grew flaming wings as a reaction to red kryptonite; her standing power is heat vision, which the game does not count as fire."
+  ],
+  "electric": [
+   "no",
+   "Supergirl (Kara Zor-El)'s attacks are heat vision, freeze breath and super-strength; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Supergirl (Kara Zor-El) relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Supergirl (Kara Zor-El) confronts opponents openly with heat vision, freeze breath and super-strength; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Supergirl (Kara Zor-El) crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Supergirl (Kara Zor-El) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "mortal": [
+   "no",
+   "Supergirl (Kara Zor-El) is a Kryptonian, with flight, ice, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl": {
+  "magic": [
+   "no",
+   "Red Lantern Supergirl's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Red Lantern Supergirl beats opponents with heat vision, freeze breath and super-strength; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Red Lantern Supergirl fights on land, in the air or in space with heat vision, freeze breath and super-strength; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The burning red material Red Lanterns spit is rage-changed blood that corrodes; the game already ruled for Atrocitus that it is not fire control."
+  ],
+  "electric": [
+   "no",
+   "Red Lantern Supergirl's attacks are heat vision, freeze breath and super-strength; she does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Red Lantern Supergirl confronts opponents openly with heat vision, freeze breath and super-strength; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Red Lantern Supergirl crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Red Lantern Supergirl is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "mortal": [
+   "no",
+   "Red Lantern Supergirl is a Kryptonian, with flight, ice, healing, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman": {
+  "magic": [
+   "no",
+   "Superman draws his power from the yellow sun, and magic is one of his best known weaknesses."
+  ],
+  "psychic": [
+   "no",
+   "Superman can be mind-controlled like anyone else and must resist telepaths by willpower; he has no such power to use on others."
+  ],
+  "aquatic": [
+   "no",
+   "Superman fights on land, in the air or in space with super-strength, heat vision and freezing breath; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman's attacks are super-strength, heat vision and freezing breath; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "The electric powers of the late 1990s belong to Superman Blue and Superman Red, which are their own forms in the game."
+  ],
+  "tech": [
+   "no",
+   "Superman keeps Kryptonian machines at the Fortress of Solitude but fights with his own body, not with armor or gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Clark Kent's glasses protect a private life rather than serve a mission; as Superman he arrives in bright colors for all to see."
+  ],
+  "teleport": [
+   "no",
+   "Superman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Superman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superman is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Superman is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Superman is a Kryptonian, with flight, ice, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman|Kingdom Come Superman": {
+  "magic": [
+   "no",
+   "Kingdom Come Superman's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kingdom Come Superman beats opponents with super-strength, heat vision and freezing breath; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kingdom Come Superman fights on land, in the air or in space with super-strength, heat vision and freezing breath; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kingdom Come Superman's attacks are super-strength, heat vision and freezing breath; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Kingdom Come Superman's attacks are super-strength, heat vision and freezing breath; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kingdom Come Superman relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kingdom Come Superman confronts opponents openly with super-strength, heat vision and freezing breath; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Kingdom Come Superman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Kingdom Come Superman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kingdom Come Superman is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Kingdom Come Superman is an old man in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kingdom Come Superman is a Kryptonian, with flight, ice, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman|Superman Blue": {
+  "magic": [
+   "no",
+   "Superman Blue's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superman Blue beats opponents with electric blasts, magnetism and phasing; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superman Blue fights on land, in the air or in space with electric blasts, magnetism and phasing; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman Blue's attacks are electric blasts, magnetism and phasing; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "His old powers are swapped for an entirely different electric set, so the freezing breath of the ordinary Superman is gone."
+  ],
+  "tech": [
+   "no",
+   "Superman Blue relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Superman Blue confronts opponents openly with electric blasts, magnetism and phasing; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Superman Blue is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superman Blue is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Superman Blue wears a blue and white containment suit; the red version is Superman Red, a separate form."
+  ],
+  "kids": [
+   "no",
+   "Superman Blue is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Superman Blue is a Kryptonian turned into living energy, with flight, healing, electric, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman|Superman Doomed": {
+  "magic": [
+   "no",
+   "Superman Doomed's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superman Doomed beats opponents with Doomsday strength and heat vision; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superman Doomed fights on land, in the air or in space with Doomsday strength and heat vision; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman Doomed's attacks are Doomsday strength and heat vision; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Superman Doomed's attacks are Doomsday strength and heat vision; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Superman Doomed relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Superman Doomed confronts opponents openly with Doomsday strength and heat vision; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Superman Doomed crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "He grows bulkier and spiked like Doomsday, but this story shows a monstrous man and not a towering giant."
+  ],
+  "women": [
+   "no",
+   "Superman Doomed is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The infection covers him in gray hide and spikes, and little of the costume is left; gray is the main color of this form."
+  ],
+  "kids": [
+   "no",
+   "Superman Doomed is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "He is a Kryptonian turning into a Doomsday-like monster, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman|Superman Prime One Million": {
+  "magic": [
+   "no",
+   "Superman Prime One Million's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superman Prime One Million beats opponents with super-strength, heat vision and freezing breath; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superman Prime One Million fights on land, in the air or in space with super-strength, heat vision and freezing breath; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman Prime One Million's attacks are super-strength, heat vision and freezing breath; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Superman Prime One Million's attacks are super-strength, heat vision and freezing breath; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Superman Prime One Million relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Superman Prime One Million confronts opponents openly with super-strength, heat vision and freezing breath; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Superman Prime One Million crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Superman Prime One Million is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superman Prime One Million is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Superman Prime One Million is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Superman Prime One Million is a Kryptonian, with flight, ice, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Superman|Superman Red": {
+  "magic": [
+   "no",
+   "Superman Red's abilities come from Kryptonian biology under a yellow sun, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superman Red beats opponents with electric blasts, magnetism and phasing; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superman Red fights on land, in the air or in space with electric blasts, magnetism and phasing; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Superman Red's attacks are electric blasts, magnetism and phasing; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "His old powers are swapped for an entirely different electric set, so the red half has no freezing breath either."
+  ],
+  "tech": [
+   "no",
+   "Superman Red relies on Kryptonian biology under a yellow sun rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Superman Red confronts opponents openly with electric blasts, magnetism and phasing; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Superman Red is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superman Red is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Superman Red is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Superman Red is a Kryptonian turned into living energy, with flight, healing, electric, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Swamp Thing": {
+  "flight": [
+   "no",
+   "Swamp Thing gets around by walking and by growing a new body elsewhere through the Green; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Swamp Thing is an elemental of the Green and not a sorcerer; an earlier review took this tag away on those grounds."
+  ],
+  "psychic": [
+   "no",
+   "Swamp Thing hears the plant world through the Green; his command is over vegetation and not over human minds."
+  ],
+  "aquatic": [
+   "no",
+   "Swamp Thing lives in the bayou, but his element is plants; command of water belongs to a different elemental parliament."
+  ],
+  "ice": [
+   "no",
+   "Swamp Thing's attacks are command of all plant life; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Swamp Thing's attacks are command of all plant life; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Swamp Thing relies on his bond with the Green rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Swamp Thing can rise from any plant, but he comes as a wrathful guardian who confronts intruders face to face."
+  ],
+  "women": [
+   "no",
+   "Swamp Thing is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Swamp Thing's signature look is green and brown plant matter; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Swamp Thing is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Swamp Thing is a plant elemental, with teleport, healing, giants, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Swamp Thing|Parliament of Trees Swamp Thing": {
+  "flight": [
+   "no",
+   "Parliament of Trees Swamp Thing gets around by walking and by growing a new body elsewhere through the Green; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Parliament of Trees Swamp Thing's abilities come from his bond with the Green, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Parliament of Trees Swamp Thing beats opponents with command of all plant life; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Parliament of Trees Swamp Thing fights on land with command of all plant life; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Parliament of Trees Swamp Thing's attacks are command of all plant life; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Parliament of Trees Swamp Thing's attacks are command of all plant life; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Parliament of Trees Swamp Thing relies on his bond with the Green rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Parliament of Trees Swamp Thing confronts opponents openly with command of all plant life; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "women": [
+   "no",
+   "Parliament of Trees Swamp Thing is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Parliament of Trees Swamp Thing's signature look is green and brown plant matter; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Parliament of Trees Swamp Thing is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Parliament of Trees Swamp Thing is a plant elemental, with teleport, healing, giants, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Talia al Ghul": {
+  "flight": [
+   "no",
+   "Talia al Ghul gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Talia al Ghul's abilities come from League of Assassins training and her father's empire, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Talia al Ghul beats opponents with swords, guns and martial arts; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Talia al Ghul fights on land with swords, guns and martial arts; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Talia al Ghul's attacks are swords, guns and martial arts; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Talia al Ghul's attacks are swords, guns and martial arts; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Talia al Ghul's attacks are swords, guns and martial arts; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Talia uses her organization's devices, such as the implant in Damian's spine, as tools of control; she herself fights with blade, gun and hands."
+  ],
+  "teleport": [
+   "no",
+   "Talia al Ghul crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Talia was revived in a Lazarus Pit by her sister Nyssa, who controlled it; she does not heal by herself and lives and dies as a human."
+  ],
+  "giants": [
+   "no",
+   "Talia al Ghul is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Talia al Ghul's signature look is black and green combat clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Talia al Ghul is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:The Atom (Ray Palmer)": {
+  "magic": [
+   "no",
+   "The Atom was a barbarian hero with a sword in Sword of the Atom, but his size control is physics and the sword is plain steel."
+  ],
+  "psychic": [
+   "no",
+   "The Atom (Ray Palmer) beats opponents with shrinking and full-weight punches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "The Atom (Ray Palmer) fights on land with shrinking and full-weight punches; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Atom (Ray Palmer)'s attacks are shrinking and full-weight punches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Atom (Ray Palmer)'s attacks are shrinking and full-weight punches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Atom (Ray Palmer)'s attacks are shrinking and full-weight punches; he does not throw lightning or carry a shock weapon."
+  ],
+  "healing": [
+   "no",
+   "The Atom (Ray Palmer) survives through being almost too small to hit; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Atom's signature is shrinking; the ability to grow came for a short time after Zero Hour and was lost when he returned to his true age."
+  ],
+  "women": [
+   "no",
+   "The Atom (Ray Palmer) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "The Atom (Ray Palmer) is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:The Spectre": {
+  "aquatic": [
+   "no",
+   "The Spectre fights on land, in the air or in space with punishments that reshape the guilty; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Spectre fits each punishment to the crime, sometimes with flames; fire is one image among countless others and not his element."
+  ],
+  "ice": [
+   "no",
+   "The Spectre's attacks are punishments that reshape the guilty; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Spectre's attacks are punishments that reshape the guilty; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Spectre relies on divine power rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Spectre wants the guilty to see him coming; he is terror in the open and has no reason to hide."
+  ],
+  "healing": [
+   "no",
+   "The Spectre exists to punish the wicked; he cannot be hurt by ordinary means and is not a healer of others."
+  ],
+  "women": [
+   "no",
+   "The Spectre is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Spectre's signature look is a green hooded cloak over white skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Spectre is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Spectre is the spirit of divine wrath, with flight, magic, teleport, psychic, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Trigon": {
+  "flight": [
+   "no",
+   "Trigon enters a world as a colossal figure standing over it; flying is only a line in a power summary, with no story in which he does it."
+  ],
+  "psychic": [
+   "no",
+   "Trigon corrupts worlds and families through fear, bargains and demonic power; his hold on Raven is inherited blood and not telepathy."
+  ],
+  "aquatic": [
+   "no",
+   "Trigon fights on land with hellfire, energy blasts and dark magic; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Trigon's attacks are hellfire, energy blasts and dark magic; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Trigon's attacks are hellfire, energy blasts and dark magic; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Trigon relies on demonic magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Trigon confronts opponents openly with hellfire, energy blasts and dark magic; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "women": [
+   "no",
+   "Trigon is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Trigon is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Trigon is an interdimensional demon, with magic, teleport, fire, healing, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Two-Face": {
+  "flight": [
+   "no",
+   "Two-Face gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Two-Face's abilities come from marksmanship, crime and legal knowledge, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Harvey Dent has a second personality inside his own head; it is a condition he suffers from and not a power over others."
+  ],
+  "aquatic": [
+   "no",
+   "Two-Face fights on land with pistols, explosives and a two-headed coin; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Two-Face's attacks are pistols, explosives and a two-headed coin; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Two-Face's attacks are pistols, explosives and a two-headed coin; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Two-Face's attacks are pistols, explosives and a two-headed coin; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Two-Face uses ordinary guns, grenades and bombs; those are plain weapons and not powered armor, inventions or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Two-Face confronts opponents openly with pistols, explosives and a two-headed coin; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Two-Face crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Two-Face survives through pain tolerance and armed gangs; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Two-Face is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Two-Face is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Two-Face's signature look is a suit split in two contrasting halves; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Two-Face is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Vixen": {
+  "psychic": [
+   "no",
+   "Vixen draws on animal abilities through the Red; the mule's stubbornness helps her resist mind control but gives her none."
+  ],
+  "fire": [
+   "no",
+   "Vixen's attacks are the strength, speed and claws of any animal; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Vixen's attacks are the strength, speed and claws of any animal; none of them freezes a target, and she does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Vixen relies on the Tantu Totem rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Vixen is a famous model who fights out front with borrowed animal strength; sneaking is not what she is known for."
+  ],
+  "teleport": [
+   "no",
+   "Vixen crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Vixen borrows the strength of an elephant or a whale while keeping her own human size."
+  ],
+  "red": [
+   "no",
+   "Vixen's signature look is orange-yellow or brown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Vixen is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vixen is a woman with a mystic totem, with flight, magic, healing, aquatic, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Wonder Woman": {
+  "aquatic": [
+   "no",
+   "Diana comes from an island and can hold her own at sea, but the water fighters are the Atlanteans; she fights on land and in the air."
+  ],
+  "fire": [
+   "no",
+   "Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them freezes a target, and she does not command cold."
+  ],
+  "tech": [
+   "no",
+   "The Invisible Plane and Amazon devices such as the Purple Ray are marvels of Themyscira; her fighting gear is divine sword, shield, bracelets and lasso."
+  ],
+  "teleport": [
+   "no",
+   "Diana flies or takes her plane from place to place; teleporting is only a one-line ability label for the base character."
+  ],
+  "giants": [
+   "no",
+   "Wonder Woman is around six feet tall and fights giants at her own size."
+  ],
+  "kids": [
+   "no",
+   "Wonder Woman is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Wonder Woman is an Amazon with the gifts of the gods, with flight, magic, healing, electric, psychic, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Wonder Woman|Flashpoint Wonder Woman": {
+  "aquatic": [
+   "no",
+   "Flashpoint Wonder Woman fights on land, in the air or in space with a sword, shield, bracelets and lasso; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Flashpoint Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Flashpoint Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them freezes a target, and she does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Flashpoint Wonder Woman relies on divine gifts and Amazon training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Flashpoint Wonder Woman crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Flashpoint Wonder Woman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "kids": [
+   "no",
+   "Flashpoint Wonder Woman is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Flashpoint Wonder Woman is an Amazon with the gifts of the gods, with flight, magic, healing, electric, psychic, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Wonder Woman|Golden Eagle Armor Wonder Woman": {
+  "aquatic": [
+   "no",
+   "Golden Eagle Armor Wonder Woman fights on land, in the air or in space with a sword, shield, bracelets and lasso; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Golden Eagle Armor Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Golden Eagle Armor Wonder Woman's attacks are a sword, shield, bracelets and lasso; none of them freezes a target, and she does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Golden Eagle Armor Wonder Woman relies on divine gifts and Amazon training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Golden Eagle Armor Wonder Woman crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Golden Eagle Armor Wonder Woman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "The Golden Eagle armor is gold from helmet to wings and covers her red costume."
+  ],
+  "kids": [
+   "no",
+   "Golden Eagle Armor Wonder Woman is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Golden Eagle Armor Wonder Woman is an Amazon with the gifts of the gods, with flight, magic, healing, electric, psychic, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Wonder Woman|Witching Hour Wonder Woman": {
+  "aquatic": [
+   "no",
+   "Witching Hour Wonder Woman fights on land, in the air or in space with Hecate's witch-magic and her usual weapons; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Witching Hour Wonder Woman's attacks are Hecate's witch-magic and her usual weapons; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Witching Hour Wonder Woman's attacks are Hecate's witch-magic and her usual weapons; none of them freezes a target, and she does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Witching Hour Wonder Woman relies on divine gifts and Amazon training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "giants": [
+   "no",
+   "Witching Hour Wonder Woman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "kids": [
+   "no",
+   "Witching Hour Wonder Woman is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Witching Hour Wonder Woman is an Amazon with the gifts of the gods, with flight, magic, healing, electric, psychic, stealth, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Zatanna": {
+  "flight": [
+   "no",
+   "Zatanna sweeps opponents away with a spell and travels by teleporting; flying is only a one-line ability label for her."
+  ],
+  "fire": [
+   "no",
+   "Zatanna's spells can do nearly anything she can say, but her signature work is transforming, moving and silencing people, not throwing flames."
+  ],
+  "ice": [
+   "no",
+   "Zatanna's attacks are spells spoken backward; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Zatanna's attacks are spells spoken backward; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Zatanna's wand and top hat are stage props, and her power is in the spoken spell rather than in any device."
+  ],
+  "stealth": [
+   "no",
+   "Zatanna is a performer who thrives on a stage and an audience; hiding is not her style."
+  ],
+  "giants": [
+   "no",
+   "Zatanna is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Zatanna's signature look is a black tailcoat, top hat and fishnets; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Zatanna is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Zatanna is a homo magi sorceress, with magic, teleport, healing, psychic, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:Zoom (Hunter Zolomon)": {
+  "flight": [
+   "no",
+   "Zoom (Hunter Zolomon) gets around by altering his own time; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Zoom (Hunter Zolomon)'s abilities come from power over his own flow of time, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Zoom was a criminal profiler who understands how heroes think; that is training, and his power is over time."
+  ],
+  "aquatic": [
+   "no",
+   "Zoom (Hunter Zolomon) fights on land with time-warped blows and sonic snaps; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Zoom (Hunter Zolomon)'s attacks are time-warped blows and sonic snaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Zoom (Hunter Zolomon)'s attacks are time-warped blows and sonic snaps; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Zoom gained his power when the cosmic treadmill exploded; since then he needs no machine and carries no gear."
+  ],
+  "stealth": [
+   "no",
+   "Zoom (Hunter Zolomon) confronts opponents openly with time-warped blows and sonic snaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Zoom seems to be everywhere because he slows the world around him; he still covers every step of the distance on foot."
+  ],
+  "healing": [
+   "no",
+   "Zoom's defense is that hits rarely land on a man living at his own pace; when he is hurt, his knee and spine stay damaged."
+  ],
+  "giants": [
+   "no",
+   "Zoom (Hunter Zolomon) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Zoom (Hunter Zolomon) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Zoom (Hunter Zolomon)'s signature look is yellow or black-blue with lightning; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Zoom (Hunter Zolomon) is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Zoom (Hunter Zolomon) is a man unstuck from normal time, with control over his own flow of time beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "games:Aerith Gainsborough": {
