@@ -44,6 +44,8 @@
     zap: [N('highpass', 2000, 3400, .2, .4, .001, 0, 2), T('square', 180, 60, .16, .2, .001), T('sine', 130, 50, .14, .5, .002)],
     splash: [N('bandpass', 1300, 380, .36, .7, .004), T('sine', 260, 90, .12, .35, .002)],
     chime: [T('sine', 1320, 1300, .4, .15, .002), T('sine', 1980, 1960, .3, .08, .002), T('sine', 150, 55, .16, .6, .002)],
+    block: [N('bandpass', 1500, 700, .05, .5, .001, 0, 1.2), T('sine', 210, 90, .07, .45, .001)],
+    clash: [T('triangle', 2500, 2100, .16, .12, .001), T('triangle', 3700, 3300, .11, .07, .001), N('highpass', 3600, 2600, .05, .35, .001)],
     miss: [N('bandpass', 1700, 700, .16, .16, .05, 0, 1.6)],
   };
   // A knockout adds weight under whatever landed the blow; the body coming down is a cue of its own.
@@ -55,11 +57,12 @@
   const HIT_OF = { explosion: 'boom', frost: 'shatter', splash: 'splash', rocks: 'rocks', glitch: 'chime', star: 'chime', rings: 'chime', zap: 'zap', dark: 'thud', cloud: 'thud' };
   const SLICE = new Set(['saber', 'blade', 'claw', 'gun', 'volley', 'whip']);
 
-  /* cue: { kind: 'cast' | 'hit' | 'miss' | 'ko' | 'fall', style, impact, power (0..1), pan (-1..1), seed } */
+  /* cue: { kind: 'cast' | 'hit' | 'miss' | 'block' | 'ko' | 'fall', style, impact, power (0..1), pan (-1..1), seed } */
   function recipe(cue) {
     if (cue.kind === 'cast') return CAST[CAST_OF[cue.style] || 'swing'];
     if (cue.kind === 'miss') return HIT.miss;
     if (cue.kind === 'fall') return FALL;
+    if (cue.kind === 'block') return cue.style === 'blade' ? HIT.clash : HIT.block;
     const body = HIT[HIT_OF[cue.impact] || (SLICE.has(cue.style) ? 'slice' : 'thud')];
     return cue.kind === 'ko' ? body.concat(KO) : body;
   }
