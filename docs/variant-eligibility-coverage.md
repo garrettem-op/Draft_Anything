@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 1924 |
+| Reviewed form decisions | 2128 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -249,23 +249,23 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Loki → God of Stories Loki | magic, teleport, flight, psychic, stealth | aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
 | mcu:Loki → God of Stories Loki (TVA) | magic, teleport, flight, psychic, stealth | aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
 | mcu:Mister Sinister → Dreaming Celestial Sinister | psychic, tech, stealth, healing, giants | mortal, flight, magic, aquatic, fire, ice, electric, teleport, red, kids |
-| mcu:Moon Knight → Jake Lockley (Moon Knight) | — | mortal |
-| mcu:Moon Knight → Mr. Knight | — | flight, mortal |
-| mcu:Mystique → Radiation Mystique | — | mortal |
-| mcu:Namor → Phoenix Five Namor | aquatic, fire, flight | — |
-| mcu:Odin → Odin in Destroyer Armor | electric, giants | — |
-| mcu:Odin → Young Odin (Prehistoric Avengers) | — | mortal |
+| mcu:Moon Knight → Jake Lockley (Moon Knight) | magic, stealth, healing | mortal, flight, psychic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
+| mcu:Moon Knight → Mr. Knight | magic, healing | flight, mortal, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
+| mcu:Mystique → Radiation Mystique | flight, stealth, healing | mortal, magic, psychic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
+| mcu:Namor → Phoenix Five Namor | aquatic, fire, flight, psychic, electric, red | magic, ice, tech, stealth, teleport, healing, giants, kids, mortal |
+| mcu:Odin → Odin in Destroyer Armor | electric, giants, magic, psychic, teleport | flight, aquatic, fire, ice, tech, stealth, healing, red, kids, mortal |
+| mcu:Odin → Young Odin (Prehistoric Avengers) | flight, magic, psychic, electric, teleport, healing | mortal, aquatic, fire, ice, tech, stealth, giants, red, kids |
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
-| mcu:Sabretooth → Weapon X Sabretooth | — | mortal |
-| mcu:Scarlet Witch → Darkhold Scarlet Witch | magic, red | — |
-| mcu:Scarlet Witch → House of M Scarlet Witch | magic | — |
-| mcu:Scarlet Witch → Scarlet Witch of Wundagore | magic | — |
-| mcu:Sentry → Death Seed Sentry | flight | mortal |
-| mcu:Sentry → The Void (Sentry) | — | magic |
+| mcu:Sabretooth → Weapon X Sabretooth | stealth, healing | mortal, flight, magic, psychic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
+| mcu:Scarlet Witch → Darkhold Scarlet Witch | magic, red, flight, psychic, teleport | aquatic, fire, ice, electric, tech, stealth, healing, giants, kids, mortal |
+| mcu:Scarlet Witch → House of M Scarlet Witch | magic, flight, psychic, teleport, healing, red | aquatic, fire, ice, electric, tech, stealth, giants, kids, mortal |
+| mcu:Scarlet Witch → Scarlet Witch of Wundagore | magic, flight, psychic, teleport, red | aquatic, fire, ice, electric, tech, stealth, healing, giants, kids, mortal |
+| mcu:Sentry → Death Seed Sentry | flight, psychic, teleport, healing | mortal, magic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids |
+| mcu:Sentry → The Void (Sentry) | flight, psychic, teleport, healing | magic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
 | mcu:Silver Surfer → Silver Surfer Black | flight | — |
-| mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight | — |
-| mcu:Spider-Man → Iron Spider | tech | — |
-| mcu:Spider-Man → Symbiote Spider-Man | — | red |
+| mcu:Spider-Man → Cosmic Spider-Man (Captain Universe) | flight, psychic, tech, healing, red, kids | magic, aquatic, fire, ice, electric, stealth, teleport, giants, mortal |
+| mcu:Spider-Man → Iron Spider | tech, healing, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, mortal |
+| mcu:Spider-Man → Symbiote Spider-Man | tech, stealth, healing, kids | red, flight, magic, psychic, aquatic, fire, ice, electric, teleport, giants, mortal |
 | mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
 | mcu:Thanos → Heart of the Universe Thanos | teleport | mortal |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |

@@ -38,7 +38,7 @@
  const expanded={
  women:{
    dc:"Talia al Ghul",
-   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek",
+   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
@@ -56,14 +56,14 @@
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
-   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror",
+   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson|Moana|Gaston|Lilo|Dash|Violet|Bart Simpson|Uncle Iroh",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman|Liu Kang|Sora|Pyramid Head",
@@ -95,6 +95,13 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:mcu:Mole Man":{reason:"He has no true superhuman abilities; monsters and machines do the heavy work.",url:"https://en.wikipedia.org/wiki/Mole_Man"},
+   "mortal:mcu:Mysterio":{reason:"Quentin Beck has no superhuman abilities; everything he does is a trick or a machine.",url:"https://en.wikipedia.org/wiki/Mysterio"},
+   "women:mcu:Mystique":{reason:"Mystique is a woman in the comics and in all of the X-Men films.",url:"https://en.wikipedia.org/wiki/Mystique_(character)"},
+   "red:mcu:Nightcrawler":{reason:"His classic costume is red and black, with red over the chest and shoulders.",url:"https://www.cbr.com/xmen-every-nightcrawler-costume-ranked/"},
+   "mortal:mcu:Obadiah Stane":{reason:"He is an ordinary human businessman; his strength and flight come only from the armor.",url:"https://en.wikipedia.org/wiki/Obadiah_Stane"},
+   "mortal:mcu:Okoye":{reason:"She is an ordinary human whose skill comes from a lifetime of training.",url:"https://en.wikipedia.org/wiki/Okoye_(character)"},
+   "women:mcu:Rogue":{reason:"Rogue is a woman in the comics, in the X-Men cartoons and in the X-Men films.",url:"https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)"},
    "kids:mcu:Groot":{reason:"Through much of the film series he is a baby and then a video game-loving teenager.",url:"https://en.wikipedia.org/wiki/Groot_(Marvel_Cinematic_Universe)"},
    "mortal:mcu:Hank Pym":{reason:"He is a human scientist whose abilities come from his own inventions and particles.",url:"https://en.wikipedia.org/wiki/Hank_Pym"},
    "mortal:mcu:Iron Man":{reason:"Under the armor Tony Stark is an ordinary human genius without powers of his own.",url:"https://en.wikipedia.org/wiki/Iron_Man"},
