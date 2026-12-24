@@ -216,7 +216,9 @@
   // rulings (2026-12-24) are about the men inside, so they do not make them or their forms ordinary targets here.
   // Reinhardt's powered Crusader armor works the same way.
   const ARMOR_IS_BODY=new Set(['mcu:Iron Man','mcu:Obadiah Stane','games:Reinhardt']);
-  const hasOrdinaryBody=c=>typeof campaignTraitAllowed==='function'&&!ARMOR_IS_BODY.has(c.pool+':'+(c.variantBase||c.n))
+  // Muppets have their own resilience model (muppetForceOf). Their 'No Powers Allowed' rulings are about the Campaign
+  // only, so they fight here exactly as they did before those rulings.
+  const hasOrdinaryBody=c=>typeof campaignTraitAllowed==='function'&&c.pool!=='muppets'&&!ARMOR_IS_BODY.has(c.pool+':'+(c.variantBase||c.n))
     &&!!campaignTraitAllowed(c,'mortal');
   function offensiveCredibility(c){
     const ca=combatAttrs(c);

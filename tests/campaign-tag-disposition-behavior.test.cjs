@@ -144,7 +144,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal(bases,1353);assert.equal(forms,324);assert.equal(cells,1677*16);
+  assert.equal(bases,1454);assert.equal(forms,324);assert.equal(cells,1778*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

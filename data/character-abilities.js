@@ -17198,9 +17198,132 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1 = {
     }
   ]
 };
+/* Hourly campaign check, Muppets (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1 = {
+  "muppets:Rosita": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "She was made with wings like a fruit bat, glides like a flying squirrel and practices flying in episode 3341.",
+      "source": "https://muppet.fandom.com/wiki/Rosita",
+      "continuity": "Sesame Street and all its films, specials and books, counted the same",
+      "limitation": "Glides and cannot truly fly; the wings were left off the puppet in later seasons",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:The Count": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Thunder and lightning from his own cloud answer him each time he finishes a count, and he can hold them back when he likes.",
+      "source": "https://muppet.fandom.com/wiki/Count_von_Count",
+      "continuity": "Sesame Street and all its films, specials and books, counted the same",
+      "limitation": "The lightning is for show and is not aimed at anyone",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Constantine": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He hides his mole, takes Kermit's place for a whole tour and robs one museum after another without being found out.",
+      "source": "https://en.wikipedia.org/wiki/Muppets_Most_Wanted",
+      "continuity": "Every Muppet show, film, special and comic, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Dr. Julius Strangepork": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He is the scientist of the Swinetrek, who keeps the ship running and invents the Dissolvatron and invisibility pills.",
+      "source": "https://muppet.fandom.com/wiki/Dr._Julius_Strangepork",
+      "continuity": "Every Muppet show, film, special and comic, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Kermit the Frog": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "He is a frog raised in a swamp who swims in The Frog Prince, The Muppet Movie and Kermit's Swamp Years.",
+      "source": "https://muppet.fandom.com/wiki/Muppets_in_water",
+      "continuity": "Every Muppet show, film, special and comic, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Robin the Frog": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "He is a frog at home in the pond in The Frog Prince and joins Kermit for an underwater number of Octopus's Garden.",
+      "source": "https://muppet.fandom.com/wiki/Muppets_in_water",
+      "continuity": "Every Muppet show, film, special and comic, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Sweetums": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a very large ogre about nine feet tall who towers over the humans and Muppets around him.",
+      "source": "https://muppet.fandom.com/wiki/Sweetums",
+      "continuity": "Every Muppet show, film, special and comic, counted the same",
+      "limitation": "The number comes from Wikipedia; Muppet Wiki only says that he towers over everyone",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Doc": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He is an inventor who fills his workshop with devices such as the Rocket Sprocket and is named man of the year by the tinkerers.",
+      "source": "https://muppet.fandom.com/wiki/Doc",
+      "continuity": "Fraggle Rock, Back to the Rock, the animated series and the comics, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "muppets:Red Fraggle": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "She is one of the best swimmers in Fraggle Rock, dives for sport, tends the pool and teaches the swimming class.",
+      "source": "https://muppet.fandom.com/wiki/Red_Fraggle",
+      "continuity": "Fraggle Rock, Back to the Rock, the animated series and the comics, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -17278,7 +17401,6 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
   {id:"starwars:Captain Phasma", tag:"tech", note:"No advanced capabilities documented. Her armor is stormtrooper-style armor forged from salvaged chromium, which reflects radiation and deflects weak bolts but 'served primarily as a symbol'. There are no sensors or powered systems, so it fails the owner's ruling. Leaning toward rejected.", source:"https://starwars.fandom.com/wiki/Phasma"},
   {id:"starwars:Stormtrooper", tag:"tech", note:"The canon armor does list a HUD, an integrated comlink, motion sensors, vision processing for darkness and smoke, air filtration and a temperature-regulating body glove. But this is standard rank-and-file kit, which the owner ruled a poor fit, and no on-screen reliance was found. Leaning toward rejected.", source:"https://starwars.fandom.com/wiki/Stormtrooper_armor"},
   {id:"games:Marcus Fenix", tag:"tech", note:"The Gears wiki calls COG armor a 'personal body protection system' with a power pack for ID lights and helmet filters. It lists no strength assist, HUD, sensors or comms, so it is standard-issue armor and fails the armor ruling. Untested alternative: his use of the Hammer of Dawn targeting device (an orbital weapon) might qualify as a signature gadget. This was not researched here.", source:"https://gearsofwar.fandom.com/wiki/COG_Armor"},
-  {id:"muppets:Sweetums", tag:"giants", note:"No documented height. Muppet Wiki only says he 'towers above his human and Muppet co-stars'. The Muppet Key Substack profile and searches for 'feet tall' turned up no measurement.", source:"https://muppet.fandom.com/wiki/Sweetums"},
   {id:"muppets:Mr. Snuffleupagus", tag:"giants", note:"No documented height. Documented size facts: he weighs 1,000 lb (Episode 1606), wears a 65 triple-G shoe, and the costume needs two performers and must be stored hung from the ceiling. Grunge, Mental Floss and Dictionary.com give no height either; Grunge gives a 6-ft minimum for the performer, not the character.", source:"https://muppet.fandom.com/wiki/Mr._Snuffleupagus"},
   {id:"muppets:Big Mean Carl", tag:"giants", note:"No documented height. ToughPigs calls him 'massive', a 'gigantic messy creature' and a 'giant monster', which are qualitative only.", source:"https://www.toughpigs.com/?p=52374"},
   {id:"mcu:The Watcher", tag:"giants", note:"No documented height. The Wikipedia MCU article gives no size or scale. An earlier pass found the same on the MCU wiki (Uatu). Would need an on-screen scale scene.", source:"https://en.wikipedia.org/wiki/Watcher_(Marvel_Cinematic_Universe)"},
@@ -17804,7 +17926,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Captain Planet": ["flight", "natural-flight", "aquatic", "water-control", "fire", "fire-control"],
   }),
   muppets: Object.freeze({
-    "Kermit the Frog": [],
+    "Kermit the Frog": ["aquatic", "swimmer"],
     "Miss Piggy": [],
     "Fozzie Bear": [],
     "Gonzo": [],
@@ -17819,7 +17941,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pepe the King Prawn": [],
     "Scooter": [],
     "Rizzo the Rat": [],
-    "Robin the Frog": [],
+    "Robin the Frog": ["aquatic", "swimmer"],
     "Camilla the Chicken": [],
     "Dr. Teeth": [],
     "Floyd Pepper": [],
@@ -17828,16 +17950,16 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Lips": [],
     "Lew Zealand": [],
     "Crazy Harry": [],
-    "Sweetums": [],
+    "Sweetums": ["giants", "giant-sized"],
     "Uncle Deadly": [],
     "Link Hogthrob": ["flight", "pilot"],
-    "Dr. Julius Strangepork": [],
+    "Dr. Julius Strangepork": ["tech", "inventor"],
     "Marvin Suggs": [],
     "Mahna Mahna": [],
     "Bobo the Bear": [],
     "Clifford": [],
     "Walter": [],
-    "Constantine": [],
+    "Constantine": ["stealth", "infiltration"],
     "Johnny Fiama": [],
     "Sal Minella": [],
     "Spa'am": [],
@@ -17857,12 +17979,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Elmo": [],
     "Oscar the Grouch": [],
     "Grover": ["flight", "natural-flight"],
-    "The Count": ["psychic", "mind-control"],
+    "The Count": ["psychic", "mind-control", "electric", "electric-control"],
     "Bert": [],
     "Ernie": [],
     "Abby Cadabby": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Zoe": [],
-    "Rosita": [],
+    "Rosita": ["flight", "glide"],
     "Telly Monster": [],
     "Herry Monster": [],
     "Prairie Dawn": [],
@@ -17892,10 +18014,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Wembley Fraggle": [],
     "Boober Fraggle": [],
     "Mokey Fraggle": [],
-    "Red Fraggle": [],
+    "Red Fraggle": ["aquatic", "swimmer"],
     "Uncle Traveling Matt": [],
     "Sprocket": [],
-    "Doc": [],
+    "Doc": ["tech", "inventor"],
     "Junior Gorg": ["giants", "giant-sized"],
     "Pa Gorg": ["giants", "giant-sized"],
     "Ma Gorg": ["giants", "giant-sized"],

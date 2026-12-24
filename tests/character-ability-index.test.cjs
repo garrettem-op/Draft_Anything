@@ -201,7 +201,8 @@ test('owner ruling 2026-11-09: advanced armor counts for Tech Titans, standard-i
 test('owner ruling 2026-11-09: Giant Problems is about 8 ft or taller, with a documented size', () => {
   assert.equal(game.tagIndex.mcu['The Thing'].includes('giants'), false);
   assert.equal(game.tagIndex.games['Donkey Kong'].includes('giants'), false);
-  for (const id of ['muppets:Sweetums', 'muppets:Mr. Snuffleupagus']) assert.equal(accepts(id, 'giants'), false, id + ' has no documented height yet');
+  assert.equal(accepts('muppets:Mr. Snuffleupagus', 'giants'), false, 'Snuffy has no documented height yet');
+  assert.equal(accepts('muppets:Sweetums', 'giants'), true, 'about nine feet tall in the Wikipedia Muppet list (campaign check, 2026-12-24)');
 });
 
 test('owner rulings 2026-11-09 (voice): Pokémon learnable moves, Shepard, Tracer, Echo', () => {
