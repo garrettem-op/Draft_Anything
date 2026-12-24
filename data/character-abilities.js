@@ -14958,9 +14958,1261 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2 = {
     }
   ]
 };
+/* Hourly campaign check, Harry Potter (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1 = {
+  "harrypotter:Harry Potter": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "telepathy",
+      "feat": "He shares a two-way mental link with Voldemort for years, seeing through his eyes, and he controls Bogrod and Travers with the Imperius Curse at Gringotts.",
+      "source": "https://harrypotter.fandom.com/wiki/Harry_Potter",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "The link ends when the piece of soul in him is destroyed",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Hermione Granger": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "She rewrites her parents' memories so they believe they are other people, and she wipes the memories of two Death Eaters in a cafe.",
+      "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses Memory Charms, not mind reading",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "She heals Harry's snake bite and Ron's splinched arm with essence of dittany while they are on the run.",
+      "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs dittany",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Ron Weasley": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He enters the Ministry of Magic disguised as Reginald Cattermole and Gringotts as a made-up foreign wizard.",
+      "source": "https://harrypotter.fandom.com/wiki/Ronald_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses Polyjuice Potion and transfiguration",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Albus Dumbledore": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies a broom beside Harry from Hogsmeade to the Astronomy Tower on the night he dies.",
+      "source": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He is a Legilimens who uses the skill to learn what Kreacher is hiding about Sirius.",
+      "source": "https://harrypotter.fandom.com/wiki/Legilimency",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "He traps Voldemort inside a great orb of water during their duel at the Ministry.",
+      "source": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Controls water; does not breathe it",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Lord Voldemort": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He conjures a giant serpent of Fiendfyre against Dumbledore in the film of Order of the Phoenix.",
+      "source": "https://harrypotter.fandom.com/wiki/Fiendfyre",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Minerva McGonagall": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "She was a Gryffindor Quidditch player as a student, until a bad fall in her final year.",
+      "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "She controls the Death Eater Amycus Carrow with the Imperius Curse in Ravenclaw Tower.",
+      "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "One use of the curse in the final battle",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She sends a lasso of fire at Snape in their duel at Hogwarts, and the flames chase him along the corridor.",
+      "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She spent many nights spying for the Ministry as a tabby cat during the first war.",
+      "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Sirius Black": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "pilot",
+      "feat": "He owns a flying motorbike he enchanted himself, and he escapes Hogwarts on the back of Buckbeak.",
+      "source": "https://harrypotter.fandom.com/wiki/Sirius_Black",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs the motorbike or a hippogriff",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He slips out of Azkaban past the Dementors as a dog and gets into Hogwarts twice while the whole country hunts him.",
+      "source": "https://harrypotter.fandom.com/wiki/Sirius_Black",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Remus Lupin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies with George Weasley in the Battle of the Seven Potters and holds the wounded George on the broom.",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He lives undercover among Greyback's werewolves as a spy for the Order.",
+      "source": "https://en.wikipedia.org/wiki/Remus_Lupin",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Neville Longbottom": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "He rides a Thestral from Hogwarts to London for the battle at the Ministry.",
+      "source": "https://harrypotter.fandom.com/wiki/Neville_Longbottom",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a Thestral",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Luna Lovegood": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "She rides a Thestral side-saddle to London as though she did it every day.",
+      "source": "https://harrypotter.fandom.com/wiki/Luna_Lovegood",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a Thestral",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "She grabs a pair of students and Apparates them back to the edge of the forest in the game Magic Awakened.",
+      "source": "https://harrypotter.fandom.com/wiki/Luna_Lovegood",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Fred Weasley": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "He fights Umbridge with Weasleys' Wildfire Whiz-bangs, enchanted fireworks that fill the school with dragons of sparks.",
+      "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses fireworks made with George",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He roams Hogwarts out of bounds for years with George and the Marauder's Map without being caught.",
+      "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses the map",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:George Weasley": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "He fights Umbridge with Weasleys' Wildfire Whiz-bangs, enchanted fireworks that fill the school with dragons of sparks.",
+      "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses fireworks made with Fred",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He roams Hogwarts out of bounds for years with Fred and the Marauder's Map without being caught.",
+      "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses the map",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Molly Weasley": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "She Apparates at will, as the page on her abilities states from Goblet of Fire.",
+      "source": "https://harrypotter.fandom.com/wiki/Molly_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "She treats George when he loses his ear and stops the bleeding with her own healing magic.",
+      "source": "https://harrypotter.fandom.com/wiki/Molly_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Could not regrow the ear",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Arthur Weasley": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies a broom with Fred through the Battle of the Seven Potters, and he made the Ford Anglia fly.",
+      "source": "https://harrypotter.fandom.com/wiki/Arthur_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He Apparates to work and back whenever he likes, as adult wizards of the Ministry do.",
+      "source": "https://harrypotter.fandom.com/wiki/Arthur_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Bill Weasley": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "He leaves Privet Drive riding a Thestral with Fleur in the Battle of the Seven Potters.",
+      "source": "https://harrypotter.fandom.com/wiki/William_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a Thestral",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He melts cursed ice with flames from his wand in the game Hogwarts Mystery, where he teaches the Fire-Making Spell.",
+      "source": "https://harrypotter.fandom.com/wiki/William_Weasley",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Draco Malfoy": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He keeps Madam Rosmerta under the Imperius Curse for most of a school year.",
+      "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses the Imperius Curse",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He secretly repairs the Vanishing Cabinet and brings Death Eaters into Hogwarts under the teachers' noses.",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Lucius Malfoy": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He places Sturgis Podmore and Broderick Bode under the Imperius Curse to steal the prophecy.",
+      "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses the Imperius Curse",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Bellatrix Lestrange": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "She is a skilful flyer who chases the seven Potters by broom.",
+      "source": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "She attacks and burns the Burrow in the film of Half-Blood Prince.",
+      "source": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Film only",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Rodolphus Lestrange": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He chases the seven Potters through the air on a broom until Tonks injures him.",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Barty Crouch Jr.": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He uses the Imperius Curse on the real Moody, on his classes and on Viktor Krum in the maze.",
+      "source": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Uses the Imperius Curse",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Peter Pettigrew": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He wipes a student's memory of meeting him with a Memory Charm in the game Hogwarts Mystery.",
+      "source": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "One Memory Charm in a game",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Regulus Black": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He plays for the Slytherin Quidditch team, as Seeker by the look of the team photograph.",
+      "source": "https://harrypotter.fandom.com/wiki/Regulus_Black",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He secretly turns on Voldemort and swaps the real locket for a fake without being found out.",
+      "source": "https://harrypotter.fandom.com/wiki/Regulus_Black",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Kingsley Shacklebolt": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "He rides a Thestral with Hermione through the Battle of the Seven Potters.",
+      "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a Thestral or a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He changes Marietta Edgecombe's memory in the middle of a meeting, and nobody notices.",
+      "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "One Memory Charm",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He misleads the Ministry's hunt for Sirius from the inside and guards the Muggle Prime Minister while posing as a secretary.",
+      "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Alastor Moody": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He erases the memory of a Muggle witness as an Auror in the game Hogwarts Mystery.",
+      "source": "https://harrypotter.fandom.com/wiki/Alastor_Moody",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Memory Charm in a game",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "He makes himself and Harry blend into the background with a Disillusionment Charm for the flight to London.",
+      "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Nymphadora Tonks": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "She leaves the Burrow by Disapparating after a talk with Molly.",
+      "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Gellert Grindelwald": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He sees visions of the future and takes from Yusuf Kama the memory of his sister Leta.",
+      "source": "https://harrypotter.fandom.com/wiki/Yusuf_Kama",
+      "continuity": "Every film, series, short, game and comic in Harry Potter and Fantastic Beasts, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He strikes Newt again and again with bolts of lightning in the New York subway.",
+      "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald",
+      "continuity": "Every film, series, short, game and comic in Harry Potter and Fantastic Beasts, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Newt Scamander": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He wipes the memory of a man on the street in New York and has a whole city forget by rain laced with venom.",
+      "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Memory Charm, and venom spread by a Thunderbird",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He walks into the French Ministry of Magic wearing his brother's face.",
+      "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Uses Polyjuice Potion",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He cures Yusuf Kama of a parasite in the eye and treats sick and wounded beasts as his life's work.",
+      "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Tina Goldstein": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She gets into the records of the French Ministry of Magic in disguise beside Newt.",
+      "source": "https://harrypotter.fandom.com/wiki/Porpentina_Goldstein",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Queenie Goldstein": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "She Apparates with ease over long distances, as in The Crimes of Grindelwald.",
+      "source": "https://harrypotter.fandom.com/wiki/Queenie_Goldstein",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Theseus Scamander": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He can Apparate at will, and he does it with his Aurors in Paris.",
+      "source": "https://harrypotter.fandom.com/wiki/Theseus_Scamander",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Yusuf Kama": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He joins Grindelwald's inner circle as a spy for Dumbledore.",
+      "source": "https://harrypotter.fandom.com/wiki/Yusuf_Kama",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Admits at once that he was sent",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Seraphina Picquery": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "She is President of the magical government of America and duels with a wand in the subway.",
+      "source": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "She Apparates successfully at will, as the account of her abilities says.",
+      "source": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Nagini": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She waits for Harry inside the body of Bathilda Bagshot and fools him until she strikes.",
+      "source": "https://www.hp-lexicon.org/character/nagini/",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Winky": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "She binds Barty Crouch Jr. to her side with elf magic at the Quidditch World Cup.",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Filius Flitwick": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He conjures blue flames without using his wand in the game of Chamber of Secrets.",
+      "source": "https://harrypotter.fandom.com/wiki/Filius_Flitwick",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Game only",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Horace Slughorn": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He hides from the Death Eaters for a year in Muggle houses and disguises himself as an armchair.",
+      "source": "https://harrypotter.fandom.com/wiki/Horace_Slughorn",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Gilderoy Lockhart": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He steals the deeds of other wizards and wipes their memories with Memory Charms, his one real talent.",
+      "source": "https://harrypotter.fandom.com/wiki/Memory_Charm",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Loses his own memory when the spell backfires",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He escapes from a tea shop by Disapparating in the game Hogwarts Mystery.",
+      "source": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Quirinus Quirrell": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He flies at Harry without broom or support in the final fight of the first film.",
+      "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Film only",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He raises a wall of fire to keep Harry from escaping with the Philosopher's Stone.",
+      "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He breaks into Gringotts without being caught and serves Voldemort in secret as a teacher for a year.",
+      "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Cornelius Fudge": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He appears out of thin air in the cabinet room of the Muggle Prime Minister.",
+      "source": "https://harrypotter.fandom.com/wiki/Apparition",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Rufus Scrimgeour": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He Apparates at will, as noted at Dumbledore's funeral in Half-Blood Prince.",
+      "source": "https://harrypotter.fandom.com/wiki/Rufus_Scrimgeour",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Blocked by anti-Apparition enchantments such as those on Hogwarts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Cedric Diggory": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "He breathes under the lake with a Bubble-Head Charm of his own casting and rescues Cho.",
+      "source": "https://harrypotter.fandom.com/wiki/Cedric_Diggory",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Lasts as long as the charm",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Fleur Delacour": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "She enters the lake with a Bubble-Head Charm to breathe under water in the second task.",
+      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Driven back by grindylows",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Viktor Krum": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He is a trained wizard who casts spells with a wand throughout the Harry Potter series.",
+      "source": "https://harrypotter.fandom.com/wiki/Viktor_Krum",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "He turns his head into that of a shark to breathe and swim under the lake in the second task.",
+      "source": "https://harrypotter.fandom.com/wiki/Viktor_Krum",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "The transfiguration is incomplete",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Oliver Wood": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He is a trained wizard who casts spells with a wand throughout the Harry Potter series.",
+      "source": "https://harrypotter.fandom.com/wiki/Oliver_Wood",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Vincent Crabbe": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He becomes a Beater for Slytherin in his fifth year and hits a Bludger at Harry.",
+      "source": "https://harrypotter.fandom.com/wiki/Vincent_Crabbe",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "He hides outside the Room of Requirement under his own Disillusionment Charm in the final battle.",
+      "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Gregory Goyle": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He becomes a Beater for the Slytherin team in his fifth year.",
+      "source": "https://harrypotter.fandom.com/wiki/Gregory_Goyle",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs a broom",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "He ambushes Harry in the final battle with a Disillusionment Charm he boasts of having learned.",
+      "source": "https://harrypotter.fandom.com/wiki/Gregory_Goyle",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Salazar Slytherin": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He is one of the most accomplished Legilimens in history, and he gave the Sorting Hat that skill.",
+      "source": "https://harrypotter.fandom.com/wiki/Salazar_Slytherin",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Stated by the author rather than shown in a scene",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:The Grey Lady (Helena Ravenclaw)": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "natural-flight",
+      "feat": "She glides in through the ceiling of the Great Hall at the start of term feast.",
+      "source": "https://harrypotter.fandom.com/wiki/Ghost",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "A ghost cannot touch solid things",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Nearly Headless Nick": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "natural-flight",
+      "feat": "He glides through the air above the tables of the Great Hall and through walls.",
+      "source": "https://harrypotter.fandom.com/wiki/Ghost",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "A ghost cannot touch solid things",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Bloody Baron": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "natural-flight",
+      "feat": "He glides through the castle and floats up to the top of the Astronomy Tower.",
+      "source": "https://harrypotter.fandom.com/wiki/Ghost",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "A ghost cannot touch solid things",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Moaning Myrtle": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "natural-flight",
+      "feat": "She soars up from her toilet and dives through the air over people's heads.",
+      "source": "https://harrypotter.fandom.com/wiki/Ghost",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "A ghost cannot touch solid things",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "She lives in the pipes, is flushed into the lake and guides Harry to the merpeople under water.",
+      "source": "https://harrypotter.fandom.com/wiki/Myrtle_Warren",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Needs no air because she is a ghost",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Peeves": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He floats over the heads of students and swoops down on Death Eaters in the final battle.",
+      "source": "https://harrypotter.fandom.com/wiki/Peeves",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Basilisk": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "It moves through the pipes inside the walls for most of a year, attacking students without ever being seen.",
+      "source": "https://harrypotter.fandom.com/wiki/Serpent_of_Slytherin",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Thestral": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "A Thestral is invisible to everyone who has not seen death, so most opponents never know it is there.",
+      "source": "https://harrypotter.fandom.com/wiki/Thestral",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Seen by those who have witnessed death",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Dementor": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "glide",
+      "feat": "Dementors glide over the ground in the books and fly freely after Harry at the Quidditch match in the films.",
+      "source": "https://harrypotter.fandom.com/wiki/Dementor",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "It drains every happy thought from its victims and forces them to relive their worst memories.",
+      "source": "https://harrypotter.fandom.com/wiki/Dementor",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Held off by a Patronus",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "Everything around a Dementor freezes in the films: train windows, flowers and a whole lake turn to ice.",
+      "source": "https://harrypotter.fandom.com/wiki/Dementor",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "An aura of cold; no aimed ice attack",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "It cannot be seen by Muggles, so Dudley is attacked by something he never sees.",
+      "source": "https://harrypotter.fandom.com/wiki/Dementor",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "limitation": "Wizards can see it",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "It is about twelve feet tall according to the screenplay of the last film.",
+      "source": "https://harrypotter.fandom.com/wiki/Dementor",
+      "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Niffler": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Newt's Niffler robs a bank and a jeweller and steals the blood pact from Grindelwald without his noticing.",
+      "source": "https://harrypotter.fandom.com/wiki/Niffler",
+      "continuity": "Every film, series, short, game and comic in Harry Potter and Fantastic Beasts, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Bowtruckle (Pickett)": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He looks like a twig and is hard to spot in a tree, and he slips out of Newt's pocket to pick locks.",
+      "source": "https://harrypotter.fandom.com/wiki/Bowtruckle",
+      "continuity": "Every film, series, short, game and comic in Harry Potter and Fantastic Beasts, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Thunderbird (Frank)": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He makes thunder, lightning and rain by beating his immense wings in flight.",
+      "source": "https://www.hp-lexicon.org/?p=28100",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a giant bird with immense wings, far larger than the man who rescued him.",
+      "source": "https://www.hp-lexicon.org/?p=28100",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Zouwu": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "teleports-others"
+      ],
+      "kind": "self-teleport",
+      "feat": "It leaps out of the French Ministry with Newt as if by Apparition, past the charms that prevent it.",
+      "source": "https://harrypotter.fandom.com/wiki/Zouwu",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "limitation": "Can cover a thousand miles in a day",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "harrypotter:Obscurus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "It flies as a shapeless black cloud between and over the buildings of New York.",
+      "source": "https://harrypotter.fandom.com/wiki/Obscurus",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "It is largely invisible while it moves, seen only by the damage it leaves behind.",
+      "source": "https://harrypotter.fandom.com/wiki/Obscurus",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -15057,13 +16309,9 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
 
   {id:"lotr:Melian", tag:"psychic", note:"Seed-list grant removed pending a telepathy scene; her documented powers are enchantment and foresight.", source:"https://lotr.fandom.com/wiki/Melian", audit:"2026-11-r2"},
   {id:"lotr:Melian", tag:"healing", note:"Seed-list grant removed pending a healing scene.", source:"https://lotr.fandom.com/wiki/Melian", audit:"2026-11-r2"},
-  {id:"harrypotter:Albus Dumbledore", tag:"psychic", note:"Seed-list grant removed pending a specific on-page Legilimency scene; Wizarding World materials call him a skilled Legilimens.", source:"https://harrypotter.fandom.com/wiki/Albus_Dumbledore", audit:"2026-11-r2"},
   {id:"harrypotter:Albus Dumbledore", tag:"healing", note:"Seed-list grant removed pending a scene of Dumbledore healing someone.", source:"https://harrypotter.fandom.com/wiki/Albus_Dumbledore", audit:"2026-11-r2"},
-  {id:"harrypotter:Lord Voldemort", tag:"fire", note:"The fire-serpent duel is a film scene; book support for Voldemort commanding fire was not confirmed.", source:"https://harrypotter.fandom.com/wiki/Tom_Riddle", audit:"2026-11-r2"},
   {id:"harrypotter:Minerva McGonagall", tag:"teleport", note:"Apparition is standard for adult wizards, but no on-page McGonagall Apparition was confirmed.", source:"https://harrypotter.fandom.com/wiki/Minerva_McGonagall", audit:"2026-11-r2"},
   {id:"harrypotter:Alastor Moody", tag:"teleport", note:"No on-page Apparition by Moody was confirmed.", source:"https://harrypotter.fandom.com/wiki/Alastor_Moody", audit:"2026-11-r2"},
-  {id:"harrypotter:Nymphadora Tonks", tag:"teleport", note:"No on-page Apparition by Tonks was confirmed.", source:"https://harrypotter.fandom.com/wiki/Nymphadora_Tonks", audit:"2026-11-r2"},
-  {id:"harrypotter:Winky", tag:"magic", note:"House-elves use magic, but no specific spell by Winky was confirmed.", source:"https://en.wikipedia.org/wiki/List_of_Harry_Potter_characters", audit:"2026-11-r2"},
   {id:"harrypotter:Obscurus", tag:"magic", note:"An Obscurus is raw dark magic, not a spellcaster or item. Needs an owner ruling.", source:"https://harrypotter.fandom.com/wiki/Obscurus", audit:"2026-11-r2"},
   {id:"harrypotter:Fawkes", tag:"fire", note:"A phoenix bursts into flame and travels in fire, but no scene of Fawkes directing fire at anything was confirmed.", source:"https://harrypotter.fandom.com/wiki/Fawkes", audit:"2026-11-r2"},
 ]);
@@ -16298,78 +17546,78 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tilion": ["flight", "pilot"],
   }),
   harrypotter: Object.freeze({
-    "Harry Potter": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
-    "Hermione Granger": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
-    "Ron Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
-    "Albus Dumbledore": ["magic", "spellcaster", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
-    "Lord Voldemort": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
+    "Harry Potter": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "mind-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
+    "Hermione Granger": ["flight", "mount", "magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others", "healing", "heals-others"],
+    "Ron Weasley": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport"],
+    "Albus Dumbledore": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "telepathy", "aquatic", "water-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
+    "Lord Voldemort": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
     "Severus Snape": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration", "teleport", "self-teleport", "healing", "heals-others"],
-    "Minerva McGonagall": ["magic", "spellcaster"],
+    "Minerva McGonagall": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "stealth", "infiltration"],
     "Rubeus Hagrid": ["flight", "pilot", "magic", "spellcaster", "giants", "giant-sized"],
-    "Sirius Black": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Remus Lupin": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
+    "Sirius Black": ["flight", "mount", "magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport", "magical-teleport"],
+    "Remus Lupin": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport", "magical-teleport"],
     "James Potter": ["flight", "powered-flight", "magic", "spellcaster"],
     "Lily Potter": ["magic", "spellcaster"],
-    "Neville Longbottom": ["magic", "spellcaster"],
-    "Luna Lovegood": ["magic", "spellcaster"],
+    "Neville Longbottom": ["flight", "mount", "magic", "spellcaster"],
+    "Luna Lovegood": ["flight", "mount", "magic", "spellcaster", "teleport", "self-teleport"],
     "Ginny Weasley": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Fred Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
-    "George Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
-    "Molly Weasley": ["magic", "spellcaster"],
-    "Arthur Weasley": ["magic", "spellcaster"],
+    "Fred Weasley": ["flight", "powered-flight", "magic", "spellcaster", "fire", "fire-weapon", "stealth", "infiltration", "teleport", "self-teleport"],
+    "George Weasley": ["flight", "powered-flight", "magic", "spellcaster", "fire", "fire-weapon", "stealth", "infiltration", "teleport", "self-teleport"],
+    "Molly Weasley": ["magic", "spellcaster", "teleport", "self-teleport", "healing", "heals-others"],
+    "Arthur Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Percy Weasley": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Bill Weasley": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
+    "Bill Weasley": ["flight", "mount", "magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "magical-teleport"],
     "Charlie Weasley": ["flight", "powered-flight", "magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Draco Malfoy": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Lucius Malfoy": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Draco Malfoy": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "mind-control", "stealth", "infiltration"],
+    "Lucius Malfoy": ["magic", "spellcaster", "psychic", "mind-control", "teleport", "self-teleport"],
     "Narcissa Malfoy": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Bellatrix Lestrange": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Rodolphus Lestrange": ["magic", "spellcaster"],
-    "Barty Crouch Jr.": ["magic", "spellcaster", "stealth", "infiltration"],
-    "Peter Pettigrew": ["magic", "spellcaster", "stealth", "infiltration"],
-    "Regulus Black": ["magic", "spellcaster"],
+    "Bellatrix Lestrange": ["flight", "powered-flight", "magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "magical-teleport"],
+    "Rodolphus Lestrange": ["flight", "powered-flight", "magic", "spellcaster"],
+    "Barty Crouch Jr.": ["magic", "spellcaster", "psychic", "mind-control", "stealth", "infiltration"],
+    "Peter Pettigrew": ["magic", "spellcaster", "psychic", "mind-control", "stealth", "infiltration"],
+    "Regulus Black": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration"],
     "Dolores Umbridge": ["magic", "spellcaster"],
-    "Kingsley Shacklebolt": ["magic", "spellcaster", "teleport", "self-teleport", "magical-teleport"],
-    "Alastor Moody": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Nymphadora Tonks": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration"],
+    "Kingsley Shacklebolt": ["flight", "mount", "magic", "spellcaster", "psychic", "mind-control", "stealth", "infiltration", "teleport", "self-teleport", "magical-teleport"],
+    "Alastor Moody": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "mind-control", "stealth", "invisibility"],
+    "Nymphadora Tonks": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport"],
     "Aberforth Dumbledore": ["magic", "spellcaster"],
-    "Gellert Grindelwald": ["magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration", "teleport", "self-teleport"],
-    "Newt Scamander": ["magic", "spellcaster", "teleport", "self-teleport", "teleports-others"],
-    "Tina Goldstein": ["magic", "spellcaster", "teleport", "teleports-others"],
-    "Queenie Goldstein": ["magic", "spellcaster", "psychic", "telepathy"],
+    "Gellert Grindelwald": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "electric", "electric-control", "stealth", "infiltration", "teleport", "self-teleport"],
+    "Newt Scamander": ["magic", "spellcaster", "psychic", "mind-control", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others", "healing", "heals-others"],
+    "Tina Goldstein": ["magic", "spellcaster", "stealth", "infiltration", "teleport", "teleports-others"],
+    "Queenie Goldstein": ["magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport"],
     "Jacob Kowalski": [],
     "Credence Barebone": ["magic", "spellcaster"],
     "Leta Lestrange": ["magic", "spellcaster"],
-    "Theseus Scamander": ["magic", "spellcaster"],
-    "Yusuf Kama": ["magic", "spellcaster", "teleport", "self-teleport", "teleports-others", "magical-teleport"],
-    "Seraphina Picquery": [],
-    "Nagini": [],
+    "Theseus Scamander": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Yusuf Kama": ["magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others", "magical-teleport"],
+    "Seraphina Picquery": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Nagini": ["stealth", "infiltration"],
     "Dobby": ["magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
     "Kreacher": ["magic", "spellcaster", "stealth", "infiltration", "teleport", "self-teleport"],
-    "Winky": ["teleport", "self-teleport", "magical-teleport"],
+    "Winky": ["magic", "innate-magic", "teleport", "self-teleport", "magical-teleport"],
     "Griphook": [],
-    "Filius Flitwick": ["magic", "spellcaster"],
+    "Filius Flitwick": ["magic", "spellcaster", "fire", "fire-control"],
     "Pomona Sprout": ["magic", "spellcaster"],
-    "Horace Slughorn": ["magic", "spellcaster"],
+    "Horace Slughorn": ["magic", "spellcaster", "stealth", "infiltration"],
     "Sybill Trelawney": ["magic", "spellcaster"],
-    "Gilderoy Lockhart": ["magic", "spellcaster"],
-    "Quirinus Quirrell": ["magic", "spellcaster"],
+    "Gilderoy Lockhart": ["magic", "spellcaster", "psychic", "mind-control", "teleport", "self-teleport"],
+    "Quirinus Quirrell": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "stealth", "infiltration"],
     "Argus Filch": [],
     "Madam Poppy Pomfrey": ["magic", "spellcaster", "healing", "heals-others"],
     "Madam Hooch": ["flight", "powered-flight", "magic", "spellcaster"],
     "Ollivander": ["magic", "spellcaster"],
     "Rita Skeeter": ["magic", "spellcaster", "stealth", "infiltration"],
-    "Cornelius Fudge": ["magic", "spellcaster"],
-    "Rufus Scrimgeour": ["magic", "spellcaster"],
+    "Cornelius Fudge": ["magic", "spellcaster", "teleport", "self-teleport"],
+    "Rufus Scrimgeour": ["magic", "spellcaster", "teleport", "self-teleport"],
     "Pius Thicknesse": ["magic", "spellcaster"],
     "Amelia Bones": ["magic", "spellcaster"],
     "Cho Chang": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Cedric Diggory": ["flight", "powered-flight", "magic", "spellcaster"],
-    "Fleur Delacour": ["magic", "spellcaster"],
-    "Viktor Krum": ["flight", "powered-flight"],
+    "Cedric Diggory": ["flight", "powered-flight", "magic", "spellcaster", "aquatic", "water-breathing"],
+    "Fleur Delacour": ["magic", "spellcaster", "aquatic", "water-breathing"],
+    "Viktor Krum": ["flight", "powered-flight", "magic", "spellcaster", "aquatic", "water-breathing"],
     "Karkaroff": ["magic", "spellcaster"],
     "Madame Maxime": ["magic", "spellcaster", "giants", "giant-sized"],
-    "Oliver Wood": ["flight", "powered-flight"],
+    "Oliver Wood": ["flight", "powered-flight", "magic", "spellcaster"],
     "Seamus Finnigan": ["magic", "spellcaster"],
     "Dean Thomas": ["flight", "powered-flight", "magic", "spellcaster"],
     "Lavender Brown": ["magic", "spellcaster"],
@@ -16377,32 +17625,32 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Padma Patil": ["magic", "spellcaster"],
     "Lee Jordan": ["magic", "spellcaster"],
     "Pansy Parkinson": ["magic", "spellcaster"],
-    "Vincent Crabbe": ["magic", "spellcaster"],
-    "Gregory Goyle": ["magic", "spellcaster"],
-    "Salazar Slytherin": ["magic", "spellcaster"],
+    "Vincent Crabbe": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "invisibility"],
+    "Gregory Goyle": ["flight", "powered-flight", "magic", "spellcaster", "stealth", "invisibility"],
+    "Salazar Slytherin": ["magic", "spellcaster", "psychic", "telepathy"],
     "Godric Gryffindor": ["magic", "spellcaster"],
     "Rowena Ravenclaw": ["magic", "spellcaster"],
     "Helga Hufflepuff": ["magic", "spellcaster"],
-    "The Grey Lady (Helena Ravenclaw)": [],
-    "Nearly Headless Nick": [],
-    "Bloody Baron": ["stealth", "invisibility"],
-    "Moaning Myrtle": [],
-    "Peeves": ["stealth", "invisibility"],
-    "Basilisk": ["giants", "giant-sized"],
+    "The Grey Lady (Helena Ravenclaw)": ["flight", "glide"],
+    "Nearly Headless Nick": ["flight", "glide"],
+    "Bloody Baron": ["flight", "glide", "stealth", "invisibility"],
+    "Moaning Myrtle": ["flight", "glide", "aquatic", "swimmer"],
+    "Peeves": ["flight", "natural-flight", "stealth", "invisibility"],
+    "Basilisk": ["stealth", "infiltration", "giants", "giant-sized"],
     "Aragog": ["giants", "giant-sized"],
     "Buckbeak": ["flight", "natural-flight"],
     "Fawkes": ["flight", "natural-flight", "teleport", "teleports-others", "healing", "self-regeneration", "heals-others"],
     "Norbert (Norberta)": ["fire", "fire-control"],
     "Hungarian Horntail": ["flight", "natural-flight", "fire", "fire-control", "giants", "giant-sized"],
-    "Thestral": ["flight", "natural-flight"],
-    "Dementor": [],
+    "Thestral": ["flight", "natural-flight", "stealth", "invisibility"],
+    "Dementor": ["flight", "natural-flight", "psychic", "mind-control", "ice", "ice-control", "stealth", "invisibility", "giants", "giant-sized"],
     "Hedwig": ["flight", "natural-flight"],
     "Crookshanks": [],
-    "Niffler": [],
-    "Bowtruckle (Pickett)": [],
-    "Thunderbird (Frank)": ["flight", "natural-flight"],
-    "Zouwu": ["magic", "innate-magic", "giants", "giant-sized"],
-    "Obscurus": [],
+    "Niffler": ["stealth", "infiltration"],
+    "Bowtruckle (Pickett)": ["stealth", "infiltration"],
+    "Thunderbird (Frank)": ["flight", "natural-flight", "electric", "electric-control", "giants", "giant-sized"],
+    "Zouwu": ["magic", "innate-magic", "teleport", "teleports-others", "giants", "giant-sized"],
+    "Obscurus": ["flight", "natural-flight", "stealth", "invisibility"],
     "Fluffy": ["giants", "giant-sized"],
   }),
   anime: Object.freeze({

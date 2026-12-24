@@ -159,7 +159,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 10025 -> 9410 on 2026-12-24: hourly campaign check, Video Games, Rayman to Zelda.
  // 9410 -> 8658 on 2026-12-24: hourly campaign check, Cartoons, Aang to Leonardo.
  // 8658 -> 7432 on 2026-12-24: hourly campaign check, Cartoons, Lightning McQueen to Zuko.
- assert.equal(load().summary.needsReview,7432);
+ // 7432 -> 5960 on 2026-12-24: hourly campaign check, Harry Potter.
+ assert.equal(load().summary.needsReview,5960);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

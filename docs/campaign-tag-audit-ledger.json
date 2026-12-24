@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2301,
-    "abilityMissing": 15171,
-    "traitGranted": 998,
+    "abilityGranted": 2398,
+    "abilityMissing": 15074,
+    "traitGranted": 1003,
     "traitRejected": 167,
-    "traitUnreviewed": 4659,
+    "traitUnreviewed": 4654,
     "formTagsPending": 5232
   },
   "byPool": {
@@ -43960,11 +43960,11 @@
           "granted": [
             "flight",
             "magic",
+            "psychic",
             "stealth",
             "teleport"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -43999,17 +43999,17 @@
           "granted": [
             "flight",
             "magic",
+            "psychic",
             "fire",
             "stealth",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "ice",
             "electric",
             "tech",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -44040,6 +44040,7 @@
           "granted": [
             "flight",
             "magic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -44049,7 +44050,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -44077,15 +44077,15 @@
       "Albus Dumbledore": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
+            "aquatic",
             "fire",
             "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
-            "aquatic",
             "ice",
             "electric",
             "tech",
@@ -44115,12 +44115,12 @@
             "flight",
             "magic",
             "psychic",
+            "fire",
             "stealth",
             "teleport"
           ],
           "notGranted": [
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -44182,17 +44182,17 @@
       "Minerva McGonagall": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -44254,18 +44254,18 @@
       "Sirius Black": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -44289,18 +44289,18 @@
       "Remus Lupin": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -44400,10 +44400,10 @@
       "Neville Longbottom": {
         "abilities": {
           "granted": [
+            "flight",
             "magic"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -44439,10 +44439,11 @@
       "Luna Lovegood": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -44450,7 +44451,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -44521,16 +44521,16 @@
           "granted": [
             "flight",
             "magic",
+            "fire",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -44560,16 +44560,16 @@
           "granted": [
             "flight",
             "magic",
+            "fire",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -44597,7 +44597,9 @@
       "Molly Weasley": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -44608,8 +44610,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -44636,10 +44636,11 @@
       "Arthur Weasley": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -44647,7 +44648,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -44700,7 +44700,9 @@
             "reason": "Percy Weasley's red hair and Gryffindor trim are accents; the everyday clothes and robes are not red."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://harrypotter.fandom.com/wiki/Percy_Weasley",
+            "reason": "He is a Hogwarts prefect and then Head Boy in the first three books."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -44710,14 +44712,14 @@
       "Bill Weasley": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "fire",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -44785,16 +44787,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -44822,11 +44824,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -44893,14 +44895,14 @@
       "Bellatrix Lestrange": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "fire",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -44930,10 +44932,10 @@
       "Rodolphus Lestrange": {
         "abilities": {
           "granted": [
+            "flight",
             "magic"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -44966,11 +44968,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "stealth"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -45001,11 +45003,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "stealth"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -45035,17 +45037,17 @@
       "Regulus Black": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -45109,18 +45111,18 @@
       "Kingsley Shacklebolt": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -45145,16 +45147,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -45181,7 +45183,8 @@
           "granted": [
             "flight",
             "magic",
-            "stealth"
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "psychic",
@@ -45190,7 +45193,6 @@
             "ice",
             "electric",
             "tech",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -45252,16 +45254,16 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "fire",
+            "electric",
             "stealth",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
             "healing",
             "giants"
@@ -45287,18 +45289,18 @@
         "abilities": {
           "granted": [
             "magic",
-            "teleport"
+            "psychic",
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -45322,6 +45324,7 @@
         "abilities": {
           "granted": [
             "magic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -45332,7 +45335,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -45359,7 +45361,8 @@
         "abilities": {
           "granted": [
             "magic",
-            "psychic"
+            "psychic",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -45369,7 +45372,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -45503,41 +45505,6 @@
       "Theseus Scamander": {
         "abilities": {
           "granted": [
-            "magic"
-          ],
-          "notGranted": [
-            "flight",
-            "psychic",
-            "aquatic",
-            "fire",
-            "ice",
-            "electric",
-            "tech",
-            "stealth",
-            "teleport",
-            "healing",
-            "giants"
-          ],
-          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
-        },
-        "traits": {
-          "women": {
-            "decision": "needs-individual-review"
-          },
-          "red": {
-            "decision": "needs-individual-review"
-          },
-          "kids": {
-            "decision": "needs-individual-review"
-          },
-          "mortal": {
-            "decision": "needs-individual-review"
-          }
-        }
-      },
-      "Yusuf Kama": {
-        "abilities": {
-          "granted": [
             "magic",
             "teleport"
           ],
@@ -45570,12 +45537,49 @@
           }
         }
       },
-      "Seraphina Picquery": {
+      "Yusuf Kama": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic",
+            "stealth",
+            "teleport"
+          ],
           "notGranted": [
             "flight",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Seraphina Picquery": {
+        "abilities": {
+          "granted": [
             "magic",
+            "teleport"
+          ],
+          "notGranted": [
+            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -45583,7 +45587,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -45608,7 +45611,9 @@
       },
       "Nagini": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -45618,7 +45623,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -45715,11 +45719,11 @@
       "Winky": {
         "abilities": {
           "granted": [
+            "magic",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -45786,13 +45790,13 @@
       "Filius Flitwick": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "fire"
           ],
           "notGranted": [
             "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -45858,7 +45862,8 @@
       "Horace Slughorn": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -45868,7 +45873,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -45930,18 +45934,18 @@
       "Gilderoy Lockhart": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "psychic",
+            "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -45965,17 +45969,17 @@
       "Quirinus Quirrell": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "fire",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -46182,7 +46186,8 @@
       "Cornelius Fudge": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -46193,7 +46198,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -46217,7 +46221,8 @@
       "Rufus Scrimgeour": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -46228,7 +46233,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -46364,11 +46368,11 @@
         "abilities": {
           "granted": [
             "flight",
-            "magic"
+            "magic",
+            "aquatic"
           ],
           "notGranted": [
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -46400,12 +46404,12 @@
       "Fleur Delacour": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "aquatic"
           ],
           "notGranted": [
             "flight",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -46427,7 +46431,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+            "reason": "She is a student of Beauxbatons and its school champion when she arrives."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -46437,12 +46443,12 @@
       "Viktor Krum": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic",
+            "aquatic"
           ],
           "notGranted": [
-            "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -46464,7 +46470,9 @@
             "reason": "As a Durmstrang student he wears the school's blood-red robes in Goblet of Fire."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://harrypotter.fandom.com/wiki/Viktor_Krum",
+            "reason": "He is a student of Durmstrang and turns eighteen during the year of the tournament."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -46548,10 +46556,10 @@
       "Oliver Wood": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -46864,17 +46872,17 @@
       "Vincent Crabbe": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -46901,17 +46909,17 @@
       "Gregory Goyle": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -46938,11 +46946,11 @@
       "Salazar Slytherin": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "psychic"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -47083,9 +47091,10 @@
       },
       "The Grey Lady (Helena Ravenclaw)": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -47119,9 +47128,10 @@
       },
       "Nearly Headless Nick": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -47154,10 +47164,10 @@
       "Bloody Baron": {
         "abilities": {
           "granted": [
+            "flight",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -47188,12 +47198,13 @@
       },
       "Moaning Myrtle": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "aquatic"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -47215,7 +47226,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://harrypotter.fandom.com/wiki/Myrtle_Warren",
+            "reason": "She died as a fourteen-year-old Hogwarts student and stays that age for ever."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -47225,10 +47238,10 @@
       "Peeves": {
         "abilities": {
           "granted": [
+            "flight",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -47260,6 +47273,7 @@
       "Basilisk": {
         "abilities": {
           "granted": [
+            "stealth",
             "giants"
           ],
           "notGranted": [
@@ -47271,7 +47285,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing"
           ],
@@ -47458,7 +47471,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://harrypotter.fandom.com/wiki/Hungarian_Horntail",
+            "reason": "The Horntail of the first task is a mother dragon who guards her eggs and is called she."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -47474,7 +47489,8 @@
       "Thestral": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -47484,7 +47500,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -47508,20 +47523,21 @@
       },
       "Dementor": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
-            "magic",
             "psychic",
+            "ice",
+            "stealth",
+            "giants"
+          ],
+          "notGranted": [
+            "magic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -47613,7 +47629,9 @@
       },
       "Niffler": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -47623,7 +47641,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -47647,7 +47664,9 @@
       },
       "Bowtruckle (Pickett)": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -47657,7 +47676,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -47682,51 +47700,16 @@
       "Thunderbird (Frank)": {
         "abilities": {
           "granted": [
-            "flight"
-          ],
-          "notGranted": [
-            "magic",
-            "psychic",
-            "aquatic",
-            "fire",
-            "ice",
-            "electric",
-            "tech",
-            "stealth",
-            "teleport",
-            "healing",
-            "giants"
-          ],
-          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
-        },
-        "traits": {
-          "women": {
-            "decision": "needs-individual-review"
-          },
-          "red": {
-            "decision": "needs-individual-review"
-          },
-          "kids": {
-            "decision": "needs-individual-review"
-          },
-          "mortal": {
-            "decision": "needs-individual-review"
-          }
-        }
-      },
-      "Zouwu": {
-        "abilities": {
-          "granted": [
-            "magic",
-            "giants"
-          ],
-          "notGranted": [
             "flight",
+            "electric",
+            "giants"
+          ],
+          "notGranted": [
+            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -47749,12 +47732,15 @@
           }
         }
       },
-      "Obscurus": {
+      "Zouwu": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic",
+            "teleport",
+            "giants"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -47762,6 +47748,39 @@
             "electric",
             "tech",
             "stealth",
+            "healing"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Obscurus": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "stealth"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
             "teleport",
             "healing",
             "giants"
