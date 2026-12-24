@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2439,
-    "abilityMissing": 15033,
+    "abilityGranted": 2475,
+    "abilityMissing": 14997,
     "traitGranted": 1012,
     "traitRejected": 167,
     "traitUnreviewed": 4645,
@@ -26800,7 +26800,9 @@
     "pokemon": {
       "Bulbasaur": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -26812,7 +26814,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -26834,7 +26835,9 @@
       },
       "Ivysaur": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -26846,7 +26849,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -26868,7 +26870,9 @@
       },
       "Venusaur": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -26880,7 +26884,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27325,7 +27328,8 @@
       "Pidgey": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -27337,7 +27341,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27360,7 +27363,8 @@
       "Pidgeotto": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -27372,7 +27376,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27395,7 +27398,8 @@
       "Pidgeot": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -27407,7 +27411,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27500,7 +27503,8 @@
       "Spearow": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -27512,7 +27516,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27535,7 +27538,8 @@
       "Fearow": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -27547,7 +27551,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -27604,20 +27607,21 @@
       },
       "Arbok": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire",
+            "ice",
+            "electric",
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -27639,13 +27643,13 @@
       "Pikachu": {
         "abilities": {
           "granted": [
+            "aquatic",
             "electric"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "tech",
@@ -27997,7 +28001,8 @@
             "fire",
             "ice",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -28005,7 +28010,6 @@
             "aquatic",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -28032,7 +28036,8 @@
             "fire",
             "ice",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -28040,7 +28045,6 @@
             "aquatic",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -28063,12 +28067,12 @@
       "Vulpix": {
         "abilities": {
           "granted": [
+            "psychic",
             "fire"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "ice",
             "electric",
@@ -28272,7 +28276,9 @@
       },
       "Oddish": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -28284,7 +28290,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -28306,7 +28311,9 @@
       },
       "Gloom": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -28318,7 +28325,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -28340,7 +28346,9 @@
       },
       "Vileplume": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -28352,7 +28360,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -28587,7 +28594,8 @@
       "Meowth": {
         "abilities": {
           "granted": [
-            "electric"
+            "electric",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -28597,7 +28605,6 @@
             "fire",
             "ice",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -28833,6 +28840,7 @@
         "abilities": {
           "granted": [
             "fire",
+            "electric",
             "teleport"
           ],
           "notGranted": [
@@ -28841,7 +28849,6 @@
             "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing",
@@ -29534,14 +29541,14 @@
             "fire",
             "ice",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -29569,14 +29576,14 @@
             "fire",
             "ice",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -30343,7 +30350,8 @@
         "abilities": {
           "granted": [
             "psychic",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -30354,7 +30362,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -30378,7 +30385,8 @@
         "abilities": {
           "granted": [
             "psychic",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -30389,7 +30397,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -30481,13 +30488,14 @@
       },
       "Hitmonlee": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -31373,7 +31381,9 @@
             "psychic",
             "aquatic",
             "ice",
-            "electric"
+            "electric",
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
@@ -31381,9 +31391,7 @@
             "fire",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
-            "giants"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -31404,7 +31412,9 @@
       },
       "Ditto": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -31414,7 +31424,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -31756,14 +31765,14 @@
         "abilities": {
           "granted": [
             "flight",
-            "fire"
+            "fire",
+            "ice",
+            "electric"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -31826,7 +31835,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "ice"
+            "ice",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -31837,7 +31847,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -31861,7 +31870,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "electric"
+            "electric",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -31872,7 +31882,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -31896,7 +31905,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "fire"
+            "fire",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -31907,7 +31917,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -31969,7 +31978,8 @@
             "aquatic",
             "fire",
             "ice",
-            "electric"
+            "electric",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -31977,8 +31987,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -32004,7 +32013,8 @@
             "aquatic",
             "fire",
             "ice",
-            "electric"
+            "electric",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -32012,7 +32022,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
