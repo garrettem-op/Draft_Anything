@@ -86,7 +86,8 @@ module.exports = { records: {
     'Mortal Kombat 11: Aftermath: Shang Tsung wearing Kronika\'s Crown, which he created',
     { changes: 'Wearing Kronika\'s Crown sharply raises his power, rivaling the Elder Gods and Titans, and lets him use the Crown without the strain that hurt Raiden and Fujin.',
       carriesOver: 'Male sex, adult appearance, soul sorcery, shapeshifting and portals carry over because the Crown amplifies the same sorcerer rather than replacing his powers.' },
-    { w: S(MKW + 'Shang_Tsung', 'Crowned Shang Tsung (Kronika\'s Crown, MK11 Aftermath) section, plus the base magic, fire, healing and teleport sections') },
+    { pic: S('https://screenrant.com/mortal-kombat-11-aftermath-ending-good-bad-explained/', 'Aftermath ending picture: crowned Shang Tsung enthroned in red cloth, black trousers and gold armor; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      w: S(MKW + 'Shang_Tsung', 'Crowned Shang Tsung (Kronika\'s Crown, MK11 Aftermath) section, plus the base magic, fire, healing and teleport sections') },
     {
       flight: d('no', 'The Crown section describes a power increase and kills of Raiden, Fujin, Shao Kahn and Kronika, with no flight.', ['w']),
       magic: d('yes', 'He is the sorcerer who created Kronika\'s Crown and wears it with sharply raised power while keeping his soul magic.', ['w']),
@@ -101,8 +102,7 @@ module.exports = { records: {
       healing: d('yes', 'He keeps Soul Steal and Soul Well, which restore his health.', ['w']),
       giants: d('no', 'The Crown raises power, not body size, and he stays a human-sized sorcerer.', ['w']),
       women: d('no', 'The crowned form is the same male sorcerer wearing the Crown he created.', ['w']),
-      red: open('His base outfits are crimson from Deadly Alliance on, but the page does not describe the clothing he wears in Aftermath with the Crown.',
-        'What the crowned Aftermath outfit looks like.', 'A render or footage of Crowned Shang Tsung in Mortal Kombat 11: Aftermath.', ['w']),
+      red: d('yes', 'In the Aftermath ending the crowned Shang Tsung sits on his throne in robes with large red sections under gold armor. The project owner viewed the picture and ruled him red.', ['pic']),
       kids: d('no', 'He is an adult in all forms and the Crown does not make him younger than a teenager.', ['w']),
       mortal: d('no', 'He is a sorcerer with power rivaling the Elder Gods while crowned.', ['w'])
     }),
@@ -111,7 +111,8 @@ module.exports = { records: {
     'Mortal Kombat: Armageddon (2006): the bipedal Minotaur Motaro, after the Shokan curse that took away the centaur body',
     { changes: 'The Shokan curse turns Motaro and his people into bipedal minotaurs, costing him powers such as projectile reflection.',
       carriesOver: 'Male sex, adult age, species lineage and the teleport carry over because Armageddon still lets him vanish and reappear behind a foe.' },
-    { m: S('https://www.mortalkombatwarehouse.com/mko_/mk3/motaro/', 'Special Moves: Teleport and Fireball (base kit)'),
+    { pic: S('https://fightersgeneration.com/characters2/motaro.html', 'Armageddon renders: two-legged form with tan fur and dark loincloth; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      m: S('https://www.mortalkombatwarehouse.com/mko_/mk3/motaro/', 'Special Moves: Teleport and Fireball (base kit)'),
       t: S('https://tanatrandomarchives.blogspot.com/2007/11/mk-info-motaro.html', 'Teleport entry: in Armageddon Motaro can be knocked out of the teleport; Armageddon power charge'),
       v: S('https://breezewiki.discard.no/villains/wiki/Motaro', 'Powers and Abilities: in Armageddon he lost a number of powerful abilities such as reflection'),
       f: S('https://mortalkombat.fandom.com/wiki/Minotaur', 'Motaro was transformed into a Minotaur by the Shokan curse') },
@@ -130,8 +131,7 @@ module.exports = { records: {
       giants: open('The curse reshapes his body into a bipedal minotaur, but no source gives the new height.',
         'How tall the bipedal minotaur form is compared with the roughly eight foot line.', 'An official height or model comparison for Armageddon Motaro.', ['f']),
       women: d('no', 'The minotaur Motaro is the same male character after the Shokan curse.', ['f']),
-      red: open('No source read describes the coloring of the minotaur form in Armageddon.',
-        'What color the minotaur form\'s skin and body are.', 'An Armageddon render of Motaro.', ['f']),
+      red: d('no', 'The Armageddon minotaur has pale skin, tan fur and a dark loincloth with one small red emblem. The project owner viewed the picture and ruled him not red.', ['pic']),
       kids: d('no', 'He is an adult general of the cursed Centaurian race, never shown as a child.', ['f']),
       mortal: d('no', 'He is a cursed minotaur with a teleport, so he is not an ordinary human.', ['f', 't'])
     })

@@ -24,23 +24,23 @@
     "base": 1456,
     "forms": 327,
     "cells": 28528,
-    "yes": 4843,
-    "no": 23602,
-    "needsReview": 83,
+    "yes": 4844,
+    "no": 23617,
+    "needsReview": 67,
     "existingSourceYes": 2280,
     "existingCarryoverYes": 255,
     "existingTraitYes": 936,
-    "individualFormYes": 1168,
-    "individualFormNo": 3057,
+    "individualFormYes": 1169,
+    "individualFormNo": 3059,
     "explicitDisputeNo": 29,
     "formIdentityYes": 33,
     "formIdentityNo": 174,
     "classReviewNBA": 2010,
     "positiveEvidenceDerivedNo": 414,
-    "formHolds": 2,
-    "ledgerYes": 4834,
-    "ledgerNo": 23597,
-    "ledgerUnresolved": 17,
+    "formHolds": 1,
+    "ledgerYes": 4835,
+    "ledgerNo": 23612,
+    "ledgerUnresolved": 1,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
     "byPool": {
@@ -55,8 +55,8 @@
         "characters": 184,
         "forms": 101,
         "yes": 1165,
-        "no": 3323,
-        "needsReview": 72
+        "no": 3329,
+        "needsReview": 66
       },
       "toons": {
         "characters": 152,
@@ -75,9 +75,9 @@
       "games": {
         "characters": 137,
         "forms": 71,
-        "yes": 738,
-        "no": 2584,
-        "needsReview": 6
+        "yes": 739,
+        "no": 2588,
+        "needsReview": 1
       },
       "pokemon": {
         "characters": 151,
@@ -90,8 +90,8 @@
         "characters": 108,
         "forms": 8,
         "yes": 279,
-        "no": 1572,
-        "needsReview": 5
+        "no": 1577,
+        "needsReview": 0
       },
       "dc": {
         "characters": 105,

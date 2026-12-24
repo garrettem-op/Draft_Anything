@@ -70,8 +70,10 @@ add('mcu:Eson the Searcher', 'Eson', 'he',
     } });
 add('mcu:Exitar the Exterminator', 'Exitar', 'he',
   'Marvel Comics (Thor, Fourth Host); no Marvel Cinematic Universe depiction',
-  { sources: { e: S('https://marvel.fandom.com/wiki/Exitar_(Earth-616)', 'Exitar page: 20,000-foot size, Class 5000 extermination, Thor hammer blow') },
+  { sources: { pic: S('https://comicvine.gamespot.com/exitar-the-exterminator/4005-44937/', 'Character picture: black armor with yellow bands; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      e: S('https://marvel.fandom.com/wiki/Exitar_(Earth-616)', 'Exitar page: 20,000-foot size, Class 5000 extermination, Thor hammer blow') },
     tags: {
+      red: d('no', 'Exitar is shown in black armor with yellow bands. The project owner viewed the picture and ruled him not red.', ['pic']),
       giants: d('yes', 'Exitar is over 20,000 feet tall per the Celestials page, ten times a normal Celestial and far above the roughly eight foot giants line.', ['m', 'e']),
       fire: d('no', 'Exitar exterminates worlds by wrapping them in a force field and disintegrating the races, which the sources describe as disintegration and not fire.', ['c'])
     } });
@@ -84,12 +86,18 @@ add('mcu:Nezarr the Calculator', 'Nezarr', 'he',
       healing: d('yes', 'In Thor #300 Nezarr lost an arm fighting Odin in Destroyer armor and regenerated it instantly, a specific feat on top of the species\' regeneration.', ['m', 'c'])
     } });
 add('mcu:Ziran the Tester', 'Ziran', 'he',
-  'Marvel Comics (Fourth Host); no Marvel Cinematic Universe depiction', {});
+  'Marvel Comics (Fourth Host); no Marvel Cinematic Universe depiction',
+  { sources: { pic: S('https://comicvine.gamespot.com/ziran-the-tester/4005-33688/', 'Character picture: blue armor with magenta-pink trim; owner ruling 2026-12-24 (Seeing Red picture review)') },
+    tags: { red: d('no', 'Ziran is shown in blue armor with magenta-pink trim. The project owner viewed the picture and ruled him not red.', ['pic']) } });
 add('mcu:Jemiah the Analyzer', 'Jemiah', 'he',
-  'Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals but is not named on screen', {});
+  'Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals but is not named on screen',
+  { sources: { pic: S('https://comicvine.gamespot.com/jemiah-the-analyzer/4005-46844/', 'Character picture: green and blue armor; owner ruling 2026-12-24 (Seeing Red picture review)') },
+    tags: { red: d('no', 'Jemiah is shown in green and blue armor. The project owner viewed the picture and ruled him not red.', ['pic']) } });
 add('mcu:Gammenon the Gatherer', 'Gammenon', 'he',
   'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe',
-  { tags: {
+  { sources: { pic: S('https://comicvine.gamespot.com/gammenon-the-gatherer/4005-33687/', 'Character picture: yellow and orange armor, red staff; owner ruling 2026-12-24 (Seeing Red picture review)') },
+    tags: {
+      red: d('no', 'Gammenon is shown in yellow and orange armor, and only the staff he carries is red. The project owner viewed the picture and ruled him not red.', ['pic']),
       magic: d('no', 'Gammenon\'s staff turns targets into life-seed capsules, which the sources present as Celestial technology and cosmic power, not sorcery.', ['m', 'c'])
     } });
 add('mcu:Hargen the Measurer', 'Hargen', 'he',
@@ -98,8 +106,12 @@ add('mcu:Hargen the Measurer', 'Hargen', 'he',
       k: S('https://screenrant.com/mcu-every-celestial-explained/', 'Entry on Hargen: green armor') },
     tags: { red: d('no', 'Hargen wears green armor in his appearances, so red is not his design color.', ['k']) } });
 add('mcu:Oneg the Prober', 'Oneg', 'he',
-  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe', {});
+  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe',
+  { sources: { pic: S('https://comicvine.gamespot.com/oneg-the-prober/4005-33690/', 'Character picture: dark armor lit purple and pink; owner ruling 2026-12-24 (Seeing Red picture review)') },
+    tags: { red: d('no', 'Oneg is shown in dark armor lit purple and pink. The project owner viewed the picture and ruled him not red.', ['pic']) } });
 add('mcu:Tefral the Surveyor', 'Tefral', 'he',
-  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe', {});
+  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe',
+  { sources: { pic: S('https://comicvine.gamespot.com/tefral-the-surveyor/4005-46186/', 'Character picture: green and purple armor; owner ruling 2026-12-24 (Seeing Red picture review)') },
+    tags: { red: d('no', 'Tefral is shown in green and purple armor. The project owner viewed the picture and ruled him not red.', ['pic']) } });
 
 module.exports = { records: R };

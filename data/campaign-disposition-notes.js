@@ -20821,8 +20821,8 @@ const notes={
    "Goro is a male Shokan prince, referred to with male pronouns throughout the page."
   ],
   "red": [
-   "unresolved",
-   "What color Goro's skin and armor are in the roster's default look. Evidence needed: A render or official profile showing his coloring in the depiction the roster uses."
+   "no",
+   "Goro is shown with tan-orange skin and only a red belt over blue trunks, so red is an accent. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -23945,8 +23945,8 @@ const notes={
    "Motaro is listed as male in the Giant Bomb character profile."
   ],
   "red": [
-   "unresolved",
-   "What color his skin and body are in the depiction the roster uses. Evidence needed: A render showing his coloring."
+   "no",
+   "Motaro is shown as a brown centaur with a blue metal tail and harness. One comic panel colors his horse half dark red, but his usual look is brown. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -24007,8 +24007,8 @@ const notes={
    "The minotaur Motaro is the same male character after the Shokan curse."
   ],
   "red": [
-   "unresolved",
-   "What color the minotaur form's skin and body are. Evidence needed: An Armageddon render of Motaro."
+   "no",
+   "The Armageddon minotaur has pale skin, tan fur and a dark loincloth with one small red emblem. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -25257,8 +25257,8 @@ const notes={
    "Dark Sakura is Sakura at 157 cm, and the Satsui no Hado does not change her size."
   ],
   "red": [
-   "unresolved",
-   "What outfit and colors Dark Sakura shows in Marvel vs. Street Fighter. Evidence needed: Sprites or artwork of Dark Sakura."
+   "no",
+   "Dark Sakura keeps the white and blue sailor uniform over darkened skin, with red only on the gloves, shoes and undershirt. The project owner viewed the picture and ruled her not red."
   ],
   "mortal": [
    "no",
@@ -25957,10 +25957,6 @@ const notes={
   "women": [
    "no",
    "The crowned form is the same male sorcerer wearing the Crown he created."
-  ],
-  "red": [
-   "unresolved",
-   "What the crowned Aftermath outfit looks like. Evidence needed: A render or footage of Crowned Shang Tsung in Mortal Kombat 11: Aftermath."
   ],
   "kids": [
    "no",
@@ -46657,8 +46653,8 @@ const notes={
    "The sources refer to Exitar as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Exitar in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Exitar's armor."
+   "no",
+   "Exitar is shown in black armor with yellow bands. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -46999,8 +46995,8 @@ const notes={
    "The sources refer to Gammenon as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Gammenon in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Gammenon's armor."
+   "no",
+   "Gammenon is shown in yellow and orange armor, and only the staff he carries is red. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -49291,8 +49287,8 @@ const notes={
    "The sources refer to Jemiah as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Jemiah in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Jemiah's armor."
+   "no",
+   "Jemiah is shown in green and blue armor. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -52307,8 +52303,8 @@ const notes={
    "The sources refer to Oneg as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Oneg in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Oneg's armor."
+   "no",
+   "Oneg is shown in dark armor lit purple and pink. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -54529,8 +54525,8 @@ const notes={
    "The sources refer to Tefral as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Tefral in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Tefral's armor."
+   "no",
+   "Tefral is shown in green and purple armor. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -57061,8 +57057,8 @@ const notes={
    "The sources refer to Ziran as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Ziran in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Ziran's armor."
+   "no",
+   "Ziran is shown in blue armor with magenta-pink trim. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -83921,8 +83917,8 @@ const notes={
    "Plagueis is male in the novel and in the Revenge of the Sith retelling."
   ],
   "red": [
-   "unresolved",
-   "The color of Plagueis's robes. Evidence needed: Official artwork of Darth Plagueis."
+   "no",
+   "Darth Plagueis is shown in black hooded robes with a brown tunic, and the red comes from his lightsaber. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -84581,8 +84577,8 @@ const notes={
    "Exar Kun is a male Human in the Tales of the Jedi comics and novels."
   ],
   "red": [
-   "unresolved",
-   "The color of his armor and robes. Evidence needed: Official artwork of Exar Kun."
+   "no",
+   "Exar Kun is shown in dark armor and a muted purple-brown cloak with a blue lightsaber. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -87911,8 +87907,8 @@ const notes={
    "Her humanoid form is 2.13 m, well under the roughly eight foot giants line."
   ],
   "red": [
-   "unresolved",
-   "The color of the Daughter's robes. Evidence needed: A frame or official artwork of the Daughter."
+   "no",
+   "The Daughter wears pale gold and cream clothing with green hair and a yellow glow. The project owner viewed the picture and ruled her not red."
   ],
   "kids": [
    "no",
@@ -87965,8 +87961,8 @@ const notes={
    "The Father is male in every depiction in the Mortis arc and its Legends article."
   ],
   "red": [
-   "unresolved",
-   "The color of the Father's robes in The Clone Wars. Evidence needed: A frame or official artwork of the Father."
+   "no",
+   "The Father is shown with gray skin, a gray beard and pale gray robes. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",
@@ -88057,8 +88053,8 @@ const notes={
    "The Son is male in every depiction in the Mortis arc and in the Legends article."
   ],
   "red": [
-   "unresolved",
-   "The Son's costume colors in The Clone Wars. Evidence needed: A frame or official artwork of the Son."
+   "no",
+   "The Son wears a black suit with thin red piping, with red face markings and eyes as accents. The project owner viewed the picture and ruled him not red."
   ],
   "kids": [
    "no",

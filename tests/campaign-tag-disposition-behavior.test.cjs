@@ -110,7 +110,7 @@ test('hand-written form rulings match the evaluator after a Variant Surge, and a
 });
 
 test('the reviewed explanation is what players see for a refused or open tag',()=>{
-  const open=base(get('games:Goro'),'red');
+  const open=surged(get('games:Motaro'),'Minotaur Motaro','giants');
   assert.equal(open.allowed,false);
   assert.match(open.reason,/Open research question:/);
   const no=base(get('games:Cammy'),'flight');

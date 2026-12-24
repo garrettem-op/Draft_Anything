@@ -134,7 +134,8 @@ module.exports = { records: {
     mortal: d('no', 'He is a sorcerer granted power by Shao Kahn who survives by stealing souls, so he has documented supernatural abilities.', ['w'])
   }),
 
-  'games:Goro': rec('games:Goro', CONT + ', four-armed Shokan prince', {
+  'games:Goro': rec('games:Goro', CONT + ', four-armed Shokan prince', { pic: S('https://comicvine.gamespot.com/goro/4005-15719/', 'Character picture: tan-orange skin, red belt, blue trunks; owner ruling 2026-12-24 (Seeing Red picture review)'),
+     
     w: S(MKW + 'Goro', 'Abilities (fire), Trivia (height comparison, number of arms), age and species sections')
   }, {
     flight: d('no', 'His listed attacks are four-armed strikes, fireballs and weapons such as the Dragon Fangs; he has no flight or glide.', ['w']),
@@ -150,13 +151,13 @@ module.exports = { records: {
     healing: d('no', 'Shao Kahn healed and revived the defeated Goro, so the recovery was another ruler\'s power and Goro does not mend himself or others.', ['w']),
     giants: d('yes', 'Goro is a towering four-armed Shokan whose stop-motion model stands near the Predator\'s height, the series\' standard giant boss.', ['w']),
     women: d('no', 'Goro is a male Shokan prince, referred to with male pronouns throughout the page.', ['w']),
-    red: open('The page does not describe his skin color and only links him to fire.',
-      'What color Goro\'s skin and armor are in the roster\'s default look.', 'A render or official profile showing his coloring in the depiction the roster uses.', ['w']),
+    red: d('no', 'Goro is shown with tan-orange skin and only a red belt over blue trunks, so red is an accent. The project owner viewed the picture and ruled him not red.', ['pic']),
     kids: d('no', 'He is about 4,000 years old and a fully grown Shokan prince, never shown as a child.', ['w']),
     mortal: d('no', 'He is a half-dragon Shokan with four arms who breathes fire, which is superhuman physiology.', ['w'])
   }),
 
-  'games:Motaro': rec('games:Motaro', CONT + ', Centaurian general; the Minotaur Motaro is a separate form record', { bc: S('https://bleedingcool.com/collectibles/motaro-mortal-kombat-3-storm-collectibles', 'Figure size: stands 9.5 inches tall, 240mm'),
+  'games:Motaro': rec('games:Motaro', CONT + ', Centaurian general; the Minotaur Motaro is a separate form record', { pic: S('https://fightersgeneration.com/characters2/motaro.html', 'Full-body art: brown centaur body, blue metal tail; owner ruling 2026-12-24 (Seeing Red picture review)'),
+      bc: S('https://bleedingcool.com/collectibles/motaro-mortal-kombat-3-storm-collectibles', 'Figure size: stands 9.5 inches tall, 240mm'),
       ty: S('https://www.toyark.com/?p=395576', 'Storm Collectibles Motaro announcement: 1:12 scale, 240 mm tall'),
      
     g: S('https://giantbomb.com/wiki/Characters/Motaro', 'Overview: charge, metal tail that fires lasers'),
@@ -176,8 +177,7 @@ module.exports = { records: {
     healing: d('no', 'His move lists and powers list include no healing or regeneration.', ['m', 'v']),
     giants: d('yes', 'The licensed 1:12 scale Motaro stands about 9.5 inches (240 mm), which scales to roughly nine and a half feet, matching the over nine feet in a feat compilation.', ['ty', 'bc']),
     women: d('no', 'Motaro is listed as male in the Giant Bomb character profile.', ['g']),
-    red: open('The sources describe a centaur with horns and a metal tail but give no color for his skin.',
-      'What color his skin and body are in the depiction the roster uses.', 'A render showing his coloring.', ['g']),
+    red: d('no', 'Motaro is shown as a brown centaur with a blue metal tail and harness. One comic panel colors his horse half dark red, but his usual look is brown. The project owner viewed the picture and ruled him not red.', ['pic']),
     kids: d('no', 'He is a veteran general of the Centaurian race, an adult in all appearances.', ['g', 'v']),
     mortal: d('no', 'He is a centaur with a laser-firing metal tail and a teleport, so he has superhuman physiology.', ['g', 'v'])
   })
