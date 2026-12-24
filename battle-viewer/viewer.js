@@ -32,6 +32,7 @@
   const TACTIC_LABEL = { shielded: 'SHIELD HOLDS', guard: 'THE GUARD HOLDS', warded: 'SHIELD WALL', guarded: 'GUARDED', riposte: 'RIPOSTE', flank: 'FLANK!', volley: 'VOLLEY', charge: 'CHARGE!', surround: 'SWARMED' };
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
+  const MOVES = (root && root.DA_BATTLE_MOVES) || (typeof require === 'function' ? require('./moves.js') : null);
   const ART = (root && root.DA_ITEM_ART) || (typeof require === 'function' ? require('./item-art.js') : null);
   const ITEM_FALLBACK = ['gem', '#f2c81e', '#8a5a12', '#fff0a8'];
 
@@ -61,9 +62,65 @@
   // A knocked-out figure is thrown the way the blow was going, lands, bounces once and lies there.
   const THROW = .55;
   function thrown(f, t) {
-    const v = t - f.koT - .02; if (!f.throwBy || v <= 0) return { x: 0, y: 0, z: 0, k: 0 };
+    const v = Math.max(0, t - f.koT - .02); if (!f.throwBy) return { x: 0, y: 0, z: 0, k: 0 };
     const k = clamp(v / THROW, 0, 1), b = clamp((v - THROW) / .22, 0, 1), o = f.throwBy;
-    return { x: o.x * (easeOut(k) * .88 + b * .12), y: o.y * (easeOut(k) * .88 + b * .12), z: Math.sin(k * Math.PI) * o.high + Math.sin(b * Math.PI) * 9, k };
+    const o0 = o.from || { x: 0, y: 0 };
+    return { x: o0.x + o.x * (easeOut(k) * .88 + b * .12), y: o0.y + o.y * (easeOut(k) * .88 + b * .12), z: Math.sin(k * Math.PI) * o.high + Math.sin(b * Math.PI) * 9, k };
+  }
+  // ------------------------------------------------- close-up fights
+  // Every knockout is shown close in, whatever caused it: hand-to-hand ones as an exchange of blows, blasts and
+  // spells as a shot across open ground, the rest (volleys, rebounds, friendly fire) as they are, only closer.
+  // They take the stage alone. Big hand-to-hand blows fill up the rest when a battle has few knockouts.
+  const DUELS = 7;
+  const BLADED = new Set(['sword', 'saber', 'saber2', 'axe', 'scythe', 'hammer', 'club', 'staff', 'spear', 'trident']);
+  const kitOf = f => ({ giant: f.giant, blade: !!f.figure && BLADED.has(f.figure.prop) });
+  function chooseDuels(ordered, get) {
+    const list = [], kos = new Map();
+    ordered.forEach((e, i) => {
+      if (e.type === 'miss' || (e.tactic && e.tactic.guard)) return;
+      if (e.ko) { if (get(e.side, e.attacker) && get(e.friendlyFire ? e.side : 1 - e.side, e.target)) kos.set(i, 'solo'); }
+      if (e.type !== 'hit' || e.friendlyFire) return;
+      const A = get(e.side, e.attacker), T = get(1 - e.side, e.target), sig = !!e.move && e.move !== 'Standard attack';
+      if (!A || !T || !A.figure || !T.figure || A.role === 'troops' || T.role === 'troops') return;
+      const close = FX.styleOf({ type: e.type, sig, move: e.move, domain: e.domain, seed: i, by: A }).lunge;
+      if (e.ko) { kos.set(i, close ? 'exchange' : 'shot'); return; }
+      if (!close) return;
+      // A blow named after something that is fired (heat vision, a blast) is not a fist fight.
+      const rule = sig && FX.RULES.find(r => r[1].test(e.move.toLowerCase())); if (rule && !FX.LUNGE.has(rule[0])) return;
+      list.push([i, (sig ? 1 : 0) + (e.finisher ? .5 : 0) + clamp((e.absorbed || 0) / 400, 0, .9)]);
+    });
+    for (const [i] of list.sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, Math.max(0, DUELS - kos.size))) kos.set(i, 'exchange');
+    return kos;
+  }
+  // The exchange a fighter is in at time t, if any.
+  const duelOf = (f, t) => { for (const D of f.duels) if (t >= D.t0 && t < D.end) return D; return null; };
+  function duelSpot(tl, D, f, t) {
+    const mine = f === D.att, p = fighterBase(tl, f, t), T = fighterBase(tl, D.def, t), A = fighterBase(tl, D.att, t);
+    const go = easeInOut(clamp((t - D.t0) / D.in, 0, 1)) * (1 - easeInOut(clamp((t - (D.end - D.out)) / D.out, 0, 1)));
+    const pose = MOVES.sample(mine ? D.A : D.B, t), k = figH(f) / 100;
+    // They meet a little in front of the one who is hit, level with each other, close enough to touch.
+    const mid = lerp(T.x, A.x, D.mid), x = mid - D.dir * (mine ? 1 : -1) * D.gap / 2;
+    return { x: lerp(p.x, x, go) + (mine ? D.dir : -D.dir) * pose.x * k, y: lerp(p.y, lerp(T.y, A.y, .15) + (figH(D.att) - figH(D.def)) * .23 * (mine ? -1 : 1), go), z: pose.y * k, pose };
+  }
+  // How the arms and legs are held at time t; null leaves the figure standing as it always does.
+  function limbs(f, t) {
+    if (!f.jointed) return null;
+    if (t >= f.koT) return f.limp ? MOVES.mix(MOVES.POSES.sprawl, MOVES.POSES.fallen, clamp((t - f.koT - THROW * .7) / .4, 0, 1)) : null;
+    const D = duelOf(f, t); if (D) return MOVES.sample(f === D.att ? D.A : D.B, t);
+    for (let i = f.moves.length - 1; i >= 0; i--) { const m = f.moves[i].track; if (t > m[0].t && t < m[m.length - 1].t) return MOVES.sample(m, t); }
+    return null;
+  }
+  // Where the camera is: { k: 0 (whole field) .. 1 (close in), x, y, zoom }.
+  function camera(tl, t) {
+    let best = null, sum = 0, x = 0, y = 0, zoom = 0;
+    for (const D of tl.duels) {
+      if (t < D.t0 - .15 || t > D.end + .2) continue;
+      const w = easeInOut(clamp((t - D.t0 + .15) / .5, 0, 1)) * (1 - easeInOut(clamp((t - D.end + .55) / .7, 0, 1)));
+      if (w <= 0) continue;
+      const T = fighterBase(tl, D.def, D.ti), A = fighterBase(tl, D.att, D.ti);
+      sum += w; x += w * lerp(T.x, A.x, D.mid); y += w * (lerp(T.y, A.y, D.solo ? 0 : .15) - 12); zoom += w * D.zoom; if (!best || w > best) best = w;
+    }
+    return sum ? { k: best, x: x / sum, y: y / sum, zoom: zoom / sum } : { k: 0, x: VW / 2, y: VH / 2, zoom: 1 };
   }
   const MARK = { explosion: 'scorch', zap: 'scorch', frost: 'ice', rocks: 'crack' };
   // ---------------------------------------------------------------- timeline
@@ -88,8 +145,9 @@
         giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
         r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
         figure: f.look && AV ? AV.spec(f.look) : null,
+        jointed: !!(f.look && AV && MOVES),
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
-        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], attacks: [], hitsTaken: [], scales: [], item: null, curse: null,
+        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], item: null, curse: null,
       };
       fighters.push(o); byKey.set(o.key, o);
     }));
@@ -108,10 +166,13 @@
       while (j < ordered.length && j <= i + 3 && !ordered[j].ko) j++;
       if (j < ordered.length && j <= i + 3) { ordered.splice(j, 0, ordered.splice(i, 1)[0]); i = j; }
     }
+    const duelists = MOVES ? chooseDuels(ordered, get) : new Map(), duels = [];
+    let busy = 0; // when the blows already started are over
     ordered.forEach((src, i) => {
       const e = { ...src, i };
       e.sig = e.type === 'hit' && !!e.move && e.move !== 'Standard attack';
       const strike = e.type === 'hit' || e.type === 'miss' || e.type === 'rebound';
+      if (duelists.has(i)) t = Math.max(t, busy + .1); // a close-up fight waits for the field to settle
       e.t = t; e.d = strike ? (e.sig || e.finisher ? 1.3 : .62) : 1.2; e.ti = e.t + e.d * .55;
       if (e.round !== lastRound) { rounds.push([e.t, e.round]); lastRound = e.round; }
       let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4 : e.type === 'reinforce' ? 2.6 : e.type === 'fall-back' ? 1.6
@@ -126,6 +187,25 @@
         e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
           Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: e.move, domain: e.domain, seed: i, by: e.A }));
+          const how = duelists.get(i), tall = Math.max(figH(e.A), figH(e.T));
+          if (how === 'solo') {
+            // Staged where it happens; the camera goes to the one who falls.
+            e.d = 1.3; e.t = t + .4; e.ti = e.t + e.d * .55;
+            e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), 1.8, 3), contacts: [], dust: [], at: 'mid' };
+            duels.push(e.shot);
+          } else if (how === 'shot') {
+            const D = MOVES.shot({ t0: t, d: 1.7, release: REL, grip: e.style === 'grip' });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: clamp(330 / tall, 1.6, 2.9) });
+            e.duel = D; e.d = 1.7; e.t = D.t; e.ti = D.ti; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+          } else if (how) {
+            const D = MOVES.exchange({ t0: t, seed: i * 31 + 7, move: e.sig ? e.move : '', ko: !!e.ko, a: kitOf(e.A), b: kitOf(e.T) });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .22, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / tall, 2, 4) });
+            e.duel = D; e.d = 1; e.ti = D.ti; e.t = D.ti - .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+          }
+          if (MOVES && e.lunge && !e.duel) {
+            if (e.A.figure) e.A.moves.push(MOVES.strike({ t: e.t, d: e.d, ti: e.ti, seed: i * 31 + 7, style: e.style, sig: e.sig, move: e.move, by: kitOf(e.A) }));
+            if (e.T.figure) e.T.moves.push({ track: MOVES.reaction({ ti: e.ti, miss: e.type === 'miss', seed: i * 31 + 7 }) });
+          }
           e.A.attacks.push(e); e.T.hitsTaken.push(e);
           if (e.type !== 'miss') { e.T.hp.push([e.ti, e.hp]); if (e.ko) { e.T.koT = e.ti; w += 1.8; } }
         }
@@ -149,7 +229,7 @@
         }
       }
       events.push(e);
-      t += step * w;
+      if (e.duel || e.shot) busy = t = (e.duel || e.shot).end + .05; else { if (strike) busy = Math.max(busy, e.t + e.d); t += step * w; }
     });
     for (const f of fighters) {
       if (!f.early) f.showT = f.enterT;
@@ -202,7 +282,7 @@
       tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', shieldName: e.tactic.shieldName || '', seed: e.i });
     }
 
-    const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [], cues: [] };
+    const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, duels, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [], cues: [] };
     // What the fight leaves behind: marks on the ground, the way each fallen figure is thrown, and the holds.
     const medium = replay.field && replay.field.medium;
     tl.air = medium === 'air';
@@ -213,13 +293,17 @@
       if (!e.lunge || e.sig) cue('cast', e.t + e.d * REL, e.A.home.x);
       cue(e.type === 'miss' ? 'miss' : e.ko ? 'ko' : 'hit', e.ti, e.T.home.x);
       if (e.ko) cue('fall', e.ti + .02 + THROW, e.T.home.x);
+      if (e.duel) for (const q of e.duel.contacts) tl.cues.push({ t: q.t, kind: q.dodge ? 'miss' : 'block', style: q.blade ? 'blade' : 'jab', impact: 'burst', power: .2, pan: e.T.home.x / VW * 2 - 1, seed: e.i * 9 + Math.round(q.t * 10) });
       if (e.type !== 'hit') continue;
-      const a = fighterBase(tl, e.A, e.ti), b = fighterBase(tl, e.T, e.ti), len = Math.hypot(b.x - a.x, b.y - a.y) || 1, heavy = weight(e);
-      e.dir = Math.atan2(b.y - a.y, b.x - a.x);
+      const D = e.duel, a = D ? duelSpot(tl, D, e.A, e.ti) : fighterBase(tl, e.A, e.ti), b = D ? duelSpot(tl, D, e.T, e.ti) : fighterBase(tl, e.T, e.ti), len = Math.hypot(b.x - a.x, b.y - a.y) || 1, heavy = weight(e);
+      e.dir = D ? (D.dir > 0 ? 0 : Math.PI) : Math.atan2(b.y - a.y, b.x - a.x);
       if (e.ko) {
         const far = 70 + 60 * clamp((e.incoming || e.absorbed || 0) / 260, 0, 1);
         const x = clamp(b.x + (b.x - a.x) / len * far, 50, VW - 50), y = clamp(b.y + (b.y - a.y) / len * far * .7, HUD + 70, VH - 80);
         e.T.throwBy = { x: x - b.x, y: y - b.y, high: 34 + 26 * heavy, spin: Math.sign(b.x - a.x) || 1, burn: e.impact === 'explosion' };
+        e.T.limp = !!(e.lunge || e.duel || e.shot);
+        // A fighter who falls in an exchange is thrown from where the exchange was.
+        if (D) { const h = fighterBase(tl, e.T, e.ti); e.T.throwBy.from = { x: b.x - h.x, y: b.y - h.y }; }
       }
       const hold = holdFor(e); if (hold) tl.holds.push([e.ti + .02, hold]);
       const kind = MARK[e.impact], ground = !tl.air && !(medium === 'water' && kind === 'scorch');
@@ -339,8 +423,9 @@
   function fighterPos(tl, f, t) {
     const p = fighterBase(tl, f, t);
     let alpha = 1;
+    const D = t < f.koT && duelOf(f, t); if (D) { const s = duelSpot(tl, D, f, t); return { x: s.x, y: s.y, z: s.z, alpha: 1 }; }
     if (t < f.koT) for (const e of f.attacks) {
-      if (t < e.t || t > e.t + e.d || !e.lunge) continue;
+      if (t < e.t || t > e.t + e.d || !e.lunge || e.duel) continue;
       const u = (t - e.t) / e.d, q = fighterBase(tl, e.T, t);
       const dx = q.x - p.x, dy = q.y - p.y, len = Math.hypot(dx, dy) || 1, reach = Math.max(0, len - (f.r + e.T.r) * .9);
       // Step back, spring in, and bounce off a little past where it started.
@@ -369,11 +454,12 @@
       const v = t - e.ti;
       // Held in the air by a telekinetic grip, then dropped as the blow lands.
       if (e.style === 'grip' && e.type !== 'miss' && t > e.t + e.d * .15 && v < .12) p.y -= 20 * easeOut(clamp((t - e.t - e.d * .15) / (e.d * .3), 0, 1)) * (v > 0 ? 1 - v / .12 : 1);
-      if (e.type === 'miss' || v < 0 || v > .4 || !e.A) continue;
+      if (e.type === 'miss' || v < 0 || v > .4 || !e.A || e.duel) continue;
       const a = fighterBase(tl, e.A, t), dx = p.x - a.x, dy = p.y - a.y, len = Math.hypot(dx, dy) || 1;
       const kick = (5 + 21 * weight(e)) * (v < .06 ? .55 + .45 * v / .06 : 1 - easeInOut((v - .06) / .34));
       p.x += dx / len * kick; p.y += dy / len * kick;
     }
+    const pose = limbs(f, t); if (pose && pose.y) p.z = pose.y * figH(f) / 100;
     p.alpha = alpha;
     return p;
   }
@@ -681,7 +767,7 @@
       sx += a * .8; sy -= a; lean += way * .26 * weight(e) * spring(v, 13, 6);
     }
     for (const e of f.attacks) {
-      const u = (t - e.t) / e.d; if (u < 0 || u > 1 || !e.T) continue;
+      const u = (t - e.t) / e.d; if (u < 0 || u > 1 || !e.T || e.duel) continue;
       const way = Math.cos(e.dir === undefined ? (f.side ? Math.PI : 0) : e.dir) < 0 ? -1 : 1, big = e.sig || e.finisher ? 1 : .6;
       if (u < REL) { const g = easeOut(u / REL); lean -= way * .24 * g * big; sy -= .1 * g * big; sx += .07 * g * big; }
       else { const v = (u - REL) * e.d, g = Math.min(1, v / .05); lean += way * big * (.3 * g * Math.exp(-v * 5) - .24 * (1 - g)); sy += .1 * big * g * Math.exp(-v * 9); }
@@ -700,7 +786,8 @@
   function drawFighter(c, tl, f, t, images) {
     if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
-    const lift = f.flyer && !dead ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
+    const duel = duelOf(f, t), limb = limbs(f, t);
+    const lift = f.flyer && !dead && !duel ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
     const grow = sizeAt(f, t), r = f.r * grow * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
     c.save();
     c.globalAlpha = (dead ? lerp(1, .5, clamp(since / 1.2, 0, 1)) : 1) * p.alpha;
@@ -728,12 +815,12 @@
         c.restore();
       }
       // Squash and lean about the feet, so the figure stays planted.
-      c.save(); c.translate(p.x, y + tip * H * .3 + foot); c.rotate(pose[2] + tip * way * 1.45); c.scale(pose[0] * (f.side ? -1 : 1), pose[1]);
+      c.save(); c.translate(p.x, y + tip * H * .3 + foot); c.rotate(pose[2] + (limb ? limb.lean * (f.side ? -1 : 1) * (1 - tip) : 0) + tip * way * 1.45); c.scale(pose[0] * (f.side ? -1 : 1), pose[1]);
       const white = flash > 0 && (f.figureWhite || (f.figureWhite = whited(f.figure)));
-      if (dead && since < .1) AV.draw(c, white || f.figure, 0, -foot, H);
+      if (dead && since < .1) AV.draw(c, white || f.figure, 0, -foot, H, { pose: limb });
       else {
-        AV.draw(c, dead ? f.figureOut : f.figure, 0, -foot, H);
-        if (white && flash >= 1) AV.draw(c, white, 0, -foot, H);
+        AV.draw(c, dead ? f.figureOut : f.figure, 0, -foot, H, { pose: limb });
+        if (white && flash >= 1) AV.draw(c, white, 0, -foot, H, { pose: limb });
       }
       c.restore();
       if (white && flash < 1) { c.save(); c.globalAlpha = flash * .5; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(p.x, y, r * 1.1, H * .5, 0, 0, 7); c.fill(); c.restore(); }
@@ -762,12 +849,14 @@
       c.globalAlpha = 1; c.strokeStyle = '#ff3b30'; c.lineWidth = 6; c.lineCap = 'round'; const k = r * .55;
       c.beginPath(); c.moveTo(p.x - k, y - k); c.lineTo(p.x + k, y + k); c.moveTo(p.x + k, y - k); c.lineTo(p.x - k, y + k); c.stroke();
     } else if (t >= f.enterT) {
-      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13, frac = clamp(hp / f.maxHp, 0, 1);
+      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13 - (limb && !dead ? figH(f) * .16 * clamp((limb.leg - 6) / 10, 0, 1) : 0), frac = clamp(hp / f.maxHp, 0, 1);
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
       c.fillStyle = frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
     }
     c.globalAlpha = dead ? .6 : 1;
-    text(c, f.name, p.x, (fig ? p.y + figH(f) * grow * .6 : y + r) + 14, 15, dead ? '#bbb' : '#fff', { weight: 700 });
+    // Close in, the two names are set smaller and apart so they do not run into each other.
+    const wide = duel ? (f.side ? 1 : -1) * Math.max(0, f.name.length * 2.5 - 12) : 0;
+    text(c, f.name, p.x + wide, (fig ? p.y + figH(f) * grow * .6 : y + r) + (duel ? 6 : 14), duel ? 8.5 : 15, dead ? '#bbb' : '#fff', { weight: 700 });
     if (!dead && t >= f.enterT) drawHeld(c, f, { x: p.x, y }, t, images);
     c.restore();
     return { x: p.x, y };
@@ -983,17 +1072,18 @@
     const u = (t - e.t) / e.d, v = t - e.ti, miss = e.type === 'miss';
     if (u < 0 || v > 1.5) return;
     // A figure that has been knocked out is flying away: the blow stays where it landed.
-    const a = fighterPos(tl, e.A, t), b = t >= e.T.koT ? fighterBase(tl, e.T, t) : fighterPos(tl, e.T, t);
-    const ay = a.y - (e.A.flyer ? 12 : 0), by = b.y - (e.T.flyer ? 12 : 0);
+    const a = fighterPos(tl, e.A, t), b = t >= e.T.koT ? fighterBase(tl, e.T, t) : fighterPos(tl, e.T, t), from = t >= e.T.koT && e.T.throwBy && e.T.throwBy.from;
+    if (from) { b.x += from.x; b.y += from.y; }
+    const ay = a.y - (e.A.flyer && !e.duel ? 12 : 0), by = b.y - (e.T.flyer && !e.duel ? 12 : 0) - (e.duel && t < e.T.koT ? b.z || 0 : 0);
     const big = e.sig || !!e.finisher, power = clamp((e.incoming || 40) / 160, .6, 2);
     const off = miss ? { x: (hash(e.i * 5) - .5) * 90, y: (hash(e.i * 5 + 1) - .5) * 90 - 40 } : { x: 0, y: 0 };
     const tx = b.x + off.x, ty = by + off.y;
     // Cast attacks leave from where the attacker stands; lunging ones are drawn at the target.
-    const home = e.lunge ? a : fighterBase(tl, e.A, t);
-    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A), footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer ? 12 : 0),
+    const home = e.lunge || e.duel ? a : fighterBase(tl, e.A, t);
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A), footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x, ay: e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0),
       bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
-      const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1);
+      const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1) * (e.duel || e.shot ? .5 : 1); // close in, half the size fills the picture
       FX.drawImpact(c, { impact: e.impact, style: e.style, color: e.color, s: clamp(v / .45, 0, 1), v, t, bx: b.x, by, R, rT: e.T.r, seed: e.i * 17 + 3, big, ko: e.ko, dir: e.dir || 0, foot: feet(e.T), air: tl.air });
       if (v < 1.2) {
         // Numbers pop, then arc away with the blow and drop.
@@ -1005,9 +1095,62 @@
     } else if (v >= 0 && v < .8) {
       c.save(); c.globalAlpha = 1 - v / .8; text(c, 'miss', tx, ty - 10 - v * 20, 17, '#d7d7d7', { italic: true, weight: 600 }); c.restore();
     }
-    if (e.sig && u >= 0 && t < e.t + e.d + .7 && e.type === 'hit') pill(c, e.move, a.x, ay - e.A.r - 40, 17, 'rgba(10,10,20,.82)', e.color);
+    if (e.sig && u >= 0 && t < e.t + e.d + .7 && e.type === 'hit') pill(c, e.move, a.x, e.duel && t < e.duel.end ? a.y - figH(e.A) * .92 : ay - e.A.r - 40, e.duel && t < e.duel.end ? 11 : 17, 'rgba(10,10,20,.82)', e.color);
   }
 
+  // What flies off an exchange: speed lines behind each blow, sparks where it is stopped, dust underfoot.
+  function drawDuel(c, tl, D, t) {
+    if (t < D.t0 || t > D.end + .4) return;
+    const k = (figH(D.att) + figH(D.def)) / 200, ground = !tl.air;
+    c.save(); c.lineCap = 'round';
+    for (const q of D.contacts) {
+      const v = t - q.t, by = q.by === 'A' ? D.att : D.def, foe = q.by === 'A' ? D.def : D.att, dir = q.by === 'A' ? D.dir : -D.dir;
+      if (v < -.09 || v > .34) continue;
+      const a = duelSpot(tl, D, by, q.t), b = duelSpot(tl, D, foe, q.t), high = { high: -.2, mid: .12, low: .4 }[q.at] * figH(foe);
+      const x = b.x - dir * figH(foe) * (q.at === 'low' ? .1 : .24), y = b.y - (q.dodge ? figH(foe) * .12 : 0) + high;
+      const s = clamp((v + .09) / .24, 0, 1);
+      if (s < 1) { // the path of the blow
+        c.strokeStyle = '#fff'; for (let j = 0; j < 5; j++) { const oy = (j - 2) * 6 * k, len = (26 + hash(D.e.i + j * 7) * 40) * k; c.globalAlpha = .6 * Math.sin(s * Math.PI); c.lineWidth = 2.2 * k; c.beginPath(); c.moveTo(x - dir * (14 * k + len), y + oy); c.lineTo(x - dir * (14 * k + len * (1 - s) * .1), y + oy); c.stroke(); }
+      }
+      if (v < 0 || q.dodge) continue;
+      burst(c, x, y, (q.blade ? 40 : 32) * k, v / .3, D.e.i * 13 + Math.round(q.t * 100), q.blade ? '#ffd27a' : '#fff');
+    }
+    if (ground) for (const q of D.dust) {
+      const v = (t - q.t) / .7; if (v < 0 || v > 1) continue;
+      const f = q.who === 'A' ? D.att : D.def, base = duelSpot(tl, D, f, q.t), s = figH(f) / 100;
+      c.fillStyle = '#e2d8c6';
+      for (let j = 0; j < 9; j++) { const h = hash(D.e.i * 7 + j * 3 + Math.round(q.t * 10)), a = (j / 8 - .5) * 2; c.globalAlpha = .55 * (1 - v) * (1 - v); c.beginPath(); c.arc(base.x + a * (16 + 44 * easeOut(v)) * s, base.y + figH(f) * .45 - (4 + h * 20 * easeOut(v)) * s, (4 + h * 7) * (.6 + easeOut(v)) * s, 0, 7); c.fill(); }
+    }
+    // The deciding blow: a ring and long streaks out of the point of contact.
+    const v = t - D.ti;
+    if (v >= 0 && v < .5) {
+      const b = D.solo ? fighterBase(tl, D.def, D.ti) : duelSpot(tl, D, D.def, D.ti), x = b.x - D.dir * figH(D.def) * .2, y = b.y + { high: -.2, mid: .1, low: .3 }[D.at] * figH(D.def), big = D.e.ko ? 1.5 : 1, q = v / .5;
+      c.globalAlpha = (1 - q) * .8; c.strokeStyle = '#fff'; c.lineWidth = 9 * (1 - q) * k; c.beginPath(); c.arc(x, y, (20 + 95 * easeOut(q)) * k * big, 0, 7); c.stroke();
+      burst(c, x - D.dir * -14 * k, y, 54 * k * big, v / .36, D.e.i * 29 + 3, '#ffb14a');
+    }
+    c.restore();
+  }
+  // A comic-book flash: uneven white spikes with a coloured edge, then loose streaks flying off.
+  function burst(c, x, y, R, q, seed, col) {
+    if (q < 0 || q > 1) return;
+    if (q < .55) {
+      const g = q / .55, n = 11;
+      for (const [grow, fill, al] of [[1.18, col, .85], [1, '#fff', 1]]) {
+        c.globalAlpha = al * (1 - g * g); c.fillStyle = fill; c.beginPath();
+        for (let i = 0; i < n * 2; i++) { const a = i * Math.PI / n + hash(seed) * 3, r = R * grow * (i % 2 ? .3 : .6 + hash(seed + i * 5) * .6) * (.55 + .45 * easeOut(g)); c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r); }
+        c.closePath(); c.fill();
+      }
+    }
+    c.strokeStyle = col; c.lineWidth = Math.max(1, R * .05);
+    for (let j = 0; j < 9; j++) { const a = hash(seed + j * 3) * 6.283, r0 = R * (.5 + 1.1 * easeOut(q)), len = R * .35 * (1 - q); c.globalAlpha = 1 - q; c.beginPath(); c.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0); c.lineTo(x + Math.cos(a) * (r0 + len), y + Math.sin(a) * (r0 + len)); c.stroke(); }
+  }
+  // Streaks rushing in from the edges of the picture as the deciding blow lands.
+  function drawRush(c, tl, t, cam) {
+    const D = tl.duels.find(d => t >= d.ti - .04 && t < d.ti + .3); if (!D) return;
+    const q = clamp((t - D.ti) / .3, 0, 1); c.save(); c.translate(VW / 2, (VH + HUD) / 2); c.fillStyle = '#fff'; c.globalAlpha = .5 * (1 - q) * cam.k;
+    for (let j = 0; j < 34; j++) { const a = (j + hash(D.e.i + j) * .8) / 34 * 6.283, r = 430 + hash(D.e.i * 3 + j) * 190 + q * 120, w = .008 + hash(j * 7) * .014; c.beginPath(); c.moveTo(Math.cos(a) * r, Math.sin(a) * r); c.lineTo(Math.cos(a - w) * 1100, Math.sin(a - w) * 1100); c.lineTo(Math.cos(a + w) * 1100, Math.sin(a + w) * 1100); c.fill(); }
+    c.restore();
+  }
   function drawEventFx(c, tl, e, t, images) {
     if (e.type === 'item') return drawItemFx(c, tl, e, t, images);
     const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
@@ -1418,8 +1561,13 @@
     return saves;
   }
   function render(c, tl, t, cache) {
-    const s = shakeAt(tl, t);
+    const s = shakeAt(tl, t), cam = camera(tl, t), z = lerp(1, cam.zoom, cam.k);
     c.save(); c.translate(s.x, s.y);
+    if (cam.k > 0) {
+      // Close in on the exchange, without showing anything past the edge of the field.
+      const cx = clamp(lerp(VW / 2, cam.x, cam.k), VW / 2 / z, VW - VW / 2 / z), top = HUD * cam.k, cy = clamp(lerp(VH / 2, cam.y, cam.k), (VH + top) / 2 / z, VH - (VH - top) / 2 / z);
+      c.translate(VW / 2, (VH + top) / 2); c.scale(z, z); c.translate(-cx, -cy);
+    }
     if (cache.terrain) c.drawImage(cache.terrain, 0, 0, VW, VH); else drawTerrain(c, tl);
     // The latest marks are enough: a long fight does not have to redraw all of them.
     let shown = 0;
@@ -1427,13 +1575,19 @@
     part(c, cache, 'the armies', () => drawArmies(c, tl, t));
     part(c, cache, 'the army tactics', () => drawTactics(c, tl, t));
     const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || a.home.y - b.home.y);
-    for (const f of order) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
+    // The two in a close-up fight stand in front of everyone else, who fall into shadow.
+    const pair = f => cam.k > 0 && tl.duels.some(D => (f === D.att || f === D.def) && t >= D.t0 && t < D.end + .4);
+    for (const f of order) if (!pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
+    if (cam.k > 0) { c.fillStyle = 'rgba(8,10,22,' + (.74 * cam.k).toFixed(3) + ')'; c.fillRect(-60, -60, VW + 120, VH + 120); }
+    for (const f of order) if (pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
+    for (const D of tl.duels) part(c, cache, 'a close-up fight', () => drawDuel(c, tl, D, t));
     for (const e of tl.events) {
       if (e.t > t) break;
       part(c, cache, e.style || e.type, () => { if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images); });
     }
     part(c, cache, 'the air or water', () => drawMedium(c, tl, t));
     c.restore();
+    if (cam.k > 0) part(c, cache, 'the speed lines', () => drawRush(c, tl, t, cam));
     part(c, cache, 'the scoreboard', () => drawHud(c, tl, t));
     part(c, cache, 'the captions', () => drawOverlays(c, tl, t));
   }

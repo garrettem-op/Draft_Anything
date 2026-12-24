@@ -223,6 +223,26 @@
     const circ = (px, py, r) => { c.beginPath(); c.arc(px, py, r, 0, 7); };
     const poly = pts => { c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath(); };
     const bw = 15 * s.bulk, HY = -20, skin = s.skin, ghost = s.ghostly ? .78 : 1;
+    // A fighting pose (moves.js) replaces the still arms and legs with jointed ones. The lowest foot stays on
+    // the ground, so bending the knees lowers the body and a long stance raises it.
+    const P = !bust && o.pose, RAD = Math.PI / 180, joints = {};
+    let nearArm = null;
+    if (P) {
+      const seg = P.leg * Math.min(1.1, .9 + s.bulk * .1), up = clamp((P.leg - 6) / 10, 0, 1); joints.up = up; // up: 0 standing still .. 1 in the thick of it
+      const limb = (x0, y0, a, len, reach) => { const x1 = x0 + Math.cos(a[0] * RAD) * len * reach, y1 = y0 + Math.sin(a[0] * RAD) * len * reach; return [x0, y0, x1, y1, x1 + Math.cos(a[1] * RAD) * len * reach, y1 + Math.sin(a[1] * RAD) * len * reach]; };
+      joints.lf = limb(bw * .5, 36, P.lf, seg, P.reach[2]); joints.lb = limb(-bw * .5, 36, P.lb, seg, P.reach[3]);
+      joints.af = limb(bw - 1, 16, P.af, 9 + 8 * up, P.reach[0]); joints.ab = limb(-bw + 2, 16, P.ab, 9 + 8 * up, P.reach[1]);
+      if (P.rot) { c.translate(0, 10); c.rotate(P.rot * Math.PI * 2); c.translate(0, -10); }
+      if (P.turn % 1) { const w = Math.cos(P.turn * Math.PI * 2); c.scale(Math.abs(w) < .22 ? (w < 0 ? -.22 : .22) : w, 1); }
+      c.translate(0, 48 - Math.max(joints.lf[5], joints.lb[5]));
+    }
+    // One jointed limb: outline first, colour on top, then the hand or foot.
+    const drawLimb = (j, w, col, end, foot) => {
+      for (const [ww, cc] of [[w + 4.4, INK], [w, vis(col)]]) { c.beginPath(); c.moveTo(j[0], j[1]); c.lineTo(j[2], j[3]); c.lineTo(j[4], j[5]); c.lineWidth = ww; c.strokeStyle = cc; c.stroke(); }
+      c.lineWidth = 2.4; c.strokeStyle = INK;
+      if (foot) { const a = Math.atan2(j[5] - j[3], j[4] - j[2]) - Math.PI / 2; c.save(); c.translate(j[4], j[5]); c.rotate(a); rr(-6, -3, 14, 7, 3); fs(end); c.restore(); }
+      else { circ(j[4], j[5], 5.2); fs(end); }
+    };
     c.globalAlpha = ghost;
 
     if (AURA[s.aura]) { const g = c.createRadialGradient(0, -4, 8, 0, -4, 62); g.addColorStop(0, AURA[s.aura] + 'cc'); g.addColorStop(1, AURA[s.aura] + '00'); c.fillStyle = g; c.beginPath(); c.arc(0, -4, 62, 0, 7); c.fill(); }
@@ -236,12 +256,15 @@
       if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(shade(skin, .6)); }
       // legs, arms, torso
       const legs = s.legs || (s.bare || s.species !== 'human' ? skin : shade(s.outfit, .62));
-      if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
+      const boots = s.boots || (s.species === 'human' ? INK : shade(skin, .75)), hands = s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin);
+      if (P) { if (!s.tentacles && !s.ghostly) { drawLimb(joints.lb, 9, legs, boots, true); drawLimb(joints.lf, 9, legs, boots, true); } }
+      else if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
       if (s.robe) { poly([[-bw + 1, 28], [bw - 1, 28], [bw + 5, 50], [-bw - 5, 50]]); fs(s.robe); poly([[-4, 34], [4, 34], [7, 50], [-7, 50]]); c.fillStyle = s.belt || shade(vis(s.robe), 1.4); c.fill(); }
       const sleeve = s.sleeves || (s.bare || s.sleeveless || s.species !== 'human' ? skin : s.outfit);
       if (s.arms4) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 5), 30, 5.5 * Math.min(1.25, s.bulk), 10, d * -.5, 0, 7); fs(sleeve); circ(d * (bw + 10), 38, 4.4); fs(s.gloves || skin); }
-      for (const d of s.prop === 'cobra' ? [-1] : [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin)); }
-      if (s.claws && s.species === 'human') for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(d * (bw + 6) + i * 2.2, 36); c.lineTo(d * (bw + 7) + i * 2.6, 47); c.strokeStyle = '#d8dee8'; c.lineWidth = 1.6; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
+      if (P) { drawLimb(joints.ab, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); nearArm = () => drawLimb(joints.af, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); } // the near arm goes over the head, last
+      else for (const d of s.prop === 'cobra' ? [-1] : [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin)); }
+      if (s.claws && s.species === 'human' && !P) for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(d * (bw + 6) + i * 2.2, 36); c.lineTo(d * (bw + 7) + i * 2.6, 47); c.strokeStyle = '#d8dee8'; c.lineWidth = 1.6; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.ghostly) { c.beginPath(); c.moveTo(-bw, 12); c.lineTo(bw, 12); c.lineTo(bw + 3, 50); c.lineTo(bw / 2, 44); c.lineTo(0, 50); c.lineTo(-bw / 2, 44); c.lineTo(-bw - 3, 50); c.closePath(); fs(s.outfit); }
       else { rr(-bw, 9, bw * 2, 30, 8); fs(s.bare ? skin : s.outfit); }
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
@@ -260,13 +283,16 @@
       if (s.collar) { poly([[-12, 8], [-6, 15], [0, 9], [6, 15], [12, 8]]); fs(s.collar); }
       // what the figure carries (always in its left hand, the viewer's right)
       const px = bw + 8, py = 31;
+      // In a fighting pose it goes where the hand goes, turning with the forearm.
+      const held = P && s.prop && !/^(shield|ball)$/.test(s.prop);
+      if (held) { const j = joints.af; c.save(); c.translate(j[4], j[5]); c.rotate((P.af[1] + 45) * RAD * (/^(staff|spear|trident|cobra|bow|gun)$/.test(s.prop) ? .45 : 1)); c.translate(s.prop === 'cobra' ? -43 : -px, s.prop === 'cobra' ? -23 : -py); }
       const stick = (x1, y1, x2, y2, col, w) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.lineWidth = w + 2.4; c.strokeStyle = INK; c.stroke(); c.lineWidth = w; c.strokeStyle = col; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; };
       if (s.prop === 'staff') { stick(px + 3, 48, px + 3, -22, '#8a5a30', 2.6); circ(px + 3, -25, 4.5); fs(AURA[s.aura] || '#bfe9ff'); }
       // A gold staff topped with a rearing cobra: wide hood, narrow head, glowing red eyes.
       if (s.prop === 'cobra') {
         const gold = s.propCol || '#d9a82e', sx = 43;
         // The arm reaches out so the hood clears the head and hat.
-        c.beginPath(); c.moveTo(bw - 2, 13); c.lineTo(sx - 4, 17); c.lineTo(sx - 5, 29); c.lineTo(bw - 2, 24); c.closePath(); fs(sleeve);
+        if (!P) { c.beginPath(); c.moveTo(bw - 2, 13); c.lineTo(sx - 4, 17); c.lineTo(sx - 5, 29); c.lineTo(bw - 2, 24); c.closePath(); fs(sleeve); }
         stick(sx, 49, sx, -8, gold, 3.4);
         c.beginPath(); c.moveTo(sx - 3, 2); c.bezierCurveTo(sx - 15, -8, sx - 14, -30, sx, -31); c.bezierCurveTo(sx + 14, -30, sx + 15, -8, sx + 3, 2); c.closePath(); fs(gold);
         c.beginPath(); c.ellipse(sx, -12, 4.2, 11, 0, 0, 7); c.fillStyle = shade(gold, .7); c.fill();
@@ -287,10 +313,13 @@
       if (s.prop === 'club') { stick(px + 1, py + 6, px + 4, py - 8, s.propCol || '#8a5a30', 3.4); stick(px + 4, py - 10, px + 8, py - 30, s.propCol || '#8a5a30', 7.5); }
       if (s.prop === 'saber2') { stick(px, py + 4, px + 2, py - 6, '#8d8d95', 3); for (const d of [-1, 1]) { c.beginPath(); c.moveTo(px + 1 + d * 1, py - 1 + d * -5); c.lineTo(px + 1 + d * 7, py - 1 + d * -34); c.lineWidth = 7; c.strokeStyle = (s.saber || '#ff4b4b') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#ff4b4b'; c.stroke(); } c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.prop === 'gun') { rr(px - 2, py - 6, 17, 5.5, 1.5); fs('#3a3a42'); rr(px - 1, py - 3, 5, 9, 1.5); fs('#3a3a42'); }
-      if (s.prop === 'shield') { circ(-bw - 7, 26, 12); fs(s.accent === '#f4f4f4' ? '#b8c0c8' : s.accent); circ(-bw - 7, 26, 6.5); fs(s.outfit); }
-      if (s.prop === 'ball') { circ(px + 2, py + 2, 8); fs('#e07a2c'); c.beginPath(); c.moveTo(px - 6, py + 2); c.lineTo(px + 10, py + 2); c.moveTo(px + 2, py - 6); c.lineTo(px + 2, py + 10); c.lineWidth = 1.2; c.stroke(); c.lineWidth = 2.4; }
+      if (held) c.restore();
+      if (s.prop === 'shield') { if (P) { c.save(); c.translate(joints.ab[4] + bw + 7, joints.ab[5] - 26); } circ(-bw - 7, 26, 12); fs(s.accent === '#f4f4f4' ? '#b8c0c8' : s.accent); circ(-bw - 7, 26, 6.5); fs(s.outfit); if (P) c.restore(); }
+      if (s.prop === 'ball' && !P) { circ(px + 2, py + 2, 8); fs('#e07a2c'); c.beginPath(); c.moveTo(px - 6, py + 2); c.lineTo(px + 10, py + 2); c.moveTo(px + 2, py - 6); c.lineTo(px + 2, py + 10); c.lineWidth = 1.2; c.stroke(); c.lineWidth = 2.4; }
     }
 
+    // A toy's big head would hide every punch, so it is drawn a little smaller while fighting.
+    if (P) { const w = 1 - .24 * joints.up; c.save(); c.translate(2 * joints.up, 9); c.scale(w, w); c.translate(0, -9); }
     // ears and horns sit behind the head
     const earCol = s.species === 'robot' ? '#6a7482' : skin;
     const ear = { human: () => { for (const d of [-1, 1]) { circ(d * 27, HY + 3, 5); fs(skin); } },
@@ -420,6 +449,8 @@
     }
     if (hg === 'dome') { circ(0, HY - 2, 35); c.fillStyle = (s.helm && s.helm[0] === '#' ? s.helm : '#bfe9ff') + '55'; c.fill(); c.stroke(); c.beginPath(); c.arc(0, HY - 2, 28, 3.6, 4.6); c.strokeStyle = 'rgba(255,255,255,.7)'; c.stroke(); c.strokeStyle = INK; }
     if (s.aura === 'psychic' && hg !== 'dome') { c.fillStyle = '#ff8fd8'; circ(0, HY - 13, 3); c.fill(); }
+    if (P) c.restore();
+    if (nearArm) nearArm();
     c.restore();
   }
 

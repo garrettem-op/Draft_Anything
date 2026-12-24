@@ -156,6 +156,7 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
     assert.ok(hexish(s.skin) && hexish(s.outfit), c.id + ' colours');
     assert.ok(s.bulk > .5 && s.bulk < 2 && s.height > .5 && s.height < 1.5, c.id + ' proportions');
     avatars.draw(ctx, s, 0, 0, 100); avatars.draw(ctx, s, 0, 0, 40, { bust: true });
+    for (const name of ['guard', 'sidekick', 'tuck']) avatars.draw(ctx, s, 0, 0, 100, { pose: { ...require('../battle-viewer/moves.js').POSES[name], rot: .3, turn: .25 } });
   }
   const look = id => avatars.spec(describe(game, all.find(c => c.id === id)));
   const hulk = look('mcu:hulk'), yoda = look('starwars:yoda'), jordan = look('nba:michael-jordan');
@@ -197,6 +198,38 @@ test('blows are staged from the engine events: holds, ground marks and thrown kn
   assert.ok(knockouts > 20 && marks > 20);
 });
 
+test('close-up fights are staging only: one blow at a time lands, and it is the one the engine reported', () => {
+  const moves = require('../battle-viewer/moves.js');
+  let fights = 0; const ways = new Set();
+  for (const { s, armyIds } of cases) {
+    const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
+    const kos = tl.events.filter(e => e.ko && e.A && e.T);
+    for (const e of kos) { assert.ok(tl.duels.some(D => D.e === e), 'seed ' + s + ': every knockout gets a close-up, whatever caused it'); ways.add(e.shot ? 'as it is' : e.lunge ? 'exchange' : 'shot'); }
+    assert.ok(tl.duels.length <= Math.max(7, kos.length));
+    tl.duels.forEach((D, i) => {
+      fights++;
+      assert.ok(D.e.type !== 'miss' && D.e.ti === D.ti && D.t0 < D.ti && D.ti < D.end, 'the exchange ends on the reported blow');
+      assert.ok(D.att === D.e.A && D.def === D.e.T && (D.solo || D.att.side !== D.def.side));
+      if (i) assert.ok(D.t0 >= tl.duels[i - 1].end, 'one exchange at a time');
+      // Nothing else is thrown while the camera is close in, and no health changes before the deciding blow.
+      for (const e of tl.events) if (e.A && e !== D.e) assert.ok(e.t + e.d <= D.t0 || e.t >= D.end, 'seed ' + s + ' event ' + e.i);
+      for (const f of tl.fighters) assert.ok(!f.hp.some(h => h[0] > D.t0 && h[0] < D.ti), f.name);
+      for (const q of D.contacts) assert.ok(q.t > D.t0 && q.t < D.ti);
+      if (D.solo) return;
+      for (const track of [D.A, D.B]) for (let j = 0; j < track.length; j++) {
+        assert.ok(!j || track[j].t > track[j - 1].t);
+        for (const limb of ['af', 'ab', 'lf', 'lb']) assert.ok(track[j].p[limb].every(Number.isFinite));
+      }
+      // Both walk back to where they stood: no jump when the exchange is over.
+      const a = viewer.posAt(tl, D.att, D.end - .001), b = viewer.posAt(tl, D.att, D.end + .001);
+      assert.ok(Math.hypot(a.x - b.x, a.y - b.y) < 3, 'seed ' + s);
+      if (D.e.ko) { const p = viewer.posAt(tl, D.def, D.ti - .001), q = viewer.posAt(tl, D.def, D.ti + .001); assert.ok(Math.hypot(p.x - q.x, p.y - q.y) < 6, 'a knocked-out fighter falls from where the exchange was'); }
+    });
+  }
+  assert.ok(fights > 10 && ways.has('exchange') && ways.has('shot'), [...ways].join());
+  for (const m of Object.values(moves.MOVES)) for (const name of [m.wind, m.hit, ...m.defence]) assert.ok(moves.POSES[name], name);
+});
+
 test('every blow has a sound, on time, and every sound can be made', () => {
   const sounds = require('../battle-viewer/sounds.js');
   assert.equal(sounds.create(undefined), null);
@@ -212,7 +245,7 @@ test('every blow has a sound, on time, and every sound can be made', () => {
     }
     for (const e of tl.events) if (e.A && e.T) assert.ok(tl.cues.some(q => q.t === e.ti && q.seed === e.i), 'no sound for event ' + e.i);
   }
-  assert.deepEqual([...kinds].sort(), ['cast', 'fall', 'hit', 'ko', 'miss']);
+  assert.deepEqual([...kinds].sort(), ['block', 'cast', 'fall', 'hit', 'ko', 'miss']);
 });
 
 test('words inside other words do not pick the animation', () => {
@@ -328,6 +361,7 @@ test('every figure on the roster draws in a real browser context, glow included'
     const s = avatars.spec(describe(looksEnv, c));
     assert.ok(!s.aura || avatars.AURA[s.aura], c.id + ' has an unknown glow: ' + s.aura);
     avatars.draw(ctx, s, 0, 0, 100); avatars.draw(ctx, s, 0, 0, 40, { bust: true });
+    for (const name of ['guard', 'sidekick', 'tuck']) avatars.draw(ctx, s, 0, 0, 100, { pose: { ...require('../battle-viewer/moves.js').POSES[name], rot: .3, turn: .25 } });
     assert.equal(state.depth, 0, c.id);
   }
   for (const id of Object.keys(avatars.LOOKS)) { const glow = /(?:^| )aura=(\S+)/.exec(avatars.LOOKS[id]) || [0, avatars.LOOKS[id].aura]; assert.ok(!glow[1] || avatars.AURA[glow[1]], id + ' has an unknown glow: ' + glow[1]); }
