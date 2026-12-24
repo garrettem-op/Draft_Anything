@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 318 |
-| Forms with at least one reviewed decision | 318 |
-| Reviewed form decisions | 3020 |
+| Catalog forms | 327 |
+| Forms with at least one reviewed decision | 327 |
+| Reviewed form decisions | 3155 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -75,6 +75,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Batman → The Darkest Knight | flight, teleport, tech, stealth | mortal, magic, psychic, aquatic, fire, ice, electric, healing, giants, red, kids |
 | dc:Beast Boy → Starro Beast Boy | giants, flight, psychic, aquatic, healing, kids | magic, fire, ice, electric, tech, stealth, teleport, red, mortal |
 | dc:Blue Beetle (Jaime Reyes) → Khaji Da Full-Control Beetle | tech, flight, electric, teleport, kids | magic, psychic, aquatic, fire, ice, stealth, healing, giants, red, mortal |
+| dc:Commissioner James Gordon → Batman (Superheavy) | electric, tech, stealth, mortal | flight, magic, psychic, aquatic, fire, ice, teleport, healing, giants, red, kids |
 | dc:Darkseid → Infinite Frontier Darkseid | psychic, teleport, healing, giants | mortal, flight, magic, aquatic, fire, ice, electric, tech, stealth, red, kids |
 | dc:Deathstroke → Godkiller Deathstroke | healing, magic, tech | flight, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
 | dc:Green Lantern (Hal Jordan) → Parallax Hal Jordan | flight, psychic, tech, healing | mortal, magic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids |
@@ -222,6 +223,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Doctor Strange → Defender Strange | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
 | mcu:Doctor Strange → God of Magic Strange | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
 | mcu:Doctor Strange → Strange Supreme | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:Echo → Phoenix (Maya Lopez) | flight, psychic, fire, healing | magic, aquatic, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Falcon → Captain America (Sam Wilson) | flight, mortal, psychic, tech | magic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
 | mcu:Falcon → Damnation Ghost Rider | fire, healing, red | mortal, magic, psychic, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Gambit → Horseman Death | psychic, stealth, healing | mortal, flight, magic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
@@ -229,6 +231,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
 | mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |
 | mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
+| mcu:Hawkeye → Goliath (Clint Barton) | giants, red | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, kids, mortal |
 | mcu:Hulk → Green Scar Hulk | aquatic, healing, giants | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
 | mcu:Hulk → Immortal Hulk | healing, aquatic, giants | flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
 | mcu:Hulk → Maestro Hulk | aquatic, healing, giants | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
@@ -254,9 +257,11 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Moon Knight → Mr. Knight | magic, healing | flight, mortal, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
 | mcu:Mystique → Radiation Mystique | flight, stealth, healing | mortal, magic, psychic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
 | mcu:Namor → Phoenix Five Namor | aquatic, fire, flight, psychic, electric, red | magic, ice, tech, stealth, teleport, healing, giants, kids, mortal |
+| mcu:Ned Leeds → Hobgoblin (Ned Leeds) | flight, magic, electric, tech, healing | psychic, aquatic, fire, ice, stealth, teleport, giants, red, kids, mortal |
 | mcu:Odin → Odin in Destroyer Armor | electric, giants, magic, psychic, teleport | flight, aquatic, fire, ice, tech, stealth, healing, red, kids, mortal |
 | mcu:Odin → Young Odin (Prehistoric Avengers) | flight, magic, psychic, electric, teleport, healing | mortal, aquatic, fire, ice, tech, stealth, giants, red, kids |
 | mcu:Phil Coulson → Ghost Rider (Phil Coulson) | fire, teleport, red | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, kids |
+| mcu:Red Skull → Red Onslaught | psychic, tech, giants, red | flight, magic, aquatic, fire, ice, electric, stealth, teleport, healing, kids, mortal |
 | mcu:Sabretooth → Weapon X Sabretooth | stealth, healing | mortal, flight, magic, psychic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
 | mcu:Scarlet Witch → Darkhold Scarlet Witch | magic, red, flight, psychic, teleport | aquatic, fire, ice, electric, tech, stealth, healing, giants, kids, mortal |
 | mcu:Scarlet Witch → House of M Scarlet Witch | magic, flight, psychic, teleport, healing, red | aquatic, fire, ice, electric, tech, stealth, giants, kids, mortal |
@@ -268,10 +273,14 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Spider-Man → Iron Spider | tech, healing, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, mortal |
 | mcu:Spider-Man → Symbiote Spider-Man | tech, stealth, healing, kids | red, flight, magic, psychic, aquatic, fire, ice, electric, teleport, giants, mortal |
 | mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
+| mcu:Taserface → Overkill | fire, tech, teleport | flight, magic, psychic, aquatic, ice, electric, stealth, healing, giants, red, kids, mortal |
 | mcu:Thanos → Heart of the Universe Thanos | teleport, flight, magic, psychic, tech, healing | mortal, aquatic, fire, ice, electric, stealth, giants, red, kids |
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport, flight, magic, psychic, tech, healing, giants | aquatic, fire, ice, electric, stealth, red, kids, mortal |
 | mcu:Thanos → King Thanos | flight, magic, psychic, tech, teleport | mortal, aquatic, fire, ice, electric, stealth, healing, giants, red, kids |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
+| mcu:The Punisher → Fist of the Beast | flight, magic, fire, teleport, healing | psychic, aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:The Punisher → War Machine Armor (Frank Castle) | flight, tech, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
+| mcu:The Thing → Angrir, Breaker of Souls | magic | flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | mcu:Thor → Herald of Thunder Thor | flight, electric, magic, teleport, healing | psychic, aquatic, fire, ice, tech, stealth, giants, red, kids, mortal |
 | mcu:Thor → King Thor | electric, flight, magic, fire, teleport | psychic, aquatic, ice, tech, stealth, healing, giants, red, kids, mortal |
 | mcu:Thor → Necrosword Thor | electric, flight, magic, teleport | psychic, aquatic, fire, ice, tech, stealth, healing, giants, red, kids, mortal |

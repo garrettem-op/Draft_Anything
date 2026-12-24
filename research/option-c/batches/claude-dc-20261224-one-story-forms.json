@@ -1,0 +1,105 @@
+{
+ "batchId": "Claude manual-research batch dc-20261224-one-story-forms",
+ "schemaVersion": 1,
+ "pool": "dc",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-24",
+ "method": "Wikipedia, Marvel and DC fan wikis, publisher articles and comics press opened during research. The comics themselves were not read.",
+ "characters": [
+  {
+   "id": "dc:Commissioner James Gordon|Batman (Superheavy)",
+   "continuity": "DC Comics Prime Earth",
+   "mobility": [
+    "Rocket boots that slow a fall"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "With Bruce Wayne believed dead, Jim Gordon becomes a police-backed Batman in a robotic suit he calls Rookie. He hunts the source of Mr. Bloom's seeds, is nearly killed, and wins only when Bruce Wayne returns as Batman.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "Rookie suit rocket launchers",
+     "Electromagnetic pulse",
+     "Batarang pistol"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Robotic power armor"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary man outside the suit"
+   ],
+   "depictions": [
+    {
+     "title": "Batman #41-50 (2015-2016)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "The suit cannot fly, by writer Scott Snyder's own account"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/James_Gordon_(character)",
+     "supports": "Becomes Batman in a mecha-style armored suit."
+    },
+    {
+     "url": "https://www.giantfreakinrobot.com/?p=569224",
+     "supports": "The Rookie power armor with rocket launchers, an EMP, combat A.I. and batarangs; Mr. Bloom nearly kills him."
+    },
+    {
+     "url": "https://batman.fandom.com/wiki/Superheavy_Batsuit",
+     "supports": "Cloaking, thermal imaging, cannons and rocket boots."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/forums/batman-286/scott-snyder-greg-capullo-talk-batman-41-new-suits-1681713/",
+     "supports": "Scott Snyder: the suit cannot fly."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mr._Bloom",
+     "supports": "He cannot beat Mr. Bloom alone; Bruce Wayne returns to help."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fights crime in a robotic suit with rocket launchers, an EMP and a combat A.I.",
+     "citation": "Batman #41-50, per Giant Freakin Robot",
+     "depiction": "Batman #41-50 (2015-2016)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mr. Bloom",
+     "result": "loss",
+     "citation": "Batman #49-50, per Wikipedia: Mr. Bloom",
+     "note": "Cannot beat him alone; Bruce Wayne returns to finish it.",
+     "depiction": "Batman #41-50 (2015-2016)",
+     "source": 4
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "powered-armor",
+     "claim": "Fights in the Rookie suit.",
+     "source": 1
+    },
+    {
+     "tag": "invisibility",
+     "claim": "The suit can cloak.",
+     "source": 2
+    }
+   ],
+   "formDifferences": "A robotic Batman suit with heavy weapons and cloaking in place of a service pistol and a coat.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  }
+ ]
+}

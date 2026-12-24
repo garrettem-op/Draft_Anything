@@ -991,6 +991,96 @@
       "source": "https://en.wikipedia.org/wiki/Outsider_(comics)"
     }
   ],
+  "mcu:Ned Leeds": [
+    {
+      "name": "Hobgoblin (Ned Leeds)",
+      "changes": {
+        "spd": 15,
+        "agi": 15,
+        "str": 15,
+        "lep": 15,
+        "end": 15,
+        "ref": 15,
+        "acc": 12
+      },
+      "origin": "Amazing Spider-Man #289 (1987) and Hobgoblin Lives (1997) · Ned Leeds brainwashed into the Hobgoblin role",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/Ned_Leeds"
+    }
+  ],
+  "mcu:The Thing": [
+    {
+      "name": "Angrir, Breaker of Souls",
+      "changes": {
+        "str": 3,
+        "end": 3,
+        "siz": 5,
+        "iq": -6
+      },
+      "origin": "Fear Itself #3-5 (2011) · Ben Grimm lifts one of the Worthy's hammers on Yancy Street",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Angrir_(Earth-616)"
+    }
+  ],
+  "mcu:Taserface": [
+    {
+      "name": "Overkill",
+      "changes": {
+        "str": 15,
+        "end": 12,
+        "acc": 12,
+        "tch": 6
+      },
+      "origin": "Guardians of the Galaxy #12-48 (1991-1994) · Taserface rebuilt as a cyborg by the Stark",
+      "continuity": "Marvel Comics Earth-691",
+      "source": "https://en.wikipedia.org/wiki/Taserface"
+    }
+  ],
+  "mcu:Red Skull": [
+    {
+      "name": "Red Onslaught",
+      "changes": {
+        "siz": 15,
+        "str": 12,
+        "end": 12,
+        "iq": 4,
+        "agi": -6
+      },
+      "origin": "Avengers & X-Men: AXIS #1-3 (2014) · the Red Skull with Charles Xavier's brain becomes a new Onslaught",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/AXIS_(comics)"
+    }
+  ],
+  "mcu:Echo": [
+    {
+      "name": "Phoenix (Maya Lopez)",
+      "changes": {
+        "str": 15,
+        "lep": 14,
+        "end": 11,
+        "spd": 13,
+        "tch": 6
+      },
+      "origin": "Avengers (vol. 8) #40-44 and Phoenix Song: Echo (2021) · the Phoenix Force chooses Maya Lopez",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/Echo_(Marvel_Comics)"
+    }
+  ],
+  "dc:Commissioner James Gordon": [
+    {
+      "name": "Batman (Superheavy)",
+      "changes": {
+        "str": 15,
+        "siz": 12,
+        "end": 10,
+        "lep": 12,
+        "spd": 8
+      },
+      "origin": "Batman #41-50 (2015-2016), Superheavy · Jim Gordon becomes Batman in a robotic suit",
+      "continuity": "DC Comics Prime Earth",
+      "source": "https://en.wikipedia.org/wiki/James_Gordon_(character)"
+    }
+  ],
   "dc:The Flash (Barry Allen)": [
     {
       "name": "Black Racer Barry Allen",
@@ -2962,6 +3052,31 @@
       "origin": "Thanos (vol. 2) #13 (2018) · Frank Castle of Earth-TRN666, a Ghost Rider with the Power Cosmic",
       "continuity": "Marvel Comics",
       "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-TRN666)"
+    },
+    {
+      "name": "Fist of the Beast",
+      "changes": {
+        "str": 12,
+        "end": 6,
+        "spd": 12,
+        "lep": 15,
+        "ref": 4
+      },
+      "origin": "Punisher (2022) #1-12 · Frank Castle becomes High Slayer of the Hand",
+      "continuity": "Marvel Comics",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+    },
+    {
+      "name": "War Machine Armor (Frank Castle)",
+      "changes": {
+        "str": 12,
+        "lep": 15,
+        "spd": 14,
+        "end": 2
+      },
+      "origin": "The Punisher #218-228 (2017-2018) · Nick Fury Jr. points Frank Castle to the War Machine armor",
+      "continuity": "Marvel Comics",
+      "source": "https://comicbook.com/marvel/news/the-punisher-war-machine"
     }
   ],
   "mcu:Phil Coulson": [
@@ -2988,6 +3103,20 @@
       "origin": "Doctor Strange: Damnation (2018) · Clint Barton turned into a Ghost Rider by Mephisto's Hotel Inferno",
       "continuity": "Marvel Comics",
       "source": "https://marvel.fandom.com/wiki/Damnation"
+    },
+    {
+      "name": "Goliath (Clint Barton)",
+      "changes": {
+        "siz": 15,
+        "str": 15,
+        "end": 10,
+        "lep": -6,
+        "agi": -8,
+        "acc": -10
+      },
+      "origin": "Avengers #63 (1969) to the Kree-Skrull War · Clint Barton takes Hank Pym's growth formula",
+      "continuity": "Marvel Comics",
+      "source": "https://en.wikipedia.org/wiki/Goliath_(Marvel_Comics)"
     }
   ],
   "mcu:Ghost Rider (Johnny Blaze)": [
