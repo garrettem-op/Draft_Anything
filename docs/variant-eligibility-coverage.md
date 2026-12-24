@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 2128 |
+| Reviewed form decisions | 2280 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -267,26 +267,26 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Spider-Man → Iron Spider | tech, healing, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, mortal |
 | mcu:Spider-Man → Symbiote Spider-Man | tech, stealth, healing, kids | red, flight, magic, psychic, aquatic, fire, ice, electric, teleport, giants, mortal |
 | mcu:Surtur → Eternal Flame Surtur | red, fire, giants | kids, mortal, flight, magic, teleport |
-| mcu:Thanos → Heart of the Universe Thanos | teleport | mortal |
-| mcu:Thanos → Infinity Gauntlet Thanos | teleport | — |
-| mcu:Thanos → King Thanos | — | mortal |
+| mcu:Thanos → Heart of the Universe Thanos | teleport, flight, magic, psychic, tech, healing | mortal, aquatic, fire, ice, electric, stealth, giants, red, kids |
+| mcu:Thanos → Infinity Gauntlet Thanos | teleport, flight, magic, psychic, tech, healing, giants | aquatic, fire, ice, electric, stealth, red, kids, mortal |
+| mcu:Thanos → King Thanos | flight, magic, psychic, tech, teleport | mortal, aquatic, fire, ice, electric, stealth, healing, giants, red, kids |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
 | mcu:Thor → Herald of Thunder Thor | flight, electric | — |
 | mcu:Thor → King Thor | electric, flight | — |
 | mcu:Thor → Necrosword Thor | electric | — |
 | mcu:Thor → Rune King Thor | magic | — |
-| mcu:Ultron → Infinity Ultron | tech | — |
-| mcu:Ultron → Phalanx Ultron | tech | — |
-| mcu:Ultron → Ultron Pym | tech | — |
+| mcu:Ultron → Infinity Ultron | tech, flight, psychic, teleport, healing, giants | magic, aquatic, fire, ice, electric, stealth, red, kids, mortal |
+| mcu:Ultron → Phalanx Ultron | tech, flight, psychic, healing, giants | magic, aquatic, fire, ice, electric, stealth, teleport, red, kids, mortal |
+| mcu:Ultron → Ultron Pym | tech, flight, psychic, teleport, healing, giants | magic, aquatic, fire, ice, electric, stealth, red, kids, mortal |
 | mcu:Venom → King in Black | flight, psychic, aquatic, stealth, healing | red, kids, mortal |
 | mcu:Vulcan → Kid Vulcan | kids, flight | red, mortal, electric |
-| mcu:War Machine → Iron Patriot (Rhodey) | tech, flight | — |
-| mcu:Winter Soldier → Captain America (Bucky Barnes) | tech | — |
-| mcu:Winter Soldier → White Wolf (Bucky Barnes) | tech | — |
+| mcu:War Machine → Iron Patriot (Rhodey) | tech, flight, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
+| mcu:Winter Soldier → Captain America (Bucky Barnes) | tech, aquatic, electric, stealth, healing | flight, magic, psychic, fire, ice, teleport, giants, red, kids, mortal |
+| mcu:Winter Soldier → White Wolf (Bucky Barnes) | tech, aquatic, stealth, healing | flight, magic, psychic, fire, ice, electric, teleport, giants, red, kids, mortal |
 | mcu:Wolverine → Hellverine (Logan) | fire, red | — |
-| mcu:Wolverine → Old Man Logan | healing | — |
+| mcu:Wolverine → Old Man Logan | healing, flight, tech | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids, mortal |
 | mcu:Wolverine → Phoenix Wolverine | healing, fire | — |
-| mcu:Wolverine → Weapon X Wolverine | healing | — |
+| mcu:Wolverine → Weapon X Wolverine | healing | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |
 | mcu:Wonder Man → Zombie Wonder Man | — | red, kids, mortal, flight, tech, healing |
 | pokemon:Aerodactyl → Mega Aerodactyl | flight | — |
