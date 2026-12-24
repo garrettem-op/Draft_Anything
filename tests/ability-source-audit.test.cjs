@@ -60,7 +60,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-21: editing hub set-mxxnx3qi, owner ruling: Odin electric (Odinforce).
 // Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
-const PINNED_INDEX_DIGEST = 'de90c54ab1fce52af96005d9e7509b18403096788c8a49abc26228a4fa6cdc00';
+const PINNED_INDEX_DIGEST = '52ccc08671a63ac3162a20599edf5fef35ed7693582a42cf8e034c9d1cc1d5b9';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);
