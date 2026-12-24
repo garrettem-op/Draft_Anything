@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "4ebde9997bfeef6d575009818c22e3467163f04859d4429857292d3b4eb97585",
- "grants": 2280,
+ "indexDigest": "8f4b8997eccc327ce9606c303590c88a7b8430f0411834b648dfe25dfbc8b3a8",
+ "grants": 2298,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1373,
-  "needs-review": 603,
+  "credible": 1381,
+  "needs-review": 613,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 441,
-  "automated": 1546,
+  "review": 442,
+  "automated": 1563,
   "none": 255
  },
  "byPool": {
@@ -37,8 +37,8 @@
   "toons": {
    "owner-ruling": 9,
    "corroborated": 11,
-   "credible": 86,
-   "needs-review": 4,
+   "credible": 94,
+   "needs-review": 14,
    "investigate": 0,
    "unsourced": 25
   },
@@ -127,15 +127,15 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 216,
-   "needs-review": 103,
+   "credible": 217,
+   "needs-review": 104,
    "investigate": 0,
    "unsourced": 73
   },
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 176,
+   "credible": 177,
    "needs-review": 46,
    "investigate": 0,
    "unsourced": 14
@@ -143,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 122,
+   "credible": 123,
    "needs-review": 52,
    "investigate": 0,
    "unsourced": 21
@@ -152,14 +152,14 @@
    "owner-ruling": 1,
    "corroborated": 4,
    "credible": 34,
-   "needs-review": 23,
+   "needs-review": 25,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 107,
+   "credible": 108,
    "needs-review": 20,
    "investigate": 0,
    "unsourced": 15
@@ -167,7 +167,7 @@
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 80,
+   "credible": 81,
    "needs-review": 14,
    "investigate": 0,
    "unsourced": 9
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 90,
+   "credible": 91,
    "needs-review": 45,
    "investigate": 0,
    "unsourced": 17
@@ -184,7 +184,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 110,
-   "needs-review": 92,
+   "needs-review": 95,
    "investigate": 0,
    "unsourced": 32
   },
@@ -192,14 +192,14 @@
    "owner-ruling": 8,
    "corroborated": 0,
    "credible": 140,
-   "needs-review": 53,
+   "needs-review": 56,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 129,
+   "credible": 130,
    "needs-review": 42,
    "investigate": 0,
    "unsourced": 13
@@ -207,8 +207,8 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 101,
-   "needs-review": 95,
+   "credible": 102,
+   "needs-review": 96,
    "investigate": 0,
    "unsourced": 12
   },
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1078,
-  "needs-review": 576,
+  "credible": 1086,
+  "needs-review": 586,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 671,
+  "community\ten.wikipedia.org": 677,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 852,
+  "community\t*.fandom.com": 859,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -282,7 +282,7 @@
   "community\twikibound.info": 2,
   "community\traymanpc.com": 2,
   "official\tcsassets.nintendo.com": 1,
-  "community\tkhwiki.com": 2,
+  "community\tkhwiki.com": 7,
   "game-data\tbulbapedia.bulbagarden.net": 4,
   "community\tstarwars.archivum.wiki": 1,
   "community\tranker.com": 3,
@@ -9637,6 +9637,20 @@
    "id": "toons:Bugs Bunny",
    "pool": "toons",
    "character": "Bugs Bunny",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://looneytunes.fandom.com/wiki/Bugs_Bunny"
+  },
+  {
+   "id": "toons:Bugs Bunny",
+   "pool": "toons",
+   "character": "Bugs Bunny",
    "tag": "teleport",
    "status": "owner-ruling",
    "checkedBy": "owner",
@@ -9658,6 +9672,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Duck_Dodgers_in_the_24%C2%BDth_Century"
+  },
+  {
+   "id": "toons:Daffy Duck",
+   "pool": "toons",
+   "character": "Daffy Duck",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Duck_Dodgers"
   },
   {
    "id": "toons:Wile E. Coyote",
@@ -9727,6 +9755,113 @@
    "gateNote": "Borrowed sorcerer's magic; uncontrolled; one segment"
   },
   {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Donald_Duck"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Donald_Duck"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Donald_Duck"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Donald_Duck"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paperinik"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paperinik"
+  },
+  {
+   "id": "toons:Donald Duck",
+   "pool": "toons",
+   "character": "Donald Duck",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Donald_Duck"
+  },
+  {
+   "id": "toons:Goofy",
+   "pool": "toons",
+   "character": "Goofy",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Super_Goof"
+  },
+  {
    "id": "toons:Hercules",
    "pool": "toons",
    "character": "Hercules",
@@ -9751,6 +9886,19 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Mulan_(1998_film)"
+  },
+  {
+   "id": "toons:Baloo",
+   "pool": "toons",
+   "character": "Baloo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Baloo"
   },
   {
    "id": "toons:Moana",
@@ -10166,6 +10314,19 @@
    "id": "toons:Hades",
    "pool": "toons",
    "character": "Hades",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Hades"
+  },
+  {
+   "id": "toons:Hades",
+   "pool": "toons",
+   "character": "Hades",
    "tag": "fire",
    "status": "corroborated",
    "checkedBy": "review",
@@ -10275,6 +10436,20 @@
    "source": "https://disney.fandom.com/wiki/Buzz_Lightyear"
   },
   {
+   "id": "toons:Buzz Lightyear",
+   "pool": "toons",
+   "character": "Buzz Lightyear",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://pixar.fandom.com/wiki/Buzz_Lightyear"
+  },
+  {
    "id": "toons:Elastigirl",
    "pool": "toons",
    "character": "Elastigirl",
@@ -10286,6 +10461,20 @@
     "community"
    ],
    "source": "https://disney.fandom.com/wiki/Elastigirl"
+  },
+  {
+   "id": "toons:Elastigirl",
+   "pool": "toons",
+   "character": "Elastigirl",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elastigirl"
   },
   {
    "id": "toons:Violet",
@@ -10540,6 +10729,20 @@
    "id": "toons:Leonardo",
    "pool": "toons",
    "character": "Leonardo",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)"
+  },
+  {
+   "id": "toons:Leonardo",
+   "pool": "toons",
+   "character": "Leonardo",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -10548,6 +10751,33 @@
     "community"
    ],
    "source": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TeenageMutantNinjaTurtles2012S1E21KaraisVendetta"
+  },
+  {
+   "id": "toons:Leonardo",
+   "pool": "toons",
+   "character": "Leonardo",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Leonardo_(Rise_of_the_TMNT)"
+  },
+  {
+   "id": "toons:Leonardo",
+   "pool": "toons",
+   "character": "Leonardo",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Leonardo_(Teenage_Mutant_Ninja_Turtles)"
   },
   {
    "id": "toons:Raphael",
@@ -10574,6 +10804,20 @@
     "community"
    ],
    "source": "https://turtlepedia.fandom.com/wiki/Michelangelo_(1987_TV_series)"
+  },
+  {
+   "id": "toons:Donatello",
+   "pool": "toons",
+   "character": "Donatello",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)"
   },
   {
    "id": "toons:Donatello",

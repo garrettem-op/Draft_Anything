@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 318 |
 | Forms with at least one reviewed decision | 318 |
-| Reviewed form decisions | 2981 |
+| Reviewed form decisions | 3020 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -338,9 +338,9 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | starwars:Luke Skywalker → Grand Master Luke Skywalker | psychic, flight, stealth | red, kids, mortal |
 | starwars:Obi-Wan Kenobi → Force Spirit Obi-Wan | psychic | flight, tech, stealth, healing, red, kids, mortal |
 | starwars:Rey → Rey with Dyad Empowerment | psychic, healing, flight, electric | red, kids, mortal |
-| toons:Aang → Avatar State Aang | aquatic, ice | — |
-| toons:Bugs Bunny → Big Chungus (Bugs Bunny) | — | mortal, giants, flight |
-| toons:Elsa → Fifth Spirit Elsa | ice | — |
+| toons:Aang → Avatar State Aang | aquatic, ice, flight, fire, giants, kids | magic, psychic, electric, tech, stealth, teleport, healing, red, mortal |
+| toons:Bugs Bunny → Big Chungus (Bugs Bunny) | teleport | mortal, giants, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, red, kids |
+| toons:Elsa → Fifth Spirit Elsa | ice, magic | flight, psychic, aquatic, fire, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | toons:Jafar → Genie Jafar | flight, magic, fire, stealth, giants, red | psychic, aquatic, ice, electric, tech, teleport, healing, kids, mortal |
 | toons:Megatron → Galvatron (Megatron Reborn) | — | mortal, red |
 | toons:Mickey Mouse → Sorcerer's Apprentice Mickey | magic | — |

@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 318,
-    "abilityGranted": 2280,
-    "abilityMissing": 15192,
-    "traitGranted": 971,
+    "abilityGranted": 2298,
+    "abilityMissing": 15174,
+    "traitGranted": 982,
     "traitRejected": 167,
-    "traitUnreviewed": 4686,
+    "traitUnreviewed": 4675,
     "formTagsPending": 5088
   },
   "byPool": {
@@ -12762,6 +12762,7 @@
       "Bugs Bunny": {
         "abilities": {
           "granted": [
+            "stealth",
             "teleport"
           ],
           "notGranted": [
@@ -12773,7 +12774,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -12797,7 +12797,8 @@
       "Daffy Duck": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -12806,7 +12807,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -13139,7 +13139,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://looneytunes.fandom.com/wiki/Foghorn_Leghorn",
+            "reason": "He is a big talkative farmyard rooster who lives by pranks and has no powers."
           }
         }
       },
@@ -13278,7 +13280,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://looneytunes.fandom.com/wiki/Elmer_Fudd",
+            "reason": "He is an ordinary bald hunter with a shotgun who is outwitted by a rabbit."
           }
         }
       },
@@ -13395,19 +13399,20 @@
       },
       "Donald Duck": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
-            "flight",
+          "granted": [
             "magic",
-            "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "psychic",
+            "aquatic",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -13429,9 +13434,10 @@
       },
       "Goofy": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -13643,9 +13649,10 @@
       },
       "Baloo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -14662,12 +14669,12 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "fire",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "ice",
             "electric",
@@ -14998,7 +15005,8 @@
       "Buzz Lightyear": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech"
           ],
           "notGranted": [
             "magic",
@@ -15007,7 +15015,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -15103,7 +15110,8 @@
       "Elastigirl": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -15113,7 +15121,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -15917,7 +15924,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Homer_Simpson",
+            "reason": "He is an ordinary husband and father who works at a power plant and has no powers."
           }
         }
       },
@@ -16071,7 +16080,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Fred_Flintstone",
+            "reason": "He is an ordinary Stone Age family man who works a crane at the quarry."
           }
         }
       },
@@ -16105,7 +16116,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Barney_Rubble",
+            "reason": "He is an ordinary Stone Age husband, father and quarry worker with no powers."
           }
         }
       },
@@ -16244,7 +16257,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Fred_Jones_(Scooby-Doo)",
+            "reason": "He is a teenager in What's New, Scooby-Doo? and one of the meddling kids of Mystery Inc."
           },
           "mortal": {
             "decision": "yes",
@@ -16430,19 +16445,19 @@
       "Leonardo": {
         "abilities": {
           "granted": [
-            "stealth"
+            "aquatic",
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -16455,7 +16470,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://turtlepedia.fandom.com/wiki/Leonardo_(2012_TV_series)",
+            "reason": "He is a teenager, fifteen in the 2012 series and fourteen in Rise of the TMNT."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -16537,6 +16554,7 @@
       "Donatello": {
         "abilities": {
           "granted": [
+            "aquatic",
             "tech",
             "stealth"
           ],
@@ -16544,7 +16562,6 @@
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -16562,7 +16579,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://turtlepedia.fandom.com/wiki/Leonardo_(2012_TV_series)",
+            "reason": "He is one of the Teenage Mutant Ninja Turtles, all fifteen years old in the 2012 series."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -17050,7 +17069,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Johnny_Bravo",
+            "reason": "He is an ordinary man with big muscles who lives with his mother and has no powers."
           }
         }
       },
@@ -17408,7 +17429,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)",
+            "reason": "He is an ordinary working father in a town of dog families, with no powers."
           }
         }
       },
@@ -17446,7 +17469,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)",
+            "reason": "She is an ordinary child in a town of dog families, with no powers."
           }
         }
       },

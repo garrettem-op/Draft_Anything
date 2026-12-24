@@ -52,14 +52,14 @@
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails",
-   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
+   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook",
-   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
+   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
@@ -95,6 +95,17 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:toons:Bandit":{reason:"He is an ordinary working father in a town of dog families, with no powers.",url:"https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"},
+   "mortal:toons:Barney Rubble":{reason:"He is an ordinary Stone Age husband, father and quarry worker with no powers.",url:"https://en.wikipedia.org/wiki/Barney_Rubble"},
+   "mortal:toons:Bluey":{reason:"She is an ordinary child in a town of dog families, with no powers.",url:"https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"},
+   "kids:toons:Donatello":{reason:"He is one of the Teenage Mutant Ninja Turtles, all fifteen years old in the 2012 series.",url:"https://turtlepedia.fandom.com/wiki/Leonardo_(2012_TV_series)"},
+   "mortal:toons:Elmer Fudd":{reason:"He is an ordinary bald hunter with a shotgun who is outwitted by a rabbit.",url:"https://looneytunes.fandom.com/wiki/Elmer_Fudd"},
+   "mortal:toons:Foghorn Leghorn":{reason:"He is a big talkative farmyard rooster who lives by pranks and has no powers.",url:"https://looneytunes.fandom.com/wiki/Foghorn_Leghorn"},
+   "mortal:toons:Fred Flintstone":{reason:"He is an ordinary Stone Age family man who works a crane at the quarry.",url:"https://en.wikipedia.org/wiki/Fred_Flintstone"},
+   "kids:toons:Fred Jones":{reason:"He is a teenager in What's New, Scooby-Doo? and one of the meddling kids of Mystery Inc.",url:"https://en.wikipedia.org/wiki/Fred_Jones_(Scooby-Doo)"},
+   "mortal:toons:Homer Simpson":{reason:"He is an ordinary husband and father who works at a power plant and has no powers.",url:"https://en.wikipedia.org/wiki/Homer_Simpson"},
+   "mortal:toons:Johnny Bravo":{reason:"He is an ordinary man with big muscles who lives with his mother and has no powers.",url:"https://en.wikipedia.org/wiki/Johnny_Bravo"},
+   "kids:toons:Leonardo":{reason:"He is a teenager, fifteen in the 2012 series and fourteen in Rise of the TMNT.",url:"https://turtlepedia.fandom.com/wiki/Leonardo_(2012_TV_series)"},
    "mortal:games:Reinhardt":{reason:"Under the armor he is an ordinary human in his sixties with no powers of his own.",url:"https://en.wikipedia.org/wiki/Reinhardt_(Overwatch)"},
    "mortal:games:Solid Snake":{reason:"He is a cloned human whose skill comes from years of training, with no power beyond that.",url:"https://metalgear.fandom.com/wiki/Solid_Snake"},
    "kids:games:Sonic the Hedgehog":{reason:"He has been written as a fifteen-year-old since Sonic Adventure.",url:"https://sonic.fandom.com/wiki/Sonic_the_Hedgehog"},
