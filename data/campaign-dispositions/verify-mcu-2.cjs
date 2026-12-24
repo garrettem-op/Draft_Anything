@@ -1,5 +1,5 @@
 'use strict';
-/* Campaign tag dispositions: Marvel, 44 more characters and 20 forms (2026-12-24, hourly campaign check requested by GMAN 2026-12-23). */
+/* Campaign tag dispositions: Marvel, 43 more characters and 20 forms (2026-12-24, hourly campaign check requested by GMAN 2026-12-23). */
 const { d, open, S } = require('./_helpers.cjs');
 
 module.exports = { records: {

@@ -148,7 +148,7 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 15407 -> 14549 on 2026-12-24: hourly campaign check, DC, first 52 characters and their 18 forms.
  // 14549 -> 13714 on 2026-12-24: hourly campaign check, DC, 50 more characters and 18 forms.
  // 13714 -> 12894 on 2026-12-24: hourly campaign check, Marvel, first 43 characters and 21 forms.
- // 12894 -> 12077 on 2026-12-24: hourly campaign check, Marvel, 44 more characters and 20 forms.
+ // 12894 -> 12077 on 2026-12-24: hourly campaign check, Marvel, 43 more characters and 20 forms.
  assert.equal(load().summary.needsReview,12077);
 });
 

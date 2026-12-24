@@ -1820,7 +1820,7 @@ yes("mcu:Gambit", "Horseman Death", "healing", "As Horseman Death this still hol
 no("mcu:Gambit", "Horseman Death", "giants", "Horseman Death is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size.", "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)");
 no("mcu:Gambit", "Horseman Death", "red", "Horseman Death's signature look is black armor, white hair and dark skin; red is not the main color of the costume or body.", "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)");
 no("mcu:Gambit", "Horseman Death", "kids", "Horseman Death is an adult in Marvel comics and films, not a child, teenager or student hero.", "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)");
-// Hourly campaign check, Marvel, 44 more characters and 20 forms (2026-12-24).
+// Hourly campaign check, Marvel, 43 more characters and 20 forms (2026-12-24).
 no("mcu:Hulk", "Green Scar Hulk", "flight", "Green Scar Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style.", "https://en.wikipedia.org/wiki/Planet_Hulk");
 no("mcu:Hulk", "Green Scar Hulk", "magic", "Green Scar Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item.", "https://en.wikipedia.org/wiki/Planet_Hulk");
 no("mcu:Hulk", "Green Scar Hulk", "psychic", "Green Scar Hulk beats opponents with swords, axes and smashing fists; he does not read minds, control them or move objects by thought.", "https://en.wikipedia.org/wiki/Planet_Hulk");

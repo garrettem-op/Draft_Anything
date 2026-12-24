@@ -10666,7 +10666,7 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1 = {
     }
   ]
 };
-/* Hourly campaign check, Marvel, 44 more characters and 20 forms (2026-12-24): sourced grants the review found missing. */
+/* Hourly campaign check, Marvel, 43 more characters and 20 forms (2026-12-24): sourced grants the review found missing. */
 const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2 = {
   "mcu:Green Goblin": [
     {
