@@ -507,12 +507,12 @@ test('saved player appeals cannot override explicitly incorrect audited tags', (
   game.ctx.KnowledgeEngine = { has: (c, rule) =>
     (c.pool === 'mcu' && c.n === 'Vision' && rule === 'psychic') ||
     (c.pool === 'pokemon' && c.n === 'Snorlax' && rule === 'giants') ||
-    (c.pool === 'harrypotter' && c.n === 'Obscurus' && rule === 'magic') };
+    (c.pool === 'harrypotter' && c.n === 'Fawkes' && rule === 'fire') };
   try {
     assert.equal(accepts('mcu:Vision', 'psychic'), false, 'previous appeal cannot restore Vision psychic');
     assert.equal(accepts('pokemon:Snorlax', 'giants'), false, 'previous appeal cannot restore Snorlax giant');
     // A researched-but-unresolved power remains eligible for a future approved appeal.
-    assert.equal(accepts('harrypotter:Obscurus', 'magic'), true,
+    assert.equal(accepts('harrypotter:Fawkes', 'fire'), true,
       'non-disputed player approval remains usable');
   } finally { game.ctx.KnowledgeEngine = original; }
 });

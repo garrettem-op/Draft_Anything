@@ -31820,10 +31820,6 @@ const notes={
   ]
  },
  "harrypotter:Obscurus": {
-  "magic": [
-   "no",
-   "An Obscurus is raw dark magic without a caster: it uses no spells, wand or enchanted item. The owner has the final word on it."
-  ],
   "psychic": [
    "no",
    "Obscurus beats opponents with crushing, tearing force; it does not read minds, control them or move objects by thought."
