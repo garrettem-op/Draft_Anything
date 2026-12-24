@@ -45,6 +45,12 @@ add('dc','male','Batman|Superman|The Flash (Barry Allen)|The Flash (Wally West)|
 
 // The Outsider (2026-12-24): Alfred is a man in every story, this one included.
 add('dc','male','Alfred Pennyworth','Detective Comics #334-356 (1964-1966)');
+add('mcu','male','Ned Leeds','The Amazing Spider-Man #289 and Hobgoblin Lives: Ned Leeds is a man in every story');
+add('mcu','male','The Thing','Fear Itself (2011): Ben Grimm is a man in every story');
+add('mcu','male','Taserface','Guardians of the Galaxy (1990-1994): Taserface is a man in every story');
+add('mcu','male','Red Skull','AXIS (2014): Johann Schmidt is a man in every story');
+add('mcu','female','Echo','Avengers (vol. 8) #40-44: Maya Lopez is a woman in every story');
+add('dc','male','Commissioner James Gordon','Batman #41-50 (2015-2016): Jim Gordon is a man in every story');
 add('games','female','Princess Peach|Zelda|Samus Aran|Bayonetta|Cammy|Sakura Kasugano|Kitana',
  'Nintendo and PlatinumGames portrayals of the named female protagonist in the specified transformation');
 add('games','male','Sonic the Hedgehog|Shadow the Hedgehog|Mario|Link|Bowser|Luigi|Ganondorf|Tails|Knuckles|Ryu|Ken Masters|Akuma|Jax|Shang Tsung|Shao Kahn|Motaro|Jin Kazama|Liu Kang|Sephiroth|Dante|Arthas Menethil|Illidan Stormrage|Mega Man|Winston',

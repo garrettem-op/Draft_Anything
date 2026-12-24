@@ -1,0 +1,780 @@
+{
+ "batchId": "Claude manual-research batch mcu-20261224-one-story-forms",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-24",
+ "method": "Wikipedia, Marvel and DC fan wikis, publisher articles and comics press opened during research. The comics themselves were not read.",
+ "characters": [
+  {
+   "id": "mcu:Hawkeye|Goliath (Clint Barton)",
+   "continuity": "Marvel Comics",
+   "mobility": [],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "When a bowstring snaps at a vital moment, Clint Barton takes Hank Pym's growth formula and costume and fights as the giant Goliath until the end of the Kree-Skrull War.",
+   "offense": {
+    "domains": [
+     "melee"
+    ],
+    "techniques": [
+     "Giant-sized haymaker",
+     "Grabbing and crushing at giant size"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Added mass and durability at giant size"
+    ]
+   },
+   "weaknesses": [
+    "Depends on Hank Pym's growth formula"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers #63-98 (1969-1972)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "No bow or trick arrows in this identity"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Goliath_(Marvel_Comics)",
+     "supports": "Took the Pym size-changing gas and the Goliath identity from Avengers #63, kept it through the Kree-Skrull War, and briefly again in Operation: Galactic Storm."
+    },
+    {
+     "url": "https://www.cbr.com/weird-secrets-hawkeye-body/",
+     "supports": "Grows far beyond his normal size and gets stronger and more durable."
+    },
+    {
+     "url": "https://screenrant.com/hawkeye-complete-costume-history-outfit-clint-barton-comics/",
+     "supports": "The Goliath costume is drawn in blue, red or a mix of both."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)",
+     "supports": "As Goliath he beats and captures Egghead and the Swordsman."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Grows to giant size, stronger and more durable, with Hank Pym's formula.",
+     "citation": "Avengers #63, per CBR",
+     "depiction": "Avengers #63-98 (1969-1972)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Egghead",
+     "result": "win",
+     "citation": "Avengers #63-65, per Wikipedia: Hawkeye (Clint Barton)",
+     "note": "Beats and captures him in his first story as Goliath.",
+     "depiction": "Avengers #63-98 (1969-1972)",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "size-change",
+     "claim": "Grows to giant size.",
+     "source": 0
+    }
+   ],
+   "formDifferences": "Giant size, strength and toughness in place of the bow and the aim.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:Ned Leeds|Hobgoblin (Ned Leeds)",
+   "continuity": "Marvel Comics",
+   "mobility": [
+    "Goblin glider"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "Reporter Ned Leeds is brainwashed by Roderick Kingsley into serving as the Hobgoblin. He rides the glider and throws jack-o'-lantern bombs; later stories add the Goblin formula, which brings him back from death, and chaos magic learned from Baron Mordo.",
+   "offense": {
+    "domains": [
+     "tech",
+     "electric",
+     "magic"
+    ],
+    "techniques": [
+     "Jack-o'-lantern bomb run",
+     "Razor bats",
+     "Electric shock gloves"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Low-level healing factor from the Goblin formula"
+    ]
+   },
+   "weaknesses": [
+    "Brainwashed and mentally unstable"
+   ],
+   "depictions": [
+    {
+     "title": "The Amazing Spider-Man and Hobgoblin Lives (1987-1997)",
+     "kind": "source"
+    },
+    {
+     "title": "The Amazing Spider-Man (2021-2022)",
+     "kind": "comic"
+    }
+   ],
+   "limitations": [
+    "Had no superhuman powers before the Goblin formula"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ned_Leeds",
+     "supports": "Glider, jack-o'-lantern bombs, razor bats and shock gloves; Goblin formula strength and a low-level healing factor; death and return."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hobgoblin_(comics)",
+     "supports": "How the glider, bombs and gloves work; chaos magic from Baron Mordo; service under the Queen Goblin."
+    },
+    {
+     "url": "https://www.actionfigurebarbecue.com/2022/02/action-figure-review-hobgoblin-from.html?m=1",
+     "supports": "The costume is bright orange and blue."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Survives his own murder because of the Goblin formula in his body.",
+     "citation": "The Amazing Spider-Man (vol. 5), 2021, per Wikipedia",
+     "depiction": "The Amazing Spider-Man (2021-2022)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Foreigner",
+     "result": "loss",
+     "citation": "Spider-Man vs. Wolverine (1987), per Wikipedia",
+     "note": "Murdered in Berlin at Jason Macendale's request.",
+     "depiction": "The Amazing Spider-Man and Hobgoblin Lives (1987-1997)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "pilot",
+     "claim": "Rides the goblin glider.",
+     "source": 0
+    },
+    {
+     "tag": "electric-weapon",
+     "claim": "Gloves that shock.",
+     "source": 0
+    },
+    {
+     "tag": "self-regeneration",
+     "claim": "Low-level healing factor.",
+     "source": 0
+    }
+   ],
+   "formDifferences": "Glider, bombs, shock gloves and the Goblin formula in place of a computer and a Sling Ring.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:The Thing|Angrir, Breaker of Souls",
+   "continuity": "Marvel Comics",
+   "mobility": [],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "Ben Grimm picks up a hammer that fell on Yancy Street and is possessed by Angrir, Breaker of Souls, one of the Serpent's Worthy. He levels part of the street, defeats Red Hulk and fights Thor beside Nul before Thor strikes him down and Franklin Richards restores him.",
+   "offense": {
+    "domains": [
+     "melee",
+     "magic"
+    ],
+    "techniques": [
+     "Hammer of the Worthy",
+     "Ground-breaking hammer slam"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Rock body strengthened by Asgardian magic"
+    ]
+   },
+   "weaknesses": [
+    "Mjolnir went straight through him"
+   ],
+   "depictions": [
+    {
+     "title": "Fear Itself (2011)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "Under the control of the spirit in the hammer"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Angrir_(Earth-616)",
+     "supports": "The Thing's power augmented by Asgardian magic; rampaged in New York, fought Spider-Man and defeated Red Hulk."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/fear-itself/4045-56288/",
+     "supports": "The hammer slam that destroys a large part of the street; Thor kills Angrir and Franklin Richards restores Ben."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fear_Itself_(comics)",
+     "supports": "The Worthy and their hammers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroys a large part of Yancy Street with one hammer slam.",
+     "citation": "Fear Itself #3, per Comic Vine",
+     "depiction": "Fear Itself (2011)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Red Hulk",
+     "result": "win",
+     "citation": "Marvel Database: Angrir",
+     "note": "Defeats Red Hulk during the rampage in New York.",
+     "depiction": "Fear Itself (2011)",
+     "source": 0
+    },
+    {
+     "opponent": "Thor",
+     "result": "loss",
+     "citation": "Fear Itself #5, per Comic Vine",
+     "note": "Thor sends Mjolnir through him.",
+     "depiction": "Fear Itself (2011)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "magic-item",
+     "claim": "Empowered by a hammer of the Worthy.",
+     "source": 0
+    }
+   ],
+   "formDifferences": "An enchanted hammer and more strength, at the price of Ben Grimm's own will.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:The Punisher|Fist of the Beast",
+   "continuity": "Marvel Comics",
+   "mobility": [
+    "Flight",
+    "A last teleport with the Beast's remaining power"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "The Hand makes Frank Castle its High Slayer by bringing his wife back to life. The demon called the Beast gives him strength, fire, healing, flight and eyes that see sins. He kills Ares and holds off several Avengers before he loses the power.",
+   "offense": {
+    "domains": [
+     "magic",
+     "fire"
+    ],
+    "techniques": [
+     "Flames of the Beast",
+     "Fiery sword",
+     "God-killing bullets"
+    ],
+    "range": "both"
+   },
+   "defense": {
+    "mechanisms": [
+     "Healing blood that closes wounds almost at once"
+    ]
+   },
+   "weaknesses": [
+    "Doctor Strange can strip the Beast's influence"
+   ],
+   "depictions": [
+    {
+     "title": "Punisher (vol. 13) #1-12 (2022-2023)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "Power borrowed from the Beast"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+     "supports": "Healing after Ares beat him, the flames of the Beast against the Archpriestess, killing Ares, and the teleport."
+    },
+    {
+     "url": "https://screenrant.com/punisher-marvel-comic-upgrades-powers-superhuman/",
+     "supports": "The gifts of the Beast: eyes, fire, marrow and healing blood; flight; the all-black suit; katana and handgun."
+    },
+    {
+     "url": "https://www.cbr.com/the-punisher-hellish-weapon-sword-destroy-avengers/",
+     "supports": "The fiery sword and the fight with the Avengers in Punisher #11."
+    },
+    {
+     "url": "https://comicbook.com/comics/news/the-punisher-just-killed-a-god",
+     "supports": "He can fly, and he kills Ares."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Pulls a sword out of his own chest and the wound closes almost at once.",
+     "citation": "Screen Rant on Punisher (2022)",
+     "depiction": "Punisher (vol. 13) #1-12 (2022-2023)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ares",
+     "result": "win",
+     "citation": "Punisher (vol. 13) #7-9, per the Marvel Database",
+     "note": "Kills him with bullets made from an enchanted dagger, after losing to him in #6.",
+     "depiction": "Punisher (vol. 13) #1-12 (2022-2023)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "innate-magic",
+     "claim": "Powers from the Beast.",
+     "source": 0
+    },
+    {
+     "tag": "fire-control",
+     "claim": "The flames of the Beast.",
+     "source": 0
+    },
+    {
+     "tag": "self-regeneration",
+     "claim": "Healing blood.",
+     "source": 1
+    },
+    {
+     "tag": "magical-teleport",
+     "claim": "Teleports away with the last of the power.",
+     "source": 0
+    },
+    {
+     "tag": "natural-flight",
+     "claim": "He flies with the power of the Beast.",
+     "source": 3
+    }
+   ],
+   "formDifferences": "Demonic fire, flight, strength and healing in place of ordinary guns and body armor.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:The Punisher|War Machine Armor (Frank Castle)",
+   "continuity": "Marvel Comics",
+   "mobility": [
+    "Armor flight"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "After James Rhodes dies, Nick Fury Jr. sends Frank Castle to take the War Machine armor. He uses it to bring down General Petrov in Chernaya, keeps it against orders and fights Hydra and other heroes until a returned Rhodes talks him into handing it over.",
+   "offense": {
+    "domains": [
+     "tech"
+    ],
+    "techniques": [
+     "War Machine arsenal",
+     "Armored flight attack"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "War Machine armor"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary man without the suit"
+   ],
+   "depictions": [
+    {
+     "title": "The Punisher #218-228 (2017-2018)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "The suit is borrowed"
+   ],
+   "sources": [
+    {
+     "url": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+     "supports": "The armor from Nick Fury Jr., General Petrov, Hydra, Iron Man, and the surrender to James Rhodes, with issue numbers."
+    },
+    {
+     "url": "https://comicbook.com/marvel/news/the-punisher-war-machine",
+     "supports": "The white skull on the armor, and Castle flying off with it."
+    },
+    {
+     "url": "https://comic-watch.com/COMIC-BOOK-REVIEWS/PUNISHER-218",
+     "supports": "Suits up, blasts his way out of the base and flies off into the night."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Blasts his way out of an Air Force vault and flies off.",
+     "citation": "The Punisher #218, per Comic Watch",
+     "depiction": "The Punisher #218-228 (2017-2018)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "General Petrov",
+     "result": "win",
+     "citation": "The Punisher #218-222, per the Marvel Database",
+     "note": "Tracks him down in Chernaya and kills him.",
+     "depiction": "The Punisher #218-228 (2017-2018)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "powered-armor",
+     "claim": "Wears the War Machine armor.",
+     "source": 0
+    },
+    {
+     "tag": "powered-flight",
+     "claim": "Flies in it.",
+     "source": 2
+    }
+   ],
+   "formDifferences": "Flight, armor and heavy built-in weapons on top of the same soldier.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:Taserface|Overkill",
+   "continuity": "Marvel Comics Earth-691",
+   "mobility": [
+    "A teleporter built into the armor"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "Burned by Firelord and shamed before his people, Taserface is rebuilt by the Stark as the cyborg Overkill, with an armor that absorbs energy and an arm cannon with several settings. He fights the Guardians to a standstill and dies in his own explosion against Hollywood.",
+   "offense": {
+    "domains": [
+     "energy",
+     "fire"
+    ],
+    "techniques": [
+     "Multi-mode arm cannon",
+     "Solar-flare fire blasts",
+     "Repulsor gloves"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armor that absorbs and redirects energy"
+    ]
+   },
+   "weaknesses": [
+    "Physical strength such as Hollywood's"
+   ],
+   "depictions": [
+    {
+     "title": "Guardians of the Galaxy (1990-1994)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "The self-destruct can be used once"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Taserface",
+     "supports": "Converted into a cyborg named Overkill; absorbs and redirects energy; loses to Hollywood and dies in his own explosion."
+    },
+    {
+     "url": "https://www.marvunapp.com/Appendix7/overkill691gotg.htm",
+     "supports": "100-ton strength, repulsor gloves, the multi-mode arm cannon with solar-flare fire, the teleporter, 6'4\" height, and fights by issue."
+    },
+    {
+     "url": "https://www.writeups.org/overkill-taserface-guardian-galaxy-marvel-comics/",
+     "supports": "Energy absorption, flame and energy weapons, and the self-destruct system."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Attacks Firelord and then holds off the whole Guardians team.",
+     "citation": "Guardians of the Galaxy #12, per the Marvel Appendix",
+     "depiction": "Guardians of the Galaxy (1990-1994)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hollywood",
+     "result": "loss",
+     "citation": "Guardians of the Galaxy #48, per Wikipedia",
+     "note": "Beaten, then killed by his own self-destruct.",
+     "depiction": "Guardians of the Galaxy (1990-1994)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "cyborg",
+     "claim": "Rebuilt as a cyborg.",
+     "source": 0
+    },
+    {
+     "tag": "fire-weapon",
+     "claim": "Solar-flare fire blasts from the arm cannon.",
+     "source": 1
+    },
+    {
+     "tag": "self-teleport",
+     "claim": "The armor has a teleporter.",
+     "source": 1
+    }
+   ],
+   "formDifferences": "A cyborg body with energy-absorbing armor and an arm cannon in place of a Ravager's blaster.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:Red Skull|Red Onslaught",
+   "continuity": "Marvel Comics",
+   "mobility": [],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "After Magneto strikes him down, the Red Skull rises as the giant Red Onslaught, using the telepathy of Charles Xavier's stolen brain. He broadcasts hatred across the world and sends Stark Sentinels against the heroes until a spell knocks him out.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "World-wide wave of hatred",
+     "Stark Sentinels"
+    ],
+    "range": "both"
+   },
+   "defense": {
+    "mechanisms": [
+     "Giant armored body"
+    ]
+   },
+   "weaknesses": [
+    "Magic: the inversion spell ended the form"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers & X-Men: AXIS (2014)",
+     "kind": "source"
+    }
+   ],
+   "limitations": [
+    "Depends on Charles Xavier's brain"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/AXIS_(comics)",
+     "supports": "Reappears as a giant called Red Onslaught, broadcasts a telepathic wave of hatred, deploys Stark Sentinels, and is undone by the inversion spell."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Red_Skull",
+     "supports": "The clone Red Skull and Charles Xavier's brain."
+    },
+    {
+     "url": "https://marveltoynews.com/marvel-legends-red-onslaught-build-figure-review/",
+     "supports": "Deep red and glossy purple are his colors; plated armor and a segmented shell."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Broadcasts a telepathic wave of hatred across the world.",
+     "citation": "AXIS #1, per Wikipedia",
+     "depiction": "Avengers & X-Men: AXIS (2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Scarlet Witch and Doctor Doom",
+     "result": "loss",
+     "citation": "AXIS #3, per Wikipedia",
+     "note": "The inversion spell knocks him out.",
+     "depiction": "Avengers & X-Men: AXIS (2014)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "telepathy",
+     "claim": "Broadcasts hatred by telepathy.",
+     "source": 0
+    },
+    {
+     "tag": "giant-sized",
+     "claim": "Appears as a giant.",
+     "source": 0
+    },
+    {
+     "tag": "gadgets",
+     "claim": "Deploys Stark Sentinels.",
+     "source": 0
+    }
+   ],
+   "formDifferences": "Giant size and world-wide telepathy in place of Tesseract weapons and soldiers.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  },
+  {
+   "id": "mcu:Echo|Phoenix (Maya Lopez)",
+   "continuity": "Marvel Comics",
+   "mobility": [
+    "Flight"
+   ],
+   "unknowns": [
+    "The comics were read through summaries, so exact panel detail is open."
+   ],
+   "reviewNotes": "Built after the owner ruling of 2026-12-24: one-story powers come off the regular character and live in a Variant Surge form where one fits.",
+   "summary": "Beaten by Namor in the Phoenix Force's tournament and left to die at the bottom of the sea, Maya Lopez refuses to die, and the Phoenix makes her its host. She keeps the power through Phoenix Song: Echo until she uses it up defending the multiverse.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "fire"
+    ],
+    "techniques": [
+     "Cosmic Phoenix fire",
+     "Photographic reflexes"
+    ],
+    "range": "both"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability",
+     "The Phoenix brought her back from the dead"
+    ]
+   },
+   "weaknesses": [
+    "Struggles to control the fire"
+   ],
+   "depictions": [
+    {
+     "title": "Avengers (vol. 8) #40-66 and Avengers Assemble (2021-2023)",
+     "kind": "source"
+    },
+    {
+     "title": "Phoenix Song: Echo #1-5 (2021-2022)",
+     "kind": "comic"
+    }
+   ],
+   "limitations": [
+    "Lost the power in Avengers Assemble Omega #1"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Echo_(Marvel_Comics)",
+     "supports": "Phoenix host from Avengers #40-44; cosmic fire, superhuman strength, speed and durability, telepathy and flight."
+    },
+    {
+     "url": "https://www.gamesradar.com/marvel-echo-powers-explained",
+     "supports": "Superhuman strength, telepathy, flight and flames of cosmic energy from her hands."
+    },
+    {
+     "url": "https://mightyavengers.net/characters/echo/biography/page/0/2",
+     "supports": "Beats Namor and the Adversary, brings River back from death, and exhausts the Phoenix at the God Quarry."
+    },
+    {
+     "url": "https://mightyavengers.net/characters/echo/costume-gallery",
+     "supports": "Wrappings with a touch of Phoenix gold and a golden band at the neck."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Maya_Lopez_(Earth-616)",
+     "supports": "The Phoenix resurrected her and chose her as its host."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brings River back from death with the power of the Phoenix.",
+     "citation": "Phoenix Song: Echo, per mightyavengers.net",
+     "depiction": "Phoenix Song: Echo #1-5 (2021-2022)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Namor",
+     "result": "win",
+     "citation": "Avengers (vol. 8) #44, per mightyavengers.net",
+     "note": "Pummels him so hard that every drop of water evaporates from his body, after losing to him in #42.",
+     "depiction": "Avengers (vol. 8) #40-66 and Avengers Assemble (2021-2023)",
+     "source": 2
+    },
+    {
+     "opponent": "The Adversary",
+     "result": "win",
+     "citation": "Phoenix Song: Echo #5, per mightyavengers.net",
+     "note": "Defeats him with the Phoenix.",
+     "depiction": "Phoenix Song: Echo #1-5 (2021-2022)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire-control",
+     "claim": "Flames of cosmic energy from her hands.",
+     "source": 1
+    },
+    {
+     "tag": "natural-flight",
+     "claim": "The Phoenix Force lets her fly.",
+     "source": 1
+    },
+    {
+     "tag": "telepathy",
+     "claim": "Telepathy from the Phoenix.",
+     "source": 1
+    },
+    {
+     "tag": "heals-others",
+     "claim": "Brings River back from death.",
+     "source": 2
+    }
+   ],
+   "formDifferences": "Cosmic fire, flight and telepathy on top of her photographic reflexes.",
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24"
+  }
+ ]
+}

@@ -11,8 +11,9 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
  assert.equal(r.summary.base,1456);
- assert.equal(r.summary.forms,318); // 317 -> 318 on 2026-12-24: The Outsider (Alfred Pennyworth)
- assert.equal(r.summary.cells,(1456+318)*16);
+ assert.equal(r.summary.forms,327); // 318 -> 327 on 2026-12-24: Goliath (Clint Barton), Hobgoblin (Ned Leeds), Angrir, Breaker of Souls, Fist of the Beast, War Machine Armor (Frank Castle), Overkill, Red Onslaught, Phoenix (Maya Lopez), Batman (Superheavy)
+ // 317 -> 318 on 2026-12-24: The Outsider (Alfred Pennyworth)
+ assert.equal(r.summary.cells,(1456+327)*16);
  assert.equal(Object.keys(r.pools).length,13);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))

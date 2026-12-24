@@ -11567,6 +11567,56 @@ const notes={
    "Commissioner James Gordon is an adult in DC Comics, not a child, teenager or student hero."
   ]
  },
+ "dc:Commissioner James Gordon|Batman (Superheavy)": {
+  "flight": [
+   "no",
+   "Writer Scott Snyder says that the suit cannot fly; it can only slow its own fall."
+  ],
+  "magic": [
+   "no",
+   "The suit is a product of Powers Corporation engineering, with no spell or enchanted item in it."
+  ],
+  "psychic": [
+   "no",
+   "He solves the case as a detective and fights with machines, and he has no mental powers."
+  ],
+  "aquatic": [
+   "no",
+   "He patrols the streets of Gotham City in a robot suit that is made for land, not water."
+  ],
+  "fire": [
+   "no",
+   "The suit fires rockets, gas, smoke and a pulse; none of its weapons is a flame weapon."
+  ],
+  "ice": [
+   "no",
+   "Rockets, an electromagnetic pulse and batarangs are his weapons, and none of them freezes a target."
+  ],
+  "teleport": [
+   "no",
+   "He gets to a crime scene by ordinary means and on foot; the suit does not jump through space."
+  ],
+  "healing": [
+   "no",
+   "The suit carries a defibrillator, but it closes no wounds, and Mr. Bloom leaves him close to death."
+  ],
+  "giants": [
+   "no",
+   "The robot suit stands a little over a tall man's height, below the eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Jim Gordon is a man in every story, and he stays one inside the Batman suit."
+  ],
+  "red": [
+   "no",
+   "The robotic suit is matte black with a yellow bat; red shows only in the small police lights on its back."
+  ],
+  "kids": [
+   "no",
+   "He is a veteran police officer when he puts on the suit, not a child or teenager."
+  ]
+ },
  "dc:Cyborg": {
   "magic": [
    "no",
@@ -32771,6 +32821,52 @@ const notes={
    "Echo is a gifted fighter with ancestral power, with perfect imitation of movements and ancestral strength beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "mcu:Echo|Phoenix (Maya Lopez)": {
+  "magic": [
+   "no",
+   "Her power in this form is the cosmic Phoenix Force, not a spell or an enchanted object."
+  ],
+  "aquatic": [
+   "no",
+   "Namor beats her under the sea and leaves her to die there; water is his element and not hers."
+  ],
+  "ice": [
+   "no",
+   "Everything the Phoenix gives her burns; none of her attacks freezes a target."
+  ],
+  "electric": [
+   "no",
+   "She fights with cosmic fire and her fists and neither throws lightning nor carries a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Forge tries to cage her with a machine, but her own power is the Phoenix and not technology."
+  ],
+  "stealth": [
+   "no",
+   "She burns as the Phoenix in full view of the world; her undercover work belongs to her time as Ronin."
+  ],
+  "teleport": [
+   "no",
+   "She reaches the past only together with River, whose gift opens the way; she does not blink across space herself."
+  ],
+  "giants": [
+   "no",
+   "She keeps the height of an ordinary woman while the Phoenix fire grows around her."
+  ],
+  "red": [
+   "no",
+   "Her Phoenix costume adds golden wrappings and a golden neck band to her look; red is not a main color of it."
+  ],
+  "kids": [
+   "no",
+   "She is an adult hero and Avenger when the Phoenix chooses her, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "As host of the Phoenix Force she commands cosmic fire and flies, far beyond an ordinary human."
+  ]
+ },
  "mcu:Ego": {
   "magic": [
    "no",
@@ -34347,6 +34443,64 @@ const notes={
   "mortal": [
    "no",
    "Bonded to a Spirit of Vengeance Hawkeye has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Hawkeye|Goliath (Clint Barton)": {
+  "flight": [
+   "no",
+   "Goliath wades into battle on foot at giant size; the Sky-Cycle belongs to his later years as Hawkeye."
+  ],
+  "magic": [
+   "no",
+   "His size comes from Hank Pym's scientific growth formula, not from a spell or an enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Goliath wins with sheer size and strength; he neither enters minds nor moves objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on land and in cities at giant size and has no gift for breathing or commanding water."
+  ],
+  "fire": [
+   "no",
+   "His attacks are giant fists and feet; none of them is flame and he does not command heat."
+  ],
+  "ice": [
+   "no",
+   "Growing in size is his only power, and nothing he does as Goliath freezes an opponent."
+  ],
+  "electric": [
+   "no",
+   "He gives up his trick arrows for raw strength, so no shock weapon or lightning is part of this form."
+  ],
+  "tech": [
+   "no",
+   "He abandons the bow and trick arrows and relies on a growth formula that Hank Pym made."
+  ],
+  "stealth": [
+   "no",
+   "He towers over the battlefield and attacks in plain sight, the opposite of sneaking or hiding."
+  ],
+  "teleport": [
+   "no",
+   "He crosses the field in giant strides; he does not blink between places or open portals."
+  ],
+  "healing": [
+   "no",
+   "Giant size makes him tougher, but wounds close at the normal pace and he heals nobody else."
+  ],
+  "women": [
+   "no",
+   "Clint Barton is a man in every story, and he stays the same man while he is Goliath."
+  ],
+  "kids": [
+   "no",
+   "He is a grown Avenger when he takes the growth formula, neither a child nor a teenager."
+  ],
+  "mortal": [
+   "no",
+   "The growth formula gives him giant size and superhuman strength, so this form is beyond an ordinary human."
   ]
  },
  "mcu:Heimdall": {
@@ -38267,6 +38421,52 @@ const notes={
    "Ned Leeds's signature look is everyday clothes; red is not the main color of the costume or body."
   ]
  },
+ "mcu:Ned Leeds|Hobgoblin (Ned Leeds)": {
+  "psychic": [
+   "no",
+   "He is the victim of mind control by Roderick Kingsley and the Queen Goblin and never controls minds himself."
+  ],
+  "aquatic": [
+   "no",
+   "He fights from a glider above New York rooftops and has no power in or over water."
+  ],
+  "fire": [
+   "no",
+   "His jack-o'-lantern bombs explode, but his fighting style rests on blasts, blades and shocks rather than flame."
+  ],
+  "ice": [
+   "no",
+   "His bombs, razor bats and gloves cut, blast and shock; none of them freezes a target."
+  ],
+  "stealth": [
+   "no",
+   "He swoops in on a loud glider and throws bombs in the open, so sneaking is not how he fights."
+  ],
+  "teleport": [
+   "no",
+   "He gets around on the glider; the Sling Ring portals belong to the Ned Leeds of the films."
+  ],
+  "giants": [
+   "no",
+   "He keeps the height of an ordinary man, far below the eight-foot line, and does not grow."
+  ],
+  "women": [
+   "no",
+   "Ned Leeds is a man in every story, and he stays one behind the Hobgoblin mask."
+  ],
+  "red": [
+   "no",
+   "The Hobgoblin costume is bright orange and blue with a purple satchel; red is not one of its main colors."
+  ],
+  "kids": [
+   "no",
+   "The Ned Leeds who becomes the Hobgoblin is an adult Daily Bugle reporter, not the student of the films."
+  ],
+  "mortal": [
+   "no",
+   "The Goblin formula gives him superhuman strength, speed and healing, beyond an ordinary human."
+  ]
+ },
  "mcu:Nezarr the Calculator": {
   "flight": [
    "unresolved",
@@ -39207,6 +39407,56 @@ const notes={
   "mortal": [
    "no",
    "Red Skull took an early super-soldier serum, which made him stronger than any normal man."
+  ]
+ },
+ "mcu:Red Skull|Red Onslaught": {
+  "flight": [
+   "no",
+   "He looms over the battlefield at giant size and lets his Sentinels and his mind reach out for him."
+  ],
+  "magic": [
+   "no",
+   "His power comes from Charles Xavier's brain; magic is what the heroes use to end the form."
+  ],
+  "aquatic": [
+   "no",
+   "He fights the heroes on land as a giant and has no power in or over water."
+  ],
+  "fire": [
+   "no",
+   "He attacks with telepathy, giant strength and Sentinels, and flame plays no part in it."
+  ],
+  "ice": [
+   "no",
+   "Hatred, size and Sentinels are his weapons, and none of them freezes a target."
+  ],
+  "electric": [
+   "no",
+   "His power is mental and physical; he neither throws lightning nor carries a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself to the whole world as a giant, so hiding is no part of this form."
+  ],
+  "teleport": [
+   "no",
+   "He stands his ground as a giant and reaches the world by telepathy, not by jumping through space."
+  ],
+  "healing": [
+   "no",
+   "The change replaces his fallen body with a giant one; he shows no gift for closing wounds in this form."
+  ],
+  "women": [
+   "no",
+   "Johann Schmidt is a man in every story, and Red Onslaught is what he turns himself into."
+  ],
+  "kids": [
+   "no",
+   "He is an old enemy from the Second World War, not a child or a teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is a giant with the telepathy of Charles Xavier, far beyond an ordinary human."
   ]
  },
  "mcu:Rocket": {
@@ -40715,6 +40965,60 @@ const notes={
    "Taserface is an alien raider, and in the comics a cyborg, so he is not an ordinary human."
   ]
  },
+ "mcu:Taserface|Overkill": {
+  "flight": [
+   "no",
+   "He reaches his fights by spacecraft and teleporter and stands on the ground to shoot."
+  ],
+  "magic": [
+   "no",
+   "His power is Stark technology copied from Tony Stark's inventions, not a spell or enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "He fights with an arm cannon and brute strength; a brain blast from Astro is what knocks him out."
+  ],
+  "aquatic": [
+   "no",
+   "His battles take place on alien worlds and in a mine, and his armor has no water powers."
+  ],
+  "ice": [
+   "no",
+   "He is the one trapped in ice by Martinex; his own weapons burn and blast and do not freeze."
+  ],
+  "electric": [
+   "no",
+   "In this form the arm cannon fires solar fire, plasma and repulsor rays rather than electric shocks."
+  ],
+  "stealth": [
+   "no",
+   "He challenges Firelord and the Guardians openly, wanting them to know who beats them."
+  ],
+  "healing": [
+   "no",
+   "He survives through armor and machine parts; damage has to be rebuilt by the Stark, not healed by him."
+  ],
+  "giants": [
+   "no",
+   "He is listed at 6 feet 4 inches, well below the eight-foot line, and does not change size."
+  ],
+  "women": [
+   "no",
+   "Taserface is a man in every story, and the cyborg Overkill is the same warrior rebuilt."
+  ],
+  "red": [
+   "no",
+   "He is a purple-skinned Stark; red appears in his eyes and is not the main color of his body or armor."
+  ],
+  "kids": [
+   "no",
+   "He is a grown warrior of the Stark who is rebuilt as a cyborg, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "He is an alien rebuilt as a cyborg who can lift about a hundred tons, so No Powers does not apply."
+  ]
+ },
  "mcu:Taskmaster": {
   "flight": [
    "no",
@@ -41167,6 +41471,106 @@ const notes={
    "A Spirit of Vengeance host with the Power Cosmic who has rebuilt himself from his skull and returned from death is the opposite of an ordinary human."
   ]
  },
+ "mcu:The Punisher|Fist of the Beast": {
+  "psychic": [
+   "no",
+   "The Eyes of the Beast show him people's sins as visions; he does not read thoughts, control minds or move objects."
+  ],
+  "aquatic": [
+   "no",
+   "His missions for the Hand take place on land and in the air, and none of the gifts concerns water."
+  ],
+  "ice": [
+   "no",
+   "The gifts of the Beast are eyes, fire, marrow and healing blood; none of them freezes anything."
+  ],
+  "electric": [
+   "no",
+   "The red energy from his eyes and hands is demonic fire, not lightning, and he carries no shock weapon."
+  ],
+  "tech": [
+   "no",
+   "He fights with katana, throwing stars, a handgun and demonic power; no armor suit or gadget defines this form."
+  ],
+  "stealth": [
+   "no",
+   "He leads the Hand's open slaughter of armies and gods and meets the Avengers face to face."
+  ],
+  "giants": [
+   "no",
+   "He keeps the height of an ordinary tall man, far below the eight-foot line, and does not grow."
+  ],
+  "women": [
+   "no",
+   "Frank Castle is a man in every story, and the Beast's gifts do not change that."
+  ],
+  "red": [
+   "no",
+   "He wears an all-black suit with a horned skull in place of the red that the Hand usually wears."
+  ],
+  "kids": [
+   "no",
+   "He is a middle-aged veteran and father when the Hand recruits him, not a child or teenager."
+  ],
+  "mortal": [
+   "no",
+   "The Beast gives him demonic fire, flight and healing, so this form is far beyond an ordinary human."
+  ]
+ },
+ "mcu:The Punisher|War Machine Armor (Frank Castle)": {
+  "magic": [
+   "no",
+   "Everything the suit does is engineering from the War Machine program; no spell or enchanted item is involved."
+  ],
+  "psychic": [
+   "no",
+   "He fights with the armor's guns and rockets, and neither he nor the suit reads or controls minds."
+  ],
+  "aquatic": [
+   "no",
+   "He uses the suit over land and in the air; it gives him no life in water and no control of it."
+  ],
+  "fire": [
+   "no",
+   "The armor fires bullets, rockets and energy; flame is not the way he attacks in it."
+  ],
+  "ice": [
+   "no",
+   "Guns, rockets and armored fists are his weapons here, and none of them freezes a target."
+  ],
+  "electric": [
+   "no",
+   "The suit is built around guns and rockets, not lightning or shock attacks."
+  ],
+  "stealth": [
+   "no",
+   "In the armor he attacks armies head-on with heavy weapons, and every hero in reach comes looking for him."
+  ],
+  "teleport": [
+   "no",
+   "He flies to his targets in the armor; the suit does not jump between places or open portals."
+  ],
+  "healing": [
+   "no",
+   "The armor protects him from harm, but his wounds heal like any other man's and he heals nobody else."
+  ],
+  "giants": [
+   "no",
+   "The suit fits a grown man and stands well below the eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Frank Castle is a man in every story, and putting on armor does not change that."
+  ],
+  "red": [
+   "no",
+   "The suit is War Machine's gunmetal armor with a white skull painted on it; red is not a main color."
+  ],
+  "kids": [
+   "no",
+   "He is an adult war veteran inside the armor, neither a child nor a teenager."
+  ]
+ },
  "mcu:The Thing": {
   "magic": [
    "no",
@@ -41219,6 +41623,68 @@ const notes={
   "mortal": [
    "no",
    "The Thing is a man turned into living rock by cosmic rays, with flight, tech, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:The Thing|Angrir, Breaker of Souls": {
+  "flight": [
+   "no",
+   "Angrir rampages through Manhattan on foot; Ben Grimm's work as a pilot plays no part in this form."
+  ],
+  "psychic": [
+   "no",
+   "The spirit controls Ben Grimm himself; he fights others with a hammer and fists, not with his mind."
+  ],
+  "aquatic": [
+   "no",
+   "His rampage takes place on the streets of New York, and neither the rock body nor the hammer commands water."
+  ],
+  "fire": [
+   "no",
+   "The glow in his cracks is a sign of the hammer's magic; he strikes with the hammer and throws no flame."
+  ],
+  "ice": [
+   "no",
+   "He smashes things with a hammer and rocky fists, and nothing he does freezes a target."
+  ],
+  "electric": [
+   "no",
+   "Lightning in this fight belongs to Thor; Angrir only strikes with his hammer and his fists."
+  ],
+  "tech": [
+   "no",
+   "His power comes from an enchanted Asgardian hammer; Reed Richards's machines and suits play no part in it."
+  ],
+  "stealth": [
+   "no",
+   "He breaks up a whole street in the open, so sneaking and hiding are not his way."
+  ],
+  "teleport": [
+   "no",
+   "It is Thor who gets teleported into Manhattan for their fight; Angrir walks to his targets."
+  ],
+  "healing": [
+   "no",
+   "He lies dying after Mjolnir goes through him, and it takes Franklin Richards's power to restore him."
+  ],
+  "giants": [
+   "no",
+   "He keeps Ben Grimm's build of about six feet, broad and heavy but far below the eight-foot line."
+  ],
+  "women": [
+   "no",
+   "Ben Grimm is a man in every story, and the hammer's spirit takes over the same male body."
+  ],
+  "red": [
+   "no",
+   "His body stays orange rock with a fiery yellow glow in the cracks, under dark metal armor, and not red."
+  ],
+  "kids": [
+   "no",
+   "Ben Grimm is an adult and Angrir is an ancient spirit, so no child or teenager is involved."
+  ],
+  "mortal": [
+   "no",
+   "He is a rock-skinned man possessed by an Asgardian hammer, far beyond an ordinary human."
   ]
  },
  "mcu:The Wasp": {
