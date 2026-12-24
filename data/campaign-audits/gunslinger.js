@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","Vegeta fights with ki blasts and Saiyan martial arts and never fires a gun or blaster in combat."],
  "anime:Vegeta|Ultra Ego": ["no","Vegeta fights with ki blasts and Saiyan martial arts and never fires a gun or blaster in combat."],
  "dc:Alfred Pennyworth": ["yes","Pennyworth (2019): ex-SAS soldier Alfred fights the Raven Society with pistols and rifles.","https://en.wikipedia.org/wiki/Alfred_Pennyworth"],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: fights with telekinesis and hired gangs, not a handheld firearm or blaster, in this form."],
  "dc:Amanda Waller": ["yes","Suicide Squad (2016): Waller shoots her own agents with a pistol to keep the operation secret.","https://en.wikipedia.org/wiki/Amanda_Waller"],
  "dc:Anti-Monitor": ["no","Anti-Monitor does not fire a handheld firearm or blaster in combat."],
  "dc:Aquaman": ["no","Aquaman does not fire a handheld firearm or blaster in combat."],

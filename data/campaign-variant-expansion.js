@@ -976,6 +976,21 @@
       "continuity": "DC film continuity"
     }
   ],
+  "dc:Alfred Pennyworth": [
+    {
+      "name": "The Outsider",
+      "changes": {
+        "str": 8,
+        "end": 12,
+        "tch": 15,
+        "acc": 10,
+        "iq": 3
+      },
+      "origin": "Detective Comics #334 (1964) and #356 (1966) · revived by Brandon Crawford's machine",
+      "continuity": "DC pre-Crisis comics",
+      "source": "https://en.wikipedia.org/wiki/Outsider_(comics)"
+    }
+  ],
   "dc:The Flash (Barry Allen)": [
     {
       "name": "Black Racer Barry Allen",

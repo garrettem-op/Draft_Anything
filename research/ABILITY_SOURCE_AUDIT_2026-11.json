@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "62768a282c10fcafc2cf0a75d045d89cc754f22f298ca1dff1a755869ed3810a",
- "grants": 2193,
+ "indexDigest": "0223e01258f7816174f4fe7e50ff20f936d87e1ac088580211b20f60f75a8205",
+ "grants": 2192,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
   "credible": 1344,
-  "needs-review": 545,
+  "needs-review": 544,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1459,
+  "automated": 1458,
   "none": 255
  },
  "byPool": {
@@ -78,7 +78,7 @@
    "owner-ruling": 7,
    "corroborated": 0,
    "credible": 88,
-   "needs-review": 199,
+   "needs-review": 198,
    "investigate": 0,
    "unsourced": 0
   },
@@ -144,7 +144,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 121,
-   "needs-review": 50,
+   "needs-review": 49,
    "investigate": 0,
    "unsourced": 21
   },
@@ -225,13 +225,13 @@
   "owner-ruling": 31,
   "corroborated": 1,
   "credible": 1057,
-  "needs-review": 525,
+  "needs-review": 524,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 652,
+  "community\ten.wikipedia.org": 651,
   "community\t*.fandom.com": 822,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
@@ -23460,20 +23460,6 @@
     "community"
    ],
    "source": "https://dcuguide.com/Detective_Comics_1049"
-  },
-  {
-   "id": "dc:Alfred Pennyworth",
-   "pool": "dc",
-   "character": "Alfred Pennyworth",
-   "tag": "psychic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth"
   },
   {
    "id": "dc:Alfred Pennyworth",

@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","He fought Majin Buu with a halo while dead, but he was restored to life as a living person, which the standard excludes."],
  "anime:Vegeta|Ultra Ego": ["no","He fought Majin Buu with a halo while dead, but he was restored to life as a living person, which the standard excludes."],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth is not undead, a ghost or a spirit of the dead."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: only seemed to be killed; the machine healed him, so he is a living man, not undead, a ghost or a spirit of the dead."],
  "dc:Amanda Waller": ["no","Amanda Waller is not undead, a ghost or a spirit of the dead."],
  "dc:Anti-Monitor": ["no","Anti-Monitor is not undead, a ghost or a spirit of the dead."],
  "dc:Aquaman": ["no","Aquaman is not undead, a ghost or a spirit of the dead."],

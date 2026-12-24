@@ -43,6 +43,8 @@ add('dc','female','Wonder Woman|Raven|Supergirl (Kara Zor-El)',
 add('dc','male','Batman|Superman|The Flash (Barry Allen)|The Flash (Wally West)|Green Lantern (Hal Jordan)|Green Lantern (John Stewart)|Aquaman|Martian Manhunter|Shazam|Beast Boy|Joker|Lex Luthor|Darkseid|Sinestro|Swamp Thing|Blue Beetle (Jaime Reyes)|Deathstroke',
  'DC Comics source identity persists in the specific powered-up or equipment form');
 
+// The Outsider (2026-12-24): Alfred is a man in every story, this one included.
+add('dc','male','Alfred Pennyworth','Detective Comics #334-356 (1964-1966)');
 add('games','female','Princess Peach|Zelda|Samus Aran|Bayonetta|Cammy|Sakura Kasugano|Kitana',
  'Nintendo and PlatinumGames portrayals of the named female protagonist in the specified transformation');
 add('games','male','Sonic the Hedgehog|Shadow the Hedgehog|Mario|Link|Bowser|Luigi|Ganondorf|Tails|Knuckles|Ryu|Ken Masters|Akuma|Jax|Shang Tsung|Shao Kahn|Motaro|Jin Kazama|Liu Kang|Sephiroth|Dante|Arthas Menethil|Illidan Stormrage|Mega Man|Winston',

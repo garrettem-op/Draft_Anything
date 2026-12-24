@@ -12,7 +12,7 @@ module.exports = { records: {
     tags: {
       flight: d("no", "Alfred Pennyworth gets around on foot and by car; he does not fly, glide or pilot aircraft as part of his fighting style.", ["w"]),
       magic: d("no", "Alfred Pennyworth's abilities come from military training, medicine and stagecraft, not from spells, sorcery or an enchanted item.", ["w"]),
-      psychic: d("yes", "Revived by Brandon Crawford as the Outsider, he gained superhuman powers including telekinesis and turned them on Batman and Robin.", ["w"]),
+      psychic: d("no", "The butler Alfred has no mental powers; the telekinesis of the 1960s Outsider story belongs to his Variant Surge form The Outsider (owner ruling 2026-12-24).", ["w"]),
       aquatic: d("no", "Alfred Pennyworth fights on land with a shotgun, hand-to-hand training and a talent for disguise; he is not a water fighter and does not breathe or control water.", ["w"]),
       fire: d("no", "Alfred Pennyworth's attacks are a shotgun, hand-to-hand training and a talent for disguise; none of them is flame, and he does not command fire.", ["w"]),
       ice: d("no", "Alfred Pennyworth's attacks are a shotgun, hand-to-hand training and a talent for disguise; none of them freezes a target, and he does not command cold.", ["w"]),

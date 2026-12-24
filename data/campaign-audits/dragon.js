@@ -125,6 +125,7 @@
  "actionmovies:Xerxes": ["no", "Xerxes (Persian ruler commanding an immense invasion) is not a dragon and never becomes one."],
  "actionmovies:Yu Shu Lien": ["no", "Yu Shu Lien (Accomplished warrior protecting the Green Destiny sword) is not a dragon and never becomes one."],
  "dc:Alfred Pennyworth": ["no", "Alfred Pennyworth (Wayne family butler, field medic and steadfast heart of the Batcave) is not a dragon and never becomes one."],
+ "dc:Alfred Pennyworth|The Outsider": ["no", "The Outsider, a form of Alfred Pennyworth: neither a dragon nor a dragon transformation."],
  "dc:Amanda Waller": ["no", "Amanda Waller (Ruthless government operator who runs Task Force X, the Suicide Squad) is not a dragon and never becomes one."],
  "dc:Anti-Monitor": ["no", "Anti-Monitor (Universe-devouring antimatter being behind the Crisis on Infinite Earths) is not a dragon and never becomes one."],
  "dc:Aquaman": ["no", "Aquaman (King of Atlantis who commands sea life with telepathy and rules the deep) is not a dragon and never becomes one."],

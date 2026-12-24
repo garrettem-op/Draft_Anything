@@ -1365,6 +1365,7 @@
     "dc:Wonder Woman|Witching Hour Wonder Woman": ["red", "Keeps the base main color: red bustier with gold eagle, blue skirt"],
     "dc:Wonder Woman|Flashpoint Wonder Woman": ["red", "Keeps the base main color: red bustier with gold eagle, blue skirt"],
     "dc:Wonder Woman|Golden Eagle Armor Wonder Woman": ["yellow", "Gold eagle armor"],
+    "dc:Alfred Pennyworth|The Outsider": ["white", "Chalk-white skin (Detective Comics #356)"],
     "dc:The Flash (Barry Allen)|Black Racer Barry Allen": ["black", "Black Black Racer costume (comics)"],
     "dc:The Flash (Barry Allen)|Future Flash (Barry Allen)": ["red", "Keeps the base main color: red speedster suit with lightning emblem"],
     "dc:The Flash (Wally West)|Mobius Chair Wally West": ["red", "Keeps the base main color: red speedster suit with lightning emblem"],
