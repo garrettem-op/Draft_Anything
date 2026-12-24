@@ -149,3 +149,26 @@ test('setup screens of Championship, Dealt Hand and Head-to-Head show the panel'
   assert.equal((html.match(/data-act="tier-toggle" data-scope="c"/g) || []).length, 4);
   assert.equal((html.match(/data-act="tier-toggle" data-scope="h"/g) || []).length, 4);
 });
+
+test('The Underdogs bars Super and God-tier characters whatever their average (owner ruling 2026-12-24)', () => {
+  const r = JSON.parse(run(`JSON.stringify((() => {
+    const all = getCands('mashup'), avg = c => c.a.reduce((x, y) => x + y, 0) / c.a.length;
+    const low = all.filter(c => avg(c) <= 73), strong = low.filter(c => ['super', 'god'].includes(DA_TIER_FILTER.tierOf(c)));
+    const hulk = ocCand('mcu', 'Hulk'), result = campaignEligibilityResult(hulk, 'underdog');
+    const named = ['The Thing', 'Abomination', 'Juggernaut', 'Professor X'].map(n => campaignAllowed(ocCand('mcu', n), 'underdog'));
+    return { hulkAverage: avg(hulk), source: result.source, reason: result.reason, named, strong: strong.length,
+      strongAllowed: strong.filter(c => campaignAllowed(c, 'underdog')).length,
+      othersBlocked: low.filter(c => !strong.includes(c) && !campaignAllowed(c, 'underdog')).length,
+      cpu: campaignAllowed(hulk, 'underdog', null, 'cpu'),
+      sports: Object.keys(SPORTS).filter(s => !campaignEligibleStageIds(s).some(i => [...CAMPAIGN_STAGES, ...CAMPAIGN_EXTRA][i]?.rule === 'underdog')) };
+  })())`));
+  assert.ok(r.hulkAverage <= 73, 'Hulk passes the average alone, so the tier check is what stops him');
+  assert.equal(r.source, 'power-tier');
+  assert.match(r.reason, /Super/);
+  assert.deepEqual(r.named, [false, false, false, false]);
+  assert.ok(r.strong > 0);
+  assert.equal(r.strongAllowed, 0);
+  assert.equal(r.othersBlocked, 0, 'Powered and No-powers characters keep the 73 average rule only');
+  assert.equal(r.cpu, false);
+  assert.deepEqual(r.sports, [], 'the challenge is still offered in every sport');
+});

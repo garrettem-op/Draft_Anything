@@ -7,7 +7,7 @@ const CAMPAIGN_STAGES = [
   {name:'No Powers Allowed',rule:'mortal',criteria:{trait:'mortal'},blurb:'No supernatural powers or superhuman bodies. Human athleticism and skill still count.',rival:'The Mortals'},
   {name:'Big Brain Energy',rule:'brain',criteria:{stats:[{attribute:'iq',op:'gte',value:87}],commanderSpecialty:true},blurb:'Every pick must have Game IQ 87 or higher.',rival:'The Masterminds'},
   {name:'Heavy Hitters',rule:'strong',criteria:{stats:[{attribute:'str',op:'gte',value:87}],commanderSpecialty:true},blurb:'Only characters with Strength 87 or higher.',rival:'The Juggernauts'},
-  {name:'The Underdogs',rule:'underdog',criteria:{stats:[{attribute:'average',op:'lte',value:73}]},blurb:'Everyone must average 73 or lower. Battle Royale starters must also have an effective role fit of 100 or lower before surging.',rival:'The Dark Horses'},
+  {name:'The Underdogs',rule:'underdog',criteria:{stats:[{attribute:'average',op:'lte',value:73}],barredTiers:['god','super']},blurb:'Everyone must average 73 or lower, with no Super or God-tier characters. Battle Royale starters must also have an effective role fit of 100 or lower before surging.',rival:'The Dark Horses'},
   {name:'Short-Handed',rule:'short',criteria:{lineup:{starterFraction:0.6,startersOnly:true}},blurb:'Both teams play with only 60% of their starting lineup. On a five-starter team, that means just three players; no bench or coach.',rival:'The Short-Handed Rivals'},
   {name:'The Multiverse Siege',rule:'final',criteria:{neverPreviouslyWon:true,minDistinctPools:3,encounters:2},blurb:'FINAL BATTLE: Build a full-strength alliance from at least THREE talent pools. Neither side may use characters from its earlier campaign rounds (your winning lineups, CPU opponents). Your same lineup must defeat TWO independently seeded bosses with completely different rosters in a row.',rival:'The Final Boss'}
 ];
@@ -635,6 +635,12 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
         return fail(label+' must be '+operator+' '+condition.value+' (recorded: '+(Number.isFinite(actual)?actual.toFixed(1):'unknown')+').','character-attributes');
       }
     }
+  }
+  // The Underdogs (owner ruling 2026-12-24): a low average can hide a powerhouse such as Hulk, so tiers are barred too.
+  if(criteria.barredTiers&&typeof DA_TIER_FILTER!=='undefined'){
+    const tier=DA_TIER_FILTER.tierOf(c);
+    if(criteria.barredTiers.includes(tier))
+      return fail((DA_TIER_FILTER.TIERS.find(t=>t.id===tier)?.label||tier)+' characters are too powerful for this challenge.','power-tier');
   }
   if(criteria.muppetForceMin!==undefined){
     const power=typeof muppetForceOf==='function'?muppetForceOf(c):null;
