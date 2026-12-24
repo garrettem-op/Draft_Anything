@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 4108 |
+| Reviewed form decisions | 4109 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -151,7 +151,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Mewtwo → Armored Mewtwo | tech, flight, psychic, fire, ice, electric, teleport, healing | magic, aquatic, stealth, giants, red, kids, mortal |
 | games:Mewtwo → Mega Mewtwo X | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
 | games:Mewtwo → Mega Mewtwo Y | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
-| games:Motaro → Minotaur Motaro | — | mortal, magic, fire, red |
+| games:Motaro → Minotaur Motaro | — | mortal, magic, fire, red, giants |
 | games:Princess Peach → Elephant Peach | flight, healing | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
 | games:Princess Peach → Radiant Peach | flight, magic, healing | kids, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
 | games:Princess Peach → Swordfighter Peach | flight, healing | kids, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |

@@ -4327,7 +4327,8 @@ no("games:Akuma","Shin Akuma","electric","The lightning super Kongou Kokuretsuza
 yes("games:Shang Tsung","Crowned Shang Tsung","red","In the Aftermath ending the crowned Shang Tsung sits on his throne in robes with large red sections under gold armor. The project owner viewed the picture and ruled him red.","https://screenrant.com/mortal-kombat-11-aftermath-ending-good-bad-explained/");
 no("games:Motaro","Minotaur Motaro","red","The Armageddon minotaur has pale skin, tan fur and a dark loincloth with one small red emblem. The project owner viewed the picture and ruled him not red.","https://fightersgeneration.com/characters2/motaro.html");
 no("games:Sakura Kasugano","Dark Sakura","red","Dark Sakura keeps the white and blue sailor uniform over darkened skin, with red only on the gloves, shoes and undershirt. The project owner viewed the picture and ruled her not red.","https://fightersgeneration.com/characters3/sakura.html");
-unverified("games:Motaro","Minotaur Motaro","giants","The curse reshapes his body into a bipedal minotaur, but no source gives the new height.","https://mortalkombat.fandom.com/wiki/Minotaur");
+// Minotaur Motaro height (reviewer judgement) (2026-12-24).
+no("games:Motaro","Minotaur Motaro","giants","The giant size on record belongs to the centaur Motaro, whose horse body the Shokan curse takes away. The two-legged form is left at big-fighter build, so it is ruled under the roughly eight foot line as a reviewer judgement.","https://mortalkombat.fandom.com/wiki/Minotaur");
 const frozen=Object.freeze(records);
 if(typeof module!=='undefined'&&module.exports)module.exports=frozen;
 if(root)root.DA_VARIANT_FORM_RESEARCH=frozen;
