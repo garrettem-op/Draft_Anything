@@ -2667,7 +2667,7 @@ module.exports = { records: {
     },
     tags: {
       flight: d("yes", "It flies as a shapeless black cloud between and over the buildings of New York.", ["w"]),
-      magic: d("no", "An Obscurus is raw dark magic without a caster: it uses no spells, wand or enchanted item. The owner has the final word on it.", ["w"]),
+      magic: d("yes", "An Obscurus is a dark magical force made of a young witch or wizard's suppressed magic, and it strikes with that magic itself. Owner ruling 2026-12-24: it counts as magic.", ["w"]),
       psychic: d("no", "Obscurus beats opponents with crushing, tearing force; it does not read minds, control them or move objects by thought.", ["w"]),
       aquatic: d("no", "Obscurus fights on land with crushing, tearing force; it is not a water fighter and does not breathe or control water.", ["w"]),
       fire: d("no", "The Obscurus glows reddish at its core at times, and it destroys by crushing force rather than by flame.", ["w"]),

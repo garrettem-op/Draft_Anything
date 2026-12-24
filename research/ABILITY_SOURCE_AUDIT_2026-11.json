@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "f76a4c2e1b6fd72d80c4549a3c5b4ec2ba423ee22989185902d0e154328ea56e",
- "grants": 2534,
+ "indexDigest": "8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b",
+ "grants": 2535,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
   "credible": 1476,
-  "needs-review": 754,
+  "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1792,
+  "automated": 1793,
   "none": 255
  },
  "byPool": {
@@ -94,7 +94,7 @@
    "owner-ruling": 6,
    "corroborated": 0,
    "credible": 170,
-   "needs-review": 82,
+   "needs-review": 83,
    "investigate": 0,
    "unsourced": 0
   },
@@ -136,7 +136,7 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 180,
-   "needs-review": 49,
+   "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
   },
@@ -225,7 +225,7 @@
   "owner-ruling": 31,
   "corroborated": 1,
   "credible": 1179,
-  "needs-review": 692,
+  "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
  },
@@ -233,7 +233,7 @@
   "community\tminecraft.wiki": 7,
   "community\ten.wikipedia.org": 673,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1000,
+  "community\t*.fandom.com": 1001,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -33640,6 +33640,20 @@
    "pool": "harrypotter",
    "character": "Obscurus",
    "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Obscurus"
+  },
+  {
+   "id": "harrypotter:Obscurus",
+   "pool": "harrypotter",
+   "character": "Obscurus",
+   "tag": "magic",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",

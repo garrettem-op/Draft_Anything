@@ -16187,6 +16187,17 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1 = {
   ],
   "harrypotter:Obscurus": [
     {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "An Obscurus is a dark magical force made of a young witch or wizard's suppressed magic, and it strikes with that magic itself. Owner ruling 2026-12-24: it counts as magic.",
+      "source": "https://harrypotter.fandom.com/wiki/Obscurus",
+      "continuity": "Every film, series, short, game and comic in the Fantastic Beasts films, counted the same",
+      "audit": "2026-12-24-owner"
+    },
+    {
       "tag": "flight",
       "tags": [
         "natural-flight"
@@ -18020,7 +18031,6 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
   {id:"harrypotter:Albus Dumbledore", tag:"healing", note:"Seed-list grant removed pending a scene of Dumbledore healing someone.", source:"https://harrypotter.fandom.com/wiki/Albus_Dumbledore", audit:"2026-11-r2"},
   {id:"harrypotter:Minerva McGonagall", tag:"teleport", note:"Apparition is standard for adult wizards, but no on-page McGonagall Apparition was confirmed.", source:"https://harrypotter.fandom.com/wiki/Minerva_McGonagall", audit:"2026-11-r2"},
   {id:"harrypotter:Alastor Moody", tag:"teleport", note:"No on-page Apparition by Moody was confirmed.", source:"https://harrypotter.fandom.com/wiki/Alastor_Moody", audit:"2026-11-r2"},
-  {id:"harrypotter:Obscurus", tag:"magic", note:"An Obscurus is raw dark magic, not a spellcaster or item. Needs an owner ruling.", source:"https://harrypotter.fandom.com/wiki/Obscurus", audit:"2026-11-r2"},
   {id:"harrypotter:Fawkes", tag:"fire", note:"A phoenix bursts into flame and travels in fire, but no scene of Fawkes directing fire at anything was confirmed.", source:"https://harrypotter.fandom.com/wiki/Fawkes", audit:"2026-11-r2"},
 ]);
 /* Specific ability tags agreed with the Campaign engine (PR #44). Each family's broad tag is kept in
@@ -19358,7 +19368,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bowtruckle (Pickett)": ["stealth", "infiltration"],
     "Thunderbird (Frank)": ["flight", "natural-flight", "electric", "electric-control", "giants", "giant-sized"],
     "Zouwu": ["magic", "innate-magic", "teleport", "teleports-others", "giants", "giant-sized"],
-    "Obscurus": ["flight", "natural-flight", "stealth", "invisibility"],
+    "Obscurus": ["flight", "natural-flight", "magic", "innate-magic", "stealth", "invisibility"],
     "Fluffy": ["giants", "giant-sized"],
   }),
   anime: Object.freeze({

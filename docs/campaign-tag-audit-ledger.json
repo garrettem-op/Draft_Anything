@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2534,
-    "abilityMissing": 14938,
+    "abilityGranted": 2535,
+    "abilityMissing": 14937,
     "traitGranted": 1076,
     "traitRejected": 168,
     "traitUnreviewed": 4580,
@@ -47948,10 +47948,10 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "stealth"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
