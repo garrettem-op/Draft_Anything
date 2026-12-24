@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 1372 |
+| Reviewed form decisions | 1656 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -196,34 +196,34 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Saruman → Saruman of Many Colours | magic | mortal |
 | lotr:Sauron → Annatar, Lord of Gifts | stealth | mortal |
 | lotr:Sauron → Sauron with the One Ring | magic | mortal |
-| mcu:Adam Warlock → Magus (Corrupted Warlock) | flight | mortal |
-| mcu:Beast → Cat-Beast | — | mortal |
-| mcu:Black Panther → Black Panther with Infinity Gauntlet | teleport, tech | — |
+| mcu:Adam Warlock → Magus (Corrupted Warlock) | flight, magic, healing | mortal, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
+| mcu:Beast → Cat-Beast | flight, tech, healing | mortal, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids |
+| mcu:Black Panther → Black Panther with Infinity Gauntlet | teleport, tech, flight, stealth, healing | magic, psychic, aquatic, fire, ice, electric, giants, red, kids, mortal |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
-| mcu:Black Panther → Intergalactic Emperor T'Challa | tech | — |
-| mcu:Black Panther → King of the Dead Black Panther | tech | — |
+| mcu:Black Panther → Intergalactic Emperor T'Challa | tech, flight, stealth, teleport, healing | magic, psychic, aquatic, fire, ice, electric, giants, red, kids, mortal |
+| mcu:Black Panther → King of the Dead Black Panther | tech, flight, magic, stealth, teleport, healing | psychic, aquatic, fire, ice, electric, giants, red, kids, mortal |
 | mcu:Blade → Blade Knight | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Blade → Switchblade | magic, healing | red, kids, mortal, tech, stealth |
 | mcu:Blade → Varnae-Possessed Blade | magic, healing | red, kids, mortal, tech, stealth |
-| mcu:Captain America → Hydra Supreme (Steve Rogers) | tech | — |
-| mcu:Captain America → Worthy Captain America | electric, magic | — |
-| mcu:Captain Marvel → Binary (Carol Danvers) | red, flight | mortal |
+| mcu:Captain America → Hydra Supreme (Steve Rogers) | tech, stealth, healing | flight, magic, psychic, aquatic, fire, ice, electric, teleport, giants, red, kids, mortal |
+| mcu:Captain America → Worthy Captain America | electric, magic, stealth, healing | flight, psychic, aquatic, fire, ice, tech, teleport, giants, red, kids, mortal |
+| mcu:Captain Marvel → Binary (Carol Danvers) | red, flight, fire, teleport, healing | mortal, magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids |
 | mcu:Captain Marvel → Damnation Ghost Rider | fire, healing, red | magic, psychic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
-| mcu:Cyclops → Phoenix Five Cyclops | — | mortal, red |
-| mcu:Deadpool → Zenpool | healing | — |
-| mcu:Doctor Doom → Beyonder-Powered Doom | magic | mortal |
-| mcu:Doctor Doom → Doom 2099 | tech | — |
-| mcu:Doctor Doom → God Emperor Doom | magic | — |
-| mcu:Doctor Doom → Infamous Iron Man (Victor von Doom) | tech, magic | — |
-| mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic | — |
-| mcu:Doctor Strange → Black Priest Doctor Strange | magic, healing | — |
+| mcu:Cyclops → Phoenix Five Cyclops | flight, psychic, fire, tech | mortal, red, magic, aquatic, ice, electric, stealth, teleport, healing, giants, kids |
+| mcu:Deadpool → Zenpool | healing, tech, teleport, red | flight, magic, psychic, aquatic, fire, ice, electric, stealth, giants, kids, mortal |
+| mcu:Doctor Doom → Beyonder-Powered Doom | magic, flight, psychic, electric, tech, teleport, healing | mortal, aquatic, fire, ice, stealth, giants, red, kids |
+| mcu:Doctor Doom → Doom 2099 | tech, flight, magic, psychic, teleport, healing | aquatic, fire, ice, electric, stealth, giants, red, kids, mortal |
+| mcu:Doctor Doom → God Emperor Doom | magic, flight, psychic, electric, tech, teleport, healing | aquatic, fire, ice, stealth, giants, red, kids, mortal |
+| mcu:Doctor Doom → Infamous Iron Man (Victor von Doom) | tech, magic, flight, psychic, teleport, healing | aquatic, fire, ice, electric, stealth, giants, red, kids, mortal |
+| mcu:Doctor Doom → Sorcerer Supreme Doctor Doom | magic, flight, psychic, electric, tech, teleport, healing | aquatic, fire, ice, stealth, giants, red, kids, mortal |
+| mcu:Doctor Strange → Black Priest Doctor Strange | magic, healing, flight, psychic, fire, teleport | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
 | mcu:Doctor Strange → Damnation Ghost Rider | fire, healing, red | aquatic, ice, electric, tech, stealth, giants, kids, mortal |
-| mcu:Doctor Strange → Defender Strange | magic | — |
-| mcu:Doctor Strange → God of Magic Strange | magic | — |
-| mcu:Doctor Strange → Strange Supreme | magic | — |
-| mcu:Falcon → Captain America (Sam Wilson) | flight, mortal | — |
+| mcu:Doctor Strange → Defender Strange | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:Doctor Strange → God of Magic Strange | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:Doctor Strange → Strange Supreme | magic, flight, psychic, fire, teleport, healing | aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:Falcon → Captain America (Sam Wilson) | flight, mortal, psychic, tech | magic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids |
 | mcu:Falcon → Damnation Ghost Rider | fire, healing, red | mortal, magic, psychic, aquatic, ice, electric, stealth, teleport, giants, kids |
-| mcu:Gambit → Horseman Death | — | mortal |
+| mcu:Gambit → Horseman Death | psychic, stealth, healing | mortal, flight, magic, aquatic, fire, ice, electric, tech, teleport, giants, red, kids |
 | mcu:Ghost Rider (Johnny Blaze) → King of Hell | magic, psychic, teleport, red | mortal |
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
 | mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |

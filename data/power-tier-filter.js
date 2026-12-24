@@ -57,7 +57,11 @@
   const POWER_KINDS = new Set(['metahuman', 'cyborg', 'mystic', 'vala', 'dragon']);
   const POWER_POOLS = new Set(['pokemon', 'rangers']);
   // Tags that are on the record but are not a power for this character (Animal's growth gag, Sly's sneaking).
-  const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper']);
+  // Ordinary humans whose only qualifying tag is carried gear (a stun weapon, a borrowed suit, a machine they built)
+  // stay under "No powers" with Batman; the Campaign check of 2026-12-23/24 added those tags.
+  const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper',
+    'mcu:black-widow', 'mcu:ayo', 'mcu:darcy-lewis', 'mcu:erik-selvig',
+    'dc:nightwing', 'dc:red-robin-tim-drake', 'dc:red-hood', 'dc:batwoman', 'dc:commissioner-james-gordon']);
   const UNSIGNED_POWERS = Object.freeze({
     'anime:shenron': 'super', // wish-granting eternal dragon
     'mcu:captain-america': 'powered', 'mcu:captain-carter': 'powered', 'mcu:red-guardian': 'powered',

@@ -41,7 +41,9 @@ test('characters with real powers but no engine signature are not filed under No
   for (const [pool, name] of [['mcu', 'Spider-Man'], ['mcu', 'Groot'], ['mcu', 'Deadpool'], ['mcu', 'Heimdall'], ['mcu', 'Captain America'],
     ['dc', 'Plastic Man'], ['dc', 'Beast Boy'], ['toons', 'Mr. Incredible'], ['pokemon', 'Magikarp'], ['rangers', 'Red Ranger']])
     assert.equal(tierOf(pool, name), 'powered', name);
-  for (const [pool, name] of [['dc', 'Batman'], ['mcu', 'Black Widow'], ['mcu', 'Hawkeye'], ['muppets', 'Animal'], ['starwars', 'Han Solo']])
+  for (const [pool, name] of [['dc', 'Batman'], ['mcu', 'Black Widow'], ['mcu', 'Hawkeye'], ['muppets', 'Animal'], ['starwars', 'Han Solo'],
+    ['mcu', 'Ayo'], ['mcu', 'Darcy Lewis'], ['mcu', 'Erik Selvig'], ['dc', 'Nightwing'], ['dc', 'Red Robin (Tim Drake)'], ['dc', 'Red Hood'],
+    ['dc', 'Batwoman'], ['dc', 'Commissioner James Gordon']])
     assert.equal(tierOf(pool, name), 'normal', name);
 });
 

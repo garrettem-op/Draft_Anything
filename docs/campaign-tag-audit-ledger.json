@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 1881,
-    "abilityMissing": 15591,
-    "traitGranted": 925,
+    "abilityGranted": 1957,
+    "abilityMissing": 15515,
+    "traitGranted": 932,
     "traitRejected": 167,
-    "traitUnreviewed": 4732,
+    "traitUnreviewed": 4725,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -6069,7 +6069,8 @@
       "Captain America": {
         "abilities": {
           "granted": [
-            "stealth"
+            "stealth",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -6081,7 +6082,6 @@
             "electric",
             "tech",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6175,7 +6175,9 @@
       },
       "Bruce Banner": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -6184,7 +6186,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -6245,17 +6246,17 @@
       "Black Widow": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -6404,12 +6405,12 @@
             "flight",
             "magic",
             "psychic",
+            "fire",
             "teleport",
             "healing"
           ],
           "notGranted": [
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -6438,19 +6439,19 @@
       "Black Panther": {
         "abilities": {
           "granted": [
+            "flight",
             "tech",
-            "stealth"
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6476,7 +6477,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -6487,7 +6489,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6590,18 +6591,18 @@
       "Ant-Man": {
         "abilities": {
           "granted": [
+            "flight",
+            "psychic",
+            "electric",
             "tech",
             "stealth",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "teleport",
             "healing"
           ],
@@ -6620,7 +6621,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ant-Man_(Scott_Lang)",
+            "reason": "Scott Lang is an ordinary human engineer and ex-convict; everything he does comes from the suit."
           }
         }
       },
@@ -6739,11 +6742,11 @@
         "abilities": {
           "granted": [
             "flight",
+            "psychic",
             "tech"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -6993,7 +6996,10 @@
       },
       "Gamora": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech",
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -7002,10 +7008,8 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7029,11 +7033,13 @@
       },
       "Drax": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
-            "magic",
             "psychic",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
             "aquatic",
             "fire",
             "ice",
@@ -7041,7 +7047,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7280,10 +7285,11 @@
       "Adam Warlock": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic",
+            "healing"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7292,7 +7298,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7302,7 +7307,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Adam_Warlock",
+            "reason": "His classic comic costume is the red tunic with a golden lightning bolt, modelled on Captain Marvel."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7389,7 +7396,9 @@
       },
       "Ayo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -7398,7 +7407,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -7421,7 +7429,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://marvelcinematicuniverse.fandom.com/wiki/Ayo",
+            "reason": "She is a trained human warrior; the heart-shaped herb's powers belong to the Black Panther."
           }
         }
       },
@@ -8000,11 +8010,11 @@
       "Gorr the God Butcher": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -8246,7 +8256,8 @@
       "Doc Ock": {
         "abilities": {
           "granted": [
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -8256,7 +8267,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -8274,7 +8284,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Doctor_Octopus",
+            "reason": "Beyond the tentacles he is fundamentally human, with an ordinary man's body."
           }
         }
       },
@@ -8388,6 +8400,7 @@
           "granted": [
             "flight",
             "psychic",
+            "healing",
             "giants"
           ],
           "notGranted": [
@@ -8398,8 +8411,7 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -8455,6 +8467,7 @@
       "Abomination": {
         "abilities": {
           "granted": [
+            "aquatic",
             "healing",
             "giants"
           ],
@@ -8462,7 +8475,6 @@
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -8593,19 +8605,20 @@
       },
       "Grandmaster": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9209,18 +9222,18 @@
       "Agatha Harkness": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "psychic",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -9435,7 +9448,10 @@
       },
       "Darcy Lewis": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "electric",
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -9443,8 +9459,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -9474,8 +9488,10 @@
       "Ghost": {
         "abilities": {
           "granted": [
+            "electric",
             "tech",
-            "stealth"
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -9484,8 +9500,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -9734,9 +9748,11 @@
       },
       "Gilgamesh": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -9746,7 +9762,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9769,11 +9784,12 @@
       "Ajak": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "teleport",
             "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
@@ -9781,7 +9797,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9840,10 +9855,11 @@
       "Druig": {
         "abilities": {
           "granted": [
-            "psychic"
+            "flight",
+            "psychic",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
@@ -9851,7 +9867,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -10022,10 +10037,10 @@
       "America Chavez": {
         "abilities": {
           "granted": [
+            "flight",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -10061,18 +10076,18 @@
       "Echo": {
         "abilities": {
           "granted": [
+            "magic",
+            "fire",
+            "stealth",
             "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -10133,7 +10148,10 @@
       },
       "Daredevil": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech",
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -10142,10 +10160,8 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10315,6 +10331,7 @@
       "Deadpool": {
         "abilities": {
           "granted": [
+            "tech",
             "teleport",
             "healing"
           ],
@@ -10326,7 +10343,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "giants"
           ],
@@ -10423,7 +10439,9 @@
         "abilities": {
           "granted": [
             "psychic",
-            "teleport"
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -10433,15 +10451,15 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Cassandra_Nova",
+            "reason": "Cassandra Nova is Charles Xavier's twin sister and is played by Emma Corrin in Deadpool & Wolverine."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -10457,12 +10475,12 @@
       "Elektra": {
         "abilities": {
           "granted": [
+            "psychic",
             "stealth"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -10599,6 +10617,7 @@
       "Bill Foster": {
         "abilities": {
           "granted": [
+            "tech",
             "giants"
           ],
           "notGranted": [
@@ -10609,7 +10628,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing"
@@ -10671,19 +10689,19 @@
       "Doctor Doom": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
+            "electric",
             "tech",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10922,20 +10940,20 @@
       "Galactus": {
         "abilities": {
           "granted": [
+            "psychic",
+            "tech",
+            "teleport",
+            "healing",
             "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport",
-            "healing"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11483,16 +11501,17 @@
       },
       "Cyclops": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -11587,16 +11606,17 @@
       },
       "Beast": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -11657,19 +11677,19 @@
       "Gambit": {
         "abilities": {
           "granted": [
-            "stealth"
+            "psychic",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -11834,18 +11854,18 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "psychic",
+            "tech",
             "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -11939,17 +11959,18 @@
       },
       "Captain Carter": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -11975,7 +11996,10 @@
       },
       "Erik Selvig": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech",
+            "teleport"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -11984,9 +12008,7 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -12003,7 +12025,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Erik_Selvig",
+            "reason": "He is an ordinary human astrophysicist with no powers of his own."
           }
         }
       },
@@ -12037,7 +12061,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Bullseye_(Marvel_Comics)",
+            "reason": "He is a human marksman with athlete-level conditioning, whose danger is his perfect aim."
           }
         }
       },
