@@ -9536,6 +9536,10 @@ const notes={
    "no",
    "Alfred Pennyworth's abilities come from military training, medicine and stagecraft, not from spells, sorcery or an enchanted item."
   ],
+  "psychic": [
+   "no",
+   "The butler Alfred has no mental powers; the telekinesis of the 1960s Outsider story belongs to his Variant Surge form The Outsider (owner ruling 2026-12-24)."
+  ],
   "aquatic": [
    "no",
    "Alfred Pennyworth fights on land with a shotgun, hand-to-hand training and a talent for disguise; he is not a water fighter and does not breathe or control water."
@@ -9575,6 +9579,60 @@ const notes={
   "kids": [
    "no",
    "Alfred Pennyworth is an adult in DC Comics, not a child, teenager or student hero."
+  ]
+ },
+ "dc:Alfred Pennyworth|The Outsider": {
+  "flight": [
+   "no",
+   "He stays hidden and sends hired villains or moves objects with his mind; he does not fly or pilot anything himself."
+  ],
+  "magic": [
+   "no",
+   "His powers come from a scientist's regeneration machine, not from spells; the witch he sends in Detective Comics #336 is Zatanna."
+  ],
+  "aquatic": [
+   "no",
+   "His plots play out in Gotham City on dry land, and his powers move objects; he neither lives in water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "He attacks with telekinesis, traps and hired gangs; none of his attacks is flame and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "He attacks by moving objects and through other villains such as Blockbuster; nothing he does freezes a target."
+  ],
+  "electric": [
+   "no",
+   "The rays of the machine changed and cured him, but his own power moves objects and throws no lightning."
+  ],
+  "teleport": [
+   "no",
+   "He reaches his targets through hired gangs and by moving objects at a distance; he does not cross space in an instant."
+  ],
+  "healing": [
+   "no",
+   "Brandon Crawford's machine healed him, and it takes the same machine to cure him; he heals neither himself nor others."
+  ],
+  "giants": [
+   "no",
+   "He keeps the ordinary height of a grown man, far below the eight-foot line, and does not change his size."
+  ],
+  "women": [
+   "no",
+   "Alfred is a man in every story, and the Outsider is the same man after his change."
+  ],
+  "red": [
+   "no",
+   "His white, stone-like skin is the main color of this form; no red costume or red body belongs to it."
+  ],
+  "kids": [
+   "no",
+   "He is the adult butler of the Wayne family, changed by a machine but not made any younger."
+  ],
+  "mortal": [
+   "no",
+   "The regeneration machine leaves him with superhuman powers and a stone-like white body, so this form is no ordinary human."
   ]
  },
  "dc:Amanda Waller": {

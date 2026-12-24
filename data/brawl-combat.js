@@ -386,6 +386,7 @@
     ["dc:The Flash (Barry Allen)|Black Racer Barry Allen|Death touch", "piercing"],
     ["dc:The Flash (Barry Allen)|Future Flash (Barry Allen)|Lethal Speed Force lightning strikes", "haste"],
     ["dc:The Flash (Barry Allen)|Speed Force lightning throws", "haste"],
+    ["dc:Alfred Pennyworth|The Outsider|Telekinetic menace", "focused"],
     ["dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally|Temporal Rewrite", "channelled"],
     ["dc:The Flash (Wally West)|Kinetic energy theft", "haste"],
     ["dc:The Flash (Wally West)|Mobius Chair Wally West|Mobius Insight", "focused"],

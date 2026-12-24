@@ -83,6 +83,7 @@
     ['dc:Batman','Red Death Batman','Red Death Speed Blitz','speed,time','speed','magic',4,'chaos','Dark Multiverse speed-possessed form, not ordinary Bruce.'],
     ['dc:Batman','Dawnbreaker Batman','Dawnbreaker Blackout','cosmic,elemental','cosmic','',3,'chaos','Relies on a corrupted Green Lantern ring.'],
     ['dc:Batman','Hellbat Armor Batman','Hellbat Counteroffensive','tech,melee','tech,melee','magic',3,'unbreakable','Hellbat armor drains the wearer.'],
+    ['dc:Alfred Pennyworth','The Outsider','Telekinetic menace','psychic','psychic','',3,'chaos','A 1960s story: a regeneration machine turned Alfred into the Outsider, and a second dose of its rays cured him (Detective Comics #356). Owner ruling 2026-12-24.'],
     ['dc:Superman','Superman Prime One Million','Solar Apex','cosmic,melee','cosmic,melee','magic',5,'unbreakable','Future solar empowerment; no automatic immunity to sorcery.'],
     ['dc:Superman','Superman Blue','Electric Superman','elemental,energy','elemental','magic',3,'chaos','Energy-form continuity is distinct from standard Kryptonian physiology.'],
     ['dc:Superman','Superman Red','Red Energy Surge','elemental,energy','elemental','magic',3,'lift','Split energy form is story-specific.'],

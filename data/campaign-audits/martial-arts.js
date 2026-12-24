@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["yes","A Saiyan elite warrior trained in combat from childhood who later trained under Whis, fighting Goku hand to hand from the Saiyan saga to Super (Dragon Ball Wiki: Vegeta).","https://dragonball.fandom.com/wiki/Vegeta"],
  "anime:Vegeta|Ultra Ego": ["yes","A Saiyan elite warrior trained in combat from childhood who later trained under Whis, fighting Goku hand to hand from the Saiyan saga to Super (Dragon Ball Wiki: Vegeta).","https://dragonball.fandom.com/wiki/Vegeta"],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth does not fight with a trained martial art or formal hand-to-hand combat."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: does not fight with a trained martial art in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller does not fight with a trained martial art or formal hand-to-hand combat."],
  "dc:Anti-Monitor": ["no","Anti-Monitor does not fight with a trained martial art or formal hand-to-hand combat."],
  "dc:Aquaman": ["no","Aquaman does not fight with a trained martial art or formal hand-to-hand combat."],

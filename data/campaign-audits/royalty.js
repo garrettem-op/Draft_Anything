@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["yes","The Prince of all Saiyans, son of King Vegeta, a title he names in nearly every fight (Wikipedia: Vegeta).","https://en.wikipedia.org/wiki/Vegeta"],
  "anime:Vegeta|Ultra Ego": ["yes","The Prince of all Saiyans, son of King Vegeta, a title he names in nearly every fight (Wikipedia: Vegeta).","https://en.wikipedia.org/wiki/Vegeta"],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth holds no royal title by birth, marriage or reign."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: holds no royal title in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller holds no royal title by birth, marriage or reign."],
  "dc:Anti-Monitor": ["no","Anti-Monitor holds no royal title by birth, marriage or reign."],
  "dc:Aquaman": ["yes","Aquaman (2018): Arthur Curry, son of Queen Atlanna, takes the throne as King of Atlantis.","https://en.wikipedia.org/wiki/Aquaman"],

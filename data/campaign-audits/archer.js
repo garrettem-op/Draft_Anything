@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","Vegeta fights with ki blasts and Saiyan martial arts and never uses a bow or crossbow."],
  "anime:Vegeta|Ultra Ego": ["no","Vegeta fights with ki blasts and Saiyan martial arts and never uses a bow or crossbow."],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth does not fight with a bow or crossbow."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: does not fight with a bow or crossbow in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller does not fight with a bow or crossbow."],
  "dc:Anti-Monitor": ["no","Anti-Monitor does not fight with a bow or crossbow."],
  "dc:Aquaman": ["no","Aquaman does not fight with a bow or crossbow."],

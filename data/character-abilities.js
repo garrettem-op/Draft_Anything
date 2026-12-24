@@ -7938,18 +7938,6 @@ const CHARACTER_ABILITY_RECORDS_EDITING_HUB = {
 const CHARACTER_ABILITY_RECORDS_VERIFY_DC_1 = {
   "dc:Alfred Pennyworth": [
     {
-      "tag": "psychic",
-      "tags": [
-        "telekinesis"
-      ],
-      "kind": "telekinesis",
-      "feat": "Revived by Brandon Crawford as the Outsider, he gained superhuman powers including telekinesis and turned them on Batman and Robin.",
-      "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
-      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
-      "limitation": "Only while he was the Outsider",
-      "audit": "2026-12-24-verify"
-    },
-    {
       "tag": "tech",
       "tags": [
         "inventor"
@@ -14707,7 +14695,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Catwoman": ["stealth", "infiltration"],
     "Harley Quinn": ["aquatic", "water-breathing"],
     "Huntress": ["stealth", "infiltration"],
-    "Alfred Pennyworth": ["psychic", "telekinesis", "tech", "inventor", "stealth", "infiltration"],
+    "Alfred Pennyworth": ["tech", "inventor", "stealth", "infiltration"],
     "Lucius Fox": ["tech", "inventor"],
     "Commissioner James Gordon": ["tech", "powered-armor"],
     "Joker": ["electric", "electric-weapon", "stealth", "infiltration", "healing", "self-regeneration"],

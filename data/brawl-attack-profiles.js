@@ -179,6 +179,7 @@
  ["mcu:Colossus", "Organic steel haymaker", "melee", 3, 0.26, ["melee", "physical"], 3, "https://en.wikipedia.org/wiki/Colossus_(character)", "Extreme heat then supercooling can crack his steel."],
  ["mcu:Miles Morales", "Venom strike", "energy", 3, 0.28, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Miles_Morales", "The mega venom blast leaves him dizzy and needing to recharge."],
 // Thanos's Black Order (2026-12-16): sourced from research/option-c/batches/claude-mcu-20261216-black-order.json.
+ ["dc:Alfred Pennyworth|The Outsider", "Telekinetic menace", "psychic", 3, 0.22, ["psychic"], 3, "https://en.wikipedia.org/wiki/Outsider_(comics)", "Works from hiding through hired gangs; the rays of the regeneration machine turn him back into Alfred (Detective Comics #356, 1966)."],
  ["mcu:Ebony Maw", "Telekinetic debris binding", "psychic", 3, 0.22, ["psychic"], 3, "https://en.wikipedia.org/wiki/Ebony_Maw", "Not a fighter: break his focus or reach him physically and his hold fails."],
  ["mcu:Proxima Midnight", "Star-forged spear volley", "energy", 2, 0.18, ["energy"], 3, "https://en.wikipedia.org/wiki/Proxima_Midnight", "Telekinetic or stronger foes can throw her aside; Scarlet Witch killed her this way."],
  ["mcu:Corvus Glaive", "Vibranium-piercing glaive", "melee", 2, 0.19, ["melee"], 3, "https://en.wikipedia.org/wiki/Corvus_Glaive", "Take the glaive and he loses his immortality; Vision killed him with it."],

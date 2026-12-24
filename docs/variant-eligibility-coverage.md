@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 317 |
-| Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 2280 |
+| Catalog forms | 318 |
+| Forms with at least one reviewed decision | 318 |
+| Reviewed form decisions | 2295 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -63,6 +63,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Vegeta → Super Saiyan 3 | flight | stealth, red, kids, mortal |
 | anime:Vegeta → Super Saiyan Blue (Evolved) | flight, stealth | red, kids, mortal |
 | anime:Vegeta → Ultra Ego | flight | stealth, red, kids, mortal |
+| dc:Alfred Pennyworth → The Outsider | psychic, tech, stealth | flight, magic, aquatic, fire, ice, electric, teleport, healing, giants, red, kids, mortal |
 | dc:Aquaman → Water-Hand Aquaman | aquatic, healing, magic, psychic, teleport | flight, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
 | dc:Batman → Dawnbreaker Batman | flight, tech, stealth | mortal, red, magic, psychic, aquatic, fire, ice, electric, teleport, healing, giants, kids |
 | dc:Batman → Devastator Batman | flight, tech, stealth, healing | mortal, magic, psychic, aquatic, fire, ice, electric, teleport, red, kids |

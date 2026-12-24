@@ -125,6 +125,7 @@
  "actionmovies:Xerxes": ["no", "Xerxes (Persian ruler commanding an immense invasion) does not fight with a sword."],
  "actionmovies:Yu Shu Lien": ["yes", "Crouching Tiger, Hidden Dragon (2000): Shu Lien fights Jen with a broadsword among other weapons.", "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon"],
  "dc:Alfred Pennyworth": ["no", "Alfred Pennyworth (Wayne family butler, field medic and steadfast heart of the Batcave) does not fight with a sword."],
+ "dc:Alfred Pennyworth|The Outsider": ["no", "The Outsider, a form of Alfred Pennyworth: does not fight with a sword in this form."],
  "dc:Amanda Waller": ["no", "Amanda Waller (Ruthless government operator who runs Task Force X, the Suicide Squad) does not fight with a sword."],
  "dc:Anti-Monitor": ["no", "Anti-Monitor (Universe-devouring antimatter being behind the Crisis on Infinite Earths) does not fight with a sword."],
  "dc:Aquaman": ["no", "Fights with a trident."],

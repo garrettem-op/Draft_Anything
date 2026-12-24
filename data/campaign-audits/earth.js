@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power over earth, stone or sand."],
  "anime:Vegeta|Ultra Ego": ["no","Vegeta fights with ki waves such as Final Flash and Galick Gun, flight and Saiyan martial arts; Vegeta has no power over earth, stone or sand."],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth does not control earth, stone or sand and has no body of rock."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: does not control earth, stone or sand in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller does not control earth, stone or sand and has no body of rock."],
  "dc:Anti-Monitor": ["no","Anti-Monitor does not control earth, stone or sand and has no body of rock."],
  "dc:Aquaman": ["no","Aquaman does not control earth, stone or sand and has no body of rock."],

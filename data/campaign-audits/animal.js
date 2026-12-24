@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","The roster Vegeta is a humanoid Saiyan whose tail Yajirobe cut off in the Saiyan saga, so the Great Ape is no longer open to him."],
  "anime:Vegeta|Ultra Ego": ["no","The roster Vegeta is a humanoid Saiyan whose tail Yajirobe cut off in the Saiyan saga, so the Great Ape is no longer open to him."],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth is not an animal or creature and cannot turn into one."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: is not an animal or creature in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller is not an animal or creature and cannot turn into one."],
  "dc:Anti-Monitor": ["no","Anti-Monitor is not an animal or creature and cannot turn into one."],
  "dc:Aquaman": ["no","Aquaman is not an animal or creature and cannot turn into one."],

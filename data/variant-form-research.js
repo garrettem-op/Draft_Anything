@@ -2447,6 +2447,22 @@ no("mcu:Wolverine", "Weapon X Wolverine", "giants", "Weapon X Wolverine is only 
 no("mcu:Wolverine", "Weapon X Wolverine", "red", "Weapon X Wolverine's signature look is a metal helmet, wires and bare skin; red is not the main color of the costume or body.", "https://en.wikipedia.org/wiki/Wolverine_(character)");
 no("mcu:Wolverine", "Weapon X Wolverine", "kids", "Weapon X Wolverine is more than a century old in Marvel comics and films, not a child, teenager or student hero.", "https://en.wikipedia.org/wiki/Wolverine_(character)");
 no("mcu:Wolverine", "Weapon X Wolverine", "mortal", "Weapon X Wolverine is a mutant with claws, with healing powers beyond an ordinary human, so No Powers does not apply.", "https://en.wikipedia.org/wiki/Wolverine_(character)");
+// Hourly campaign check, Alfred as the Outsider (Variant Surge form) (2026-12-24).
+no("dc:Alfred Pennyworth", "The Outsider", "flight", "He stays hidden and sends hired villains or moves objects with his mind; he does not fly or pilot anything himself.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "magic", "His powers come from a scientist's regeneration machine, not from spells; the witch he sends in Detective Comics #336 is Zatanna.", "https://cosmicteams.com/jsa/profiles/alfred-the-butler.html");
+yes("dc:Alfred Pennyworth", "The Outsider", "psychic", "The regeneration machine gives him telekinesis, and he turns Batman and Robin's own devices against them with his mind.", "https://en.wikipedia.org/wiki/Alfred_Pennyworth");
+no("dc:Alfred Pennyworth", "The Outsider", "aquatic", "His plots play out in Gotham City on dry land, and his powers move objects; he neither lives in water nor commands it.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "fire", "He attacks with telekinesis, traps and hired gangs; none of his attacks is flame and he does not command fire.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "ice", "He attacks by moving objects and through other villains such as Blockbuster; nothing he does freezes a target.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "electric", "The rays of the machine changed and cured him, but his own power moves objects and throws no lightning.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+yes("dc:Alfred Pennyworth", "The Outsider", "tech", "He sends coffins to Wayne Manor that hold lifelike automata of Batman and Robin, part of a run of mechanical traps.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+yes("dc:Alfred Pennyworth", "The Outsider", "stealth", "He strikes at Batman and Robin again and again from hiding, unseen and unidentified from Detective Comics #334 until #356.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "teleport", "He reaches his targets through hired gangs and by moving objects at a distance; he does not cross space in an instant.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "healing", "Brandon Crawford's machine healed him, and it takes the same machine to cure him; he heals neither himself nor others.", "https://en.wikipedia.org/wiki/Alfred_Pennyworth");
+no("dc:Alfred Pennyworth", "The Outsider", "giants", "He keeps the ordinary height of a grown man, far below the eight-foot line, and does not change his size.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "red", "His white, stone-like skin is the main color of this form; no red costume or red body belongs to it.", "https://en.wikipedia.org/wiki/Alfred_Pennyworth");
+no("dc:Alfred Pennyworth", "The Outsider", "kids", "He is the adult butler of the Wayne family, changed by a machine but not made any younger.", "https://en.wikipedia.org/wiki/Outsider_(comics)");
+no("dc:Alfred Pennyworth", "The Outsider", "mortal", "The regeneration machine leaves him with superhuman powers and a stone-like white body, so this form is no ordinary human.", "https://en.wikipedia.org/wiki/Alfred_Pennyworth");
 const frozen=Object.freeze(records);
 if(typeof module!=='undefined'&&module.exports)module.exports=frozen;
 if(root)root.DA_VARIANT_FORM_RESEARCH=frozen;

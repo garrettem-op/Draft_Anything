@@ -168,6 +168,7 @@
  "anime:Vegeta|Super Saiyan Blue (Evolved)": ["no","Vegeta keeps one body of his own and never changes into another person, creature or object."],
  "anime:Vegeta|Ultra Ego": ["no","Vegeta keeps one body of his own and never changes into another person, creature or object."],
  "dc:Alfred Pennyworth": ["no","Alfred Pennyworth cannot change into other people, creatures or objects."],
+ "dc:Alfred Pennyworth|The Outsider": ["no","The Outsider, a form of Alfred Pennyworth: cannot change into other people, creatures or objects in this form."],
  "dc:Amanda Waller": ["no","Amanda Waller cannot change into other people, creatures or objects."],
  "dc:Anti-Monitor": ["no","Anti-Monitor cannot change into other people, creatures or objects."],
  "dc:Aquaman": ["no","Aquaman cannot change into other people, creatures or objects."],

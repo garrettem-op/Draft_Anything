@@ -1,0 +1,125 @@
+{
+ "batchId": "Claude manual-research batch dc-alfred-outsider-20261224 (The Outsider form)",
+ "schemaVersion": 1,
+ "pool": "dc",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-24",
+ "method": "Wikipedia (Alfred Pennyworth; Outsider (comics)), CBR and the cosmicteams.com Alfred profile opened during research. The comics themselves were not read.",
+ "characters": [
+  {
+   "id": "dc:Alfred Pennyworth|The Outsider",
+   "continuity": "DC pre-Crisis comics: Detective Comics #334-356 (1964-1966), with the return in Batman Family #12-13",
+   "summary": "Seemingly killed by a falling boulder, Alfred is revived by scientist Brandon Crawford's regeneration machine. It leaves him with pale white skin, telekinesis and the desire to destroy Batman and Robin. As the Outsider he strikes from hiding through hired villains until Batman turns the machine on him again and he becomes Alfred, remembering nothing.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Telekinetic menace",
+     "Turning Batman's own devices against him",
+     "Hired gangs and Blockbuster"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Stone-like white body"
+    ]
+   },
+   "weaknesses": [
+    "The rays of the regeneration machine turn him back into Alfred (Detective Comics #356)"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "Detective Comics #334-356 (1964-1966)",
+     "kind": "source"
+    },
+    {
+     "title": "Batman Family #12-13",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [],
+   "limitations": [
+    "Prefers to act through others and stays unseen until Detective Comics #356"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+     "supports": "Revived by Brandon Crawford; pale white skin and superhuman powers including telekinesis; bathed again in the machine's rays he returned to normal with no memory."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Outsider_(comics)",
+     "supports": "Telekinesis, pale skin, the desire to destroy Batman and Robin, the coffins with Batman and Robin automata, and the cure."
+    },
+    {
+     "url": "https://www.cbr.com/batman-alfred-death-outsider/",
+     "supports": "Powder-white stone-like body, telekinetic powers, and teaming up with Blockbuster and the Grasshopper Gang."
+    },
+    {
+     "url": "https://cosmicteams.com/jsa/profiles/alfred-the-butler.html",
+     "supports": "Issue by issue: Grasshopper Gang (#334), Zatanna controlled (#336), Batman's devices turned on him (#340), Blockbuster (#349), revealed and cured (#356), Batman Family #12-13."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turns Batman and Robin's own devices against them with his mind.",
+     "citation": "Detective Comics #340, per cosmicteams.com",
+     "depiction": "Detective Comics #334-356 (1964-1966)",
+     "source": 3
+    },
+    {
+     "claim": "Sends coffins holding Batman and Robin automata to Bruce Wayne and Dick Grayson.",
+     "citation": "Wikipedia: Outsider (comics)",
+     "depiction": "Detective Comics #334-356 (1964-1966)",
+     "source": 1
+    },
+    {
+     "claim": "Takes control of Zatanna and sends her against Batman as a witch.",
+     "citation": "Detective Comics #336, per cosmicteams.com",
+     "depiction": "Detective Comics #334-356 (1964-1966)",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Batman",
+     "result": "loss",
+     "citation": "Detective Comics #356, per Wikipedia",
+     "note": "Batman turns the regeneration machine on him and he becomes Alfred again.",
+     "depiction": "Detective Comics #334-356 (1964-1966)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "telekinesis",
+     "claim": "The machine gave him telekinesis.",
+     "source": 0
+    },
+    {
+     "tag": "mind-control",
+     "claim": "Takes control of Zatanna.",
+     "source": 3
+    },
+    {
+     "tag": "gadgets",
+     "claim": "Builds automata of Batman and Robin.",
+     "source": 1
+    },
+    {
+     "tag": "infiltration",
+     "claim": "Acts unseen through proxies until Detective Comics #356.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "How strong the telekinesis is: turning the Manhattan skyline into candles (Batman Family #13) may have been an illusion and is not credited."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-24",
+   "reviewNotes": "Owner ruling 2026-12-24: telekinesis comes off regular Alfred and lives in this Variant Surge form. All four sources agree on the telekinesis and the white skin.",
+   "formDifferences": "Alfred after Brandon Crawford's machine: a white, stone-like body, telekinesis and hatred of Batman and Robin, in place of the butler's medicine and combat training."
+  }
+ ]
+}
