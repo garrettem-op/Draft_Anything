@@ -23999,8 +23999,8 @@ const notes={
    "The Armageddon moves listed give no regeneration or healing."
   ],
   "giants": [
-   "unresolved",
-   "How tall the bipedal minotaur form is compared with the roughly eight foot line. Evidence needed: An official height or model comparison for Armageddon Motaro."
+   "no",
+   "The giant size on record belongs to the centaur Motaro, whose horse body the Shokan curse takes away. The two-legged form is left at big-fighter build, so it is ruled under the roughly eight foot line as a reviewer judgement."
   ],
   "women": [
    "no",

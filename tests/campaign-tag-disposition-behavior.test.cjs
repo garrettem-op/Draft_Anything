@@ -110,7 +110,11 @@ test('hand-written form rulings match the evaluator after a Variant Surge, and a
 });
 
 test('the reviewed explanation is what players see for a refused or open tag',()=>{
-  const open=surged(get('games:Motaro'),'Minotaur Motaro','giants');
+  // No character has an open question any more, so a stand-in note keeps this path covered.
+  const real=run('window.DA_CAMPAIGN_DISPOSITIONS');
+  let open;
+  run('window.DA_CAMPAIGN_DISPOSITIONS=__notes',{__notes:{...real,'games:Goro':{...real['games:Goro'],red:['unresolved','What color is this fixture?']}}});
+  try{open=base(get('games:Goro'),'red');}finally{run('window.DA_CAMPAIGN_DISPOSITIONS=__notes',{__notes:real});}
   assert.equal(open.allowed,false);
   assert.match(open.reason,/Open research question:/);
   const no=base(get('games:Cammy'),'flight');
