@@ -926,8 +926,8 @@
   "totals": {
     "characters": 1456,
     "forms": 318,
-    "abilityGranted": 2192,
-    "abilityMissing": 15280,
+    "abilityGranted": 2199,
+    "abilityMissing": 15273,
     "traitGranted": 957,
     "traitRejected": 167,
     "traitUnreviewed": 4700,
@@ -6107,18 +6107,18 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36035,6 +36035,9 @@
       "The Flash (Barry Allen)": {
         "abilities": {
           "granted": [
+            "electric",
+            "tech",
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -36044,9 +36047,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -36072,6 +36072,8 @@
       "The Flash (Wally West)": {
         "abilities": {
           "granted": [
+            "electric",
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -36081,9 +36083,7 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],

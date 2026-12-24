@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 318 |
 | Forms with at least one reviewed decision | 318 |
-| Reviewed form decisions | 2295 |
+| Reviewed form decisions | 2402 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -98,10 +98,10 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Superman → Superman Prime One Million | flight, ice, healing, red | mortal, magic, psychic, aquatic, fire, electric, tech, stealth, teleport, giants, kids |
 | dc:Superman → Superman Red | red, electric, flight, teleport, healing | magic, psychic, aquatic, fire, ice, tech, stealth, giants, kids, mortal |
 | dc:Swamp Thing → Parliament of Trees Swamp Thing | healing, fire, teleport, giants | mortal, flight, magic, psychic, aquatic, ice, electric, tech, stealth, red, kids |
-| dc:The Flash (Barry Allen) → Black Racer Barry Allen | — | mortal |
-| dc:The Flash (Barry Allen) → Future Flash (Barry Allen) | healing | mortal |
-| dc:The Flash (Wally West) → Doctor Manhattan-Powered Wally | teleport | mortal |
-| dc:The Flash (Wally West) → Mobius Chair Wally West | flight, teleport | — |
+| dc:The Flash (Barry Allen) → Black Racer Barry Allen | flight, electric, tech, stealth, healing | mortal, magic, psychic, aquatic, fire, ice, teleport, giants, red, kids |
+| dc:The Flash (Barry Allen) → Future Flash (Barry Allen) | healing, electric, tech, stealth, red | mortal, flight, magic, psychic, aquatic, fire, ice, teleport, giants, kids |
+| dc:The Flash (Wally West) → Doctor Manhattan-Powered Wally | teleport, electric, stealth, healing | mortal, flight, magic, psychic, aquatic, fire, ice, tech, giants, red, kids |
+| dc:The Flash (Wally West) → Mobius Chair Wally West | flight, teleport, electric, tech, stealth, healing, red | magic, psychic, aquatic, fire, ice, giants, kids, mortal |
 | dc:Wonder Woman → Flashpoint Wonder Woman | red, flight, magic, psychic, electric, stealth, healing | aquatic, fire, ice, tech, teleport, giants, kids, mortal |
 | dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight, magic, psychic, electric, stealth, healing | red, aquatic, fire, ice, tech, teleport, giants, kids, mortal |
 | dc:Wonder Woman → Witching Hour Wonder Woman | red, magic, flight, psychic, electric, stealth, teleport, healing | aquatic, fire, ice, tech, giants, kids, mortal |
@@ -272,10 +272,10 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Thanos → Infinity Gauntlet Thanos | teleport, flight, magic, psychic, tech, healing, giants | aquatic, fire, ice, electric, stealth, red, kids, mortal |
 | mcu:Thanos → King Thanos | flight, magic, psychic, tech, teleport | mortal, aquatic, fire, ice, electric, stealth, healing, giants, red, kids |
 | mcu:The Punisher → Cosmic Ghost Rider | flight, magic, psychic, fire, tech, healing, red | mortal, aquatic, ice, electric, stealth, teleport, giants, kids |
-| mcu:Thor → Herald of Thunder Thor | flight, electric | — |
-| mcu:Thor → King Thor | electric, flight | — |
-| mcu:Thor → Necrosword Thor | electric | — |
-| mcu:Thor → Rune King Thor | magic | — |
+| mcu:Thor → Herald of Thunder Thor | flight, electric, magic, teleport, healing | psychic, aquatic, fire, ice, tech, stealth, giants, red, kids, mortal |
+| mcu:Thor → King Thor | electric, flight, magic, fire, teleport | psychic, aquatic, ice, tech, stealth, healing, giants, red, kids, mortal |
+| mcu:Thor → Necrosword Thor | electric, flight, magic, teleport | psychic, aquatic, fire, ice, tech, stealth, healing, giants, red, kids, mortal |
+| mcu:Thor → Rune King Thor | magic, flight, electric, teleport, healing | psychic, aquatic, fire, ice, tech, stealth, giants, red, kids, mortal |
 | mcu:Ultron → Infinity Ultron | tech, flight, psychic, teleport, healing, giants | magic, aquatic, fire, ice, electric, stealth, red, kids, mortal |
 | mcu:Ultron → Phalanx Ultron | tech, flight, psychic, healing, giants | magic, aquatic, fire, ice, electric, stealth, teleport, red, kids, mortal |
 | mcu:Ultron → Ultron Pym | tech, flight, psychic, teleport, healing, giants | magic, aquatic, fire, ice, electric, stealth, red, kids, mortal |

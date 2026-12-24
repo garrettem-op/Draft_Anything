@@ -13533,9 +13533,95 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
     }
   ]
 };
+/* Hourly campaign check, The two Flashes, Thor and their eight forms (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR = {
+  "dc:The Flash (Barry Allen)": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He channels the Speed Force energy around him into arcs of lightning.",
+      "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "A police scientist, he invented the cosmic treadmill for controlled time travel.",
+      "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "By vibrating his molecules at high frequency he can turn invisible.",
+      "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "dc:The Flash (Wally West)": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He generates white lightning and can project his electrical Speed Force energy.",
+      "source": "https://en.wikipedia.org/wiki/Wally_West",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "He can vibrate so fast that he becomes invisible to the naked eye.",
+      "source": "https://en.wikipedia.org/wiki/Wally_West",
+      "continuity": "DC Comics: any comic depiction of the character, with later series and adaptations counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Thor": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "Mjolnir is an enchanted hammer that only the worthy may lift.",
+      "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "He heals from most injuries much faster than a human being could.",
+      "source": "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -13806,7 +13892,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   mcu: Object.freeze({
     "Iron Man": ["flight", "powered-flight", "aquatic", "swimmer", "tech", "powered-armor", "inventor", "stealth", "infiltration"],
     "Captain America": ["stealth", "infiltration", "healing", "self-regeneration"],
-    "Thor": ["flight", "powered-flight", "electric", "electric-control", "teleport", "self-teleport", "portals", "teleports-others"],
+    "Thor": ["flight", "powered-flight", "magic", "magic-item", "electric", "electric-control", "teleport", "self-teleport", "portals", "teleports-others", "healing", "self-regeneration"],
     "Hulk": ["aquatic", "water-breathing", "healing", "self-regeneration", "giants", "giant-sized"],
     "Bruce Banner": ["tech", "powered-armor", "inventor"],
     "Smart Hulk": ["tech", "inventor", "giants", "giant-sized"],
@@ -14652,8 +14738,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Superman": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
     "Batman": ["flight", "pilot", "tech", "gadgets", "inventor", "stealth", "infiltration"],
     "Wonder Woman": ["flight", "natural-flight", "magic", "magic-item", "psychic", "telepathy", "electric", "electric-control", "electric-weapon", "stealth", "invisibility", "healing", "self-regeneration"],
-    "The Flash (Barry Allen)": ["healing", "self-regeneration"],
-    "The Flash (Wally West)": ["healing", "self-regeneration"],
+    "The Flash (Barry Allen)": ["electric", "electric-control", "tech", "inventor", "stealth", "invisibility", "healing", "self-regeneration"],
+    "The Flash (Wally West)": ["electric", "electric-control", "stealth", "invisibility", "healing", "self-regeneration"],
     "Green Lantern (Hal Jordan)": ["flight", "powered-flight", "tech", "gadgets", "healing", "self-regeneration", "heals-others"],
     "Green Lantern (John Stewart)": ["flight", "powered-flight", "tech", "gadgets"],
     "Aquaman": ["magic", "magic-item", "psychic", "telepathy", "aquatic", "water-breathing", "swimmer", "electric", "electric-control", "electric-weapon"],
