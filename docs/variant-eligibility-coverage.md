@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 318 |
 | Forms with at least one reviewed decision | 318 |
-| Reviewed form decisions | 2731 |
+| Reviewed form decisions | 2981 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -154,28 +154,28 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Princess Peach → Elephant Peach | flight, healing | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
 | games:Princess Peach → Radiant Peach | flight, magic, healing | kids, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
 | games:Princess Peach → Swordfighter Peach | flight, healing | kids, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
-| games:Ryu → Evil Ryu | teleport | — |
-| games:Ryu → Power of Nothingness Ryu | — | psychic |
+| games:Ryu → Evil Ryu | teleport, fire | flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, red, kids, mortal |
+| games:Ryu → Power of Nothingness Ryu | fire, electric, teleport | psychic, flight, magic, aquatic, ice, tech, stealth, healing, giants, red, kids, mortal |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |
-| games:Samus Aran → Gravity Suit Samus | aquatic | — |
-| games:Samus Aran → Metroid Suit Samus | tech | — |
-| games:Samus Aran → Phazon Suit Samus | tech | — |
-| games:Sephiroth → Bizarro Sephiroth | magic | — |
-| games:Sephiroth → Safer Sephiroth | flight, magic | — |
-| games:Shadow the Hedgehog → Doom Wings Shadow | flight | — |
-| games:Shadow the Hedgehog → Super Shadow | flight | — |
+| games:Samus Aran → Gravity Suit Samus | aquatic, flight, fire, ice, electric, tech | magic, psychic, stealth, teleport, healing, giants, red, kids, mortal |
+| games:Samus Aran → Metroid Suit Samus | tech, flight, ice, electric | magic, psychic, aquatic, fire, stealth, teleport, healing, giants, red, kids, mortal |
+| games:Samus Aran → Phazon Suit Samus | tech, flight, fire, ice, electric | magic, psychic, aquatic, stealth, teleport, healing, giants, red, kids, mortal |
+| games:Sephiroth → Bizarro Sephiroth | magic, flight, teleport, healing | psychic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
+| games:Sephiroth → Safer Sephiroth | flight, magic, teleport | psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, kids, mortal |
+| games:Shadow the Hedgehog → Doom Wings Shadow | flight, teleport, healing | magic, psychic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
+| games:Shadow the Hedgehog → Super Shadow | flight, teleport, healing | magic, psychic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
 | games:Shang Tsung → Crowned Shang Tsung | magic | — |
 | games:Shao Kahn → General Shao | red | mortal, teleport, healing |
-| games:Sonic the Hedgehog → Darkspine Sonic | flight | — |
-| games:Sonic the Hedgehog → Excalibur Sonic | — | red |
-| games:Sonic the Hedgehog → Hyper Sonic | flight | — |
-| games:Sonic the Hedgehog → Sonic the Werehog | — | giants |
-| games:Sonic the Hedgehog → Super Sonic | flight | — |
+| games:Sonic the Hedgehog → Darkspine Sonic | flight, fire, teleport, kids | magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, red, mortal |
+| games:Sonic the Hedgehog → Excalibur Sonic | flight, magic, teleport, kids | red, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, mortal |
+| games:Sonic the Hedgehog → Hyper Sonic | flight, teleport, kids | magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, mortal |
+| games:Sonic the Hedgehog → Sonic the Werehog | flight, teleport, kids | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, red, mortal |
+| games:Sonic the Hedgehog → Super Sonic | flight, teleport, kids | magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, mortal |
 | games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
-| games:Tails → Super Tails | flight | — |
-| games:Winston → Primal Rage Winston | — | tech |
-| games:Zelda → Light Dragon Zelda | flight, giants | — |
-| games:Zelda → Sheik (Princess Zelda) | stealth | — |
+| games:Tails → Super Tails | flight, aquatic, tech, kids | magic, psychic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
+| games:Winston → Primal Rage Winston | — | tech, flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
+| games:Zelda → Light Dragon Zelda | flight, giants, magic, psychic, teleport | aquatic, fire, ice, electric, tech, stealth, healing, red, kids, mortal |
+| games:Zelda → Sheik (Princess Zelda) | stealth, magic, psychic, teleport | flight, aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
 | harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
 | harrypotter:Credence Barebone → Obscurial Credence | flight | mortal |
 | harrypotter:Gellert Grindelwald → Grindelwald with Elder Wand | fire, magic | — |

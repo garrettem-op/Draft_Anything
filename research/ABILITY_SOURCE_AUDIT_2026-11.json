@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "bb5f18b0f664501df74b78caf40b37262738777b27aa8aeb086f436afecc3072",
- "grants": 2244,
+ "indexDigest": "4ebde9997bfeef6d575009818c22e3467163f04859d4429857292d3b4eb97585",
+ "grants": 2280,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1359,
-  "needs-review": 581,
+  "credible": 1373,
+  "needs-review": 603,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1510,
+  "automated": 1546,
   "none": 255
  },
  "byPool": {
@@ -53,8 +53,8 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 231,
-   "needs-review": 57,
+   "credible": 245,
+   "needs-review": 79,
    "investigate": 0,
    "unsourced": 17
   },
@@ -128,15 +128,15 @@
    "owner-ruling": 6,
    "corroborated": 0,
    "credible": 216,
-   "needs-review": 100,
+   "needs-review": 103,
    "investigate": 0,
    "unsourced": 73
   },
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 175,
-   "needs-review": 45,
+   "credible": 176,
+   "needs-review": 46,
    "investigate": 0,
    "unsourced": 14
   },
@@ -144,30 +144,30 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 122,
-   "needs-review": 50,
+   "needs-review": 52,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 31,
-   "needs-review": 21,
+   "credible": 34,
+   "needs-review": 23,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 103,
-   "needs-review": 19,
+   "credible": 107,
+   "needs-review": 20,
    "investigate": 0,
    "unsourced": 15
   },
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 79,
+   "credible": 80,
    "needs-review": 14,
    "investigate": 0,
    "unsourced": 9
@@ -175,24 +175,24 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 88,
-   "needs-review": 41,
+   "credible": 90,
+   "needs-review": 45,
    "investigate": 0,
    "unsourced": 17
   },
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 109,
-   "needs-review": 89,
+   "credible": 110,
+   "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 139,
-   "needs-review": 52,
+   "credible": 140,
+   "needs-review": 53,
    "investigate": 0,
    "unsourced": 4
   },
@@ -200,15 +200,15 @@
    "owner-ruling": 7,
    "corroborated": 0,
    "credible": 129,
-   "needs-review": 40,
+   "needs-review": 42,
    "investigate": 0,
    "unsourced": 13
   },
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 100,
-   "needs-review": 93,
+   "credible": 101,
+   "needs-review": 95,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 17,
+   "needs-review": 18,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1064,
-  "needs-review": 554,
+  "credible": 1078,
+  "needs-review": 576,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
-  "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 664,
+  "community\tminecraft.wiki": 7,
+  "community\ten.wikipedia.org": 671,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 832,
+  "community\t*.fandom.com": 852,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -274,15 +274,15 @@
   "editorial\tgiantbomb.com": 7,
   "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
-  "community\tssbwiki.com": 4,
+  "community\tssbwiki.com": 5,
   "community\tthewitcher3.wiki.fextralife.com": 2,
   "community\twikirby.com": 13,
   "community\tgame8.co": 1,
   "community\tgamerguides.com": 1,
   "community\twikibound.info": 2,
-  "community\traymanpc.com": 1,
+  "community\traymanpc.com": 2,
   "official\tcsassets.nintendo.com": 1,
-  "community\tkhwiki.com": 1,
+  "community\tkhwiki.com": 2,
   "game-data\tbulbapedia.bulbagarden.net": 4,
   "community\tstarwars.archivum.wiki": 1,
   "community\tranker.com": 3,
@@ -1217,6 +1217,21 @@
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
+   "conditionId": "condition:games:Sly Cooper:electric",
+   "id": "games:Sly Cooper",
+   "character": "Sly Cooper",
+   "tag": "electric",
+   "continuity": "Every game, series, film and comic in the Sly Cooper series, counted the same",
+   "dependencyType": "power-up",
+   "dependency": "With power-ups in the first two games",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "owner-ruling-needed",
+   "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:games:Dr. Neo Cortex:flight",
    "id": "games:Dr. Neo Cortex",
    "character": "Dr. Neo Cortex",
@@ -1289,6 +1304,36 @@
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
    "proposedHandling": "owner-ruling-needed",
    "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:games:Tifa Lockhart:magic",
+   "id": "games:Tifa Lockhart",
+   "character": "Tifa Lockhart",
+   "tag": "magic",
+   "continuity": "Every game, series, film and comic in Final Fantasy VII and its related games and films, counted the same",
+   "dependencyType": "power-up",
+   "dependency": "Through equipped Materia",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "owner-ruling-needed",
+   "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:games:Sora:aquatic",
+   "id": "games:Sora",
+   "character": "Sora",
+   "tag": "aquatic",
+   "continuity": "Every game, series, film and comic in the Kingdom Hearts series, counted the same",
+   "dependencyType": "self-transformation",
+   "dependency": "In his Atlantica form",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "A form the character takes at will, by their own power.",
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
@@ -12180,6 +12225,32 @@
    "id": "games:Zelda",
    "pool": "games",
    "character": "Zelda",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ssbwiki.com/Zelda_(SSBU)"
+  },
+  {
+   "id": "games:Zelda",
+   "pool": "games",
+   "character": "Zelda",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Princess_Zelda"
+  },
+  {
+   "id": "games:Zelda",
+   "pool": "games",
+   "character": "Zelda",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -12188,6 +12259,20 @@
     "community"
    ],
    "source": "https://www.ssbwiki.com/Farore%27s_Wind"
+  },
+  {
+   "id": "games:Zelda",
+   "pool": "games",
+   "character": "Zelda",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Princess_Zelda"
   },
   {
    "id": "games:Ganondorf",
@@ -12259,6 +12344,19 @@
    "id": "games:Samus Aran",
    "pool": "games",
    "character": "Samus Aran",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://metroid.fandom.com/wiki/Plasma_Beam"
+  },
+  {
+   "id": "games:Samus Aran",
+   "pool": "games",
+   "character": "Samus Aran",
    "tag": "ice",
    "status": "credible",
    "checkedBy": "automated",
@@ -12295,6 +12393,19 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Fights in the Chozo Power Suit"
+  },
+  {
+   "id": "games:Samus Aran",
+   "pool": "games",
+   "character": "Samus Aran",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Metroid_Dread"
   },
   {
    "id": "games:Kirby",
@@ -12835,6 +12946,20 @@
    "id": "games:Tails",
    "pool": "games",
    "character": "Tails",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)"
+  },
+  {
+   "id": "games:Tails",
+   "pool": "games",
+   "character": "Tails",
    "tag": "tech",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -12903,9 +13028,37 @@
    "id": "games:Shadow the Hedgehog",
    "pool": "games",
    "character": "Shadow the Hedgehog",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://sonic.fandom.com/wiki/Shadow_the_Hedgehog"
+  },
+  {
+   "id": "games:Shadow the Hedgehog",
+   "pool": "games",
+   "character": "Shadow the Hedgehog",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://sonic.fandom.com/wiki/Shadow_the_Hedgehog"
+  },
+  {
+   "id": "games:Shadow the Hedgehog",
+   "pool": "games",
+   "character": "Shadow the Hedgehog",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -13112,6 +13265,20 @@
     "community"
    ],
    "source": "https://uncharted.fandom.com/wiki/Nathan_Drake"
+  },
+  {
+   "id": "games:Sully",
+   "pool": "games",
+   "character": "Sully",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Victor_Sullivan"
   },
   {
    "id": "games:Joel Miller",
@@ -13358,6 +13525,36 @@
    "id": "games:Sly Cooper",
    "pool": "games",
    "character": "Sly Cooper",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://slycooper.fandom.com/wiki/Power-up"
+  },
+  {
+   "id": "games:Sly Cooper",
+   "pool": "games",
+   "character": "Sly Cooper",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://slycooper.fandom.com/wiki/Power-up",
+   "gate": "candidate",
+   "gateNote": "With power-ups in the first two games"
+  },
+  {
+   "id": "games:Sly Cooper",
+   "pool": "games",
+   "character": "Sly Cooper",
    "tag": "stealth",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -13415,6 +13612,19 @@
    "pool": "games",
    "character": "Spyro",
    "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spyro_(character)"
+  },
+  {
+   "id": "games:Spyro",
+   "pool": "games",
+   "character": "Spyro",
+   "tag": "aquatic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
@@ -13487,6 +13697,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Tomb_Raider"
+  },
+  {
+   "id": "games:Solid Snake",
+   "pool": "games",
+   "character": "Solid Snake",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://metalgear.fandom.com/wiki/Solid_Snake"
   },
   {
    "id": "games:Solid Snake",
@@ -13567,6 +13791,34 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Rising:_Revengeance"
+  },
+  {
+   "id": "games:Sam Fisher",
+   "pool": "games",
+   "character": "Sam Fisher",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://splintercell.fandom.com/wiki/Sam_Fisher"
+  },
+  {
+   "id": "games:Sam Fisher",
+   "pool": "games",
+   "character": "Sam Fisher",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://splintercell.fandom.com/wiki/Sam_Fisher"
   },
   {
    "id": "games:Sam Fisher",
@@ -13676,7 +13928,60 @@
    "id": "games:Yennefer",
    "pool": "games",
    "character": "Yennefer",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://witcher.fandom.com/wiki/Yennefer_of_Vengerberg"
+  },
+  {
+   "id": "games:Yennefer",
+   "pool": "games",
+   "character": "Yennefer",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://witcher.fandom.com/wiki/Yennefer_of_Vengerberg"
+  },
+  {
+   "id": "games:Yennefer",
+   "pool": "games",
+   "character": "Yennefer",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://witcher.fandom.com/wiki/Yennefer_of_Vengerberg/Netflix_series"
+  },
+  {
+   "id": "games:Yennefer",
+   "pool": "games",
+   "character": "Yennefer",
    "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://witcher.fandom.com/wiki/Yennefer_of_Vengerberg"
+  },
+  {
+   "id": "games:Yennefer",
+   "pool": "games",
+   "character": "Yennefer",
+   "tag": "healing",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 1,
@@ -14146,6 +14451,20 @@
    "source": "https://en.wikipedia.org/wiki/Pac-Man_(character)"
   },
   {
+   "id": "games:Wreck-It Ralph",
+   "pool": "games",
+   "character": "Wreck-It Ralph",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://walt--disney.fandom.com/wiki/Wreck-It_Ralph_(character)"
+  },
+  {
    "id": "games:Mega Man",
    "pool": "games",
    "character": "Mega Man",
@@ -14284,6 +14603,20 @@
    "id": "games:Ryu",
    "pool": "games",
    "character": "Ryu",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Ryu"
+  },
+  {
+   "id": "games:Ryu",
+   "pool": "games",
+   "character": "Ryu",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -14387,6 +14720,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Lin Kuei cryomancer who freezes opponents (Mortal Kombat)"
+  },
+  {
+   "id": "games:Sub-Zero",
+   "pool": "games",
+   "character": "Sub-Zero",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sub-Zero_(Mortal_Kombat)"
   },
   {
    "id": "games:Raiden (MK)",
@@ -14527,6 +14874,59 @@
    "id": "games:Sephiroth",
    "pool": "games",
    "character": "Sephiroth",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  {
+   "id": "games:Sephiroth",
+   "pool": "games",
+   "character": "Sephiroth",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  {
+   "id": "games:Sephiroth",
+   "pool": "games",
+   "character": "Sephiroth",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  {
+   "id": "games:Sephiroth",
+   "pool": "games",
+   "character": "Sephiroth",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  {
+   "id": "games:Sephiroth",
+   "pool": "games",
+   "character": "Sephiroth",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -14535,6 +14935,21 @@
     "community"
    ],
    "source": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  {
+   "id": "games:Tifa Lockhart",
+   "pool": "games",
+   "character": "Tifa Lockhart",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://finalfantasy.fandom.com/wiki/Tifa_Lockhart",
+   "gate": "candidate",
+   "gateNote": "Through equipped Materia"
   },
   {
    "id": "games:Aerith Gainsborough",
@@ -14589,6 +15004,21 @@
     "community"
    ],
    "source": "https://kingdomhearts.fandom.com/wiki/Sora"
+  },
+  {
+   "id": "games:Sora",
+   "pool": "games",
+   "character": "Sora",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Atlantica",
+   "gate": "candidate",
+   "gateNote": "In his Atlantica form"
   },
   {
    "id": "games:Sora",
@@ -14808,6 +15238,90 @@
    "gateNote": "Requires Elytra item (rocket boosts for powered flight)"
   },
   {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Enchanting"
+  },
+  {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Potion"
+  },
+  {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Enchanting"
+  },
+  {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Trident"
+  },
+  {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Potion"
+  },
+  {
+   "id": "games:Steve",
+   "pool": "games",
+   "character": "Steve",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://minecraft.wiki/w/Ender_Pearl"
+  },
+  {
    "id": "games:Creeper",
    "pool": "games",
    "character": "Creeper",
@@ -14908,6 +15422,19 @@
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://raymanpc.com/wiki/en/Rayman"
+  },
+  {
+   "id": "games:Rayman",
+   "pool": "games",
+   "character": "Rayman",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -15229,6 +15756,20 @@
     "community"
    ],
    "source": "https://starcraft.fandom.com/wiki/Sarah_Kerrigan"
+  },
+  {
+   "id": "games:Widowmaker",
+   "pool": "games",
+   "character": "Widowmaker",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://overwatch.fandom.com/wiki/Widowmaker"
   },
   {
    "id": "games:Agent 47",

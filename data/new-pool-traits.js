@@ -51,14 +51,14 @@
    dc:"Starfire",
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
-   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
-   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak",
+   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
@@ -95,6 +95,14 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:games:Reinhardt":{reason:"Under the armor he is an ordinary human in his sixties with no powers of his own.",url:"https://en.wikipedia.org/wiki/Reinhardt_(Overwatch)"},
+   "mortal:games:Solid Snake":{reason:"He is a cloned human whose skill comes from years of training, with no power beyond that.",url:"https://metalgear.fandom.com/wiki/Solid_Snake"},
+   "kids:games:Sonic the Hedgehog":{reason:"He has been written as a fifteen-year-old since Sonic Adventure.",url:"https://sonic.fandom.com/wiki/Sonic_the_Hedgehog"},
+   "kids:games:Sora":{reason:"He is fourteen in the first game and only fifteen or sixteen in the ones that follow.",url:"https://www.khwiki.com/Sora"},
+   "kids:games:Spyro":{reason:"He is a young dragon, the smallest of his kind among grown elders.",url:"https://en.wikipedia.org/wiki/Spyro_(character)"},
+   "kids:games:Tails":{reason:"His official age is eight, and he is Sonic's little brother in all but blood.",url:"https://sonic.fandom.com/wiki/Miles_%22Tails%22_Prower"},
+   "mortal:games:Tifa Lockhart":{reason:"She is a human trained in martial arts, without Mako or Jenova cells in her body.",url:"https://en.wikipedia.org/wiki/Tifa_Lockhart"},
+   "mortal:games:Tom Nook":{reason:"He is an ordinary townsfolk raccoon who runs a shop and shows no superpowers.",url:"https://en.wikipedia.org/wiki/Tom_Nook"},
    "kids:games:Kirby":{reason:"The first game's story presents him as a young and agile boy, and the series keeps him childlike.",url:"https://wikirby.com/wiki/Kirby"},
    "kids:games:Knuckles":{reason:"The games give his age as sixteen, a teenager like many of Sonic's friends.",url:"https://sonic.fandom.com/wiki/Knuckles_the_Echidna"},
    "mortal:games:Marcus Fenix":{reason:"He is a human soldier of the Coalition of Ordered Governments with no powers or implants.",url:"https://en.wikipedia.org/wiki/Marcus_Fenix"},

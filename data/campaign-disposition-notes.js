@@ -24771,6 +24771,284 @@ const notes={
    "Ratchet is an alien with an arsenal of impossible machines, so he is not an ordinary human."
   ]
  },
+ "games:Rayman": {
+  "magic": [
+   "no",
+   "Rayman is helped by fairies and Lums, while his own fighting is flying fists and a spinning hairdo."
+  ],
+  "psychic": [
+   "no",
+   "Rayman beats opponents with fists that fly off his body; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Rayman's attacks are fists that fly off his body; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rayman's attacks are fists that fly off his body; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rayman's attacks are fists that fly off his body; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rayman fires powered-up fists from laundry powder cans in one game, but he has no machines or gadgets of his own."
+  ],
+  "stealth": [
+   "no",
+   "Rayman confronts opponents openly with fists that fly off his body; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Rayman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Rayman survives through dodging and gliding clear; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rayman has been shrunk to the size of an ant in Rayman Mini; growing to giant size is not among his powers."
+  ],
+  "women": [
+   "no",
+   "Rayman is male and is written as he throughout the Rayman series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rayman wears purple with a red scarf or hood in some games, so red is an accent on a purple design."
+  ],
+  "kids": [
+   "no",
+   "Rayman is an adult in the Rayman series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rayman is a limbless hero made to protect his world, with flying fists and helicopter hair beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Reinhardt": {
+  "flight": [
+   "no",
+   "Reinhardt charges forward on a rocket thruster that keeps him on the ground from start to finish."
+  ],
+  "magic": [
+   "no",
+   "Reinhardt's abilities come from Crusader armor, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Reinhardt beats opponents with a rocket hammer and a barrier shield; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Reinhardt fights on land with a rocket hammer and a barrier shield; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Reinhardt's attacks are a rocket hammer and a barrier shield; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Reinhardt's attacks are a rocket hammer and a barrier shield; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Reinhardt confronts opponents openly with a rocket hammer and a barrier shield; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Reinhardt crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Reinhardt survives through a barrier field and heavy armor; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Reinhardt stands about seven feet four inches in full armor, close to the eight-foot line but under it."
+  ],
+  "women": [
+   "no",
+   "Reinhardt is male and is written as he throughout the Overwatch series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Reinhardt's signature look is gray Crusader armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Reinhardt is a man in his sixties in the Overwatch series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Ryu": {
+  "flight": [
+   "no",
+   "Ryu rises with the Shoryuken and spins across the arena with a hurricane kick, and lands right after each."
+  ],
+  "magic": [
+   "no",
+   "Ryu uses ki built up by training; the Satsui no Hado is a dark side of that ki and not sorcery."
+  ],
+  "psychic": [
+   "no",
+   "Ryu trains to keep a calm mind and master a dark urge, which is discipline and not power over other minds."
+  ],
+  "aquatic": [
+   "no",
+   "Ryu fights on land with the Hadoken, Shoryuken and spinning kicks; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Ryu's attacks are the Hadoken, Shoryuken and spinning kicks; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Ryu relies on martial arts training and ki rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ryu confronts opponents openly with the Hadoken, Shoryuken and spinning kicks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Ryu survives through blocking and parrying; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ryu is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ryu is male and is written as he throughout the Street Fighter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ryu's signature look is a white karate gi with a red headband; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ryu is an adult in the Street Fighter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ryu throws blasts of energy from his hands, so he is far past an ordinary human fighter."
+  ]
+ },
+ "games:Ryu|Evil Ryu": {
+  "flight": [
+   "no",
+   "Evil Ryu gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Evil Ryu's abilities come from martial arts training and ki, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Evil Ryu beats opponents with the Hadoken, Shoryuken and spinning kicks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Evil Ryu fights on land with the Hadoken, Shoryuken and spinning kicks; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Evil Ryu's attacks are the Hadoken, Shoryuken and spinning kicks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Evil Ryu has lost the calm that the Denjin techniques need and fights with the dark energy of the Satsui no Hado."
+  ],
+  "tech": [
+   "no",
+   "Evil Ryu relies on martial arts training and ki rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Evil Ryu confronts opponents openly with the Hadoken, Shoryuken and spinning kicks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Evil Ryu carries a gaping hole in his chest that never closes, the opposite of healing."
+  ],
+  "giants": [
+   "no",
+   "Evil Ryu is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Evil Ryu is male and is written as he throughout the Street Fighter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Evil Ryu's signature look is a dark, torn gi with glowing eyes and a wound in the chest; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Evil Ryu is an adult in the Street Fighter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Evil Ryu is a wandering martial artist, with ki attacks such as the Hadoken beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Ryu|Power of Nothingness Ryu": {
+  "flight": [
+   "no",
+   "Power of Nothingness Ryu gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Power of Nothingness Ryu's abilities come from martial arts training and ki, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Power of Nothingness Ryu beats opponents with the Hadoken, Shoryuken and spinning kicks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Power of Nothingness Ryu fights on land with the Hadoken, Shoryuken and spinning kicks; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Power of Nothingness Ryu's attacks are the Hadoken, Shoryuken and spinning kicks; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Power of Nothingness Ryu relies on martial arts training and ki rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Power of Nothingness Ryu confronts opponents openly with the Hadoken, Shoryuken and spinning kicks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Power of Nothingness Ryu survives through blocking and parrying; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Power of Nothingness Ryu is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Power of Nothingness Ryu is male and is written as he throughout the Street Fighter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Power of Nothingness Ryu's signature look is a white karate gi with a red headband; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Power of Nothingness Ryu is an adult in the Street Fighter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Power of Nothingness Ryu is a wandering martial artist, with ki attacks such as the Hadoken beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "games:Sagat": {
   "flight": [
    "no",
@@ -24955,6 +25233,632 @@ const notes={
   "mortal": [
    "no",
    "Dark Sakura has Ashura Senku, a documented teleport, plus Satsui no Hado power."
+  ]
+ },
+ "games:Sam Fisher": {
+  "flight": [
+   "no",
+   "Sam Fisher is flown to and from missions by other people and does his own work on foot."
+  ],
+  "magic": [
+   "no",
+   "Sam Fisher's abilities come from training and spy gear, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sam Fisher marks targets by watching and listening carefully, with skill and equipment rather than a sixth sense."
+  ],
+  "aquatic": [
+   "no",
+   "Sam Fisher is a former SEAL who feels at home in water, but he holds his breath like any trained human diver."
+  ],
+  "fire": [
+   "no",
+   "Sam Fisher's attacks are silent takedowns and a modular rifle; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sam Fisher's attacks are silent takedowns and a modular rifle; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Sam Fisher crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sam Fisher survives through darkness and a stealth suit; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sam Fisher is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sam Fisher is male and is written as he throughout the Splinter Cell series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sam Fisher's signature look is a black stealth suit with green goggles; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sam Fisher is an adult in the Splinter Cell series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Samus Aran": {
+  "magic": [
+   "no",
+   "Samus Aran's abilities come from Chozo technology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Samus Aran beats opponents with an arm cannon with beams and missiles; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Samus walks slowly and sinks in water with her regular suit; moving freely there takes the Gravity Suit, a separate pick."
+  ],
+  "teleport": [
+   "no",
+   "Samus dashes quickly with the suit's boosters, and she travels between worlds by gunship."
+  ],
+  "healing": [
+   "no",
+   "Samus Aran survives through the Power Suit and energy tanks; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Samus Aran is six feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Samus has a red helmet and chest piece, but the suit as a whole is orange."
+  ],
+  "kids": [
+   "no",
+   "Samus Aran is an adult in the Metroid series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Samus carries Chozo and Metroid DNA and grew up in alien training, so she is more than an ordinary human."
+  ]
+ },
+ "games:Samus Aran|Gravity Suit Samus": {
+  "magic": [
+   "no",
+   "Gravity Suit Samus's abilities come from Chozo technology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gravity Suit Samus beats opponents with an arm cannon with beams and missiles; she does not read minds, control them or move objects by thought."
+  ],
+  "stealth": [
+   "no",
+   "Gravity Suit Samus trades hiding for raw strength, and the Phantom Cloak is not one of its functions."
+  ],
+  "teleport": [
+   "no",
+   "Gravity Suit Samus crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gravity Suit Samus survives through the Power Suit and energy tanks; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gravity Suit Samus is six feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Gravity Suit Samus's signature look is a purple Power Suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gravity Suit Samus is an adult in the Metroid series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gravity Suit Samus is a human infused with Chozo and Metroid DNA, with hybrid genes and the Power Suit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Samus Aran|Metroid Suit Samus": {
+  "magic": [
+   "no",
+   "Metroid Suit Samus's abilities come from Chozo technology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Metroid Suit Samus beats opponents with the Hyper Beam and energy drain; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Metroid Suit Samus fights on land, in the air or in space with the Hyper Beam and energy drain; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Metroid Suit Samus replaces her usual beams with the Hyper Beam, which destroys targets without burning them."
+  ],
+  "stealth": [
+   "no",
+   "Metroid Suit Samus fires a beam that wipes out all in its path, and she has no more need to hide."
+  ],
+  "teleport": [
+   "no",
+   "Metroid Suit Samus crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Metroid Suit Samus survives through the Power Suit and energy tanks; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Metroid Suit Samus is six feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Metroid Suit Samus's signature look is a dark suit with a Metroid pattern and blue glow; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Metroid Suit Samus is an adult in the Metroid series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Metroid Suit Samus is a human infused with Chozo and Metroid DNA, with hybrid genes and the Power Suit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Samus Aran|Phazon Suit Samus": {
+  "magic": [
+   "no",
+   "Phazon Suit Samus's abilities come from Chozo technology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Phazon Suit Samus beats opponents with an arm cannon with beams and missiles; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Phazon Suit Samus fights on land, in the air or in space with an arm cannon with beams and missiles; she is not a water fighter and does not breathe or control water."
+  ],
+  "stealth": [
+   "no",
+   "Phazon Suit Samus is dark in color, but the suit only protects against Phazon and does not conceal her."
+  ],
+  "teleport": [
+   "no",
+   "Phazon Suit Samus crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Phazon Suit Samus survives through the Power Suit and energy tanks; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Phazon Suit Samus is six feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Phazon Suit Samus is black and silver, with red only in the visor and lights."
+  ],
+  "kids": [
+   "no",
+   "Phazon Suit Samus is an adult in the Metroid series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Phazon Suit Samus is a human infused with Chozo and Metroid DNA, with hybrid genes and the Power Suit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sarah Kerrigan": {
+  "flight": [
+   "no",
+   "Kerrigan uses the bony wings on her back as blades; they are described as weapons and not as a way to fly."
+  ],
+  "magic": [
+   "no",
+   "Sarah Kerrigan's abilities come from psionic talent and zerg infestation, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Sarah Kerrigan fights on land, in the air or in space with psionic blasts and bladed wings; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kerrigan burns with flame only in her final Xel'naga shape, at the very end of the story."
+  ],
+  "ice": [
+   "no",
+   "Sarah Kerrigan's attacks are psionic blasts and bladed wings; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kerrigan can raise psionic storms, which burn minds and bodies with psychic energy and not with lightning."
+  ],
+  "tech": [
+   "no",
+   "Kerrigan wore a Ghost suit early on, but the Queen of Blades relies on her own body and mind."
+  ],
+  "teleport": [
+   "no",
+   "Sarah Kerrigan crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Sarah Kerrigan is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Kerrigan has red hair as a human, but the Queen of Blades is purple and green all over."
+  ],
+  "kids": [
+   "no",
+   "Sarah Kerrigan is an adult in the StarCraft series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kerrigan is one of the strongest psychics alive and half zerg, so she is not an ordinary human."
+  ]
+ },
+ "games:Scorpion": {
+  "flight": [
+   "no",
+   "Scorpion gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Scorpion was raised from the dead by the sorcerer Quan Chi; the magic was done to him and not by him."
+  ],
+  "psychic": [
+   "no",
+   "Scorpion beats opponents with a rope spear and hellfire; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Scorpion fights on land with a rope spear and hellfire; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Scorpion's attacks are a rope spear and hellfire; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Scorpion's attacks are a rope spear and hellfire; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Scorpion relies on hellfire and his undead state rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Scorpion wears a ninja mask, but he calls his enemy over with a shout and a spear; the role alone is not a feat."
+  ],
+  "healing": [
+   "no",
+   "Scorpion returned from death through another man's power, and closing wounds is not one of his skills."
+  ],
+  "giants": [
+   "no",
+   "Scorpion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Scorpion is male and is written as he throughout the Mortal Kombat series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Scorpion dresses in yellow, a color picked to stand for fire against the blue of Sub-Zero."
+  ],
+  "kids": [
+   "no",
+   "Scorpion is an adult in the Mortal Kombat series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Scorpion is an undead specter with hellfire at his command, so he is nothing like an ordinary human."
+  ]
+ },
+ "games:Sephiroth": {
+  "aquatic": [
+   "no",
+   "Sephiroth fights on land with a very long sword and powerful magic; he is not a water fighter and does not breathe or control water."
+  ],
+  "tech": [
+   "no",
+   "Sephiroth relies on Jenova cells and magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sephiroth appears to Cloud in visions and walks openly into the places he wants to destroy."
+  ],
+  "healing": [
+   "no",
+   "Sephiroth keeps returning by force of will through Jenova and the Lifestream, which is a rebirth and not the closing of wounds."
+  ],
+  "giants": [
+   "no",
+   "Sephiroth is a tall man, and only his monster shapes at the end of the game are larger; those are separate picks."
+  ],
+  "women": [
+   "no",
+   "Sephiroth is male and is written as he throughout Final Fantasy VII and its related games and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sephiroth's signature look is a black coat and silver hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sephiroth is an adult in Final Fantasy VII and its related games and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sephiroth was injected with alien cells before he was born and can destroy a planet, so he is no ordinary human."
+  ]
+ },
+ "games:Sephiroth|Bizarro Sephiroth": {
+  "psychic": [
+   "no",
+   "Bizarro Sephiroth is past playing with Cloud's mind and fights the whole party with Heartless Angel and Stigma."
+  ],
+  "aquatic": [
+   "no",
+   "Bizarro Sephiroth fights on land with Heartless Angel, Stigma and Bizarro Energy; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bizarro Sephiroth fights with Heartless Angel and Stigma, and flame is not what it uses."
+  ],
+  "ice": [
+   "no",
+   "Bizarro Sephiroth fights with Heartless Angel and Stigma, and none of it freezes the party."
+  ],
+  "electric": [
+   "no",
+   "Bizarro Sephiroth fights with Heartless Angel and Stigma, and none of it is lightning."
+  ],
+  "tech": [
+   "no",
+   "Bizarro Sephiroth relies on Jenova cells and magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bizarro Sephiroth waits at the center of the planet for the party and has nowhere to hide."
+  ],
+  "giants": [
+   "no",
+   "Bizarro Sephiroth looks huge on the battle screen, but no height is stated for this shape in the game."
+  ],
+  "women": [
+   "no",
+   "Bizarro Sephiroth is male and is written as he throughout Final Fantasy VII and its related games and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bizarro Sephiroth's signature look is a black coat and silver hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bizarro Sephiroth is an adult in Final Fantasy VII and its related games and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bizarro Sephiroth is a super-soldier made with Jenova cells, with flight, magic, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sephiroth|Safer Sephiroth": {
+  "psychic": [
+   "no",
+   "Safer Sephiroth is past playing with Cloud's mind and fights the whole party with Supernova and Shadow Flare."
+  ],
+  "aquatic": [
+   "no",
+   "Safer Sephiroth fights on land with Supernova, Pale Horse and Shadow Flare; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Safer Sephiroth fights with Supernova and Shadow Flare, and flame is not what it uses."
+  ],
+  "ice": [
+   "no",
+   "Safer Sephiroth fights with Supernova and Shadow Flare, and none of it freezes the party."
+  ],
+  "electric": [
+   "no",
+   "Safer Sephiroth fights with Supernova and Shadow Flare, and none of it is lightning."
+  ],
+  "tech": [
+   "no",
+   "Safer Sephiroth relies on Jenova cells and magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Safer Sephiroth waits at the center of the planet for the party and has nowhere to hide."
+  ],
+  "healing": [
+   "no",
+   "Safer Sephiroth raises walls against attacks to stay alive and never mends the damage he takes."
+  ],
+  "giants": [
+   "no",
+   "Safer Sephiroth is drawn large against the sky, but no height is stated for this shape in the game."
+  ],
+  "women": [
+   "no",
+   "Safer Sephiroth is male and is written as he throughout Final Fantasy VII and its related games and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Safer Sephiroth's signature look is pale skin with white and black wings; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Safer Sephiroth is an adult in Final Fantasy VII and its related games and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Safer Sephiroth is a super-soldier made with Jenova cells, with flight, magic, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Shadow the Hedgehog": {
+  "magic": [
+   "no",
+   "Shadow draws on Chaos energy, a force of nature in his world that needs no spells."
+  ],
+  "psychic": [
+   "no",
+   "Shadow can sense the Black Arms through a shared bond of blood, yet he reads and controls no minds."
+  ],
+  "aquatic": [
+   "no",
+   "Shadow skates across land and water at high speed and shows no swimming or underwater power."
+  ],
+  "fire": [
+   "no",
+   "Shadow skates on shoes with flaming exhaust, but his attacks are Chaos energy and speed."
+  ],
+  "ice": [
+   "no",
+   "Shadow the Hedgehog's attacks are Chaos Spears and spin attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Shadow throws Chaos Spears of yellow energy that wound or stun; they are Chaos energy and not electricity."
+  ],
+  "tech": [
+   "no",
+   "Shadow was created in a laboratory as a living being, and he fights with his own Chaos powers."
+  ],
+  "stealth": [
+   "no",
+   "Shadow works as an agent for G.U.N., but he takes on missions by crashing through the front."
+  ],
+  "giants": [
+   "no",
+   "Shadow the Hedgehog is about three feet four inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Shadow the Hedgehog is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Shadow is black with red stripes on his quills and limbs, so red is the accent and black the main color."
+  ],
+  "kids": [
+   "no",
+   "Shadow the Hedgehog is an ageless being created fifty years ago in the Sonic the Hedgehog series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Shadow the Hedgehog is an artificial, ageless hedgehog, with Chaos powers and super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Shadow the Hedgehog|Doom Wings Shadow": {
+  "magic": [
+   "no",
+   "Doom Wings Shadow's abilities come from Chaos energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Doom Wings Shadow beats opponents with Chaos Spears and spin attacks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Doom Wings Shadow fights on land with Chaos Spears and spin attacks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Doom Wings Shadow's attacks are Chaos Spears and spin attacks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Doom Wings Shadow's attacks are Chaos Spears and spin attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Doom Wings Shadow's attacks are Chaos Spears and spin attacks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Doom Wings Shadow relies on Chaos energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Doom Wings Shadow confronts opponents openly with Chaos Spears and spin attacks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Doom Wings Shadow is about three feet four inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Doom Wings Shadow is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Doom Wings Shadow's signature look is black quills with red stripes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Doom Wings Shadow is an ageless being created fifty years ago in the Sonic the Hedgehog series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Doom Wings Shadow is an artificial, ageless hedgehog, with Chaos powers and super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Shadow the Hedgehog|Super Shadow": {
+  "magic": [
+   "no",
+   "Super Shadow's abilities come from Chaos energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Super Shadow beats opponents with Chaos Spears and spin attacks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Super Shadow fights on land with Chaos Spears and spin attacks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Super Shadow's attacks are Chaos Spears and spin attacks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Super Shadow's attacks are Chaos Spears and spin attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Super Shadow's attacks are Chaos Spears and spin attacks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Super Shadow relies on Chaos energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Super Shadow confronts opponents openly with Chaos Spears and spin attacks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Super Shadow is about three feet four inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Super Shadow is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Super Shadow's signature look is golden quills with red stripes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Super Shadow is an ageless being created fifty years ago in the Sonic the Hedgehog series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Super Shadow is an artificial, ageless hedgehog, with Chaos powers and super speed beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "games:Shang Tsung": {
@@ -25153,6 +26057,430 @@ const notes={
    "His father made him a physically improved perfect soldier, he boosts his axe with dark magic, and his Fatal Blow is titled War God."
   ]
  },
+ "games:Sly Cooper": {
+  "magic": [
+   "no",
+   "Sly Cooper learned his tricks from the Thievius Raccoonus, a book of thief skills and not of spells."
+  ],
+  "psychic": [
+   "no",
+   "Sly Cooper beats opponents with a hooked cane and family thief moves; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sly Cooper admits that he can't swim, and falling in water costs him dearly."
+  ],
+  "fire": [
+   "no",
+   "Sly Cooper can wear a samurai costume that protects him from fire, but he has no fire attack."
+  ],
+  "ice": [
+   "no",
+   "Sly Cooper's attacks are a hooked cane and family thief moves; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Sly Cooper leaves computers and gadgets to his partner Bentley and depends on a cane and family moves."
+  ],
+  "teleport": [
+   "no",
+   "Sly Cooper crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sly Cooper survives through agility and hiding; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sly Cooper is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sly Cooper is male and is written as he throughout the Sly Cooper series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sly Cooper's signature look is gray fur with a blue shirt and cap; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sly Cooper is eighteen in the first game and older in the rest; his childhood appears only in a flashback."
+  ],
+  "mortal": [
+   "no",
+   "Sly Cooper turns invisible and slows down time with moves from the family book, beyond an ordinary person."
+  ]
+ },
+ "games:Solid Snake": {
+  "flight": [
+   "no",
+   "Solid Snake shoots helicopters down or rides in them while Otacon does the flying."
+  ],
+  "magic": [
+   "no",
+   "Solid Snake's abilities come from training and spy gear, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Solid Snake is the target when Psycho Mantis reads minds and wins by switching the controller."
+  ],
+  "aquatic": [
+   "no",
+   "Solid Snake enters bases by diving with breathing gear, the ordinary method of a trained human diver."
+  ],
+  "fire": [
+   "no",
+   "Solid Snake makes a torch from a lighter and a spray can to beat Big Boss once; it is a trick of the moment."
+  ],
+  "ice": [
+   "no",
+   "Solid Snake's attacks are close combat and silenced guns; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Solid Snake carries a stun knife late in life, but his usual weapons are a silenced pistol and his hands."
+  ],
+  "teleport": [
+   "no",
+   "Solid Snake crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Solid Snake survives through camouflage and body armor; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Solid Snake is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Solid Snake is male and is written as he throughout the Metal Gear series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Solid Snake's signature look is a blue-gray sneaking suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Solid Snake is a grown soldier in every game and an old man before his time in the last one."
+  ]
+ },
+ "games:Sonic the Hedgehog": {
+  "magic": [
+   "no",
+   "Sonic the Hedgehog's abilities come from his own speed, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sonic the Hedgehog beats opponents with spin attacks at super speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sonic cannot swim; he sinks like a stone and has to gulp air bubbles to stay alive under water."
+  ],
+  "fire": [
+   "no",
+   "Sonic can pick up a flame shield that burns for a while, and it is an item in a box rather than his power."
+  ],
+  "ice": [
+   "no",
+   "Sonic the Hedgehog's attacks are spin attacks at super speed; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sonic can pick up a lightning shield that draws in rings, and it is an item in a box rather than his power."
+  ],
+  "tech": [
+   "no",
+   "Sonic relies on his feet, while Tails builds and repairs the machines that he uses."
+  ],
+  "stealth": [
+   "no",
+   "Sonic the Hedgehog confronts opponents openly with spin attacks at super speed; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Sonic is said to be a quick healer, but in his adventures it is rings that save him from harm, not closing wounds."
+  ],
+  "giants": [
+   "no",
+   "Sonic the Hedgehog is about three feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sonic the Hedgehog is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sonic is blue from head to tail, and only his shoes are red."
+  ],
+  "mortal": [
+   "no",
+   "Sonic the Hedgehog is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sonic the Hedgehog|Darkspine Sonic": {
+  "magic": [
+   "no",
+   "Darkspine Sonic is filled with the World Rings' anger and hatred and uses it with his fists, not in spells."
+  ],
+  "psychic": [
+   "no",
+   "Darkspine Sonic beats opponents with spin attacks at super speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Darkspine Sonic fights on land with spin attacks at super speed; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Darkspine Sonic's attacks are spin attacks at super speed; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Darkspine Sonic's attacks are spin attacks at super speed; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Darkspine Sonic relies on his own speed rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Darkspine Sonic confronts opponents openly with spin attacks at super speed; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Darkspine Sonic survives through speed and rings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Darkspine Sonic is about three feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Darkspine Sonic is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Darkspine Sonic is purple with white markings, and red is not part of the main design."
+  ],
+  "mortal": [
+   "no",
+   "Darkspine Sonic is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sonic the Hedgehog|Excalibur Sonic": {
+  "psychic": [
+   "no",
+   "Excalibur Sonic beats opponents with the sword Excalibur; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Excalibur Sonic fights on land with the sword Excalibur; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Excalibur Sonic's attacks are the sword Excalibur; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Excalibur Sonic's attacks are the sword Excalibur; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Excalibur Sonic's attacks are the sword Excalibur; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Excalibur Sonic wears armor made by the power of sacred swords, and there is no machinery in it."
+  ],
+  "stealth": [
+   "no",
+   "Excalibur Sonic confronts opponents openly with the sword Excalibur; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Excalibur Sonic survives through speed and rings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Excalibur Sonic is about three feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Excalibur Sonic is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Excalibur Sonic's signature look is golden knight armor; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Excalibur Sonic is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sonic the Hedgehog|Hyper Sonic": {
+  "magic": [
+   "no",
+   "Hyper Sonic's abilities come from his own speed, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hyper Sonic beats opponents with spin attacks at super speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hyper Sonic fights on land with spin attacks at super speed; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hyper Sonic's attacks are spin attacks at super speed; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hyper Sonic's attacks are spin attacks at super speed; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hyper Sonic's attacks are spin attacks at super speed; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hyper Sonic relies on his own speed rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hyper Sonic confronts opponents openly with spin attacks at super speed; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Hyper Sonic survives through speed and rings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hyper Sonic is about three feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Hyper Sonic is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hyper Sonic's signature look is white quills that flash in many colors; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Hyper Sonic is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sonic the Hedgehog|Sonic the Werehog": {
+  "magic": [
+   "no",
+   "Sonic the Werehog's abilities come from his own speed, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sonic the Werehog beats opponents with heavy claws and stretching arms; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sonic the Werehog fights on land with heavy claws and stretching arms; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sonic the Werehog's attacks are heavy claws and stretching arms; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sonic the Werehog's attacks are heavy claws and stretching arms; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sonic the Werehog's attacks are heavy claws and stretching arms; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sonic the Werehog relies on his own speed rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sonic the Werehog confronts opponents openly with heavy claws and stretching arms; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Sonic the Werehog survives through speed and rings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sonic the Werehog grows bulkier and his arms stretch a long way, but he stands far below eight feet."
+  ],
+  "women": [
+   "no",
+   "Sonic the Werehog is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sonic the Werehog's signature look is dark blue fur with pale tips; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Sonic the Werehog is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Sonic the Hedgehog|Super Sonic": {
+  "magic": [
+   "no",
+   "Super Sonic's abilities come from his own speed, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Super Sonic beats opponents with spin attacks at super speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Super Sonic fights on land with spin attacks at super speed; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Super Sonic's attacks are spin attacks at super speed; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Super Sonic's attacks are spin attacks at super speed; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Super Sonic's attacks are spin attacks at super speed; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Super Sonic relies on his own speed rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Super Sonic confronts opponents openly with spin attacks at super speed; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Super Sonic survives through speed and rings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Super Sonic is about three feet three inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Super Sonic is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Super Sonic's signature look is golden quills and red eyes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Super Sonic is a hedgehog who runs faster than sound, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "games:Sonya Blade": {
   "flight": [
    "no",
@@ -25209,6 +26537,32 @@ const notes={
   "mortal": [
    "unresolved",
    "Same fact as her magic ruling: the origin of the Energy Rings in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
+  ]
+ },
+ "games:Sora": {
+  "psychic": [
+   "no",
+   "Sora has a heart that links him to many people, which is a bond and not a power to read or control minds."
+  ],
+  "tech": [
+   "no",
+   "Sora gets around in the Gummi Ship built by Chip and Dale, while in a fight he trusts the Keyblade and magic."
+  ],
+  "stealth": [
+   "no",
+   "Sora confronts opponents openly with the Keyblade and magic; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Sora is a short teenager in every game, and his Disney costumes make him smaller or stranger but not a giant."
+  ],
+  "women": [
+   "no",
+   "Sora is male and is written as he throughout the Kingdom Hearts series, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Sora wields a magic Keyblade and a full set of spells, so he is not an ordinary boy."
   ]
  },
  "games:Spawn": {
@@ -25287,6 +26641,584 @@ const notes={
    "He is an undead soldier of Hell who returned five years after his death and survives wounds no ordinary human could."
   ]
  },
+ "games:Spyro": {
+  "magic": [
+   "no",
+   "Spyro breathes his elements like any dragon of his world; the spells come from sorcerers he fights."
+  ],
+  "psychic": [
+   "no",
+   "Spyro beats opponents with fire breath and a horn charge; he does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Spyro fights with breath and horns, and leaves gadgets to the Professor who helps him."
+  ],
+  "stealth": [
+   "no",
+   "Spyro confronts opponents openly with fire breath and a horn charge; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Spyro steps through portals that link the dragon worlds, which are there for anyone to use."
+  ],
+  "healing": [
+   "no",
+   "Spyro gets his health back when Sparx eats a butterfly, so the dragonfly does the healing."
+  ],
+  "giants": [
+   "no",
+   "Spyro is about as big as a large dog, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Spyro is male and is written as he throughout the Spyro series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Spyro's signature look is purple scales with orange wings; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Spyro is a dragon who breathes fire, ice and lightning, so he is no ordinary creature."
+  ]
+ },
+ "games:Steve": {
+  "psychic": [
+   "no",
+   "Steve beats opponents with swords, bows and blocks; he does not read minds, control them or move objects by thought."
+  ],
+  "ice": [
+   "no",
+   "Steve can turn water to ice under enchanted boots to walk on it, but he freezes no enemies with it."
+  ],
+  "tech": [
+   "no",
+   "Steve can wire up redstone and minecarts, but his fights are won with swords, bows and enchantments."
+  ],
+  "healing": [
+   "no",
+   "Steve heals by eating and by drinking potions, so the food and the brew do the work."
+  ],
+  "giants": [
+   "no",
+   "Steve is just under two blocks tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Steve is male and is written as he throughout Minecraft and Super Smash Bros., so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Steve's signature look is a cyan shirt and blue trousers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Steve is a grown man with a beard in the original design, not a child."
+  ],
+  "mortal": [
+   "no",
+   "Steve punches down trees, carries tons of stone and wields enchanted gear, so he is no ordinary human."
+  ]
+ },
+ "games:Sub-Zero": {
+  "flight": [
+   "no",
+   "Sub-Zero gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sub-Zero makes ice by an inborn gift of his bloodline, and the Dragon Medallion only strengthens it."
+  ],
+  "psychic": [
+   "no",
+   "Sub-Zero beats opponents with freezing blasts and ice weapons; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sub-Zero freezes the water in the air and on the ground, and commands it as ice rather than as water."
+  ],
+  "fire": [
+   "no",
+   "Sub-Zero's attacks are freezing blasts and ice weapons; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Sub-Zero's attacks are freezing blasts and ice weapons; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sub-Zero is turned into a cyborg in the 2011 game and later restored; the regular Sub-Zero is flesh and ice."
+  ],
+  "stealth": [
+   "no",
+   "Sub-Zero belongs to a clan of assassins, but his fights are open duels, and a role alone is not a feat."
+  ],
+  "healing": [
+   "no",
+   "Sub-Zero survives through ice shields and training; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sub-Zero is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sub-Zero is male and is written as he throughout the Mortal Kombat series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sub-Zero's signature look is a blue ninja outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sub-Zero is an adult in the Mortal Kombat series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sub-Zero is descended from cryomancers and freezes people with his hands, so he is not an ordinary human."
+  ]
+ },
+ "games:Sully": {
+  "magic": [
+   "no",
+   "Sully's abilities come from experience and a quick tongue, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sully beats opponents with a revolver and his fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sully served in the Navy and knows how to steer by the stars, which is seamanship and not a power over water."
+  ],
+  "fire": [
+   "no",
+   "Sully's attacks are a revolver and his fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sully's attacks are a revolver and his fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sully's attacks are a revolver and his fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sully carries a revolver and a lighter for his cigars, and nothing that counts as advanced technology."
+  ],
+  "stealth": [
+   "no",
+   "Sully is a con man who talks his way through trouble; sneaking past guards is the part he leaves to Drake."
+  ],
+  "teleport": [
+   "no",
+   "Sully crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sully survives through cover and good sense; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sully is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sully is male and is written as he throughout the Uncharted series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sully's signature look is a loose guayabera shirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sully is a man in his fifties or older in the Uncharted series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Tails": {
+  "magic": [
+   "no",
+   "Tails's abilities come from his tails and his inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tails beats opponents with tail swipes and machines he built; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Tails's attacks are tail swipes and machines he built; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tails's attacks are tail swipes and machines he built; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tails named a handheld device the Miles Electric, but it is a scanner and not a weapon that shocks."
+  ],
+  "stealth": [
+   "no",
+   "Tails confronts opponents openly with tail swipes and machines he built; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tails crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tails survives through flying out of reach; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tails is about two feet seven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tails is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tails is orange-yellow with white fur, and only the front of his shoes is red."
+  ],
+  "mortal": [
+   "no",
+   "Tails flies with his own two tails and runs nearly as fast as Sonic, so he is not an ordinary being."
+  ]
+ },
+ "games:Tails|Super Tails": {
+  "magic": [
+   "no",
+   "Super Tails's abilities come from his tails and his inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Super Tails beats opponents with tail swipes and machines he built; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Super Tails's attacks are tail swipes and machines he built; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Super Tails's attacks are tail swipes and machines he built; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Super Tails's attacks are tail swipes and machines he built; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Super Tails confronts opponents openly with tail swipes and machines he built; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Super Tails crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Super Tails survives through flying out of reach; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Super Tails is about two feet seven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Super Tails is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Super Tails's signature look is golden fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Super Tails is a young fox with two tails, with flight with his two tails beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Thrall": {
+  "flight": [
+   "no",
+   "Thrall rides wolves, ships and other beasts of the Horde and keeps his own feet on the ground."
+  ],
+  "psychic": [
+   "no",
+   "Thrall speaks with the spirits of the elements as a shaman does, which is faith and not mind reading."
+  ],
+  "aquatic": [
+   "no",
+   "Thrall can ask the Spirit of Water for help, yet he is known for lightning and earthquakes and lives on dry land."
+  ],
+  "fire": [
+   "no",
+   "Thrall made friends with the Spirit of Fire along with the others, but storms and earth are what he fights with."
+  ],
+  "ice": [
+   "no",
+   "Thrall's attacks are the Doomhammer and the elements; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Thrall relies on the elements and the spirits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Thrall leads from the front with a huge hammer and does not hide from his enemies."
+  ],
+  "teleport": [
+   "no",
+   "Thrall is moved across the world by the magic of Jaina and others, since he opens no portals himself."
+  ],
+  "giants": [
+   "no",
+   "Thrall is a large orc, with no height given that reaches the giant line, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thrall is male and is written as he throughout the Warcraft series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thrall has green skin and wears black or brown armor, although the Horde's banner is red."
+  ],
+  "kids": [
+   "no",
+   "Thrall is an adult in the Warcraft series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thrall is an orc who commands lightning and earthquakes, so he is not an ordinary human."
+  ]
+ },
+ "games:Tifa Lockhart": {
+  "flight": [
+   "no",
+   "Tifa Lockhart gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Tifa Lockhart beats opponents with punches, kicks and throws; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tifa has a Limit Break called Dolphin Blow with a splash of water around it; the name and splash are only show."
+  ],
+  "fire": [
+   "no",
+   "Tifa can borrow fire from Materia as anyone can, while everything in her own style is a punch, kick or throw."
+  ],
+  "ice": [
+   "no",
+   "Tifa Lockhart's attacks are punches, kicks and throws; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tifa hits with gloves and boots, and lightning is only one more spell that Materia lends to anyone."
+  ],
+  "tech": [
+   "no",
+   "Tifa Lockhart relies on martial arts and Materia rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tifa Lockhart confronts opponents openly with punches, kicks and throws; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tifa Lockhart crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tifa can carry any Materia, healing ones included, but the party's healer is Aerith and her own moves only hurt."
+  ],
+  "giants": [
+   "no",
+   "Tifa Lockhart is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Tifa Lockhart's signature look is a white tank top and black skirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tifa is a girl in the flashbacks to Nibelheim, but she is a grown woman who runs a bar in the story."
+  ]
+ },
+ "games:Toad": {
+  "flight": [
+   "no",
+   "Toad can wear a Tanooki suit in one game, but he is known for running and digging and stays on the ground."
+  ],
+  "magic": [
+   "no",
+   "Toad gets his fireballs from a Fire Flower and casts no spells of his own."
+  ],
+  "psychic": [
+   "no",
+   "Toad beats opponents with throwing vegetables and quick dashes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Toad fights on land with throwing vegetables and quick dashes; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Toad's attacks are throwing vegetables and quick dashes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Toad's attacks are throwing vegetables and quick dashes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Toad relies on power-ups rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Toad confronts opponents openly with throwing vegetables and quick dashes; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Toad crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Toad hands out mushrooms and items that restore others; the item heals, not a power of his."
+  ],
+  "giants": [
+   "no",
+   "Toad is one of the smallest heroes of the series; blue-capped Toads have used a Mega Mushroom, but it is not his usual act."
+  ],
+  "women": [
+   "no",
+   "Toad is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Toad has a white cap with red spots, a white body and a blue vest, so white is the main color."
+  ],
+  "kids": [
+   "no",
+   "Toad looks like a small child, yet he works as a palace attendant and guard and is not written as a child."
+  ],
+  "mortal": [
+   "no",
+   "Toad is a small mushroom person who pulls up plants and enemies heavier than himself, not an ordinary human."
+  ]
+ },
+ "games:Tom Nook": {
+  "flight": [
+   "no",
+   "Tom Nook gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Tom Nook wears a leaf on his apron, a nod to the tricky raccoon dogs of folklore, but he casts no spells in the games."
+  ],
+  "psychic": [
+   "no",
+   "Tom Nook beats opponents with loans, shops and sharp business sense; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tom Nook fights on land with loans, shops and sharp business sense; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tom Nook's attacks are loans, shops and sharp business sense; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tom Nook's attacks are loans, shops and sharp business sense; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tom Nook's attacks are loans, shops and sharp business sense; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tom Nook hands out a phone and sells houses, which makes him a businessman and not an inventor."
+  ],
+  "stealth": [
+   "no",
+   "Tom Nook sits at a desk where every resident can find him at any hour."
+  ],
+  "teleport": [
+   "no",
+   "Tom Nook crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tom Nook helps new neighbors with a loan and a tent, and nursing is not part of the service."
+  ],
+  "giants": [
+   "no",
+   "Tom Nook is about as tall as the other small villagers, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tom Nook is male and is written as he throughout the Animal Crossing series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tom Nook's signature look is brown fur with an apron or island shirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tom Nook is a grown businessman who looks after the young Timmy and Tommy."
+  ]
+ },
+ "games:Tracer": {
+  "flight": [
+   "no",
+   "Tracer was a test pilot before the Slipstream accident, but in the games she runs and blinks and never takes the controls of an aircraft."
+  ],
+  "magic": [
+   "no",
+   "Tracer's abilities come from the chronal accelerator, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tracer beats opponents with twin pulse pistols and a pulse bomb; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tracer fights on land with twin pulse pistols and a pulse bomb; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tracer's attacks are twin pulse pistols and a pulse bomb; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tracer's attacks are twin pulse pistols and a pulse bomb; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tracer's attacks are twin pulse pistols and a pulse bomb; she does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Tracer is loud, cheerful and brightly dressed, and beats her enemies by speed and not by hiding."
+  ],
+  "giants": [
+   "no",
+   "Tracer is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Tracer's signature look is orange leggings and a brown jacket; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tracer is a woman in her twenties with a career as a pilot behind her."
+  ],
+  "mortal": [
+   "no",
+   "Tracer jumps through space and turns back her own time, so she is beyond an ordinary human."
+  ]
+ },
  "games:Wario": {
   "magic": [
    "no",
@@ -25345,6 +27277,342 @@ const notes={
    "In Wario Land II and 3 he cannot be killed and survives being burned, frozen, flattened and turned into a zombie, beyond any ordinary human."
   ]
  },
+ "games:Widowmaker": {
+  "flight": [
+   "no",
+   "Widowmaker gets around with a grappling hook; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Widowmaker's abilities come from training and Talon equipment, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Widowmaker had her own mind broken and reshaped by Talon; she has no power over the minds of others."
+  ],
+  "aquatic": [
+   "no",
+   "Widowmaker fights on land with a sniper rifle and venom mines; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Widowmaker's attacks are a sniper rifle and venom mines; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Widowmaker's attacks are a sniper rifle and venom mines; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Widowmaker's attacks are a sniper rifle and venom mines; she does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Widowmaker is an assassin by role and shoots from far away; a role alone does not count as a sneaking feat."
+  ],
+  "teleport": [
+   "no",
+   "Widowmaker crosses the distance with a grappling hook; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Widowmaker had her body changed to steady her aim, and nothing in the change closes wounds."
+  ],
+  "giants": [
+   "no",
+   "Widowmaker is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Widowmaker's signature look is blue skin and a purple bodysuit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Widowmaker is an adult in the Overwatch series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Widowmaker had her heart slowed and her body altered by Talon, which turned her skin blue."
+  ]
+ },
+ "games:Winston": {
+  "flight": [
+   "no",
+   "Winston leaps with a jump pack that carries him in one arc and drops him on his target."
+  ],
+  "magic": [
+   "no",
+   "Winston's abilities come from his own inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Winston beats opponents with the Tesla Cannon and his fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Winston fights on land with the Tesla Cannon and his fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Winston's attacks are the Tesla Cannon and his fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Winston's attacks are the Tesla Cannon and his fists; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Winston confronts opponents openly with the Tesla Cannon and his fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Winston crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Winston survives through a barrier projector and a thick hide; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Winston is a very large gorilla, but no height as great as eight feet is given for him."
+  ],
+  "women": [
+   "no",
+   "Winston is male and is written as he throughout the Overwatch series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Winston wears white armor, and red shows only on his face when he loses his temper."
+  ],
+  "kids": [
+   "no",
+   "Winston is seen as a young gorilla in his origin film, but he is a grown scientist in the games."
+  ],
+  "mortal": [
+   "no",
+   "Winston is a gorilla given genius and strength by gene therapy, so he is not an ordinary human."
+  ]
+ },
+ "games:Winston|Primal Rage Winston": {
+  "flight": [
+   "no",
+   "Primal Rage Winston gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Primal Rage Winston's abilities come from his own inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Primal Rage Winston beats opponents with huge swinging fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Primal Rage Winston fights on land with huge swinging fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Primal Rage Winston's attacks are huge swinging fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Primal Rage Winston's attacks are huge swinging fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Primal Rage Winston drops the Tesla Cannon and can only punch until the rage is over."
+  ],
+  "tech": [
+   "no",
+   "Primal Rage Winston cannot use his Tesla Cannon or barrier and fights bare-handed as an enraged gorilla."
+  ],
+  "stealth": [
+   "no",
+   "Primal Rage Winston confronts opponents openly with huge swinging fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Primal Rage Winston crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Primal Rage Winston gains a large amount of extra health when the rage starts, and it does not mend him afterward."
+  ],
+  "giants": [
+   "no",
+   "Primal Rage Winston is a very large gorilla, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Primal Rage Winston is male and is written as he throughout the Overwatch series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Primal Rage Winston's signature look is white armor over dark fur, with an angry red face; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Primal Rage Winston is an adult in the Overwatch series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Primal Rage Winston is a genetically engineered gorilla scientist, with great strength and high intelligence beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Wreck-It Ralph": {
+  "flight": [
+   "no",
+   "Ralph crash-lands an escape ship that he cannot control, which hardly makes him a pilot."
+  ],
+  "magic": [
+   "no",
+   "Wreck-It Ralph's abilities come from the program of his own game, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Wreck-It Ralph beats opponents with enormous fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Wreck-It Ralph fights on land with enormous fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Wreck-It Ralph's attacks are enormous fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Wreck-It Ralph's attacks are enormous fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Wreck-It Ralph's attacks are enormous fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ralph lives inside an arcade machine, but he fights with bare fists and wears nothing but torn overalls."
+  ],
+  "stealth": [
+   "no",
+   "Wreck-It Ralph confronts opponents openly with enormous fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ralph walks and rides a train through power cables to reach other games, like every arcade character."
+  ],
+  "healing": [
+   "no",
+   "Ralph comes back to life inside his own game as part of its rules, and outside it he could die for good."
+  ],
+  "women": [
+   "no",
+   "Wreck-It Ralph is male and is written as he throughout the Wreck-It Ralph films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Ralph has done his job for thirty years; the child of the story is his friend Vanellope."
+  ],
+  "mortal": [
+   "no",
+   "Ralph smashes whole buildings with his fists, so he is no ordinary human."
+  ]
+ },
+ "games:Yennefer": {
+  "flight": [
+   "no",
+   "Yennefer goes by portal or on horseback and does not take to the air herself."
+  ],
+  "aquatic": [
+   "no",
+   "Yennefer fights on land with spells of fire, force and lightning; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Yennefer brings down hail once together with Triss to scatter a mob, which is not a style she returns to."
+  ],
+  "tech": [
+   "no",
+   "Yennefer uses a megascope to talk over long distances, which is a magical device made with crystals."
+  ],
+  "stealth": [
+   "no",
+   "Yennefer walks in where she likes and makes sure that everyone notices."
+  ],
+  "giants": [
+   "no",
+   "Yennefer is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Yennefer's signature look is black and white clothes and raven hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Yennefer is close to a hundred years old behind a young face in The Witcher books, games and Netflix series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Yennefer commands magic and has kept her youth for decades, so she is no ordinary human."
+  ]
+ },
+ "games:Yoshi": {
+  "magic": [
+   "no",
+   "Yoshi gets wings and flames from the shells he eats, and he casts nothing himself."
+  ],
+  "psychic": [
+   "no",
+   "Yoshi beats opponents with a long tongue and thrown eggs; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Yoshi turns into a small submarine in parts of Yoshi's Island, a magic bubble that ends with the stage."
+  ],
+  "ice": [
+   "no",
+   "Yoshi's attacks are a long tongue and thrown eggs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Yoshi's attacks are a long tongue and thrown eggs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Yoshi is changed into a helicopter or a car by bubbles in one game, and he owns no machines."
+  ],
+  "stealth": [
+   "no",
+   "Yoshi confronts opponents openly with a long tongue and thrown eggs; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Yoshi crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Yoshi survives through a flutter jump and quick feet; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Yoshi can touch a Super Mushroom and grow in Super Mario 64 DS, and his usual size is about that of Mario."
+  ],
+  "women": [
+   "no",
+   "Yoshi lays eggs, but he is treated as male in most regions and called he in the games."
+  ],
+  "red": [
+   "no",
+   "Yoshi is green all over with a small red saddle and orange shoes."
+  ],
+  "kids": [
+   "no",
+   "Yoshi carries Baby Mario on his back as the caretaker, and he is not a child in his own games."
+  ],
+  "mortal": [
+   "no",
+   "Yoshi is a dinosaur who turns his enemies into eggs, so he is far from ordinary."
+  ]
+ },
  "games:Zangief": {
   "flight": [
    "no",
@@ -25401,6 +27669,132 @@ const notes={
   "kids": [
    "no",
    "He is a full-grown adult wrestler in every depiction on the page."
+  ]
+ },
+ "games:Zelda": {
+  "flight": [
+   "no",
+   "Zelda travels on foot or on horseback; it is the Light Dragon, a separate pick, that flies."
+  ],
+  "aquatic": [
+   "no",
+   "Zelda fights on land with sacred light, light arrows and spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Zelda uses light, wind and flame, while the ice stasis rune is a tool that anyone with the Slate can use."
+  ],
+  "electric": [
+   "no",
+   "Zelda kicks with a sparkle that looks like lightning in Smash Bros., and it is only a visual effect."
+  ],
+  "stealth": [
+   "no",
+   "Zelda hides in plain sight only when she becomes Sheik, and that disguise is a pick of its own."
+  ],
+  "giants": [
+   "no",
+   "Zelda is the size of any young woman; the vast Light Dragon is a pick of its own."
+  ],
+  "red": [
+   "no",
+   "Zelda's signature look is a white and pink royal dress; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Zelda is a child in a few scenes and a grown ruler in others, and the pick is the princess in her royal dress."
+  ],
+  "mortal": [
+   "no",
+   "Zelda carries the blood of a goddess and sacred magic, so she is not an ordinary human."
+  ]
+ },
+ "games:Zelda|Light Dragon Zelda": {
+  "aquatic": [
+   "no",
+   "Light Dragon Zelda fights on land with sacred light; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Light Dragon Zelda glows with sacred light; the fire dragon of the same sky is Dinraal."
+  ],
+  "ice": [
+   "no",
+   "Light Dragon Zelda's attacks are sacred light; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Light Dragon Zelda's attacks are sacred light; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Light Dragon Zelda has claws and wings of light and has left the machines of the Sheikah behind."
+  ],
+  "stealth": [
+   "no",
+   "Light Dragon Zelda circles high above Hyrule in full view of everyone below."
+  ],
+  "healing": [
+   "no",
+   "Light Dragon Zelda restores the broken Master Sword over thousands of years, which mends a blade and not a person."
+  ],
+  "red": [
+   "no",
+   "Light Dragon Zelda's signature look is a white and gold dragon body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Light Dragon Zelda is a young woman in the Legend of Zelda series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Light Dragon Zelda is a princess with sacred power, with magic, psychic, teleport, flight, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Zelda|Sheik (Princess Zelda)": {
+  "flight": [
+   "no",
+   "Sheik (Princess Zelda) gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Sheik (Princess Zelda) fights on land with needles, a chain and quick strikes; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sheik fights with needles and a burst of smoke and leaves Din's Fire to Zelda in her royal dress."
+  ],
+  "ice": [
+   "no",
+   "Sheik (Princess Zelda)'s attacks are needles, a chain and quick strikes; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sheik (Princess Zelda)'s attacks are needles, a chain and quick strikes; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sheik fights with needles, a chain and flash powder, and the Sheikah Slate belongs to a much later age."
+  ],
+  "healing": [
+   "no",
+   "Sheik teaches Link songs and slips away; the healing gift belongs to the princess out of disguise."
+  ],
+  "giants": [
+   "no",
+   "Sheik (Princess Zelda) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Sheik (Princess Zelda)'s signature look is a blue bodysuit with white wrappings; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sheik (Princess Zelda) is a young woman in the Legend of Zelda series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sheik (Princess Zelda) is a princess with sacred power, with magic, psychic, teleport, stealth powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "invincible:Allen the Alien": {
