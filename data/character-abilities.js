@@ -13619,9 +13619,590 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR = {
     }
   ]
 };
+/* Hourly campaign check, Video Games, King Dedede to Ratchet (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1 = {
+  "games:King Dedede": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He swaps his wooden hammer for a mechanized one with a jet and missiles as Masked Dedede in Kirby Super Star Ultra.",
+      "source": "https://kirby.fandom.com/wiki/King_Dedede",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Kirby": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "With the ESP Copy Ability he attacks with psychokinetic blasts that he steers by thought.",
+      "source": "https://wikirby.com/wiki/ESP",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "limitation": "With the ESP Copy Ability (Planet Robobot, Star Allies)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer",
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Underwater he swims in any direction and never needs to come up for air.",
+      "source": "https://wikirby.com/wiki/Kirby",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "With the ESP Copy Ability he vanishes and reappears a short distance away.",
+      "source": "https://wikirby.com/wiki/ESP",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "limitation": "With the ESP Copy Ability (Planet Robobot, Star Allies)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Knuckles": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "He is a good swimmer who can stay afloat and swim where Sonic simply sinks.",
+      "source": "https://sonic.fandom.com/wiki/Knuckles_the_Echidna",
+      "continuity": "Every game, series, film and comic in the Sonic the Hedgehog series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Kratos": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Poseidon's Trident lets him breathe under water and swim for as long as he wants.",
+      "source": "https://godofwar.fandom.com/wiki/Kratos",
+      "continuity": "Every game, series, film and comic in the God of War series, counted the same",
+      "limitation": "While he holds Poseidon's Trident",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Lara Croft": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Her bow shoots fire arrows in the 2013 Tomb Raider and in Rise of the Tomb Raider.",
+      "source": "https://www.tombraider.com/news/community/tomb-raider-franchise-feature-the-arsenal",
+      "continuity": "Every game, series, film and comic in the Tomb Raider series, counted the same",
+      "limitation": "Through fire arrows",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Leon S. Kennedy": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He slips into a guarded presidential building in the Eastern Slav Republic and into a facility in Shanghai.",
+      "source": "https://residentevil.fandom.com/wiki/Leon_Scott_Kennedy",
+      "continuity": "Every game, series, film and comic in the Resident Evil series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Link": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He uses the Sheikah Slate, an ancient device that makes bombs, stops time and moves metal, and a spring-loaded hookshot.",
+      "source": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+      "continuity": "Every game, series, film and comic in the Legend of Zelda series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "He turns invisible under the Magic Cape and slips past guards.",
+      "source": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+      "continuity": "Every game, series, film and comic in the Legend of Zelda series, counted the same",
+      "limitation": "With the Magic Cape",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Liu Kang": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "In Mortal Kombat 11 he can vanish and teleport to his opponent in a burst of flames.",
+      "source": "https://mortalkombat.fandom.com/wiki/Liu_Kang",
+      "continuity": "Every game, series, film and comic in the Mortal Kombat series, counted the same",
+      "limitation": "Mortal Kombat 11 moves",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Luigi": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "In a Frog Suit he swims in any direction and holds his place against the current.",
+      "source": "https://www.mariowiki.com/Frog_Suit",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "limitation": "With a Frog Suit or Penguin Suit",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "With a Penguin Suit he throws Ice Balls that freeze enemies solid.",
+      "source": "https://www.mariowiki.com/Penguin_Suit",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "limitation": "With a Penguin Suit or Ice Flower",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "A Mega Mushroom makes him giant in Super Mario 3D World and Mario & Luigi: Paper Jam.",
+      "source": "https://www.mariowiki.com/Mega_Mushroom",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "limitation": "With a Mega Mushroom",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Mario": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "In a Frog Suit or Penguin Suit he swims freely in any direction and resists the current.",
+      "source": "https://www.mariowiki.com/Frog_Suit",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "limitation": "With a Frog Suit or Penguin Suit",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Marth": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He wields Falchion, the divine blade that alone can slay the dragon Medeus, and carries the Fire Emblem shield.",
+      "source": "https://en.wikipedia.org/wiki/Marth_(Fire_Emblem)",
+      "continuity": "Every game, series, film and comic in the Fire Emblem series, counted the same",
+      "limitation": "Through Falchion and the Fire Emblem",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Master Chief": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He is sent on secret infiltration missions, such as Operation TALON, with a small Spartan team.",
+      "source": "https://www.halopedia.org/John-117",
+      "continuity": "Every game, series, film and comic in the Halo series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Mega Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "mount"
+      ],
+      "kind": "mount",
+      "feat": "He rides Rush Jet, his robot dog turned into a flying sled, in game after game.",
+      "source": "https://megaman.fandom.com/wiki/Rush",
+      "continuity": "Every game, series, film and comic in the Mega Man series, counted the same",
+      "limitation": "On Rush Jet",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He turns into a beam of blue light and shoots off through the sky to his destination.",
+      "source": "https://megaman.fandom.com/wiki/Mega_Man_(character)",
+      "continuity": "Every game, series, film and comic in the Mega Man series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Meta Knight": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He owns and commands the Halberd, a giant armed warship built after his own mask.",
+      "source": "https://wikirby.com/wiki/Meta_Knight",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "limitation": "His battleship, the Halberd",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "In both Meta Knightmare modes he spends gathered power on Heal and recovers all of his health.",
+      "source": "https://wikirby.com/wiki/Meta_Knight",
+      "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+      "limitation": "Meta Knightmare Ultra and Returns",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Mewtwo": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "It can learn the Fire-type move Fire Blast by TM in Red, Blue and Yellow.",
+      "source": "https://pokemondb.net/pokedex/mewtwo/moves/1",
+      "continuity": "Every game, series, film and comic in the Pokémon series, counted the same",
+      "limitation": "Move learned by TM",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "It can learn Ice Beam and Blizzard by TM in Red, Blue and Yellow.",
+      "source": "https://pokemondb.net/pokedex/mewtwo/moves/1",
+      "continuity": "Every game, series, film and comic in the Pokémon series, counted the same",
+      "limitation": "Move learned by TM",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "It can learn Thunderbolt, Thunder and Thunder Wave by TM in Red, Blue and Yellow.",
+      "source": "https://pokemondb.net/pokedex/mewtwo/moves/1",
+      "continuity": "Every game, series, film and comic in the Pokémon series, counted the same",
+      "limitation": "Move learned by TM",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Mordin Solus": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "His first tech power, Incinerate, burns targets with a burst of fire.",
+      "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus",
+      "continuity": "Every game, series, film and comic in the Mass Effect trilogy, counted the same",
+      "limitation": "Through his omni-tool",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "His second tech power, Cryo Blast, freezes his targets where they stand.",
+      "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus",
+      "continuity": "Every game, series, film and comic in the Mass Effect trilogy, counted the same",
+      "limitation": "Through his omni-tool",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor",
+        "gadgets"
+      ],
+      "kind": "inventor",
+      "feat": "He is a geneticist who invents a cure for a plague and fights with tech powers from his omni-tool.",
+      "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus",
+      "continuity": "Every game, series, film and comic in the Mass Effect trilogy, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Nathan Drake": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He breaks into the museum in Istanbul unseen and takes guards down silently.",
+      "source": "https://uncharted.fandom.com/wiki/Nathan_Drake",
+      "continuity": "Every game, series, film and comic in the Uncharted series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Pac-Man": [
+    {
+      "tag": "flight",
+      "tags": [
+        "glide"
+      ],
+      "kind": "glide",
+      "feat": "As Fire Pac in the Ghostly Adventures games he glides through the air.",
+      "source": "https://gamerant.com/weirdest-powers-pac-man/",
+      "continuity": "Every game, series, film and comic in the Pac-Man series, counted the same",
+      "limitation": "As Fire Pac",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "As Fire Pac in the Ghostly Adventures games he shoots fireballs.",
+      "source": "https://gamerant.com/weirdest-powers-pac-man/",
+      "continuity": "Every game, series, film and comic in the Pac-Man series, counted the same",
+      "limitation": "As Fire Pac",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "As Ice Pac in the Ghostly Adventures games he freezes enemies and shatters them like glass.",
+      "source": "https://gamerant.com/weirdest-powers-pac-man/",
+      "continuity": "Every game, series, film and comic in the Pac-Man series, counted the same",
+      "limitation": "As Ice Pac",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "He grows huge in Super Pac-Man and becomes the gigantic PacZilla in Ghostly Adventures.",
+      "source": "https://en.wikipedia.org/wiki/Pac-Man_(character)",
+      "continuity": "Every game, series, film and comic in the Pac-Man series, counted the same",
+      "limitation": "With a super pellet or as PacZilla",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Pikachu": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "It can learn Surf, stars in the Pikachu's Beach surfing game in Yellow and learns the move by TM from Sword and Shield on.",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Surfing_Pikachu",
+      "continuity": "Every game, series, film and comic in the Pokémon series, counted the same",
+      "limitation": "Through the move Surf",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Princess Peach": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "She has magical abilities, and her special moves in many games are hearts of healing and power.",
+      "source": "https://www.mariowiki.com/Princess_Peach",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "telekinesis"
+      ],
+      "kind": "telepathy",
+      "feat": "She calls out to Mario by telepathy and throws Bowser by telekinesis in Bowser's Inside Story.",
+      "source": "https://www.mariowiki.com/Princess_Peach",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Her Rage vibe wraps her in flames, and with a Fire Flower she throws fireballs.",
+      "source": "https://www.mariowiki.com/Princess_Peach",
+      "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+      "limitation": "With the Rage vibe or a Fire Flower",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Professor Oak": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He invented the Pokédex, the high-tech encyclopedia that every young Trainer carries.",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Oak",
+      "continuity": "Every game, series, film and comic in the Pokémon series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Raiden": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "His cyborg body generates electricity that runs along his blade as he fights.",
+      "source": "https://en.wikipedia.org/wiki/Raiden_(Metal_Gear)",
+      "continuity": "Every game, series, film and comic in the Metal Gear series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "With Zandatsu he tears the power source from a cyborg and fully restores his own body.",
+      "source": "https://en.wikipedia.org/wiki/Metal_Gear_Rising:_Revengeance",
+      "continuity": "Every game, series, film and comic in the Metal Gear series, counted the same",
+      "limitation": "By taking parts from cyborg enemies",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Raiden (MK)": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He heals others and brings fighters back from death in the 2011 Mortal Kombat.",
+      "source": "https://en.wikipedia.org/wiki/Raiden_(Mortal_Kombat)",
+      "continuity": "Every game, series, film and comic in the Mortal Kombat series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Ratchet": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "His Pyrocitor is a flamethrower that sprays fire over groups of enemies.",
+      "source": "https://www.giantbomb.com/games/3030-18309/",
+      "continuity": "Every game, series, film and comic in the Ratchet & Clank series, counted the same",
+      "limitation": "Through the Pyrocitor",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "His CryoMine Glove throws mines that freeze enemies on contact.",
+      "source": "https://strategywiki.org/wiki/Ratchet_&_Clank_Future:_A_Crack_in_Time/Weapons",
+      "continuity": "Every game, series, film and comic in the Ratchet & Clank series, counted the same",
+      "limitation": "Through the CryoMine Glove",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "His Tesla Claw pours a steady stream of electricity into enemies.",
+      "source": "https://www.giantbomb.com/games/3030-18309/",
+      "continuity": "Every game, series, film and comic in the Ratchet & Clank series, counted the same",
+      "limitation": "Through the Tesla Claw and similar weapons",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He disguises himself as a robot guard with the Hologuise to get into an enemy base.",
+      "source": "https://www.giantbomb.com/games/3030-18309/",
+      "continuity": "Every game, series, film and comic in the Ratchet & Clank series, counted the same",
+      "limitation": "With the Hologuise",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals",
+        "dimensional-transport"
+      ],
+      "kind": "portals",
+      "feat": "He opens rifts with the Dimensionator and yanks himself through space with a Rift Tether.",
+      "source": "https://ratchetandclank.fandom.com/wiki/Ratchet",
+      "continuity": "Every game, series, film and comic in the Ratchet & Clank series, counted the same",
+      "limitation": "Through the Dimensionator and Rift Tether",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -14333,59 +14914,59 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Ma Otter": [],
   }),
   games: Object.freeze({
-    "Mario": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
-    "Luigi": ["fire", "fire-control", "tech", "gadgets"],
-    "Princess Peach": ["flight", "natural-flight", "healing", "heals-others"],
+    "Mario": ["flight", "natural-flight", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
+    "Luigi": ["aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "tech", "gadgets", "giants", "size-change"],
+    "Princess Peach": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telepathy", "telekinesis", "fire", "fire-control", "healing", "heals-others"],
     "Bowser": ["flight", "natural-flight", "magic", "spellcaster", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "giants", "size-change"],
     "Yoshi": ["flight", "natural-flight", "fire", "fire-control"],
     "Toad": ["fire", "fire-control"],
     "Donkey Kong": [],
     "Diddy Kong": ["flight", "powered-flight"],
-    "Link": ["flight", "mount", "magic", "spellcaster", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
+    "Link": ["flight", "mount", "magic", "spellcaster", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "tech", "gadgets", "stealth", "invisibility", "teleport", "self-teleport"],
     "Zelda": ["magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport"],
     "Ganondorf": ["flight", "natural-flight", "magic", "spellcaster", "electric", "electric-control", "teleport", "self-teleport"],
     "Samus Aran": ["flight", "pilot", "ice", "ice-control", "electric", "electric-weapon", "tech", "powered-armor"],
-    "Kirby": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "King Dedede": ["flight", "natural-flight", "giants", "size-change"],
-    "Meta Knight": ["flight", "natural-flight", "teleport", "self-teleport"],
-    "Pikachu": ["electric", "electric-control"],
+    "Kirby": ["flight", "natural-flight", "psychic", "telekinesis", "aquatic", "water-breathing", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
+    "King Dedede": ["flight", "natural-flight", "tech", "gadgets", "giants", "size-change"],
+    "Meta Knight": ["flight", "natural-flight", "tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Pikachu": ["aquatic", "swimmer", "electric", "electric-control"],
     "Charizard": ["flight", "natural-flight", "fire", "fire-control"],
-    "Mewtwo": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Mewtwo": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Ash Ketchum": [],
-    "Professor Oak": [],
+    "Professor Oak": ["tech", "inventor"],
     "Jigglypuff": [],
     "Fox McCloud": ["flight", "pilot", "tech", "gadgets"],
     "Falco Lombardi": ["flight", "pilot", "tech", "gadgets"],
     "Captain Falcon": [],
     "Ness": ["psychic", "telepathy", "telekinesis", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
-    "Marth": [],
+    "Marth": ["magic", "magic-item"],
     "Sonic the Hedgehog": ["flight", "natural-flight", "teleport", "self-teleport"],
     "Tails": ["flight", "natural-flight", "tech", "gadgets", "inventor"],
-    "Knuckles": ["flight", "glide"],
+    "Knuckles": ["flight", "glide", "aquatic", "swimmer"],
     "Dr. Eggman": ["flight", "pilot", "tech", "gadgets", "inventor"],
     "Shadow the Hedgehog": ["teleport", "self-teleport"],
     "Amy Rose": [],
-    "Master Chief": ["flight", "pilot", "tech", "powered-armor"],
+    "Master Chief": ["flight", "pilot", "tech", "powered-armor", "stealth", "infiltration"],
     "Cortana": ["tech", "robot-or-ai"],
     "Arbiter": ["tech", "gadgets", "stealth", "invisibility"],
     "Marcus Fenix": [],
-    "Kratos": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
+    "Kratos": ["flight", "glide", "magic", "spellcaster", "aquatic", "water-breathing", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Atreus": ["magic", "spellcaster", "electric", "electric-control"],
-    "Nathan Drake": [],
+    "Nathan Drake": ["stealth", "infiltration"],
     "Sully": [],
     "Joel Miller": ["stealth", "infiltration"],
     "Ellie": ["stealth", "infiltration"],
     "Aloy": ["flight", "mount", "fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
-    "Ratchet": ["flight", "pilot", "tech", "gadgets", "inventor"],
+    "Ratchet": ["flight", "pilot", "fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "gadgets", "inventor", "stealth", "infiltration", "teleport", "portals", "dimensional-transport"],
     "Clank": ["flight", "glide", "tech", "robot-or-ai", "giants", "size-change"],
     "Sly Cooper": ["stealth", "invisibility", "infiltration"],
     "Crash Bandicoot": ["flight", "pilot"],
     "Dr. Neo Cortex": ["flight", "powered-flight", "tech", "gadgets", "inventor"],
     "Spyro": ["flight", "glide", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Lara Croft": ["stealth", "infiltration"],
+    "Lara Croft": ["fire", "fire-weapon", "stealth", "infiltration"],
     "Solid Snake": ["stealth", "infiltration"],
     "Big Boss": ["stealth", "infiltration"],
-    "Raiden": ["tech", "cyborg", "stealth", "infiltration"],
+    "Raiden": ["electric", "electric-control", "tech", "cyborg", "stealth", "infiltration", "healing", "self-regeneration"],
     "Sam Fisher": ["stealth", "infiltration"],
     "Ezio Auditore": ["flight", "pilot", "stealth", "infiltration"],
     "Altaïr": ["stealth", "infiltration"],
@@ -14396,19 +14977,19 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Alduin": ["flight", "natural-flight", "magic", "innate-magic", "fire", "fire-control", "ice", "ice-control", "giants", "giant-sized"],
     "Commander Shepard": ["psychic", "telekinesis", "fire", "fire-weapon", "tech", "cyborg", "stealth", "invisibility"],
     "Garrus Vakarian": ["tech", "gadgets"],
-    "Mordin Solus": [],
+    "Mordin Solus": ["fire", "fire-weapon", "ice", "ice-weapon", "tech", "gadgets", "inventor"],
     "GLaDOS": ["tech", "robot-or-ai"],
     "Chell": ["tech", "gadgets", "teleport", "portals"],
     "Gordon Freeman": ["tech", "powered-armor", "gadgets"],
     "Alyx Vance": ["tech", "gadgets"],
     "Doomguy": ["fire", "fire-weapon", "tech", "powered-armor"],
     "Duke Nukem": ["flight", "powered-flight", "ice", "ice-weapon"],
-    "Pac-Man": [],
+    "Pac-Man": ["flight", "glide", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
     "Blinky": [],
     "Ms. Pac-Man": [],
     "Q*bert": [],
     "Wreck-It Ralph": [],
-    "Mega Man": ["fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "robot-or-ai"],
+    "Mega Man": ["flight", "mount", "fire", "fire-weapon", "ice", "ice-weapon", "electric", "electric-weapon", "tech", "robot-or-ai", "teleport", "self-teleport"],
     "Dr. Wily": ["tech", "inventor", "teleport", "self-teleport"],
     "Dr. Light": ["tech", "inventor"],
     "Ryu": ["fire", "fire-control", "teleport", "self-teleport"],
@@ -14417,8 +14998,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Guile": ["flight", "pilot"],
     "Scorpion": ["fire", "fire-control", "teleport", "self-teleport"],
     "Sub-Zero": ["ice", "ice-control"],
-    "Raiden (MK)": ["flight", "natural-flight", "electric", "electric-control", "teleport", "self-teleport"],
-    "Liu Kang": ["fire", "fire-control"],
+    "Raiden (MK)": ["flight", "natural-flight", "electric", "electric-control", "teleport", "self-teleport", "healing", "heals-others"],
+    "Liu Kang": ["fire", "fire-control", "teleport", "self-teleport"],
     "Jin Kazama": ["flight", "natural-flight"],
     "Heihachi Mishima": [],
     "Cloud Strife": ["magic", "spellcaster"],
@@ -14428,7 +15009,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sora": ["flight", "glide", "magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "magical-teleport", "healing", "self-regeneration", "heals-others"],
     "Chrono": ["magic", "spellcaster", "electric", "electric-control", "healing", "heals-others"],
     "Dante": ["flight", "natural-flight", "fire", "fire-weapon", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration"],
-    "Leon S. Kennedy": [],
+    "Leon S. Kennedy": ["stealth", "infiltration"],
     "Jill Valentine": [],
     "Albert Wesker": ["healing", "self-regeneration"],
     "Pyramid Head": [],
@@ -15256,7 +15837,7 @@ function characterAbilityEvidence(candidate, tag) {
 const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // official: the rights holder or its licensed publications
   'starwars.com':'official', 'marvel.com':'official', 'd23.com':'official', 'disneyplus.com':'official',
-  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'classic.battle.net':'official', 'csassets.nintendo.com':'official', 'primagames.com':'official', 'netflix.com':'official',
+  'pixar.com':'official', 'in.portal-pokemon.com':'official', 'classic.battle.net':'official', 'csassets.nintendo.com':'official', 'tombraider.com':'official', 'primagames.com':'official', 'netflix.com':'official',
   // game-data: values reproduced mechanically from the games (learnsets, Pokédex text)
   'pokemondb.net':'game-data',
   // dialogue: screenplays and transcribed dialogue of the work itself
@@ -15265,7 +15846,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
   'sideshow.com':'editorial', 'looper.com':'editorial',
-  'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
+  'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamerant.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',

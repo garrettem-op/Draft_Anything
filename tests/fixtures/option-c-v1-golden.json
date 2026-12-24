@@ -583,6 +583,26 @@
         "championship:brawl": "c51b6768329ab9c7d81a621eac5bb044b989bdb4c632b74d0df2cbe5e42fb8c8",
         "season:brawl": "f4f3d96b8bf3703fe3e777f6bf0066e9f906451cc8a2e4f5068845f825cd079f"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "reason": "Campaign check games batch 1: approved attacking powers (Mewtwo TM moves, Peach fire, Pac-Man fire, Raiden electric) give the generic Battle Royale attack, and Raiden (MK) supports by healing; owner approved this side effect 2026-12-24",
+      "changed": [
+        "championship:brawl",
+        "season:brawl"
+      ],
+      "previousDigests": {
+        "championship:brawl": "cc1c564453bd727337c108d1fc817c2cd440ebca2e5d86d041bccba2db7dc611",
+        "season:brawl": "2f23c5145e0ae660de8abf68d39292f31eea3bca439fc534845aa7788d72379f"
+      },
+      "changedNoArchetype": [
+        "championship:brawl",
+        "season:brawl"
+      ],
+      "previousNoArchetypeDigests": {
+        "championship:brawl": "4cfa09d028ccb2297d92bed9ce1af6aa9bf978e49dd053fc755aa741ce13d481",
+        "season:brawl": "58757e8a47a5a2687e2fde75f2edbe671c176127b848e84275846592ec636080"
+      }
     }
   ],
   "digests": {
@@ -592,8 +612,8 @@
     "championship:soccer": "cfbca475489363346064940354174e57f5fd8a26d6fd5b3db10a8be7a9936071",
     "championship:baseball": "6491c16f2a5f47badd31e2fae7d9cbf5e7cc123a031abf9193fde36877253309",
     "championship:hockey": "c41c94e46967dcfefbda5a8bc9a3c3028025f42ca24e643cab871a78a49635fc",
-    "championship:brawl": "cc1c564453bd727337c108d1fc817c2cd440ebca2e5d86d041bccba2db7dc611",
-    "season:brawl": "2f23c5145e0ae660de8abf68d39292f31eea3bca439fc534845aa7788d72379f",
+    "championship:brawl": "333ef593b8ed82a414ec4aadbf7bd77b2290eb85bc6d21be0ec3dccfc74ca4ff",
+    "season:brawl": "9c0deef3abac9b4f032cc5a49d9ee85667f2470da02cfc49d38394b05a90bacd",
     "season:basketball": "1a7849f645557e44d3616310e7244650befd99e261461e2ff16aa3641f855c4f",
     "season:hockey": "beb9a62cb7f0546cd103d4156193c36f4da2b52123e1609ccfb776b5cfe7f4eb",
     "season:soccer": "f96b374268c04330efa27691c6a0f67236688a1efdecbe54e85d4e5df663ea5a",
@@ -611,8 +631,8 @@
     "championship:soccer": "cfbca475489363346064940354174e57f5fd8a26d6fd5b3db10a8be7a9936071",
     "championship:baseball": "6491c16f2a5f47badd31e2fae7d9cbf5e7cc123a031abf9193fde36877253309",
     "championship:hockey": "17bdc53ab2099e6e9be7005a63e126fea5b488e8fff5f3fe35413075c603bcc1",
-    "championship:brawl": "4cfa09d028ccb2297d92bed9ce1af6aa9bf978e49dd053fc755aa741ce13d481",
-    "season:brawl": "58757e8a47a5a2687e2fde75f2edbe671c176127b848e84275846592ec636080",
+    "championship:brawl": "b611caa38412a9a263e98d6d8c4e082ef10de00f9ecbcd79a7b611c59982813e",
+    "season:brawl": "6b6b08757e9ffdef6fb483624fe913627cdf68eca237db3a628b938c489669dc",
     "season:basketball": "0e4c64f7106812677961245007322b2742ac4e25de7ac8fdb2beed2f681acece",
     "season:hockey": "064a6c4ab7dfbbbf0afa758e769c15be7880c07ddd0db5c0715fd685f58fd42d",
     "season:soccer": "f96b374268c04330efa27691c6a0f67236688a1efdecbe54e85d4e5df663ea5a",

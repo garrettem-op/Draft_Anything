@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 318 |
 | Forms with at least one reviewed decision | 318 |
-| Reviewed form decisions | 2402 |
+| Reviewed form decisions | 2731 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -127,33 +127,33 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Jin Kazama → Angel Jin | flight | red, kids, mortal |
 | games:Jin Kazama → Devil Jin | flight | red, kids, mortal |
 | games:Ken Masters → Violent Ken | teleport | — |
-| games:Kirby → Hypernova Kirby | flight | — |
-| games:Kirby → Star Rod Kirby | — | tech |
-| games:Kirby → Ultra Sword Kirby | — | giants |
+| games:Kirby → Hypernova Kirby | flight, aquatic, fire, ice, electric, kids | magic, psychic, tech, stealth, teleport, healing, giants, red, mortal |
+| games:Kirby → Star Rod Kirby | flight, magic, aquatic, fire, ice, electric, kids | tech, psychic, stealth, teleport, healing, giants, red, mortal |
+| games:Kirby → Ultra Sword Kirby | flight, aquatic, fire, ice, electric, kids | giants, magic, psychic, tech, stealth, teleport, healing, red, mortal |
 | games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
 | games:Kitana → Revenant Kitana | — | mortal |
-| games:Knuckles → Hyper Knuckles | flight | — |
-| games:Link → Ancient Hero's Aspect Link | kids | — |
-| games:Link → Fierce Deity Link | magic | kids |
-| games:Link → Wolf Link | — | tech, red |
-| games:Liu Kang → Fire God Liu Kang | fire | red, mortal |
-| games:Luigi → Ice Luigi | ice | — |
-| games:Luigi → Super Star Luigi | — | fire, red |
-| games:Mario → Cat Mario | — | red |
-| games:Mario → Fire Mario | fire | — |
-| games:Mario → Ice Mario | ice | red |
-| games:Mario → Mega Mario | giants | — |
-| games:Mario → Metal Mario | aquatic | red |
-| games:Mario → Starman Mario | — | fire |
-| games:Mario → Tanooki Mario | flight | — |
-| games:Mega Man → Super Adapter Mega Man | tech | — |
-| games:Mewtwo → Armored Mewtwo | tech | — |
-| games:Mewtwo → Mega Mewtwo X | psychic | — |
-| games:Mewtwo → Mega Mewtwo Y | psychic | — |
+| games:Knuckles → Hyper Knuckles | flight, aquatic, red, kids | magic, psychic, fire, ice, electric, tech, stealth, teleport, healing, giants, mortal |
+| games:Link → Ancient Hero's Aspect Link | kids, flight, magic, aquatic, fire, ice, electric, tech, teleport | psychic, stealth, healing, giants, red, mortal |
+| games:Link → Fierce Deity Link | magic, flight, aquatic, fire, ice, electric, teleport | kids, psychic, tech, stealth, healing, giants, red, mortal |
+| games:Link → Wolf Link | flight, magic, aquatic, fire, ice, electric, teleport, kids | tech, red, psychic, stealth, healing, giants, mortal |
+| games:Liu Kang → Fire God Liu Kang | fire, flight, electric, teleport | red, mortal, magic, psychic, aquatic, ice, tech, stealth, healing, giants, kids |
+| games:Luigi → Ice Luigi | ice, fire, tech | flight, magic, psychic, aquatic, electric, stealth, teleport, healing, giants, red, kids, mortal |
+| games:Luigi → Super Star Luigi | tech | fire, red, flight, magic, psychic, aquatic, ice, electric, stealth, teleport, healing, giants, kids, mortal |
+| games:Mario → Cat Mario | flight, fire, ice, giants | red, magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Fire Mario | fire, flight, ice, giants, red | magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Ice Mario | ice, flight, fire, giants | red, magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Mega Mario | giants, flight, fire, ice, red | magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Metal Mario | aquatic, flight, fire, ice, giants | red, magic, psychic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Starman Mario | flight, ice, giants, red | fire, magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mario → Tanooki Mario | flight, fire, ice, giants, red | magic, psychic, aquatic, electric, tech, stealth, teleport, healing, kids, mortal |
+| games:Mega Man → Super Adapter Mega Man | tech, flight, fire, ice, electric, teleport, kids | magic, psychic, aquatic, stealth, healing, giants, red, mortal |
+| games:Mewtwo → Armored Mewtwo | tech, flight, psychic, fire, ice, electric, teleport, healing | magic, aquatic, stealth, giants, red, kids, mortal |
+| games:Mewtwo → Mega Mewtwo X | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
+| games:Mewtwo → Mega Mewtwo Y | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
 | games:Motaro → Minotaur Motaro | — | mortal |
-| games:Princess Peach → Elephant Peach | — | giants |
-| games:Princess Peach → Radiant Peach | — | kids |
-| games:Princess Peach → Swordfighter Peach | — | kids |
+| games:Princess Peach → Elephant Peach | flight, healing | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
+| games:Princess Peach → Radiant Peach | flight, magic, healing | kids, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
+| games:Princess Peach → Swordfighter Peach | flight, healing | kids, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
 | games:Ryu → Evil Ryu | teleport | — |
 | games:Ryu → Power of Nothingness Ryu | — | psychic |
 | games:Sakura Kasugano → Dark Sakura | teleport | — |

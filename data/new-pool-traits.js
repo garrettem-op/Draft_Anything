@@ -51,14 +51,14 @@
    dc:"Starfire",
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
-   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
-   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
+   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
@@ -95,6 +95,12 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "kids:games:Kirby":{reason:"The first game's story presents him as a young and agile boy, and the series keeps him childlike.",url:"https://wikirby.com/wiki/Kirby"},
+   "kids:games:Knuckles":{reason:"The games give his age as sixteen, a teenager like many of Sonic's friends.",url:"https://sonic.fandom.com/wiki/Knuckles_the_Echidna"},
+   "mortal:games:Marcus Fenix":{reason:"He is a human soldier of the Coalition of Ordered Governments with no powers or implants.",url:"https://en.wikipedia.org/wiki/Marcus_Fenix"},
+   "mortal:games:Marth":{reason:"He is a human prince with no power of his own who fights by skill with a sword.",url:"https://en.wikipedia.org/wiki/Marth_(Fire_Emblem)"},
+   "kids:games:Mega Man":{reason:"He was built by Dr. Light to look and think like a boy of about ten years old.",url:"https://megaman.fandom.com/wiki/Mega_Man_(character)"},
+   "mortal:games:Professor Oak":{reason:"He is a human professor who studies Pokémon and has no powers of his own.",url:"https://bulbapedia.bulbagarden.net/wiki/Professor_Oak"},
    "women:mcu:Storm":{reason:"Ororo Munroe is a woman and one of the leaders of the X-Men.",url:"https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"},
    "women:mcu:The Ancient One":{reason:"The Ancient One of the films is a woman, played by Tilda Swinton.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One"},
    "mortal:mcu:The Wasp":{reason:"Hope van Dyne is an ordinary human; her powers come from the suit.",url:"https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"},

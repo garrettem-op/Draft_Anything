@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 318,
-    "abilityGranted": 2199,
-    "abilityMissing": 15273,
-    "traitGranted": 957,
+    "abilityGranted": 2244,
+    "abilityMissing": 15228,
+    "traitGranted": 963,
     "traitRejected": 167,
-    "traitUnreviewed": 4700,
+    "traitUnreviewed": 4694,
     "formTagsPending": 5088
   },
   "byPool": {
@@ -21771,6 +21771,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "aquatic",
             "fire",
             "ice",
             "giants"
@@ -21778,7 +21779,6 @@
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "electric",
             "tech",
             "stealth",
@@ -21807,20 +21807,20 @@
       "Luigi": {
         "abilities": {
           "granted": [
+            "aquatic",
             "fire",
-            "tech"
+            "ice",
+            "tech",
+            "giants"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
-            "ice",
             "electric",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -21843,13 +21843,13 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
+            "psychic",
+            "fire",
             "healing"
           ],
           "notGranted": [
-            "magic",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -22061,12 +22061,12 @@
             "fire",
             "ice",
             "electric",
+            "tech",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "psychic",
-            "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -22202,17 +22202,17 @@
         "abilities": {
           "granted": [
             "flight",
+            "psychic",
+            "aquatic",
             "fire",
             "ice",
-            "electric"
+            "electric",
+            "teleport"
           ],
           "notGranted": [
             "magic",
-            "psychic",
-            "aquatic",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -22226,7 +22226,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://wikirby.com/wiki/Kirby",
+            "reason": "The first game's story presents him as a young and agile boy, and the series keeps him childlike."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -22237,6 +22239,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "tech",
             "giants"
           ],
           "notGranted": [
@@ -22246,7 +22249,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing"
@@ -22272,7 +22274,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "teleport"
+            "tech",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -22281,9 +22285,7 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -22306,13 +22308,13 @@
       "Pikachu": {
         "abilities": {
           "granted": [
+            "aquatic",
             "electric"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "tech",
@@ -22378,15 +22380,15 @@
           "granted": [
             "flight",
             "psychic",
+            "fire",
+            "ice",
+            "electric",
             "teleport",
             "healing"
           ],
           "notGranted": [
             "magic",
             "aquatic",
-            "fire",
-            "ice",
-            "electric",
             "tech",
             "stealth",
             "giants"
@@ -22448,7 +22450,9 @@
       },
       "Professor Oak": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -22457,7 +22461,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -22476,7 +22479,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://bulbapedia.bulbagarden.net/wiki/Professor_Oak",
+            "reason": "He is a human professor who studies Pokémon and has no powers of his own."
           }
         }
       },
@@ -22663,10 +22668,11 @@
       },
       "Marth": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -22691,7 +22697,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Marth_(Fire_Emblem)",
+            "reason": "He is a human prince with no power of his own who fights by skill with a sword."
           }
         }
       },
@@ -22768,12 +22776,12 @@
       "Knuckles": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "aquatic"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -22795,7 +22803,9 @@
             "reason": "Curated red classification for this universe."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://sonic.fandom.com/wiki/Knuckles_the_Echidna",
+            "reason": "The games give his age as sixteen, a teenager like many of Sonic's friends."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -22920,7 +22930,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -22929,7 +22940,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -23053,7 +23063,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Marcus_Fenix",
+            "reason": "He is a human soldier of the Coalition of Ordered Governments with no powers or implants."
           }
         }
       },
@@ -23062,13 +23074,13 @@
           "granted": [
             "flight",
             "magic",
+            "aquatic",
             "fire",
             "ice",
             "electric"
           ],
           "notGranted": [
             "psychic",
-            "aquatic",
             "tech",
             "stealth",
             "teleport",
@@ -23131,7 +23143,9 @@
       },
       "Nathan Drake": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -23141,7 +23155,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -23322,17 +23335,17 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
-            "electric",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -23533,6 +23546,7 @@
       "Lara Croft": {
         "abilities": {
           "granted": [
+            "fire",
             "stealth"
           ],
           "notGranted": [
@@ -23540,7 +23554,6 @@
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -23644,8 +23657,10 @@
       "Raiden": {
         "abilities": {
           "granted": [
+            "electric",
             "tech",
-            "stealth"
+            "stealth",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -23654,9 +23669,7 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24040,16 +24053,17 @@
       },
       "Mordin Solus": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire",
+            "ice",
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -24298,20 +24312,21 @@
       },
       "Pac-Man": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "fire",
+            "ice",
+            "giants"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -24475,18 +24490,18 @@
       "Mega Man": {
         "abilities": {
           "granted": [
+            "flight",
             "fire",
             "ice",
             "electric",
-            "tech"
+            "tech",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -24500,7 +24515,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://megaman.fandom.com/wiki/Mega_Man_(character)",
+            "reason": "He was built by Dr. Light to look and think like a boy of about ten years old."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -24801,7 +24818,8 @@
           "granted": [
             "flight",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -24811,7 +24829,6 @@
             "ice",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24834,7 +24851,8 @@
       "Liu Kang": {
         "abilities": {
           "granted": [
-            "fire"
+            "fire",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -24845,7 +24863,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -25193,7 +25210,9 @@
       },
       "Leon S. Kennedy": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -25203,7 +25222,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
