@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 318,
-    "abilityGranted": 2244,
-    "abilityMissing": 15228,
-    "traitGranted": 963,
+    "abilityGranted": 2280,
+    "abilityMissing": 15192,
+    "traitGranted": 971,
     "traitRejected": 167,
-    "traitUnreviewed": 4694,
+    "traitUnreviewed": 4686,
     "formTagsPending": 5088
   },
   "byPool": {
@@ -22094,17 +22094,17 @@
           "granted": [
             "magic",
             "psychic",
-            "teleport"
+            "fire",
+            "tech",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "aquatic",
-            "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -22165,16 +22165,16 @@
         "abilities": {
           "granted": [
             "flight",
+            "fire",
             "ice",
             "electric",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -22731,7 +22731,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://sonic.fandom.com/wiki/Sonic_the_Hedgehog",
+            "reason": "He has been written as a fifteen-year-old since Sonic Adventure."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -22742,12 +22744,12 @@
         "abilities": {
           "granted": [
             "flight",
+            "aquatic",
             "tech"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -22766,7 +22768,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://sonic.fandom.com/wiki/Miles_%22Tails%22_Prower",
+            "reason": "His official age is eight, and he is Sonic's little brother in all but blood."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -22854,10 +22858,11 @@
       "Shadow the Hedgehog": {
         "abilities": {
           "granted": [
-            "teleport"
+            "flight",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -22866,7 +22871,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -23180,9 +23184,10 @@
       },
       "Sully": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -23404,16 +23409,16 @@
       "Sly Cooper": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "teleport",
             "healing",
@@ -23512,6 +23517,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "aquatic",
             "fire",
             "ice",
             "electric"
@@ -23519,7 +23525,6 @@
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "tech",
             "stealth",
             "teleport",
@@ -23536,7 +23541,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Spyro_(character)",
+            "reason": "He is a young dragon, the smallest of his kind among grown elders."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -23585,6 +23592,7 @@
       "Solid Snake": {
         "abilities": {
           "granted": [
+            "tech",
             "stealth"
           ],
           "notGranted": [
@@ -23595,7 +23603,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -23613,7 +23620,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://metalgear.fandom.com/wiki/Solid_Snake",
+            "reason": "He is a cloned human whose skill comes from years of training, with no power beyond that."
           }
         }
       },
@@ -23692,6 +23701,8 @@
       "Sam Fisher": {
         "abilities": {
           "granted": [
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
@@ -23701,8 +23712,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -23839,18 +23848,18 @@
         "abilities": {
           "granted": [
             "magic",
-            "teleport"
+            "psychic",
+            "fire",
+            "electric",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -24453,7 +24462,9 @@
       },
       "Wreck-It Ralph": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -24465,8 +24476,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -24602,6 +24612,7 @@
         "abilities": {
           "granted": [
             "fire",
+            "electric",
             "teleport"
           ],
           "notGranted": [
@@ -24610,7 +24621,6 @@
             "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing",
@@ -24781,7 +24791,8 @@
       "Sub-Zero": {
         "abilities": {
           "granted": [
-            "ice"
+            "ice",
+            "teleport"
           ],
           "notGranted": [
             "flight",
@@ -24792,7 +24803,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -24994,14 +25004,14 @@
           "granted": [
             "flight",
             "magic",
-            "teleport"
-          ],
-          "notGranted": [
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
+            "teleport"
+          ],
+          "notGranted": [
+            "aquatic",
             "tech",
             "stealth",
             "healing",
@@ -25026,10 +25036,11 @@
       },
       "Tifa Lockhart": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -25056,7 +25067,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Tifa_Lockhart",
+            "reason": "She is a human trained in martial arts, without Mako or Jenova cells in her body."
           }
         }
       },
@@ -25102,6 +25115,7 @@
           "granted": [
             "flight",
             "magic",
+            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -25110,7 +25124,6 @@
           ],
           "notGranted": [
             "psychic",
-            "aquatic",
             "tech",
             "stealth",
             "giants"
@@ -25127,7 +25140,9 @@
             "reason": "In Kingdom Hearts (2002) he wears a red shirt and red trousers under a white and blue jacket; his later outfits are darker."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.khwiki.com/Sora",
+            "reason": "He is fourteen in the first game and only fifteen or sixteen in the ones that follow."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -25357,18 +25372,18 @@
       "Steve": {
         "abilities": {
           "granted": [
-            "flight"
-          ],
-          "notGranted": [
+            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
-            "tech",
             "stealth",
-            "teleport",
+            "teleport"
+          ],
+          "notGranted": [
+            "psychic",
+            "ice",
+            "tech",
             "healing",
             "giants"
           ],
@@ -25527,19 +25542,21 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Tom_Nook",
+            "reason": "He is an ordinary townsfolk raccoon who runs a shop and shows no superpowers."
           }
         }
       },
       "Rayman": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "aquatic"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -25743,7 +25760,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Reinhardt_(Overwatch)",
+            "reason": "Under the armor he is an ordinary human in his sixties with no powers of his own."
           }
         }
       },
@@ -25928,7 +25947,9 @@
       },
       "Widowmaker": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -25937,7 +25958,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",

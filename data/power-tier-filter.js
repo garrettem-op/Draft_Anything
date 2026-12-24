@@ -59,7 +59,7 @@
   // Tags that are on the record but are not a power for this character (Animal's growth gag, Sly's sneaking).
   // Ordinary humans whose only qualifying tag is carried gear (a stun weapon, a borrowed suit, a machine they built)
   // stay under "No powers" with Batman; the Campaign check of 2026-12-23/24 added those tags.
-  const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper', 'games:lara-croft', 'games:marth',
+  const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper', 'games:lara-croft', 'games:marth', 'games:sam-fisher', 'games:tifa-lockhart',
     'mcu:black-widow', 'mcu:ayo', 'mcu:darcy-lewis', 'mcu:erik-selvig',
     'mcu:hawkeye', 'mcu:hank-pym', 'mcu:happy-hogan', 'mcu:mole-man', 'mcu:mysterio', 'mcu:okoye', 'mcu:rocket', 'mcu:the-punisher', 'mcu:yelena-belova', 'mcu:zemo',
     'dc:nightwing', 'dc:red-robin-tim-drake', 'dc:red-hood', 'dc:batwoman', 'dc:commissioner-james-gordon']);

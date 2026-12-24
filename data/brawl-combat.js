@@ -214,7 +214,8 @@
   // reviewed power, is itself the weapon and needs no formal training.
   // In battle the body of Iron Man and Iron Monger (Obadiah Stane) is the armor. The Campaign's 'No Powers Allowed'
   // rulings (2026-12-24) are about the men inside, so they do not make them or their forms ordinary targets here.
-  const ARMOR_IS_BODY=new Set(['mcu:Iron Man','mcu:Obadiah Stane']);
+  // Reinhardt's powered Crusader armor works the same way.
+  const ARMOR_IS_BODY=new Set(['mcu:Iron Man','mcu:Obadiah Stane','games:Reinhardt']);
   const hasOrdinaryBody=c=>typeof campaignTraitAllowed==='function'&&!ARMOR_IS_BODY.has(c.pool+':'+(c.variantBase||c.n))
     &&!!campaignTraitAllowed(c,'mortal');
   function offensiveCredibility(c){
