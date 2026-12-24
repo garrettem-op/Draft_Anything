@@ -42,9 +42,20 @@ test('characters with real powers but no engine signature are not filed under No
     ['dc', 'Plastic Man'], ['dc', 'Beast Boy'], ['toons', 'Mr. Incredible'], ['pokemon', 'Magikarp'], ['rangers', 'Red Ranger']])
     assert.equal(tierOf(pool, name), 'powered', name);
   for (const [pool, name] of [['dc', 'Batman'], ['mcu', 'Black Widow'], ['mcu', 'Hawkeye'], ['muppets', 'Animal'], ['starwars', 'Han Solo'],
-    ['mcu', 'Ayo'], ['mcu', 'Darcy Lewis'], ['mcu', 'Erik Selvig'], ['dc', 'Nightwing'], ['dc', 'Red Robin (Tim Drake)'], ['dc', 'Red Hood'],
+    ['mcu', 'Ayo'], ['mcu', 'Darcy Lewis'], ['mcu', 'Erik Selvig'], ['mcu', 'Happy Hogan'], ['dc', 'Nightwing'], ['dc', 'Red Robin (Tim Drake)'], ['dc', 'Red Hood'],
     ['dc', 'Batwoman'], ['dc', 'Commissioner James Gordon']])
     assert.equal(tierOf(pool, name), 'normal', name);
+});
+
+test('Iron Man passes No Powers Allowed without losing his armored body in battle', () => {
+  const r = JSON.parse(run(`JSON.stringify((() => {
+    const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, n) => getCands(p).find(c => c.n === n);
+    const team = c => ({ rating: 80, rows: [{ pos, cand: c, fit: fitIn('brawl', c, pos) }] });
+    const body = n => DA_BRAWL_COMBAT.resolveBrawlCombat(team(find('mcu', n)), team(find('mcu', 'Hulk')), [80, 80], rngFrom('armor'), { trace: true })
+      .sides[0].fighters[0].ordinaryBody;
+    return { allowed: !!campaignTraitAllowed(find('mcu', 'Iron Man'), 'mortal'), ironMan: !!body('Iron Man'), blackWidow: !!body('Black Widow') };
+  })())`));
+  assert.deepEqual(r, { allowed: true, ironMan: false, blackWidow: true });
 });
 
 test('every built-in character has exactly one tier and every tier is populated', () => {

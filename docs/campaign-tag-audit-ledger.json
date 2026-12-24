@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 1957,
-    "abilityMissing": 15515,
-    "traitGranted": 932,
+    "abilityGranted": 2019,
+    "abilityMissing": 15453,
+    "traitGranted": 941,
     "traitRejected": 167,
-    "traitUnreviewed": 4725,
+    "traitUnreviewed": 4716,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -6033,16 +6033,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "aquatic",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -6062,7 +6062,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Iron_Man",
+            "reason": "Under the armor Tony Stark is an ordinary human genius without powers of his own."
           }
         }
       },
@@ -6141,6 +6143,7 @@
       "Hulk": {
         "abilities": {
           "granted": [
+            "aquatic",
             "healing",
             "giants"
           ],
@@ -6148,7 +6151,6 @@
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -6285,10 +6287,11 @@
       "Hawkeye": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "tech",
+            "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -6297,8 +6300,7 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -6324,7 +6326,8 @@
       "Kate Bishop": {
         "abilities": {
           "granted": [
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -6334,7 +6337,6 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -6668,19 +6670,19 @@
         "abilities": {
           "granted": [
             "flight",
+            "psychic",
+            "electric",
             "tech",
-            "healing"
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
-            "teleport",
-            "giants"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -6704,20 +6706,20 @@
       "Hank Pym": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "psychic",
+            "tech",
+            "stealth",
+            "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -6734,7 +6736,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Hank_Pym",
+            "reason": "He is a human scientist whose abilities come from his own inventions and particles."
           }
         }
       },
@@ -6887,10 +6891,10 @@
       "Howard Stark": {
         "abilities": {
           "granted": [
+            "flight",
             "tech"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -6923,7 +6927,9 @@
       },
       "Happy Hogan": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -6932,7 +6938,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -7104,7 +7109,8 @@
       "Groot": {
         "abilities": {
           "granted": [
-            "healing"
+            "healing",
+            "giants"
           ],
           "notGranted": [
             "flight",
@@ -7116,8 +7122,7 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "giants"
+            "teleport"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -7129,7 +7134,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Groot_(Marvel_Cinematic_Universe)",
+            "reason": "Through much of the film series he is a baby and then a video game-loving teenager."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -7139,19 +7146,19 @@
       "Mantis": {
         "abilities": {
           "granted": [
-            "psychic"
+            "psychic",
+            "fire",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7474,10 +7481,11 @@
       },
       "M'Baku": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7652,10 +7660,10 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
             "tech"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7685,7 +7693,9 @@
             "reason": "Existing curated Campaign classification."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ironheart_(character)",
+            "reason": "She is an ordinary human genius; every power is in the suit."
           }
         }
       },
@@ -7729,16 +7739,16 @@
       "Loki": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
+            "ice",
             "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
             "healing",
@@ -7799,11 +7809,12 @@
       "Hela": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
+            "teleport",
             "healing"
           ],
           "notGranted": [
-            "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7811,7 +7822,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7836,14 +7846,14 @@
       "Heimdall": {
         "abilities": {
           "granted": [
+            "magic",
             "psychic",
+            "fire",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -7940,10 +7950,12 @@
       },
       "Hercules": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
+            "healing"
+          ],
+          "notGranted": [
             "psychic",
             "aquatic",
             "fire",
@@ -7952,7 +7964,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8222,18 +8233,18 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "fire",
+            "electric",
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8363,18 +8374,18 @@
       "Kang the Conqueror": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "electric",
+            "tech",
+            "teleport"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -8391,7 +8402,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Kang_the_Conqueror",
+            "reason": "He has no superhuman abilities at all, only an extraordinary mind and his machines."
           }
         }
       },
@@ -8870,7 +8883,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+            "reason": "Katy is a woman, Shang-Chi's best friend, played by Awkwafina."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -9111,7 +9126,9 @@
       },
       "John Walker": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -9120,7 +9137,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -9295,7 +9311,9 @@
       },
       "Maria Hill": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -9305,7 +9323,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -9642,19 +9659,19 @@
       "Ikaris": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "psychic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9712,11 +9729,12 @@
       },
       "Makkari": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "psychic"
+          ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -9820,7 +9838,9 @@
       },
       "Kingo": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -9832,7 +9852,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10112,7 +10131,9 @@
       },
       "Kingpin": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -10121,7 +10142,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -10187,9 +10207,11 @@
       },
       "Jessica Jones": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -10199,7 +10221,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10223,7 +10244,9 @@
       },
       "Luke Cage": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -10235,7 +10258,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10258,12 +10280,12 @@
       "Iron Fist": {
         "abilities": {
           "granted": [
+            "magic",
+            "psychic",
             "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -10513,7 +10535,9 @@
       },
       "Miek": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -10522,7 +10546,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -10532,7 +10555,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Miek",
+            "reason": "The Miek of the Marvel films is female and wears a business suit in Thor: Love and Thunder."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -10869,6 +10894,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "electric",
             "tech"
           ],
           "notGranted": [
@@ -10877,7 +10903,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
             "teleport",
             "healing",
@@ -11711,17 +11736,18 @@
       },
       "Kitty Pryde": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
+            "stealth"
+          ],
+          "notGranted": [
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -11730,13 +11756,17 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Kitty_Pryde",
+            "reason": "Kitty Pryde is a woman in the comics, the cartoons and the X-Men films."
           },
           "red": {
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Kitty_Pryde",
+            "reason": "She joins the X-Men as a highly intelligent thirteen-year-old."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -11747,17 +11777,17 @@
         "abilities": {
           "granted": [
             "flight",
-            "electric"
+            "psychic",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
-            "tech",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -11888,7 +11918,8 @@
       "Juggernaut": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -11900,7 +11931,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -11926,6 +11956,8 @@
         "abilities": {
           "granted": [
             "psychic",
+            "tech",
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -11935,8 +11967,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "giants"
           ],

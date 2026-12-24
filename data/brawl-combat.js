@@ -212,7 +212,11 @@
   // An ordinary human body ('No Powers Allowed' trait) has to land its strength on a resisting
   // opponent, so strength counts only alongside fighting skill. A beyond-human body, or a
   // reviewed power, is itself the weapon and needs no formal training.
-  const hasOrdinaryBody=c=>typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'mortal');
+  // In battle Iron Man's body is the armor. The Campaign's 'No Powers Allowed' ruling (2026-12-24) is about the
+  // man inside it, so it does not make him or his forms an ordinary target here.
+  const ARMOR_IS_BODY=new Set(['mcu:Iron Man']);
+  const hasOrdinaryBody=c=>typeof campaignTraitAllowed==='function'&&!ARMOR_IS_BODY.has(c.pool+':'+(c.variantBase||c.n))
+    &&!!campaignTraitAllowed(c,'mortal');
   function offensiveCredibility(c){
     const ca=combatAttrs(c);
     const a=k=>Number(ca[KEYS.indexOf(k)])||50;

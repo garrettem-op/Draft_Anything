@@ -28609,6 +28609,256 @@ const notes={
    "Grandmaster is an Elder of the Universe, with healing, teleport, flight, tech powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "mcu:Green Goblin": {
+  "magic": [
+   "no",
+   "Early plans had a mythological demon in the role, but the Green Goblin who was published owes his powers to chemistry."
+  ],
+  "psychic": [
+   "no",
+   "Green Goblin beats opponents with pumpkin bombs, razor bats and glider attacks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Green Goblin fights on land with pumpkin bombs, razor bats and glider attacks; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Green Goblin's attacks are pumpkin bombs, razor bats and glider attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Norman Osborn hides his identity behind a mask as many villains do, but the Goblin himself attacks loudly, laughing, from the open sky."
+  ],
+  "teleport": [
+   "no",
+   "Green Goblin crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Green Goblin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Green Goblin is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Green Goblin's signature look is green armor or a green costume with purple; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Green Goblin is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Green Goblin is a man changed by the Goblin formula, with superhuman strength and healing beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Groot": {
+  "flight": [
+   "no",
+   "Groot gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Groot's abilities come from his Flora colossus biology, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Groot steers trees and plants as a part of his plant nature; he does not touch minds or lift objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Groot fights on land, in the air or in space with crushing branches and stretching limbs; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Groot resists fire in the comics and burns himself up once as a sacrifice, but flame is his danger and not his weapon."
+  ],
+  "ice": [
+   "no",
+   "Groot's attacks are crushing branches and stretching limbs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Groot's attacks are crushing branches and stretching limbs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Groot relies on his Flora colossus biology rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Groot confronts opponents openly with crushing branches and stretching limbs; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Groot crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Groot is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Groot's signature look is brown bark; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Groot is a tree-like alien, with healing, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:H.E.R.B.I.E.": {
+  "magic": [
+   "no",
+   "H.E.R.B.I.E.'s abilities come from robotics designed by Reed Richards, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "H.E.R.B.I.E. beats opponents with built-in tools, lasers and electric shocks; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "H.E.R.B.I.E. fights on land with built-in tools, lasers and electric shocks; it is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "H.E.R.B.I.E.'s attacks are built-in tools, lasers and electric shocks; none of them is flame, and it does not command fire."
+  ],
+  "ice": [
+   "no",
+   "H.E.R.B.I.E.'s attacks are built-in tools, lasers and electric shocks; none of them freezes a target, and it does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "H.E.R.B.I.E. confronts opponents openly with built-in tools, lasers and electric shocks; it has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "H.E.R.B.I.E. crosses the distance on foot and by ordinary vehicles; it does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "H.E.R.B.I.E. survives through a metal body and quick dodging; it does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "H.E.R.B.I.E. is a small robot that floats at about chest height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "H.E.R.B.I.E. is a robot written as he in the comics and cartoons, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "H.E.R.B.I.E.'s signature look is a white robot body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "H.E.R.B.I.E. is a machine without an age in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "H.E.R.B.I.E. is a robot, with a machine body with built-in tools beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hank Pym": {
+  "magic": [
+   "no",
+   "Hank Pym's abilities come from Pym Particles and his inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Hank Pym fights on land with size changes, insects and Pym discs; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hank Pym's attacks are size changes, insects and Pym discs; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hank Pym's attacks are size changes, insects and Pym discs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hank Pym's Yellowjacket gloves fire bio-blasts nicknamed stingers; his usual weapons are size-changing discs and swarms of ants."
+  ],
+  "teleport": [
+   "no",
+   "Hank Pym crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hank Pym survives through the suit and a change of size; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Hank Pym is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Hank Pym is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Happy Hogan": {
+  "flight": [
+   "no",
+   "Happy Hogan is Tony Stark's driver and prefers a car; others handle the jets and armor flights."
+  ],
+  "magic": [
+   "no",
+   "Happy Hogan's abilities come from boxing training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Happy Hogan beats opponents with boxing and a loyal attitude; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Happy Hogan fights on land with boxing and a loyal attitude; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Happy Hogan's attacks are boxing and a loyal attitude; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Happy Hogan's attacks are boxing and a loyal attitude; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Happy Hogan's attacks are boxing and a loyal attitude; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Happy Hogan confronts opponents openly with boxing and a loyal attitude; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Happy Hogan crosses the distance by car; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Happy Hogan recovers from his injuries in hospital, and Stark's experimental Enervator, not his own body, saved him in the comics."
+  ],
+  "giants": [
+   "no",
+   "Happy Hogan was changed for a while into the Freak, a large savage brute whose height is never given; as himself he is an average-sized man."
+  ],
+  "women": [
+   "no",
+   "Happy Hogan is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Happy Hogan's signature look is a black driver's suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Happy Hogan is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
  "mcu:Hargen the Measurer": {
   "flight": [
    "unresolved",
@@ -28663,6 +28913,56 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Hargen is not an ordinary mortal."
   ]
  },
+ "mcu:Hawkeye": {
+  "magic": [
+   "no",
+   "Hawkeye's abilities come from training and trick arrows, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hawkeye beats opponents with trick arrows and hand-to-hand combat; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hawkeye fights on land with trick arrows and hand-to-hand combat; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hawkeye's attacks are trick arrows and hand-to-hand combat; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hawkeye's attacks are trick arrows and hand-to-hand combat; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hawkeye's best-known trick arrows explode, scream or carry a cable; a shock arrow is not one of his signature shots."
+  ],
+  "stealth": [
+   "no",
+   "Hawkeye shoots from a high perch and fights in the open; the owner has already ruled that his job title alone is not a sneaking feat."
+  ],
+  "teleport": [
+   "no",
+   "Hawkeye crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hawkeye survives through quick reflexes and body armor; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Hawkeye is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hawkeye's signature look is purple in the comics and black in the films; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hawkeye is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
  "mcu:Hawkeye|Damnation Ghost Rider": {
   "flight": [
    "no",
@@ -28711,6 +29011,1302 @@ const notes={
   "mortal": [
    "no",
    "Bonded to a Spirit of Vengeance Hawkeye has the Rider's superhuman strength, durability and hellfire, so the form is not an ordinary human."
+  ]
+ },
+ "mcu:Heimdall": {
+  "flight": [
+   "no",
+   "Heimdall gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Heimdall fights on land, in the air or in space with his enchanted sword; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Heimdall's attacks are his enchanted sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Heimdall's attacks are his enchanted sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Heimdall relies on his Asgardian nature and enchanted sword rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Heimdall stands guard in shining gold at the gate of Asgard; his enchanted sword once let him pass as a human, which is far from his usual role."
+  ],
+  "healing": [
+   "no",
+   "Heimdall dies of a single stab wound in Avengers: Infinity War; an Asgardian's toughness is not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Heimdall is a tall Asgardian of roughly human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Heimdall is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Heimdall's signature look is golden armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Heimdall is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Heimdall is an Asgardian god, with psychic, teleport, magic, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hela": {
+  "psychic": [
+   "no",
+   "Hela commands the dead of Hel as their queen and can send out her astral form; living minds are not hers to read or control."
+  ],
+  "aquatic": [
+   "no",
+   "Hela fights on land with endless blades and the touch of death; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hela destroys Asgard's army with blades she makes from nothing; the fire that ends Asgard is Surtur's."
+  ],
+  "ice": [
+   "no",
+   "Hela's attacks are endless blades and the touch of death; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hela's attacks are endless blades and the touch of death; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hela relies on divine power over death rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hela confronts opponents openly with endless blades and the touch of death; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Hela is as tall as other Asgardians, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Hela's signature look is black and green with a horned headdress; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hela is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hela is the Asgardian goddess of death, with healing, magic, flight, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hercules": {
+  "psychic": [
+   "no",
+   "Hercules beats opponents with his mace and wrestling holds; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hercules fights on land with his mace and wrestling holds; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hercules's attacks are his mace and wrestling holds; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hercules's attacks are his mace and wrestling holds; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hercules's attacks are his mace and wrestling holds; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hercules swings a golden mace of solid adamantine; there is nothing mechanical in it, and he prefers his bare hands anyway."
+  ],
+  "stealth": [
+   "no",
+   "Hercules confronts opponents openly with his mace and wrestling holds; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hercules crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Hercules is a very muscular god of tall human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Hercules is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hercules's signature look is white and gold Greek dress; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hercules is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hercules is an Olympian god, with magic, healing, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Howard Stark": {
+  "magic": [
+   "no",
+   "Howard Stark's abilities come from engineering genius, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Howard Stark beats opponents with inventions and prototypes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Howard Stark fights on land with inventions and prototypes; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Howard Stark's attacks are inventions and prototypes; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Howard Stark's attacks are inventions and prototypes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Howard Stark's designs include bombs, cars and a serum chamber; he does not go into a fight with a shock weapon in hand."
+  ],
+  "stealth": [
+   "no",
+   "Howard Stark helped found S.H.I.E.L.D., but as its famous public inventor; the undercover work was done by agents such as Peggy Carter."
+  ],
+  "teleport": [
+   "no",
+   "Howard Stark crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Howard Stark survives through bodyguards and planning; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Howard Stark is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Howard Stark is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Howard Stark's signature look is brown 1940s suits; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Howard Stark is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Hulk": {
+  "flight": [
+   "no",
+   "The Hulk covers miles in a single leap, but he always comes down again; leaping is not flying or gliding."
+  ],
+  "magic": [
+   "no",
+   "Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "The Hulk resists mind control through sheer rage, which is defense; he reads no thoughts and moves things only with his hands."
+  ],
+  "fire": [
+   "no",
+   "Hulk's attacks are smashing fists and thunderclaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hulk's attacks are smashing fists and thunderclaps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hulk's attacks are smashing fists and thunderclaps; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hulk relies on gamma radiation and rage rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hulk confronts opponents openly with smashing fists and thunderclaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hulk's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hulk|Green Scar Hulk": {
+  "flight": [
+   "no",
+   "Green Scar Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Green Scar Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Green Scar Hulk beats opponents with swords, axes and smashing fists; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Green Scar Hulk's attacks are swords, axes and smashing fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Green Scar Hulk's attacks are swords, axes and smashing fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Green Scar Hulk's attacks are swords, axes and smashing fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Green Scar Hulk relies on gamma radiation and rage rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Green Scar Hulk confronts opponents openly with swords, axes and smashing fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Green Scar Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Green Scar Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Green Scar Hulk's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Green Scar Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Green Scar Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hulk|Immortal Hulk": {
+  "flight": [
+   "no",
+   "Immortal Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "The Green Door and the One Below All give the Immortal Hulk's story a horror mood, but his returns from death come from gamma power in his body."
+  ],
+  "psychic": [
+   "no",
+   "Immortal Hulk beats opponents with smashing fists and thunderclaps; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Immortal Hulk's attacks are smashing fists and thunderclaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Immortal Hulk's attacks are smashing fists and thunderclaps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Immortal Hulk's attacks are smashing fists and thunderclaps; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Immortal Hulk relies on gamma power and the Green Door rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Immortal Hulk confronts opponents openly with smashing fists and thunderclaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Immortal Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Immortal Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Immortal Hulk's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Immortal Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Immortal Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hulk|Maestro Hulk": {
+  "flight": [
+   "no",
+   "Maestro Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Maestro Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Maestro Hulk beats opponents with smashing fists and thunderclaps; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Maestro Hulk's attacks are smashing fists and thunderclaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Maestro Hulk's attacks are smashing fists and thunderclaps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Maestro Hulk's attacks are smashing fists and thunderclaps; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Maestro keeps old heroes' weapons as trophies and wins with his own fists and Banner's cunning."
+  ],
+  "stealth": [
+   "no",
+   "Maestro Hulk confronts opponents openly with smashing fists and thunderclaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Maestro Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Maestro Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Maestro Hulk's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Maestro Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Maestro Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hulk|Titan Hulk": {
+  "flight": [
+   "no",
+   "Titan Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Titan Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Titan Hulk beats opponents with smashing fists and thunderclaps; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Titan Hulk's attacks are smashing fists and thunderclaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Titan Hulk's attacks are smashing fists and thunderclaps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Titan Hulk's attacks are smashing fists and thunderclaps; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Titan Hulk relies on gamma radiation and rage rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Titan Hulk confronts opponents openly with smashing fists and thunderclaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Titan Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Titan Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Titan's skin is black; the red glow of energy around him is an accent."
+  ],
+  "kids": [
+   "no",
+   "Titan Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Titan Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Hulk|World Breaker Hulk": {
+  "flight": [
+   "no",
+   "World Breaker Hulk gets around by running and miles-long leaps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "World Breaker Hulk's abilities come from gamma radiation and rage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "World Breaker Hulk beats opponents with smashing fists and thunderclaps; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "World Breaker Hulk's attacks are smashing fists and thunderclaps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "World Breaker Hulk's attacks are smashing fists and thunderclaps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "World Breaker Hulk's attacks are smashing fists and thunderclaps; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "World Breaker Hulk relies on gamma radiation and rage rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "World Breaker Hulk confronts opponents openly with smashing fists and thunderclaps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "World Breaker Hulk crosses the distance by running and miles-long leaps; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "World Breaker Hulk is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "World Breaker Hulk's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "World Breaker Hulk is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "World Breaker Hulk is a gamma-powered giant, with healing, giants, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Human Torch": {
+  "magic": [
+   "no",
+   "Human Torch's abilities come from cosmic rays that changed his body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Human Torch beats opponents with fireballs and nova blasts; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Human Torch fights on land with fireballs and nova blasts; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Human Torch's attacks are fireballs and nova blasts; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Human Torch's attacks are fireballs and nova blasts; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Human Torch relies on cosmic rays that changed his body rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Human Torch confronts opponents openly with fireballs and nova blasts; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Human Torch crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Human Torch takes in fire and heat without harm, which refuels him; burns do not touch him, but other wounds heal at a normal pace."
+  ],
+  "giants": [
+   "no",
+   "Human Torch is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Human Torch is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Johnny Storm was sixteen at the start of the comics, but the Human Torch in the game is the grown man of the modern comics and films."
+  ],
+  "mortal": [
+   "no",
+   "Human Torch is a man who turns into living flame, with fire, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Ikaris": {
+  "magic": [
+   "no",
+   "Ikaris's abilities come from Eternal cosmic energy, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Ikaris fights on land, in the air or in space with cosmic eye beams and flying charges; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ikaris's golden eye beams are cosmic energy, close to heat vision; they burn like a laser and are not flame."
+  ],
+  "ice": [
+   "no",
+   "Ikaris's attacks are cosmic eye beams and flying charges; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ikaris fires beams of cosmic energy from his eyes; gold light is not lightning, and he carries no shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ikaris relies on Eternal cosmic energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ikaris confronts opponents openly with cosmic eye beams and flying charges; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Ikaris is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ikaris is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ikaris's signature look is a blue suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ikaris is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ikaris is an Eternal, with flight, healing, teleport, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Invisible Woman": {
+  "magic": [
+   "no",
+   "Invisible Woman's abilities come from cosmic rays that changed her body, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Invisible Woman fights on land with invisible force fields; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Invisible Woman's attacks are invisible force fields; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Invisible Woman's attacks are invisible force fields; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Invisible Woman's attacks are invisible force fields; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sue Storm leaves the inventing to her husband Reed; everything she does in a fight is done with her force fields."
+  ],
+  "teleport": [
+   "no",
+   "Invisible Woman crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sue Storm has used tiny force fields to close a wound in an emergency, but her role is to shield people before they are hurt."
+  ],
+  "giants": [
+   "no",
+   "Invisible Woman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Invisible Woman's signature look is a blue Fantastic Four suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Invisible Woman is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Invisible Woman is a woman changed by cosmic rays, with stealth, flight, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Iron Fist": {
+  "flight": [
+   "no",
+   "Iron Fist gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Iron Fist fights on land with the glowing Iron Fist punch; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Iron Fist's hand glows like hot iron when he focuses his chi, but the punch is force and not flame."
+  ],
+  "ice": [
+   "no",
+   "Iron Fist's attacks are the glowing Iron Fist punch; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Iron Fist's attacks are the glowing Iron Fist punch; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Iron Fist relies on the chi of the dragon Shou-Lao rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Iron Fist confronts opponents openly with the glowing Iron Fist punch; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Iron Fist crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Iron Fist is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Iron Fist is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Iron Fist's signature look is a green costume with a yellow mask; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Iron Fist is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Danny Rand was born human, but the power of the dragon's heart in his fist goes beyond any ordinary fighter."
+  ]
+ },
+ "mcu:Iron Man": {
+  "magic": [
+   "no",
+   "Iron Man's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tony Stark controls some armors through a brain link; it works on his own machines and not on minds."
+  ],
+  "fire": [
+   "no",
+   "Iron Man's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Iron Man's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Iron Man's repulsors and unibeam fire charged-particle and light beams; they are not the shocks or lightning the challenge asks for."
+  ],
+  "teleport": [
+   "no",
+   "Iron Man crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tony Stark needs surgery, an arc reactor and Extremis to survive his injuries; ordinary Iron Man does not heal by himself."
+  ],
+  "giants": [
+   "no",
+   "Iron Man is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Iron Man is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Iron Man is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Iron Man|Bleeding Edge Iron Man": {
+  "magic": [
+   "no",
+   "Bleeding Edge Iron Man's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bleeding Edge Iron Man beats opponents with repulsors, missiles and powered fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bleeding Edge Iron Man is a front-line battle armor; the deep-sea suit is a separate armor in Stark's collection."
+  ],
+  "fire": [
+   "no",
+   "Bleeding Edge Iron Man's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bleeding Edge Iron Man's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bleeding Edge Iron Man's attacks are repulsors, missiles and powered fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Bleeding Edge Iron Man is a front-line battle armor; the infiltration suit is a separate armor in Stark's collection."
+  ],
+  "teleport": [
+   "no",
+   "Bleeding Edge Iron Man crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Bleeding Edge armor repairs itself as long as its reactor has power; that mends the machine rather than the man."
+  ],
+  "giants": [
+   "no",
+   "Bleeding Edge Iron Man is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bleeding Edge Iron Man is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Bleeding Edge Iron Man is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "In the Bleeding Edge era Extremis has rebuilt Tony's body and the armor lives inside it, so he is no longer an ordinary human."
+  ]
+ },
+ "mcu:Iron Man|Godbuster Iron Man": {
+  "magic": [
+   "no",
+   "Godbuster Iron Man's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Godbuster Iron Man beats opponents with repulsors, missiles and powered fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Godbuster Iron Man is a front-line battle armor; the deep-sea suit is a separate armor in Stark's collection."
+  ],
+  "fire": [
+   "no",
+   "Godbuster Iron Man's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Godbuster Iron Man's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Godbuster Iron Man's attacks are repulsors, missiles and powered fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Godbuster Iron Man is a front-line battle armor; the infiltration suit is a separate armor in Stark's collection."
+  ],
+  "teleport": [
+   "no",
+   "Godbuster Iron Man crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Godbuster Iron Man survives through armor plating and energy shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Godbuster Iron Man is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Godbuster Iron Man is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Godbuster Iron Man is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Iron Man|Model Prime Iron Man": {
+  "magic": [
+   "no",
+   "Model Prime Iron Man's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Model Prime Iron Man beats opponents with repulsors, missiles and powered fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Model Prime Iron Man is a front-line battle armor; the deep-sea suit is a separate armor in Stark's collection."
+  ],
+  "fire": [
+   "no",
+   "Model Prime Iron Man's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Model Prime Iron Man's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Model Prime Iron Man's attacks are repulsors, missiles and powered fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Model Prime Iron Man is a front-line battle armor; the infiltration suit is a separate armor in Stark's collection."
+  ],
+  "teleport": [
+   "no",
+   "Model Prime Iron Man crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Model Prime Iron Man survives through armor plating and energy shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Model Prime Iron Man is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Model Prime Iron Man is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Model Prime Iron Man is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Iron Man|Nanotech Mark L": {
+  "magic": [
+   "no",
+   "Nanotech Mark L's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Nanotech Mark L beats opponents with repulsors, missiles and powered fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nanotech Mark L is a front-line battle armor; the deep-sea suit is a separate armor in Stark's collection."
+  ],
+  "fire": [
+   "no",
+   "Nanotech Mark L's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nanotech Mark L's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nanotech Mark L's attacks are repulsors, missiles and powered fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Nanotech Mark L is a front-line battle armor; the infiltration suit is a separate armor in Stark's collection."
+  ],
+  "teleport": [
+   "no",
+   "Nanotech Mark L crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nanotech Mark L survives through armor plating and energy shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nanotech Mark L is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Nanotech Mark L is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Nanotech Mark L is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Iron Man|Superior Iron Man": {
+  "magic": [
+   "no",
+   "Superior Iron Man's abilities come from the armor he builds, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Superior Iron Man beats opponents with repulsors, missiles and powered fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Superior Iron Man is a front-line battle armor; the deep-sea suit is a separate armor in Stark's collection."
+  ],
+  "fire": [
+   "no",
+   "Superior Iron Man's attacks are repulsors, missiles and powered fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Superior Iron Man's attacks are repulsors, missiles and powered fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Superior Iron Man's attacks are repulsors, missiles and powered fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Superior Iron Man is a front-line battle armor; the infiltration suit is a separate armor in Stark's collection."
+  ],
+  "teleport": [
+   "no",
+   "Superior Iron Man crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Superior Iron Man survives through armor plating and energy shields; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Superior Iron Man is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Superior Iron Man is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Superior Iron Man gives up the famous red and gold for a silver-white suit of liquid armor."
+  ],
+  "kids": [
+   "no",
+   "Superior Iron Man is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Superior Iron Man has given himself Extremis and wears a symbiote-like armor bonded to his mind, so he is not an ordinary human."
+  ]
+ },
+ "mcu:Ironheart": {
+  "psychic": [
+   "no",
+   "Ironheart beats opponents with wrist blasters and powered fists; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ironheart fights on land with wrist blasters and powered fists; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ironheart's attacks are wrist blasters and powered fists; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ironheart's attacks are wrist blasters and powered fists; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ironheart's attacks are wrist blasters and powered fists; she does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Ironheart joins a gang's heists for money, but she arrives in a loud, flying suit of armor and not as a sneak thief."
+  ],
+  "teleport": [
+   "no",
+   "Ironheart crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ironheart's suit keeps her breathing in an emergency, but Riri herself heals like any other student from Chicago."
+  ],
+  "giants": [
+   "no",
+   "Ironheart is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ]
+ },
+ "mcu:Janet van Dyne": {
+  "magic": [
+   "no",
+   "Janet van Dyne's abilities come from Pym Particles and altered cells, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Janet van Dyne fights on land with electric stings and changes of size; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Janet van Dyne's attacks are electric stings and changes of size; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Janet van Dyne's attacks are electric stings and changes of size; none of them freezes a target, and she does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Janet van Dyne shrinks in order to fly fast and sting hard in the middle of a battle; she is a front-line Avenger and team leader."
+  ],
+  "teleport": [
+   "no",
+   "Janet van Dyne crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "red": [
+   "no",
+   "Janet van Dyne's signature look is a yellow and black costume; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Janet van Dyne is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Janet van Dyne's cells were altered to give her wings and stings, so No Powers does not apply to her."
+  ]
+ },
+ "mcu:Jean Grey": {
+  "magic": [
+   "no",
+   "Jean Grey's abilities come from her mutation, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Jean Grey fights on land with telepathy and telekinesis; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jean Grey's own powers are telepathy and telekinesis; the cosmic fire belongs to her Phoenix forms, which have their own records."
+  ],
+  "ice": [
+   "no",
+   "Jean Grey's attacks are telepathy and telekinesis; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jean Grey's attacks are telepathy and telekinesis; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Jean Grey is a trained pilot, but in battle she uses her mind and not machines."
+  ],
+  "stealth": [
+   "no",
+   "Jean Grey confronts opponents openly with telepathy and telekinesis; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Jean Grey flies or takes the X-Men's jet; the warps through space and time belong to her Phoenix forms."
+  ],
+  "healing": [
+   "no",
+   "Jean Grey's returns from death are the work of the Phoenix Force, which has its own forms; as herself she heals normally."
+  ],
+  "giants": [
+   "no",
+   "Jean Grey is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Jean Grey's signature look is a green or blue and yellow costume with red hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jean Grey joined the X-Men as a teenager, but the pick in the game is the adult Jean of the modern comics and films."
+  ],
+  "mortal": [
+   "no",
+   "Jean Grey is a mutant, with flight, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Jean Grey|Dark Phoenix": {
+  "magic": [
+   "no",
+   "Dark Phoenix's abilities come from the cosmic Phoenix Force, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Dark Phoenix fights on land, in the air or in space with cosmic fire and overwhelming psychic power; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Dark Phoenix's attacks are cosmic fire and overwhelming psychic power; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dark Phoenix's attacks are cosmic fire and overwhelming psychic power; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dark Phoenix relies on her mutation rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dark Phoenix confronts opponents openly with cosmic fire and overwhelming psychic power; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "The Dark Phoenix consumes a star and the lives around it; she takes life in this story and restores nobody."
+  ],
+  "giants": [
+   "no",
+   "Dark Phoenix is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "kids": [
+   "no",
+   "The Dark Phoenix wears the shape of the grown Jean Grey, long past her school days."
+  ],
+  "mortal": [
+   "no",
+   "Dark Phoenix is a corrupted cosmic force in human form, with flight, psychic, fire, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Jean Grey|Phoenix Force Jean Grey": {
+  "magic": [
+   "no",
+   "Phoenix Force Jean Grey's abilities come from the cosmic Phoenix Force, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Phoenix Force Jean Grey fights on land, in the air or in space with cosmic fire, telepathy and telekinesis; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Phoenix Force Jean Grey's attacks are cosmic fire, telepathy and telekinesis; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Phoenix Force Jean Grey's attacks are cosmic fire, telepathy and telekinesis; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Phoenix Force Jean Grey relies on her mutation rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Phoenix Force Jean Grey confronts opponents openly with cosmic fire, telepathy and telekinesis; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Phoenix Force Jean Grey is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Phoenix Force Jean Grey's signature look is a green and gold costume; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Phoenix Force Jean Grey is an adult hero of the X-Men and no longer a pupil."
+  ],
+  "mortal": [
+   "no",
+   "Phoenix Force Jean Grey is the host of a cosmic force, with flight, psychic, fire, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Jean Grey|White Phoenix of the Crown": {
+  "magic": [
+   "no",
+   "White Phoenix of the Crown's abilities come from the cosmic Phoenix Force, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "White Phoenix of the Crown fights on land, in the air or in space with cosmic fire and power over whole timelines; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "White Phoenix of the Crown's attacks are cosmic fire and power over whole timelines; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "White Phoenix of the Crown's attacks are cosmic fire and power over whole timelines; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "White Phoenix of the Crown relies on her mutation rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "White Phoenix of the Crown confronts opponents openly with cosmic fire and power over whole timelines; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "White Phoenix of the Crown is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "White Phoenix of the Crown's signature look is a white and gold costume; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The White Phoenix is an adult Jean Grey who has gone beyond death itself."
+  ],
+  "mortal": [
+   "no",
+   "White Phoenix of the Crown is Jean fully at one with the Phoenix, with flight, psychic, fire, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Jemiah the Analyzer": {
@@ -28765,6 +30361,874 @@ const notes={
   "mortal": [
    "no",
    "Celestials have nigh-absolute immortality and instant regeneration, so Jemiah is not an ordinary mortal."
+  ]
+ },
+ "mcu:Jessica Jones": {
+  "magic": [
+   "no",
+   "Jessica Jones's abilities come from an accident with experimental chemicals, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Jessica Jones is known for breaking free of the mind controller Kilgrave; the mind power in her story is his."
+  ],
+  "aquatic": [
+   "no",
+   "Jessica Jones fights on land with super-strong punches and thrown objects; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jessica Jones's attacks are super-strong punches and thrown objects; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Jessica Jones's attacks are super-strong punches and thrown objects; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jessica Jones's attacks are super-strong punches and thrown objects; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Jessica Jones relies on an accident with experimental chemicals rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jessica Jones follows people with a camera for a living, but as a private eye with a front door sign; she settles things by kicking doors in."
+  ],
+  "teleport": [
+   "no",
+   "Jessica Jones crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Jessica Jones is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Jessica Jones's signature look is a black leather jacket and jeans; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jessica Jones is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Jessica Jones is a superhumanly strong detective, with flight, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Jimmy Woo": {
+  "flight": [
+   "no",
+   "Jimmy Woo gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Jimmy Woo's close-up card magic is sleight of hand that he practices as a hobby; there is nothing supernatural in it."
+  ],
+  "psychic": [
+   "no",
+   "Jimmy Woo beats opponents with a sidearm, investigation and card tricks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Jimmy Woo fights on land with a sidearm, investigation and card tricks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jimmy Woo's attacks are a sidearm, investigation and card tricks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Jimmy Woo's attacks are a sidearm, investigation and card tricks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jimmy Woo's attacks are a sidearm, investigation and card tricks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Jimmy Woo leads the Agents of Atlas, whose robot and flying saucer belong to teammates; he brings a badge, a pistol and a plan."
+  ],
+  "stealth": [
+   "no",
+   "Jimmy Woo introduces himself with a business card; he investigates openly as an FBI agent."
+  ],
+  "teleport": [
+   "no",
+   "Jimmy Woo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Jimmy Woo survives through cover and procedure; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Jimmy Woo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Jimmy Woo is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jimmy Woo's signature look is a dark FBI suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jimmy Woo is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:John Walker": {
+  "flight": [
+   "no",
+   "John Walker gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "John Walker's abilities come from an artificial strength treatment and training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "John Walker beats opponents with a shield, firearms and close combat; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "John Walker fights on land with a shield, firearms and close combat; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "John Walker's attacks are a shield, firearms and close combat; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "John Walker's attacks are a shield, firearms and close combat; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "John Walker's attacks are a shield, firearms and close combat; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "John Walker served as a soldier and later as a government agent, but his fights are head-on charges with a shield."
+  ],
+  "teleport": [
+   "no",
+   "John Walker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "John Walker lost an arm and a leg in the comics and lived with plain artificial limbs; his toughened body does not regrow anything."
+  ],
+  "giants": [
+   "no",
+   "John Walker is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "John Walker is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "John Walker's U.S. Agent suit is mostly black or dark blue with red stripes."
+  ],
+  "kids": [
+   "no",
+   "John Walker is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "John Walker is a super-soldier, with super-soldier strength and speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Juggernaut": {
+  "flight": [
+   "no",
+   "Juggernaut gets around by running straight through everything; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Juggernaut wears a helmet to keep telepaths out, because his mind is his weak spot; he has no mental power of his own."
+  ],
+  "aquatic": [
+   "no",
+   "Juggernaut fights on land with an unstoppable charge; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Juggernaut's attacks are an unstoppable charge; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Juggernaut's attacks are an unstoppable charge; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Juggernaut's attacks are an unstoppable charge; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Juggernaut relies on the Crimson Gem of Cyttorak rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Juggernaut confronts opponents openly with an unstoppable charge; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Juggernaut crosses the distance by running straight through everything; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Juggernaut is a huge man, close to seven feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Juggernaut is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Juggernaut is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Juggernaut is a man empowered by a mystical gem, with magic, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Juggernaut|Captain Universe": {
+  "flight": [
+   "no",
+   "Captain Universe's gifts change from host to host, and Marko uses them on the ground, holding together the earth beneath New York."
+  ],
+  "aquatic": [
+   "no",
+   "Captain Universe fights on land with cosmic energy and enormous strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Captain Universe's attacks are cosmic energy and enormous strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Captain Universe's attacks are cosmic energy and enormous strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Captain Universe's attacks are cosmic energy and enormous strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Uni-Power is a cosmic force that picks a host; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Captain Universe confronts opponents openly with cosmic energy and enormous strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Captain Universe crosses the distance by running straight through everything; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Captain Universe is a huge man, close to seven feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Captain Universe is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Captain Universe costume is blue and silvery white, not the red-brown of Juggernaut's armor."
+  ],
+  "kids": [
+   "no",
+   "Captain Universe is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Captain Universe is the host of a cosmic power, with magic, healing, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Juggernaut|Kuurth, Breaker of Stone": {
+  "flight": [
+   "no",
+   "Kuurth, Breaker of Stone gets around by running straight through everything; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Kuurth, Breaker of Stone beats opponents with a hammer of the Worthy and an unstoppable march; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kuurth, Breaker of Stone fights on land with a hammer of the Worthy and an unstoppable march; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kuurth, Breaker of Stone's attacks are a hammer of the Worthy and an unstoppable march; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kuurth, Breaker of Stone's attacks are a hammer of the Worthy and an unstoppable march; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kuurth, Breaker of Stone's attacks are a hammer of the Worthy and an unstoppable march; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kuurth, Breaker of Stone relies on the Crimson Gem of Cyttorak rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kuurth, Breaker of Stone confronts opponents openly with a hammer of the Worthy and an unstoppable march; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Kuurth, Breaker of Stone crosses the distance by running straight through everything; he does not blink from place to place or open portals."
+  ],
+  "women": [
+   "no",
+   "Kuurth, Breaker of Stone is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Kuurth, Breaker of Stone is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kuurth is a servant of the Serpent in Marko's body, with an enchanted hammer."
+  ]
+ },
+ "mcu:Juggernaut|Trion Juggernaut": {
+  "psychic": [
+   "no",
+   "Trion Juggernaut beats opponents with thousandfold strength and energy blasts; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Trion Juggernaut fights on land, in the air or in space with thousandfold strength and energy blasts; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Trion Juggernaut's attacks are thousandfold strength and energy blasts; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Trion Juggernaut's attacks are thousandfold strength and energy blasts; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Trion Juggernaut's attacks are thousandfold strength and energy blasts; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Trion Juggernaut relies on the Crimson Gem of Cyttorak rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Trion Juggernaut confronts opponents openly with thousandfold strength and energy blasts; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "women": [
+   "no",
+   "Trion Juggernaut is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Trion Juggernaut is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Trion Juggernaut holds the complete power of the Gem of Cyttorak."
+  ]
+ },
+ "mcu:Kaecilius": {
+  "flight": [
+   "no",
+   "Kaecilius runs along walls and ceilings by bending gravity in the Mirror Dimension; he does not take to the air."
+  ],
+  "psychic": [
+   "no",
+   "Kaecilius persuades his zealots with words and promises of eternal life; he has no hold on their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Kaecilius fights on land with blades of folded space and dark magic; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kaecilius's portals have a ring of orange sparks as every Sling Ring portal does; his weapons are blades of folded space."
+  ],
+  "ice": [
+   "no",
+   "Kaecilius's attacks are blades of folded space and dark magic; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kaecilius's attacks are blades of folded space and dark magic; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kaecilius relies on dark magic and the Dark Dimension rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kaecilius confronts opponents openly with blades of folded space and dark magic; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Kaecilius survives through mystic skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kaecilius is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kaecilius is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kaecilius's signature look is dark robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kaecilius is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kaecilius was an ordinary man once, but he fights with dark magic and is changed by the Dark Dimension."
+  ]
+ },
+ "mcu:Kang the Conqueror": {
+  "magic": [
+   "no",
+   "Kang the Conqueror's abilities come from technology of the far future, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kang studies his enemies through history and commands machines by thought; he cannot read or bend their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Kang the Conqueror fights on land, in the air or in space with futuristic weapons and time travel; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kang the Conqueror's attacks are futuristic weapons and time travel; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kang the Conqueror's attacks are futuristic weapons and time travel; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Kang the Conqueror confronts opponents openly with futuristic weapons and time travel; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Kang relies on future medicine and on moving his mind into a fresh body when he dies; his own flesh heals normally."
+  ],
+  "giants": [
+   "no",
+   "Kang sends others, such as his Growing Man, to do the growing; he himself stays a man of normal height."
+  ],
+  "women": [
+   "no",
+   "Kang the Conqueror is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kang the Conqueror's signature look is green and purple armor with a blue mask; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kang the Conqueror is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Kate Bishop": {
+  "flight": [
+   "no",
+   "Kate Bishop gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Kate Bishop's abilities come from archery training and trick arrows, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kate Bishop beats opponents with a bow, trick arrows and a staff; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kate Bishop fights on land with a bow, trick arrows and a staff; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kate Bishop's attacks are a bow, trick arrows and a staff; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kate Bishop's attacks are a bow, trick arrows and a staff; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kate Bishop's attacks are a bow, trick arrows and a staff; she does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Kate Bishop crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Kate Bishop survives through agility and nerve; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kate Bishop is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Kate Bishop's signature look is a purple outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kate Bishop began with the Young Avengers, but the pick in the game is the 22-year-old college student of the Hawkeye series."
+  ]
+ },
+ "mcu:Katy": {
+  "flight": [
+   "no",
+   "Katy gets around at the wheel of a car or bus; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Katy's abilities come from driving skill and a few days of archery lessons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Katy beats opponents with a bow and daring driving; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Katy fights on land with a bow and daring driving; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Katy's attacks are a bow and daring driving; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Katy's attacks are a bow and daring driving; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Katy's attacks are a bow and daring driving; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Katy relies on driving skill and a few days of archery lessons rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Katy confronts opponents openly with a bow and daring driving; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Katy crosses the distance at the wheel of a car or bus; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Katy survives through quick thinking; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Katy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Katy's signature look is everyday clothes and a black jacket; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Katy is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Killmonger": {
+  "flight": [
+   "no",
+   "Killmonger arrives in Wakanda on foot carrying Klaue's body and fights on the ground; he leaves the aircraft to others."
+  ],
+  "magic": [
+   "no",
+   "Killmonger was raised from the dead in the comics by the Mandarin's altar, which is someone else's magic; he himself is a soldier and strategist."
+  ],
+  "psychic": [
+   "no",
+   "Killmonger beats opponents with vibranium blades and military skill; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Killmonger fights on land with vibranium blades and military skill; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Killmonger's attacks are vibranium blades and military skill; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Killmonger's attacks are vibranium blades and military skill; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Killmonger's attacks are vibranium blades and military skill; he does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Killmonger crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Killmonger dies of his wound at the end of Black Panther after turning down treatment; the herb made him stronger but did not close the wound."
+  ],
+  "giants": [
+   "no",
+   "Killmonger is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Killmonger is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Killmonger's signature look is a black and gold panther suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Killmonger is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Killmonger is a soldier empowered by the heart-shaped herb, with herb-given strength and speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Kingo": {
+  "flight": [
+   "no",
+   "Kingo travels by private jet and with the Eternals' ship; among the film's team, flying in battle is the gift of Ikaris."
+  ],
+  "magic": [
+   "no",
+   "Kingo's abilities come from Eternal cosmic energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kingo beats opponents with cosmic energy shots from his hands; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kingo fights on land with cosmic energy shots from his hands; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kingo's finger shots are balls of golden cosmic energy, not flame."
+  ],
+  "ice": [
+   "no",
+   "Kingo's attacks are cosmic energy shots from his hands; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kingo's glowing projectiles are cosmic energy that hits like a bullet; there is no lightning in them."
+  ],
+  "tech": [
+   "no",
+   "Kingo relies on Eternal cosmic energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kingo confronts opponents openly with cosmic energy shots from his hands; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Kingo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Kingo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kingo is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kingo's signature look is a purple and dark suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kingo is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kingo is an Eternal, with healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Kingpin": {
+  "flight": [
+   "no",
+   "Kingpin gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Kingpin's abilities come from strength, wrestling skill and a criminal empire, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kingpin beats opponents with crushing strength and hired criminals; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kingpin fights on land with crushing strength and hired criminals; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kingpin's attacks are crushing strength and hired criminals; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kingpin's attacks are crushing strength and hired criminals; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kingpin's attacks are crushing strength and hired criminals; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Kingpin hides his crimes behind a respectable public face and hired killers; in person he is the most noticeable man in any room."
+  ],
+  "teleport": [
+   "no",
+   "Kingpin crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Kingpin survives through solid muscle and armored suits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kingpin is six feet seven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kingpin is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kingpin's signature look is a white suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kingpin is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
+ "mcu:Kitty Pryde": {
+  "psychic": [
+   "no",
+   "Kitty Pryde beats opponents with phasing attacks and ninja skills; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kitty Pryde fights on land with phasing attacks and ninja skills; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kitty Pryde's small dragon friend Lockheed breathes fire; he is a separate creature and she has no flame herself."
+  ],
+  "ice": [
+   "no",
+   "Kitty Pryde's attacks are phasing attacks and ninja skills; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kitty Pryde ruins electronics by phasing through them; she makes the current fail and throws no shocks at people."
+  ],
+  "tech": [
+   "no",
+   "Kitty Pryde is good with computers, but in a fight she uses phasing, martial arts and her dragon Lockheed."
+  ],
+  "teleport": [
+   "no",
+   "Kitty Pryde walks straight through walls and floors; she still has to cross every step of the distance."
+  ],
+  "healing": [
+   "no",
+   "Kitty Pryde survives through phasing, so that attacks pass through her; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kitty Pryde is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Kitty Pryde's signature look is a blue and yellow uniform; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Kitty Pryde is a mutant, with phasing through solid matter beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Kitty Pryde|Black Vortex Kitty": {
+  "magic": [
+   "no",
+   "Black Vortex Kitty's new power is cosmic, taken from an ancient Celestial-made mirror, and she does not carry the Soulsword."
+  ],
+  "psychic": [
+   "no",
+   "Black Vortex Kitty beats opponents with phasing through planets and planes of existence; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Black Vortex Kitty fights on land, in the air or in space with phasing through planets and planes of existence; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Black Vortex Kitty's attacks are phasing through planets and planes of existence; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Black Vortex Kitty's attacks are phasing through planets and planes of existence; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Black Vortex Kitty's attacks are phasing through planets and planes of existence; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Black Vortex Kitty relies on her mutation and ninja training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Black Vortex Kitty crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Black Vortex Kitty survives through phasing, so that attacks pass through her; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Black Vortex Kitty is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Black Vortex Kitty's signature look is a glowing blue cosmic body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Black Vortex Kitty is the adult Kitty Pryde, a teacher and a leader at that time."
+  ],
+  "mortal": [
+   "no",
+   "Black Vortex Kitty is a mutant raised to cosmic power, with phasing through solid matter beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Knull": {
@@ -28875,6 +31339,584 @@ const notes={
    "The King in All is a primordial god holding both the God of Light's power and the living abyss, the opposite of an ordinary human."
   ]
  },
+ "mcu:Korg": {
+  "flight": [
+   "no",
+   "Korg gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Korg's abilities come from his Kronan rock body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Korg beats opponents with heavy stone fists and big weapons; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Korg fights on land, in the air or in space with heavy stone fists and big weapons; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Korg's attacks are heavy stone fists and big weapons; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Korg's attacks are heavy stone fists and big weapons; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Korg fights with rock fists and borrowed weapons; the lightning in his adventures is his friend Thor's."
+  ],
+  "tech": [
+   "no",
+   "Korg relies on his Kronan rock body rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Korg confronts opponents openly with heavy stone fists and big weapons; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Korg crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Korg's rocky body shrugs off blows, and he can last as nothing but a face, but he waits to be put back together rather than healing wounds."
+  ],
+  "giants": [
+   "no",
+   "Korg is a big rock man, taller than Thor but close to human scale, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Korg is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Korg's signature look is gray-blue stone skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Korg is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Korg is a Kronan with a body of living rock, with stone skin and great strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Loki": {
+  "aquatic": [
+   "no",
+   "Loki fights on land with sorcery, illusions and daggers; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Loki sets Surtur free with the Eternal Flame in Thor: Ragnarok; the burning giant does the rest, and Loki's own magic is illusion."
+  ],
+  "electric": [
+   "no",
+   "Loki's attacks are sorcery, illusions and daggers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Loki relies on Asgardian sorcery rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Loki survives many supposed deaths by trickery and illusion rather than by closing wounds."
+  ],
+  "giants": [
+   "no",
+   "Loki is small for a Frost Giant, the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Loki has also lived as Lady Loki, but the pick in the game is the male Loki played by Tom Hiddleston."
+  ],
+  "red": [
+   "no",
+   "Loki's signature look is green and gold; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Loki was reborn as a child in the Journey into Mystery comics, but the pick in the game is the adult trickster."
+  ],
+  "mortal": [
+   "no",
+   "Loki is an Asgardian god of Frost Giant birth, with magic, stealth, teleport, psychic, flight, ice powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Loki|God of Stories Loki": {
+  "aquatic": [
+   "no",
+   "God of Stories Loki fights on land with sorcery, illusions and daggers; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "God of Stories Loki's attacks are sorcery, illusions and daggers; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "God of Stories Loki works with time and the threads of the multiverse; the Casket of Ancient Winters is long gone."
+  ],
+  "electric": [
+   "no",
+   "God of Stories Loki's attacks are sorcery, illusions and daggers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "God of Stories Loki relies on Asgardian sorcery rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "God of Stories Loki survives through illusions and godly toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "God of Stories Loki is small for a Frost Giant, the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "God of Stories Loki is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "God of Stories Loki's signature look is green and gold; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "God of Stories Loki is a grown god who has lived through centuries of time loops."
+  ],
+  "mortal": [
+   "no",
+   "God of Stories Loki is an Asgardian god of Frost Giant birth, with magic, stealth, teleport, psychic, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Loki|God of Stories Loki (TVA)": {
+  "aquatic": [
+   "no",
+   "God of Stories Loki (TVA) fights on land with sorcery, illusions and daggers; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "God of Stories Loki (TVA)'s attacks are sorcery, illusions and daggers; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The TVA's Loki has neither the Casket nor any other weapon of cold; he works with magic and time."
+  ],
+  "electric": [
+   "no",
+   "God of Stories Loki (TVA)'s attacks are sorcery, illusions and daggers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "God of Stories Loki (TVA) relies on Asgardian sorcery rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "God of Stories Loki (TVA) survives through illusions and godly toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "God of Stories Loki (TVA) is small for a Frost Giant, the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "God of Stories Loki (TVA) is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "God of Stories Loki (TVA)'s signature look is a brown TVA jacket and later green robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Loki who works at the TVA is a grown god with centuries behind him."
+  ],
+  "mortal": [
+   "no",
+   "God of Stories Loki (TVA) is an Asgardian god of Frost Giant birth, with magic, stealth, teleport, psychic, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Luke Cage": {
+  "flight": [
+   "no",
+   "Luke Cage gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Luke Cage's abilities come from a cell-regeneration experiment, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Luke Cage beats opponents with heavy punches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Luke Cage fights on land with heavy punches; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Luke Cage's attacks are heavy punches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Luke Cage's attacks are heavy punches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Luke Cage's attacks are heavy punches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Luke Cage is famous for bullet holes in his shirt and nothing in his hands; an experiment changed him, but he carries no machines."
+  ],
+  "stealth": [
+   "no",
+   "Luke Cage confronts opponents openly with heavy punches; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Luke Cage crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Luke Cage is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Luke Cage is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Luke Cage's signature look is a yellow shirt or a plain hoodie; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Luke Cage is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Luke Cage is a man with unbreakable skin, with unbreakable skin and great strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:M'Baku": {
+  "flight": [
+   "no",
+   "M'Baku gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "M'Baku beats opponents with a heavy staff and wrestling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "M'Baku fights on land with a heavy staff and wrestling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "M'Baku's attacks are a heavy staff and wrestling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "M'Baku's attacks are a heavy staff and wrestling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "M'Baku's attacks are a heavy staff and wrestling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "M'Baku and the Jabari reject vibranium technology and fight with wood and muscle."
+  ],
+  "stealth": [
+   "no",
+   "M'Baku confronts opponents openly with a heavy staff and wrestling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "M'Baku crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "M'Baku survives through wooden armor and strength; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "M'Baku is a very big man of about six and a half feet, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "M'Baku is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "M'Baku's signature look is white fur and wooden armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "M'Baku is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "M'Baku is a warrior with mystically raised strength, with the strength of the white gorilla beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:MJ": {
+  "flight": [
+   "no",
+   "MJ is carried through New York by Spider-Man and makes it very clear that she does not enjoy it."
+  ],
+  "magic": [
+   "no",
+   "MJ's abilities come from brains and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "MJ beats opponents with sharp wits and whatever is at hand; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "MJ fights on land with sharp wits and whatever is at hand; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "MJ's attacks are sharp wits and whatever is at hand; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "MJ's attacks are sharp wits and whatever is at hand; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "MJ's attacks are sharp wits and whatever is at hand; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "MJ relies on brains and stubbornness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "MJ confronts opponents openly with sharp wits and whatever is at hand; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "MJ crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "MJ survives through good sense and a fast friend; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "MJ is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "MJ's signature look is a green jacket and everyday clothes; red is not the main color of the costume or body."
+  ]
+ },
+ "mcu:Magneto": {
+  "magic": [
+   "no",
+   "Magneto's abilities come from his mutation, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Magneto fights on land with thrown metal and magnetic force; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Magneto throws metal and bends magnetic fields; the pyromaniac of his Brotherhood is Pyro."
+  ],
+  "ice": [
+   "no",
+   "Magneto's attacks are thrown metal and magnetic force; none of them freezes a target, and he does not command cold."
+  ],
+  "healing": [
+   "no",
+   "Magneto raises force fields so that blows do not land; his power moves metal and energy and closes no wounds."
+  ],
+  "giants": [
+   "no",
+   "Magneto is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Magneto is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Magneto is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Magneto is a mutant master of magnetism, with flight, electric, stealth, teleport, tech, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Makkari": {
+  "flight": [
+   "no",
+   "Makkari gave up flying in the comics by turning all cosmic energy into running speed, and runs everywhere in the film."
+  ],
+  "magic": [
+   "no",
+   "Makkari's abilities come from Eternal cosmic energy, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Makkari fights on land with blows at supersonic speed; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Makkari's attacks are blows at supersonic speed; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Makkari's attacks are blows at supersonic speed; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Makkari's attacks are blows at supersonic speed; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Makkari relies on Eternal cosmic energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Makkari collects treasures and moves too fast to be seen, but speed is her power and she fights in the open."
+  ],
+  "teleport": [
+   "no",
+   "Makkari is only very fast; she still runs across all of the ground in between."
+  ],
+  "healing": [
+   "no",
+   "Makkari survives through speed and an Eternal's tough body; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Makkari is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Makkari's film suit has a dark red tint, but the character is drawn and listed mainly in blue and dark tones."
+  ],
+  "kids": [
+   "no",
+   "Makkari is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Makkari is an Eternal, with psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Mantis": {
+  "flight": [
+   "no",
+   "Mantis gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mantis was prepared as the Celestial Madonna by Kree priests, and her gifts are psychic and plant-based rather than spells."
+  ],
+  "aquatic": [
+   "no",
+   "Mantis fights on land, in the air or in space with an empathic touch and martial arts; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Mantis's attacks are an empathic touch and martial arts; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mantis's attacks are an empathic touch and martial arts; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mantis relies on empathic and plant-linked powers rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mantis confronts opponents openly with an empathic touch and martial arts; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mantis can send her mind across interplanetary distances in the comics; her body stays behind, so it is astral travel rather than teleporting."
+  ],
+  "giants": [
+   "no",
+   "Mantis is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Mantis's signature look is green clothes and antennae; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mantis is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mantis can put a Celestial to sleep with a touch, so No Powers does not apply to her."
+  ]
+ },
+ "mcu:Maria Hill": {
+  "flight": [
+   "no",
+   "Maria Hill gives the orders on the Helicarrier's bridge while other people fly the ship and the jets."
+  ],
+  "magic": [
+   "no",
+   "Maria Hill's abilities come from S.H.I.E.L.D. training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Maria Hill beats opponents with a sidearm, tactics and close combat; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Maria Hill fights on land with a sidearm, tactics and close combat; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Maria Hill's attacks are a sidearm, tactics and close combat; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Maria Hill's attacks are a sidearm, tactics and close combat; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Maria Hill's attacks are a sidearm, tactics and close combat; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Maria Hill commands an agency full of advanced equipment but goes into a fight with an ordinary pistol."
+  ],
+  "teleport": [
+   "no",
+   "Maria Hill crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Maria Hill survives through cover and body armor; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Maria Hill is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Maria Hill's signature look is a dark blue or black S.H.I.E.L.D. uniform; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Maria Hill is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ]
+ },
  "mcu:Mephisto": {
   "aquatic": [
    "no",
@@ -28907,6 +31949,64 @@ const notes={
   "mortal": [
    "no",
    "An immortal demon who regenerates when destroyed, nothing like an ordinary human."
+  ]
+ },
+ "mcu:Miek": {
+  "flight": [
+   "no",
+   "Miek gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Miek's abilities come from her robotic exoskeleton, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Miek beats opponents with the blades on her mechanical body; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Miek fights on land with the blades on her mechanical body; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Miek's attacks are the blades on her mechanical body; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Miek's attacks are the blades on her mechanical body; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Miek's attacks are the blades on her mechanical body; she does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Miek confronts opponents openly with the blades on her mechanical body; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Miek crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Miek outgrows old bodies by metamorphosis, a stage of insect life and not a way of closing wounds."
+  ],
+  "giants": [
+   "no",
+   "Miek changes into a larger queen in the comics whose exact height is never given; the film's Miek is a small grub in a man-sized machine."
+  ],
+  "red": [
+   "no",
+   "Miek's signature look is purple insect skin and a gray machine body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Miek is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Miek is an insect-like Sakaaran, with an armored alien body beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Miles Morales": {
@@ -28953,6 +32053,164 @@ const notes={
   "mortal": [
    "no",
    "His spider powers give him superhuman strength, agility and a venom strike, beyond any ordinary teen."
+  ]
+ },
+ "mcu:Mister Fantastic": {
+  "flight": [
+   "no",
+   "Reed Richards can flatten himself into a parachute to catch a falling friend; he travels in the Fantasticar and leaves space flight to Ben Grimm."
+  ],
+  "magic": [
+   "no",
+   "Mister Fantastic's abilities come from scientific genius and an elastic body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mister Fantastic beats opponents with stretching limbs and inventions; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mister Fantastic fights on land with stretching limbs and inventions; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mister Fantastic's attacks are stretching limbs and inventions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mister Fantastic's attacks are stretching limbs and inventions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mister Fantastic's attacks are stretching limbs and inventions; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Reed Richards can reshape his face, but he solves problems as a public scientist and hides from nobody."
+  ],
+  "teleport": [
+   "no",
+   "Reed Richards builds gateways to other dimensions as large laboratory machines; in a fight he stretches across the gap."
+  ],
+  "healing": [
+   "no",
+   "Reed Richards's rubbery body spreads out the force of a blow so that he is not hurt; that is protection and not healing."
+  ],
+  "giants": [
+   "no",
+   "Reed Richards stretches long and thin or puffs up like a raft for a moment; he does not become a giant."
+  ],
+  "women": [
+   "no",
+   "Mister Fantastic is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mister Fantastic's signature look is a blue Fantastic Four suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mister Fantastic is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mister Fantastic is a man with an elastic body, with an elastic body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Mister Sinister": {
+  "flight": [
+   "no",
+   "Mister Sinister gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mister Sinister's abilities come from genetic science and altered cells, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Mister Sinister fights on land with telepathy, energy blasts and cloned servants; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mister Sinister's attacks are telepathy, energy blasts and cloned servants; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mister Sinister's attacks are telepathy, energy blasts and cloned servants; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mister Sinister's attacks are telepathy, energy blasts and cloned servants; he does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Mister Sinister's rare instant trips came from the machinery of his headquarters and were never a power of his own."
+  ],
+  "giants": [
+   "no",
+   "Mister Sinister is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mister Sinister is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mister Sinister's red diamond and cape lining are accents; the armor itself is blue."
+  ],
+  "kids": [
+   "no",
+   "Mister Sinister is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mister Sinister was a Victorian scientist until Apocalypse changed him into an immortal with many powers."
+  ]
+ },
+ "mcu:Mister Sinister|Dreaming Celestial Sinister": {
+  "flight": [
+   "no",
+   "Dreaming Celestial Sinister gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dreaming Celestial Sinister's abilities come from genetic science and altered cells, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Dreaming Celestial Sinister fights on land, in the air or in space with Celestial power and an army of clones; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dreaming Celestial Sinister's attacks are Celestial power and an army of clones; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dreaming Celestial Sinister's attacks are Celestial power and an army of clones; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dreaming Celestial Sinister's attacks are Celestial power and an army of clones; he does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Dreaming Celestial Sinister builds a city around himself and waits for the X-Men to come to him."
+  ],
+  "women": [
+   "no",
+   "Dreaming Celestial Sinister is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dreaming Celestial Sinister's signature look is blue armor, white skin and a red diamond on the forehead; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dreaming Celestial Sinister is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dreaming Celestial Sinister is a scientist merged with a Celestial, with psychic, healing, tech, stealth, giants powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Nezarr the Calculator": {
