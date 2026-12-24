@@ -11534,6 +11534,10 @@ const notes={
    "no",
    "Commissioner James Gordon's attacks are a service pistol and police tactics; he does not throw lightning or carry a shock weapon."
   ],
+  "tech": [
+   "no",
+   "Commissioner Gordon relies on a service pistol and detective work; the robotic Batman suit belongs to the Superheavy story (owner ruling 2026-12-24)."
+  ],
   "stealth": [
    "no",
    "Commissioner James Gordon confronts opponents openly with a service pistol and police tactics; he has no signature sneaking, invisibility or undercover feat."
@@ -12038,6 +12042,10 @@ const notes={
   ]
  },
  "dc:Doomsday": {
+  "flight": [
+   "no",
+   "Doomsday leaps and smashes his way to a target; the flight he developed against Steel belongs to that one story (owner ruling 2026-12-24)."
+  ],
   "magic": [
    "no",
    "Doomsday's abilities come from engineered biology that adapts, not from spells, sorcery or an enchanted item."
@@ -12084,7 +12092,7 @@ const notes={
   ],
   "mortal": [
    "no",
-   "Doomsday is an engineered Kryptonian monster, with healing, flight, teleport, giants powers beyond an ordinary human, so No Powers does not apply."
+   "Doomsday is an engineered Kryptonian monster, with healing, teleport, giants powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "dc:Dream of the Endless": {
@@ -13079,6 +13087,10 @@ const notes={
   "teleport": [
    "no",
    "Joker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Joker is hurt and healed like any man; the dionesium that let him regenerate belongs to one story, Endgame (owner ruling 2026-12-24)."
   ],
   "giants": [
    "no",
@@ -14212,6 +14224,10 @@ const notes={
    "no",
    "Nightwing's abilities come from Batman's training and an acrobat's skill, not from spells, sorcery or an enchanted item."
   ],
+  "psychic": [
+   "no",
+   "Nightwing wins with acrobatics and escrima sticks; the hypnotic implants were Spyral's and belong to his time as Agent 37 (owner ruling 2026-12-24)."
+  ],
   "aquatic": [
    "no",
    "Nightwing fights on land with escrima sticks, acrobatics and gadgets; he is not a water fighter and does not breathe or control water."
@@ -14578,6 +14594,10 @@ const notes={
    "no",
    "Power Girl's abilities come from Kryptonian biology, not from spells, sorcery or an enchanted item."
   ],
+  "psychic": [
+   "no",
+   "Power Girl fights with Kryptonian strength, flight and breath; her psychic gifts date from one later story, after the Lazarus rains (owner ruling 2026-12-24)."
+  ],
   "aquatic": [
    "no",
    "Power Girl fights on land, in the air or in space with super-strength, heat vision and freeze breath; she is not a water fighter and does not breathe or control water."
@@ -14620,7 +14640,7 @@ const notes={
   ],
   "mortal": [
    "no",
-   "Power Girl is a Kryptonian, with flight, ice, psychic powers beyond an ordinary human, so No Powers does not apply."
+   "Power Girl is a Kryptonian, with flight, ice powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "dc:Ra's al Ghul": {
@@ -32714,6 +32734,10 @@ const notes={
    "no",
    "Echo fights on land with copied martial arts and heavy strikes; she is not a water fighter and does not breathe or control water."
   ],
+  "fire": [
+   "no",
+   "Echo copies movements and draws on her ancestors; the cosmic fire belongs to her time as host of the Phoenix Force (owner ruling 2026-12-24)."
+  ],
   "ice": [
    "no",
    "Echo's attacks are copied martial arts and heavy strikes; none of them freezes a target, and she does not command cold."
@@ -34134,6 +34158,10 @@ const notes={
    "no",
    "Happy Hogan's attacks are boxing and a loyal attitude; he does not throw lightning or carry a shock weapon."
   ],
+  "tech": [
+   "no",
+   "Happy Hogan is a driver, bodyguard and former boxer; the armor he once put on was borrowed from Tony Stark (owner ruling 2026-12-24)."
+  ],
   "stealth": [
    "no",
    "Happy Hogan confronts opponents openly with boxing and a loyal attitude; he has no signature sneaking, invisibility or undercover feat."
@@ -34253,6 +34281,10 @@ const notes={
   "healing": [
    "no",
    "Hawkeye survives through quick reflexes and body armor; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hawkeye fights at ordinary human height with a bow; his time as the giant Goliath on Hank Pym's growth formula is a former identity (owner ruling 2026-12-24)."
   ],
   "women": [
    "no",
@@ -37130,6 +37162,10 @@ const notes={
    "no",
    "Mantis fights on land, in the air or in space with an empathic touch and martial arts; she is not a water fighter and does not breathe or control water."
   ],
+  "fire": [
+   "no",
+   "Mantis puts people to sleep and feels what they feel; control over fire appears in one comic series, Annihilation: Conquest (owner ruling 2026-12-24)."
+  ],
   "ice": [
    "no",
    "Mantis's attacks are an empathic touch and martial arts; none of them freezes a target, and she does not command cold."
@@ -37864,6 +37900,10 @@ const notes={
    "no",
    "Mysterio appears to fly in Spider-Man: Far From Home, but that is a projection; his real boots only have springs for big leaps."
   ],
+  "magic": [
+   "no",
+   "Mysterio is a master of illusions built from machines and tricks; the real magic of Cyttorak was his for one later story (owner ruling 2026-12-24)."
+  ],
   "psychic": [
    "no",
    "Mysterio confuses people with drugs, gas and stage hypnosis; he works on the senses and has no mental power."
@@ -37879,6 +37919,10 @@ const notes={
   "ice": [
    "no",
    "Mysterio's attacks are illusions, gas and drones; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Mysterio vanishes behind smoke and illusions; an actual teleport is shown once, in Sinister War (owner ruling 2026-12-24)."
   ],
   "healing": [
    "no",
@@ -37922,6 +37966,10 @@ const notes={
    "no",
    "Mystique's attacks are disguise, firearms and martial arts; none of them freezes a target, and she does not command cold."
   ],
+  "electric": [
+   "no",
+   "Mystique fights by changing shape and by hand; the electrical charge came from a device she wore while posing as Surge (owner ruling 2026-12-24)."
+  ],
   "teleport": [
    "no",
    "Mystique crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
@@ -37940,7 +37988,7 @@ const notes={
   ],
   "mortal": [
    "no",
-   "Mystique is a shapeshifting mutant, with stealth, healing, flight, tech, electric powers beyond an ordinary human, so No Powers does not apply."
+   "Mystique is a shapeshifting mutant, with stealth, healing, flight, tech powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Mystique|Radiation Mystique": {
@@ -38174,6 +38222,10 @@ const notes={
   ]
  },
  "mcu:Ned Leeds": {
+  "flight": [
+   "no",
+   "Ned Leeds is Peter Parker's friend at the computer; the goblin glider belongs to his time as the brainwashed Hobgoblin (owner ruling 2026-12-24)."
+  ],
   "psychic": [
    "no",
    "Ned Leeds was brainwashed in the comics; he was the victim, and he has no hold on other minds."
@@ -38190,9 +38242,17 @@ const notes={
    "no",
    "Ned Leeds's attacks are a borrowed Sling Ring and computer skills; none of them freezes a target, and he does not command cold."
   ],
+  "electric": [
+   "no",
+   "Ned Leeds carries no weapon of his own; the shock gloves belong to the Hobgoblin costume he was brainwashed into (owner ruling 2026-12-24)."
+  ],
   "stealth": [
    "no",
    "Ned Leeds is famous for blurting out secrets on screen, and as a reporter he asks his questions openly."
+  ],
+  "healing": [
+   "no",
+   "Ned Leeds has an ordinary human body; the low-level healing factor comes from the Goblin formula of his Hobgoblin story (owner ruling 2026-12-24)."
   ],
   "giants": [
    "no",
@@ -39108,6 +39168,10 @@ const notes={
    "no",
    "Red Skull hunts for the Tesseract as a science beyond ordinary science, and his weapons run on its energy rather than on spells."
   ],
+  "psychic": [
+   "no",
+   "The Red Skull rules through fear and schemes; the telepathy came from the stolen brain of Charles Xavier in one period of the comics (owner ruling 2026-12-24)."
+  ],
   "aquatic": [
    "no",
    "Red Skull fights on land with firearms and energy weapons; he is not a water fighter and does not breathe or control water."
@@ -39849,6 +39913,10 @@ const notes={
   "healing": [
    "no",
    "Shang-Chi was cured by Iron Fist's chi in the comics; the healing touch was Iron Fist's."
+  ],
+  "giants": [
+   "no",
+   "Shang-Chi fights at ordinary human height; growing to giant size with Pym Particles happened once (owner ruling 2026-12-24)."
   ],
   "women": [
    "no",
@@ -40614,6 +40682,10 @@ const notes={
    "no",
    "Taserface has a name that makes Rocket laugh, but he fights with a blaster and his fists and carries no taser."
   ],
+  "tech": [
+   "no",
+   "Taserface is a space pirate who fights with ordinary guns and knives; the cyborg body belongs to his later identity Overkill (owner ruling 2026-12-24)."
+  ],
   "stealth": [
    "no",
    "Taserface confronts opponents openly with blasters and brute force; he has no signature sneaking, invisibility or undercover feat."
@@ -41004,6 +41076,10 @@ const notes={
   ]
  },
  "mcu:The Punisher": {
+  "magic": [
+   "no",
+   "The Punisher fights with guns and planning; the supernatural power of the Beast belongs to his time leading the Hand (owner ruling 2026-12-24)."
+  ],
   "psychic": [
    "no",
    "The Punisher breaks people through fear and interrogation, which takes no mental powers at all."
@@ -41023,6 +41099,18 @@ const notes={
   "electric": [
    "no",
    "The Punisher's attacks are guns, knives and explosives; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Punisher uses firearms, knives and explosives; the War Machine armor was borrowed for one storyline (owner ruling 2026-12-24)."
+  ],
+  "teleport": [
+   "no",
+   "The Punisher gets around on foot and by van; his one teleport used the last of the power he took from the Beast (owner ruling 2026-12-24)."
+  ],
+  "healing": [
+   "no",
+   "The Punisher has scars that heal at a human pace; it was the power of the Beast that healed him while he led the Hand (owner ruling 2026-12-24)."
   ],
   "giants": [
    "no",
@@ -41080,6 +41168,10 @@ const notes={
   ]
  },
  "mcu:The Thing": {
+  "magic": [
+   "no",
+   "The Thing is rock and muscle made by cosmic rays; the enchanted hammer that turned him into Angrir belongs to one story, Fear Itself (owner ruling 2026-12-24)."
+  ],
   "psychic": [
    "no",
    "The Thing beats opponents with enormous strength; he does not read minds, control them or move objects by thought."
@@ -41126,7 +41218,7 @@ const notes={
   ],
   "mortal": [
    "no",
-   "The Thing is a man turned into living rock by cosmic rays, with flight, tech, healing, magic powers beyond an ordinary human, so No Powers does not apply."
+   "The Thing is a man turned into living rock by cosmic rays, with flight, tech, healing powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:The Wasp": {
@@ -41786,6 +41878,10 @@ const notes={
   ]
  },
  "mcu:Valkyrie": {
+  "magic": [
+   "no",
+   "Valkyrie fights with sword, spear and Asgardian strength; the magical thunderbolt of Zeus was stolen for one battle (owner ruling 2026-12-24)."
+  ],
   "psychic": [
    "no",
    "Valkyrie can see the glow of coming death around a person in the comics; she does not read or move minds."
@@ -42474,6 +42570,10 @@ const notes={
   ]
  },
  "mcu:Wolverine|Old Man Logan": {
+  "flight": [
+   "no",
+   "Old Man Logan crosses the wastelands by car and on foot; the pieces of Iron Man's armor carried him home once (owner ruling 2026-12-24)."
+  ],
   "magic": [
    "no",
    "Old Man Logan's abilities come from his mutant body and an adamantium skeleton, not from spells, sorcery or an enchanted item."
@@ -42497,6 +42597,10 @@ const notes={
   "electric": [
    "no",
    "Old Man Logan's attacks are adamantium claws and savage fighting; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Old Man Logan fights with his claws; the pieces of Iron Man's armor were a one-time ride out of the Red Skull's trophy room (owner ruling 2026-12-24)."
   ],
   "stealth": [
    "no",
@@ -42524,7 +42628,7 @@ const notes={
   ],
   "mortal": [
    "no",
-   "Old Man Logan is a mutant with claws, with healing, flight, tech powers beyond an ordinary human, so No Powers does not apply."
+   "Old Man Logan is a mutant with claws, with healing powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Wolverine|Weapon X Wolverine": {

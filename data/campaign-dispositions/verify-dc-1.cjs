@@ -701,7 +701,7 @@ module.exports = { records: {
       fire: d("no", "Commissioner James Gordon's attacks are a service pistol and police tactics; none of them is flame, and he does not command fire.", ["w"]),
       ice: d("no", "Commissioner James Gordon's attacks are a service pistol and police tactics; none of them freezes a target, and he does not command cold.", ["w"]),
       electric: d("no", "Commissioner James Gordon's attacks are a service pistol and police tactics; he does not throw lightning or carry a shock weapon.", ["w"]),
-      tech: d("yes", "After Bruce Wayne's apparent death he becomes Batman in a mecha-style armored suit.", ["w"]),
+      tech: d("no", "Commissioner Gordon relies on a service pistol and detective work; the robotic Batman suit belongs to the Superheavy story (owner ruling 2026-12-24).", ["w"]),
       stealth: d("no", "Commissioner James Gordon confronts opponents openly with a service pistol and police tactics; he has no signature sneaking, invisibility or undercover feat.", ["w"]),
       teleport: d("no", "Commissioner James Gordon crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals.", ["w"]),
       healing: d("no", "Commissioner James Gordon survives through cover and police backup; he does not regenerate wounds or heal other people.", ["w"]),
@@ -900,7 +900,7 @@ module.exports = { records: {
       size: S("https://www.ranker.com/list/biggest-comic-book-characters/zack-howe", "Doomsday entry: heights by version"),
     },
     tags: {
-      flight: d("yes", "He spontaneously develops the power of flight during his fight with Steel.", ["w"]),
+      flight: d("no", "Doomsday leaps and smashes his way to a target; the flight he developed against Steel belongs to that one story (owner ruling 2026-12-24).", ["w"]),
       magic: d("no", "Doomsday's abilities come from engineered biology that adapts, not from spells, sorcery or an enchanted item.", ["w"]),
       psychic: d("no", "Doomsday beats opponents with brute strength and bone spikes; he does not read minds, control them or move objects by thought.", ["w"]),
       aquatic: d("no", "Doomsday fights on land with brute strength and bone spikes; he is not a water fighter and does not breathe or control water.", ["w"]),
@@ -915,7 +915,7 @@ module.exports = { records: {
       women: d("no", "Doomsday is male and is written as he throughout DC Comics, so the women challenge does not apply.", ["w"]),
       red: d("no", "Doomsday's signature look is a gray hide with bone spikes; red is not the main color of the costume or body.", ["w"]),
       kids: d("no", "Doomsday is an adult in DC Comics, not a child, teenager or student hero.", ["w"]),
-      mortal: d("no", "Doomsday is an engineered Kryptonian monster, with healing, flight, teleport, giants powers beyond an ordinary human, so No Powers does not apply.", ["w"]),
+      mortal: d("no", "Doomsday is an engineered Kryptonian monster, with healing, teleport, giants powers beyond an ordinary human, so No Powers does not apply.", ["w"]),
     }
   },
   "dc:Dream of the Endless": {
@@ -1288,7 +1288,7 @@ module.exports = { records: {
       tech: d("no", "His buzzers, acid flowers and exploding cigars are deadly joke-shop novelties; the Joker's real craft is chemistry and not advanced technology.", ["w"]),
       stealth: d("yes", "He works in disguise, from the Red Hood helmet of his origin to a false identity in later Batman stories.", ["w"]),
       teleport: d("no", "Joker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals.", ["w"]),
-      healing: d("yes", "Exposure to dionesium lets him regenerate from mortal injuries in Batman: Endgame.", ["w"]),
+      healing: d("no", "The Joker is hurt and healed like any man; the dionesium that let him regenerate belongs to one story, Endgame (owner ruling 2026-12-24).", ["w"]),
       giants: d("no", "Joker is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size.", ["w"]),
       women: d("no", "Joker is male and is written as he throughout DC Comics, so the women challenge does not apply.", ["w"]),
       red: d("no", "Joker's signature look is a purple suit, white face and green hair; red is not the main color of the costume or body.", ["w"]),

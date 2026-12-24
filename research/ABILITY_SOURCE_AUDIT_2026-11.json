@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8f4b8997eccc327ce9606c303590c88a7b8430f0411834b648dfe25dfbc8b3a8",
- "grants": 2298,
+ "indexDigest": "8ab80e138412f6a3c16177e58aaa5d1a8cc2c99b0763981334051eb65c226b68",
+ "grants": 2274,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1381,
-  "needs-review": 613,
+  "credible": 1378,
+  "needs-review": 592,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 442,
-  "automated": 1563,
+  "automated": 1539,
   "none": 255
  },
  "byPool": {
@@ -29,8 +29,8 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 188,
-   "needs-review": 301,
+   "credible": 186,
+   "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
   },
@@ -77,8 +77,8 @@
   "dc": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 88,
-   "needs-review": 203,
+   "credible": 87,
+   "needs-review": 199,
    "investigate": 0,
    "unsourced": 0
   },
@@ -128,7 +128,7 @@
    "owner-ruling": 6,
    "corroborated": 0,
    "credible": 217,
-   "needs-review": 104,
+   "needs-review": 102,
    "investigate": 0,
    "unsourced": 73
   },
@@ -136,7 +136,7 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 177,
-   "needs-review": 46,
+   "needs-review": 42,
    "investigate": 0,
    "unsourced": 14
   },
@@ -144,7 +144,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 123,
-   "needs-review": 52,
+   "needs-review": 49,
    "investigate": 0,
    "unsourced": 21
   },
@@ -159,8 +159,8 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 108,
-   "needs-review": 20,
+   "credible": 107,
+   "needs-review": 19,
    "investigate": 0,
    "unsourced": 15
   },
@@ -176,7 +176,7 @@
    "owner-ruling": 2,
    "corroborated": 0,
    "credible": 91,
-   "needs-review": 45,
+   "needs-review": 43,
    "investigate": 0,
    "unsourced": 17
   },
@@ -184,7 +184,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 110,
-   "needs-review": 95,
+   "needs-review": 91,
    "investigate": 0,
    "unsourced": 32
   },
@@ -199,16 +199,16 @@
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 130,
-   "needs-review": 42,
+   "credible": 129,
+   "needs-review": 41,
    "investigate": 0,
    "unsourced": 13
   },
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 102,
-   "needs-review": 96,
+   "credible": 101,
+   "needs-review": 94,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 18,
+   "needs-review": 16,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1086,
-  "needs-review": 586,
+  "credible": 1083,
+  "needs-review": 565,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 677,
+  "community\ten.wikipedia.org": 657,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 859,
+  "community\t*.fandom.com": 855,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -2011,20 +2011,6 @@
    "source": "https://www.marvel.com/articles/tv-shows/hawkeye-episode-3-recap"
   },
   {
-   "id": "mcu:Hawkeye",
-   "pool": "mcu",
-   "character": "Hawkeye",
-   "tag": "giants",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Goliath_(Marvel_Comics)"
-  },
-  {
    "id": "mcu:Kate Bishop",
    "pool": "mcu",
    "character": "Kate Bishop",
@@ -2975,20 +2961,6 @@
    "basis": "Inventor and industrialist"
   },
   {
-   "id": "mcu:Happy Hogan",
-   "pool": "mcu",
-   "character": "Happy Hogan",
-   "tag": "tech",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Happy_Hogan_(character)"
-  },
-  {
    "id": "mcu:Star-Lord",
    "pool": "mcu",
    "character": "Star-Lord",
@@ -3224,19 +3196,6 @@
    "id": "mcu:Mantis",
    "pool": "mcu",
    "character": "Mantis",
-   "tag": "fire",
-   "status": "credible",
-   "checkedBy": "automated",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Mantis_(Marvel_Comics)"
-  },
-  {
-   "id": "mcu:Mantis",
-   "pool": "mcu",
-   "character": "Mantis",
    "tag": "healing",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -3408,20 +3367,6 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Adam_Warlock"
-  },
-  {
-   "id": "mcu:Taserface",
-   "pool": "mcu",
-   "character": "Taserface",
-   "tag": "tech",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Taserface"
   },
   {
    "id": "mcu:Okoye",
@@ -3738,20 +3683,6 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie"
-  },
-  {
-   "id": "mcu:Valkyrie",
-   "pool": "mcu",
-   "character": "Valkyrie",
-   "tag": "magic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
   },
   {
    "id": "mcu:Valkyrie",
@@ -4451,20 +4382,6 @@
    "id": "mcu:Red Skull",
    "pool": "mcu",
    "character": "Red Skull",
-   "tag": "psychic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Red_Skull"
-  },
-  {
-   "id": "mcu:Red Skull",
-   "pool": "mcu",
-   "character": "Red Skull",
    "tag": "tech",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -4548,20 +4465,6 @@
    "id": "mcu:Mysterio",
    "pool": "mcu",
    "character": "Mysterio",
-   "tag": "magic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Mysterio"
-  },
-  {
-   "id": "mcu:Mysterio",
-   "pool": "mcu",
-   "character": "Mysterio",
    "tag": "electric",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -4593,19 +4496,6 @@
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Mysterio"
-  },
-  {
-   "id": "mcu:Mysterio",
-   "pool": "mcu",
-   "character": "Mysterio",
-   "tag": "teleport",
-   "status": "credible",
-   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -5446,20 +5336,6 @@
    "source": "https://en.wikipedia.org/wiki/Shang-Chi"
   },
   {
-   "id": "mcu:Shang-Chi",
-   "pool": "mcu",
-   "character": "Shang-Chi",
-   "tag": "giants",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Shang-Chi"
-  },
-  {
    "id": "mcu:Xu Wenwu",
    "pool": "mcu",
    "character": "Xu Wenwu",
@@ -6122,35 +5998,7 @@
    "id": "mcu:Ned Leeds",
    "pool": "mcu",
    "character": "Ned Leeds",
-   "tag": "flight",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Ned_Leeds"
-  },
-  {
-   "id": "mcu:Ned Leeds",
-   "pool": "mcu",
-   "character": "Ned Leeds",
    "tag": "magic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Ned_Leeds"
-  },
-  {
-   "id": "mcu:Ned Leeds",
-   "pool": "mcu",
-   "character": "Ned Leeds",
-   "tag": "electric",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
@@ -6186,20 +6034,6 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Computing and intermittent Sling Ring portals"
-  },
-  {
-   "id": "mcu:Ned Leeds",
-   "pool": "mcu",
-   "character": "Ned Leeds",
-   "tag": "healing",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Ned_Leeds"
   },
   {
    "id": "mcu:Ikaris",
@@ -6747,20 +6581,6 @@
    "id": "mcu:Echo",
    "pool": "mcu",
    "character": "Echo",
-   "tag": "fire",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Echo_(Marvel_Comics)"
-  },
-  {
-   "id": "mcu:Echo",
-   "pool": "mcu",
-   "character": "Echo",
    "tag": "stealth",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -6926,34 +6746,6 @@
    "id": "mcu:The Punisher",
    "pool": "mcu",
    "character": "The Punisher",
-   "tag": "magic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
-  },
-  {
-   "id": "mcu:The Punisher",
-   "pool": "mcu",
-   "character": "The Punisher",
-   "tag": "tech",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Punisher"
-  },
-  {
-   "id": "mcu:The Punisher",
-   "pool": "mcu",
-   "character": "The Punisher",
    "tag": "stealth",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -6963,34 +6755,6 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Punisher"
-  },
-  {
-   "id": "mcu:The Punisher",
-   "pool": "mcu",
-   "character": "The Punisher",
-   "tag": "teleport",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
-  },
-  {
-   "id": "mcu:The Punisher",
-   "pool": "mcu",
-   "character": "The Punisher",
-   "tag": "healing",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
   },
   {
    "id": "mcu:Deadpool",
@@ -7491,20 +7255,6 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Rock-skinned brawler and ace pilot"
-  },
-  {
-   "id": "mcu:The Thing",
-   "pool": "mcu",
-   "character": "The Thing",
-   "tag": "magic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Thing_(comics)"
   },
   {
    "id": "mcu:The Thing",
@@ -8648,20 +8398,6 @@
    "pool": "mcu",
    "character": "Mystique",
    "tag": "flight",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Mystique_(character)"
-  },
-  {
-   "id": "mcu:Mystique",
-   "pool": "mcu",
-   "character": "Mystique",
-   "tag": "electric",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
@@ -24581,20 +24317,6 @@
    "id": "dc:Power Girl",
    "pool": "dc",
    "character": "Power Girl",
-   "tag": "psychic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Power_Girl"
-  },
-  {
-   "id": "dc:Power Girl",
-   "pool": "dc",
-   "character": "Power Girl",
    "tag": "ice",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -24759,20 +24481,6 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Dick_Grayson"
-  },
-  {
-   "id": "dc:Nightwing",
-   "pool": "dc",
-   "character": "Nightwing",
-   "tag": "psychic",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://dc.fandom.com/wiki/Richard_Grayson_(Prime_Earth)"
   },
   {
    "id": "dc:Nightwing",
@@ -25088,20 +24796,6 @@
    "source": "https://en.wikipedia.org/wiki/Lucius_Fox"
   },
   {
-   "id": "dc:Commissioner James Gordon",
-   "pool": "dc",
-   "character": "Commissioner James Gordon",
-   "tag": "tech",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/James_Gordon_(character)"
-  },
-  {
    "id": "dc:Joker",
    "pool": "dc",
    "character": "Joker",
@@ -25123,19 +24817,6 @@
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
-   "priority": 1,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Joker_(character)"
-  },
-  {
-   "id": "dc:Joker",
-   "pool": "dc",
-   "character": "Joker",
-   "tag": "healing",
-   "status": "credible",
-   "checkedBy": "automated",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -25226,20 +24907,6 @@
     "community"
    ],
    "source": "https://www.ranker.com/list/biggest-comic-book-characters/zack-howe"
-  },
-  {
-   "id": "dc:Doomsday",
-   "pool": "dc",
-   "character": "Doomsday",
-   "tag": "flight",
-   "status": "needs-review",
-   "checkedBy": "automated",
-   "reviewReason": "untraceable",
-   "priority": 2,
-   "sourceTypes": [
-    "community"
-   ],
-   "source": "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
   },
   {
    "id": "dc:Doomsday",
